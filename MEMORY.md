@@ -18,7 +18,7 @@
 
 ## State (2026-12-22)
 
-- 1,486 software, 2,316 projects, 931 of them alternatives: 21 curated (Outlook, Power BI), the others sorted by AI (`auto`).
+- 1,711 software, 3,109 projects, 1,726 of them alternatives: 21 curated (Outlook, Power BI), the others sorted by AI (`auto`).
   Error rate on samples: 20% before the rework (14 of 70), 2.5% after (2 of 80, plus 3 doubtful).
 - Daily, `.github/workflows/site.yml`: `refresh.py` (stars, downloads, releases, votes), build, deploy, save the history. No AI.
 - Weekly, on the owner's PC: `scan.py`, `refresh.py`, `build.py`. The owner validates before any commit or push.
@@ -30,7 +30,10 @@
   figures a week later, for one day. First 7-day figures: 2026-12-29.
 - Two kinds (owner, 2026-12-22): rebuilds, and alternatives with their own design (`"alternative": true`), always told apart on
   the site. An alternative must name what it replaces and have 5 stars; tools like T3 Code were placed by hand on `codex-app`
-  with a note saying that they do not name it.
+  because they do not name it.
+- Search from well-known software (owner, 2026-12-22): `scan.py famous`, run by name, starts from about 970 products and makes the link
+  itself. `placed` names the software that the project does not name; its page then says "Does not say that it replaces X." A second,
+  strict reading removes weak links. Some are left: a mail server under Yahoo Mail, a local AI chat under Kimi.
 - A project that says it replaces several software is under each: its entry is in one file and `also` names the others. A file with
   no project of its own is a page made only of such entries. Totals count a project once.
 - `claude-code` holds alternatives with their own code, checked by hand (README only). Copies stay out: its source leaked.
@@ -40,14 +43,16 @@
 - GitLab allows few anonymous reads and Codeberg refuses automated search: respect both, never work around.
 - `keywords` (English and French) feed the home search through `data-keywords`; they are never page text.
 - Backlog: about 104 review calls, two weekly runs. Projects for products the model does not know yet (Grok Bot, OpenAI Skydive) wait.
-- `refresh.py` groups projects with up to 30 releases in one query: 352 single reads for 2,300 projects. GitHub Actions allows 1,000 an
-  hour for the repository, so more than two pushes within an hour can make a deployment fail; rerun its failed job later.
+- `refresh.py` groups projects with up to 30 releases in one query, and reads the others one by one: 895 single reads for 3,100
+  projects. GitHub Actions allows 1,000 an hour for the repository. A push therefore reuses the numbers that the daily run read the
+  same day (`read_today`). The daily run itself gets close to the limit: spread its reads before the catalogue grows much more.
 
 ## Interface and search engines
 
 - Design rules: [docs/design.md](docs/design.md).
 - Home order (owner): most downloads first. Never presented as a quality ranking.
-- All facts are in the HTML; `site.js` only filters, sorts and draws the charts. Home page: 275 KB gzipped.
+- All facts are in the HTML; `site.js` only filters, sorts and draws the charts. Home page: 182 KB gzipped;
+  the words of the descriptions are in `search.json`, loaded when a search starts.
 - Pages with one unreviewed project are `noindex` and left out of the sitemap (`indexed` in `build.py`).
 - `build.py` stops when a GitHub project has no facts: run `refresh.py` after `scan.py`.
 - Not tested: Safari, Firefox, screen reader, real phone.

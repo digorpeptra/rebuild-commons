@@ -1,0 +1,46 @@
+{
+  "name": "Microsoft Active Directory",
+  "vendor": "Microsoft",
+  "kind": "Security and network",
+  "what": "Directory service that manages users, computers and access on Windows networks.",
+  "keywords": [
+    "AD",
+    "domain controller",
+    "user accounts",
+    "annuaire",
+    "contrôleur de domaine",
+    "comptes utilisateurs"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "samba-team/samba",
+      "name": "Samba",
+      "summary": "File, print and Active Directory domain services for Windows clients, running on Linux and Unix.",
+      "stage": "stable",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Microsoft Active Directory"
+      ]
+    },
+    {
+      "repo": "univention/univention-corporate-server",
+      "name": "Univention Corporate Server",
+      "summary": "A server platform for identity management, Active Directory services and running server applications.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Windows Server"
+      ],
+      "placed": [
+        "Microsoft Active Directory",
+        "Windows Server"
+      ]
+    }
+  ]
+}

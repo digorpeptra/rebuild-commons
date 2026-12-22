@@ -12,5 +12,50 @@
   ],
   "questions": {},
   "checked": "2026-12-22",
-  "projects": []
+  "projects": [
+    {
+      "repo": "grafana/loki",
+      "name": "Loki",
+      "summary": "Log aggregation system that indexes labels for each log stream instead of the full log text.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Splunk"
+      ],
+      "placed": [
+        "Datadog Logs",
+        "Splunk"
+      ]
+    },
+    {
+      "repo": "Graylog2/graylog2-server",
+      "name": "Graylog",
+      "summary": "A server for collecting and managing logs.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Splunk"
+      ],
+      "placed": [
+        "Datadog Logs",
+        "Splunk"
+      ]
+    },
+    {
+      "repo": "VictoriaMetrics/VictoriaLogs",
+      "name": "VictoriaLogs",
+      "summary": "Database for logs that runs as a single node or a cluster and needs no schema or configuration.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Datadog Logs"
+      ]
+    }
+  ]
 }

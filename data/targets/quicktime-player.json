@@ -1,0 +1,66 @@
+{
+  "name": "QuickTime Player",
+  "vendor": "Apple",
+  "kind": "Audio and video",
+  "what": "Plays, records and trims video and audio on macOS.",
+  "keywords": [
+    "screen recording",
+    "lecteur vidéo",
+    "enregistrement d'écran",
+    "couper une vidéo"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "iina/iina",
+      "name": "IINA",
+      "summary": "A video and music player for macOS based on mpv.",
+      "stage": "active development",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "QuickTime Player"
+      ]
+    },
+    {
+      "repo": "mpv-player/mpv",
+      "name": "mpv",
+      "summary": "Media player run from the command line that handles many video, audio and subtitle formats.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "PotPlayer",
+        "Windows Media Player"
+      ],
+      "placed": [
+        "QuickTime Player",
+        "PotPlayer",
+        "Windows Media Player"
+      ]
+    },
+    {
+      "repo": "videolan/vlc",
+      "name": "VLC",
+      "summary": "Media player and multimedia engine that plays, converts and streams most files, discs and streams.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "PotPlayer",
+        "Winamp",
+        "Windows Media Player"
+      ],
+      "placed": [
+        "QuickTime Player",
+        "PotPlayer",
+        "Winamp",
+        "Windows Media Player"
+      ]
+    }
+  ]
+}

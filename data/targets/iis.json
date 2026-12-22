@@ -1,0 +1,54 @@
+{
+  "name": "IIS",
+  "vendor": "Microsoft",
+  "kind": "Databases and servers",
+  "what": "Web server for Windows that hosts websites and web applications.",
+  "keywords": [
+    "HTTP server",
+    "web hosting",
+    "Internet Information Services",
+    "serveur web",
+    "serveur HTTP",
+    "hébergement de sites"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "apache/httpd",
+      "name": "Apache HTTP Server",
+      "summary": "Web server that serves content over HTTP.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "IIS"
+      ]
+    },
+    {
+      "repo": "caddyserver/caddy",
+      "name": "Caddy",
+      "summary": "Extensible web server supporting HTTP/1.1, HTTP/2 and HTTP/3 with automatic HTTPS.",
+      "stage": "Production-ready",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "IIS"
+      ]
+    },
+    {
+      "repo": "nginx/nginx",
+      "name": "NGINX",
+      "summary": "Web server that also works as a load balancer, reverse proxy, API gateway and content cache.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "IIS"
+      ]
+    }
+  ]
+}

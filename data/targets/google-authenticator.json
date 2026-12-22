@@ -1,0 +1,51 @@
+{
+  "name": "Google Authenticator",
+  "vendor": "Google",
+  "kind": "Security and network",
+  "what": "Generates one-time codes for two-factor authentication.",
+  "keywords": [
+    "2FA app",
+    "OTP",
+    "verification codes",
+    "double authentification",
+    "codes de vérification",
+    "mot de passe unique"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "beemdevelopment/Aegis",
+      "name": "Aegis Authenticator",
+      "summary": "Android app that manages two-step verification codes in an encrypted vault.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Google Authenticator"
+      ]
+    },
+    {
+      "repo": "Bubka/2FAuth",
+      "name": "2FAuth",
+      "summary": "Self-hosted web app that manages two-factor accounts and generates their security codes.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    },
+    {
+      "repo": "freeotp/freeotp-android",
+      "name": "FreeOTP",
+      "summary": "Android app that generates HOTP and TOTP one-time passwords for two-factor authentication.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Google Authenticator"
+      ]
+    }
+  ]
+}

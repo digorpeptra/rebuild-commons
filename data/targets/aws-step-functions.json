@@ -20,6 +20,70 @@
       "stage": "Early (0.1)",
       "answers": {},
       "auto": "2026-12-22"
+    },
+    {
+      "repo": "argoproj/argo-workflows",
+      "name": "Argo Workflows",
+      "summary": "Runs multi-step and parallel job workflows on Kubernetes, with each step in its own container.",
+      "stage": "CNCF graduated",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "AWS Step Functions"
+      ]
+    },
+    {
+      "repo": "conductor-oss/conductor",
+      "name": "Conductor",
+      "summary": "Orchestrates durable workflows, microservices and AI agents, saving each step so runs can resume.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "AWS Step Functions"
+      ]
+    },
+    {
+      "repo": "kestra-io/kestra",
+      "name": "Kestra",
+      "summary": "Runs scheduled and event-driven workflows defined in YAML or built in a web interface.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "n8n"
+      ],
+      "placed": [
+        "AWS Step Functions",
+        "n8n"
+      ]
+    },
+    {
+      "repo": "restatedev/restate",
+      "name": "Restate",
+      "summary": "Platform for running durable workflows and services that recover from infrastructure failures.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "AWS Step Functions"
+      ]
+    },
+    {
+      "repo": "temporalio/temporal",
+      "name": "Temporal",
+      "summary": "Server that runs application workflows durably, handling failures and retrying failed operations.",
+      "stage": "mature",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "AWS Step Functions"
+      ]
     }
   ]
 }

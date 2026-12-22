@@ -40,6 +40,42 @@
       "answers": {},
       "auto": "2026-12-22",
       "alternative": true
+    },
+    {
+      "repo": "antoniomika/sish",
+      "name": "sish",
+      "summary": "SSH server that exposes local HTTP, WebSocket and TCP services through tunnels, self-hosted.",
+      "stage": "production-grade",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Cloudflare Tunnel"
+      ],
+      "placed": [
+        "Cloudflare Tunnel"
+      ]
+    },
+    {
+      "repo": "ekzhang/bore",
+      "name": "bore",
+      "summary": "Command-line TCP tunnel that exposes local ports through a remote server you can self-host.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    },
+    {
+      "repo": "localtunnel/localtunnel",
+      "name": "localtunnel",
+      "summary": "Exposes a local web server at a public URL for testing and sharing.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "ngrok"
+      ]
     }
   ]
 }

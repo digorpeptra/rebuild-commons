@@ -1,0 +1,52 @@
+{
+  "name": "Apple Time Machine",
+  "vendor": "Apple",
+  "kind": "Files and backup",
+  "what": "Built-in macOS backup that keeps incremental snapshots to restore files or the system.",
+  "keywords": [
+    "file recovery",
+    "sauvegarde mac",
+    "sauvegarde incrémentielle",
+    "restaurer des fichiers"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "duplicati/duplicati",
+      "name": "Duplicati",
+      "summary": "Backs up files with encryption, compression and increments to cloud storage and remote servers.",
+      "stage": "beta",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Windows Backup",
+        "Carbonite"
+      ],
+      "placed": [
+        "Apple Time Machine",
+        "Windows Backup",
+        "Carbonite"
+      ]
+    },
+    {
+      "repo": "kopia/kopia",
+      "name": "Kopia",
+      "summary": "Makes encrypted, deduplicated file backups to cloud, network or local storage, with command line and GUI.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Windows Backup",
+        "Carbonite"
+      ],
+      "placed": [
+        "Apple Time Machine",
+        "Windows Backup",
+        "Carbonite"
+      ]
+    }
+  ]
+}

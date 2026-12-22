@@ -1,0 +1,62 @@
+{
+  "name": "Azure Cosmos DB",
+  "vendor": "Microsoft",
+  "kind": "Databases and servers",
+  "what": "Managed, globally distributed multi-model NoSQL database service.",
+  "keywords": [
+    "base multimodèle",
+    "base distribuée"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "arangodb/arangodb",
+      "name": "ArangoDB",
+      "summary": "Database for graphs, JSON documents and key-value data, queried with a single language.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "MongoDB"
+      ],
+      "placed": [
+        "Azure Cosmos DB",
+        "MongoDB"
+      ]
+    },
+    {
+      "repo": "mongodb/mongo",
+      "name": "MongoDB",
+      "summary": "Document database server with a sharding router.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Amazon DynamoDB"
+      ],
+      "placed": [
+        "Azure Cosmos DB",
+        "Amazon DynamoDB"
+      ]
+    },
+    {
+      "repo": "surrealdb/surrealdb",
+      "name": "SurrealDB",
+      "summary": "Multi-model database combining document, graph, relational and other data types in one engine.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "MongoDB"
+      ],
+      "placed": [
+        "Azure Cosmos DB",
+        "MongoDB"
+      ]
+    }
+  ]
+}

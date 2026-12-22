@@ -12,5 +12,39 @@
   ],
   "questions": {},
   "checked": "2026-12-22",
-  "projects": []
+  "projects": [
+    {
+      "repo": "ncopa/su-exec",
+      "name": "su-exec",
+      "summary": "Lets root run a program as another user and group, executing it directly rather than as a child process.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    },
+    {
+      "repo": "tianon/gosu",
+      "name": "gosu",
+      "summary": "Runs a command as a given user and group, then gets out of the process chain, mainly in container startup.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "sudo"
+      ]
+    },
+    {
+      "repo": "trifectatechfoundation/sudo-rs",
+      "name": "sudo-rs",
+      "summary": "A memory-safe Rust implementation of the sudo and su commands for Linux and FreeBSD.",
+      "stage": "actively maintained",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "sudo"
+      ]
+    }
+  ]
 }

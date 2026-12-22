@@ -1,0 +1,100 @@
+{
+  "name": "Azure SQL Database",
+  "vendor": "Microsoft",
+  "kind": "Databases and servers",
+  "what": "Managed cloud relational database based on the SQL Server engine.",
+  "keywords": [
+    "DBaaS",
+    "base de données",
+    "SGBD relationnel",
+    "serveur SQL hébergé"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "cockroachdb/cockroach",
+      "name": "CockroachDB",
+      "summary": "Distributed SQL database that scales horizontally, survives failures and speaks the PostgreSQL wire protocol.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Amazon Aurora",
+        "IBM Db2",
+        "Oracle Database"
+      ],
+      "placed": [
+        "Azure SQL Database",
+        "Amazon Aurora",
+        "IBM Db2",
+        "Oracle Database"
+      ]
+    },
+    {
+      "repo": "mysql/mysql-server",
+      "name": "MySQL Server",
+      "summary": "Database server, offered alongside MySQL Cluster, a real-time transactional database.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Amazon Aurora",
+        "IBM Db2",
+        "Microsoft SQL Server",
+        "Oracle Database"
+      ],
+      "placed": [
+        "Azure SQL Database",
+        "Amazon Aurora",
+        "IBM Db2",
+        "Microsoft SQL Server",
+        "Oracle Database"
+      ]
+    },
+    {
+      "repo": "postgres/postgres",
+      "name": "PostgreSQL",
+      "summary": "Object-relational database management system supporting SQL, transactions and user-defined functions.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Amazon Aurora",
+        "IBM Db2",
+        "Microsoft SQL Server",
+        "Oracle Database"
+      ],
+      "placed": [
+        "Azure SQL Database",
+        "Amazon Aurora",
+        "IBM Db2",
+        "Microsoft SQL Server",
+        "Oracle Database"
+      ]
+    },
+    {
+      "repo": "yugabyte/yugabyte-db",
+      "name": "YugabyteDB",
+      "summary": "A distributed, PostgreSQL-compatible SQL database that scales across nodes, zones and regions.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Amazon Aurora",
+        "IBM Db2",
+        "Oracle Database"
+      ],
+      "placed": [
+        "Azure SQL Database",
+        "Amazon Aurora",
+        "IBM Db2",
+        "Oracle Database"
+      ]
+    }
+  ]
+}

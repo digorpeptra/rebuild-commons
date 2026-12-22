@@ -1,0 +1,36 @@
+{
+  "name": "Amazon DynamoDB",
+  "vendor": "Amazon Web Services",
+  "kind": "Databases and servers",
+  "what": "Managed serverless NoSQL database for key-value and document data.",
+  "keywords": [
+    "key-value store",
+    "base clé-valeur",
+    "base sans serveur"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "apache/cassandra",
+      "name": "Apache Cassandra",
+      "summary": "A distributed transactional database that scales linearly and tolerates faults.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Amazon DynamoDB"
+      ]
+    },
+    {
+      "repo": "scylladb/scylladb",
+      "name": "Scylla",
+      "summary": "NoSQL database server compatible with the Apache Cassandra and Amazon DynamoDB APIs.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    }
+  ]
+}

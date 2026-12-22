@@ -1,0 +1,77 @@
+{
+  "name": "Amazon S3",
+  "vendor": "Amazon Web Services",
+  "kind": "Databases and servers",
+  "what": "Cloud object storage service for files and data accessed through an API.",
+  "keywords": [
+    "file hosting",
+    "storage buckets",
+    "stockage objet",
+    "stockage en ligne",
+    "hébergement de fichiers"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "apache/ozone",
+      "name": "Apache Ozone",
+      "summary": "Distributed object store for Hadoop and cloud-native environments, with S3 and Hadoop file system APIs.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Amazon S3"
+      ]
+    },
+    {
+      "repo": "ceph/ceph",
+      "name": "Ceph",
+      "summary": "Distributed storage platform providing object, block and file storage.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Amazon S3"
+      ]
+    },
+    {
+      "repo": "deuxfleurs-org/garage",
+      "name": "Garage",
+      "summary": "S3-compatible distributed object storage for self-hosting across several physical locations.",
+      "stage": "used in production",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Amazon S3"
+      ]
+    },
+    {
+      "repo": "openstack/swift",
+      "name": "OpenStack Swift",
+      "summary": "Object storage service from the OpenStack cloud platform.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Amazon S3"
+      ]
+    },
+    {
+      "repo": "versity/versitygw",
+      "name": "Versity S3 Gateway",
+      "summary": "Server that exposes an S3-compatible API over a local filesystem or other storage backends.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Amazon S3"
+      ]
+    }
+  ]
+}

@@ -24,7 +24,11 @@
       "alternative": true,
       "also": [
         "Splunk",
-        "Elasticsearch"
+        "Elasticsearch",
+        "Datadog Logs"
+      ],
+      "placed": [
+        "Datadog Logs"
       ]
     },
     {
@@ -38,6 +42,72 @@
       "also": [
         "ELK",
         "Splunk"
+      ]
+    },
+    {
+      "repo": "apache/skywalking",
+      "name": "Apache SkyWalking",
+      "summary": "Monitors, traces and diagnoses the performance of distributed and cloud-native applications.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Datadog"
+      ]
+    },
+    {
+      "repo": "ClickHouse/ClickStack",
+      "name": "ClickStack",
+      "summary": "Observability platform for searching and charting logs, traces, metrics, errors and session replays.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Datadog"
+      ]
+    },
+    {
+      "repo": "netdata/netdata",
+      "name": "Netdata",
+      "summary": "Monitors infrastructure and applications with per-second metrics, logs, traces and anomaly detection.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Datadog"
+      ]
+    },
+    {
+      "repo": "SigNoz/signoz",
+      "name": "SigNoz",
+      "summary": "Collects logs, metrics and traces through OpenTelemetry to monitor and debug applications.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Datadog Logs",
+        "Splunk"
+      ],
+      "placed": [
+        "Datadog",
+        "Datadog Logs",
+        "Splunk"
+      ]
+    },
+    {
+      "repo": "zabbix/zabbix",
+      "name": "Zabbix",
+      "summary": "Monitors networks, servers, applications and cloud resources, and sends alerts when problems occur.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Datadog"
       ]
     }
   ]

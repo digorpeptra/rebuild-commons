@@ -32,7 +32,7 @@ Rules and reasons for anyone who changes the pages. Values live in `assets/site.
 ## Components
 - Home: search, three charts whose bars are filters, one table. Filters, sort and search live in the address, so that a view can be shared.
 - Home order: most downloads first, unknown counts last, then most projects. The arrow shows it; the order is not a verdict. The HTML and `site.js` must start from the same order.
-- Search reads names, makers, categories, keywords and descriptions, and ignores accents. Names come first whatever the sort, because people usually type a name.
+- Search reads names, makers, categories, keywords and descriptions, and ignores accents. The words of the descriptions are in `search.json`, loaded when a search starts, to keep the home page light. Names come first whatever the sort, because people usually type a name.
 - Software page: one table shown as a list, a table or a comparison. A derived project sits under the one it is based on.
 - One project on a page: no filter, sort or comparison, only its facts.
 - `.fact` draws a fact and its icon, in the list and on one-project pages. Reuse it instead of drawing a new kind.

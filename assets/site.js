@@ -1,4 +1,5 @@
 // Enhancements only: every fact is already in the HTML, and this script reads it from there.
+// The words of the descriptions, which only the search needs, come from search.json.
 const $ = id => document.getElementById(id);
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
 const say = text => { $("say").textContent = text; };
@@ -63,10 +64,10 @@ if (index) {
   const q = $("q"), charts = $("charts"), heads = [...index.tHead.rows[0].cells];
   const COLUMNS = heads.map(head => head.dataset.key);
   const all = [...index.tBodies[0].rows].map(row => {
-    const name = row.querySelector(".name").textContent, { category, language, updated, about, keywords } = row.dataset;
+    const name = row.querySelector(".name").textContent, { category, language, updated, keywords } = row.dataset;
     return {
       row, category: [category], language: language.split("|").filter(Boolean), updated: [updated],
-      name: plain(name), names: plain(row.cells[0].textContent), words: plain(`${row.cells[0].textContent} ${category} ${keywords} ${about}`),
+      name: plain(name), names: plain(row.cells[0].textContent), words: plain(`${row.cells[0].textContent} ${category} ${keywords}`),
       keys: [...row.cells].map((cell, i) => !i ? name : COLUMNS[i] === "updated" ? cell.dataset.sort : cell.dataset.sort && +cell.dataset.sort),
     };
   });
@@ -154,6 +155,14 @@ if (index) {
     say($("total").textContent);
     history[method](null, "", address());
   }
+  // Loaded when a search starts, so that the page stays light. Until then, names and keywords are searched.
+  let described;
+  const describe = () => {
+    described ||= fetch("search.json").then(reply => reply.json()).then(words => {
+      for (const item of all) item.words += ` ${plain(words[item.row.querySelector(".name").getAttribute("href").split("/")[1]] || "")}`;
+      if (q.value.trim()) { draw(); say($("total").textContent); }
+    }).catch(() => { described = null; });
+  };
   // A search shows its results right under the field; the charts stay one press away.
   const browse = open => { charts.hidden = !open; $("filter").hidden = !q.value; $("filter").ariaExpanded = open; };
   function read() {
@@ -165,10 +174,12 @@ if (index) {
     limit = history.state?.limit || STEP;
     browse(!q.value);
     draw();
+    if (q.value) describe();
   }
 
   heads.forEach((head, i) => sortable(head, () => { down = sorted === i ? !down : i > 0; sorted = i; change(); }));
-  q.addEventListener("input", () => { if (!q.value !== $("filter").hidden) browse(!q.value); change("replaceState"); });
+  q.addEventListener("focus", describe);
+  q.addEventListener("input", () => { describe(); if (!q.value !== $("filter").hidden) browse(!q.value); change("replaceState"); });
   q.addEventListener("keydown", event => { if (event.key === "Enter" && q.value) $("total").focus(); });
   $("filter").addEventListener("click", () => browse(charts.hidden));
   $("more").addEventListener("click", () => {

@@ -12,5 +12,39 @@
   ],
   "questions": {},
   "checked": "2026-12-22",
-  "projects": []
+  "projects": [
+    {
+      "repo": "artifact-keeper/artifact-keeper",
+      "name": "Artifact Keeper",
+      "summary": "Artifact registry for many package formats, with security scanning, plugins and replication.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    },
+    {
+      "repo": "pulp/pulpcore",
+      "name": "Pulp",
+      "summary": "Manages repositories of software packages, mirroring, hosting and distributing them to many consumers.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "JFrog Artifactory"
+      ]
+    },
+    {
+      "repo": "sonatype/nexus-public",
+      "name": "Sonatype Nexus Repository Core",
+      "summary": "Repository manager for storing and managing the components used to build software.",
+      "stage": "No longer updated",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "JFrog Artifactory"
+      ]
+    }
+  ]
 }

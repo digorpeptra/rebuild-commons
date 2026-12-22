@@ -62,7 +62,7 @@ def share(targets):
             for name in p.get("also", []):
                 if name in pages:  # answers and parents belong to the page of the entry
                     others = [n for n in [t["name"], *p["also"]] if n != name]
-                    extra.append((pages[name], {**{k: v for k, v in p.items() if k != "based_on"}, "answers": {}, "also": others}))
+                    extra.append((pages[name], {**{k: v for k, v in p.items() if k != "based_on"}, "answers": {}, "alternative": True, "also": others}))
     for t, p in extra:
         if p["repo"].lower() not in {x["repo"].lower() for x in t["projects"]}:
             t["projects"].append(p)
@@ -100,6 +100,8 @@ def load():
                 value, text, source = verdict(raw)
                 if isinstance(raw, dict) and not (value and value in WORDS and text and source.startswith("https://")):
                     fail(f"{path.name}: {p['repo']}: {key}: needs a known value, a text and an https source")
+            if target["name"] in p.get("placed", []):  # the link is ours, not the project's
+                p["note"] = " ".join(filter(None, [f"Does not say that it replaces {target['name']}.", p.get("note")]))
             if p["repo"] not in live["repos"]:
                 fail(f"{p['repo']} has no GitHub facts: run scripts/refresh.py")
             p["github"] = live["repos"][p["repo"]]
@@ -352,7 +354,7 @@ def home(targets, wishes, refreshed):
             return f'<td role="cell" data-sort="{n}">{"+" if span and n else ""}{short(n)}<span class="unit"> {word}{"" if n == 1 else "s"}{span}</span></td>'
         # A release can have files whose downloads nobody counts.
         uncounted = "Unknown" if not found or any(map(downloadable, t["projects"])) else "None"
-        return (f'<tr role="row" data-category="{e(t["kind"])}" data-language="{e(languages)}" data-updated="{age(last, refreshed) if last else ""}" data-projects="{" ".join(str(number[p["repo"]]) for p in t["projects"])}" data-about="{e(" ".join([t["vendor"], t["what"]] + [p["summary"] for p in t["projects"]]))}" data-keywords="{e(", ".join(t.get("keywords", [])))}">'
+        return (f'<tr role="row" data-category="{e(t["kind"])}" data-language="{e(languages)}" data-updated="{age(last, refreshed) if last else ""}" data-projects="{" ".join(str(number[p["repo"]]) for p in t["projects"])}" data-keywords="{e(", ".join(t.get("keywords", [])))}">'
                 f'<th role="rowheader" scope="row"><a class="name" href="targets/{t["slug"]}/">{e(t["name"])}</a>\n<small>{e(", ".join(p["name"] for p in t["projects"]))}</small></th>'
                 + cell(len(t["projects"]), "project") + (cell(stars, "star") if found else f'<td role="cell">{none("Unknown")}</td>')
                 + (cell(sum(files), "download") if files else f'<td role="cell">{none(uncounted)}</td>')
@@ -579,7 +581,7 @@ def about_page(targets, refreshed):
 <p>Many people rebuild the same program without knowing about each other. Here you can see who is already on it, use or join a project before starting another one, and say what is still missing. The catalogue holds {len(targets):,} programs and services, and {count(len(projects), "project")}. It covers applications, command-line tools, services and systems. Games, hardware and code libraries are left out.</p>
 <h2 id="kinds">Rebuilds and alternatives</h2>
 <p>A rebuild is new code that does the job of one named program, the way that program does it: a rewrite, a clone or a compatible replacement. An alternative can be used instead of that program but has a design of its own. Alternatives carry that word next to their name, and each page can show one kind only. One that says it replaces several programs is on the page of each, and counts once in the totals. {sum(bool(p.get("alternative")) for p in projects):,} projects are alternatives.</p>
-<p>An alternative is listed when it names the software it replaces. A few that do not name it were placed by hand because they do the same job, and their entry says so.</p>
+<p>An alternative is listed when it names the software it replaces. Many well-known projects never say what they replace: when one does the same job as a widely used program, we make the link ourselves, and its entry says so.</p>
 <h2 id="entries">How entries are made</h2>
 <p>A script reads the lists credited below and searches GitHub and GitLab for words such as “clean-room”, “reimplementation of”, “drop-in replacement for” and “alternative to”. A project found only by a search needs at least {MIN_STARS} stars. An AI model sets aside what is neither a rebuild nor an alternative. Another one reads the README of each project kept, then writes its name, its one-sentence description and its stage, and names the software it replaces, with its maker and category.</p>
 <p>No person reviews these automatic entries, and mistakes happen. Today they are {sum(bool(p.get("auto")) for p in projects):,} of {count(len(projects), "project")}, and every page that shows one says so.</p>
@@ -648,6 +650,12 @@ def catalogue_markdown(targets, refreshed):
     return "\n".join(lines)
 
 
+def search_words(t):
+    """The words of the descriptions, each once: the home page only looks whether a word is there."""
+    text = " ".join([t["vendor"], t["what"]] + [p["summary"] for p in t["projects"]]).lower()
+    return " ".join(sorted({word.strip(".,;:()") for word in text.split()} - {""}))
+
+
 def write(path, text):
     file = OUT / path
     file.parent.mkdir(parents=True, exist_ok=True)
@@ -659,6 +667,7 @@ def main():
     shutil.rmtree(OUT, ignore_errors=True)
     shutil.copytree(ROOT / "assets", OUT / "assets")
     write("index.html", home(targets, new_wishes, refreshed))
+    write("search.json", json.dumps({t["slug"]: search_words(t) for t in targets}, ensure_ascii=False))
     write("about/index.html", about_page(targets, refreshed))
     public = [{"url": f"{BASE}/targets/{t['slug']}/", **{k: v for k, v in t.items() if k not in ("names", "graded", "followed")}} for t in targets]
     about = {"refreshed": refreshed, "caveat": CAVEAT, "auto": AUTO_FIELD, "data_license": CREDIT}
@@ -673,7 +682,7 @@ def main():
         "# Rebuild Commons", "", "> Open-source rebuilds of existing software and alternatives to it, grouped by the software they replace.", "",
         CAVEAT, CREDIT, "In JSON, a missing answer or a null value means unknown, not no. `based_on` marks a project derived from another.",
         MEANING + " In JSON, `alternative` is true for the second kind and missing for a rebuild.",
-        "A project that replaces several software is on the page of each; `also` names the others.",
+        "A project that replaces several software is on the page of each; `also` names the others, and `placed` those that the project does not name itself.",
         "An answer is true, false, or an object with `value` (yes, partial, no, or info for a description), `text` and `source`.",
         "`platforms` lists the systems stated in a project's documentation and takes precedence over those of its release files.",
         "`stars_7d` and `downloads_7d` are what was gained in 7 days: missing under 7 days of history, null when unknown.",

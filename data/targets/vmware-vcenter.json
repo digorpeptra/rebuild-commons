@@ -22,6 +22,62 @@
       "answers": {},
       "auto": "2026-12-22",
       "alternative": true
+    },
+    {
+      "repo": "harvester/harvester",
+      "name": "Harvester",
+      "summary": "Runs virtual machines and distributed storage on bare metal servers as Kubernetes-based infrastructure.",
+      "stage": "enterprise-ready",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "VMware vSphere"
+      ],
+      "placed": [
+        "VMware vCenter",
+        "VMware vSphere"
+      ]
+    },
+    {
+      "repo": "OpenNebula/one",
+      "name": "OpenNebula",
+      "summary": "Cloud platform for managing virtual machines, Kubernetes clusters and GPU workloads on your own hardware.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "VMware vSphere"
+      ],
+      "placed": [
+        "VMware vCenter",
+        "VMware vSphere"
+      ]
+    },
+    {
+      "repo": "oVirt/ovirt-engine",
+      "name": "oVirt Engine",
+      "summary": "Manages virtualization environments.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "VMware vCenter"
+      ]
+    },
+    {
+      "repo": "vatesfr/xen-orchestra",
+      "name": "Xen Orchestra",
+      "summary": "Web-based management and backup for XCP-ng and XenServer virtual infrastructure.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "VMware vCenter"
+      ]
     }
   ]
 }

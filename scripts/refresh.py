@@ -144,6 +144,18 @@ def downloads(repo):
     return total((a["name"], a["download_count"]) for r in json.loads(run.stdout) for a in r["assets"])
 
 
+def read_today():
+    """Downloads by project when the daily run has already read them today: publishing again then costs few single reads."""
+    path = ROOT / "data/history.csv"
+    if os.environ.get("GITHUB_EVENT_NAME") != "push" or not path.exists():
+        return {}
+    with path.open(encoding="utf-8", newline="") as lines:
+        rows = list(csv.DictReader(lines))
+    if max((row["date"] for row in rows), default="") != TODAY:
+        return {}
+    return {row["repo"]: int(row["downloads"]) for row in rows if row["downloads"]}  # only changes are written: the last line holds
+
+
 def record(repos):
     """Add a line per project to the history when a number changed, at most once a day: hosts only give totals.
 
@@ -215,7 +227,7 @@ def main():
             break
     result.update({r: previous[r] for r in hosted if r not in result and r in previous})
     github = [r for r in repos if r.count("/") == 1]
-    few = []
+    few, asked = [], wishes()  # before the single reads, which can use up the hourly limit
 
     def read(batch):
         parts = []
@@ -238,6 +250,9 @@ def main():
         for found in pool.map(few_downloads, [few[i:i + 5] for i in range(0, len(few), 5)]):
             counted.update(found)
         released = [r for r in github if result[r] and result[r]["release"] and r not in counted]
+        known = read_today()
+        counted.update({r: known[r] for r in released if r in known})
+        released = [r for r in released if r not in counted]
 
         def count(repo):
             try:
@@ -250,7 +265,7 @@ def main():
         for repo, n in [*counted.items(), *zip(released, pool.map(count, released))]:
             result[repo]["downloads"] = n
     out = {"refreshed": TODAY,
-           "repos": dict(sorted(result.items(), key=lambda x: x[0].lower())), "wishes": wishes()}
+           "repos": dict(sorted(result.items(), key=lambda x: x[0].lower())), "wishes": asked}
     (ROOT / "data/github.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", "utf-8", newline="\n")
     record(out["repos"])
     print(f"{len(result)} projects refreshed ({len(released)} read one by one), {len(out['wishes'])} wishes")

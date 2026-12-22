@@ -1,0 +1,93 @@
+{
+  "name": "Amazon Redshift",
+  "vendor": "Amazon Web Services",
+  "kind": "Databases and servers",
+  "what": "Managed cloud data warehouse for analytical SQL queries over large datasets.",
+  "keywords": [
+    "big data",
+    "OLAP",
+    "entrepôt de données",
+    "requêtes analytiques",
+    "données massives"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "apache/cloudberry",
+      "name": "Apache Cloudberry",
+      "summary": "A massively parallel database for data warehousing and large-scale analytics, evolved from Greenplum.",
+      "stage": "Incubating",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Teradata"
+      ],
+      "placed": [
+        "Amazon Redshift",
+        "Teradata"
+      ]
+    },
+    {
+      "repo": "apache/doris",
+      "name": "Apache Doris",
+      "summary": "A real-time analytics database with SQL queries and search over structured, text and vector data.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Google BigQuery",
+        "Snowflake",
+        "Teradata"
+      ],
+      "placed": [
+        "Amazon Redshift",
+        "Google BigQuery",
+        "Snowflake",
+        "Teradata"
+      ]
+    },
+    {
+      "repo": "ClickHouse/ClickHouse",
+      "name": "ClickHouse",
+      "summary": "Column-oriented database management system for generating analytical reports in real time.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Google BigQuery",
+        "Snowflake",
+        "Teradata"
+      ],
+      "placed": [
+        "Amazon Redshift",
+        "Google BigQuery",
+        "Snowflake",
+        "Teradata"
+      ]
+    },
+    {
+      "repo": "StarRocks/starrocks",
+      "name": "StarRocks",
+      "summary": "SQL query engine for fast analytics on its own storage or directly on data lakes.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "Google BigQuery",
+        "Snowflake",
+        "Teradata"
+      ],
+      "placed": [
+        "Amazon Redshift",
+        "Google BigQuery",
+        "Snowflake",
+        "Teradata"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Cisco AnyConnect",
+  "vendor": "Cisco",
+  "kind": "Security and network",
+  "what": "VPN client for secure remote access to company networks.",
+  "keywords": [
+    "virtual private network",
+    "réseau privé virtuel",
+    "télétravail",
+    "accès à distance"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "firezone/firezone",
+      "name": "Firezone",
+      "summary": "Provides fast remote access.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Cisco AnyConnect"
+      ]
+    },
+    {
+      "repo": "netbirdio/netbird",
+      "name": "NetBird",
+      "summary": "Creates private WireGuard-based networks between devices with centrally managed access control.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "FortiClient",
+        "Radmin VPN"
+      ],
+      "placed": [
+        "Cisco AnyConnect",
+        "FortiClient",
+        "Radmin VPN"
+      ]
+    },
+    {
+      "repo": "SoftEtherVPN/SoftEtherVPN",
+      "name": "SoftEther VPN",
+      "summary": "Cross-platform VPN software that supports several VPN protocols through a single server program.",
+      "stage": "experimental developer edition",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Cisco AnyConnect"
+      ]
+    }
+  ]
+}

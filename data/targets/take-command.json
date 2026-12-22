@@ -1,0 +1,64 @@
+{
+  "name": "Take Command",
+  "vendor": "JP Software",
+  "kind": "Command line",
+  "what": "Command shell and console environment for Windows that extends CMD.",
+  "keywords": [
+    "command prompt",
+    "TCC",
+    "batch scripting",
+    "invite de commandes",
+    "interpréteur de commandes",
+    "scripts batch"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "cmderdev/cmder",
+      "name": "Cmder",
+      "summary": "Portable console emulator package for Windows, bundling terminals, command-line enhancements and a custom prompt.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "placed": [
+        "Take Command"
+      ]
+    },
+    {
+      "repo": "nushell/nushell",
+      "name": "Nushell",
+      "summary": "Command shell that treats pipeline data as structured tables rather than plain text.",
+      "stage": "minimum-viable-product",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "cmd.exe",
+        "PowerShell"
+      ],
+      "placed": [
+        "Take Command",
+        "cmd.exe",
+        "PowerShell"
+      ]
+    },
+    {
+      "repo": "PowerShell/PowerShell",
+      "name": "PowerShell",
+      "summary": "A cross-platform command-line shell and scripting language for automation and configuration.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true,
+      "also": [
+        "cmd.exe"
+      ],
+      "placed": [
+        "Take Command",
+        "cmd.exe"
+      ]
+    }
+  ]
+}
