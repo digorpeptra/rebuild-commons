@@ -18,7 +18,7 @@
 
 ## State (2026-12-22)
 
-- 1,184 software, 2,300 projects, 915 of them alternatives: 21 curated (Outlook, Power BI), the others sorted by AI (`auto`).
+- 1,486 software, 2,316 projects, 931 of them alternatives: 21 curated (Outlook, Power BI), the others sorted by AI (`auto`).
   Error rate on samples: 20% before the rework (14 of 70), 2.5% after (2 of 80, plus 3 doubtful).
 - Daily, `.github/workflows/site.yml`: `refresh.py` (stars, downloads, releases, votes), build, deploy, save the history. No AI.
 - Weekly, on the owner's PC: `scan.py`, `refresh.py`, `build.py`. The owner validates before any commit or push.
@@ -31,6 +31,9 @@
 - Two kinds (owner, 2026-12-22): rebuilds, and alternatives with their own design (`"alternative": true`), always told apart on
   the site. An alternative must name what it replaces and have 5 stars; tools like T3 Code were placed by hand on `codex-app`
   with a note saying that they do not name it.
+- A project that says it replaces several software is under each: its entry is in one file and `also` names the others. A file with
+  no project of its own is a page made only of such entries. Totals count a project once.
+- `claude-code` holds alternatives with their own code, checked by hand (README only). Copies stay out: its source leaked.
 - Never listed: leaked or decompiled code, original artwork, no source code.
   Claude Code rebuilds are only added by hand, because its source leaked.
 - Some projects name their target only in AGENTS.md or ROADMAP.md, so the scan reads both.
@@ -44,7 +47,7 @@
 
 - Design rules: [docs/design.md](docs/design.md).
 - Home order (owner): most downloads first. Never presented as a quality ranking.
-- All facts are in the HTML; `site.js` only filters, sorts and draws the charts. Home page: 231 KB gzipped.
+- All facts are in the HTML; `site.js` only filters, sorts and draws the charts. Home page: 275 KB gzipped.
 - Pages with one unreviewed project are `noindex` and left out of the sitemap (`indexed` in `build.py`).
 - `build.py` stops when a GitHub project has no facts: run `refresh.py` after `scan.py`.
 - Not tested: Safari, Firefox, screen reader, real phone.

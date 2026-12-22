@@ -134,7 +134,7 @@ if (index) {
     $("none").hidden = found.length > 0;
     $("more").hidden = found.length <= limit;
     heads.forEach((head, i) => { head.ariaSort = i === sorted ? (down ? "descending" : "ascending") : null; });
-    const projects = found.reduce((sum, item) => sum + item.keys[1], 0);
+    const projects = new Set(found.flatMap(item => item.row.dataset.projects.split(" "))).size; // one can be under several software
     $("total").textContent = !found.length ? "Nothing found" : `${found.length.toLocaleString("en")} software, ${projects.toLocaleString("en")} project${projects === 1 ? "" : "s"}`;
     const active = bars.filter(([chart]) => chosen[chart]);
     chips(active.map(([chart]) => chip(chosen[chart], () => { chosen[chart] = ""; change(); $("total").focus(); })),
