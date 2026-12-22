@@ -227,7 +227,7 @@ td a.source { text-decoration: underline; text-underline-offset: .2em }
 :root:not([data-view=list]) .scroll { margin-inline: calc(1.375rem - var(--gutter)); max-height: calc(100dvh - 4.5rem); overflow: auto; scroll-padding: 4rem 1rem 1rem 19.75rem; overscroll-behavior-x: contain }
 :root:not([data-view=list]) #list { border-collapse: separate; border-spacing: 0 }
 :root:not([data-view=list]) #list :is(th, td) { min-width: 9.5rem; padding: .75rem; border-bottom: 1px solid var(--line); background: var(--panel) }
-:root:not([data-view=list]) #list thead th { position: sticky; top: 0; z-index: 1; padding-block: .25rem; vertical-align: middle }
+:root:not([data-view=list]) #list thead th { position: sticky; top: 0; z-index: 1; padding-block: .25rem; vertical-align: middle; background: var(--raised); border-bottom-color: var(--edge); color: var(--ink); font-weight: 600 }
 /* The icons of the list head the columns here. A clock marks an update of the last 30 days; a bar shows a count against the largest one on the page. */
 :root:not([data-view=list]) #list :is(thead :is(.fact, .release), td:has(time.new))::before { content: ""; display: inline-block; width: 1.07em; height: 1.07em; margin-right: .4em; vertical-align: -.16em; background: var(--tint); -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat }
 :root:not([data-view=list]) #list td[style]::after { content: ""; display: block; width: var(--share); min-width: 2px; height: 4px; margin-top: .375rem; border-radius: 2px; background: var(--blue) }

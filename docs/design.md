@@ -13,6 +13,7 @@ Rules and reasons for anyone who changes the pages. Values live in `assets/site.
 - Filled blue is for the main action of a row or a page, such as the latest release. Second actions are gray with blue text.
 - The other colors only tell apart a project's facts: system, license, update, stars, downloads. The text beside them stays gray and says it all, so no meaning depends on color.
 - Answers to a software's criteria have a mark: green check, yellow half circle, red cross. The word stays, and the shapes differ, so color is never needed to read them.
+- The heads of the table have their own background and bold text, so that they stand out from the rows, also while scrolling.
 - In the table, a fact's icon is in the column head, once. In the cells, only an update of the last 30 days gets the green clock.
 - Stars and downloads have a blue bar in the table, from zero to the largest count on the page. The number stays, and zero has no bar. The home table has none: a few huge counts would leave the other bars empty.
 - "+120 in 7 days" stands under a total, in gray: a fact, not a verdict, so no green and no arrow. The home column "Last 7 days" counts downloads.
