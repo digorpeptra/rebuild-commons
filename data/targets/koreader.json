@@ -1,0 +1,74 @@
+{
+  "name": "KOReader",
+  "vendor": "KOReader community",
+  "kind": "Office and documents",
+  "what": "Document and e-book reader for E Ink devices and Android.",
+  "keywords": [
+    "ebook reader",
+    "epub viewer",
+    "PDF reader",
+    "liseuse",
+    "lecteur epub",
+    "livres numériques"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "lzyor/kosync",
+      "name": "kosync",
+      "summary": "KOReader progress sync server in Rust with a compatible API, using sled instead of Redis.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "szaffarano/korrosync",
+      "name": "Korrosync",
+      "summary": "Self-hosted server in Rust that syncs KOReader reading progress across devices.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "YoukouTenhouin/koreader-sync-rs",
+      "name": "koreader-sync-rs",
+      "summary": "Self-hostable KOReader reading progress sync server in Rust, running on Cloudflare Workers.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "everpcpc/koreader-sync-server-rs",
+      "name": "Koreader Sync Server",
+      "summary": "Server in Rust that keeps reading progress synchronized between KOReader devices.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "TomRomeo/koreader-sync-rs",
+      "name": "koreader-sync-rs",
+      "summary": "A KOReader progress sync server in Rust that stores data in PostgreSQL.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "SolAstrius/kosync-rs",
+      "name": "kosync-rs",
+      "summary": "KOReader sync server in Rust that also syncs annotations, with a companion KOReader plugin.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "Leinnan/kosync-rs",
+      "name": "kosync-rs",
+      "summary": "Self-hosted KOReader sync server using SQLite, with a web admin panel and an OPDS book library.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

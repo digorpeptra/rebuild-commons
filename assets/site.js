@@ -2,16 +2,41 @@
 const $ = id => document.getElementById(id);
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
 const say = text => { $("say").textContent = text; };
+const make = (tag, props, ...children) => {
+  const element = Object.assign(document.createElement(tag), props);
+  element.append(...children);
+  return element;
+};
+// An active filter: pressing it removes the filter.
+const chip = (text, undo) => {
+  const button = make("button", { type: "button", ariaLabel: `Remove filter: ${text}` }, text, make("span", {}, "×"));
+  button.addEventListener("click", undo);
+  return button;
+};
+const chips = (list, clear) => {
+  if (list.length > 1) {
+    list.push(make("button", { type: "button", className: "all" }, "Clear all"));
+    list.at(-1).addEventListener("click", clear);
+  }
+  $("chips").replaceChildren(...list);
+};
+// The text of a column head becomes a button that sorts.
+const sortable = (head, sort) => {
+  const button = make("button", { type: "button" }, ...head.childNodes);
+  button.addEventListener("click", sort);
+  head.append(button);
+};
 
 const theme = $("theme"), root = document.documentElement;
-const label = () => { theme.textContent = root.dataset.theme === "light" ? "Dark" : "Light"; theme.ariaLabel = `${theme.textContent} theme`; };
+const label = () => { theme.title = theme.ariaLabel = root.dataset.theme === "light" ? "Dark theme" : "Light theme"; };
 theme.addEventListener("click", () => {
   root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light";
-  document.querySelector("[name=theme-color]").content = getComputedStyle(root).getPropertyValue("--paper").trim();
+  document.querySelector("[name=theme-color]").content = getComputedStyle(root).getPropertyValue("--page").trim();
   try { localStorage.rebuildCommonsTheme = root.dataset.theme; } catch {}
   label();
 });
 label();
+$("menu").addEventListener("click", ({ currentTarget }) => currentTarget.hidePopover?.());
 
 // Apply a change, then slide each row from where it was. A new change starts from wherever the rows are.
 function glide(rows, change) {
@@ -28,34 +53,140 @@ function glide(rows, change) {
   });
 }
 
-// Home: search, and the name of a software becoming the title of its page (and back).
-const q = $("q");
-if (q) {
-  const rows = [...document.querySelectorAll(".targets li")];
-  const search = () => {
-    const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
-    glide(rows, () => { for (const row of rows) row.hidden = !words.every(w => row.dataset.words.includes(w)); });
-    const shown = rows.filter(row => !row.hidden).length;
-    $("none").hidden = shown > 0;
-    say(words.length ? `${shown} found` : "");
+// Accents do not matter in a search.
+const plain = text => text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+
+// Home: the search and the bars of the charts choose the rows, the column heads order them, and the address holds it all.
+const index = $("index");
+if (index) {
+  const STEP = 25, FIRST = 3, OTHER = "Other languages", COLUMNS = ["software", "projects", "stars", "downloads", "updated"];
+  const q = $("q"), charts = $("charts"), heads = [...index.tHead.rows[0].cells];
+  const all = [...index.tBodies[0].rows].map(row => {
+    const name = row.querySelector(".name").textContent, { category, language, updated, about, keywords } = row.dataset;
+    return {
+      row, category: [category], language: language.split("|").filter(Boolean), updated: [updated],
+      name: plain(name), names: plain(row.cells[0].textContent), words: plain(`${row.cells[0].textContent} ${category} ${keywords} ${about}`),
+      keys: [...row.cells].map((cell, i) => !i ? name : i === 4 ? cell.dataset.sort : cell.dataset.sort && +cell.dataset.sort),
+    };
+  });
+  const tally = (items, chart) => {
+    const counts = {};
+    for (const item of items) for (const value of item[chart]) counts[value] = (counts[value] || 0) + 1;
+    return counts;
   };
-  q.addEventListener("input", search);
+  const ranked = chart => Object.entries(tally(all, chart)).sort((a, b) => b[1] - a[1]).map(([value]) => value);
+  const common = ranked("language").slice(0, 8);
+  for (const item of all) if (item.language.some(value => !common.includes(value))) item.language.push(OTHER);
+  const options = { category: ranked("category"), language: [...common, OTHER], updated: ["Last 7 days", "8 to 30 days", "1 to 12 months", "Over a year"] };
+  const chosen = {};
+  let sorted, down, limit;
+
+  const bars = Object.entries(options).map(([chart, values]) => {
+    const buttons = values.map(value => {
+      const bar = make("button", { type: "button" }, make("span", {}, value), make("i"), make("b"));
+      bar.addEventListener("click", () => { chosen[chart] = chosen[chart] === value ? "" : value; change(); });
+      return bar;
+    });
+    $(chart).append(...buttons);
+    return [chart, values, buttons];
+  });
+  if (options.category.length > 8) {
+    const every = make("button", { type: "button", ariaExpanded: "false" }, `Show all ${options.category.length}`);
+    every.addEventListener("click", () => {
+      const short = $("category").classList.toggle("short");
+      every.ariaExpanded = !short;
+      every.textContent = short ? `Show all ${options.category.length}` : "Show fewer";
+    });
+    $("category").classList.add("short");
+    $("category").after(every);
+  }
+
+  function draw() {
+    const words = plain(q.value).split(/\s+/).filter(Boolean);
+    // A chart ignores its own filter, so that its other bars show what they would give.
+    const says = (item, field) => words.every(word => item[field].includes(word));
+    const fits = (item, except) => says(item, "words")
+      && bars.every(([chart]) => chart === except || !chosen[chart] || item[chart].includes(chosen[chart]));
+    for (const [chart, values, buttons] of bars) {
+      const counts = tally(all.filter(item => fits(item, chart)), chart);
+      const most = Math.max(1, ...values.map(value => counts[value] || 0));
+      buttons.forEach((bar, i) => {
+        const n = counts[values[i]] || 0;
+        bar.ariaPressed = chosen[chart] === values[i];
+        bar.disabled = !n && chosen[chart] !== values[i];
+        bar.ariaLabel = `${values[i]}: ${n} software`;
+        bar.children[1].style.width = `${n / most * 100}%`;
+        bar.children[2].textContent = n;
+      });
+    }
+    // Unknown values come last in both directions.
+    const missing = item => item.keys[sorted] === undefined;
+    const found = all.filter(item => fits(item));
+    // In a search, a match in the name of the software comes first, then in the names of its projects, then elsewhere.
+    for (const item of found) item.rank = ["name", "names", "words"].findIndex(field => says(item, field));
+    found.sort((a, b) => {
+      const [x, y] = [a.keys[sorted], b.keys[sorted]];
+      return a.rank - b.rank || missing(a) - missing(b) || (down ? -1 : 1) * (sorted ? (x > y) - (x < y) : x.localeCompare(y, "en", { sensitivity: "base" }));
+    });
+    index.tBodies[0].replaceChildren(...found.slice(0, limit).map(item => item.row));
+    index.hidden = !found.length;
+    $("none").hidden = found.length > 0;
+    $("more").hidden = found.length <= limit;
+    heads.forEach((head, i) => { head.ariaSort = i === sorted ? (down ? "descending" : "ascending") : null; });
+    const projects = found.reduce((sum, item) => sum + item.keys[1], 0);
+    $("total").textContent = !found.length ? "Nothing found" : `${found.length.toLocaleString("en")} software, ${projects.toLocaleString("en")} project${projects === 1 ? "" : "s"}`;
+    const active = bars.filter(([chart]) => chosen[chart]);
+    chips(active.map(([chart]) => chip(chosen[chart], () => { chosen[chart] = ""; change(); $("total").focus(); })),
+      () => { for (const [chart] of bars) chosen[chart] = ""; change(); $("total").focus(); });
+  }
+
+  const address = () => {
+    const query = new URLSearchParams();
+    if (q.value.trim()) query.set("q", q.value.trim());
+    for (const [chart] of bars) if (chosen[chart]) query.set(chart, chosen[chart]);
+    if (sorted !== FIRST || !down) { query.set("sort", COLUMNS[sorted]); query.set("order", down ? "desc" : "asc"); }
+    return query.size ? `?${query}` : location.pathname;
+  };
+  function change(method = "pushState") {
+    limit = STEP;
+    draw();
+    say($("total").textContent);
+    history[method](null, "", address());
+  }
+  // A search shows its results right under the field; the charts stay one press away.
+  const browse = open => { charts.hidden = !open; $("filter").hidden = !q.value; $("filter").ariaExpanded = open; };
+  function read() {
+    const query = new URLSearchParams(location.search);
+    q.value = query.get("q") || "";
+    for (const [chart] of bars) chosen[chart] = query.get(chart) || "";
+    sorted = COLUMNS.includes(query.get("sort")) ? COLUMNS.indexOf(query.get("sort")) : FIRST;
+    down = query.has("order") ? query.get("order") === "desc" : sorted > 0;
+    limit = history.state?.limit || STEP;
+    browse(!q.value);
+    draw();
+  }
+
+  heads.forEach((head, i) => sortable(head, () => { down = sorted === i ? !down : i > 0; sorted = i; change(); }));
+  q.addEventListener("input", () => { if (!q.value !== $("filter").hidden) browse(!q.value); change("replaceState"); });
+  q.addEventListener("keydown", event => { if (event.key === "Enter" && q.value) $("total").focus(); });
+  $("filter").addEventListener("click", () => browse(charts.hidden));
+  $("more").addEventListener("click", () => {
+    const next = limit;
+    limit *= 2;
+    draw();
+    history.replaceState({ limit }, "");
+    index.tBodies[0].rows[next].querySelector("a").focus({ preventScroll: true });
+  });
   addEventListener("keydown", event => {
     if (event.key !== "/" || event.ctrlKey || event.metaKey || event.altKey || event.target.matches("input, select")) return;
     event.preventDefault();
     q.focus();
   });
-  if (q.value) search(); // restored by the browser
-
-  const morph = (event, url) => {
-    const link = event.viewTransition && rows.map(row => row.querySelector("a")).find(a => a.pathname === new URL(url).pathname);
-    if (link) link.style.viewTransitionName = "title";
-  };
-  addEventListener("pageswap", event => event.activation && morph(event, event.activation.entry.url));
-  addEventListener("pagereveal", event => window.navigation?.activation?.from?.url && morph(event, navigation.activation.from.url));
+  addEventListener("popstate", read);
+  read();
 }
 
-// Target page: one table, shown as a short list, in full, or turned on its side for the projects chosen.
+// Page of one software: one table, shown as a list, in full, or turned on its side for the projects chosen.
 const list = $("list");
 if (list) {
   const MAX = 4;
@@ -68,11 +199,6 @@ if (list) {
   const fact = (row, label) => row.querySelector(`[data-label="${CSS.escape(label)}"]`);
   const filters = $("filters"), versus = $("versus");
   let picked = rows.filter(row => box(row).checked); // the browser may restore ticks and filters
-  const make = (tag, props, ...children) => {
-    const element = Object.assign(document.createElement(tag), props);
-    element.append(...children);
-    return element;
-  };
 
   // The table shows the short answer; it opens the full one, with its source.
   for (const { parentElement: cell } of list.querySelectorAll("td > .source")) {
@@ -96,29 +222,27 @@ if (list) {
     const [x, y] = [a, b].map(family => key([...family.rows].find(row => !row.hidden) || family.rows[0]));
     return !x - !y || (down ? -1 : 1) * x.localeCompare(y, "en", { numeric: true }) || families.indexOf(a) - families.indexOf(b);
   };
+  const keyed = heads.map((_, i) => rows.some(row => row.cells[i].dataset.sort)); // dates, counts and answers: the most comes first
   heads.forEach((head, i) => {
-    const keyed = rows.some(row => row.cells[i].dataset.sort); // dates, counts and answers: the most comes first
-    if (!i || ("plain" in head.dataset && !keyed)) return;
-    const button = make("button", { type: "button" }, ...head.childNodes);
-    button.addEventListener("click", () => {
-      down = sorted === head ? !down : keyed;
+    if (!i || ("plain" in head.dataset && !keyed[i])) return;
+    filters.sort.append(new Option(head.textContent, i));
+    sortable(head, () => {
+      down = sorted === head ? !down : keyed[i];
       sorted = head;
       update();
     });
-    head.append(button);
   });
 
   function arrange() {
     // A test answers "Yes", "Partial", "No" or "Not stated"; a row stays only when every answer is yes.
     const active = [...filters.querySelectorAll(":checked[name]")];
     const tests = active.map(({ name, value }) => row => name === "yes" ? fact(row, value).querySelector("span").textContent
-      : name === "downloads" ? (fact(row, "Latest release").matches(":has(a)") && !fact(row, "Latest release").textContent.includes("no files") ? "Yes" : "No")
+      : name === "downloads" ? ("files" in row.dataset ? "Yes" : "No")
       : row.matches(".child") ? "No" : "Yes");
     const system = filters.system.value;
     const license = filters.license.value;
-    if (system) tests.push(row => (fact(row, system) ? fact(row, system).textContent === "Yes"
-      : fact(row, "Other systems").textContent.split(", ").includes(system)) ? "Yes" : "Not stated");
-    if (license) tests.push(row => fact(row, "License").textContent.split(" OR ").includes(license) ? "Yes" : "No");
+    if (system) tests.push(row => fact(row, "Systems").textContent.split(", ").includes(system) ? "Yes" : "Not stated");
+    if (license) tests.push(row => fact(row, "License").textContent.split(" or ").includes(license) ? "Yes" : "No");
 
     let shown = 0, unsure = 0;
     glide(rows, () => {
@@ -132,23 +256,20 @@ if (list) {
     });
     list.hidden = !shown;
     for (const head of heads) head.ariaSort = head === sorted ? (down ? "descending" : "ascending") : null;
-    $("count").textContent = !tests.length ? `${rows.length} project${rows.length === 1 ? "" : "s"}`
+    filters.sort.value = heads.indexOf(sorted);
+    $("rebuilds").textContent = !tests.length ? `${rows.length} project${rows.length === 1 ? "" : "s"}`
       : `${shown} of ${rows.length} match` + (unsure ? `, ${unsure} partial or not stated` : "");
 
-    // The active filters stay visible while the panel is closed; each one is a button that removes it.
-    const drop = (text, name, undo) => {
-      const button = make("button", { type: "button", ariaLabel: name }, text);
-      button.addEventListener("click", () => { undo(); update(); $("filter").focus(); });
-      return button;
-    };
-    const buttons = [filters.system, filters.license].filter(choice => choice.value)
-      .map(choice => drop(`${choice.value} ×`, `Remove filter: ${choice.value}`, () => { choice.value = ""; }));
-    buttons.push(...active.map(input => drop(`${input.value} ×`, `Remove filter: ${input.value}`, () => { input.checked = false; })));
-    if (buttons.length > 1) buttons.push(drop("Reset", "Reset filters", () => filters.reset()));
-    $("active").replaceChildren(...buttons);
+    // The active filters stay visible while the panel is closed.
+    const after = undo => () => { undo(); update(); $("filter").focus(); };
+    chips([...[filters.system, filters.license].filter(choice => choice.value).map(choice => chip(choice.value, after(() => { choice.value = ""; }))),
+      ...active.map(input => chip(input.value, after(() => { input.checked = false; })))], after(() => filters.reset()));
   }
-  const update = () => { arrange(); say($("count").textContent); };
-  filters.addEventListener("change", update);
+  const update = () => { arrange(); say($("rebuilds").textContent); };
+  filters.addEventListener("change", ({ target }) => {
+    if (target === filters.sort) { sorted = heads[target.value]; down = keyed[target.value]; }
+    update();
+  });
   filters.addEventListener("submit", event => event.preventDefault());
 
   // The choice of projects. The address holds the view and the comparison, so both can be shared.

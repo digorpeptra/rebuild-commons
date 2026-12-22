@@ -1,0 +1,34 @@
+{
+  "name": "capa",
+  "vendor": "Mandiant",
+  "kind": "Security and network",
+  "what": "Identifies capabilities in executable files using rules.",
+  "keywords": [
+    "malware analysis",
+    "reverse engineering",
+    "binary triage",
+    "analyse de malware",
+    "rétro-ingénierie",
+    "analyse d'exécutables"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "HullaBrian/capa-cpp",
+      "name": "capa-cpp",
+      "summary": "C++ port of the tool that identifies capabilities in executables, using the same rules and JSON output.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "Yeti-Sec/capa-rs",
+      "name": "capa-rs",
+      "summary": "Identifies capabilities in PE, ELF, .NET and shellcode files using CAPA rules, as a single Rust binary.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

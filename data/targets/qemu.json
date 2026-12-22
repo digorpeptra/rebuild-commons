@@ -1,0 +1,34 @@
+{
+  "name": "QEMU",
+  "vendor": "QEMU Project",
+  "kind": "Operating systems",
+  "what": "Machine emulator and virtualizer.",
+  "keywords": [
+    "emulation",
+    "hypervisor",
+    "KVM",
+    "machine virtuelle",
+    "émulateur",
+    "virtualisation"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "tamnd/ruvm",
+      "name": "ruvm",
+      "summary": "Machine emulator and virtualizer in Rust targeting QEMU's command line, QMP, disk formats and migration.",
+      "stage": "Early",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "go-hypervisor/gemu",
+      "name": "gemu",
+      "summary": "A version of the QEMU machine emulator written in Go.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

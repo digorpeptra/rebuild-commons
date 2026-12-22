@@ -1,0 +1,33 @@
+{
+  "name": "Docker Compose",
+  "vendor": "Docker, Inc.",
+  "kind": "Developer tools",
+  "what": "Defines and runs multi-container applications from a YAML file.",
+  "keywords": [
+    "container orchestration",
+    "multi-container setup",
+    "orchestration de conteneurs",
+    "plusieurs conteneurs",
+    "déploiement local"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "lxc/incus-compose",
+      "name": "incus-compose",
+      "summary": "Runs existing compose.yaml files on Incus instead of Docker.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "komuw/meli",
+      "name": "meli",
+      "summary": "Go tool that pulls, builds and runs docker-compose services in parallel for speed.",
+      "stage": "Work in progress",
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

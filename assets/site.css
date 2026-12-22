@@ -1,225 +1,356 @@
-/* Monochrome on purpose: the only colour marks what derives from another project.
-   Glass is for what floats over the rows: the header, the search field, the filters and the compare bar. */
-@font-face { font-family: Atkinson; src: url(atkinson.woff2) format("woff2"); font-weight: 200 800; font-display: swap }
+/* Black, one blue for actions, system fonts. The other colors only tell apart the facts of a project. Glass is only for what floats: the header, its menu, the filters and the compare bar. */
 :root {
   color-scheme: dark;
-  --paper: #1c1e20; --line: #3d4144; --edge: #7e8487; --soft: #a9adae; --ink: #ecebe6; --derived: #d9ab4a;
-  --glass: rgb(50 55 59 / .74); --rim: rgb(255 255 255 / .24); --shade: inset 0 1px rgb(255 255 255 / .22), 0 1rem 2.5rem rgb(0 0 0 / .5);
-  --gutter: max(1.5rem, calc((100vw - 80rem) / 2)); --pad: .6rem; --ease: cubic-bezier(.2, .8, .2, 1);
+  --page: #000; --panel: #1d1d1f; --raised: #2c2c2e; --line: #38383b; --edge: #76767b; --dim: #5e5e63; --soft: #a1a1a6; --ink: #f5f5f7;
+  --blue: #0a84ff; --link: #2997ff; --button: #0071e3; --button-hover: #0068d1;
+  --purple: #bf5af2; --green: #30d158; --yellow: #ffd60a; --teal: #40c8e0; --glass: rgb(29 29 31 / .78);
+  --gutter: max(1.375rem, calc((100vw - 70rem) / 2)); --tap: 2.25rem; --ease: cubic-bezier(.2, .8, .2, 1);
 }
 :root[data-theme=light] {
   color-scheme: light;
-  --paper: #fafaf8; --line: #d6d7d4; --edge: #7c8184; --soft: #5a5f62; --ink: #1c1e20; --derived: #835a00;
-  --glass: rgb(255 255 255 / .55); --rim: rgb(0 0 0 / .16); --shade: inset 0 1px #fff, 0 1rem 2.5rem rgb(0 0 0 / .16);
+  --page: #f5f5f7; --panel: #fff; --raised: #ececf0; --line: #d9d9de; --edge: #85858a; --dim: #b6b6bc; --soft: #636368; --ink: #1d1d1f;
+  --blue: #0071e3; --link: #0062c4;
+  --purple: #9b3fd0; --green: #1f9d45; --yellow: #d98a00; --teal: #0f8fa3; --glass: rgb(255 255 255 / .8);
 }
+@media (pointer: coarse), (max-width: 45em) { :root { --tap: 2.75rem } }
 * { box-sizing: border-box }
 [hidden] { display: none !important }
-html { background: var(--paper); scroll-padding-block: 7rem 6rem } /* keeps focused links clear of the glass */
-body { margin: 0; color: var(--ink); font: 1rem/1.5 Atkinson, system-ui, sans-serif; font-feature-settings: "tnum" }
-main, footer { padding-inline: var(--gutter) }
-main { padding-block: 3.5rem 4rem }
-h1 { font-size: 2rem; line-height: 1.15; letter-spacing: -.015em; margin: 0; text-wrap: balance }
-h2 { font-size: 1rem; margin: 0 }
-p { margin: 0; max-width: 70ch }
-a, button { color: inherit; text-decoration: underline 1px var(--edge); text-underline-offset: .25em }
-a:hover, button:hover { text-decoration-color: currentColor }
-:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px }
+html { background: var(--page); scroll-padding-block: 4.5rem 6rem; -webkit-text-size-adjust: 100% } /* keeps focused links clear of the glass */
+body { margin: 0; color: var(--ink); font: 1.0625rem/1.47 -apple-system, BlinkMacSystemFont, "Segoe UI Variable Text", "Segoe UI", Roboto, system-ui, sans-serif }
+main { padding: 0 var(--gutter) 5rem }
+h1, h2, p, ul, ol, dl, dd { margin: 0; padding: 0 }
+p { text-wrap: pretty }
+h1, h2 { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Roboto, system-ui, sans-serif; font-weight: 600; overflow-wrap: anywhere }
+h1 { font-size: clamp(2.125rem, 5.6vw, 3.25rem); line-height: 1.08; letter-spacing: -.022em; text-wrap: balance }
+h2 { font-size: 1.75rem; line-height: 1.2; letter-spacing: -.012em }
+ul, ol { list-style: none }
+a { color: var(--link); text-decoration: none }
+a:hover { text-decoration: underline; text-underline-offset: .2em }
+button, input, select { font: inherit; color: inherit }
+button { background: none; border: 0; padding: 0; cursor: pointer }
+input[type=checkbox] { flex: none; width: 1.125rem; height: 1.125rem; margin: 0; accent-color: var(--button) }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px }
 [tabindex="-1"]:focus { outline: none }
-input, select, button { font: inherit; color: inherit }
-button { min-height: 2rem; padding: 0; background: none; border: 0; cursor: pointer }
-input[type=search], select { background: none; border: 1px solid var(--edge); border-radius: 4px }
-select { min-height: 2rem; padding-inline: .4rem }
-select option { background: var(--paper) }
-label { display: inline-flex; align-items: center; gap: .5rem; min-height: 2rem }
+small { font-size: .875rem }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
-.skip { position: absolute; left: -99rem; z-index: 3 }
-.skip:focus { left: 1rem; top: .75rem; padding: .25rem .5rem; background: var(--paper) }
-.kind, .none, .source, .note, .what, footer, thead { color: var(--soft) }
-.kind, .wishes span, footer, table { font-size: .875rem }
-.code { font-family: ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace; overflow-wrap: anywhere }
-.name { font-size: 1rem; line-height: 1.3; font-weight: 700 }
-.derived { color: var(--derived) }
-table a { padding-block: 4px } /* 24px tall to tap */
+.skip { position: absolute; left: -99rem; z-index: 4 }
+.skip:focus { left: 1rem; top: .5rem; padding: .25rem .75rem; background: var(--page) }
 
-.glass { --soft: #d2d4d4; z-index: 2; color: var(--ink); background: var(--glass); border: 1px solid var(--rim); box-shadow: var(--shade); -webkit-backdrop-filter: blur(16px) saturate(1.8); backdrop-filter: blur(16px) saturate(1.8) }
-[data-theme=light] .glass { --soft: #45494c }
-.top { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; min-height: 3.25rem; padding-inline: var(--gutter); border-width: 0 0 1px; box-shadow: none }
-.top nav { display: flex; align-items: center; gap: 1.5rem }
-.top a { line-height: 2rem }
-.top :is(a, button):not(:hover) { text-decoration: none }
-.brand { font-weight: 700 }
-#wanted { display: grid; gap: .5rem; margin-top: 4rem }
-#none, #notice { margin-top: 2rem }
-footer { display: grid; gap: .25rem; padding-bottom: 3rem }
-footer p { max-width: 80ch }
+.panel { background: var(--panel); border-radius: 1.375rem }
+.glass { background: var(--glass); -webkit-backdrop-filter: blur(20px) saturate(1.8); backdrop-filter: blur(20px) saturate(1.8) }
+.pill, .get, .chips button { display: inline-flex; align-items: center; justify-content: center; min-height: var(--tap); padding: 0 1.125rem; border-radius: 1.375rem; font-size: .9375rem; white-space: nowrap }
+.pill { background: var(--panel); color: var(--link) }
+.pill:hover { background: var(--raised); text-decoration: none }
+.get { display: inline-block; overflow: hidden; line-height: var(--tap); text-align: center; text-overflow: ellipsis; background: var(--button); color: #fff; font-weight: 600; font-size: .875rem }
+.get:hover { background: var(--button-hover); text-decoration: none }
+.get:is(.plain, .code) { background: var(--raised); color: var(--link) }
+.get:is(.plain, .code):hover { background: var(--line) }
+.none, small, .source, .fine, .lead, .path, footer { color: var(--soft) }
+.fine { font-size: .9375rem; max-width: 52rem }
+.none { display: inline-block }
+.none::first-letter { text-transform: uppercase }
+.unit { display: none } /* shown where no column head says it */
+section[id] { scroll-margin-top: 4.5rem }
+
+/* Header and footer */
+.top { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; gap: .75rem; height: 3rem; padding-inline: var(--gutter); font-size: .875rem }
+.top :is(a, button) { display: flex; align-items: center; gap: .5rem; height: 3rem; color: var(--ink) }
+.brand { margin-right: auto; font-size: 1rem; font-weight: 600; white-space: nowrap }
+.top [aria-current] { font-weight: 600 }
+.top svg { width: 1rem; height: 1rem; fill: currentColor }
+#theme { order: 1; justify-content: center; width: 2.75rem; margin-right: -.875rem }
+#menu { position: static; display: flex; gap: 1.625rem; margin: 0; padding: 0; overflow: visible; background: none; border: 0; color: inherit }
+.menu.menu { display: none }
+footer { padding: 2.25rem var(--gutter) 2.5rem; background: var(--panel); font-size: .8125rem }
+footer h2 { color: var(--ink); font-size: .8125rem; letter-spacing: 0; padding-bottom: .375rem }
+footer p { max-width: 58rem; padding-top: .5rem }
+footer p a { text-decoration: underline; text-underline-offset: .2em }
+.links { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; padding-bottom: 1.5rem; margin-bottom: .75rem; border-bottom: 1px solid var(--line) }
+.links a { display: flex; align-items: center; min-height: calc(var(--tap) - .375rem); color: inherit }
+.links a:hover { color: var(--ink) }
 
 /* Home */
-.find { position: sticky; top: 4rem; margin: 1.75rem 0 2rem; border-color: var(--edge); border-radius: 12px }
-.find input { width: 100%; border: 0; padding: .65rem 2.5rem .65rem .9rem }
-.find kbd { position: absolute; right: .9rem; top: .7rem; font: inherit; color: var(--soft) }
-.find input:focus + kbd { display: none }
-::placeholder { color: var(--soft); opacity: 1 }
-.targets, .wishes { list-style: none; margin: 0; padding: 0 }
-.targets li { position: relative; display: grid; grid-template: auto 1fr / 1fr 24rem 12rem; gap: 0 2rem; padding: .9rem 0; border-top: 1px solid var(--line) }
-.targets .name { font-size: 1.25rem }
-.targets a::after { content: ""; position: absolute; inset: 0 }
-.targets li:not(:hover) a { text-decoration: none }
-.targets .kind { grid-row: 2 }
-.targets .marks { grid-row: 1 / span 2 }
-.targets .marks + span { text-align: right }
-.wishes li { display: grid; grid-template-columns: 5rem 1fr; align-items: baseline }
+.hero { padding: 4.5rem 0 3rem; text-align: center }
+.hero p { margin: .875rem auto 2rem; max-width: 34em; color: var(--soft); font-size: clamp(1.0625rem, 2.4vw, 1.3125rem); text-wrap: balance }
+#q { width: min(100%, 38.75rem); height: 3.5rem; padding: 0 1.625rem; background: var(--panel); border: 1px solid var(--edge); border-radius: 1.75rem }
+#q::placeholder { color: var(--soft); opacity: 1 }
+#q:focus { outline: 3px solid var(--link); outline-offset: 0; border-color: transparent }
+.charts { display: grid; grid-template-columns: repeat(3, 1fr); gap: .875rem; margin-bottom: 2.5rem }
+.chart { display: flex; flex-direction: column; padding: 1.375rem 1.375rem 1rem }
+.chart h2 { margin-bottom: .625rem; font-size: 1.0625rem; letter-spacing: 0 }
+.chart p { margin-top: auto; padding: 1rem 0 .5rem; color: var(--soft); font-size: .875rem }
+.chart > button { align-self: start; min-height: max(var(--tap), 2rem); color: var(--link); font-size: .875rem }
+.chart > button:hover { text-decoration: underline; text-underline-offset: .2em }
+.facets { display: grid; grid-template-columns: max-content 1fr minmax(2rem, max-content); font-size: .875rem }
+.facets button { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; gap: .75rem; align-items: center; min-height: 1.875rem; margin-inline: -.5rem; padding-inline: .5rem; border-radius: .5rem; text-align: left }
+.facets button:not(:disabled):hover, .facets [aria-pressed=true] { background: var(--raised) }
+.facets button:disabled { color: var(--soft); cursor: default }
+.facets i { height: .625rem; border-radius: 0 .25rem .25rem 0; background: var(--blue); transition: width .35s var(--ease), background .2s }
+.facets b { color: var(--soft); font-weight: 400; font-variant-numeric: tabular-nums; text-align: right }
+.facets [aria-pressed=true] { font-weight: 600 }
+.facets [aria-pressed=true] b { color: var(--ink); font-weight: 600 }
+.facets:has([aria-pressed=true]) button:not([aria-pressed=true]) i { background: var(--dim) }
+.facets.short button:nth-child(n + 9):not([aria-pressed=true]) { display: none }
 
-/* One square per project. A derived one hangs from the project it comes from, here and in the list of a target. */
-.marks { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 5px }
-.family { display: grid; gap: 5px; align-content: start }
-.family i { width: 13px; height: 13px; background: var(--ink) }
-.family i + i { position: relative; margin-left: 13px; background: var(--derived) }
-.family i + i::before { content: ""; position: absolute; right: 100%; bottom: 6px; width: 8px; height: 12px; border: solid var(--derived); border-width: 0 0 2px 2px }
-.family i + i + i::before { height: 18px }
-input[type=checkbox] { appearance: none; position: relative; flex: none; width: 1.125rem; height: 1.125rem; margin: 0; border: 2px solid; cursor: pointer }
-input[type=checkbox]:checked { background: currentColor }
-input[type=checkbox]:checked::before { content: ""; position: absolute; inset: 2px; background: var(--paper); clip-path: polygon(14% 44%, 0 60%, 40% 96%, 100% 22%, 84% 8%, 38% 66%) }
-.pick input::after { content: ""; position: absolute; inset: -.6rem } /* a larger area to tap */
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; min-height: var(--tap); margin-bottom: .875rem }
+.controls h2, .heading { margin-right: auto }
+.heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .125rem .875rem }
+.heading h2 { margin-right: 0 }
+.chips { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem }
+.chips button { gap: .5rem; background: var(--button); color: #fff; font-size: .875rem }
+.chips button:hover { background: var(--button-hover) }
+.chips .all { padding-inline: .5rem; background: none; color: var(--link) }
 
-/* Target page */
-.what { margin-top: .5rem }
-.bar { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.5rem; margin: 2.25rem 0 .75rem }
-.views, #back { margin-left: auto }
-.views { display: flex; gap: 1rem; line-height: 2rem }
-.views [aria-current] { font-weight: 700; text-decoration: none }
-#active { display: flex; flex-wrap: wrap; gap: 0 1rem }
-#filters { justify-items: start; gap: .25rem; width: auto; padding: 1rem 1.25rem; border-radius: 14px }
-#filters:popover-open { display: grid }
-fieldset { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 0; padding: 0; border: 0 }
-legend, #filters label > span { float: left; min-width: 7.5rem; padding: 0; line-height: 2rem }
-#filters label > span { margin-right: .75rem }
+table { width: 100%; border-collapse: collapse; font-size: .9375rem }
+th, td { padding: .875rem 0; text-align: left; vertical-align: top; font-weight: 400 }
+thead { color: var(--soft); font-size: .8125rem }
+thead button { min-height: var(--tap); white-space: nowrap }
+thead button:hover, [aria-sort] { color: var(--ink) }
+[aria-sort=ascending]::after { content: " \2191"; content: " \2191" / "" }
+[aria-sort=descending]::after { content: " \2193"; content: " \2193" / "" }
+.name { color: var(--ink); font-weight: 600; overflow-wrap: anywhere }
+a.name:hover { color: var(--link) }
 
-table { width: 100%; border-collapse: separate; border-spacing: 0 }
-th, td { padding: var(--pad) 1.25rem var(--pad) 0; text-align: left; vertical-align: top; font-weight: 400 }
-td button, thead button { min-height: 0; margin-block: -2px; padding-block: 2px; text-align: left }
-thead button:not(:hover) { text-decoration: none }
-[aria-sort] { color: var(--ink) }
-[aria-sort=ascending] button::after { content: " \2191"; content: " \2191" / "" }
-[aria-sort=descending] button::after { content: " \2193"; content: " \2193" / "" }
-.yes { font-weight: 700 }
+#index { display: block; padding: .25rem 1.5rem }
+#index :is(thead, tbody) { display: block }
+#index tr { display: grid; grid-template-columns: 1fr repeat(2, clamp(4.25rem, 8vw, 5.5rem)) clamp(5.5rem, 10vw, 7rem) clamp(6.75rem, 12vw, 8.5rem); gap: 0 1rem; position: relative }
+#index td, #index thead th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums }
+#index thead tr { align-items: center; min-height: calc(var(--tap) + .5rem) }
+#index thead th { padding: 0 }
+#index tbody tr { border-top: 1px solid var(--line) }
+#index .name { font-size: 1rem }
+#index .name::after { content: ""; position: absolute; inset: 0 }
+#index tr:hover .name { color: var(--link); text-decoration: none }
+#index small { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis }
+#index th { min-width: 0 }
+#none { padding: 1.5rem }
+#none a, .fine a, .prose p a, .prose li a { text-decoration: underline; text-underline-offset: .2em }
+#more { display: flex; margin: 1.125rem auto 0 }
+#software > .fine { margin: 1.5rem auto 0; text-align: center }
+
+main > :is(section, article) ~ section { margin-top: 4rem }
+#wanted { display: grid; justify-items: start; gap: .5rem }
+#wanted p { max-width: 42rem; color: var(--soft) }
+#wanted .pill, .rows + .pill { margin-top: .75rem }
+.rows { width: 100%; padding: .25rem 1.5rem }
+#wanted .rows { margin-top: .5rem }
+.rows li { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3rem; padding: .5rem 0; border-top: 1px solid var(--line) }
+.rows li:first-child { border-top: 0 }
+.rows a { color: var(--ink); font-weight: 600; overflow-wrap: anywhere }
+.rows a::after { content: ""; position: absolute; inset: 0 }
+.rows a:hover { color: var(--link); text-decoration: none }
+.rows span { flex: none; color: var(--soft); font-size: .9375rem }
+h2 + .rows { margin-top: .875rem }
+.two { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3rem }
+.two li:nth-child(2) { border-top: 0 }
+
+/* Page of one software */
+.path { padding: 1.75rem 0 1rem; font-size: .9375rem }
+.path ol { display: flex; flex-wrap: wrap; column-gap: .5rem }
+.path li { display: flex; align-items: center; gap: .5rem; min-height: calc(var(--tap) - .5rem) }
+.path li + li::before { content: "\203a"; content: "\203a" / "" }
+.path a { display: flex; align-items: center; min-height: inherit }
+.lead { margin: .75rem 0 .75rem; max-width: 54rem; font-size: 1.1875rem; text-wrap: balance }
+.lead + .fine { margin-bottom: 2.25rem }
+#notice { margin-bottom: 1.5rem }
+
+.one { display: grid; grid-template-columns: 1fr auto; gap: 1.5rem 2rem; padding: 1.75rem }
+.one h2 { font-size: 1.5rem }
+.one p { margin-top: .375rem; max-width: 42rem }
+.one .note, small.note { color: var(--soft) }
+.buttons { display: flex; flex-wrap: wrap; align-items: start; justify-content: end; gap: .625rem }
+.buttons .get { max-width: 15rem }
+.one dl { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: 1.25rem 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line) }
+.one dt { color: var(--soft); font-size: .8125rem }
+.one dd { overflow-wrap: anywhere }
+.one dd small, #list td small, #versus small { display: block }
+.one dd .none { font-size: inherit }
+.one dd .code { display: none } /* the button above says it */
+
+.views { display: flex; padding: 2px; border-radius: 1.375rem; background: var(--panel) }
+.views a { display: flex; align-items: center; min-height: calc(var(--tap) - 4px); padding: 0 1rem; border-radius: 1.25rem; color: inherit; font-size: .9375rem }
+.views a:hover { text-decoration: none }
+.views [aria-current] { background: var(--raised) }
+[data-theme=light] .views { background: #e3e3e8 }
+[data-theme=light] .views [aria-current] { background: #fff }
+
+/* The list, the table and the comparison come from one table; each view leaves out what belongs to another. */
+[data-view=list] .in-table, [data-view=table] .in-list, [data-view=list] #list .day, [data-view=list] #list td:has(.blank) { display: none }
+[data-view=list] #list .unit { display: inline }
+#list th .name { font-size: 1.125rem; line-height: 1.35 }
+.pick label { display: inline-flex; align-items: center; gap: .5rem; min-height: var(--tap); color: var(--soft); font-size: .875rem; cursor: pointer }
+.pick label:hover { color: var(--ink) }
+time { white-space: nowrap }
+.yes { font-weight: 600 }
 :is(.yes, .partial, .no):not(:only-child) { display: block }
+td a.source { text-decoration: underline; text-underline-offset: .2em }
 
-/* The list and the table are the same element; each hides the columns of the other. */
-[data-view=list] .in-table, [data-view=table] .in-list, [data-view] #list .more, [data-view=list] .open { display: none }
-#list thead th { position: sticky; top: 0; z-index: 1; vertical-align: bottom; background: var(--paper) }
-#list tr { --rule: var(--line); --in: 0rem }
-#list .child { --rule: transparent; --in: 1.75rem }
-#list tr[hidden]:first-child ~ .child { --rule: var(--line); --in: 0rem } /* its parent is filtered out: it stands on its own */
-#list tbody tr > * { border-top: 1px solid var(--rule) }
-#list tbody .pick { position: relative; min-width: 4.75rem; padding-left: var(--in) }
-#list tbody th { padding-left: var(--in) }
-#list .pick input { display: block; margin-top: .125rem }
-.child .pick input { color: var(--derived) }
-#list :is(.derived, .note) { display: block }
-.in-table, .in-list { min-width: 12rem }
+/* List: one row per project, its release and the choice to compare it on the right. */
+[data-view=list] #list, [data-view=list] #list tbody { display: block }
+[data-view=list] #list { padding: 0 1.5rem }
+[data-view=list] #list thead { display: none }
+[data-view=list] #list tbody tr { position: relative; display: flex; flex-wrap: wrap; align-content: center; gap: 0 1rem; min-height: 7.75rem; padding: 1.125rem 9.5rem 1.125rem var(--in, 0rem) }
+[data-view=list] #list :is(tbody:has(tr:not([hidden])) ~ tbody tr, tr:not([hidden]) ~ tr)::before { content: ""; position: absolute; inset: 0 0 auto var(--in, 0rem); border-top: 1px solid var(--line) } /* between two visible rows */
+[data-view=list] #list tr > * { padding: 0; color: var(--soft); font-size: .875rem; overflow-wrap: anywhere }
+[data-view=list] #list tr > :is(th, .in-list) { flex: 0 0 100% }
+[data-view=list] #list .in-list { margin-bottom: .25rem; color: var(--ink); font-size: .9375rem }
+[data-view=list] #list th small { margin-left: .5rem }
+[data-view=list] .change time::before { content: "Updated "; text-transform: none }
+[data-view=list] .change time { text-transform: lowercase }
+/* An icon in front of each fact, gray when the fact is missing or the last update is over 30 days old. The language wears its color on GitHub. */
+:is([data-view=list] #list, .one) .fact { position: relative; padding-left: 1.5em }
+:is([data-view=list] #list, .one) .fact:not([data-label=Language])::before { content: ""; position: absolute; left: 0; top: .2em; width: 1.07em; height: 1.07em; background: var(--tint); -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat }
+:is([data-view=list] #list, .one) .fact:is(:has(.none), :has(time:not(.new)))::before { background: var(--edge) }
+[data-label=Systems] { --icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><rect x='1.5' y='2.5' width='13' height='8.5' rx='1.5'/><path d='M8 11v2.75M5 13.75h6'/></svg>"); --tint: var(--blue) }
+[data-label=License] { --icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 2v12M5 14h6M3 4h10M3.75 4 1.5 9.5a2.4 2.4 0 0 0 4.5 0ZM12.25 4 10 9.5a2.4 2.4 0 0 0 4.5 0Z'/></svg>"); --tint: var(--purple) }
+[data-label='Last update'] { --icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='8' cy='8' r='6.25'/><path d='M8 4.5V8l2.25 1.5'/></svg>"); --tint: var(--green) }
+[data-label=Stars] { --icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path fill='%23000' d='m8 1.75 1.9 3.95 4.35.6-3.15 3 .75 4.3L8 11.55 4.15 13.6l.75-4.3-3.15-3 4.35-.6Z'/></svg>"); --tint: var(--yellow) }
+[data-label=Downloads] { --icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 2v8.25M4.5 7 8 10.5 11.5 7M2.5 13.75h11'/></svg>"); --tint: var(--teal) }
+:is([data-view=list] #list, .one) .fact i { position: absolute; left: .14em; top: .38em; width: .72em; height: .72em; border-radius: 50% }
+[data-view=list] #list .release { position: absolute; right: 0; top: 1.125rem; display: grid; justify-items: end; gap: .125rem; max-width: 8.5rem }
+[data-view=list] #list .release .get { max-width: 8.5rem }
+[data-view=list] #list .pick { position: absolute; right: 0; bottom: .375rem }
+[data-view=list] #list .child { --in: 2rem }
+[data-view=list] #list tr[hidden]:first-child ~ .child { --in: 0rem } /* its parent is filtered out: it stands on its own */
 
-[data-view=list] #list { table-layout: fixed }
-[data-view=list] #list thead th { top: 3.25rem }
-[data-view=list] .pick { width: 4.5rem }
-[data-view=list] thead .pick + th { width: 12.5rem }
-[data-view=list] .system { width: 5.4rem }
-[data-view=list] .license { width: 9.25rem }
-[data-view=list] .release { width: 9.75rem }
-[data-view=list] .change { width: 5.25rem; padding-right: 0 }
-
-/* The table runs off the right edge of the page and scrolls on its own, under its header and beside the names. */
-:root:not([data-view=list]) .scroll { margin-right: calc(var(--gutter) * -1); max-height: calc(100dvh - 3.25rem); overflow: auto; scroll-padding: 6rem 1rem 1rem 16.5rem }
-:root:not([data-view=list]) #list :is(.pick, .pick + th) { position: sticky; left: 0; z-index: 1; background: var(--paper) }
-:root:not([data-view=list]) #list .pick + th { left: 4.75rem; min-width: 11rem }
+/* Table: as wide as the window, it scrolls on its own under its heads and beside the names. */
+:root:not([data-view=list]) .scroll { margin-inline: calc(1.375rem - var(--gutter)); max-height: calc(100dvh - 4.5rem); overflow: auto; scroll-padding: 4rem 1rem 1rem 19.75rem; overscroll-behavior-x: contain }
+:root:not([data-view=list]) #list { border-collapse: separate; border-spacing: 0 }
+:root:not([data-view=list]) #list :is(th, td) { min-width: 9.5rem; padding: .75rem; border-bottom: 1px solid var(--line); background: var(--panel) }
+:root:not([data-view=list]) #list thead th { position: sticky; top: 0; z-index: 1; padding-block: .25rem; vertical-align: middle }
+:root:not([data-view=list]) #list .wide { min-width: 14rem }
+:root:not([data-view=list]) #list .pick { position: sticky; left: 0; z-index: 1; min-width: 6.25rem; padding-left: 1.5rem }
+:root:not([data-view=list]) #list .pick + th { position: sticky; left: 6.25rem; z-index: 1; min-width: 12.5rem; box-shadow: 1px 0 var(--line) }
 :root:not([data-view=list]) #list thead :is(.pick, .pick + th) { z-index: 2 }
-[data-view=table] .in-table { min-width: 6.25rem }
-[data-view=table] .wide { min-width: 13rem }
-[data-view=table] .system { min-width: 5.75rem }
-[data-view=table] .license { min-width: 9.25rem }
-[data-view=table] .release { min-width: 10rem }
-[data-view=table] .change { min-width: 6.5rem }
-.open { text-decoration-color: var(--line) }
-.open > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden }
-[popover] { inset: auto; position-area: block-end span-inline-end; position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline; width: 20rem; max-width: calc(100vw - 2rem); padding: .75rem 1rem; border-radius: 4px }
-.full { color: var(--ink); background: var(--paper); border: 1px solid var(--edge) }
-@supports (position-area: block-end) { [popover] { margin: .25rem 0 } }
+:root:not([data-view=list]) #list .pick label { min-height: 0; padding: .25rem .5rem .25rem 0 }
+:root:not([data-view=list]) .pick label span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+:root:not([data-view=list]) #list th small { display: block }
+:root:not([data-view=list]) #list .get, #versus .get, dd .get { display: inline; padding: 0; line-height: inherit; background: none; color: var(--link); font-weight: 400; font-size: inherit; white-space: normal; overflow-wrap: anywhere }
+.open { text-align: left; text-decoration: underline 1px var(--edge); text-underline-offset: .25em }
+.open > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden }
 
-/* Lineage: a line runs from the box of a project to the box of each one based on it. */
-#list .child > .pick::before, #list tr:has(~ tr:not([hidden])) > .pick::after { content: ""; position: absolute; top: -1px; left: .5rem; border: solid var(--derived); border-width: 0 0 0 2px }
-#list .child > .pick::before { width: 1.25rem; height: calc(var(--pad) + .8125rem); border-bottom-width: 2px }
-#list .child > .pick::after { bottom: 0 }
-#list tr:not(.child):has(~ tr:not([hidden])) > .pick::after { top: calc(var(--pad) + 1.25rem); bottom: 0 }
-#list tr[hidden]:first-child ~ .child > .pick::before, #list tr[hidden]:first-child ~ .child > .pick::after { content: none }
+/* What opens over the page. Without anchor positioning, it opens where it stands. */
+.full, #filters { position: fixed; inset: auto; position-area: block-end span-inline-end; position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline; margin: .375rem 0; max-width: calc(100vw - 2rem); color: var(--ink); border: 1px solid var(--line); border-radius: 1.125rem }
+.full { width: 20rem; padding: 1rem 1.125rem; background: var(--raised) }
+#filters { grid-template-columns: minmax(0, 1fr); justify-items: start; gap: .25rem; padding: 1rem 1.25rem; font-size: .9375rem }
+#filters { position-area: block-end span-inline-start }
+#filters:popover-open { display: grid }
+#filters label, .controls label { display: inline-flex; align-items: center; gap: .5rem; min-height: var(--tap) }
+fieldset { position: relative; display: flex; flex-wrap: wrap; gap: 0 1.25rem; max-width: 36rem; margin: 0; padding: 0 0 0 8rem; border: 0 }
+legend { position: absolute; left: 0; padding: 0; line-height: var(--tap) }
+#filters label { max-width: 100% }
+#filters label > span { flex: none; width: 7.5rem }
+select { min-width: 0; min-height: 2.25rem; padding-inline: .5rem; background: var(--panel); border: 1px solid var(--edge); border-radius: .5rem }
 
-/* A comparison has the page to itself. */
-body:has(#comparison:not([hidden])) :is(.what, #wanted) { display: none }
+/* Comparison: one line per fact, one column per project. */
+body:has(#comparison:not([hidden])) :is(#wanted, #wanted ~ section, .lead, .lead + .fine) { display: none }
+body:has(#comparison:not([hidden])) h1 { margin-bottom: 2.25rem }
 #versus { table-layout: fixed }
-#versus thead { position: sticky; top: 3.25rem; z-index: 1; background: var(--paper); color: inherit }
-#versus thead td { width: 11rem }
-#versus thead button { margin-left: .5rem; color: var(--soft) }
-#versus tbody tr > * { border-top: 1px solid var(--line) }
+#versus :is(th, td) { padding: .75rem 1.5rem .75rem 0; border-top: 1px solid var(--line); overflow-wrap: anywhere }
+#versus :is(th, td):first-child { width: 12rem; padding-left: 1.5rem }
+#versus thead { position: sticky; top: 3rem; z-index: 1; color: inherit }
+#versus thead > tr > * { padding-block: 1rem .75rem; border-top: 0; background: var(--panel) }
+#versus thead > tr > :first-child { border-top-left-radius: 1.375rem }
+#versus thead > tr > :last-child { border-top-right-radius: 1.375rem }
+#versus thead .name { display: block; font-size: 1.0625rem }
+#versus thead button { min-height: var(--tap); color: var(--link); font-size: .875rem }
 #versus tbody th { color: var(--soft) }
-#versus .differs th { color: inherit; font-weight: 700 }
+#versus .differs th { color: var(--ink); font-weight: 600 }
 #versus.only .same { display: none }
-
-.tray { position: fixed; left: 50%; bottom: 1rem; translate: -50%; display: flex; align-items: center; gap: 1.25rem; width: max-content; max-width: calc(100% - 1.5rem); padding: .5rem .5rem .5rem 1.1rem; border-radius: 14px }
+.tray { position: fixed; z-index: 2; left: 50%; bottom: 1rem; translate: -50%; display: flex; align-items: center; gap: 1.25rem; width: max-content; max-width: calc(100% - 1.5rem); padding: .625rem .625rem .625rem 1.375rem; border: 1px solid var(--line); border-radius: 2rem; font-size: .9375rem }
 .tray p { line-height: 1.3 }
-#compare { flex: none; padding: .35rem .9rem; background: var(--ink); color: var(--paper); border-radius: 8px; font-weight: 700; text-decoration: none }
-body:has(.tray:not([hidden])) { padding-bottom: 4rem }
+.tray button { min-height: var(--tap) }
+.tray button:hover { text-decoration: underline; text-underline-offset: .2em }
+.tray .get { flex: none }
+body:has(.tray:not([hidden])) { padding-bottom: 5rem }
 
-/* Without room for its columns, a row of the list becomes a block. */
-@media (max-width: 75em) {
-  [data-view=list] #list thead:not(:focus-within) { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden }
-  [data-view=list] #list thead tr { display: flex; flex-wrap: wrap; gap: .25rem 1rem } /* shown while the keyboard is on a column header */
-  [data-view=list] #list thead th { position: static; width: auto; padding: 0 }
-  [data-view=list] #list { --pad: .8rem }
-  [data-view=list] #list, [data-view=list] #list tbody { display: block }
-  [data-view=list] #list tbody tr { display: flex; flex-wrap: wrap; gap: 0 1rem; position: relative; padding: var(--pad) 0 var(--pad) calc(2.25rem + var(--in)); border-top: 1px solid var(--rule) }
-  [data-view=list] #list tbody tr > * { width: auto; padding: 0; border: 0 }
-  [data-view=list] #list tbody tr > :is(th, .in-list) { flex: 0 0 100% }
-  [data-view=list] #list tbody tr > .pick { position: absolute; inset: 0 auto 0 0; min-width: 0; padding: var(--pad) 0 0 var(--in) }
-  [data-view=list] #list tbody tr::after { content: ""; order: 1; flex-basis: 100% } /* the systems go on their own line */
-  [data-view=list] tbody .change::before { content: "changed "; color: var(--soft) }
-  [data-view=list] #list tbody .system { order: 2 }
-  [data-view=list] #list tbody .license { order: 3 }
-  [data-view=list] .system > span { font-size: 0 } /* the name of the system says it: "Linux", or "Linux?" when not stated */
-  [data-view=list] tbody .system::before { content: attr(data-label); content: attr(data-label) / "" }
-  [data-view=list] tbody .system:has(.none)::before { content: attr(data-label) "?"; content: attr(data-label) "?" / ""; color: var(--soft) }
+/* About */
+.prose { max-width: 42rem; margin-inline: auto; padding-top: 4rem }
+.prose h2 { margin: 3rem 0 .75rem; scroll-margin-top: 4.5rem; font-size: 1.5rem }
+.prose p + p, .prose ul { margin-top: .875rem }
+.prose .lead { margin-bottom: 1.5rem }
+.prose li { padding: .25rem 0; overflow-wrap: anywhere }
+
+/* Three charts need room: below it they sit side by side and slide. */
+@media (max-width: 66em) {
+  .charts { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(86%, 21.5rem); margin-inline: calc(var(--gutter) * -1); padding-inline: var(--gutter); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); scrollbar-width: none }
+  .chart { scroll-snap-align: start }
 }
-/* Small screens: the comparison lists the projects under each fact, and the table keeps its columns. */
-@media (max-width: 54em) {
-  :root { --gutter: 1rem }
-  main { padding-block: 2rem 3rem }
-  .targets li { grid-template: none / 1fr }
-  .targets li > * { grid-area: auto !important; text-align: left !important }
-  .find kbd { display: none }
-  legend { width: 100% }
-  #list thead .pick span, #versus thead td { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden }
-  :root:not([data-view=list]) #list .pick { min-width: 3.25rem; padding-right: 0 }
-  :root:not([data-view=list]) #list .pick + th { left: 3.25rem; min-width: 8rem; padding-right: .75rem }
+@media (pointer: coarse), (max-width: 45em) {
+  .facets button { min-height: 2.75rem }
+  .links a, .path li, .views a { min-height: 2.75rem }
+  .path { padding-block: 1.25rem .5rem }
+  /* A larger area to tap, for the same place on the page. */
+  .name, .one h2 a { display: inline-block; padding-block: .625rem; margin-block: -.625rem }
+  .open, :root:not([data-view=list]) #list .pick label { padding-block: .875rem; margin-block: -.875rem }
+  :root:not([data-view=list]) #list .get, #versus .get { padding-block: .75rem }
+}
+@media (max-width: 45em) {
+  .hero { padding: 3rem 0 2rem }
+  h2 { font-size: 1.5rem }
+  .menu.menu { display: flex; order: 2; font-weight: 600 }
+  #theme { margin-right: 0 }
+  #menu { position: fixed; inset: 3.375rem 1rem auto auto; width: 14rem; padding: .5rem 1.125rem; background: var(--raised); border: 1px solid var(--line); border-radius: 1.125rem; font-size: 1rem }
+  #menu:not(:popover-open) { display: none }
+  #menu:popover-open { display: block }
+  .links { grid-template-columns: 1fr 1fr }
+  #filters { position-area: block-end span-all; justify-self: center }
+  .path [aria-current] { display: none } /* the title right below says it */
+
+  /* The heads become a line of sort buttons, and a row stacks its facts. */
+  #index { padding-inline: 1.125rem }
+  #index thead tr { display: flex; gap: .875rem; margin-inline: -1.125rem; padding-inline: 1.125rem; overflow-x: auto; scrollbar-width: none }
+  #index thead th { flex: none }
+  #index tbody tr { display: flex; flex-wrap: wrap; gap: .125rem .875rem; padding: .875rem 0 }
+  #index tbody tr > * { padding: 0; color: var(--soft); font-size: .875rem }
+  #index tbody th { flex: 0 0 100% }
+  #index .name { display: block; padding-right: 5.5rem }
+  #index td:nth-child(2) { position: absolute; right: 0; top: .9375rem }
+  #index td:last-child { margin-left: auto }
+  #index td:has(.none) { display: none }
+  #index .unit { display: inline }
+  .two { display: block }
+  .two li:nth-child(2) { border-top: 1px solid var(--line) }
+  .rows { padding-inline: 1.125rem }
+
+  .one { grid-template-columns: 1fr; padding: 1.25rem 1.125rem }
+  .one dl { grid-template-columns: 1fr 1fr; gap: 1.125rem 1rem }
+  .buttons { justify-content: start }
+  [data-view=list] #list { padding-inline: 1.125rem }
+  [data-view=list] #list tbody tr { gap: 0 .875rem; padding-right: 0; padding-bottom: 1rem }
+  [data-view=list] #list tbody tr::after { content: ""; order: 1; flex: 0 0 100%; height: .5rem }
+  [data-view=list] #list .release { position: static; order: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 0 .75rem; max-width: calc(100% - 7rem) }
+  [data-view=list] #list .pick { position: static; order: 3; margin-left: auto }
+  [data-view=list] #list .child { --in: 1rem }
+  :root:not([data-view=list]) .scroll { scroll-padding-left: 12.5rem }
+  :root:not([data-view=list]) #list .pick { min-width: 3rem; padding: .75rem 0 .75rem 1rem }
+  :root:not([data-view=list]) #list .pick + th { left: 3rem; min-width: 9rem; max-width: 9rem }
+  #list thead .pick span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+
+  /* The comparison lists the projects under each fact. */
   #versus, #versus :is(thead, tbody, tr, th, td) { display: block; width: auto; padding: 0; border: 0 }
-  #versus thead { position: static; padding-bottom: .75rem }
-  #versus thead .name { display: inline-block; min-width: 7rem }
-  #versus thead button { margin-left: 0; min-height: 1.5rem }
-  #versus tbody tr { padding: .6rem 0; border-top: 1px solid var(--line) }
-  #versus tbody tr > * { border: 0 }
-  #versus tbody td:not(:empty) { display: flow-root; padding: .25rem 0 0 7rem }
-  #versus tbody td:not(:empty)::before { content: attr(data-label); content: attr(data-label) / ""; float: left; width: 6.5rem; margin-left: -7rem; color: var(--soft) }
-  #back { margin-left: 0 }
-  [popover] { position-area: block-end span-all; justify-self: start; margin-inline: 1rem }
-  .tray { width: calc(100% - 1.5rem); bottom: .75rem }
+  #versus { padding: .5rem 1.125rem }
+  #versus thead { position: static; padding-bottom: .5rem }
+  #versus thead td { display: none }
+  #versus thead tr > th { display: flex; align-items: center; justify-content: space-between; padding: 0; border-radius: 0 }
+  #versus tbody tr { padding: .75rem 0; border-top: 1px solid var(--line) }
+  #versus :is(th, td):first-child { width: auto; padding-left: 0 }
+  #versus tbody td:not(:empty) { display: grid; grid-template-columns: 7.5rem 1fr; padding-top: .375rem }
+  #versus tbody td:not(:empty)::before { content: attr(data-label); content: attr(data-label) / ""; grid-row: span 9; color: var(--soft) }
+  #versus tbody td > * { grid-column: 2; justify-self: start }
+  .tray { width: calc(100% - 1.5rem) }
   .tray p { flex: 1; font-size: .875rem }
 }
 
 @media (prefers-reduced-motion: no-preference) {
   @view-transition { navigation: auto }
   ::view-transition { pointer-events: none }
-  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: .22s; animation-timing-function: var(--ease) }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: .2s; animation-timing-function: var(--ease) }
   .top { view-transition-name: top }
-  h1:has(+ .what) { view-transition-name: title }
 }
+@media (prefers-reduced-motion: reduce) { .facets i { transition: none } }
 /* Solid layers when glass is not available or not wanted. */
-@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .glass { background: var(--paper) } }
-@media (prefers-reduced-transparency: reduce), (forced-colors: active) { .glass { background: var(--paper); -webkit-backdrop-filter: none; backdrop-filter: none } }
-@media (forced-colors: active) { .family i { forced-color-adjust: none } input[type=checkbox] { appearance: auto } }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .glass { background: var(--panel) } }
+@media (prefers-reduced-transparency: reduce), (forced-colors: active) { .glass { background: var(--panel); -webkit-backdrop-filter: none; backdrop-filter: none } }
+@media (forced-colors: active) { .facets i { forced-color-adjust: none } :is(.pill, .get, .panel, .views a) { border: 1px solid } }
 @media print { .js, .tray { display: none } }

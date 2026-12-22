@@ -10,43 +10,46 @@
 - Publishing account: `digorpeptra`. The site discloses that its owner also writes BIcraft.
 - The site must be easy for AI agents to read.
 - UI work runs at xhigh effort (owner request).
-
 - Name `rebuild-commons`, public repository `digorpeptra/rebuild-commons`, hosted on GitHub Pages at
   https://digorpeptra.github.io/rebuild-commons/. Code under MIT OR Apache-2.0, data under CC BY 4.0
   (owner chose attribution over CC0).
 - Links go to each project's GitHub release page; no binary is hosted.
 - Commits here use the `digorpeptra` identity with its GitHub noreply address (repository Git config).
 
-## State
+## State (2026-12-22)
 
-- `data/targets/*.json`: curated entries read from project pages on 2026-12-22. Power BI: 9 projects,
-  the owner's 7 criteria, sourced answers `{value: yes|partial|no|info, text, source}` with sources
-  pinned to commits. Outlook: 12 projects, 2 boolean criteria. `platforms` lists the systems a project
-  names. A missing answer shows "Not stated".
-- `scripts/refresh.py`: GitHub facts and accepted votes into `data/github.json`, through `gh`. The
-  license comes from `Cargo.toml` first, because GitHub reports only one license of a dual license.
-- `scripts/build.py` (Python 3.12, pinned in the workflow): `dist/` with HTML, Markdown and JSON per
-  target, `llms.txt`, `catalog.json`. Bad data stops the build.
-- UI (`assets/`): dark by default, light on request; glass on what floats (header, search, filters,
-  compare bar); list and table views, filters, comparison of 2 to 4 projects through the URL. The only
-  colour marks projects derived from another one.
-- `.github/`: issue forms and a daily build-and-deploy workflow.
-- A vote appears on the site only after a maintainer adds `target:<slug>` or `new-target`.
+- 652 software, 1,225 projects: 21 curated (Outlook, Power BI), the others sorted by AI (`auto`).
+  Error rate on samples: 20% before the rework (14 of 70), 2.5% after (2 of 80, plus 3 doubtful).
+- Daily, `.github/workflows/site.yml`: `refresh.py` (stars, downloads, releases, votes), build, deploy. No AI.
+- Weekly, on the owner's PC: `scan.py`, `refresh.py`, `build.py`. The owner validates before any commit or push.
+- `scan.py` is incremental: only new repositories cost model calls, at most 80 a run (`SCAN_CALLS`).
+- `.scan/` holds the paid answers and `rejected.json`, and is not in Git. Do not delete it: reading everything
+  again costs about $25.
+- `data/history.csv` is append-only, at most one line per project per week, written by the local run.
+- Never listed: leaked or decompiled code, original artwork, no source code, mere "alternative to X".
+  Claude Code rebuilds are only added by hand, because its source leaked.
+- Some projects name their target only in AGENTS.md or ROADMAP.md, so the scan reads both.
+- 375 "alternative to" projects are set aside in `.scan/review.json` (`only_alternative`), pending the owner.
+- GitLab allows few anonymous reads and Codeberg refuses automated search: respect both, never work around.
+- `keywords` (English and French) feed the home search through `data-keywords`; they are never page text.
+- Backlog: about 155 model calls, two or three weekly runs.
 
-## Checks (2026-12-22, headless Edge)
+## Interface and search engines
 
-- 107 behaviour checks at 1440 and 390 px pass; no page overflow from 320 to 2560 px on 5 views; no
-  third-party request. The test scripts are temporary and not in this repository.
-- Text on glass measured at 6.4:1 or better in both themes, scrolling over a stress page. `--glass`
-  sets this: measure again after changing its opacity.
+- Design rules: [docs/design.md](docs/design.md).
+- Home order (owner): most downloads first. Never presented as a quality ranking.
+- All facts are in the HTML; `site.js` only filters, sorts and draws the charts. Home page: 129 KB gzipped.
+- Pages with one unreviewed project are `noindex` and left out of the sitemap (`indexed` in `build.py`).
+- `build.py` stops when a GitHub project has no facts: run `refresh.py` after `scan.py`.
 - Not tested: Safari, Firefox, screen reader, real phone.
 
 ## Known limits
 
-- On a `github.io/<repo>` address, `llms.txt` is not at the domain root, where some agents look.
-  Pages link to it; a custom domain would fix it.
-- Each new target needs its `target:<slug>` issue label, created by hand.
+- On a `github.io/<repo>` address, `llms.txt` and `robots.txt` are not at the domain root. A custom domain would fix it.
+- A `target:<slug>` issue label is created by hand when a first request for that software is accepted.
+- Downloads can be inflated by bots.
 
 ## Next step
 
-Add more targets, and offer additions back to the existing lists (owner approval needed to contact them).
+Owner: register the site in Google Search Console and Bing Webmaster Tools. Offer additions back to the source
+lists (owner approval needed to contact them).

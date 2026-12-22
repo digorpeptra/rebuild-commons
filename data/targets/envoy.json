@@ -1,0 +1,34 @@
+{
+  "name": "Envoy",
+  "vendor": "Envoy Project (CNCF, originally Lyft)",
+  "kind": "Databases and servers",
+  "what": "Layer 7 proxy and communication bus for service-oriented architectures.",
+  "keywords": [
+    "reverse proxy",
+    "service mesh",
+    "load balancer",
+    "proxy inverse",
+    "répartiteur de charge",
+    "maillage de services"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "kmesh-net/orion",
+      "name": "Orion Proxy",
+      "summary": "L7 proxy in Rust that is configured through Envoy's xDS APIs and targets common Envoy use cases.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "pgdad/envoy-rust",
+      "name": "envoy-rust",
+      "summary": "Rust version of the Envoy proxy, tested differentially against upstream Envoy.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

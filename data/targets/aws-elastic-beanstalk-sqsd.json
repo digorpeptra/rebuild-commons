@@ -1,0 +1,51 @@
+{
+  "name": "AWS Elastic Beanstalk sqsd",
+  "vendor": "Amazon",
+  "kind": "Developer tools",
+  "what": "Daemon that pulls SQS messages and posts them to a worker application over HTTP.",
+  "keywords": [
+    "queue daemon",
+    "worker tier",
+    "background jobs",
+    "démon de file",
+    "traitement en arrière-plan",
+    "tâches asynchrones"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "mozart-analytics/sqsd",
+      "name": "SQSD",
+      "summary": "Daemon that reads Amazon SQS messages and POSTs them to a worker service, with a Docker image.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "mogadanez/sqsd",
+      "name": "SQSD",
+      "summary": "Node.js daemon that reads messages from an SQS queue and sends them as POST requests to a worker service.",
+      "stage": null,
+      "based_on": "mozart-analytics/sqsd",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "slank/go-sqsd",
+      "name": "go-sqsd",
+      "summary": "Polls an SQS queue and POSTs each message to an HTTP endpoint, deleting it on a 200 response.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "ohke/sqsproxyd",
+      "name": "sqsproxyd",
+      "summary": "Daemon that POSTs SQS messages to an HTTP API and can forward the responses to another queue.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

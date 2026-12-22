@@ -1,0 +1,40 @@
+{
+  "name": "CMTrace",
+  "vendor": "Microsoft",
+  "kind": "Developer tools",
+  "what": "Log file viewer for Configuration Manager logs, with live tailing and highlighting.",
+  "keywords": [
+    "SCCM logs",
+    "lecteur de journaux",
+    "fichiers log",
+    "suivi en direct"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "1RedOne/FoxDeploy-Trace",
+      "name": "FDTrace",
+      "summary": "Windows log viewer built for speed on very large log files.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "adamgell/cmtraceopen",
+      "name": "CMTrace Open",
+      "summary": "Cross-platform log viewer with real-time tailing and Intune, Autopilot and device-join diagnostics.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "haplopeart/OSDFollow",
+      "name": "OSDFollow",
+      "summary": "Log viewer in Rust and egui that reads ConfigMgr, legacy and plain-text logs and also builds off Windows.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

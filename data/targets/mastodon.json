@@ -1,0 +1,82 @@
+{
+  "name": "Mastodon",
+  "vendor": "Mastodon gGmbH",
+  "kind": "Communication",
+  "what": "Decentralized microblogging social network server.",
+  "keywords": [
+    "fediverse",
+    "Twitter alternative",
+    "ActivityPub",
+    "réseau social décentralisé",
+    "microblogage",
+    "instance auto-hébergée"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "wintermeyer/abuuba",
+      "name": "abuuba",
+      "summary": "Fediverse server in Elixir and Phoenix that speaks ActivityPub and the Mastodon client API.",
+      "stage": "Version 1.0",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "rustodon/rustodon",
+      "name": "Rustodon",
+      "summary": "Federated microblogging server written in Rust that speaks ActivityPub.",
+      "stage": "Work in progress",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "CalmBit/capybara",
+      "name": "Capybara",
+      "summary": "Go server meant to match Mastodon's database schema and API, with independently designed code.",
+      "stage": "Just getting started",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "TheEnbyperor/tafarn",
+      "name": "Tafarn",
+      "summary": "ActivityPub home server in Rust that serves the Mastodon API, with no web interface yet.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "eunha-space/eunha",
+      "name": "eunha",
+      "summary": "Fediverse server in Rust that aims to run directly on an existing Mastodon database.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "blacklight/yonder",
+      "name": "Yonder",
+      "summary": "Single-binary ActivityPub social server in Rust that works with Mastodon client apps.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "manji-0/cfwdon",
+      "name": "cfwdon",
+      "summary": "Mastodon-compatible server in Rust that runs on Cloudflare Workers with D1 and R2 storage.",
+      "stage": "Early",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "arkCyber/Rustodon",
+      "name": "Rustodon",
+      "summary": "Mastodon server backend written in Rust, aiming for full API compatibility, with parts still in progress.",
+      "stage": "Core API complete",
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

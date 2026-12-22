@@ -1,0 +1,34 @@
+{
+  "name": "Certstream",
+  "vendor": "Cali Dog Security",
+  "kind": "Security and network",
+  "what": "Streams certificate transparency log entries to clients in real time.",
+  "keywords": [
+    "CT log monitoring",
+    "SSL certificate feed",
+    "phishing detection",
+    "transparence des certificats",
+    "flux de certificats",
+    "détection d'hameçonnage"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "d-Rickyy-b/certstream-server-go",
+      "name": "Certstream Server Go",
+      "summary": "Go server that streams certificate transparency log data to clients over websockets.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "reloading01/certstream-server-rust",
+      "name": "certstream-server-rust",
+      "summary": "Rust server that streams newly issued TLS certificates from Certificate Transparency logs.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

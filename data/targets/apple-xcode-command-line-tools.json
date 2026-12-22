@@ -1,0 +1,42 @@
+{
+  "name": "Apple Xcode command-line tools",
+  "vendor": "Apple",
+  "kind": "Developer tools",
+  "what": "Command-line utilities for selecting, locating and running Xcode developer tools.",
+  "keywords": [
+    "xcode-select",
+    "xcrun",
+    "xcodebuild",
+    "outils en ligne de commande",
+    "compilation sur Mac",
+    "outils de développement"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "b-man/xcode-tools",
+      "name": "xcode-tools",
+      "summary": "Command-line utilities for selecting a developer folder and locating or running SDK tools.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "software-mansion-labs/rxctools",
+      "name": "rxctools",
+      "summary": "Manages physical iPhones, runs tests and signs apps from macOS or Linux using Xcode-style commands.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "apple-cross-toolchain/xcbuild-rust",
+      "name": "xcbuild-rust",
+      "summary": "Xcode build tools written in Rust, since merged into rules_applecross.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

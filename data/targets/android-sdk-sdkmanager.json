@@ -1,0 +1,32 @@
+{
+  "name": "Android SDK sdkmanager",
+  "vendor": "Google",
+  "kind": "Developer tools",
+  "what": "Command-line tool that installs and updates Android SDK packages.",
+  "keywords": [
+    "build tools download",
+    "gestionnaire de paquets",
+    "mise à jour sdk",
+    "développement mobile"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "gitlab.com/fdroid/sdkmanager",
+      "name": "sdkmanager",
+      "summary": "Python Android SDK package installer that verifies packages with SHA-256 against a signed index.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "Traverse-Research/android-sdkmanager-rs",
+      "name": "android-sdkmanager-rs",
+      "summary": "A native Rust version of Android's sdkmanager.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

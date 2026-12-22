@@ -1,0 +1,57 @@
+{
+  "name": "FreeRTOS",
+  "vendor": "Amazon Web Services",
+  "kind": "Operating systems",
+  "what": "Real-time operating system kernel for microcontrollers.",
+  "keywords": [
+    "embedded kernel",
+    "IoT firmware",
+    "système temps réel",
+    "noyau embarqué",
+    "microcontrôleur"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "OSH-2019/x-rust-freertos",
+      "name": "Rust-FreeRTOS",
+      "summary": "FreeRTOS kernel in Rust with a priority task scheduler, queues, semaphores and mutexes.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "alexchandel/rust-rtos",
+      "name": "RustRTOS",
+      "summary": "A real-time operating system kernel in Rust for PIC32MX, with x86, ARM and MSP430 planned.",
+      "stage": "In Progress",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "apullin/freertos-in-rust",
+      "name": "FreeRTOS-in-Rust",
+      "summary": "Translation of the FreeRTOS kernel into no_std Rust, with an added safe Rust interface.",
+      "stage": "Active development",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "RefractSystems/frustos",
+      "name": "frustos",
+      "summary": "Real-time kernel in no_std Rust with a FreeRTOS-compatible C ABI for Cortex-M and RISC-V.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "Remade-With-Rust/kairos",
+      "name": "Kairos",
+      "summary": "Umbrella for a family of Rust packages covering the FreeRTOS kernel, ports, heaps and libraries.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "traefik-forward-auth0",
+  "vendor": "",
+  "kind": "Security and network",
+  "what": "Forward authentication service connecting Traefik to Auth0 login.",
+  "keywords": [
+    "single sign-on",
+    "SSO",
+    "reverse proxy login",
+    "authentification unique",
+    "connexion proxy inverse",
+    "protection d'accès"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "radicand/forwardauth-rs",
+      "name": "ForwardAuth-RS",
+      "summary": "Forward authentication service for Traefik with Auth0/OIDC, using the original's configuration format.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

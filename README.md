@@ -8,6 +8,7 @@ A community-run map of open-source rebuilds of existing software, grouped by the
 - **How do they differ?** License, platforms, releases and features, in a list, a table or a direct comparison.
 - **What is missing?** People vote on software to rebuild and on missing features, never on the "best" project.
 
+Most entries were found, sorted and described by AI models, and no person has reviewed them; each one says so.
 Answers come from each project's own pages, with a source link where one was recorded. They are claims
 by the authors: Rebuild Commons does not verify them, scan downloads or judge legality. It is run by
 the author of BIcraft, one of the listed projects.
@@ -34,4 +35,3 @@ Python 3.12 or later, no dependency. `python scripts/build.py` writes the site t
 
 Code: [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option. Data in `data/`: [CC BY 4.0](data/LICENSE), credit
 "Rebuild Commons" with a link to the site.
-Font: Atkinson Hyperlegible Next, [SIL Open Font License](assets/atkinson-OFL.txt).

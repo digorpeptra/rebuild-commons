@@ -1,0 +1,58 @@
+{
+  "name": "Amazon SQS",
+  "vendor": "Amazon",
+  "kind": "Databases and servers",
+  "what": "Managed cloud message queue service.",
+  "keywords": [
+    "message broker",
+    "Simple Queue Service",
+    "decoupling services",
+    "file d'attente",
+    "messagerie asynchrone",
+    "découplage de services"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "poundifdef/smoothmq",
+      "name": "SmoothMQ",
+      "summary": "Self-hosted SQS-compatible message queue with a UI, tracing, scheduling and rate limiting.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "Admiral-Piett/goaws",
+      "name": "goaws",
+      "summary": "Stand-in for AWS SQS and SNS to use in development testing.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "fortress-build/nervemq",
+      "name": "NerveMQ",
+      "summary": "Message queue server in Rust with an SQS-compatible API, SQLite storage and an admin interface.",
+      "stage": "In development",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "erans/lclq",
+      "name": "lclq",
+      "summary": "Local queue server that works with AWS SQS and GCP Pub/Sub SDKs for development and CI testing.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "hexploits/qd",
+      "name": "qd",
+      "summary": "Highly available message queue speaking the AWS SQS API, with messages stored in PostgreSQL.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

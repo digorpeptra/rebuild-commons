@@ -1,0 +1,33 @@
+{
+  "name": "Microsoft Exchange Server",
+  "vendor": "Microsoft",
+  "kind": "Mail and calendar",
+  "what": "Server for business email, calendars and contacts.",
+  "keywords": [
+    "groupware",
+    "shared mailboxes",
+    "serveur de messagerie",
+    "courrier d'entreprise",
+    "agendas partagés"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "openchange/openchange",
+      "name": "OpenChange",
+      "summary": "Portable implementation of the Exchange server and its protocols, usable by Microsoft Outlook clients.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "bbrendon/exmail",
+      "name": "exmail",
+      "summary": "Linux mail server in Rust speaking Exchange protocols so Outlook and phones work as with Exchange.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

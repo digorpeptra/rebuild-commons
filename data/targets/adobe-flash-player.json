@@ -1,0 +1,39 @@
+{
+  "name": "Adobe Flash Player",
+  "vendor": "Adobe",
+  "kind": "Browsers and web",
+  "what": "Runtime and browser plugin that plays SWF animations, games and video.",
+  "keywords": [
+    "lecteur SWF",
+    "jeux en ligne",
+    "module de navigateur"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "ruffle-rs/ruffle",
+      "name": "Ruffle",
+      "summary": "Runs Flash SWF files on desktop and in the browser through WebAssembly, written in Rust.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "lightspark/lightspark",
+      "name": "Lightspark",
+      "summary": "Flash player for SWF files that runs standalone or as a browser plugin.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "mozilla/shumway",
+      "name": "Shumway",
+      "summary": "Flash VM and SWF renderer written in JavaScript that runs without native code.",
+      "stage": "Experiment",
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

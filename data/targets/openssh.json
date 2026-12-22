@@ -1,0 +1,57 @@
+{
+  "name": "OpenSSH",
+  "vendor": "OpenBSD Project",
+  "kind": "Security and network",
+  "what": "SSH client and server suite for encrypted remote login and file transfer.",
+  "keywords": [
+    "SFTP",
+    "secure shell",
+    "connexion à distance",
+    "transfert sécurisé",
+    "clés SSH"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "trzsz/trzsz-ssh",
+      "name": "trzsz-ssh (tssh)",
+      "summary": "SSH client compatible with OpenSSH that adds batch login, saved passwords, file transfer and UDP mode.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "examinis-heaven/rust-ssh",
+      "name": "rust-ssh",
+      "summary": "Portable SSH and SFTP server in Rust that works with OpenSSH clients across many platforms.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "xiaoyuanzi914/rust-openssh",
+      "name": "rust-openssh",
+      "summary": "Port of OpenSSH from C to Rust, covering the SSH client, server, file transfer and key tools.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "njskalski/bssh",
+      "name": "bssh",
+      "summary": "An implementation of OpenSSH in Rust that is still far from complete.",
+      "stage": "Far from done",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "wave-cl/sqssh",
+      "name": "sqssh",
+      "summary": "Secure shell and file transfer suite running over sQUIC on UDP instead of SSH over TCP.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

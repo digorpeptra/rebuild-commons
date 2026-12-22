@@ -3,6 +3,14 @@
   "vendor": "Microsoft",
   "kind": "Mail and calendar",
   "what": "Desktop mail, calendar, contacts and tasks, for Exchange and Internet accounts.",
+  "keywords": [
+    "email client",
+    "mail app",
+    "address book",
+    "client mail",
+    "messagerie électronique",
+    "agenda"
+  ],
   "questions": {
     "exchange": "Works with Microsoft 365 or Exchange",
     "pst": "Reads .pst files"
@@ -116,6 +124,30 @@
       "stage": null,
       "based_on": "ZIDAN44/mailcraft",
       "answers": {}
+    },
+    {
+      "repo": "tfourk/rustoffice",
+      "name": "RustMail",
+      "summary": "Rust desktop email client with calendar, contacts and tasks, using an interface modelled on the new Outlook.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "socrtwo/annes-post",
+      "name": "Anne's Post",
+      "summary": "Email, calendar and contacts client for Android, desktop, web and iOS with an Outlook layout and junk filtering.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "russellmm/OpenOutlookRust",
+      "name": "OpenOutlookRust",
+      "summary": "Desktop email, calendar and contacts client in Rust and Tauri with its own PST engine.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
     }
   ]
 }

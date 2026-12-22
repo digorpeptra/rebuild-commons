@@ -1,0 +1,42 @@
+{
+  "name": "NGINX",
+  "vendor": "F5",
+  "kind": "Databases and servers",
+  "what": "Web server, reverse proxy and load balancer.",
+  "keywords": [
+    "HTTP server",
+    "HTTP cache",
+    "web hosting",
+    "serveur web",
+    "proxy inverse",
+    "répartiteur de charge"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "malotho/naati",
+      "name": "naati",
+      "summary": "Web server and proxy with a memory-safe core that runs existing NGINX configuration, flags and signals.",
+      "stage": "Experimental",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "gvozdetsky/ruxen",
+      "name": "ruxen",
+      "summary": "HTTP server and reverse proxy in Rust that runs from an nginx configuration.",
+      "stage": "Experimental",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "cooldevin/rust-cool-nginx",
+      "name": "Rust Cool Nginx",
+      "summary": "Windows desktop app built with Tauri that provides web server features with a graphical configuration interface.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

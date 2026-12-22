@@ -1,0 +1,34 @@
+{
+  "name": "Fluentd",
+  "vendor": "Fluentd Project (CNCF, originally Treasure Data)",
+  "kind": "Databases and servers",
+  "what": "Collects, processes and forwards log data.",
+  "keywords": [
+    "log collector",
+    "log shipping",
+    "logging pipeline",
+    "collecte de logs",
+    "centralisation des journaux",
+    "agrégateur de logs"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "sysulq/gofluent",
+      "name": "gofluent",
+      "summary": "Log collector in Go that behaves like Fluentd, with tail input and several output plugins.",
+      "stage": "Not Maintained",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "KLab/fluenpy",
+      "name": "fluenpy",
+      "summary": "A version of the Fluentd log collector written in Python.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

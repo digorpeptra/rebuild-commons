@@ -1,0 +1,26 @@
+{
+  "name": "bhyve",
+  "vendor": "FreeBSD Project",
+  "kind": "Operating systems",
+  "what": "Hypervisor for running virtual machines on FreeBSD and illumos.",
+  "keywords": [
+    "VM",
+    "virtualization",
+    "virtual machine manager",
+    "machine virtuelle",
+    "virtualisation",
+    "hyperviseur"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "TritonDataCenter/rshyve",
+      "name": "rshyve",
+      "summary": "A Rust virtual machine monitor for bhyve on illumos and SmartOS, with live migration and a microVM.",
+      "stage": "Experimental",
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

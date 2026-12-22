@@ -9,3 +9,4 @@ Read `MEMORY.md`, then `docs/existing-sites.md` before proposing scope or archit
 - Never host or link original binaries, leaked code or proprietary assets.
 - Maintainers who list their own project disclose it.
 - Publishing, posting or contacting other maintainers needs the owner's explicit approval.
+- Before changing the interface, read `docs/design.md`. Before changing what is scanned, read the top of `scripts/scan.py`.

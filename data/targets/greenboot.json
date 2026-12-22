@@ -1,0 +1,25 @@
+{
+  "name": "greenboot",
+  "vendor": "Fedora Project",
+  "kind": "Operating systems",
+  "what": "Runs health checks at boot and rolls back the system when required checks fail.",
+  "keywords": [
+    "automatic rollback",
+    "update recovery",
+    "vérification au démarrage",
+    "retour arrière",
+    "restauration automatique"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "fedora-iot/greenboot-rs",
+      "name": "greenboot-rs",
+      "summary": "Boot health checks for bootc-based systems that reboot or roll back when required checks fail.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

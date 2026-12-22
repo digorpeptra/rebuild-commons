@@ -1,0 +1,34 @@
+{
+  "name": "Scoop",
+  "vendor": "ScoopInstaller project",
+  "kind": "Command line",
+  "what": "Command-line package installer for Windows.",
+  "keywords": [
+    "package manager",
+    "app installer",
+    "CLI installs",
+    "gestionnaire de paquets",
+    "installer des logiciels",
+    "ligne de commande"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "chawyehsu/hok",
+      "name": "hok",
+      "summary": "Command-line package manager for Windows written in Rust, with commands similar to Scoop.",
+      "stage": "Experimental",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "usegelato/gelato",
+      "name": "Gelato",
+      "summary": "A Windows package manager in Rust that uses Scoop's buckets and commands without needing Scoop or Git.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

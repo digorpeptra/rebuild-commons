@@ -1,0 +1,26 @@
+{
+  "name": "apt-mirror",
+  "vendor": "apt-mirror project",
+  "kind": "Files and backup",
+  "what": "Creates local mirrors of APT package repositories.",
+  "keywords": [
+    "repository mirroring",
+    "Debian mirror",
+    "offline packages",
+    "miroir de dépôts",
+    "paquets hors ligne",
+    "miroir Debian"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "gitlab.com/apt-mirror2/apt-mirror2",
+      "name": "apt-mirror2",
+      "summary": "Python asyncio tool for mirroring apt repositories, with integrity checks that avoid broken mirrors.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

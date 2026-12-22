@@ -1,0 +1,50 @@
+{
+  "name": "Sentry",
+  "vendor": "Functional Software",
+  "kind": "Developer tools",
+  "what": "Error tracking and performance monitoring for applications.",
+  "keywords": [
+    "crash reporting",
+    "exception monitoring",
+    "APM",
+    "suivi des erreurs",
+    "rapports de plantage",
+    "surveillance des performances"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "biosshot/metric",
+      "name": "Metric",
+      "summary": "Self-hosted error tracking and observability server that accepts data from official Sentry SDKs.",
+      "stage": "Early release",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "TheHoltz/errex",
+      "name": "errex",
+      "summary": "Self-hosted error tracker in Rust with SQLite that accepts events from Sentry SDKs.",
+      "stage": "Alpha",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "epure-sh/epure",
+      "name": "Epure",
+      "summary": "Self-hostable error tracker for small SaaS teams that accepts events from Sentry SDKs by changing the DSN.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "edde746/bugs",
+      "name": "Bugs",
+      "summary": "Self-hosted error tracking server that accepts Sentry SDK events and stores them in SQLite.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

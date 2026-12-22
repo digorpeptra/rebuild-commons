@@ -1,0 +1,34 @@
+{
+  "name": "Shopify EJSON",
+  "vendor": "Shopify",
+  "kind": "Security and network",
+  "what": "Stores encrypted secrets in JSON files under source control.",
+  "keywords": [
+    "secrets management",
+    "encryption",
+    "public key",
+    "gestion des secrets",
+    "chiffrement",
+    "clé publique"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "pseudomuto/rejson",
+      "name": "rejson",
+      "summary": "Rust tool for keeping encrypted secrets in JSON files under source control, with extra export commands.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "runlevel5/ejson-rs",
+      "name": "ejson-rs",
+      "summary": "Rust tool for keeping encrypted secrets in source control, adding YAML, TOML and post-quantum keys.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

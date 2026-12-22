@@ -1,0 +1,34 @@
+{
+  "name": "fprintd",
+  "vendor": "freedesktop.org",
+  "kind": "Security and network",
+  "what": "D-Bus daemon that provides fingerprint reader authentication on Linux.",
+  "keywords": [
+    "fingerprint login",
+    "biometrics",
+    "fingerprint enrollment",
+    "empreinte digitale",
+    "biométrie",
+    "lecteur d'empreintes"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "uunicorn/open-fprintd",
+      "name": "open-fprintd",
+      "summary": "Fingerprint daemon that lets third-party backends run as standalone services over DBus.",
+      "stage": "Work in progress",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "P4suta/fprintd",
+      "name": "Fprintd",
+      "summary": "Fingerprint service written in Rust that exposes the same D-Bus interface as fprintd.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

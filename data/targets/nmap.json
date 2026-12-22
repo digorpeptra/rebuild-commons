@@ -1,0 +1,65 @@
+{
+  "name": "Nmap",
+  "vendor": "Gordon Lyon (Nmap Project)",
+  "kind": "Security and network",
+  "what": "Network scanner that discovers hosts, open ports and services.",
+  "keywords": [
+    "network discovery",
+    "security audit",
+    "scanner de ports",
+    "découverte réseau",
+    "audit de sécurité"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "s0md3v/Smap",
+      "name": "Smap",
+      "summary": "Passive port scanner that takes Nmap arguments and gets its data from Shodan's free API.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "greatwallisme/rustnmap",
+      "name": "RustNmap",
+      "summary": "Network scanner for Linux written in Rust that aims to match Nmap's features, including NSE scripts.",
+      "stage": "Production Ready",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "KrigsWork/rnmap",
+      "name": "rnmap",
+      "summary": "Network scanner for Linux written in Rust, with nmap-style flags and output formats.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "zerom0/rmap",
+      "name": "rmap",
+      "summary": "Small Rust command-line scanner for open ports on given hosts.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "jll4n/ncarte",
+      "name": "ncarte",
+      "summary": "Rust copy of nmap that uses the Tokio library.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "Krainium/rnmap",
+      "name": "rnmap",
+      "summary": "Rust port scanner with Nmap's flags, shipped as a single binary without libpcap.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "name": "Apache Kafka",
+  "vendor": "Apache Software Foundation",
+  "kind": "Databases and servers",
+  "what": "Distributed event streaming platform built on a partitioned message log.",
+  "keywords": [
+    "message broker",
+    "event queue",
+    "pub sub",
+    "courtier de messages",
+    "flux de données",
+    "file de messages"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "yuhuotech/rustkafka",
+      "name": "RustKafka",
+      "summary": "Single-binary event streaming server in Rust that speaks the Kafka protocol without JVM or ZooKeeper.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "tsenart/gofka",
+      "name": "Gofka",
+      "summary": "Self-contained message log server in Go, meant to be wire and data compatible with Kafka.",
+      "stage": "Early development",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "travisjeffery/jocko",
+      "name": "Jocko",
+      "summary": "Single-binary distributed commit log broker in Rust that speaks Kafka's protocol, without ZooKeeper.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "gbram1/streamhouse",
+      "name": "StreamHouse",
+      "summary": "Kafka-compatible event streaming server in Rust that stores data in S3, with SQL and a schema registry.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "Cleafy/Blink",
+      "name": "Blink",
+      "summary": "Single-node, memory-first message broker in Rust that speaks the Kafka wire protocol.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "faxioman/rustka",
+      "name": "Rustka",
+      "summary": "In-memory message broker in Rust that speaks the Kafka protocol, for development and simple deployments.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "rafaelpontani/taba",
+      "name": "Taba",
+      "summary": "Self-hosted messaging cluster with queues, pub/sub and streams that accepts SQS, RabbitMQ and Kafka clients.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "Shindora/redcrab",
+      "name": "redcrab",
+      "summary": "Single-binary Rust streaming broker speaking the Kafka wire protocol, with Raft replication.",
+      "stage": "Pre-alpha",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "sderosiaux/kafka-rust",
+      "name": "kafka-rust",
+      "summary": "Message broker in Rust that speaks the Kafka binary protocol and works with standard Kafka CLI tools.",
+      "stage": "Experimental",
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

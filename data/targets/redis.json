@@ -1,0 +1,170 @@
+{
+  "name": "Redis",
+  "vendor": "Redis (originally Salvatore Sanfilippo)",
+  "kind": "Databases and servers",
+  "what": "In-memory key-value data store and server.",
+  "keywords": [
+    "cache server",
+    "NoSQL database",
+    "message broker",
+    "serveur de cache",
+    "base NoSQL",
+    "base en mémoire"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "Dicklesworthstone/frankenredis",
+      "name": "FrankenRedis",
+      "summary": "Memory-safe Rust server targeting Redis 7.2.4, speaking RESP2/3 with persistence, replication and Sentinel.",
+      "stage": "Pre-1.0",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "Saxy/Tellstone",
+      "name": "Tellstone",
+      "summary": "An in-memory key/value store in Go that speaks a Redis-compatible protocol and its own binary protocol.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "mehrantsi/feox-server",
+      "name": "FeOx Server",
+      "summary": "Redis-protocol server built on FeOx DB with a thread-per-core, lock-free design.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "kividbio/kividb",
+      "name": "KiviDB",
+      "summary": "Multi-threaded in-memory database in Rust speaking the Redis protocol, with full-text and vector search.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "seppo0010/rsedis",
+      "name": "rsedis",
+      "summary": "Multithreaded Redis implementation in Rust that does not rely on UNIX-only features, so it runs on Windows.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "lux-db/lux",
+      "name": "Lux",
+      "summary": "Rust database speaking the Redis protocol, adding tables, vector search, time series and app auth.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "keva-dev/keva",
+      "name": "Keva",
+      "summary": "In-memory key-value store on the JVM that speaks the RESP protocol and stores data off-heap.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "Rana718/FyroDB",
+      "name": "FyroDB",
+      "summary": "Multithreaded in-memory database in Rust speaking the Redis protocol, with vector search and Postgres caching.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "dpbriggs/redis-oxide",
+      "name": "redis-oxide",
+      "summary": "Multi-threaded Redis implementation written in Rust.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "nerdsane/redis-rust",
+      "name": "redis-rust",
+      "summary": "Research in-memory data store in Rust that speaks RESP2 and replicates between nodes using CRDTs.",
+      "stage": "Experimental",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "bpollack/miniredis",
+      "name": "miniredis",
+      "summary": "A very small version of Redis, made mostly to support Windows.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "tidwall/rocksdb-server",
+      "name": "RocksDB-Server",
+      "summary": "Simple server in C that speaks the Redis protocol for a few commands and stores data in RocksDB.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "tidwall/sider",
+      "name": "Sider",
+      "summary": "Redis server written in Go that supports the Redis 1.0 commands.",
+      "stage": "Experimental",
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "bdeggleston/kickboxer",
+      "name": "kickboxer",
+      "summary": "Clustered Redis-like store without a master node, written in Go.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "tidwall/bluebox",
+      "name": "Bluebox",
+      "summary": "Tiny Redis-like server supporting a few commands, built to show off the Neco C concurrency library.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "cotishq/Rustis",
+      "name": "Rustis",
+      "summary": "Redis-protocol server in Rust with persistence, replication and pub/sub.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "GargAnshu9468/vortexkv",
+      "name": "VortexKV",
+      "summary": "In-memory data store in pure Go speaking the Redis protocol, with vector search and a web GUI.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "sdevanathan96/rusty-redis",
+      "name": "rusty-redis",
+      "summary": "Server in Rust speaking the Redis protocol for strings, lists, streams and transactions.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "Novartus/RustiCache",
+      "name": "RustiCache",
+      "summary": "In-memory datastore in Rust speaking the Redis protocol, with replication and cluster sharding.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}
