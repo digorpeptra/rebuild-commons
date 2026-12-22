@@ -2,7 +2,7 @@
 
 Standard library only. Run scripts/refresh.py first for up-to-date GitHub facts.
 """
-import datetime, html, json, os, pathlib, shutil, urllib.parse
+import csv, datetime, html, json, os, pathlib, shutil, urllib.parse
 from scan import INDEX, LISTS, MIN_STARS
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -30,12 +30,37 @@ def fail(message):
     raise SystemExit(f"data error: {message}")
 
 
+def trends(live):
+    """Add to each project what it gained in 7 days, and say whether the history has that day.
+
+    `stars_7d` and `downloads_7d` are missing for a project followed for less than 7 days, and null when they cannot
+    be told: the total went down, because files or accounts were removed, or it was not read today.
+    """
+    path, today = ROOT / "data/history.csv", live["refreshed"]
+    start = (datetime.date.fromisoformat(today) - datetime.timedelta(days=7)).isoformat()
+    if not path.exists():
+        return False
+    with path.open(encoding="utf-8", newline="") as lines:
+        rows = list(csv.DictReader(lines))
+    if start not in {row["date"] for row in rows}:  # a day without any line was not read
+        return False
+    then = {row["repo"]: row for row in rows if row["date"] <= start}  # only changes are written: the last line holds
+    for repo, facts in live["repos"].items():
+        if facts and repo in then:
+            for key in ("stars", "downloads"):
+                gain = None if facts[key] is None or facts.get("read", today) != today else facts[key] - int(then[repo][key] or 0)
+                facts[key + "_7d"] = gain if gain is not None and gain >= 0 else None
+    return True
+
+
 def load():
     live = json.loads((ROOT / "data/github.json").read_text("utf-8"))
+    followed = trends(live)
     targets = []
     for path in sorted((ROOT / "data/targets").glob("*.json")):
         target = json.loads(path.read_text("utf-8"))
         target["slug"] = path.stem
+        target["followed"] = followed
         # Projects outside GitHub wait here until scripts/refresh.py has read them.
         target["projects"] = [p for p in target["projects"] if p["repo"].count("/") == 1 or p["repo"] in live["repos"]]
         if not target["projects"]:
@@ -291,16 +316,18 @@ def home(targets, wishes, refreshed):
     def row(t, last):
         found = [p["github"] for p in t["projects"] if p["github"]]
         stars, files = sum(g["stars"] for g in found), [g["downloads"] for g in found if g["downloads"] is not None]
+        gains = [g["downloads_7d"] for g in found if g.get("downloads_7d") is not None]
         languages = "|".join(sorted({g["language"] for g in found if g["language"]}))
 
-        def cell(n, word):
-            return f'<td role="cell" data-sort="{n}">{short(n)}<span class="unit"> {word}{"" if n == 1 else "s"}</span></td>'
+        def cell(n, word, span=""):
+            return f'<td role="cell" data-sort="{n}">{"+" if span and n else ""}{short(n)}<span class="unit"> {word}{"" if n == 1 else "s"}{span}</span></td>'
         # A release can have files whose downloads nobody counts.
         uncounted = "Unknown" if not found or any(map(downloadable, t["projects"])) else "None"
         return (f'<tr role="row" data-category="{e(t["kind"])}" data-language="{e(languages)}" data-updated="{age(last, refreshed) if last else ""}" data-about="{e(" ".join([t["vendor"], t["what"]] + [p["summary"] for p in t["projects"]]))}" data-keywords="{e(", ".join(t.get("keywords", [])))}">'
                 f'<th role="rowheader" scope="row"><a class="name" href="targets/{t["slug"]}/">{e(t["name"])}</a>\n<small>{e(", ".join(p["name"] for p in t["projects"]))}</small></th>'
                 + cell(len(t["projects"]), "project") + (cell(stars, "star") if found else f'<td role="cell">{none("Unknown")}</td>')
                 + (cell(sum(files), "download") if files else f'<td role="cell">{none(uncounted)}</td>')
+                + ((cell(sum(gains), "download", " in 7 days") if gains else f'<td role="cell">{none("Unknown" if files else uncounted)}</td>') if t["followed"] else "")
                 + (f'<td role="cell" data-sort="{last}">{when(last, refreshed)}</td>' if last else f'<td role="cell">{none("Unknown")}</td>') + "</tr>")
     last = {t["slug"]: max([p["github"]["last_push"] for p in t["projects"] if p["github"]], default="") for t in targets}
     # Most downloads first, unknown counts last, then most projects, then latest update. site.js starts from the same order.
@@ -311,7 +338,9 @@ def home(targets, wishes, refreshed):
     projects = [p for t in targets for p in t["projects"]]
     unread = sum(bool(p.get("auto")) for p in projects)
     chart = lambda name, title, more="": f'<div class="panel chart" role="group" aria-labelledby="by-{name}"><h2 id="by-{name}">{title}</h2><div id="{name}" class="facets"></div>{more}</div>'
-    heads = "".join(f'<th role="columnheader" scope="col"{' aria-sort="descending"' if x == "Downloads" else ""}>{x}</th>' for x in ("Software", "Projects", "Stars", "Downloads", "Last update"))
+    followed = targets[0]["followed"]
+    columns = {"software": "Software", "projects": "Projects", "stars": "Stars", "downloads": "Downloads", **({"recent": "Last 7 days"} if followed else {}), "updated": "Last update"}
+    heads = "".join(f'<th role="columnheader" scope="col" data-key="{key}"{' aria-sort="descending"' if key == "downloads" else ""}>{x}</th>' for key, x in columns.items())
     body = f"""<div class="hero"><h1>Who is already rebuilding it?</h1>
 <p>Open-source rebuilds of the software you know, side by side.</p>
 <search class="js"><input id="q" type="search" aria-label="Search software or projects" placeholder="Search software or projects" aria-keyshortcuts="/" autocomplete="off" spellcheck="false"></search></div>
@@ -322,7 +351,7 @@ def home(targets, wishes, refreshed):
 </div>
 <section id="software"><div class="controls"><div class="heading"><h2 id="total" tabindex="-1">{len(targets):,} software, {count(len(projects), "project")}</h2><p class="fine">{updated(refreshed)}</p></div>
 <div id="chips" class="chips"></div><button id="filter" type="button" class="pill js" aria-controls="charts" hidden>Filter</button></div>
-<table id="index" class="panel" role="table" aria-labelledby="total"><thead role="rowgroup"><tr role="row">{heads}</tr></thead>
+<table id="index" class="panel{" followed" if followed else ""}" role="table" aria-labelledby="total"><thead role="rowgroup"><tr role="row">{heads}</tr></thead>
 <tbody role="rowgroup">
 {chr(10).join(row(t, last[t["slug"]]) for t in ordered)}
 </tbody></table>
@@ -382,7 +411,9 @@ def columns(t, refreshed):
             n = p["github"][key]
             if n is None:
                 return none("Unknown" if downloadable(p) else "No files", "none blank"), ""
-            return f'{n:,}<span class="unit"> {word}{"" if n == 1 else "s"}</span>', n
+            gain = p["github"].get(key + "_7d", "new")
+            trend = "" if not t["followed"] or not gain else "Followed for under 7 days" if gain == "new" else f"+{gain:,} in 7 days"
+            return f'{n:,}<span class="unit"> {word}{"" if n == 1 else "s"}</span>' + (f' <small class="trend{" in-table" if gain == "new" else ""}">{trend}</small>' if trend else ""), n
         return cell
 
     def language(p):
@@ -517,7 +548,7 @@ def about_page(targets, refreshed):
 <p>A script reads the lists credited below and searches GitHub and GitLab for words such as “clean-room”, “reimplementation of” and “drop-in replacement for”. A project found only by a search needs at least {MIN_STARS} stars. An AI model sets aside what is not a rebuild. Another one reads the README of each project kept, then writes its name, its one-sentence description and its stage, and names the software it rebuilds, with its maker and category.</p>
 <p>No person reviews these automatic entries, and mistakes happen. Today they are {sum(bool(p.get("auto")) for p in projects):,} of {count(len(projects), "project")}, and every page that shows one says so.</p>
 <p>Descriptions, stages and answers about features are what the projects say about themselves. Rebuild Commons does not verify them, scan downloads or judge legality. This includes claims such as “clean-room”.</p>
-<p>Stars, downloads, licenses, releases and dates come from GitHub, GitLab and Codeberg. Downloads add up the files of a project’s 100 latest releases on GitHub; the other hosts are not counted. In the list of software, stars and downloads are the totals of the projects. The list starts with the most downloads. These numbers tell how known a project is, not how good it is: nothing here ranks projects by quality.</p>
+<p>Stars, downloads, licenses, releases and dates come from GitHub, GitLab and Codeberg. Downloads add up the files of a project’s 100 latest releases on GitHub; the other hosts are not counted. “In 7 days” compares today’s total with the total of 7 days ago, read once a day; it is left out when a total went down. In the list of software, stars and downloads are the totals of the projects. The list starts with the most downloads. These numbers tell how known a project is, not how good it is: nothing here ranks projects by quality.</p>
 <h2 id="sources">Lists this catalogue builds on</h2>
 <p>These public lists did the first part of the work. Thank you to the people who keep them.</p>
 <ul>{credit}</ul>
@@ -592,7 +623,7 @@ def main():
     shutil.copytree(ROOT / "assets", OUT / "assets")
     write("index.html", home(targets, new_wishes, refreshed))
     write("about/index.html", about_page(targets, refreshed))
-    public = [{"url": f"{BASE}/targets/{t['slug']}/", **{k: v for k, v in t.items() if k not in ("names", "graded")}} for t in targets]
+    public = [{"url": f"{BASE}/targets/{t['slug']}/", **{k: v for k, v in t.items() if k not in ("names", "graded", "followed")}} for t in targets]
     about = {"refreshed": refreshed, "caveat": CAVEAT, "auto": AUTO_FIELD, "data_license": CREDIT}
     dump = lambda data: json.dumps(data, indent=1, ensure_ascii=False) + "\n"
     for t, clean in zip(targets, public):
@@ -606,6 +637,7 @@ def main():
         CAVEAT, CREDIT, "In JSON, a missing answer or a null value means unknown, not no. `based_on` marks a project derived from another.",
         "An answer is true, false, or an object with `value` (yes, partial, no, or info for a description), `text` and `source`.",
         "`platforms` lists the systems stated in a project's documentation and takes precedence over those of its release files.",
+        "`stars_7d` and `downloads_7d` are what was gained in 7 days: missing under 7 days of history, null when unknown.",
         "`license` is the SPDX expression the project declares; there, null means that no license was found.",
         AUTO_FIELD, AUTO,
         "Before starting a new rebuild, check the target's page for a project to join.", "", "## Data", "",

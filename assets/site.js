@@ -59,14 +59,15 @@ const plain = text => text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
 // Home: the search and the bars of the charts choose the rows, the column heads order them, and the address holds it all.
 const index = $("index");
 if (index) {
-  const STEP = 25, FIRST = 3, OTHER = "Other languages", COLUMNS = ["software", "projects", "stars", "downloads", "updated"];
+  const STEP = 25, FIRST = 3, OTHER = "Other languages";
   const q = $("q"), charts = $("charts"), heads = [...index.tHead.rows[0].cells];
+  const COLUMNS = heads.map(head => head.dataset.key);
   const all = [...index.tBodies[0].rows].map(row => {
     const name = row.querySelector(".name").textContent, { category, language, updated, about, keywords } = row.dataset;
     return {
       row, category: [category], language: language.split("|").filter(Boolean), updated: [updated],
       name: plain(name), names: plain(row.cells[0].textContent), words: plain(`${row.cells[0].textContent} ${category} ${keywords} ${about}`),
-      keys: [...row.cells].map((cell, i) => !i ? name : i === 4 ? cell.dataset.sort : cell.dataset.sort && +cell.dataset.sort),
+      keys: [...row.cells].map((cell, i) => !i ? name : COLUMNS[i] === "updated" ? cell.dataset.sort : cell.dataset.sort && +cell.dataset.sort),
     };
   });
   const tally = (items, chart) => {
@@ -192,8 +193,10 @@ if (list) {
   const MAX = 4;
   const title = document.title;
   const heads = [...list.tHead.rows[0].cells];
-  const families = [...list.tBodies]; // a derived project always moves with the one it is based on
+  const families = [...list.tBodies]; // by name, a derived project stays under the one it is based on
   const rows = [...list.querySelectorAll("tbody tr")];
+  const members = families.map(family => [...family.rows]);
+  const alone = rows.map(() => make("tbody", { role: "rowgroup" })); // by any other value, each project has its own place
   const name = row => row.querySelector(".name").textContent;
   const box = row => row.querySelector(".pick input");
   const fact = (row, label) => row.querySelector(`[data-label="${CSS.escape(label)}"]`);
@@ -219,8 +222,8 @@ if (list) {
     return sorted === heads[1] ? name(row) : cell.querySelector(".none") ? "" : cell.dataset.sort ?? cell.textContent;
   };
   const order = (a, b) => {
-    const [x, y] = [a, b].map(family => key([...family.rows].find(row => !row.hidden) || family.rows[0]));
-    return !x - !y || (down ? -1 : 1) * x.localeCompare(y, "en", { numeric: true }) || families.indexOf(a) - families.indexOf(b);
+    const [x, y] = [a, b].map(group => key([...group.rows].find(row => !row.hidden) || group.rows[0]));
+    return !x - !y || (down ? -1 : 1) * x.localeCompare(y, "en", { numeric: true });
   };
   const keyed = heads.map((_, i) => rows.some(row => row.cells[i].dataset.sort)); // dates, counts and answers: the most comes first
   heads.forEach((head, i) => {
@@ -252,7 +255,10 @@ if (list) {
         if (!row.hidden) shown++;
         else if (!answers.includes("No")) unsure++;
       }
-      list.append(...[...families].sort(order));
+      const [groups, others] = sorted === heads[1] ? [families, alone] : [alone, families];
+      groups.forEach((group, i) => group.append(...(groups === families ? members[i] : [rows[i]])));
+      for (const group of others) group.remove();
+      list.append(...[...groups].sort(order));
     });
     list.hidden = !shown;
     for (const head of heads) head.ariaSort = head === sorted ? (down ? "descending" : "ascending") : null;

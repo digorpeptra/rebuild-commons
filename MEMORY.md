@@ -20,12 +20,14 @@
 
 - 652 software, 1,225 projects: 21 curated (Outlook, Power BI), the others sorted by AI (`auto`).
   Error rate on samples: 20% before the rework (14 of 70), 2.5% after (2 of 80, plus 3 doubtful).
-- Daily, `.github/workflows/site.yml`: `refresh.py` (stars, downloads, releases, votes), build, deploy. No AI.
+- Daily, `.github/workflows/site.yml`: `refresh.py` (stars, downloads, releases, votes), build, deploy, save the history. No AI.
 - Weekly, on the owner's PC: `scan.py`, `refresh.py`, `build.py`. The owner validates before any commit or push.
 - `scan.py` is incremental: only new repositories cost model calls, at most 80 a run (`SCAN_CALLS`).
 - `.scan/` holds the paid answers and `rejected.json`, and is not in Git. Do not delete it: reading everything
   again costs about $25.
-- `data/history.csv` is append-only, at most one line per project per week, written by the local run.
+- History of stars and downloads: `history.csv` on the `history` branch, one line per project and day when a number changed,
+  written by the daily workflow since 2026-12-22. `data/history.csv` is a git-ignored copy. A missed day means no 7-day
+  figures a week later, for one day. First 7-day figures: 2026-12-29.
 - Never listed: leaked or decompiled code, original artwork, no source code, mere "alternative to X".
   Claude Code rebuilds are only added by hand, because its source leaked.
 - Some projects name their target only in AGENTS.md or ROADMAP.md, so the scan reads both.

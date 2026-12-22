@@ -7,6 +7,7 @@ import concurrent.futures, csv, datetime, json, os, pathlib, re, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE_REPO = os.environ.get("SITE_REPO", "digorpeptra/rebuild-commons")
+TODAY = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
 
 REPO_FIELDS = """nameWithOwner stargazerCount forkCount pushedAt isArchived url
  primaryLanguage{name} licenseInfo{spdxId}
@@ -120,22 +121,24 @@ def downloads(repo):
 
 
 def record(repos):
-    """Add a line per project to the history when a number changed, at most once a week, so that growth can be shown later."""
-    path, today = ROOT / "data/history.csv", datetime.date.today()
+    """Add a line per project to the history when a number changed, at most once a day: hosts only give totals.
+
+    A number read earlier (`read`) is not today's, so it is left out. The site's workflow keeps the file on the `history` branch.
+    """
+    path = ROOT / "data/history.csv"
     last = {}
     if path.exists():
         with path.open(encoding="utf-8", newline="") as lines:
             last = {row["repo"]: row for row in csv.DictReader(lines)}
     else:
         path.write_text("date,repo,stars,downloads\n", "utf-8", newline="\n")
-    week = (today - datetime.timedelta(days=6)).isoformat()
     with path.open("a", encoding="utf-8", newline="") as lines:
         out = csv.writer(lines, lineterminator="\n")
         for repo, x in repos.items():
             old = last.get(repo)
             now = x and [str(x["stars"]), "" if x["downloads"] is None else str(x["downloads"])]
-            if now and (not old or old["date"] < week and now != [old["stars"], old["downloads"]]):
-                out.writerow([x.get("read", today.isoformat()), repo, *now])
+            if now and x.get("read", TODAY) == TODAY and (not old or old["date"] < TODAY and now != [old["stars"], old["downloads"]]):
+                out.writerow([TODAY, repo, *now])
 
 
 def api(url):
@@ -169,7 +172,7 @@ def elsewhere(repo):
             "forks": node["forks_count"], "downloads": None,
             "last_push": node["last_activity_at" if gitlab else "updated_at"][:10], "archived": bool(node.get("archived")),
             "language": node.get("language") or None, "license": None if declared in ("", "OTHER") else declared,
-            "help_wanted": 0, "contributing_guide": False, "release": release, "read": datetime.date.today().isoformat()}
+            "help_wanted": 0, "contributing_guide": False, "release": release, "read": TODAY}
 
 
 def main():
@@ -177,7 +180,8 @@ def main():
                     for p in json.loads(f.read_text("utf-8"))["projects"]}, key=str.lower)
     result = {}
     hosted = [r for r in repos if r.count("/") > 1]
-    previous = json.loads((ROOT / "data/github.json").read_text("utf-8"))["repos"]
+    before = json.loads((ROOT / "data/github.json").read_text("utf-8"))
+    previous = before["repos"]
     # GitLab allows about ten anonymous reads an hour: the ones never read come first, then the oldest, until it says stop.
     for repo in sorted(hosted, key=lambda r: (previous.get(r) or {}).get("read", "")):
         try:
@@ -211,10 +215,12 @@ def main():
                 return downloads(repo)
             except SystemExit as error:  # one project must not stop the others: its last known number stays
                 print(error, file=sys.stderr)
-                return (previous.get(repo) or {}).get("downloads")
+                old = previous.get(repo) or {}
+                result[repo]["read"] = old.get("read", before["refreshed"])
+                return old.get("downloads")
         for repo, total in zip(released, pool.map(count, released)):
             result[repo]["downloads"] = total
-    out = {"refreshed": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"),
+    out = {"refreshed": TODAY,
            "repos": dict(sorted(result.items(), key=lambda x: x[0].lower())), "wishes": wishes()}
     (ROOT / "data/github.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", "utf-8", newline="\n")
     record(out["repos"])

@@ -114,6 +114,7 @@ a.name:hover { color: var(--link) }
 #index { display: block; padding: .25rem 1.5rem }
 #index :is(thead, tbody) { display: block }
 #index tr { display: grid; grid-template-columns: 1fr repeat(2, clamp(4.25rem, 8vw, 5.5rem)) clamp(5.5rem, 10vw, 7rem) clamp(6.75rem, 12vw, 8.5rem); gap: 0 1rem; position: relative }
+#index.followed tr { grid-template-columns: 1fr repeat(2, clamp(4rem, 7vw, 5.5rem)) repeat(2, clamp(5.25rem, 9vw, 7rem)) clamp(6.5rem, 11vw, 8.5rem) }
 #index td, #index thead th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums }
 #index thead tr { align-items: center; min-height: calc(var(--tap) + .5rem) }
 #index thead th { padding: 0 }
@@ -165,6 +166,7 @@ h2 + .rows { margin-top: .875rem }
 .one dd { overflow-wrap: anywhere }
 .one dd small, #list td small, #versus small { display: block }
 .one dd .none { font-size: inherit }
+.trend { color: var(--soft) }
 .one dd .code { display: none } /* the button above says it */
 
 .views { display: flex; padding: 2px; border-radius: 1.375rem; background: var(--panel) }
@@ -199,6 +201,8 @@ td a.source { text-decoration: underline; text-underline-offset: .2em }
 [data-view=list] #list tr > :is(th, .in-list) { flex: 0 0 100% }
 [data-view=list] #list .in-list { margin-bottom: .25rem; color: var(--ink); font-size: .9375rem }
 [data-view=list] #list th small { margin-left: .5rem }
+[data-view=list] #list .trend { display: inline; margin-left: .25rem }
+[data-view=list] #list .trend.in-table { display: none }
 [data-view=list] .change time::before { content: "Updated "; text-transform: none }
 [data-view=list] .change time { text-transform: lowercase }
 /* An icon in front of each fact, gray when the fact is missing or the last update is over 30 days old. The language wears its color on GitHub. */
@@ -217,7 +221,7 @@ td a.source { text-decoration: underline; text-underline-offset: .2em }
 [data-view=list] #list .release .get { max-width: 8.5rem }
 [data-view=list] #list .pick { position: absolute; right: 0; bottom: .375rem }
 [data-view=list] #list .child { --in: 2rem }
-[data-view=list] #list tr[hidden]:first-child ~ .child { --in: 0rem } /* its parent is filtered out: it stands on its own */
+[data-view=list] #list :is(.child:first-child, tr[hidden]:first-child ~ .child) { --in: 0rem } /* its parent is filtered out or sorted elsewhere: it stands on its own */
 
 /* Table: as wide as the window, it scrolls on its own under its heads and beside the names. */
 :root:not([data-view=list]) .scroll { margin-inline: calc(1.375rem - var(--gutter)); max-height: calc(100dvh - 4.5rem); overflow: auto; scroll-padding: 4rem 1rem 1rem 19.75rem; overscroll-behavior-x: contain }

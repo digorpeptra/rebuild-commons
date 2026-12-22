@@ -14,10 +14,33 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with: {python-version: "3.12"}
+      # The numbers of past days live on their own branch. Without them the job stops, so that they never start over.
+      - run: git fetch --depth 1 origin history && git show FETCH_HEAD:history.csv > data/history.csv
       - run: python scripts/refresh.py
       - run: python scripts/build.py
       - uses: actions/upload-pages-artifact@v5
         with: {path: dist}
+      - uses: actions/upload-artifact@v7
+        with: {name: history, path: data/history.csv, retention-days: 7}
+  # Only this job can write to the repository, and it runs none of its scripts.
+  history:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    concurrency: history
+    steps:
+      - uses: actions/checkout@v7
+        with: {ref: history}
+      - uses: actions/download-artifact@v8
+        with: {name: history, path: new}
+      - run: |
+          test "$(wc -l < new/history.csv)" -ge "$(wc -l < history.csv)"
+          mv new/history.csv history.csv
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history.csv
+          git diff --cached --quiet || { git commit -m "Numbers of $(date -u +%F)" && git push; }
   deploy:
     if: github.event_name != 'pull_request'
     needs: build
