@@ -1,0 +1,27 @@
+{
+  "name": "GoInterruptPolicy",
+  "vendor": "spddl",
+  "kind": "Device control",
+  "what": "Windows tool that sets interrupt affinity and priority for PCI devices.",
+  "keywords": [
+    "IRQ affinity",
+    "MSI mode",
+    "latency tweaking",
+    "affinité des interruptions",
+    "priorité IRQ",
+    "réduire la latence"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "vadyaravadim/interrupt-affinity-utility",
+      "name": "Interrupt Affinity Utility",
+      "summary": "PowerShell script that pins PCI device interrupts to chosen CPU cores on Windows, with registry undo files.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    }
+  ]
+}

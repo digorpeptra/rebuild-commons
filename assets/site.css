@@ -180,6 +180,8 @@ h2 + .rows { margin-top: .875rem }
 [data-view=list] .in-table, [data-view=table] .in-list, [data-view=list] #list .day, [data-view=list] #list td:has(.blank) { display: none }
 [data-view=list] #list .unit { display: inline }
 #list th .name { font-size: 1.125rem; line-height: 1.35 }
+/* An alternative is told apart by a word in a frame; a rebuild, the usual case, carries nothing. */
+small.kind.kind.kind { display: inline-block; margin-left: .375rem; padding: 0 .5rem; border: 1px solid var(--edge); border-radius: 1rem; color: var(--soft); font-size: .75rem; font-weight: 400; line-height: 1.25rem; vertical-align: .15em }
 .pick label { display: inline-flex; align-items: center; gap: .5rem; min-height: var(--tap); color: var(--soft); font-size: .875rem; cursor: pointer }
 .pick label:hover { color: var(--ink) }
 time { white-space: nowrap }
@@ -238,6 +240,7 @@ td a.source { text-decoration: underline; text-underline-offset: .2em }
 :root:not([data-view=list]) #list .pick label { min-height: 0; padding: .25rem .5rem .25rem 0 }
 :root:not([data-view=list]) .pick label span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
 :root:not([data-view=list]) #list th small { display: block }
+:root:not([data-view=list]) #list th small.kind.kind { width: fit-content; margin: .125rem 0 }
 :root:not([data-view=list]) #list .get, #versus .get, dd .get { display: inline; padding: 0; line-height: inherit; background: none; color: var(--link); font-weight: 400; font-size: inherit; white-space: normal; overflow-wrap: anywhere }
 .open { text-align: left; text-decoration: underline 1px var(--edge); text-underline-offset: .25em }
 .open > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden }

@@ -1,0 +1,36 @@
+{
+  "name": "cron",
+  "vendor": "Paul Vixie and Unix developers",
+  "kind": "Command line",
+  "what": "Daemon that runs commands on a time schedule on Unix-like systems.",
+  "keywords": [
+    "job scheduler",
+    "crontab",
+    "scheduled tasks",
+    "planificateur de tâches",
+    "tâches planifiées",
+    "exécution automatique"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "dshearer/jobber",
+      "name": "Jobber",
+      "summary": "Runs scheduled jobs on Unix-like systems, with execution history, error handling and failure reporting.",
+      "stage": "Not actively maintained",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    },
+    {
+      "repo": "PremoWeb/chadburn",
+      "name": "Chadburn",
+      "summary": "Job scheduler for Docker environments that runs commands in containers, configured by INI files or labels.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Rebuild Commons
 
-A community-run map of open-source rebuilds of existing software, grouped by the software they replace.
+A community-run map of open-source rebuilds of existing software and alternatives to it, grouped by the software they replace.
 
 **Site: https://digorpeptra.github.io/rebuild-commons/**
 

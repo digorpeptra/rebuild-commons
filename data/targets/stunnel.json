@@ -1,0 +1,26 @@
+{
+  "name": "stunnel",
+  "vendor": "Michał Trojnara",
+  "kind": "Security and network",
+  "what": "Proxy that adds TLS encryption to existing client and server connections.",
+  "keywords": [
+    "SSL wrapper",
+    "secure legacy services",
+    "tunnel chiffré",
+    "chiffrement SSL",
+    "sécuriser une connexion"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "hannesm/tlstunnel-lwt",
+      "name": "tlstunnel",
+      "summary": "TLS reverse proxy in OCaml that rejects connections lacking secure renegotiation or using SSL 3.",
+      "stage": "Deprecated",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    }
+  ]
+}

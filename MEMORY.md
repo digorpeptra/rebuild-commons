@@ -18,7 +18,7 @@
 
 ## State (2026-12-22)
 
-- 652 software, 1,225 projects: 21 curated (Outlook, Power BI), the others sorted by AI (`auto`).
+- 1,184 software, 2,300 projects, 915 of them alternatives: 21 curated (Outlook, Power BI), the others sorted by AI (`auto`).
   Error rate on samples: 20% before the rework (14 of 70), 2.5% after (2 of 80, plus 3 doubtful).
 - Daily, `.github/workflows/site.yml`: `refresh.py` (stars, downloads, releases, votes), build, deploy, save the history. No AI.
 - Weekly, on the owner's PC: `scan.py`, `refresh.py`, `build.py`. The owner validates before any commit or push.
@@ -28,19 +28,23 @@
 - History of stars and downloads: `history.csv` on the `history` branch, one line per project and day when a number changed,
   written by the daily workflow since 2026-12-22. `data/history.csv` is a git-ignored copy. A missed day means no 7-day
   figures a week later, for one day. First 7-day figures: 2026-12-29.
-- Never listed: leaked or decompiled code, original artwork, no source code, mere "alternative to X".
+- Two kinds (owner, 2026-12-22): rebuilds, and alternatives with their own design (`"alternative": true`), always told apart on
+  the site. An alternative must name what it replaces and have 5 stars; tools like T3 Code were placed by hand on `codex-app`
+  with a note saying that they do not name it.
+- Never listed: leaked or decompiled code, original artwork, no source code.
   Claude Code rebuilds are only added by hand, because its source leaked.
 - Some projects name their target only in AGENTS.md or ROADMAP.md, so the scan reads both.
-- 375 "alternative to" projects are set aside in `.scan/review.json` (`only_alternative`), pending the owner.
 - GitLab allows few anonymous reads and Codeberg refuses automated search: respect both, never work around.
 - `keywords` (English and French) feed the home search through `data-keywords`; they are never page text.
-- Backlog: about 155 model calls, two or three weekly runs.
+- Backlog: about 104 review calls, two weekly runs. Projects for products the model does not know yet (Grok Bot, OpenAI Skydive) wait.
+- `refresh.py` groups projects with up to 30 releases in one query: 352 single reads for 2,300 projects. GitHub Actions allows 1,000 an
+  hour for the repository, so more than two pushes within an hour can make a deployment fail; rerun its failed job later.
 
 ## Interface and search engines
 
 - Design rules: [docs/design.md](docs/design.md).
 - Home order (owner): most downloads first. Never presented as a quality ranking.
-- All facts are in the HTML; `site.js` only filters, sorts and draws the charts. Home page: 129 KB gzipped.
+- All facts are in the HTML; `site.js` only filters, sorts and draws the charts. Home page: 231 KB gzipped.
 - Pages with one unreviewed project are `noindex` and left out of the sitemap (`indexed` in `build.py`).
 - `build.py` stops when a GitHub project has no facts: run `refresh.py` after `scan.py`.
 - Not tested: Safari, Firefox, screen reader, real phone.

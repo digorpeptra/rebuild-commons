@@ -1,0 +1,35 @@
+{
+  "name": "Logitech Options+",
+  "vendor": "Logitech",
+  "kind": "Device control",
+  "what": "Settings app for customizing Logitech mice and keyboards.",
+  "keywords": [
+    "mouse settings",
+    "button remapping",
+    "réglages souris",
+    "configuration clavier",
+    "personnaliser les boutons"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "TomBadash/Mouser",
+      "name": "Mouser",
+      "summary": "Local app that remaps buttons and adjusts settings on Logitech HID++ mice without an account or cloud.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    },
+    {
+      "repo": "AprilNEA/OpenLogi",
+      "name": "OpenLogi",
+      "summary": "Local app in Rust that configures Logitech mice, keyboards and webcams, with no account or telemetry.",
+      "stage": "Not yet stable",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    }
+  ]
+}

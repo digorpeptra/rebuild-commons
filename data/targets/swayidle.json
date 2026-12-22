@@ -1,0 +1,27 @@
+{
+  "name": "swayidle",
+  "vendor": "Sway project",
+  "kind": "Desktop and windows",
+  "what": "Runs commands when a Wayland session is idle, sleeping or locked.",
+  "keywords": [
+    "idle daemon",
+    "auto lock",
+    "screen timeout",
+    "inactivité",
+    "verrouillage automatique",
+    "mise en veille"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "fishman/wlsleephandler-rs",
+      "name": "wlsleephandler-rs",
+      "summary": "Wayland idle, sleep and lock event daemon in Rust, configured with Lua scripts.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    }
+  ]
+}

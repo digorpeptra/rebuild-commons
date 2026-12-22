@@ -1,0 +1,36 @@
+{
+  "name": "pt-query-digest",
+  "vendor": "Percona",
+  "kind": "Databases and servers",
+  "what": "Tool that analyzes MySQL query logs and ranks queries in reports.",
+  "keywords": [
+    "slow query log",
+    "SQL profiling",
+    "query performance",
+    "requêtes lentes",
+    "analyse de requêtes",
+    "optimisation SQL"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "devops-works/dw-query-digest",
+      "name": "dw-query-digest",
+      "summary": "Command-line analyzer that aggregates MySQL slow query logs into statistics reports.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    },
+    {
+      "repo": "matsuu/go-mysql-query-digest",
+      "name": "go-mysql-query-digest",
+      "summary": "Go tool that digests MySQL slow query logs into ranked query statistics.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    }
+  ]
+}

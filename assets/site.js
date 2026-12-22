@@ -198,6 +198,7 @@ if (list) {
   const members = families.map(family => [...family.rows]);
   const alone = rows.map(() => make("tbody", { role: "rowgroup" })); // by any other value, each project has its own place
   const name = row => row.querySelector(".name").textContent;
+  const kindOf = row => row.querySelector(".kind") ? "Alternative" : "Rebuild";
   const box = row => row.querySelector(".pick input");
   const fact = (row, label) => row.querySelector(`[data-label="${CSS.escape(label)}"]`);
   const filters = $("filters"), versus = $("versus");
@@ -244,6 +245,8 @@ if (list) {
       : row.matches(".child") ? "No" : "Yes");
     const system = filters.system.value;
     const license = filters.license.value;
+    const kind = filters.kind?.value;
+    if (kind) tests.push(row => kindOf(row) === kind ? "Yes" : "No");
     if (system) tests.push(row => fact(row, "Systems").textContent.split(", ").includes(system) ? "Yes" : "Not stated");
     if (license) tests.push(row => fact(row, "License").textContent.split(" or ").includes(license) ? "Yes" : "No");
 
@@ -268,7 +271,7 @@ if (list) {
 
     // The active filters stay visible while the panel is closed.
     const after = undo => () => { undo(); update(); $("filter").focus(); };
-    chips([...[filters.system, filters.license].filter(choice => choice.value).map(choice => chip(choice.value, after(() => { choice.value = ""; }))),
+    chips([...[filters.system, filters.kind, filters.license].filter(choice => choice?.value).map(choice => chip(choice.selectedOptions[0].textContent, after(() => { choice.value = ""; }))),
       ...active.map(input => chip(input.value, after(() => { input.checked = false; })))], after(() => filters.reset()));
   }
   const update = () => { arrange(); say($("rebuilds").textContent); };
@@ -323,13 +326,14 @@ if (list) {
       return make("th", { role: "columnheader", scope: "col" }, heading, " ", remove);
     });
     const lines = heads.slice(2).map(head => [head.textContent, "plain" in head.dataset]);
-    lines.splice(1, 0, ["Note", true], ["Based on", false]);
+    lines.splice(1, 0, ["Kind", false], ["Note", true], ["Based on", false]);
     const body = make("tbody", { role: "rowgroup" }, ...lines.map(([label, plain]) => {
       const cells = picked.map(row => {
         const source = fact(row, label);
         const nodes = source ? [...(source.querySelector("[popover]") || source).childNodes].map(node => node.cloneNode(true)) : [];
         const cell = make("td", { role: "cell", className: label === "Based on" && source ? "derived" : "" }, ...nodes);
         if (label === "Based on" && !source) cell.append("Independent");
+        if (label === "Kind" && !source) cell.append("Rebuild");
         cell.dataset.label = name(row);
         return cell;
       });

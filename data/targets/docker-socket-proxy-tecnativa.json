@@ -1,0 +1,27 @@
+{
+  "name": "docker-socket-proxy (Tecnativa)",
+  "vendor": "Tecnativa",
+  "kind": "Security and network",
+  "what": "Proxy that restricts which Docker API calls reach the Docker socket.",
+  "keywords": [
+    "API filtering",
+    "container security",
+    "socket hardening",
+    "filtrage d'API",
+    "sécurité des conteneurs",
+    "restriction d'accès"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "wollomatic/socket-proxy",
+      "name": "socket-proxy",
+      "summary": "Unix socket proxy, often for the Docker socket, that filters API calls with per-method regex allowlists.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    }
+  ]
+}

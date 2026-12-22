@@ -1,0 +1,27 @@
+{
+  "name": "auditd",
+  "vendor": "Linux Audit project",
+  "kind": "Security and network",
+  "what": "Linux daemon that records kernel security audit events.",
+  "keywords": [
+    "audit logging",
+    "system call monitoring",
+    "compliance logs",
+    "journal d'audit",
+    "surveillance système",
+    "traçabilité"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "slackhq/go-audit",
+      "name": "go-audit",
+      "summary": "Linux audit daemon that outputs JSON and can write to syslog, files, Graylog2 or stdout.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    }
+  ]
+}

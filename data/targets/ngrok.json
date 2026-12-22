@@ -1,0 +1,45 @@
+{
+  "name": "ngrok",
+  "vendor": "ngrok",
+  "kind": "Security and network",
+  "what": "Tunneling service that gives local servers a public URL.",
+  "keywords": [
+    "localhost tunnel",
+    "webhook testing",
+    "expose local port",
+    "tunnel localhost",
+    "tester des webhooks",
+    "exposer un serveur"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "andydunstall/piko",
+      "name": "Piko",
+      "summary": "Tunneling reverse proxy that runs as a cluster for production traffic and is hosted on Kubernetes.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    },
+    {
+      "repo": "vitobotta/docker-tunnel",
+      "name": "docker-tunnel",
+      "summary": "Docker containers that expose a local web app to the Internet through a reverse SSH tunnel on your server.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    },
+    {
+      "repo": "deco-cx/warp",
+      "name": "Warp",
+      "summary": "Gives locally running HTTP servers a public URL through a self-hosted server, written for Deno.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    }
+  ]
+}

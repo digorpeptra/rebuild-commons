@@ -1,0 +1,33 @@
+{
+  "name": "Pterodactyl Wings",
+  "vendor": "Pterodactyl",
+  "kind": "Databases and servers",
+  "what": "Daemon that runs game servers in containers for the Pterodactyl panel.",
+  "keywords": [
+    "server node",
+    "Docker game hosting",
+    "serveur de jeux",
+    "hébergement de jeux",
+    "démon de serveur"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "calagopus/wings",
+      "name": "Calagopus Wings",
+      "summary": "Rust version of Pterodactyl Wings that aims for full API compatibility and adds features.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    },
+    {
+      "repo": "pyrohost/alerion",
+      "name": "Alerion",
+      "summary": "Cross-platform Rust successor to the Wings daemon used by Pterodactyl and Pelican; development has ceased.",
+      "stage": "Deprecated",
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

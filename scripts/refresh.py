@@ -14,7 +14,7 @@ REPO_FIELDS = """nameWithOwner stargazerCount forkCount pushedAt isArchived url
  help:issues(states:OPEN,labels:["good first issue","help wanted"]){totalCount}
  cargo:object(expression:"HEAD:Cargo.toml"){... on Blob{text}}
  contributing:object(expression:"HEAD:CONTRIBUTING.md"){id}
- releases(first:1,orderBy:{field:CREATED_AT,direction:DESC}){nodes{
+ releases(first:1,orderBy:{field:CREATED_AT,direction:DESC}){totalCount nodes{
   tagName isPrerelease publishedAt url releaseAssets(first:100){nodes{name}}}}"""
 
 # Checksums, signatures and update manifests: fetched by programs, so they are not counted as downloads.
@@ -111,13 +111,37 @@ def wishes():
     return sorted(found, key=lambda w: -w["votes"])
 
 
+FEW = 30  # releases: up to there, many projects are read in one query. GitHub Actions allows 1,000 single reads an hour
+
+
+def total(files):
+    """Downloads of (name, count) pairs, or None without files."""
+    counts = [n for name, n in files if not re.search(SIDE_FILES, name, re.I)]
+    return sum(counts) if counts else None
+
+
+def few_downloads(batch):
+    """Downloads of projects with few releases. One with a very large release is left out, to be read on its own."""
+    fields = f"releases(first:{FEW}){{nodes{{releaseAssets(first:100){{totalCount nodes{{name downloadCount}}}}}}}}"
+    parts = [f"r{i}:repository(owner:{json.dumps(r.split('/')[0])},name:{json.dumps(r.split('/')[1])}){{{fields}}}" for i, r in enumerate(batch)]
+    try:
+        data = graphql("query{" + " ".join(parts) + "}")
+    except TooLarge:
+        return few_downloads(batch[::2]) | few_downloads(batch[1::2]) if len(batch) > 1 else {}
+    found = {}
+    for i, repo in enumerate(batch):
+        assets = [r["releaseAssets"] for r in data[f"r{i}"]["releases"]["nodes"]] if data[f"r{i}"] else None
+        if assets is not None and all(a["totalCount"] <= 100 for a in assets):
+            found[repo] = total((x["name"], x["downloadCount"]) for a in assets for x in a["nodes"])
+    return found
+
+
 def downloads(repo):
     """Downloads of the files of the 100 latest releases, or None without files."""
     run = subprocess.run(["gh", "api", f"repos/{repo}/releases?per_page=100"], capture_output=True, text=True, encoding="utf-8")
     if run.returncode:
         raise SystemExit(f"Could not read the releases of {repo}: {run.stderr.strip()}")
-    files = [a["download_count"] for r in json.loads(run.stdout) for a in r["assets"] if not re.search(SIDE_FILES, a["name"], re.I)]
-    return sum(files) if files else None
+    return total((a["name"], a["download_count"]) for r in json.loads(run.stdout) for a in r["assets"])
 
 
 def record(repos):
@@ -191,6 +215,7 @@ def main():
             break
     result.update({r: previous[r] for r in hosted if r not in result and r in previous})
     github = [r for r in repos if r.count("/") == 1]
+    few = []
 
     def read(batch):
         parts = []
@@ -203,12 +228,16 @@ def main():
             if len(batch) == 1:
                 raise
             return read(batch[::2]) | read(batch[1::2])
+        few.extend(repo for i, repo in enumerate(batch) if data[f"r{i}"] and 0 < data[f"r{i}"]["releases"]["totalCount"] <= FEW)
         return {repo: facts(data[f"r{i}"]) for i, repo in enumerate(batch)}
 
     with concurrent.futures.ThreadPoolExecutor(6) as pool:
         for found in pool.map(read, [github[i:i + 25] for i in range(0, len(github), 25)]):
             result.update(found)
-        released = [r for r in github if result[r] and result[r]["release"]]
+        counted = {}
+        for found in pool.map(few_downloads, [few[i:i + 5] for i in range(0, len(few), 5)]):
+            counted.update(found)
+        released = [r for r in github if result[r] and result[r]["release"] and r not in counted]
 
         def count(repo):
             try:
@@ -218,13 +247,13 @@ def main():
                 old = previous.get(repo) or {}
                 result[repo]["read"] = old.get("read", before["refreshed"])
                 return old.get("downloads")
-        for repo, total in zip(released, pool.map(count, released)):
-            result[repo]["downloads"] = total
+        for repo, n in [*counted.items(), *zip(released, pool.map(count, released))]:
+            result[repo]["downloads"] = n
     out = {"refreshed": TODAY,
            "repos": dict(sorted(result.items(), key=lambda x: x[0].lower())), "wishes": wishes()}
     (ROOT / "data/github.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", "utf-8", newline="\n")
     record(out["repos"])
-    print(f"{len(result)} projects refreshed, {len(out['wishes'])} wishes")
+    print(f"{len(result)} projects refreshed ({len(released)} read one by one), {len(out['wishes'])} wishes")
 
 
 if __name__ == "__main__":

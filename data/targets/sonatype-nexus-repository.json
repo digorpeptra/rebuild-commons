@@ -1,0 +1,34 @@
+{
+  "name": "Sonatype Nexus Repository",
+  "vendor": "Sonatype",
+  "kind": "Developer tools",
+  "what": "Repository manager that stores and proxies build artifacts and packages.",
+  "keywords": [
+    "package registry",
+    "Maven proxy",
+    "dépôt d'artefacts",
+    "registre de paquets",
+    "gestionnaire de binaires"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "GlobalArtInc/astrum-repository",
+      "name": "Astrum Repository",
+      "summary": "Self-hosted artifact repository manager in Rust that hosts, proxies and groups over 30 package formats.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    },
+    {
+      "repo": "nexspence/nexspence",
+      "name": "Nexspence",
+      "summary": "Self-hosted artifact repository manager in one Go binary that exposes the Nexus REST API.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}

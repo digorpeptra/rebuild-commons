@@ -1,0 +1,27 @@
+{
+  "name": "No-IP",
+  "vendor": "No-IP",
+  "kind": "Security and network",
+  "what": "Dynamic DNS service that points a hostname at a changing IP address.",
+  "keywords": [
+    "DDNS",
+    "dynamic domain name",
+    "remote access",
+    "DNS dynamique",
+    "nom de domaine",
+    "accès à distance"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "devrim/cloudflare-noip",
+      "name": "Cloudflare NoIP Alternative",
+      "summary": "Script run on a schedule that keeps Cloudflare DNS records pointed at your machine's current IP address.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    }
+  ]
+}

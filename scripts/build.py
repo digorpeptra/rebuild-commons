@@ -17,6 +17,7 @@ ORIGINS = "Stars, downloads, releases and dates come from GitHub, GitLab and Cod
 DATA_LICENSE = "https://creativecommons.org/licenses/by/4.0/"
 CREDIT = f"Data under CC BY 4.0 ({DATA_LICENSE}): credit Rebuild Commons ({BASE}/) and say if you changed it."
 AUTO = "Entries marked “Sorted automatically” were read and grouped by an AI model, and no person has reviewed them."
+MEANING = "A rebuild does the job the way the original does; an alternative has a design of its own."
 AUTO_FIELD = "`auto` is the date an AI model sorted the entry from its README; no person has reviewed it."
 WORDS = {"yes": "Yes", "partial": "Partial", "no": "No", "info": "", None: "Not stated"}
 # The colors GitHub gives to the most common languages here (github-linguist, languages.yml). The others get a gray dot.
@@ -143,18 +144,26 @@ def short(n):
     return str(n)
 
 
+def kinds(t):
+    """How many projects rebuild the software, and how many replace it with a design of their own."""
+    others = sum(bool(p.get("alternative")) for p in t["projects"])
+    rebuilds = len(t["projects"]) - others
+    return " and ".join(filter(None, [rebuilds and count(rebuilds, "rebuild"), others and count(others, "alternative")]))
+
+
+def mixed(t):
+    return len({bool(p.get("alternative")) for p in t["projects"]}) > 1
+
+
 def tally(t):
-    originals = [p for p in t["projects"] if not p.get("based_on")]
-    derived = len(t["projects"]) - len(originals)
-    text = f"{count(len(originals), 'independent rebuild')}"
-    if derived:
-        text += f" and {derived} based on another"
+    derived = sum(bool(p.get("based_on")) for p in t["projects"])
+    text = kinds(t) + (f", {derived} of them based on another" if derived else "")
     ready = sum(map(downloadable, t["projects"]))
     return text + f". {ready} {'has' if ready == 1 else 'have'} downloads."
 
 
 def families(t):
-    """Each independent rebuild followed by the projects based on it."""
+    """Each independent project followed by the projects based on it."""
     groups = []
     for p in t["projects"]:
         groups[-1].append(p) if p.get("based_on") else groups.append([p])
@@ -189,7 +198,7 @@ def phrase(t):
 
 def headline(t):
     n = len(t["projects"])
-    return f"{phrase(t)}: {t['projects'][0]['name']}" if n == 1 else f"{phrase(t)}: {n} rebuilds compared"
+    return f"{phrase(t)}: {t['projects'][0]['name']}" if n == 1 else f"{phrase(t)}: {n} projects compared"
 
 
 def some(names):
@@ -202,8 +211,8 @@ def outline(t):
     """Page description: the project's own summary, or the names of the projects."""
     names = [p["name"] for p in t["projects"]]
     if len(names) == 1:
-        return f"{names[0]}, a rebuild of {t['name']}. {t['projects'][0]['summary']}"
-    return f"{some(names)}: compare {len(names)} rebuilds of {t['name']} by platform, license, latest release and activity."
+        return f"{names[0]}, {'an alternative to' if t['projects'][0].get('alternative') else 'a rebuild of'} {t['name']}. {t['projects'][0]['summary']}"
+    return f"{some(names)}: compare {len(names)} replacements for {t['name']} by platform, license, latest release and activity."
 
 
 SITE = {"@type": "WebSite", "@id": f"{BASE}/#site", "name": "Rebuild Commons", "url": f"{BASE}/", "inLanguage": "en",
@@ -212,8 +221,8 @@ SITE = {"@type": "WebSite", "@id": f"{BASE}/#site", "name": "Rebuild Commons", "
 
 def catalogue_data(targets):
     return [SITE, {
-        "@type": "Dataset", "@id": f"{BASE}/#catalogue", "name": "Rebuild Commons catalogue of software rebuilds", "url": f"{BASE}/",
-        "description": f"{count(sum(len(t['projects']) for t in targets), 'project')} that rebuild {len(targets):,} existing programs and services, with license, "
+        "@type": "Dataset", "@id": f"{BASE}/#catalogue", "name": "Rebuild Commons catalogue of software rebuilds and alternatives", "url": f"{BASE}/",
+        "description": f"{count(sum(len(t['projects']) for t in targets), 'project')} that rebuild or replace {len(targets):,} existing programs and services, with license, "
                        f"platforms, releases and activity. {CAVEAT} {AUTO}",
         "license": DATA_LICENSE, "isAccessibleForFree": True, "creator": {"@id": f"{BASE}/#publisher"},
         "dateModified": max(map(modified, targets)),
@@ -232,7 +241,7 @@ def target_data(t):
         "@type": "CollectionPage", "@id": url, "url": url, "name": headline(t), "description": " ".join(filter(None, [outline(t), CAVEAT, unreviewed(t)])),
         "isPartOf": {"@id": SITE["@id"]}, "license": DATA_LICENSE, "dateModified": modified(t),
         "about": {"@type": "SoftwareApplication", "name": t["name"], "description": t["what"]},
-        "mainEntity": {"@type": "ItemList", "name": f"Rebuilds of {t['name']}", "numberOfItems": len(t["projects"]),
+        "mainEntity": {"@type": "ItemList", "name": f"Replacements for {t['name']}", "numberOfItems": len(t["projects"]),
                        "itemListElement": [{"@type": "ListItem", "position": i, "item": project(p)} for i, p in enumerate(t["projects"], 1)]}}, {
         "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Rebuild Commons", "item": f"{BASE}/"},
@@ -342,7 +351,7 @@ def home(targets, wishes, refreshed):
     columns = {"software": "Software", "projects": "Projects", "stars": "Stars", "downloads": "Downloads", **({"recent": "Last 7 days"} if followed else {}), "updated": "Last update"}
     heads = "".join(f'<th role="columnheader" scope="col" data-key="{key}"{' aria-sort="descending"' if key == "downloads" else ""}>{x}</th>' for key, x in columns.items())
     body = f"""<div class="hero"><h1>Who is already rebuilding it?</h1>
-<p>Open-source rebuilds of the software you know, side by side.</p>
+<p>Open-source rebuilds and alternatives, side by side.</p>
 <search class="js"><input id="q" type="search" aria-label="Search software or projects" placeholder="Search software or projects" aria-keyshortcuts="/" autocomplete="off" spellcheck="false"></search></div>
 <div id="charts" class="charts js">
 {chart("category", "Category")}
@@ -360,7 +369,7 @@ def home(targets, wishes, refreshed):
 {f'<p class="fine">{unread:,} of {count(len(projects), "project")} were sorted automatically by an AI model and not reviewed by a person. <a href="about/#entries">How entries are made</a></p>' if unread else ""}</section>
 {wanted("Wanted", "Is the software you want rebuilt missing here? Suggest it.", wishes, "Suggest software")}"""
     return page("Open-source alternatives by original software: Rebuild Commons",
-                f"Find open-source rebuilds of {len(targets):,} existing programs and services, grouped by the software they replace. Compare platforms, licenses and releases.",
+                f"Find open-source rebuilds of and alternatives to {len(targets):,} existing programs and services, grouped by the software they replace. Compare platforms, licenses and releases.",
                 body, "", 0, ORIGINS,
                 '<link rel="alternate" type="application/json" href="catalog.json">\n<link rel="alternate" type="text/markdown" href="catalog.md">\n',
                 catalogue_data(targets))
@@ -439,6 +448,8 @@ def project_row(p, t, facts, most):
     # Explicit roles keep the table a table for screen readers once CSS stacks it.
     name, parent = e(p["name"]), p.get("based_on")
     title = project_name(p)
+    if p.get("alternative"):
+        title += ' <small data-label="Kind" class="kind">Alternative</small>'
     if parent:
         title += f' <small>Based on <span data-label="Based on">{e(t["names"][parent])}</span></small>'
     if p.get("auto") and not all(x.get("auto") for x in t["projects"]):
@@ -464,7 +475,7 @@ def one_project(p, facts):
     note = f'<p class="note">{e(p["note"])}</p>' if p.get("note") else ""
     rows = "".join(f"<div><dt>{e(label)}</dt><dd{f' class="fact" data-label="{e(label)}"' if "fact" in classes else ""}>{cell(p)[0]}</dd></div>"
                    for label, classes, _, cell in facts if label != "What it does")
-    return f"""<article class="panel one"><div><h2>{project_name(p)}</h2><p>{e(p["summary"])}</p>{note}</div>
+    return f"""<article class="panel one"><div><h2>{project_name(p)}{' <small class="kind">Alternative</small>' if p.get("alternative") else ""}</h2><p>{e(p["summary"])}</p>{note}</div>
 <div class="buttons">{buttons}</div>
 <dl>{rows}</dl></article>"""
 
@@ -486,6 +497,7 @@ def all_projects(t, facts):
 <form id="filters" class="glass" popover aria-label="Filter">
 <label><span>Sort by</span><select name="sort"></select></label>
 <label><span>Runs on</span><select name="system"><option value="">Any system</option>{options(stated)}</select></label>
+{'<label><span>Kind</span><select name="kind"><option value="">Rebuilds and alternatives</option><option value="Rebuild">Rebuilds</option><option value="Alternative">Alternatives</option></select></label>' if mixed(t) else ""}
 <label><span>License</span><select name="license"><option value="">Any license</option>{options(licenses)}</select></label>
 {f'<fieldset><legend>Answers yes to</legend>{"".join(check("yes", q) for q in t["graded"].values())}</fieldset>' if t["graded"] else ""}
 <fieldset><legend>Only</legend>{check("downloads", "With downloads")}{check("independent", "Independent")}</fieldset></form>
@@ -527,7 +539,7 @@ def target_page(t, targets, refreshed):
     body = f"""<nav class="path" aria-label="Breadcrumb"><ol role="list"><li><a href="../../">Software</a></li><li><a href="{e(category(t))}">{e(t["kind"])}</a></li><li aria-current="page">{e(t["name"])}</li></ol></nav>
 <h1>{e(phrase(t))}</h1>
 <p class="lead">{e(t['what'])} Made by {e(t['vendor'])}.</p>
-<p class="fine">{count(len(names), "project")} rebuild{"s" if single else ""} {e(t["name"])}: {e(some(names))}. {disclosure(t)}</p>
+<p class="fine">{kinds(t)}: {e(some(names))}. {MEANING if any(p.get("alternative") for p in t["projects"]) else ""} {disclosure(t)}</p>
 {one_project(t["projects"][0], facts) if single else all_projects(t, facts)}
 {wanted("Wanted features", f"Is a feature you need missing in {'this project' if single else 'these projects'}? Suggest it.", t["wishes"], "Suggest a feature")}
 {related(t, targets)}"""
@@ -542,10 +554,13 @@ def about_page(targets, refreshed):
     lists = dict.fromkeys("/".join(url.split("/")[3:5]) for url in [INDEX, *LISTS])
     credit = "".join(f'<li><a href="https://github.com/{x}">{x}</a></li>' for x in lists)
     body = f"""<article class="prose"><h1>About Rebuild Commons</h1>
-<p class="lead">A catalogue of open-source projects that rebuild existing software, grouped by the software they replace.</p>
-<p>Many people rebuild the same program without knowing about each other. Here you can see who is already on it, use or join a project before starting another one, and say what is still missing. The catalogue holds {len(targets):,} programs and services, and {count(len(projects), "project")} that rebuild them. It covers applications, command-line tools, services and systems. Games, hardware and code libraries are left out.</p>
+<p class="lead">A catalogue of open-source projects that rebuild existing software or offer an alternative to it, grouped by the software they replace.</p>
+<p>Many people rebuild the same program without knowing about each other. Here you can see who is already on it, use or join a project before starting another one, and say what is still missing. The catalogue holds {len(targets):,} programs and services, and {count(len(projects), "project")}. It covers applications, command-line tools, services and systems. Games, hardware and code libraries are left out.</p>
+<h2 id="kinds">Rebuilds and alternatives</h2>
+<p>A rebuild is new code that does the job of one named program, the way that program does it: a rewrite, a clone or a compatible replacement. An alternative can be used instead of that program but has a design of its own. Alternatives carry that word next to their name, and each page can show one kind only. {sum(bool(p.get("alternative")) for p in projects):,} projects are alternatives.</p>
+<p>An alternative is listed when it names the software it replaces. A few that do not name it were placed by hand because they do the same job, and their entry says so.</p>
 <h2 id="entries">How entries are made</h2>
-<p>A script reads the lists credited below and searches GitHub and GitLab for words such as “clean-room”, “reimplementation of” and “drop-in replacement for”. A project found only by a search needs at least {MIN_STARS} stars. An AI model sets aside what is not a rebuild. Another one reads the README of each project kept, then writes its name, its one-sentence description and its stage, and names the software it rebuilds, with its maker and category.</p>
+<p>A script reads the lists credited below and searches GitHub and GitLab for words such as “clean-room”, “reimplementation of”, “drop-in replacement for” and “alternative to”. A project found only by a search needs at least {MIN_STARS} stars. An AI model sets aside what is neither a rebuild nor an alternative. Another one reads the README of each project kept, then writes its name, its one-sentence description and its stage, and names the software it replaces, with its maker and category.</p>
 <p>No person reviews these automatic entries, and mistakes happen. Today they are {sum(bool(p.get("auto")) for p in projects):,} of {count(len(projects), "project")}, and every page that shows one says so.</p>
 <p>Descriptions, stages and answers about features are what the projects say about themselves. Rebuild Commons does not verify them, scan downloads or judge legality. This includes claims such as “clean-room”.</p>
 <p>Stars, downloads, licenses, releases and dates come from GitHub, GitLab and Codeberg. Downloads add up the files of a project’s 100 latest releases on GitHub; the other hosts are not counted. “In 7 days” compares today’s total with the total of 7 days ago, read once a day; it is left out when a total went down. In the list of software, stars and downloads are the totals of the projects. The list starts with the most downloads. These numbers tell how known a project is, not how good it is: nothing here ranks projects by quality.</p>
@@ -573,6 +588,7 @@ def markdown(t, refreshed):
     for p in t["projects"]:
         g = p["github"]
         lines += [f"## {p['name']}", "", p["summary"], "", f"- Repository: {address(p['repo'])}"]
+        lines.append(f"- Kind: {'alternative' if p.get('alternative') else 'rebuild'}")
         if p.get("based_on"):
             lines.append(f"- Based on: {t['names'][p['based_on']]} ({address(p['based_on'])})")
         lines.append(f"- Stage, by its own account: {p['stage'] or 'not stated'}")
@@ -600,7 +616,7 @@ def markdown(t, refreshed):
 def index_line(t):
     names = [p["name"] for p in t["projects"]]
     more = f" and {len(names) - 5} more" if len(names) > 5 else ""
-    return f"- [{t['name']}]({BASE}/targets/{t['slug']}/index.md): {t['what']} {count(len(names), 'rebuild')}: {', '.join(names[:5])}{more}.{' Sorted automatically.' if unreviewed(t) else ''}"
+    return f"- [{t['name']}]({BASE}/targets/{t['slug']}/index.md): {t['what']} {kinds(t)}: {', '.join(names[:5])}{more}.{' Sorted automatically.' if unreviewed(t) else ''}"
 
 
 def catalogue_markdown(targets, refreshed):
@@ -633,8 +649,9 @@ def main():
         write(folder + "data.json", dump({**about, **clean}))
     write("catalog.json", dump({**about, "targets": public, "wanted_software": new_wishes}))
     write("llms.txt", "\n".join([
-        "# Rebuild Commons", "", "> Open-source rebuilds of existing software, grouped by the software they replace.", "",
+        "# Rebuild Commons", "", "> Open-source rebuilds of existing software and alternatives to it, grouped by the software they replace.", "",
         CAVEAT, CREDIT, "In JSON, a missing answer or a null value means unknown, not no. `based_on` marks a project derived from another.",
+        MEANING + " In JSON, `alternative` is true for the second kind and missing for a rebuild.",
         "An answer is true, false, or an object with `value` (yes, partial, no, or info for a description), `text` and `source`.",
         "`platforms` lists the systems stated in a project's documentation and takes precedence over those of its release files.",
         "`stars_7d` and `downloads_7d` are what was gained in 7 days: missing under 7 days of history, null when unknown.",
@@ -643,7 +660,7 @@ def main():
         "Before starting a new rebuild, check the target's page for a project to join.", "", "## Data", "",
         f"- [All {len(targets):,} software by category]({BASE}/catalog.md): look here for a software missing below",
         f"- [Full catalogue as JSON]({BASE}/catalog.json)",
-        f"- [Suggest a project or a correction]({ADD})", "", "## Software with several rebuilds, or reviewed by a person", ""]
+        f"- [Suggest a project or a correction]({ADD})", "", "## Software with several projects, or reviewed by a person", ""]
         + [index_line(t) for t in targets if indexed(t)]) + "\n")
     write("catalog.md", catalogue_markdown(targets, refreshed))
     write("googleb9fb7c05318dfc9b.html", "google-site-verification: googleb9fb7c05318dfc9b.html")  # Search Console: must stay

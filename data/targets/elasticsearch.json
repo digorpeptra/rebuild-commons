@@ -1,0 +1,44 @@
+{
+  "name": "Elasticsearch",
+  "vendor": "Elastic",
+  "kind": "Databases and servers",
+  "what": "Distributed search and analytics engine for indexing and querying documents.",
+  "keywords": [
+    "full-text search",
+    "log search",
+    "recherche plein texte",
+    "moteur d'indexation",
+    "analyse de logs"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "SurgicalSteel/elasthink",
+      "name": "elasthink",
+      "summary": "Go search service for small document sets that keeps its inverted index in Redis.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    },
+    {
+      "repo": "zincsearch/zincsearch",
+      "name": "ZincSearch",
+      "summary": "Lightweight full-text search engine in Go with a web UI and Elasticsearch-compatible ingestion APIs.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    },
+    {
+      "repo": "valeriansaliou/sonic",
+      "name": "Sonic",
+      "summary": "Lightweight schema-less search backend that returns object identifiers rather than documents.",
+      "stage": "Undergoing rework",
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    }
+  ]
+}

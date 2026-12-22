@@ -1,0 +1,35 @@
+{
+  "name": "du",
+  "vendor": "GNU Project",
+  "kind": "Command line",
+  "what": "Command that reports the disk space used by files and directories.",
+  "keywords": [
+    "disk usage",
+    "folder size",
+    "storage analysis",
+    "espace disque",
+    "taille des dossiers",
+    "analyse du stockage"
+  ],
+  "questions": {},
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "sharkdp/diskus",
+      "name": "diskus",
+      "summary": "Command-line program that computes the total size of a directory using parallel processing.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22",
+      "alternative": true
+    },
+    {
+      "repo": "healeycodes/dumac",
+      "name": "dumac",
+      "summary": "Parallel directory size calculator for macOS that uses the getattrlistbulk system call.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-22"
+    }
+  ]
+}
