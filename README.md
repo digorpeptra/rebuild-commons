@@ -1,6 +1,9 @@
 # Rebuild Commons
 
-A community-run map of open-source rebuilds of existing software and alternatives to it, grouped by the software they replace.
+Open-source alternatives to and rebuilds of more than 1,700 apps and services, grouped by the software they replace.
+Stars, downloads, releases and licenses are updated every day.
+
+Examples: [Microsoft Teams](https://digorpeptra.github.io/rebuild-commons/targets/microsoft-teams/), [Photoshop](https://digorpeptra.github.io/rebuild-commons/targets/adobe-photoshop/), [Notion](https://digorpeptra.github.io/rebuild-commons/targets/notion/), [Slack](https://digorpeptra.github.io/rebuild-commons/targets/slack/), [1Password](https://digorpeptra.github.io/rebuild-commons/targets/1password/), [Microsoft Excel](https://digorpeptra.github.io/rebuild-commons/targets/microsoft-excel/), [Spotify](https://digorpeptra.github.io/rebuild-commons/targets/spotify/), [Google Photos](https://digorpeptra.github.io/rebuild-commons/targets/google-photos/).
 
 **Site: https://digorpeptra.github.io/rebuild-commons/**
 
