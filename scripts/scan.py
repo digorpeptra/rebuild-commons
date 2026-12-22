@@ -29,8 +29,9 @@ GITLAB_READS = 4  # per run: GitLab refuses after about ten an hour, and refresh
 WEEK = (datetime.date.today() - datetime.timedelta(days=6)).isoformat()
 
 # Repositories turned down after a closer look, with the reason. They are never read or listed again.
-# The list names people's projects, so it stays out of Git; the scan stops without it.
-REJECTED = json.loads((WORK / "rejected.json").read_text("utf-8"))
+# The list names people's projects, so it stays out of Git; the scan stops without it, but build.py can import this file.
+REJECTED_FILE = WORK / "rejected.json"
+REJECTED = json.loads(REJECTED_FILE.read_text("utf-8")) if REJECTED_FILE.exists() else {}
 # Their source was leaked, and many rebuilds follow it: new ones are only reported, a person adds them.
 BY_HAND = {"Claude Code"}
 
@@ -620,6 +621,8 @@ def prune():
 
 
 if __name__ == "__main__":
+    if not REJECTED:
+        raise SystemExit(f"{REJECTED_FILE} is missing: rejected projects would be listed again")
     STEPS = [prune, collect, compete, triage, review, group, write]
     chosen = sys.argv[1:] or [s.__name__ for s in STEPS]
     if set(chosen) - {s.__name__ for s in STEPS}:
