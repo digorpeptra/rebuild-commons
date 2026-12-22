@@ -45,7 +45,8 @@
 - Backlog: about 104 review calls, two weekly runs. Projects for products the model does not know yet (Grok Bot, OpenAI Skydive) wait.
 - `refresh.py` groups projects with up to 30 releases in one query, and reads the others one by one: 895 single reads for 3,100
   projects. GitHub Actions allows 1,000 an hour for the repository. A push therefore reuses the numbers that the daily run read the
-  same day (`read_today`). The daily run itself gets close to the limit: spread its reads before the catalogue grows much more.
+  same day (`read_today`). Past the limit, `in_turns` waits for
+  the next hour and goes on, so a run can last over an hour.
 
 ## Interface and search engines
 

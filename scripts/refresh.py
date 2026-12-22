@@ -113,6 +113,8 @@ def wishes():
 
 FEW = 30  # releases: up to there, many projects are read in one query. GitHub Actions allows 1,000 single reads an hour
 
+SPARE = 50  # single reads left for the other jobs of the same hour
+
 
 def total(files):
     """Downloads of (name, count) pairs, or None without files."""
@@ -138,10 +140,33 @@ def few_downloads(batch):
 
 def downloads(repo):
     """Downloads of the files of the 100 latest releases, or None without files."""
-    run = subprocess.run(["gh", "api", f"repos/{repo}/releases?per_page=100"], capture_output=True, text=True, encoding="utf-8")
-    if run.returncode:
-        raise SystemExit(f"Could not read the releases of {repo}: {run.stderr.strip()}")
-    return total((a["name"], a["download_count"]) for r in json.loads(run.stdout) for a in r["assets"])
+    def read(size, page):
+        run = subprocess.run(["gh", "api", f"repos/{repo}/releases?per_page={size}&page={page}"], capture_output=True, text=True, encoding="utf-8")
+        if run.returncode:
+            raise SystemExit(f"Could not read the releases of {repo}: {run.stderr.strip()}")
+        return json.loads(run.stdout)
+    try:
+        releases = read(100, 1)
+    except SystemExit:  # GitHub gives up on thousands of files at once (sagemath/sage)
+        releases = [r for page in (1, 2, 3, 4) for r in read(25, page)]
+    return total((a["name"], a["download_count"]) for r in releases for a in r["assets"])
+
+
+def in_turns(repos):
+    """Give the projects to read one by one in groups that fit the hourly limit, and wait for the next hour between them."""
+    while repos:
+        run = subprocess.run(["gh", "api", "rate_limit", "--jq", ".resources.core"], capture_output=True, text=True, encoding="utf-8")
+        if run.returncode:
+            raise SystemExit(f"Could not read the hourly limit: {run.stderr.strip()}")
+        limit = json.loads(run.stdout)
+        room = max(0, limit["remaining"] - SPARE)
+        if room:
+            yield repos[:room]
+            repos = repos[room:]
+        if repos:
+            pause = max(0, limit["reset"] - time.time()) + 10
+            print(f"{len(repos)} projects left to read one by one: waiting {pause / 60:.0f} minutes for the hourly limit", flush=True)
+            time.sleep(pause)
 
 
 def read_today():
@@ -262,7 +287,9 @@ def main():
                 old = previous.get(repo) or {}
                 result[repo]["read"] = old.get("read", before["refreshed"])
                 return old.get("downloads")
-        for repo, n in [*counted.items(), *zip(released, pool.map(count, released))]:
+        for group in in_turns(released):
+            counted.update(zip(group, pool.map(count, group)))
+        for repo, n in counted.items():
             result[repo]["downloads"] = n
     out = {"refreshed": TODAY,
            "repos": dict(sorted(result.items(), key=lambda x: x[0].lower())), "wishes": asked}
