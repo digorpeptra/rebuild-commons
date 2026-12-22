@@ -333,7 +333,6 @@ def home(targets, wishes, refreshed):
     return page("Open-source alternatives by original software: Rebuild Commons",
                 f"Find open-source rebuilds of {len(targets):,} existing programs and services, grouped by the software they replace. Compare platforms, licenses and releases.",
                 body, "", 0, ORIGINS,
-                '<meta name="google-site-verification" content="qtOAanknihjhUlJ4KJRza5k4uUjnOyBVGskmJ19v7Aw">\n'  # Search Console: must stay
                 '<link rel="alternate" type="application/json" href="catalog.json">\n<link rel="alternate" type="text/markdown" href="catalog.md">\n',
                 catalogue_data(targets))
 
@@ -612,6 +611,7 @@ def main():
         f"- [Suggest a project or a correction]({ADD})", "", "## Software with several rebuilds, or reviewed by a person", ""]
         + [index_line(t) for t in targets if indexed(t)]) + "\n")
     write("catalog.md", catalogue_markdown(targets, refreshed))
+    write("googleb9fb7c05318dfc9b.html", "google-site-verification: googleb9fb7c05318dfc9b.html")  # Search Console: must stay
     urls = [("", max(map(modified, targets))), ("about/", max(map(modified, targets)))] + [(f"targets/{t['slug']}/", modified(t)) for t in targets if indexed(t)]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
           + "".join(f"<url><loc>{BASE}/{path}</loc><lastmod>{day}</lastmod></url>" for path, day in urls) + "</urlset>\n")
