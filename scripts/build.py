@@ -333,6 +333,7 @@ def home(targets, wishes, refreshed):
     return page("Open-source alternatives by original software: Rebuild Commons",
                 f"Find open-source rebuilds of {len(targets):,} existing programs and services, grouped by the software they replace. Compare platforms, licenses and releases.",
                 body, "", 0, ORIGINS,
+                '<meta name="google-site-verification" content="qtOAanknihjhUlJ4KJRza5k4uUjnOyBVGskmJ19v7Aw">\n'  # Search Console: must stay
                 '<link rel="alternate" type="application/json" href="catalog.json">\n<link rel="alternate" type="text/markdown" href="catalog.md">\n',
                 catalogue_data(targets))
 
