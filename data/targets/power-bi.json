@@ -1,0 +1,393 @@
+{
+  "name": "Power BI Desktop",
+  "vendor": "Microsoft",
+  "kind": "Business intelligence",
+  "what": "Models data, computes measures in DAX and lays out interactive reports.",
+  "questions": {
+    "dax": "DAX",
+    "engine": "Engine",
+    "ui": "UI fidelity, by its own account",
+    "power_query": "Power Query",
+    "visuals": "Compatible visuals",
+    "agents": "Use by AI agents",
+    "pbix": "Opens .pbix files"
+  },
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "digorpeptra/BIcraft",
+      "name": "BIcraft",
+      "summary": "Desktop and browser app, CLI and MCP server that open, edit and write PBIX, PBIT and PBIP files.",
+      "stage": "Pre-1.0",
+      "answers": {
+        "dax": {
+          "value": "yes",
+          "text": "Evaluates and validates measures, columns, tables and queries; a few forms are missing",
+          "source": "https://github.com/digorpeptra/BIcraft/blob/a8494da7f72b8f6328be55f887a5cbd1343e371d/README.md"
+        },
+        "engine": {
+          "value": "info",
+          "text": "Own columnar engine in Rust, also reads stored VertiPaq data",
+          "source": "https://github.com/digorpeptra/BIcraft/blob/a8494da7f72b8f6328be55f887a5cbd1343e371d/docs/FEATURES.md"
+        },
+        "ui": {
+          "value": "info",
+          "text": "Drawing similarity of 0.981 with Desktop on its own synthetic report",
+          "source": "https://github.com/digorpeptra/BIcraft/blob/a8494da7f72b8f6328be55f887a5cbd1343e371d/docs/FEATURES.md"
+        },
+        "power_query": {
+          "value": "yes",
+          "text": "Own M engine, step editor and advanced editor",
+          "source": "https://github.com/digorpeptra/BIcraft/blob/a8494da7f72b8f6328be55f887a5cbd1343e371d/docs/FEATURES.md"
+        },
+        "visuals": {
+          "value": "yes",
+          "text": "Most built-in visuals; maps partial; custom visuals shown as placeholders",
+          "source": "https://github.com/digorpeptra/BIcraft/blob/a8494da7f72b8f6328be55f887a5cbd1343e371d/docs/FEATURES.md"
+        },
+        "agents": {
+          "value": "yes",
+          "text": "MCP server and command line share the app’s commands",
+          "source": "https://github.com/digorpeptra/BIcraft/blob/a8494da7f72b8f6328be55f887a5cbd1343e371d/README.md"
+        },
+        "pbix": {
+          "value": "yes",
+          "text": "Opens, edits and writes PBIX",
+          "source": "https://github.com/digorpeptra/BIcraft/blob/a8494da7f72b8f6328be55f887a5cbd1343e371d/README.md"
+        }
+      },
+      "note": "Rebuild Commons is run by the author of this project."
+    },
+    {
+      "repo": "Axis-Analytica/charted",
+      "name": "Charted",
+      "summary": "Local-first app with Power Query-style transforms, a DAX engine on DuckDB and interactive reports.",
+      "stage": null,
+      "answers": {
+        "dax": {
+          "value": "yes",
+          "text": "212 functions evaluated",
+          "source": "https://github.com/Axis-Analytica/charted/blob/a70ad65bdc46a8a4491f10b745aa4451c059b3cf/docs/dax-support.md"
+        },
+        "engine": {
+          "value": "info",
+          "text": "DAX compiled to SQL for DuckDB",
+          "source": "https://github.com/Axis-Analytica/charted/blob/a70ad65bdc46a8a4491f10b745aa4451c059b3cf/docs/dax-support.md"
+        },
+        "ui": {
+          "value": "info",
+          "text": "Report, data and model views in its own look, with adjustable layouts",
+          "source": "https://github.com/Axis-Analytica/charted/blob/a70ad65bdc46a8a4491f10b745aa4451c059b3cf/README.md"
+        },
+        "power_query": {
+          "value": "partial",
+          "text": "About 25 transforms with M shown read-only",
+          "source": "https://github.com/Axis-Analytica/charted/blob/a70ad65bdc46a8a4491f10b745aa4451c059b3cf/docs/GAPS.md"
+        },
+        "visuals": {
+          "value": "partial",
+          "text": "Cards, tables, matrices, bars, lines, pies, scatter and slicers; no maps or areas",
+          "source": "https://github.com/Axis-Analytica/charted/blob/a70ad65bdc46a8a4491f10b745aa4451c059b3cf/README.md"
+        },
+        "agents": {
+          "value": "yes",
+          "text": "In-app agent and an MCP server",
+          "source": "https://github.com/Axis-Analytica/charted/blob/a70ad65bdc46a8a4491f10b745aa4451c059b3cf/README.md"
+        },
+        "pbix": {
+          "value": "no",
+          "text": "Imports PBIP and model.bim; PBIX is not among its formats",
+          "source": "https://github.com/Axis-Analytica/charted/blob/a70ad65bdc46a8a4491f10b745aa4451c059b3cf/docs/powerbi.md"
+        }
+      },
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "note": "Release files are for Linux only; Windows and macOS builds are a preview."
+    },
+    {
+      "repo": "Jxck-S/dashcraft",
+      "name": "DashCraft",
+      "summary": "Opens PBIP, PBIX and PBIT reports with its own DAX and Power Query M engines.",
+      "stage": null,
+      "answers": {
+        "dax": {
+          "value": "yes",
+          "text": "299 functions, 24 of them partial",
+          "source": "https://github.com/Jxck-S/dashcraft/blob/3f1c2d4c7fec6de2f4fab5f30962d34e317f8b80/docs/FEATURES.md"
+        },
+        "engine": {
+          "value": "info",
+          "text": "Own DAX engine on Arrow and DataFusion, with a VertiPaq decoder",
+          "source": "https://github.com/Jxck-S/dashcraft/blob/3f1c2d4c7fec6de2f4fab5f30962d34e317f8b80/README.md"
+        },
+        "ui": {
+          "value": "info",
+          "text": "Follows Desktop’s layout; commands it cannot run yet are shown disabled",
+          "source": "https://github.com/Jxck-S/dashcraft/blob/3f1c2d4c7fec6de2f4fab5f30962d34e317f8b80/docs/FEATURES.md"
+        },
+        "power_query": {
+          "value": "partial",
+          "text": "Own M engine with 261 functions; the query editor is read-only",
+          "source": "https://github.com/Jxck-S/dashcraft/blob/3f1c2d4c7fec6de2f4fab5f30962d34e317f8b80/docs/FEATURES.md"
+        },
+        "visuals": {
+          "value": "yes",
+          "text": "Most built-in visuals; maps partial; AI and custom visuals shown as placeholders",
+          "source": "https://github.com/Jxck-S/dashcraft/blob/3f1c2d4c7fec6de2f4fab5f30962d34e317f8b80/docs/FEATURES.md"
+        },
+        "agents": {
+          "value": "yes",
+          "text": "MCP server, command line and JSON-RPC",
+          "source": "https://github.com/Jxck-S/dashcraft/blob/3f1c2d4c7fec6de2f4fab5f30962d34e317f8b80/docs/FEATURES.md"
+        },
+        "pbix": {
+          "value": "yes",
+          "text": "Reads the model, embedded data and report",
+          "source": "https://github.com/Jxck-S/dashcraft/blob/3f1c2d4c7fec6de2f4fab5f30962d34e317f8b80/docs/FEATURES.md"
+        }
+      }
+    },
+    {
+      "repo": "diegoleteliers10/datan",
+      "name": "Datan",
+      "summary": "Local-first app built on DuckDB with a DAX-compatible measure language.",
+      "stage": null,
+      "answers": {
+        "dax": {
+          "value": "partial",
+          "text": "DAX-compatible measures with CALCULATE and time intelligence",
+          "source": "https://github.com/diegoleteliers10/datan/blob/599bb95b11979de1883c3a3cb694f4f4ed6a3112/README.md"
+        },
+        "engine": {
+          "value": "info",
+          "text": "DAX turned into DuckDB queries",
+          "source": "https://github.com/diegoleteliers10/datan/blob/599bb95b11979de1883c3a3cb694f4f4ed6a3112/README.md"
+        },
+        "visuals": {
+          "value": "partial",
+          "text": "19 visual types of its own; Power BI reports cannot be imported yet",
+          "source": "https://github.com/diegoleteliers10/datan/blob/599bb95b11979de1883c3a3cb694f4f4ed6a3112/ROADMAP.md"
+        },
+        "pbix": {
+          "value": "no",
+          "text": "PBIP and TMDL import is still pending; PBIX is not listed",
+          "source": "https://github.com/diegoleteliers10/datan/blob/599bb95b11979de1883c3a3cb694f4f4ed6a3112/README.md"
+        }
+      }
+    },
+    {
+      "repo": "pedrordgsr/measura",
+      "name": "Measura",
+      "summary": "Desktop app that follows the screens, Power Query and DAX of Power BI Desktop.",
+      "stage": null,
+      "answers": {
+        "dax": {
+          "value": "no",
+          "text": "Planned; no function is marked as working yet",
+          "source": "https://github.com/pedrordgsr/measura/blob/f540de82a33ce24cdb9ef8afe5827dc7a9e9509d/docs/COMPATIBILITY.md"
+        },
+        "engine": {
+          "value": "info",
+          "text": "DuckDB, with DAX and M planned in Rust",
+          "source": "https://github.com/pedrordgsr/measura/blob/f540de82a33ce24cdb9ef8afe5827dc7a9e9509d/docs/OVERVIEW.md"
+        },
+        "ui": {
+          "value": "info",
+          "text": "Aims for the same views, panes and names as Desktop",
+          "source": "https://github.com/pedrordgsr/measura/blob/f540de82a33ce24cdb9ef8afe5827dc7a9e9509d/docs/OVERVIEW.md"
+        },
+        "power_query": {
+          "value": "no",
+          "text": "Planned; no M function is marked as working yet",
+          "source": "https://github.com/pedrordgsr/measura/blob/f540de82a33ce24cdb9ef8afe5827dc7a9e9509d/docs/COMPATIBILITY.md"
+        },
+        "visuals": {
+          "value": "no",
+          "text": "Planned; no visual is marked as working yet",
+          "source": "https://github.com/pedrordgsr/measura/blob/f540de82a33ce24cdb9ef8afe5827dc7a9e9509d/docs/COMPATIBILITY.md"
+        },
+        "pbix": {
+          "value": "no",
+          "text": "Out of initial scope; PBIP is the planned format",
+          "source": "https://github.com/pedrordgsr/measura/blob/f540de82a33ce24cdb9ef8afe5827dc7a9e9509d/docs/ARCHITECTURE.md"
+        }
+      }
+    },
+    {
+      "repo": "UCSLabs/metriccraft",
+      "name": "MetricCraft",
+      "summary": "Connects to CSV, XLSX and Parquet, shapes data, models it and evaluates DAX.",
+      "stage": "Pre-alpha",
+      "answers": {
+        "dax": {
+          "value": "partial",
+          "text": "17 functions, checked against results seen in Power BI Desktop",
+          "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md"
+        },
+        "engine": {
+          "value": "info",
+          "text": "Own engine in Rust",
+          "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md"
+        },
+        "power_query": {
+          "value": "partial",
+          "text": "Step editor with a subset of M; file sources only",
+          "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md"
+        },
+        "visuals": {
+          "value": "partial",
+          "text": "Six types: table, matrix, bar or column, line, card and slicer",
+          "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md"
+        },
+        "agents": {
+          "value": "partial",
+          "text": "Command line with JSON output; an MCP server is planned",
+          "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/ROADMAP.md"
+        },
+        "pbix": {
+          "value": "no",
+          "text": "Opens neither PBIX nor PBIP",
+          "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md"
+        }
+      }
+    },
+    {
+      "repo": "ghozali25/PowerBIN",
+      "name": "PowerBIN",
+      "summary": "Mainly a viewer for PBIP, PBIX and PBIT reports, on desktop and web.",
+      "stage": null,
+      "based_on": "Jxck-S/dashcraft",
+      "answers": {
+        "dax": {
+          "value": "yes",
+          "text": "299 functions, 24 of them partial (from DashCraft)",
+          "source": "https://github.com/ghozali25/PowerBIN/blob/1a23538d394b778845e525f077c6bda5e6924062/docs/FEATURES.md"
+        },
+        "engine": {
+          "value": "info",
+          "text": "Own DAX engine on Arrow and DataFusion, with a VertiPaq decoder",
+          "source": "https://github.com/ghozali25/PowerBIN/blob/1a23538d394b778845e525f077c6bda5e6924062/README.md"
+        },
+        "ui": {
+          "value": "info",
+          "text": "Follows Desktop’s layout; also has a web version",
+          "source": "https://github.com/ghozali25/PowerBIN/blob/1a23538d394b778845e525f077c6bda5e6924062/docs/FEATURES.md"
+        },
+        "power_query": {
+          "value": "partial",
+          "text": "Runs M queries; editing them is not there yet",
+          "source": "https://github.com/ghozali25/PowerBIN/blob/1a23538d394b778845e525f077c6bda5e6924062/README.md"
+        },
+        "visuals": {
+          "value": "yes",
+          "text": "Same set as DashCraft; maps partial, custom visuals shown as placeholders",
+          "source": "https://github.com/ghozali25/PowerBIN/blob/1a23538d394b778845e525f077c6bda5e6924062/docs/FEATURES.md"
+        },
+        "agents": {
+          "value": "yes",
+          "text": "MCP server, command line and JSON-RPC",
+          "source": "https://github.com/ghozali25/PowerBIN/blob/1a23538d394b778845e525f077c6bda5e6924062/README.md"
+        },
+        "pbix": {
+          "value": "yes",
+          "text": "Opens PBIX reports with their data",
+          "source": "https://github.com/ghozali25/PowerBIN/blob/1a23538d394b778845e525f077c6bda5e6924062/README.md"
+        }
+      },
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ]
+    },
+    {
+      "repo": "NibrasAz7/ReportCraft",
+      "name": "ReportCraft",
+      "summary": "Studio for star-schema models, DAX-class measures and reports, with TMDL exchange.",
+      "stage": "Alpha",
+      "answers": {
+        "dax": {
+          "value": "partial",
+          "text": "Common aggregations, iterators, CALCULATE and TOTALYTD",
+          "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+        },
+        "engine": {
+          "value": "info",
+          "text": "Own columnar store in Rust",
+          "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+        },
+        "ui": {
+          "value": "info",
+          "text": "Report, data and model views in its own design",
+          "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+        },
+        "power_query": {
+          "value": "partial",
+          "text": "Step-based transforms in the style of Power Query",
+          "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+        },
+        "visuals": {
+          "value": "partial",
+          "text": "10 types: bar, line, area, scatter, pie, treemap, gauge, KPI, table and matrix",
+          "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+        },
+        "agents": {
+          "value": "yes",
+          "text": "MCP server and command line share the app’s commands",
+          "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+        },
+        "pbix": {
+          "value": "no",
+          "text": "Planned; exchanges models as TMDL",
+          "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+        }
+      }
+    },
+    {
+      "repo": "ludoviciphilip/VetroBI",
+      "name": "VetroBI",
+      "summary": "Opens PBIP and PBIX projects with a Rust DAX engine and a visual Power Query editor.",
+      "stage": null,
+      "answers": {
+        "dax": {
+          "value": "yes",
+          "text": "Aggregation, filter, time and window functions; calling user-defined functions fails",
+          "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/docs/COMPATIBILITY.md"
+        },
+        "engine": {
+          "value": "info",
+          "text": "Own DAX engine in Rust, with DuckDB",
+          "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+        },
+        "ui": {
+          "value": "info",
+          "text": "Power BI-style ribbon, fields and filters panes, and pages",
+          "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+        },
+        "power_query": {
+          "value": "yes",
+          "text": "Visual editor with about 80 operations; parses and writes M",
+          "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+        },
+        "visuals": {
+          "value": "yes",
+          "text": "Cards, charts, tables, matrices, slicers, funnel, waterfall, treemap and gauge; no maps listed",
+          "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/docs/COMPATIBILITY.md"
+        },
+        "agents": {
+          "value": "partial",
+          "text": "Command line with JSON output; no MCP server mentioned",
+          "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/docs/CLI.md"
+        },
+        "pbix": {
+          "value": "partial",
+          "text": "Reads layout, schema and queries; embedded data is not mentioned",
+          "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/docs/COMPATIBILITY.md"
+        }
+      }
+    }
+  ]
+}

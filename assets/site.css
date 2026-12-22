@@ -1,0 +1,225 @@
+/* Monochrome on purpose: the only colour marks what derives from another project.
+   Glass is for what floats over the rows: the header, the search field, the filters and the compare bar. */
+@font-face { font-family: Atkinson; src: url(atkinson.woff2) format("woff2"); font-weight: 200 800; font-display: swap }
+:root {
+  color-scheme: dark;
+  --paper: #1c1e20; --line: #3d4144; --edge: #7e8487; --soft: #a9adae; --ink: #ecebe6; --derived: #d9ab4a;
+  --glass: rgb(50 55 59 / .74); --rim: rgb(255 255 255 / .24); --shade: inset 0 1px rgb(255 255 255 / .22), 0 1rem 2.5rem rgb(0 0 0 / .5);
+  --gutter: max(1.5rem, calc((100vw - 80rem) / 2)); --pad: .6rem; --ease: cubic-bezier(.2, .8, .2, 1);
+}
+:root[data-theme=light] {
+  color-scheme: light;
+  --paper: #fafaf8; --line: #d6d7d4; --edge: #7c8184; --soft: #5a5f62; --ink: #1c1e20; --derived: #835a00;
+  --glass: rgb(255 255 255 / .55); --rim: rgb(0 0 0 / .16); --shade: inset 0 1px #fff, 0 1rem 2.5rem rgb(0 0 0 / .16);
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+html { background: var(--paper); scroll-padding-block: 7rem 6rem } /* keeps focused links clear of the glass */
+body { margin: 0; color: var(--ink); font: 1rem/1.5 Atkinson, system-ui, sans-serif; font-feature-settings: "tnum" }
+main, footer { padding-inline: var(--gutter) }
+main { padding-block: 3.5rem 4rem }
+h1 { font-size: 2rem; line-height: 1.15; letter-spacing: -.015em; margin: 0; text-wrap: balance }
+h2 { font-size: 1rem; margin: 0 }
+p { margin: 0; max-width: 70ch }
+a, button { color: inherit; text-decoration: underline 1px var(--edge); text-underline-offset: .25em }
+a:hover, button:hover { text-decoration-color: currentColor }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px }
+[tabindex="-1"]:focus { outline: none }
+input, select, button { font: inherit; color: inherit }
+button { min-height: 2rem; padding: 0; background: none; border: 0; cursor: pointer }
+input[type=search], select { background: none; border: 1px solid var(--edge); border-radius: 4px }
+select { min-height: 2rem; padding-inline: .4rem }
+select option { background: var(--paper) }
+label { display: inline-flex; align-items: center; gap: .5rem; min-height: 2rem }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+.skip { position: absolute; left: -99rem; z-index: 3 }
+.skip:focus { left: 1rem; top: .75rem; padding: .25rem .5rem; background: var(--paper) }
+.kind, .none, .source, .note, .what, footer, thead { color: var(--soft) }
+.kind, .wishes span, footer, table { font-size: .875rem }
+.code { font-family: ui-monospace, "Cascadia Mono", Menlo, Consolas, monospace; overflow-wrap: anywhere }
+.name { font-size: 1rem; line-height: 1.3; font-weight: 700 }
+.derived { color: var(--derived) }
+table a { padding-block: 4px } /* 24px tall to tap */
+
+.glass { --soft: #d2d4d4; z-index: 2; color: var(--ink); background: var(--glass); border: 1px solid var(--rim); box-shadow: var(--shade); -webkit-backdrop-filter: blur(16px) saturate(1.8); backdrop-filter: blur(16px) saturate(1.8) }
+[data-theme=light] .glass { --soft: #45494c }
+.top { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; min-height: 3.25rem; padding-inline: var(--gutter); border-width: 0 0 1px; box-shadow: none }
+.top nav { display: flex; align-items: center; gap: 1.5rem }
+.top a { line-height: 2rem }
+.top :is(a, button):not(:hover) { text-decoration: none }
+.brand { font-weight: 700 }
+#wanted { display: grid; gap: .5rem; margin-top: 4rem }
+#none, #notice { margin-top: 2rem }
+footer { display: grid; gap: .25rem; padding-bottom: 3rem }
+footer p { max-width: 80ch }
+
+/* Home */
+.find { position: sticky; top: 4rem; margin: 1.75rem 0 2rem; border-color: var(--edge); border-radius: 12px }
+.find input { width: 100%; border: 0; padding: .65rem 2.5rem .65rem .9rem }
+.find kbd { position: absolute; right: .9rem; top: .7rem; font: inherit; color: var(--soft) }
+.find input:focus + kbd { display: none }
+::placeholder { color: var(--soft); opacity: 1 }
+.targets, .wishes { list-style: none; margin: 0; padding: 0 }
+.targets li { position: relative; display: grid; grid-template: auto 1fr / 1fr 24rem 12rem; gap: 0 2rem; padding: .9rem 0; border-top: 1px solid var(--line) }
+.targets .name { font-size: 1.25rem }
+.targets a::after { content: ""; position: absolute; inset: 0 }
+.targets li:not(:hover) a { text-decoration: none }
+.targets .kind { grid-row: 2 }
+.targets .marks { grid-row: 1 / span 2 }
+.targets .marks + span { text-align: right }
+.wishes li { display: grid; grid-template-columns: 5rem 1fr; align-items: baseline }
+
+/* One square per project. A derived one hangs from the project it comes from, here and in the list of a target. */
+.marks { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 5px }
+.family { display: grid; gap: 5px; align-content: start }
+.family i { width: 13px; height: 13px; background: var(--ink) }
+.family i + i { position: relative; margin-left: 13px; background: var(--derived) }
+.family i + i::before { content: ""; position: absolute; right: 100%; bottom: 6px; width: 8px; height: 12px; border: solid var(--derived); border-width: 0 0 2px 2px }
+.family i + i + i::before { height: 18px }
+input[type=checkbox] { appearance: none; position: relative; flex: none; width: 1.125rem; height: 1.125rem; margin: 0; border: 2px solid; cursor: pointer }
+input[type=checkbox]:checked { background: currentColor }
+input[type=checkbox]:checked::before { content: ""; position: absolute; inset: 2px; background: var(--paper); clip-path: polygon(14% 44%, 0 60%, 40% 96%, 100% 22%, 84% 8%, 38% 66%) }
+.pick input::after { content: ""; position: absolute; inset: -.6rem } /* a larger area to tap */
+
+/* Target page */
+.what { margin-top: .5rem }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.5rem; margin: 2.25rem 0 .75rem }
+.views, #back { margin-left: auto }
+.views { display: flex; gap: 1rem; line-height: 2rem }
+.views [aria-current] { font-weight: 700; text-decoration: none }
+#active { display: flex; flex-wrap: wrap; gap: 0 1rem }
+#filters { justify-items: start; gap: .25rem; width: auto; padding: 1rem 1.25rem; border-radius: 14px }
+#filters:popover-open { display: grid }
+fieldset { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 0; padding: 0; border: 0 }
+legend, #filters label > span { float: left; min-width: 7.5rem; padding: 0; line-height: 2rem }
+#filters label > span { margin-right: .75rem }
+
+table { width: 100%; border-collapse: separate; border-spacing: 0 }
+th, td { padding: var(--pad) 1.25rem var(--pad) 0; text-align: left; vertical-align: top; font-weight: 400 }
+td button, thead button { min-height: 0; margin-block: -2px; padding-block: 2px; text-align: left }
+thead button:not(:hover) { text-decoration: none }
+[aria-sort] { color: var(--ink) }
+[aria-sort=ascending] button::after { content: " \2191"; content: " \2191" / "" }
+[aria-sort=descending] button::after { content: " \2193"; content: " \2193" / "" }
+.yes { font-weight: 700 }
+:is(.yes, .partial, .no):not(:only-child) { display: block }
+
+/* The list and the table are the same element; each hides the columns of the other. */
+[data-view=list] .in-table, [data-view=table] .in-list, [data-view] #list .more, [data-view=list] .open { display: none }
+#list thead th { position: sticky; top: 0; z-index: 1; vertical-align: bottom; background: var(--paper) }
+#list tr { --rule: var(--line); --in: 0rem }
+#list .child { --rule: transparent; --in: 1.75rem }
+#list tr[hidden]:first-child ~ .child { --rule: var(--line); --in: 0rem } /* its parent is filtered out: it stands on its own */
+#list tbody tr > * { border-top: 1px solid var(--rule) }
+#list tbody .pick { position: relative; min-width: 4.75rem; padding-left: var(--in) }
+#list tbody th { padding-left: var(--in) }
+#list .pick input { display: block; margin-top: .125rem }
+.child .pick input { color: var(--derived) }
+#list :is(.derived, .note) { display: block }
+.in-table, .in-list { min-width: 12rem }
+
+[data-view=list] #list { table-layout: fixed }
+[data-view=list] #list thead th { top: 3.25rem }
+[data-view=list] .pick { width: 4.5rem }
+[data-view=list] thead .pick + th { width: 12.5rem }
+[data-view=list] .system { width: 5.4rem }
+[data-view=list] .license { width: 9.25rem }
+[data-view=list] .release { width: 9.75rem }
+[data-view=list] .change { width: 5.25rem; padding-right: 0 }
+
+/* The table runs off the right edge of the page and scrolls on its own, under its header and beside the names. */
+:root:not([data-view=list]) .scroll { margin-right: calc(var(--gutter) * -1); max-height: calc(100dvh - 3.25rem); overflow: auto; scroll-padding: 6rem 1rem 1rem 16.5rem }
+:root:not([data-view=list]) #list :is(.pick, .pick + th) { position: sticky; left: 0; z-index: 1; background: var(--paper) }
+:root:not([data-view=list]) #list .pick + th { left: 4.75rem; min-width: 11rem }
+:root:not([data-view=list]) #list thead :is(.pick, .pick + th) { z-index: 2 }
+[data-view=table] .in-table { min-width: 6.25rem }
+[data-view=table] .wide { min-width: 13rem }
+[data-view=table] .system { min-width: 5.75rem }
+[data-view=table] .license { min-width: 9.25rem }
+[data-view=table] .release { min-width: 10rem }
+[data-view=table] .change { min-width: 6.5rem }
+.open { text-decoration-color: var(--line) }
+.open > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden }
+[popover] { inset: auto; position-area: block-end span-inline-end; position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline; width: 20rem; max-width: calc(100vw - 2rem); padding: .75rem 1rem; border-radius: 4px }
+.full { color: var(--ink); background: var(--paper); border: 1px solid var(--edge) }
+@supports (position-area: block-end) { [popover] { margin: .25rem 0 } }
+
+/* Lineage: a line runs from the box of a project to the box of each one based on it. */
+#list .child > .pick::before, #list tr:has(~ tr:not([hidden])) > .pick::after { content: ""; position: absolute; top: -1px; left: .5rem; border: solid var(--derived); border-width: 0 0 0 2px }
+#list .child > .pick::before { width: 1.25rem; height: calc(var(--pad) + .8125rem); border-bottom-width: 2px }
+#list .child > .pick::after { bottom: 0 }
+#list tr:not(.child):has(~ tr:not([hidden])) > .pick::after { top: calc(var(--pad) + 1.25rem); bottom: 0 }
+#list tr[hidden]:first-child ~ .child > .pick::before, #list tr[hidden]:first-child ~ .child > .pick::after { content: none }
+
+/* A comparison has the page to itself. */
+body:has(#comparison:not([hidden])) :is(.what, #wanted) { display: none }
+#versus { table-layout: fixed }
+#versus thead { position: sticky; top: 3.25rem; z-index: 1; background: var(--paper); color: inherit }
+#versus thead td { width: 11rem }
+#versus thead button { margin-left: .5rem; color: var(--soft) }
+#versus tbody tr > * { border-top: 1px solid var(--line) }
+#versus tbody th { color: var(--soft) }
+#versus .differs th { color: inherit; font-weight: 700 }
+#versus.only .same { display: none }
+
+.tray { position: fixed; left: 50%; bottom: 1rem; translate: -50%; display: flex; align-items: center; gap: 1.25rem; width: max-content; max-width: calc(100% - 1.5rem); padding: .5rem .5rem .5rem 1.1rem; border-radius: 14px }
+.tray p { line-height: 1.3 }
+#compare { flex: none; padding: .35rem .9rem; background: var(--ink); color: var(--paper); border-radius: 8px; font-weight: 700; text-decoration: none }
+body:has(.tray:not([hidden])) { padding-bottom: 4rem }
+
+/* Without room for its columns, a row of the list becomes a block. */
+@media (max-width: 75em) {
+  [data-view=list] #list thead:not(:focus-within) { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden }
+  [data-view=list] #list thead tr { display: flex; flex-wrap: wrap; gap: .25rem 1rem } /* shown while the keyboard is on a column header */
+  [data-view=list] #list thead th { position: static; width: auto; padding: 0 }
+  [data-view=list] #list { --pad: .8rem }
+  [data-view=list] #list, [data-view=list] #list tbody { display: block }
+  [data-view=list] #list tbody tr { display: flex; flex-wrap: wrap; gap: 0 1rem; position: relative; padding: var(--pad) 0 var(--pad) calc(2.25rem + var(--in)); border-top: 1px solid var(--rule) }
+  [data-view=list] #list tbody tr > * { width: auto; padding: 0; border: 0 }
+  [data-view=list] #list tbody tr > :is(th, .in-list) { flex: 0 0 100% }
+  [data-view=list] #list tbody tr > .pick { position: absolute; inset: 0 auto 0 0; min-width: 0; padding: var(--pad) 0 0 var(--in) }
+  [data-view=list] #list tbody tr::after { content: ""; order: 1; flex-basis: 100% } /* the systems go on their own line */
+  [data-view=list] tbody .change::before { content: "changed "; color: var(--soft) }
+  [data-view=list] #list tbody .system { order: 2 }
+  [data-view=list] #list tbody .license { order: 3 }
+  [data-view=list] .system > span { font-size: 0 } /* the name of the system says it: "Linux", or "Linux?" when not stated */
+  [data-view=list] tbody .system::before { content: attr(data-label); content: attr(data-label) / "" }
+  [data-view=list] tbody .system:has(.none)::before { content: attr(data-label) "?"; content: attr(data-label) "?" / ""; color: var(--soft) }
+}
+/* Small screens: the comparison lists the projects under each fact, and the table keeps its columns. */
+@media (max-width: 54em) {
+  :root { --gutter: 1rem }
+  main { padding-block: 2rem 3rem }
+  .targets li { grid-template: none / 1fr }
+  .targets li > * { grid-area: auto !important; text-align: left !important }
+  .find kbd { display: none }
+  legend { width: 100% }
+  #list thead .pick span, #versus thead td { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden }
+  :root:not([data-view=list]) #list .pick { min-width: 3.25rem; padding-right: 0 }
+  :root:not([data-view=list]) #list .pick + th { left: 3.25rem; min-width: 8rem; padding-right: .75rem }
+  #versus, #versus :is(thead, tbody, tr, th, td) { display: block; width: auto; padding: 0; border: 0 }
+  #versus thead { position: static; padding-bottom: .75rem }
+  #versus thead .name { display: inline-block; min-width: 7rem }
+  #versus thead button { margin-left: 0; min-height: 1.5rem }
+  #versus tbody tr { padding: .6rem 0; border-top: 1px solid var(--line) }
+  #versus tbody tr > * { border: 0 }
+  #versus tbody td:not(:empty) { display: flow-root; padding: .25rem 0 0 7rem }
+  #versus tbody td:not(:empty)::before { content: attr(data-label); content: attr(data-label) / ""; float: left; width: 6.5rem; margin-left: -7rem; color: var(--soft) }
+  #back { margin-left: 0 }
+  [popover] { position-area: block-end span-all; justify-self: start; margin-inline: 1rem }
+  .tray { width: calc(100% - 1.5rem); bottom: .75rem }
+  .tray p { flex: 1; font-size: .875rem }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto }
+  ::view-transition { pointer-events: none }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: .22s; animation-timing-function: var(--ease) }
+  .top { view-transition-name: top }
+  h1:has(+ .what) { view-transition-name: title }
+}
+/* Solid layers when glass is not available or not wanted. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .glass { background: var(--paper) } }
+@media (prefers-reduced-transparency: reduce), (forced-colors: active) { .glass { background: var(--paper); -webkit-backdrop-filter: none; backdrop-filter: none } }
+@media (forced-colors: active) { .family i { forced-color-adjust: none } input[type=checkbox] { appearance: auto } }
+@media print { .js, .tray { display: none } }

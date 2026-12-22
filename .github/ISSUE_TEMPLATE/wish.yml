@@ -1,0 +1,6 @@
+name: Suggest software or a missing feature
+description: Others vote with a thumbs-up on the first message
+labels: [wish]
+body:
+  - {type: input, id: target, attributes: {label: Software, placeholder: Power BI}, validations: {required: true}}
+  - {type: textarea, id: need, attributes: {label: What is missing and who needs it, description: "Search open suggestions first, and vote there if yours exists."}, validations: {required: true}}

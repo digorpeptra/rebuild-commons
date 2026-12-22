@@ -1,0 +1,121 @@
+{
+  "name": "Outlook (classic)",
+  "vendor": "Microsoft",
+  "kind": "Mail and calendar",
+  "what": "Desktop mail, calendar, contacts and tasks, for Exchange and Internet accounts.",
+  "questions": {
+    "exchange": "Works with Microsoft 365 or Exchange",
+    "pst": "Reads .pst files"
+  },
+  "checked": "2026-12-22",
+  "projects": [
+    {
+      "repo": "samcapshaw/amailcraft",
+      "name": "Amailcraft Hybrid",
+      "summary": "Reworked interface on top of an existing MailCraft.",
+      "stage": null,
+      "based_on": "ZIDAN44/mailcraft",
+      "answers": {}
+    },
+    {
+      "repo": "inspyredtechnologies/email-rs",
+      "name": "E-Mail RS",
+      "summary": "Mail and calendar client with the Outlook Classic layout.",
+      "stage": null,
+      "answers": {
+        "exchange": true,
+        "pst": false
+      }
+    },
+    {
+      "repo": "UCSLabs/mailcraft",
+      "name": "MailCraft (UCSLabs)",
+      "summary": "Mail, calendar, contacts and tasks, with rules, search and an agent interface.",
+      "stage": "Public beta",
+      "answers": {
+        "exchange": true,
+        "pst": true
+      }
+    },
+    {
+      "repo": "ZIDAN44/mailcraft",
+      "name": "MailCraft (ZIDAN44)",
+      "summary": "Local-first mail with calendars, S/MIME and OpenPGP.",
+      "stage": null,
+      "answers": {
+        "exchange": true,
+        "pst": true
+      }
+    },
+    {
+      "repo": "MonkeySaint/mailcraft",
+      "name": "MailCraft (MonkeySaint)",
+      "summary": "Three-pane mail client with a ribbon, driven by named commands.",
+      "stage": "Pre-alpha",
+      "answers": {
+        "pst": true
+      }
+    },
+    {
+      "repo": "Rustys90/mailforge",
+      "name": "MailForge",
+      "summary": "Android mail client for IMAP and SMTP accounts.",
+      "stage": null,
+      "answers": {}
+    },
+    {
+      "repo": "Tonyscodehub/mailwright",
+      "name": "Mailwright",
+      "summary": "Mail and calendar client that keeps recent mail offline.",
+      "stage": null,
+      "answers": {
+        "exchange": true
+      }
+    },
+    {
+      "repo": "Fellurion/NGMail",
+      "name": "NGMail",
+      "summary": "Copy of MailCraft (UCSLabs); its README is nearly identical.",
+      "stage": null,
+      "based_on": "UCSLabs/mailcraft",
+      "answers": {}
+    },
+    {
+      "repo": "AdriaanBoshoff/OpenMailClient",
+      "name": "OpenMailClient",
+      "summary": "Starts from Outlook data files: opens and saves PST, OST and MSG.",
+      "stage": "Alpha",
+      "answers": {
+        "pst": true
+      }
+    },
+    {
+      "repo": "dgaudin/quatrelle",
+      "name": "Quatrelle",
+      "summary": "Local-first mail, calendar, contacts and tasks, with a command line.",
+      "stage": null,
+      "answers": {
+        "exchange": true,
+        "pst": true
+      }
+    },
+    {
+      "repo": "acebmxer/rslook",
+      "name": "rslook",
+      "summary": "Three-pane mail window on a sample mailbox; accounts are planned.",
+      "stage": "Pre-alpha",
+      "answers": {
+        "exchange": false,
+        "pst": false
+      }
+    },
+    {
+      "repo": "Transformaiton/TRnet-SuperMail",
+      "name": "SuperMail",
+      "summary": "One company’s public copy of MailCraft for its customers.",
+      "stage": null,
+      "based_on": "ZIDAN44/mailcraft",
+      "answers": {}
+    }
+  ]
+}

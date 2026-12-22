@@ -1,0 +1,8 @@
+name: Add or correct a project
+description: An open-source rebuild of existing software
+labels: [project]
+body:
+  - {type: input, id: target, attributes: {label: Software it rebuilds, placeholder: Outlook}, validations: {required: true}}
+  - {type: input, id: repo, attributes: {label: GitHub repository, placeholder: owner/name}, validations: {required: true}}
+  - {type: textarea, id: details, attributes: {label: What it does or what to correct, description: Link the page that shows it. Say if it is based on another project.}, validations: {required: true}}
+  - {type: dropdown, id: author, attributes: {label: "Do you work on this project?", options: ["No", "Yes"]}, validations: {required: true}}
