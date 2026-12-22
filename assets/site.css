@@ -3,14 +3,14 @@
   color-scheme: dark;
   --page: #000; --panel: #1d1d1f; --raised: #2c2c2e; --line: #38383b; --edge: #76767b; --dim: #5e5e63; --soft: #a1a1a6; --ink: #f5f5f7;
   --blue: #0a84ff; --link: #2997ff; --button: #0071e3; --button-hover: #0068d1;
-  --purple: #bf5af2; --green: #30d158; --yellow: #ffd60a; --teal: #40c8e0; --glass: rgb(29 29 31 / .78);
+  --purple: #bf5af2; --green: #30d158; --yellow: #ffd60a; --teal: #40c8e0; --red: #ff453a; --glass: rgb(29 29 31 / .78);
   --gutter: max(1.375rem, calc((100vw - 70rem) / 2)); --tap: 2.25rem; --ease: cubic-bezier(.2, .8, .2, 1);
 }
 :root[data-theme=light] {
   color-scheme: light;
   --page: #f5f5f7; --panel: #fff; --raised: #ececf0; --line: #d9d9de; --edge: #85858a; --dim: #b6b6bc; --soft: #636368; --ink: #1d1d1f;
   --blue: #0071e3; --link: #0062c4;
-  --purple: #9b3fd0; --green: #1f9d45; --yellow: #d98a00; --teal: #0f8fa3; --glass: rgb(255 255 255 / .8);
+  --purple: #9b3fd0; --green: #1f9d45; --yellow: #d98a00; --teal: #0f8fa3; --red: #d70015; --glass: rgb(255 255 255 / .8);
 }
 @media (pointer: coarse), (max-width: 45em) { :root { --tap: 2.75rem } }
 * { box-sizing: border-box }
@@ -181,7 +181,11 @@ h2 + .rows { margin-top: .875rem }
 .pick label { display: inline-flex; align-items: center; gap: .5rem; min-height: var(--tap); color: var(--soft); font-size: .875rem; cursor: pointer }
 .pick label:hover { color: var(--ink) }
 time { white-space: nowrap }
-.yes { font-weight: 600 }
+.yes { --mark: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><mask id='m'><path fill='%23fff' d='M0 0h16v16H0z'/><path fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M4.7 8.3 7 10.6l4.4-5'/></mask><circle cx='8' cy='8' r='7.5' mask='url(%23m)'/></svg>"); --hue: var(--green) }
+.partial { --mark: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='6.6' fill='none' stroke='%23000' stroke-width='1.8'/><path d='M8 1.4a6.6 6.6 0 0 0 0 13.2z'/></svg>"); --hue: var(--yellow) }
+.no { --mark: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><mask id='m'><path fill='%23fff' d='M0 0h16v16H0z'/><path fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M5.4 5.4l5.2 5.2M10.6 5.4l-5.2 5.2'/></mask><circle cx='8' cy='8' r='7.5' mask='url(%23m)'/></svg>"); --hue: var(--red) }
+/* The color is in a mark whose shape differs too, so that the answer never depends on color alone. */
+:is(.yes, .partial, .no)::before { content: ""; display: inline-block; width: 1.05em; height: 1.05em; margin-right: .4em; vertical-align: -.16em; background: var(--hue); -webkit-mask: var(--mark) center / contain no-repeat; mask: var(--mark) center / contain no-repeat }
 :is(.yes, .partial, .no):not(:only-child) { display: block }
 td a.source { text-decoration: underline; text-underline-offset: .2em }
 
@@ -206,6 +210,8 @@ td a.source { text-decoration: underline; text-underline-offset: .2em }
 [data-label='Last update'] { --icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='8' cy='8' r='6.25'/><path d='M8 4.5V8l2.25 1.5'/></svg>"); --tint: var(--green) }
 [data-label=Stars] { --icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path fill='%23000' d='m8 1.75 1.9 3.95 4.35.6-3.15 3 .75 4.3L8 11.55 4.15 13.6l.75-4.3-3.15-3 4.35-.6Z'/></svg>"); --tint: var(--yellow) }
 [data-label=Downloads] { --icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 2v8.25M4.5 7 8 10.5 11.5 7M2.5 13.75h11'/></svg>"); --tint: var(--teal) }
+[data-label=Language] { --icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M5 4 1.5 8 5 12M11 4l3.5 4-3.5 4M9.25 2.75l-2.5 10.5'/></svg>"); --tint: var(--soft) }
+[data-label='Latest release'] { --icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M8.75 1.75h5.5v5.5l-7 7-5.5-5.5ZM11.25 4.75h.01'/></svg>"); --tint: var(--link) }
 :is([data-view=list] #list, .one) .fact i { position: absolute; left: .14em; top: .38em; width: .72em; height: .72em; border-radius: 50% }
 [data-view=list] #list .release { position: absolute; right: 0; top: 1.125rem; display: grid; justify-items: end; gap: .125rem; max-width: 8.5rem }
 [data-view=list] #list .release .get { max-width: 8.5rem }
@@ -218,6 +224,9 @@ td a.source { text-decoration: underline; text-underline-offset: .2em }
 :root:not([data-view=list]) #list { border-collapse: separate; border-spacing: 0 }
 :root:not([data-view=list]) #list :is(th, td) { min-width: 9.5rem; padding: .75rem; border-bottom: 1px solid var(--line); background: var(--panel) }
 :root:not([data-view=list]) #list thead th { position: sticky; top: 0; z-index: 1; padding-block: .25rem; vertical-align: middle }
+/* The icons of the list head the columns here. A clock marks an update of the last 30 days; a bar shows a count against the largest one on the page. */
+:root:not([data-view=list]) #list :is(thead :is(.fact, .release), td:has(time.new))::before { content: ""; display: inline-block; width: 1.07em; height: 1.07em; margin-right: .4em; vertical-align: -.16em; background: var(--tint); -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat }
+:root:not([data-view=list]) #list td[style]::after { content: ""; display: block; width: var(--share); min-width: 2px; height: 4px; margin-top: .375rem; border-radius: 2px; background: var(--blue) }
 :root:not([data-view=list]) #list .wide { min-width: 14rem }
 :root:not([data-view=list]) #list .pick { position: sticky; left: 0; z-index: 1; min-width: 6.25rem; padding-left: 1.5rem }
 :root:not([data-view=list]) #list .pick + th { position: sticky; left: 6.25rem; z-index: 1; min-width: 12.5rem; box-shadow: 1px 0 var(--line) }

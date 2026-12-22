@@ -404,7 +404,7 @@ def columns(t, refreshed):
             ("Stage, by its own account", "in-table wide", False, lambda p: (e(p["stage"]) if p["stage"] else none("Not stated"), None))]
 
 
-def project_row(p, t, facts):
+def project_row(p, t, facts, most):
     # Explicit roles keep the table a table for screen readers once CSS stacks it.
     name, parent = e(p["name"]), p.get("based_on")
     title = project_name(p)
@@ -418,7 +418,8 @@ def project_row(p, t, facts):
            f'<th role="rowheader" scope="row">{title}</th>')
     for label, classes, _, cell in facts:
         content, key = cell(p)
-        row += f'\n<td role="cell"{f' class="{classes}"' if classes else ""} data-label="{e(label)}"{"" if key is None else f' data-sort="{key}"'}>{content}</td>'
+        bar = f' style="--share:{100 * key / most[label]:.1f}%"' if key and label in most else ""
+        row += f'\n<td role="cell"{bar}{f' class="{classes}"' if classes else ""} data-label="{e(label)}"{"" if key is None else f' data-sort="{key}"'}>{content}</td>'
     return row + "</tr>"
 
 
@@ -439,8 +440,10 @@ def one_project(p, facts):
 
 def all_projects(t, facts):
     heads = '<th role="columnheader" scope="col" class="pick"><span class="js">Compare</span></th><th role="columnheader" scope="col">Project</th>'
-    heads += "".join(f'<th role="columnheader" scope="col"{f' class="{classes}"' if classes else ""}{" data-plain" if plain else ""}>{e(label)}</th>' for label, classes, plain, _ in facts)
-    bodies = "\n".join('<tbody role="rowgroup">' + "\n".join(project_row(p, t, facts) for p in family) + "</tbody>" for family in families(t))
+    heads += "".join(f'<th role="columnheader" scope="col"{f' class="{classes}"' if classes else ""}{" data-plain" if plain else ""} data-label="{e(label)}">{e(label)}</th>' for label, classes, plain, _ in facts)
+    # The bars of the table: each count against the largest one on the page.
+    most = {label: max([cell(p)[1] or 0 for p in t["projects"]]) for label, _, _, cell in facts if label in ("Stars", "Downloads")}
+    bodies = "\n".join('<tbody role="rowgroup">' + "\n".join(project_row(p, t, facts, most) for p in family) + "</tbody>" for family in families(t))
     options = lambda found: "".join(f"<option>{e(x)}</option>" for x in sorted(set(found), key=str.lower))
     stated = [x for p in t["projects"] for x in systems(p)]
     licenses = [x for p in t["projects"] if p["github"] and p["github"]["license"] for x in p["github"]["license"].split(" OR ")]
