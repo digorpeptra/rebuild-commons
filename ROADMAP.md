@@ -18,5 +18,5 @@ join a project before starting another. Decisions and their dates: [MEMORY.md](M
 
 ## Next step
 
-Owner: register the site in Google Search Console and Bing Webmaster Tools. Offer additions back to the source
+Owner: register the site in Bing Webmaster Tools. Offer additions back to the source
 lists (owner approval needed to contact them).

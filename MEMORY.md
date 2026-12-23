@@ -55,6 +55,7 @@ What is left and the next step: [ROADMAP.md](ROADMAP.md). Known limits and what 
 - Home order (owner): most downloads first. Never presented as a quality ranking.
 - All facts are in the HTML; `site.js` only filters, sorts and draws the charts. Home page: 182 KB gzipped;
   the words of the descriptions are in `search.json`, loaded when a search starts.
+- Google Search Console: registered, according to the owner, 2026-12-23; not checked in the console.
 - Pages with one unreviewed project are `noindex` and left out of the sitemap (`indexed` in `build.py`).
 - `build.py` stops when a GitHub project has no facts: run `refresh.py` after `scan.py`.
 
