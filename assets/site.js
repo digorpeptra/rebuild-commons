@@ -198,6 +198,43 @@ if (index) {
   read();
 }
 
+// What the projects say about features: the rows most of them state, then all by group; a column for each project shown above.
+const grid = $("grid"), rest = $("rest");
+if (rest) {
+  const every = rest.textContent;
+  const fold = short => {
+    grid.classList.toggle("short", short);
+    rest.ariaExpanded = !short;
+    rest.textContent = short ? every : "Show fewer features";
+  };
+  rest.addEventListener("click", () => fold(!grid.classList.contains("short")));
+  fold(true);
+}
+function follow(repos) {
+  if (!grid) return;
+  const heads = [...grid.tHead.rows[0].cells].slice(1), out = heads.map(head => !repos.includes(head.dataset.repo));
+  const shown = out.filter(gone => !gone).length, total = `${heads.length} project${heads.length === 1 ? "" : "s"} read`;
+  for (const row of grid.rows) {
+    if (row.matches(".group")) row.cells[0].colSpan = shown + 1;
+    else out.forEach((gone, i) => { row.cells[i + 1].hidden = gone; });
+  }
+  $("features").hidden = !repos.length;
+  grid.parentElement.hidden = !shown;
+  if (rest) rest.hidden = !shown;
+  $("columns").textContent = shown === heads.length ? total : `Showing ${shown} of ${total}`;
+  const unread = $("unread");
+  if (!unread) return; // every project was read
+  const names = [...unread.querySelectorAll("li")];
+  for (const item of names) item.hidden = !repos.includes(item.dataset.repo);
+  const n = names.filter(item => !item.hidden).length;
+  if (n) $("columns").textContent += `, ${n} not read`;
+  unread.hidden = !n;
+  unread.open = n < 5;
+  unread.firstElementChild.textContent = `${n} project${n === 1 ? "" : "s"} not read: features unknown`;
+}
+// Browsers leave a focused answer where it is even when the sticky names cover it.
+grid?.addEventListener("focusin", ({ target }) => { if (target.matches(".open")) target.scrollIntoView({ block: "nearest", inline: "nearest" }); });
+
 // Page of one software: one table, shown as a list, in full, or turned on its side for the projects chosen.
 const list = $("list");
 if (list) {
@@ -215,6 +252,8 @@ if (list) {
   const filters = $("filters"), versus = $("versus");
   const kinds = [...document.querySelectorAll("#kind button")]; // only on a page with both kinds
   let picked = rows.filter(row => box(row).checked); // the browser may restore ticks and filters
+  // The feature table shows the projects picked, else those that the filters leave.
+  const features = () => follow((picked.length ? picked : rows.filter(row => !row.hidden)).map(row => box(row).value));
 
   // The table shows the short answer; it opens the full one, with its source.
   for (const { parentElement: cell } of list.querySelectorAll("td > .source")) {
@@ -291,6 +330,7 @@ if (list) {
     const after = undo => () => { undo(); update(); $("filter").focus(); };
     chips([...[filters.system, filters.license].filter(choice => choice.value).map(choice => chip(choice.selectedOptions[0].textContent, after(() => { choice.value = ""; }))),
       ...active.map(input => chip(input.value, after(() => { input.checked = false; })))], after(() => filters.reset()));
+    features();
   }
   const update = () => { arrange(); say($("rebuilds").textContent); };
   filters.addEventListener("change", ({ target }) => {
@@ -320,6 +360,7 @@ if (list) {
     $("compare").hidden = picked.length < 2;
     $("compare").textContent = `Compare ${picked.length}`;
     $("compare").href = address(true);
+    features();
   }
   list.addEventListener("change", ({ target }) => {
     const row = target.closest("tr");
@@ -397,15 +438,15 @@ if (list) {
     };
     calm.matches || !document.startViewTransition ? change() : document.startViewTransition(change);
   }
-  const follow = (link, url, jump) => $(link).addEventListener("click", event => {
+  const lead = (link, url, jump) => $(link).addEventListener("click", event => {
     if (event.ctrlKey || event.metaKey || event.shiftKey) return;
     event.preventDefault();
     go("pushState", url(), jump);
   });
-  follow("compare", () => address(true));
-  follow("back", () => address(false));
-  follow("as-list", () => address(false, false), false);
-  follow("as-table", () => address(false, true), false);
+  lead("compare", () => address(true));
+  lead("back", () => address(false));
+  lead("as-list", () => address(false, false), false);
+  lead("as-table", () => address(false, true), false);
   addEventListener("popstate", show); // no animation here: the browser restores the scroll position itself
 
   arrange();

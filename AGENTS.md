@@ -19,7 +19,7 @@ The fields come from the owner's common method (personal skill `project-method`)
 | Field | Content |
 |---|---|
 | Level | public |
-| Check | `python scripts/build.py`: offline, free, about 20 seconds. It checks the entries in `data/targets/` against `data/github.json` and rebuilds the git-ignored `dist/`. It does not cover `refresh.py`, `scan.py`, whether entries are true, links, or how pages look (list in `docs/design.md`). |
+| Check | `python scripts/build.py`: offline, free, about 20 seconds. It checks the entries in `data/targets/` against `data/github.json`, checks the form of `data/features/`, and rebuilds the git-ignored `dist/`. It does not cover `refresh.py`, `scan.py`, whether entries are true, links, or how pages look (list in `docs/design.md`). |
 | Repositories | One, public, and the source: `digorpeptra/rebuild-commons`. No private copy. Every commit is public for good; commit as `digorpeptra`. |
 | Plan | [ROADMAP.md](ROADMAP.md) and [docs/gaps.md](docs/gaps.md). The state of issue triage goes in `.issues/state.md`, ignored by Git and created when first needed. |
 | Approvals | The owner's OK before any commit, push, merge, post or contact with other maintainers. A push to `main` deploys the site. Standing OK: none recorded. The daily workflow deploys by itself. |

@@ -19,6 +19,7 @@ Rules and reasons for anyone who changes the pages. Values live in `assets/site.
 - "+120 in 7 days" stands under a total, in gray: a fact, not a verdict, so no green and no arrow. The home column "Last 7 days" counts downloads.
 - An alternative carries the framed word "Alternative" next to its name, everywhere it appears; a rebuild carries nothing. Never call an alternative a copy, a clone or a rebuild.
 - An unofficial client is an alternative, with a gray note that it still needs the original service.
+- In the feature table, "Not stated" is gray and has no mark: silence is not a "No". Projects that were not read have no column; they are named under the table as not read.
 - Sorted by name, a derived project stays under the one it is based on. Sorted by anything else, each project has its own place.
 - A gray icon means that the fact is missing. The clock is also gray when the last update is over 30 days old, because green would suggest activity.
 - A language wears the color GitHub gives it (`COLORS` in `scripts/build.py`); rare languages get a gray dot.
@@ -36,6 +37,9 @@ Rules and reasons for anyone who changes the pages. Values live in `assets/site.
 - Search reads names, makers, categories, keywords and descriptions, and ignores accents. The words of the descriptions are in `search.json`, loaded when a search starts, to keep the home page light. Names come first whatever the sort, because people usually type a name.
 - Software page: one table shown as a list, a table or a comparison. A derived project sits under the one it is based on.
 - On a page with both kinds, "All, Rebuilds, Alternatives" stands beside the title, not in the filter panel, where the owner did not see it.
+- Feature table: under the projects, one row per feature and one column per project that was read. It starts with the 12 features that most projects state; "Show all" adds the others, by group. It shows the projects picked, else those that the filters leave.
+- An answer of the feature table opens the project's own words and their source in a native popover, so it works by mouse, touch and keyboard, also without JavaScript.
+- "Partial" and "No" appear in the feature table only after a second reading (`second_check`); otherwise the answer is "Not stated", also in `data.json` and `index.md`.
 - One project on a page: no filter, sort or comparison, only its facts.
 - `.fact` draws a fact and its icon, in the list and on one-project pages. Reuse it instead of drawing a new kind.
 - Every fact is in the HTML. JavaScript sorts and filters; hide a control that does nothing without it.
@@ -45,6 +49,7 @@ Rules and reasons for anyone who changes the pages. Values live in `assets/site.
 - Say what is unknown ("Not stated", "No license found") instead of leaving a gap or guessing.
 - Never "best", "top" or "recommended", and no order presented as quality.
 - "Open-source" only when a project of the page has a known license; otherwise "Alternative to".
+- Above the feature table, one sentence says that the answers are the projects' own claims, read by an AI model and not verified. No score and no count of "Yes" per project.
 - Say once per page that entries were sorted automatically. Mark single entries only when a page mixes both kinds.
 
 ## Rejected

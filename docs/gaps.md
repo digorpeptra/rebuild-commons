@@ -9,8 +9,8 @@ risk not seen yet. **P3** is nice to have. Ids are never reused. A closed gap mo
 
 | Id | What is missing | Priority | Evidence | Next step |
 |---|---|---|---|---|
-| G1 | Some entries sorted by AI are wrong, and some alternatives have a weak link to the software: a mail server under Yahoo Mail, a local AI chat under Kimi. | P1 | Measured on samples, 2026-12-22 (command not recorded): 2 wrong of 80 (2.5%), plus 3 doubtful; 14 of 70 (20%) before the rework. | Not planned |
-| G2 | Not tested: Safari, Firefox, screen reader, real phone. | P2 | No test recorded, 2026-12-22 | Test them |
+| G1 | Some entries sorted by AI are wrong, and some alternatives have a weak link to the software: a mail server under Yahoo Mail, a local AI chat under Kimi. | P1 | Measured on samples, 2026-12-22 (command not recorded): 2 wrong of 80 (2.5%), plus 3 doubtful; 14 of 70 (20%) before the rework. Random sample of 150 links, 2026-12-23: 3.3% wrong, 10% weak; the wrong links and duplicate pages found were corrected, the weak ones stay. | Have `famous` ask whether a project is a fork of the original's code, the main cause |
+| G2 | Not tested: Safari, screen reader, real phone; Firefox only on the pages with a feature table. | P2 | Firefox without a window, 2026-12-23: no script error, no sideways overflow, text contrast at least 4.6 | Test them |
 | G3 | On a `github.io/<repo>` address, `llms.txt` and `robots.txt` are not at the domain root. | P2 | The site's address; `build.py` writes no `robots.txt` there | A custom domain would fix it |
 | G4 | Downloads can be inflated by bots. | P2 | Risk, no case recorded | Not planned |
 | G5 | A day missed by the daily workflow means no 7-day figures a week later, for one day. | P2 | `trends` in `build.py` needs the exact day | Not planned |

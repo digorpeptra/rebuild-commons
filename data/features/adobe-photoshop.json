@@ -1,0 +1,2413 @@
+{
+ "software": "Adobe Photoshop",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "opens-and-saves-psd",
+   "name": "Opens and saves PSD",
+   "group": "File formats"
+  },
+  {
+   "id": "photoshop-like-interface-or-shortcuts",
+   "name": "Photoshop-like interface or shortcuts",
+   "group": "Interface and workflow"
+  },
+  {
+   "id": "layer-masks",
+   "name": "Layer masks",
+   "group": "Layers"
+  },
+  {
+   "id": "adjustment-layers",
+   "name": "Adjustment layers",
+   "group": "Layers"
+  },
+  {
+   "id": "layer-styles",
+   "name": "Layer styles",
+   "group": "Layers"
+  },
+  {
+   "id": "smart-objects-or-smart-filters",
+   "name": "Smart objects or smart filters",
+   "group": "Layers"
+  },
+  {
+   "id": "layer-groups-or-clipping",
+   "name": "Layer groups or clipping",
+   "group": "Layers"
+  },
+  {
+   "id": "layer-blend-modes",
+   "name": "Layer blend modes",
+   "group": "Layers"
+  },
+  {
+   "id": "manual-selection-tools",
+   "name": "Manual selection tools",
+   "group": "Selection, painting and shapes"
+  },
+  {
+   "id": "automatic-subject-selection",
+   "name": "Automatic subject selection",
+   "group": "Selection, painting and shapes"
+  },
+  {
+   "id": "selection-edge-refinement",
+   "name": "Selection edge refinement",
+   "group": "Selection, painting and shapes"
+  },
+  {
+   "id": "retouching-or-cloning",
+   "name": "Retouching or cloning",
+   "group": "Selection, painting and shapes"
+  },
+  {
+   "id": "content-aware-fill-or-removal",
+   "name": "Content-aware fill or removal",
+   "group": "Selection, painting and shapes"
+  },
+  {
+   "id": "brush-painting-tools",
+   "name": "Brush painting tools",
+   "group": "Selection, painting and shapes"
+  },
+  {
+   "id": "pen-tablet-pressure",
+   "name": "Pen tablet pressure",
+   "group": "Selection, painting and shapes"
+  },
+  {
+   "id": "transform-or-warp-tools",
+   "name": "Transform or warp tools",
+   "group": "Selection, painting and shapes"
+  },
+  {
+   "id": "editable-text-layers",
+   "name": "Editable text layers",
+   "group": "Selection, painting and shapes"
+  },
+  {
+   "id": "vector-or-shape-tools",
+   "name": "Vector or shape tools",
+   "group": "Selection, painting and shapes"
+  },
+  {
+   "id": "color-or-tone-adjustments",
+   "name": "Color or tone adjustments",
+   "group": "Color and filters"
+  },
+  {
+   "id": "built-in-image-filters",
+   "name": "Built-in image filters",
+   "group": "Color and filters"
+  },
+  {
+   "id": "cmyk-or-color-management",
+   "name": "CMYK or color management",
+   "group": "Color and filters"
+  },
+  {
+   "id": "high-bit-depth-or-hdr",
+   "name": "High bit depth or HDR",
+   "group": "Color and filters"
+  },
+  {
+   "id": "opens-camera-raw",
+   "name": "Opens camera RAW",
+   "group": "File formats"
+  },
+  {
+   "id": "opens-psb-or-layered-tiff",
+   "name": "Opens PSB or layered TIFF",
+   "group": "File formats"
+  },
+  {
+   "id": "crop-or-resize",
+   "name": "Crop or resize",
+   "group": "Selection, painting and shapes"
+  },
+  {
+   "id": "undo-history",
+   "name": "Undo history",
+   "group": "Interface and workflow"
+  },
+  {
+   "id": "works-offline",
+   "name": "Works offline",
+   "group": "Platform and privacy"
+  },
+  {
+   "id": "runs-as-desktop-app",
+   "name": "Runs as desktop app",
+   "group": "Platform and privacy"
+  },
+  {
+   "id": "runs-in-the-browser",
+   "name": "Runs in the browser",
+   "group": "Platform and privacy"
+  },
+  {
+   "id": "works-without-an-account-or-tracking",
+   "name": "Works without an account or tracking",
+   "group": "Platform and privacy"
+  },
+  {
+   "id": "actions-or-batch-processing",
+   "name": "Actions or batch processing",
+   "group": "AI and automation"
+  },
+  {
+   "id": "common-image-formats",
+   "name": "Common image formats",
+   "group": "File formats"
+  },
+  {
+   "id": "opens-heic-photos",
+   "name": "Opens HEIC photos",
+   "group": "File formats"
+  },
+  {
+   "id": "imports-or-exports-pdf",
+   "name": "Imports or exports PDF",
+   "group": "File formats"
+  },
+  {
+   "id": "opens-svg-or-illustrator",
+   "name": "Opens SVG or Illustrator",
+   "group": "File formats"
+  },
+  {
+   "id": "opens-other-editors-files",
+   "name": "Opens other editors' files",
+   "group": "File formats"
+  },
+  {
+   "id": "ai-background-removal",
+   "name": "AI background removal",
+   "group": "AI and automation"
+  },
+  {
+   "id": "generative-ai-images",
+   "name": "Generative AI images",
+   "group": "AI and automation"
+  },
+  {
+   "id": "ai-upscaling",
+   "name": "AI upscaling",
+   "group": "AI and automation"
+  },
+  {
+   "id": "runs-ai-locally",
+   "name": "Runs AI locally",
+   "group": "AI and automation"
+  },
+  {
+   "id": "use-your-own-ai-provider",
+   "name": "Use your own AI provider",
+   "group": "AI and automation"
+  },
+  {
+   "id": "built-in-ai-assistant",
+   "name": "Built-in AI assistant",
+   "group": "AI and automation"
+  },
+  {
+   "id": "ai-agent-control-via-mcp",
+   "name": "AI agent control via MCP",
+   "group": "AI and automation"
+  },
+  {
+   "id": "scripting-or-command-line",
+   "name": "Scripting or command line",
+   "group": "AI and automation"
+  },
+  {
+   "id": "gpu-acceleration",
+   "name": "GPU acceleration",
+   "group": "Platform and privacy"
+  },
+  {
+   "id": "autosave-or-crash-recovery",
+   "name": "Autosave or crash recovery",
+   "group": "Interface and workflow"
+  },
+  {
+   "id": "customizable-or-listed-shortcuts",
+   "name": "Customizable or listed shortcuts",
+   "group": "Interface and workflow"
+  },
+  {
+   "id": "dockable-panels-or-themes",
+   "name": "Dockable panels or themes",
+   "group": "Interface and workflow"
+  },
+  {
+   "id": "command-search",
+   "name": "Command search",
+   "group": "Interface and workflow"
+  },
+  {
+   "id": "multiple-documents-in-tabs",
+   "name": "Multiple documents in tabs",
+   "group": "Interface and workflow"
+  },
+  {
+   "id": "viewing-or-alignment-aids",
+   "name": "Viewing or alignment aids",
+   "group": "Interface and workflow"
+  },
+  {
+   "id": "text-on-path-or-warped",
+   "name": "Text on path or warped",
+   "group": "Selection, painting and shapes"
+  },
+  {
+   "id": "luts-or-preset-looks",
+   "name": "LUTs or preset looks",
+   "group": "Color and filters"
+  },
+  {
+   "id": "presets-assets-or-plug-ins",
+   "name": "Presets, assets or plug-ins",
+   "group": "Color and filters"
+  },
+  {
+   "id": "own-layered-project-format",
+   "name": "Own layered project format",
+   "group": "File formats"
+  },
+  {
+   "id": "export-options-or-printing",
+   "name": "Export options or printing",
+   "group": "File formats"
+  },
+  {
+   "id": "animation-or-pixel-art",
+   "name": "Animation or pixel art",
+   "group": "File formats"
+  },
+  {
+   "id": "drag-drop-or-web-import",
+   "name": "Drag-drop or web import",
+   "group": "File formats"
+  },
+  {
+   "id": "multiple-interface-languages",
+   "name": "Multiple interface languages",
+   "group": "Interface and workflow"
+  },
+  {
+   "id": "mobile-or-touch-support",
+   "name": "Mobile or touch support",
+   "group": "Platform and privacy"
+  }
+ ],
+ "answers": {
+  "storytold/photocraft": {
+   "photoshop-like-interface-or-shortcuts": {
+    "value": "yes",
+    "quote": "The menus, shortcuts, panels and tools are where your hands expect them",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "layer-masks": {
+    "value": "yes",
+    "quote": "Groups, clipping masks, pixel and vector masks, fill layers",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "adjustment-layers": {
+    "value": "yes",
+    "quote": "Adjustment layers keep every edit live.",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "layer-styles": {
+    "value": "yes",
+    "quote": "Drop Shadow, Inner Shadow, Outer and Inner Glow, Bevel &amp; Emboss, Satin, Stroke",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "smart-objects-or-smart-filters": {
+    "value": "yes",
+    "quote": "live smart objects with smart filters and lossless transforms and warps",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "layer-groups-or-clipping": {
+    "value": "yes",
+    "quote": "Groups, clipping masks, pixel and vector masks",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "layer-blend-modes": {
+    "value": "yes",
+    "quote": "27 Photoshop blend modes plus six Paint.NET variants",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "manual-selection-tools": {
+    "value": "yes",
+    "quote": "Marquees, lassos and the Magic Wand for precision",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "automatic-subject-selection": {
+    "value": "yes",
+    "quote": "Quick Selection, Object Selection and Select Subject when you want the computer to do the tracing",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "selection-edge-refinement": {
+    "value": "yes",
+    "quote": "Select and Mask to refine hair-fine edges.",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "retouching-or-cloning": {
+    "value": "yes",
+    "quote": "Spot Healing Brush · Healing Brush · Patch · Content-Aware Move",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "brush-painting-tools": {
+    "value": "yes",
+    "quote": "Shape Dynamics, Scattering, Texture, Dual Brush, Color Dynamics, Transfer",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "pen-tablet-pressure": {
+    "value": "yes",
+    "quote": "driven by pen pressure, tilt, rotation and direction",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "transform-or-warp-tools": {
+    "value": "yes",
+    "quote": "Free Transform with scale, rotate, skew, distort and perspective",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "editable-text-layers": {
+    "value": "yes",
+    "quote": "Type layers stay editable, take layer styles, and round-trip through PSD.",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "vector-or-shape-tools": {
+    "value": "yes",
+    "quote": "the Pen, Freeform Pen and Curvature Pen tools, with resolution-independent shape layers",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "color-or-tone-adjustments": {
+    "value": "yes",
+    "quote": "including Curves with per-channel editing, Levels with a live histogram",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "built-in-image-filters": {
+    "value": "yes",
+    "quote": "Every filter dialog previews live on the canvas, through your selection.",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "cmyk-or-color-management": {
+    "value": "yes",
+    "quote": "Real ICC colour management in pure Rust: embedded profiles, Assign and Convert to Profile",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "high-bit-depth-or-hdr": {
+    "value": "yes",
+    "quote": "RGB, Grayscale, CMYK and Lab documents at 8, 16 and 32 bits per channel.",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "opens-psb-or-layered-tiff": {
+    "value": "yes",
+    "quote": "PSD and PSB, layered TIFF (Photoshop's layer data in the TIFF",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "crop-or-resize": {
+    "value": "yes",
+    "quote": "Image and Canvas Size · Crop and Trim",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "undo-history": {
+    "value": "yes",
+    "quote": "Full history, Toggle Last State and the History Brush mean every step can be undone",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Open source, offline, and yours.",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "runs-as-desktop-app": {
+    "value": "yes",
+    "quote": "in a native app written entirely in Rust",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "runs-in-the-browser": {
+    "value": "yes",
+    "quote": "the whole engine and UI compile to WebAssembly.",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "works-without-an-account-or-tracking": {
+    "value": "yes",
+    "quote": "Smart selection runs on your machine, with no cloud and no account.",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "actions-or-batch-processing": {
+    "value": "yes",
+    "quote": "Actions record and replay",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "common-image-formats": {
+    "value": "yes",
+    "quote": "plus flat PNG, JPEG, TIFF, WebP (lossy and lossless), GIF, BMP",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "opens-heic-photos": {
+    "value": "yes",
+    "quote": "HEIC photos from iPhone and Mac are read-only (included in official builds",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "opens-svg-or-illustrator": {
+    "value": "yes",
+    "quote": "SVG (opens as shape layers, places as a vector Smart Object)",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "opens-other-editors-files": {
+    "value": "yes",
+    "quote": "GIMP XCF (read, with layers, groups, masks, blend modes, channels and the selection)",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "ai-agent-control-via-mcp": {
+    "value": "yes",
+    "quote": "The UI, the CLI, the JSON control channel and the MCP server all call the same commands",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "scripting-or-command-line": {
+    "value": "yes",
+    "quote": "so you can drive the same engine from the UI, the CLI, a JSON control channel",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "a wgpu compositor puts the canvas on the GPU.",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "dockable-panels-or-themes": {
+    "value": "yes",
+    "quote": "Choose a dark Pro theme, the airy Studio themes, or a Classic look.",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "command-search": {
+    "value": "yes",
+    "quote": "Actions record and replay · a command palette (⌘F).",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "viewing-or-alignment-aids": {
+    "value": "yes",
+    "quote": "guides, rulers, grid and snapping",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "luts-or-preset-looks": {
+    "value": "yes",
+    "quote": "Gradient Map, Photo Filter, Selective Color and Color Lookup (.cube, .3dl, .look)",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "presets-assets-or-plug-ins": {
+    "value": "yes",
+    "quote": "Patterns come from a library (built-ins, Edit › Define Pattern, .pat import/export)",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "own-layered-project-format": {
+    "value": "yes",
+    "quote": "and the native .pcraft format.",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   },
+   "export-options-or-printing": {
+    "value": "yes",
+    "quote": "Export As with format, quality, transparency and scale, plus a preview",
+    "source": "https://github.com/storytold/photocraft/blob/27daf5bb780c61197d7b8896650b0762cba1c742/README.md"
+   }
+  },
+  "robbietilton/Compositor": {
+   "opens-and-saves-psd": {
+    "value": "partial",
+    "quote": "camera RAW (with a develop step first) and Photoshop PSD and PSB (8-bit RGB; not CMYK).",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md",
+    "second_check": true
+   },
+   "photoshop-like-interface-or-shortcuts": {
+    "value": "yes",
+    "quote": "Photoshop-style keyboard shortcuts throughout, remappable in Edit > Keyboard Shortcuts",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "layer-masks": {
+    "value": "yes",
+    "quote": "Layer masks: paint, fill, invert, blur and feather them anywhere on the canvas",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "adjustment-layers": {
+    "value": "yes",
+    "quote": "Adjustment layers: Hue/Saturation, Levels, Curves, Exposure, Gradient Map",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "layer-styles": {
+    "value": "yes",
+    "quote": "Layer effects: Stroke, Drop Shadow, Color Overlay, Inner Shadow, Outer Glow, Inner Glow",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "layer-groups-or-clipping": {
+    "value": "yes",
+    "quote": "Clipping masks and folder masks",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "layer-blend-modes": {
+    "value": "yes",
+    "quote": "Photoshop's full set of blend modes in its order",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "manual-selection-tools": {
+    "value": "yes",
+    "quote": "Rectangle and Ellipse Marquee, Freehand and Polygonal Lasso, and the Magic tool",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "automatic-subject-selection": {
+    "value": "yes",
+    "quote": "Select Subject, and Expand, Contract and Feather on any selection",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "selection-edge-refinement": {
+    "value": "yes",
+    "quote": "Select Subject, and Expand, Contract and Feather on any selection",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "retouching-or-cloning": {
+    "value": "yes",
+    "quote": "Clone Stamp, aligned or not, sampling one layer or all of them",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "content-aware-fill-or-removal": {
+    "value": "yes",
+    "quote": "Content-Aware Fill, which can also extend an image past its edges",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "brush-painting-tools": {
+    "value": "yes",
+    "quote": "Brush with size, hardness, opacity and smoothing, in Paint or Erase mode",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "pen-tablet-pressure": {
+    "value": "yes",
+    "quote": "Pen pressure for the Brush's size and opacity, on a graphics tablet",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "transform-or-warp-tools": {
+    "value": "yes",
+    "quote": "Warp a single image layer with the curved grid icon",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "editable-text-layers": {
+    "value": "yes",
+    "quote": "Type tool (T): inline multiline editing in draggable, resizable paragraph boxes",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "color-or-tone-adjustments": {
+    "value": "yes",
+    "quote": "Levels (with Auto), Curves, Hue/Saturation, Exposure, Gradient Map",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "built-in-image-filters": {
+    "value": "yes",
+    "quote": "Gaussian Blur and Motion Blur that spread past a layer's edges",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "opens-camera-raw": {
+    "value": "yes",
+    "quote": "camera RAW (with a develop step first)",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "opens-psb-or-layered-tiff": {
+    "value": "partial",
+    "quote": "Photoshop PSD and PSB (8-bit RGB; not CMYK).",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md",
+    "second_check": true
+   },
+   "crop-or-resize": {
+    "value": "yes",
+    "quote": "Canvas Size, Image Size and Trim",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "undo-history": {
+    "value": "yes",
+    "quote": "for its settings, apart from the document's history",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "runs-as-desktop-app": {
+    "value": "yes",
+    "quote": "Compositor is macOS only.",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "common-image-formats": {
+    "value": "yes",
+    "quote": "Import JPEG, PNG, HEIC, TIFF, WebP, SVG, PDF",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "opens-heic-photos": {
+    "value": "yes",
+    "quote": "Import JPEG, PNG, HEIC, TIFF, WebP, SVG, PDF",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "imports-or-exports-pdf": {
+    "value": "yes",
+    "quote": "a one-page PDF at the print size",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "opens-svg-or-illustrator": {
+    "value": "yes",
+    "quote": "Import JPEG, PNG, HEIC, TIFF, WebP, SVG, PDF",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "ai-agent-control-via-mcp": {
+    "value": "yes",
+    "quote": "AI apps that speak MCP, such as ChatGPT, Claude and Claude Code, can work in Compositor",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "rendered on the GPU and editable at any time",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "customizable-or-listed-shortcuts": {
+    "value": "yes",
+    "quote": "remappable in Edit > Keyboard Shortcuts",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "command-search": {
+    "value": "yes",
+    "quote": "Search Commands (⌘F): find every menu command and tool by name",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "multiple-documents-in-tabs": {
+    "value": "yes",
+    "quote": "Multiple projects in tabs",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "viewing-or-alignment-aids": {
+    "value": "yes",
+    "quote": "Rulers (⌘R), guides dragged from them, a layout grid with adjustable spacing",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "own-layered-project-format": {
+    "value": "yes",
+    "quote": "a `.comp` is a folder of PNG layers and a manifest",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "export-options-or-printing": {
+    "value": "yes",
+    "quote": "with a live preview, JPEG quality and file size",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "animation-or-pixel-art": {
+    "value": "yes",
+    "quote": "animated GIF (one layer whose frames show in a strip under the canvas",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "no",
+    "quote": "Compositor is English only for now",
+    "source": "https://github.com/robbietilton/Compositor/blob/56447ac7a2b1fee9630e6649072bd8844dd5869a/README.md",
+    "second_check": true
+   }
+  },
+  "viliusle/miniPaint": {
+   "layer-masks": {
+    "value": "yes",
+    "quote": "layer masks, adjustment layers (Levels, Curves, Hue/Saturation, Exposure, Color Balance)",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "adjustment-layers": {
+    "value": "yes",
+    "quote": "adjustment layers (Levels, Curves, Hue/Saturation, Exposure, Color Balance)",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "layer-styles": {
+    "value": "yes",
+    "quote": "drop shadow, inner shadow, outer and inner glow, bevel and emboss, stroke",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "layer-groups-or-clipping": {
+    "value": "yes",
+    "quote": "layer groups with their own blend mode and opacity",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "layer-blend-modes": {
+    "value": "yes",
+    "quote": "clipping, layer styles, blend modes, opacity, lock",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "manual-selection-tools": {
+    "value": "yes",
+    "quote": "rectangle, ellipse, lasso, polygonal lasso, magic wand, color range",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "automatic-subject-selection": {
+    "value": "yes",
+    "quote": "magic wand, color range, select subject (AI)",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "selection-edge-refinement": {
+    "value": "yes",
+    "quote": "feather, border, smooth, expand, contract and quick mask",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "retouching-or-cloning": {
+    "value": "yes",
+    "quote": "clone, healing brush, remove (AI), free transform",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "content-aware-fill-or-removal": {
+    "value": "yes",
+    "quote": "**Remove objects** from photos",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "brush-painting-tools": {
+    "value": "yes",
+    "quote": "brush engine with hardness, spacing, smoothing, presets and pen pressure",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "pen-tablet-pressure": {
+    "value": "yes",
+    "quote": "spacing, smoothing, presets and pen pressure",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "transform-or-warp-tools": {
+    "value": "yes",
+    "quote": "free transform with perspective and warp",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "editable-text-layers": {
+    "value": "yes",
+    "quote": "raster/text/vector layers, merge, flatten",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "vector-or-shape-tools": {
+    "value": "yes",
+    "quote": "20+ shapes (line, arrow, rectangle, ellipse, polygon, star, bezier curve, callout...)",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "color-or-tone-adjustments": {
+    "value": "yes",
+    "quote": "levels, curves, vibrance, auto colors, auto contrast",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "built-in-image-filters": {
+    "value": "yes",
+    "quote": "gaussian blur, lens blur, motion blur, zoom blur, tilt shift, sharpen",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "crop-or-resize": {
+    "value": "yes",
+    "quote": "**Resize, crop and rotate** images",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "undo-history": {
+    "value": "yes",
+    "quote": "**Edit**: undo/redo with history panel",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "runs-in-the-browser": {
+    "value": "yes",
+    "quote": "online photo and image editor** that runs in your browser",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "works-without-an-account-or-tracking": {
+    "value": "yes",
+    "quote": "with no install, no account and no ads",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "common-image-formats": {
+    "value": "yes",
+    "quote": "**Convert images** to PNG, JPG, WEBP, AVIF, BMP or TIFF",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "ai-background-removal": {
+    "value": "yes",
+    "quote": "**Remove the background from an image** with AI, without uploading it",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "ai-upscaling": {
+    "value": "yes",
+    "quote": "**Upscale images** 4x with AI",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "runs-ai-locally": {
+    "value": "yes",
+    "quote": "AI models run locally in the browser",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "partial",
+    "quote": "WebGPU (faster AI).",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md",
+    "second_check": true
+   },
+   "customizable-or-listed-shortcuts": {
+    "value": "yes",
+    "quote": "customizable keyboard shortcuts, 16 languages",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "dockable-panels-or-themes": {
+    "value": "yes",
+    "quote": "dockable and floating panels, history panel",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "viewing-or-alignment-aids": {
+    "value": "yes",
+    "quote": "zoom, grid, rulers, guides, status bar",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "presets-assets-or-plug-ins": {
+    "value": "yes",
+    "quote": "brush engine with hardness, spacing, smoothing, presets",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "export-options-or-printing": {
+    "value": "yes",
+    "quote": "export to PNG, JPG, AVIF, WEBP, BMP, TIFF, animated GIF, JSON (layers data), print",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "animation-or-pixel-art": {
+    "value": "yes",
+    "quote": "animation preview, sprites, extend edges",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "drag-drop-or-web-import": {
+    "value": "yes",
+    "quote": "open images, directories, URLs, data URLs, webcam, drag and drop",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "customizable keyboard shortcuts, 16 languages",
+    "source": "https://github.com/viliusle/miniPaint/blob/fd51ccd31060dc7a3e6f6bf6682b217d4079d4f0/README.md"
+   }
+  },
+  "eolix/PhotoSplice": {
+   "photoshop-like-interface-or-shortcuts": {
+    "value": "yes",
+    "quote": "Panels sit where you expect them, shortcuts match your muscle memory",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "layer-masks": {
+    "value": "yes",
+    "quote": "groups, clipping masks, layer masks and",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "adjustment-layers": {
+    "value": "yes",
+    "quote": "Pixel, type, shape, fill and adjustment layers",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "layer-styles": {
+    "value": "yes",
+    "quote": "Layer styles: Drop Shadow, Inner Shadow, Outer and Inner Glow, Bevel & Emboss",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "smart-objects-or-smart-filters": {
+    "value": "yes",
+    "quote": "Smart Objects (embedded and linked) with Smart Filters.",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "layer-groups-or-clipping": {
+    "value": "yes",
+    "quote": "groups, clipping masks, layer masks and",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "layer-blend-modes": {
+    "value": "yes",
+    "quote": "all of Photoshop's blend modes.",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "manual-selection-tools": {
+    "value": "yes",
+    "quote": "Marquee, Lasso, Polygonal and Magnetic Lasso, Magic Wand",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "automatic-subject-selection": {
+    "value": "yes",
+    "quote": "Quick and Object Selection, Select",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "selection-edge-refinement": {
+    "value": "yes",
+    "quote": "Subject, Select and Mask.",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "retouching-or-cloning": {
+    "value": "yes",
+    "quote": "Brush, Pencil, Eraser, Clone Stamp, Healing, Gradient",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "content-aware-fill-or-removal": {
+    "value": "yes",
+    "quote": "Vanishing Point, Content-Aware Fill and Scale",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "brush-painting-tools": {
+    "value": "yes",
+    "quote": "Brush, Pencil, Eraser, Clone Stamp, Healing, Gradient",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "transform-or-warp-tools": {
+    "value": "yes",
+    "quote": "Liquify, Puppet Warp, Perspective Warp, Vanishing Point",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "editable-text-layers": {
+    "value": "yes",
+    "quote": "Pen and shape tools, custom shapes, Type (point, paragraph, on a path, warped)",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "vector-or-shape-tools": {
+    "value": "yes",
+    "quote": "Pen and shape tools, custom shapes",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "color-or-tone-adjustments": {
+    "value": "yes",
+    "quote": "including Curves, Levels, Hue/Saturation and",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "built-in-image-filters": {
+    "value": "yes",
+    "quote": "the Filter Gallery and the classic filter menus.",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "cmyk-or-color-management": {
+    "value": "yes",
+    "quote": "documents in RGB, Grayscale, CMYK and Lab, with its own ICC colour",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "high-bit-depth-or-hdr": {
+    "value": "yes",
+    "quote": "8, 16 and 32-bit documents",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "opens-camera-raw": {
+    "value": "yes",
+    "quote": "Camera Raw: develop raw files and use it as a filter.",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "opens-psb-or-layered-tiff": {
+    "value": "yes",
+    "quote": "PSB is supported for large documents.",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "crop-or-resize": {
+    "value": "yes",
+    "quote": "on a path, warped), Crop,",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "No account, no telemetry, no cloud. Your files stay on your machine.",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "runs-as-desktop-app": {
+    "value": "yes",
+    "quote": "A desktop image editor faithfully replicating classic Adobe Photoshop",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "runs-in-the-browser": {
+    "value": "yes",
+    "quote": "Live WebApp at https://photosplice.com/web",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "works-without-an-account-or-tracking": {
+    "value": "yes",
+    "quote": "No account, no telemetry, no cloud.",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "actions-or-batch-processing": {
+    "value": "yes",
+    "quote": "Actions, Batch and script events.",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "common-image-formats": {
+    "value": "yes",
+    "quote": "PNG, JPEG, WebP, TIFF, GIF, BMP, TGA, ICO, QOI",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "opens-heic-photos": {
+    "value": "yes",
+    "quote": "PBM/PGM/PPM/PAM/PFM, HEIC/HEIF",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "imports-or-exports-pdf": {
+    "value": "yes",
+    "quote": "full PSD and PDF reader and writer",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "scripting-or-command-line": {
+    "value": "yes",
+    "quote": "Every action is a command, the same ones the menus run, so a JSON control",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "egui on wgpu (Metal, Vulkan, DirectX 12), with a CPU fallback.",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "dockable-panels-or-themes": {
+    "value": "yes",
+    "quote": "six themes, adjustable UI font size",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "text-on-path-or-warped": {
+    "value": "yes",
+    "quote": "Type (point, paragraph, on a path, warped)",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "luts-or-preset-looks": {
+    "value": "yes",
+    "quote": "Color Lookup (3D LUTs, and ICC abstract and device-link profiles).",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "presets-assets-or-plug-ins": {
+    "value": "yes",
+    "quote": "Sandboxed WebAssembly filter plug-ins",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "own-layered-project-format": {
+    "value": "yes",
+    "quote": "PSD, PSB, PhotoSplice (`.pcraft`)",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "adjustable UI font size, and 38 interface languages.",
+    "source": "https://github.com/eolix/PhotoSplice/blob/df412c2993a410552777b9e6dd026bcf30021888/README.md"
+   }
+  },
+  "Tanvir-Chowdhury/LucentEdit": {
+   "photoshop-like-interface-or-shortcuts": {
+    "value": "yes",
+    "quote": "Photoshop-style menus and shortcuts.",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "layer-masks": {
+    "value": "yes",
+    "quote": "Non-destructive layer masks (reveal/hide all, from selection; paint black to hide",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "adjustment-layers": {
+    "value": "yes",
+    "quote": "19 of them also work as non-destructive **adjustment layers**",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "layer-styles": {
+    "value": "yes",
+    "quote": "**Effects** | Drop shadow, outer glow",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "layer-groups-or-clipping": {
+    "value": "yes",
+    "quote": "enable, apply, delete) and clipping masks (Ctrl+Alt+G)",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "layer-blend-modes": {
+    "value": "yes",
+    "quote": "Blend modes, opacity, lock, visibility, drag to reorder",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "manual-selection-tools": {
+    "value": "yes",
+    "quote": "Lasso, Polygonal Lasso, Magnetic Lasso, Magic Wand, Quick Selection",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "automatic-subject-selection": {
+    "value": "partial",
+    "quote": "All run on your machine with no AI model downloads, so they are estimates",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md",
+    "second_check": true
+   },
+   "retouching-or-cloning": {
+    "value": "yes",
+    "quote": "Clone Stamp, Healing Brush, Spot Healing Brush, Red Eye",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "content-aware-fill-or-removal": {
+    "value": "yes",
+    "quote": "Edit > Content-Aware Fill (PatchMatch inpainting in a background worker)",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "brush-painting-tools": {
+    "value": "yes",
+    "quote": "Brush, Pencil, Color Replacement, Eraser, Background Eraser",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "transform-or-warp-tools": {
+    "value": "yes",
+    "quote": "Free Transform plus Edit > Transform > Skew, Distort, Perspective",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "editable-text-layers": {
+    "value": "yes",
+    "quote": "Point and paragraph text edited directly on the canvas",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "vector-or-shape-tools": {
+    "value": "yes",
+    "quote": "Pen, Freeform Pen, Add/Delete Anchor Point, Convert Point",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "color-or-tone-adjustments": {
+    "value": "yes",
+    "quote": "Brightness/Contrast, Levels, Curves, Exposure, Vibrance, Hue/Saturation, Color Balance",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "built-in-image-filters": {
+    "value": "yes",
+    "quote": "50+ filters in Photoshop's submenus",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "crop-or-resize": {
+    "value": "yes",
+    "quote": "Image Size, Canvas Size, rotate/flip canvas, trim",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "undo-history": {
+    "value": "yes",
+    "quote": "History panel with undo/redo",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "No account, works offline.",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "runs-as-desktop-app": {
+    "value": "yes",
+    "quote": "Native Tauri shell with the system webview",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "works-without-an-account-or-tracking": {
+    "value": "yes",
+    "quote": "No signup. No login. No subscription.",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "actions-or-batch-processing": {
+    "value": "yes",
+    "quote": "Actions panel: record, play, edit steps, assign F-keys, play on all open documents",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "common-image-formats": {
+    "value": "yes",
+    "quote": "open PNG/JPG/WebP/GIF/SVG/PSD/AI/EPS/PDF",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "imports-or-exports-pdf": {
+    "value": "yes",
+    "quote": "Also PDF in and out, SVG as editable vectors",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "opens-svg-or-illustrator": {
+    "value": "yes",
+    "quote": "open with their **layers as named groups**, groups, clip groups and compound paths nested inside",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "ai-agent-control-via-mcp": {
+    "value": "yes",
+    "quote": "A local MCP server is built in.",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "customizable-or-listed-shortcuts": {
+    "value": "yes",
+    "quote": "toolbar groups and default keyboard shortcuts",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "command-search": {
+    "value": "yes",
+    "quote": "command search (Ctrl+F)",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "multiple-documents-in-tabs": {
+    "value": "yes",
+    "quote": "Multi-document tabs, 12 size presets",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "viewing-or-alignment-aids": {
+    "value": "yes",
+    "quote": "guides (drag from rulers, snapping, lock, New Guide, Guides From Shape)",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "presets-assets-or-plug-ins": {
+    "value": "yes",
+    "quote": "Pick any folder on your computer: each subfolder is a category",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "own-layered-project-format": {
+    "value": "yes",
+    "quote": "native `.lucentedit` format",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "export-options-or-printing": {
+    "value": "yes",
+    "quote": "PNG / JPG / WebP (0.25× to 4×), and `.lucentedit`",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   },
+   "drag-drop-or-web-import": {
+    "value": "yes",
+    "quote": "drag & drop and paste images from the clipboard",
+    "source": "https://github.com/Tanvir-Chowdhury/LucentEdit/blob/36d51a2ff4716c250088b185d7b5cde8497733c4/README.md"
+   }
+  },
+  "yuanzhixiang/openphoto": {
+   "photoshop-like-interface-or-shortcuts": {
+    "value": "yes",
+    "quote": "Menus, item order and default shortcuts match Photoshop.",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "layer-masks": {
+    "value": "yes",
+    "quote": "Layer masks, five kinds of locks, linking, color labels",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "adjustment-layers": {
+    "value": "no",
+    "quote": "Editable type and vector shapes, layer styles, adjustment and fill layers",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md",
+    "second_check": true
+   },
+   "layer-styles": {
+    "value": "no",
+    "quote": "Editable type and vector shapes, layer styles, adjustment and fill layers",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md",
+    "second_check": true
+   },
+   "smart-objects-or-smart-filters": {
+    "value": "no",
+    "quote": "Smart objects, actions and automation",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md",
+    "second_check": true
+   },
+   "layer-blend-modes": {
+    "value": "yes",
+    "quote": "All 27 Photoshop blend modes, opacity and fill opacity",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "manual-selection-tools": {
+    "value": "yes",
+    "quote": "Rectangular, elliptical, single-row and single-column marquees, lasso, polygonal lasso and magic wand",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "brush-painting-tools": {
+    "value": "yes",
+    "quote": "Brush, pencil, eraser, gradient, paint bucket, clone stamp and history brush",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "pen-tablet-pressure": {
+    "value": "no",
+    "quote": "More tools: brush presets and pressure, healing brushes",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md",
+    "second_check": true
+   },
+   "transform-or-warp-tools": {
+    "value": "yes",
+    "quote": "Free Transform with skew, distort, perspective and warp",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "editable-text-layers": {
+    "value": "no",
+    "quote": "Editable type and vector shapes, layer styles, adjustment and fill layers",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md",
+    "second_check": true
+   },
+   "vector-or-shape-tools": {
+    "value": "no",
+    "quote": "Editable type and vector shapes, layer styles, adjustment and fill layers",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md",
+    "second_check": true
+   },
+   "color-or-tone-adjustments": {
+    "value": "yes",
+    "quote": "Levels · Curves · Brightness/Contrast · Exposure · Vibrance · Hue/Saturation",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "built-in-image-filters": {
+    "value": "yes",
+    "quote": "Gaussian Blur · Box Blur · Surface Blur · Motion Blur",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "cmyk-or-color-management": {
+    "value": "no",
+    "quote": "Color modes beyond 8-bit RGB, ICC color management",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md",
+    "second_check": true
+   },
+   "high-bit-depth-or-hdr": {
+    "value": "no",
+    "quote": "Color modes beyond 8-bit RGB, ICC color management",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md",
+    "second_check": true
+   },
+   "crop-or-resize": {
+    "value": "yes",
+    "quote": "Image Size, Canvas Size, rotation, Crop with Photoshop's overlays and straightening",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "undo-history": {
+    "value": "yes",
+    "quote": "Tabbed documents, unlimited undo with a History panel",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "runs-as-desktop-app": {
+    "value": "yes",
+    "quote": "signed and notarized app for macOS 11 or later",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "actions-or-batch-processing": {
+    "value": "no",
+    "quote": "Smart objects, actions and automation",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md",
+    "second_check": true
+   },
+   "common-image-formats": {
+    "value": "yes",
+    "quote": "Opens PNG, JPEG, WebP, TIFF, BMP and GIF; exports PNG and JPEG",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "ai-agent-control-via-mcp": {
+    "value": "yes",
+    "quote": "Agents can edit images through [`op-mcp`] , an MCP server",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Pure Rust with a GPU-composited canvas (wgpu)",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "customizable-or-listed-shortcuts": {
+    "value": "yes",
+    "quote": "The default Photoshop shortcuts apply. A few of the most used:",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "multiple-documents-in-tabs": {
+    "value": "yes",
+    "quote": "Tabbed documents, unlimited undo with a History panel",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   },
+   "drag-drop-or-web-import": {
+    "value": "yes",
+    "quote": "unlimited undo with a History panel, drag and drop to open",
+    "source": "https://github.com/yuanzhixiang/openphoto/blob/d72a71c12a8d56cf3f49fc4c95372406b6de0222/README.md"
+   }
+  },
+  "metiutek/editorimage-ai": {
+   "opens-and-saves-psd": {
+    "value": "no",
+    "quote": "no CMYK, no 16-bit, no PSD",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md",
+    "second_check": true
+   },
+   "cmyk-or-color-management": {
+    "value": "no",
+    "quote": "It does not try to replace every feature (no CMYK, no 16-bit, no PSD",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md",
+    "second_check": true
+   },
+   "high-bit-depth-or-hdr": {
+    "value": "no",
+    "quote": "no CMYK, no 16-bit, no PSD",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md",
+    "second_check": true
+   },
+   "layer-masks": {
+    "value": "yes",
+    "quote": "Layers, groups, masks, clipping masks, 27 blend modes, adjustment layers",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "adjustment-layers": {
+    "value": "yes",
+    "quote": "clipping masks, 27 blend modes, adjustment layers, clone stamp and healing brush",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "layer-styles": {
+    "value": "yes",
+    "quote": "modes, adjustment layers, filters, layer styles, a brush, text and shapes",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "layer-groups-or-clipping": {
+    "value": "yes",
+    "quote": "groups (pass-through or isolated, with their own opacity, blend, mask and effects)",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "layer-blend-modes": {
+    "value": "yes",
+    "quote": "opacity and all 27 Photoshop blend modes",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "manual-selection-tools": {
+    "value": "yes",
+    "quote": "rectangle (M) and ellipse (L) selection",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "retouching-or-cloning": {
+    "value": "yes",
+    "quote": "clone stamp (S, Alt+click the source, *Heal* for the healing brush), spot healing",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "content-aware-fill-or-removal": {
+    "value": "yes",
+    "quote": "object removal and spot healing (OpenCV, or a numpy fallback)",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "brush-painting-tools": {
+    "value": "yes",
+    "quote": "Brush and eraser can paint on a layer's mask",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "editable-text-layers": {
+    "value": "yes",
+    "quote": "Image, text, shape, fill/gradient, paint, pixel art, adjustment and group layers.",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "vector-or-shape-tools": {
+    "value": "yes",
+    "quote": "brush (J), text (T), shapes (U), pan (H)",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "built-in-image-filters": {
+    "value": "yes",
+    "quote": "33 filters and styles, 27 blend modes, looks, clone stamp",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "crop-or-resize": {
+    "value": "yes",
+    "quote": "looks, clone stamp, pixel art, crop, resize, AI tools",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "undo-history": {
+    "value": "yes",
+    "quote": "every step undoes with Ctrl+Z",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "removal, spot healing and background removal also work offline on the CPU",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "runs-in-the-browser": {
+    "value": "yes",
+    "quote": "there works on the document open in your browser, live",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "ai-background-removal": {
+    "value": "yes",
+    "quote": "Background removal (rembg/ONNX)",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "generative-ai-images": {
+    "value": "yes",
+    "quote": "plus generative fill, generative expand, image-to-image, text-to-image",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "ai-upscaling": {
+    "value": "yes",
+    "quote": "generative expand and model upscaling",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "runs-ai-locally": {
+    "value": "yes",
+    "quote": "With a GPU you can run everything locally through ComfyUI.",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "use-your-own-ai-provider": {
+    "value": "yes",
+    "quote": "Online services with your own API key: OpenAI (GPT Image), Google Gemini",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "built-in-ai-assistant": {
+    "value": "yes",
+    "quote": "the buttons, the built-in assistant and any MCP agent call the exact same operations",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "ai-agent-control-via-mcp": {
+    "value": "yes",
+    "quote": "The running editor **is** an MCP server",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "scripting-or-command-line": {
+    "value": "yes",
+    "quote": "pedit export poster.json poster.jpg --quality 90",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "customizable-or-listed-shortcuts": {
+    "value": "yes",
+    "quote": "Ctrl+Z/Y, Ctrl+S, Ctrl+J duplicate, Del delete",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "luts-or-preset-looks": {
+    "value": "yes",
+    "quote": "cinematic, black & white, warm, cool, faded film, vivid, matte, vintage",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "presets-assets-or-plug-ins": {
+    "value": "yes",
+    "quote": "`create_look` turns the filters of a layer into a look of yours",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "own-layered-project-format": {
+    "value": "yes",
+    "quote": "The document is a JSON file and the render is a pure function of it",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "export-options-or-printing": {
+    "value": "yes",
+    "quote": "pedit export poster.json poster.jpg --quality 90",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "animation-or-pixel-art": {
+    "value": "yes",
+    "quote": "A pixel layer is a grid of cells stored as text",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   },
+   "drag-drop-or-web-import": {
+    "value": "yes",
+    "quote": "Drop images on the window to import them.",
+    "source": "https://github.com/metiutek/editorimage-ai/blob/5991658f2b638caa9e8b7ab9a336d15525d55f86/README.md"
+   }
+  },
+  "koneb71/pikado": {
+   "photoshop-like-interface-or-shortcuts": {
+    "value": "yes",
+    "quote": "it uses Photoshop's own name for everything in each of them",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "layer-masks": {
+    "value": "yes",
+    "quote": "masks, clipping masks, blend modes, opacity/fill opacity and layer effects",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "adjustment-layers": {
+    "value": "yes",
+    "quote": "adjustment layers re-process the composite",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "layer-styles": {
+    "value": "yes",
+    "quote": "layer effects are generated at composite time",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "smart-objects-or-smart-filters": {
+    "value": "yes",
+    "quote": "Smart Objects keep a real embedded document and re-render from it every time.",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "layer-groups-or-clipping": {
+    "value": "yes",
+    "quote": "raster, text, shape, group, adjustment and fill layers, with masks, clipping masks",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "layer-blend-modes": {
+    "value": "yes",
+    "quote": "all 27 Photoshop blend modes",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "automatic-subject-selection": {
+    "value": "yes",
+    "quote": "Select Subject is a graph cut rather than a guess",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "selection-edge-refinement": {
+    "value": "yes",
+    "quote": "Mask refines a boundary with real alpha matting",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "brush-painting-tools": {
+    "value": "yes",
+    "quote": "The document model, compositor, brush engine and history system",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "editable-text-layers": {
+    "value": "yes",
+    "quote": "raster, text, shape, group, adjustment and fill layers",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "vector-or-shape-tools": {
+    "value": "yes",
+    "quote": "A browser-based raster and vector image editor",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "undo-history": {
+    "value": "yes",
+    "quote": "snapshot-based undo with copy-on-write pixel buffers",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "the first visit caches the app, every later visit runs from the cache",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "runs-as-desktop-app": {
+    "value": "yes",
+    "quote": "The same build also runs as a desktop app for macOS, Windows and Linux",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "runs-in-the-browser": {
+    "value": "yes",
+    "quote": "A browser-based raster and vector image editor",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "works-without-an-account-or-tracking": {
+    "value": "yes",
+    "quote": "Everything runs client-side — no server, no upload, no account.",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "opens-heic-photos": {
+    "value": "yes",
+    "quote": "opens like any other photo, in every browser",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "generative-ai-images": {
+    "value": "yes",
+    "quote": "**Generative Fill** is off until you supply your own API key",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "use-your-own-ai-provider": {
+    "value": "yes",
+    "quote": "sends the part of your image you selected to the provider you chose",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "run in a fragment shader, with an exact CPU path kept for small documents",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "autosave-or-crash-recovery": {
+    "value": "yes",
+    "quote": "Pikado autosaves. Open documents survive a refresh, a crash, and a laptop lid.",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "customizable-or-listed-shortcuts": {
+    "value": "yes",
+    "quote": "the command ids beside each command in Keyboard Shortcuts",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "multiple-documents-in-tabs": {
+    "value": "yes",
+    "quote": "Drag a layer onto another document's tab.",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "own-layered-project-format": {
+    "value": "yes",
+    "quote": "The payload is a `.pkd` blob — byte for byte the same lossless format",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "export-options-or-printing": {
+    "value": "yes",
+    "quote": "Export As → ICNS writes every size Finder and the Dock ask for",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "drag-drop-or-web-import": {
+    "value": "yes",
+    "quote": "Drop a file anywhere on the window and it opens",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Pikado's interface is in ten languages",
+    "source": "https://github.com/koneb71/pikado/blob/1fce56a8871d0aa080984fc182b297253d55b772/README.md"
+   }
+  },
+  "PerkyZZ999/Phototux": {
+   "opens-and-saves-psd": {
+    "value": "partial",
+    "quote": "Layered PSD import and export, with a compatibility report naming anything",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md",
+    "second_check": true
+   },
+   "photoshop-like-interface-or-shortcuts": {
+    "value": "yes",
+    "quote": "Panels, tools and menus sit where Adobe Photoshop puts them",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "layer-masks": {
+    "value": "yes",
+    "quote": "Layer masks with mask ⇄ selection round-trips",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "adjustment-layers": {
+    "value": "yes",
+    "quote": "Adjustment layers: Brightness/Contrast, Levels, Hue/Saturation, Invert",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "layer-styles": {
+    "value": "yes",
+    "quote": "Eight layer styles: Drop Shadow, Inner Shadow, Outer Glow",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "smart-objects-or-smart-filters": {
+    "value": "yes",
+    "quote": "Smart objects — a transform re-applies to the pristine source",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "layer-groups-or-clipping": {
+    "value": "yes",
+    "quote": "Per-layer opacity, blend mode, clipping, locks and Blend If ranges",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "layer-blend-modes": {
+    "value": "yes",
+    "quote": "28 blend modes, grouped the way the Photoshop menu groups them",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "manual-selection-tools": {
+    "value": "yes",
+    "quote": "Rectangular and Elliptical Marquee, Lasso, Polygonal Lasso, Magic Wand",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "selection-edge-refinement": {
+    "value": "yes",
+    "quote": "Modify ▸ Expand, Contract, Feather, Border and Smooth",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "retouching-or-cloning": {
+    "value": "yes",
+    "quote": "Brush, Clone Stamp, Eraser, Gradient, Paint Bucket",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "brush-painting-tools": {
+    "value": "yes",
+    "quote": "Brush, Clone Stamp, Eraser, Gradient, Paint Bucket",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "transform-or-warp-tools": {
+    "value": "yes",
+    "quote": "Wand, Color Range, Crop, Free Transform, Eyedropper",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "editable-text-layers": {
+    "value": "yes",
+    "quote": "Raster, group, text, shape, fill, adjustment and smart-object layers",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "vector-or-shape-tools": {
+    "value": "yes",
+    "quote": "Pen / Path Edit, Text, Shape, Hand, Zoom",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "color-or-tone-adjustments": {
+    "value": "yes",
+    "quote": "Brightness/Contrast, Levels, Hue/Saturation, Invert, Threshold, Posterize, Exposure, Vibrance",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "built-in-image-filters": {
+    "value": "yes",
+    "quote": "A filter plan per layer with 13 effects: Gaussian Blur, Box Blur",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "cmyk-or-color-management": {
+    "value": "yes",
+    "quote": "ICC profile embedding, assignment, conversion and soft-proofing",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "crop-or-resize": {
+    "value": "yes",
+    "quote": "Color Range, Crop, Free Transform, Eyedropper",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "undo-history": {
+    "value": "yes",
+    "quote": "Dockable panels: Layers, Properties, History, Navigator",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "runs-as-desktop-app": {
+    "value": "yes",
+    "quote": "PhotoTux is a **desktop GUI application**.",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "common-image-formats": {
+    "value": "yes",
+    "quote": "PNG, JPEG, WebP, TIFF, BMP and GIF import and export",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "scripting-or-command-line": {
+    "value": "no",
+    "quote": "There is no CLI or TUI product",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md",
+    "second_check": true
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "PhotoTux composites entirely on the GPU",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "autosave-or-crash-recovery": {
+    "value": "yes",
+    "quote": "Crash recovery for documents open when a session ends badly",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "customizable-or-listed-shortcuts": {
+    "value": "yes",
+    "quote": "rebindable shortcuts with conflict detection",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "dockable-panels-or-themes": {
+    "value": "yes",
+    "quote": "Dockable panels: Layers, Properties, History, Navigator, Adjustments",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "command-search": {
+    "value": "yes",
+    "quote": "Every command in the editor also exists as an entry in the command palette",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "multiple-documents-in-tabs": {
+    "value": "yes",
+    "quote": "Document tabs",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "viewing-or-alignment-aids": {
+    "value": "yes",
+    "quote": "Duplicate, Merge Down, Merge Visible, Flatten Image, Group / Ungroup, Align",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   },
+   "own-layered-project-format": {
+    "value": "yes",
+    "quote": "`.ptx` — the native layered document, a chunked container",
+    "source": "https://github.com/PerkyZZ999/Phototux/blob/78eee955238a54e191934d59544924818918d07c/README.md"
+   }
+  },
+  "iamaureon74/aureon.brahma": {
+   "photoshop-like-interface-or-shortcuts": {
+    "value": "yes",
+    "quote": "the menus, shortcuts, panels and tools sit where your hands expect them",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "layer-masks": {
+    "value": "yes",
+    "quote": "groups, clipping masks, pixel and vector masks, and fill layers",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "adjustment-layers": {
+    "value": "yes",
+    "quote": "**16 adjustment layers** that keep every edit live",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "layer-styles": {
+    "value": "yes",
+    "quote": "drop shadow, inner shadow, outer and inner glow, bevel &amp; emboss, satin, stroke",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "smart-objects-or-smart-filters": {
+    "value": "yes",
+    "quote": "live smart objects with smart filters and lossless transforms and warps.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "layer-groups-or-clipping": {
+    "value": "yes",
+    "quote": "groups, clipping masks, pixel and vector masks",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "layer-blend-modes": {
+    "value": "yes",
+    "quote": "27 photoshop blend modes plus six paint.net variants",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "manual-selection-tools": {
+    "value": "yes",
+    "quote": "marquees, lassos and the magic wand for precision.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "automatic-subject-selection": {
+    "value": "yes",
+    "quote": "quick selection, object selection, select subject, select sky and select background",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "selection-edge-refinement": {
+    "value": "yes",
+    "quote": "select and mask for hair-fine edges; feather, expand, contract, smooth, grow",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "retouching-or-cloning": {
+    "value": "yes",
+    "quote": "Spot Healing Brush · Healing Brush · Patch · Content-Aware Move",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "content-aware-fill-or-removal": {
+    "value": "yes",
+    "quote": "content-aware fill, spot healing, healing brush, patch, content-aware move",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "brush-painting-tools": {
+    "value": "yes",
+    "quote": "shape dynamics, scattering, texture, dual brush, color dynamics, transfer, brush pose",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "pen-tablet-pressure": {
+    "value": "yes",
+    "quote": "driven by pen pressure, tilt, rotation and direction, with native tablet input",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "transform-or-warp-tools": {
+    "value": "yes",
+    "quote": "free transform with scale, rotate, skew, distort and perspective",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "editable-text-layers": {
+    "value": "yes",
+    "quote": "type layers stay editable, take layer styles and round-trip through psd.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "vector-or-shape-tools": {
+    "value": "yes",
+    "quote": "rectangle, ellipse, triangle, polygon, line, pen, freeform pen and curvature pen.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "color-or-tone-adjustments": {
+    "value": "yes",
+    "quote": "curves with per-channel editing, levels with a live histogram, vibrance, hue/saturation",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "built-in-image-filters": {
+    "value": "yes",
+    "quote": "every filter dialog previews live on the canvas, through your selection.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "cmyk-or-color-management": {
+    "value": "yes",
+    "quote": "real icc colour management in pure rust: embedded profiles, assign and convert",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "high-bit-depth-or-hdr": {
+    "value": "yes",
+    "quote": "rgb, grayscale, cmyk and lab documents at 8, 16 and 32 bits per channel",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "opens-psb-or-layered-tiff": {
+    "value": "yes",
+    "quote": "psd and psb, layered tiff (either byte order)",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "crop-or-resize": {
+    "value": "yes",
+    "quote": "Crop · Perspective Crop · Slice",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "undo-history": {
+    "value": "yes",
+    "quote": "full history, toggle last state and the history brush: every step can be undone",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "open source, offline, and yours.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "runs-as-desktop-app": {
+    "value": "yes",
+    "quote": "native on desktop, the same engine in your browser.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "runs-in-the-browser": {
+    "value": "yes",
+    "quote": "the whole engine and interface compile to webassembly",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "works-without-an-account-or-tracking": {
+    "value": "yes",
+    "quote": "with your own key for any provider. no account, no server of ours.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "common-image-formats": {
+    "value": "yes",
+    "quote": "png, jpeg, tiff, webp (lossy and lossless), gif, bmp",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "opens-heic-photos": {
+    "value": "yes",
+    "quote": "heic from iphone and mac, read only (in official builds",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "opens-svg-or-illustrator": {
+    "value": "yes",
+    "quote": "svg opens as shape layers or places as a vector smart object.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "opens-other-editors-files": {
+    "value": "yes",
+    "quote": "[krita `.kra`] (read) and affinity documents",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "ai-background-removal": {
+    "value": "yes",
+    "quote": "one-click remove object and remove background.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "generative-ai-images": {
+    "value": "yes",
+    "quote": "image generation through your provider's image model, placed as a new layer.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "runs-ai-locally": {
+    "value": "yes",
+    "quote": "when you want the computer to trace, on your machine, with no cloud",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "use-your-own-ai-provider": {
+    "value": "yes",
+    "quote": "any provider: anthropic, openai, google ai, presets for many regional providers",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "built-in-ai-assistant": {
+    "value": "yes",
+    "quote": "a chat that drives the whole app: it can search and run brahma's commands",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "ai-agent-control-via-mcp": {
+    "value": "yes",
+    "quote": "drive the same engine from the ui, the cli, a json control channel or an mcp server.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "scripting-or-command-line": {
+    "value": "yes",
+    "quote": "every action is a command: drive the same engine from the ui, the cli",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "a gpu compositor on wgpu (metal, vulkan, dx12, webgpu)",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "autosave-or-crash-recovery": {
+    "value": "yes",
+    "quote": "installable, works offline, autosaves to the browser.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "dockable-panels-or-themes": {
+    "value": "yes",
+    "quote": "dark pro, airy studio and classic themes",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "viewing-or-alignment-aids": {
+    "value": "yes",
+    "quote": "multi-layer selection with align, distribute and link",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "text-on-path-or-warped": {
+    "value": "yes",
+    "quote": "variable-font axes, text on a path and warped text.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "luts-or-preset-looks": {
+    "value": "yes",
+    "quote": "photo filter, selective color and color lookup (`.cube`, `.3dl`, `.look`).",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "presets-assets-or-plug-ins": {
+    "value": "yes",
+    "quote": "brush presets, define brush from selection, and deterministic, replayable strokes.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "own-layered-project-format": {
+    "value": "yes",
+    "quote": "the native `.pcraft` format",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "export-options-or-printing": {
+    "value": "yes",
+    "quote": "export, light theme. a preview and a file-size estimate.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "21 interface languages.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   },
+   "mobile-or-touch-support": {
+    "value": "yes",
+    "quote": "layouts that fit phones, tablets and desktops, checked from 320 to 1440 px wide.",
+    "source": "https://github.com/iamaureon74/aureon.brahma/blob/cf38dbeb5ba10ed4b06a51fb955f94b10d2accbe/README.md"
+   }
+  },
+  "ChoqueCastroLD/capishot": {
+   "photoshop-like-interface-or-shortcuts": {
+    "value": "yes",
+    "quote": "Every Photoshop menu item is wired to a command; tools, options",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "layer-masks": {
+    "value": "yes",
+    "quote": "Groups, clipping masks, pixel and vector masks",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "adjustment-layers": {
+    "value": "yes",
+    "quote": "fill layers (solid, gradient and pattern), adjustment layers",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "smart-objects-or-smart-filters": {
+    "value": "yes",
+    "quote": "live smart objects with smart filters and lossless transforms and warps",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "layer-groups-or-clipping": {
+    "value": "yes",
+    "quote": "Groups, clipping masks, pixel and vector masks",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "layer-blend-modes": {
+    "value": "yes",
+    "quote": "27 Photoshop blend modes plus six Paint.NET variants",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "manual-selection-tools": {
+    "value": "yes",
+    "quote": "Lasso · Polygonal Lasso · Magnetic Lasso · Object Selection",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "retouching-or-cloning": {
+    "value": "yes",
+    "quote": "Spot Healing Brush · Healing Brush · Patch",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "content-aware-fill-or-removal": {
+    "value": "yes",
+    "quote": "Erase text and SFX, redraw screentone and lines",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "brush-painting-tools": {
+    "value": "yes",
+    "quote": "Shape Dynamics, Scattering, Texture, Dual Brush, Color Dynamics, Transfer",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "pen-tablet-pressure": {
+    "value": "yes",
+    "quote": "driven by pen pressure, tilt, rotation and direction",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "transform-or-warp-tools": {
+    "value": "yes",
+    "quote": "lossless transforms and warps",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "editable-text-layers": {
+    "value": "yes",
+    "quote": "Point, paragraph and on-path type, vertical type, OpenType features",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "vector-or-shape-tools": {
+    "value": "yes",
+    "quote": "Pen · Freeform Pen · Curvature Pen · Add Anchor Point",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "color-or-tone-adjustments": {
+    "value": "yes",
+    "quote": "Auto Tone, Contrast and Color · Equalize",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "cmyk-or-color-management": {
+    "value": "yes",
+    "quote": "Real ICC colour management in pure Rust: embedded profiles",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "high-bit-depth-or-hdr": {
+    "value": "yes",
+    "quote": "RGB, Grayscale, CMYK and Lab documents at 8, 16 and 32 bits per channel",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "opens-psb-or-layered-tiff": {
+    "value": "yes",
+    "quote": "PSD and PSB, layered TIFF",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "crop-or-resize": {
+    "value": "yes",
+    "quote": "Image and Canvas Size · Crop and Trim",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "undo-history": {
+    "value": "yes",
+    "quote": "recover your documents, with their recent undo history.",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "runs-as-desktop-app": {
+    "value": "yes",
+    "quote": "Native on desktop, and the same Rust code in the browser",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "runs-in-the-browser": {
+    "value": "yes",
+    "quote": "the same Rust code in the browser through WebAssembly",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "actions-or-batch-processing": {
+    "value": "yes",
+    "quote": "Actions record and replay",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "common-image-formats": {
+    "value": "yes",
+    "quote": "PNG, JPEG, TIFF, WebP (lossy and lossless), GIF, BMP",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "opens-heic-photos": {
+    "value": "yes",
+    "quote": "HEIC photos from iPhone and Mac are read-only (included in official builds",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "opens-svg-or-illustrator": {
+    "value": "yes",
+    "quote": "SVG (opens as shape layers, places as a vector Smart Object)",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "opens-other-editors-files": {
+    "value": "yes",
+    "quote": "Affinity documents ( .af , .afdesign , .afphoto , .afpub ) open natively",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "ai-upscaling": {
+    "value": "yes",
+    "quote": "Image › Upscale with AI",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "runs-ai-locally": {
+    "value": "yes",
+    "quote": "AI runs on your machine, in the app or in the browser",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "ai-agent-control-via-mcp": {
+    "value": "yes",
+    "quote": "`capishot-cli`, a JSON control channel or an MCP server.",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "scripting-or-command-line": {
+    "value": "yes",
+    "quote": "Every action is a command: drive it from the UI, `capishot-cli`",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "soft proofing (⌘Y) and Gamut Warning (⇧⌘Y) on the GPU.",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "autosave-or-crash-recovery": {
+    "value": "yes",
+    "quote": "after a crash or a closed tab, Capishot offers to recover your documents",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "customizable-or-listed-shortcuts": {
+    "value": "yes",
+    "quote": "panels and default shortcuts follow Photoshop's.",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "dockable-panels-or-themes": {
+    "value": "yes",
+    "quote": "Photoshop-style dockable panels: dock, stack as tabs, float",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "command-search": {
+    "value": "yes",
+    "quote": "a command palette (⌘F).",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "viewing-or-alignment-aids": {
+    "value": "yes",
+    "quote": "guides, rulers, grid and snapping",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "text-on-path-or-warped": {
+    "value": "yes",
+    "quote": "Point, paragraph and on-path type",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "presets-assets-or-plug-ins": {
+    "value": "yes",
+    "quote": "Brush presets, Define Brush from Selection",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "own-layered-project-format": {
+    "value": "yes",
+    "quote": "and the native .pcraft format.",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "export-options-or-printing": {
+    "value": "yes",
+    "quote": "JPEG, WebP and the other 8-bit formats reduce higher-depth samples with an export warning.",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "English, Spanish and Portuguese, plus 14 more interface languages.",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   },
+   "mobile-or-touch-support": {
+    "value": "yes",
+    "quote": "Phone and tablet layouts with touch gestures and palm rejection.",
+    "source": "https://github.com/ChoqueCastroLD/capishot/blob/485f71ddb558aa4ef1ee2808ef4b8fc8e7d6daa9/README.md"
+   }
+  },
+  "ishaaqziyan/Image-Effects": {
+   "runs-in-the-browser": {
+    "value": "yes",
+    "quote": "brings the features of Adobe Photoshop directly to your web browser.",
+    "source": "https://github.com/ishaaqziyan/Image-Effects/blob/5de771bd7cbf2ede21d5a6f0bc04dd99fc06da64/README.md"
+   }
+  },
+  "bchristopher23/Photoshop-Clone": {
+   "opens-and-saves-psd": {
+    "value": "no",
+    "quote": "PSD, AI, and RAW import are intentionally out of scope for now.",
+    "source": "https://github.com/bchristopher23/Photoshop-Clone/blob/3275c412b21730bf297efaae4b9ae27e1f7b440e/README.md",
+    "second_check": true
+   },
+   "opens-camera-raw": {
+    "value": "no",
+    "quote": "PSD, AI, and RAW import are intentionally out of scope for now.",
+    "source": "https://github.com/bchristopher23/Photoshop-Clone/blob/3275c412b21730bf297efaae4b9ae27e1f7b440e/README.md",
+    "second_check": true
+   },
+   "manual-selection-tools": {
+    "value": "yes",
+    "quote": "marquee selection",
+    "source": "https://github.com/bchristopher23/Photoshop-Clone/blob/3275c412b21730bf297efaae4b9ae27e1f7b440e/README.md"
+   },
+   "brush-painting-tools": {
+    "value": "yes",
+    "quote": "brush and eraser",
+    "source": "https://github.com/bchristopher23/Photoshop-Clone/blob/3275c412b21730bf297efaae4b9ae27e1f7b440e/README.md"
+   },
+   "built-in-image-filters": {
+    "value": "yes",
+    "quote": "grayscale and invert filters",
+    "source": "https://github.com/bchristopher23/Photoshop-Clone/blob/3275c412b21730bf297efaae4b9ae27e1f7b440e/README.md"
+   },
+   "crop-or-resize": {
+    "value": "yes",
+    "quote": "crop to selection",
+    "source": "https://github.com/bchristopher23/Photoshop-Clone/blob/3275c412b21730bf297efaae4b9ae27e1f7b440e/README.md"
+   },
+   "undo-history": {
+    "value": "yes",
+    "quote": "zoom, pan, fit, undo, redo",
+    "source": "https://github.com/bchristopher23/Photoshop-Clone/blob/3275c412b21730bf297efaae4b9ae27e1f7b440e/README.md"
+   },
+   "runs-as-desktop-app": {
+    "value": "partial",
+    "quote": "Tauri shell scaffold in [`src-tauri/`]",
+    "source": "https://github.com/bchristopher23/Photoshop-Clone/blob/3275c412b21730bf297efaae4b9ae27e1f7b440e/README.md",
+    "second_check": true
+   },
+   "runs-in-the-browser": {
+    "value": "yes",
+    "quote": "Browser mode saves projects by download and opens them with a file picker.",
+    "source": "https://github.com/bchristopher23/Photoshop-Clone/blob/3275c412b21730bf297efaae4b9ae27e1f7b440e/README.md"
+   },
+   "own-layered-project-format": {
+    "value": "yes",
+    "quote": "Tauri mode still saves `.raster` projects and exports `.png` files",
+    "source": "https://github.com/bchristopher23/Photoshop-Clone/blob/3275c412b21730bf297efaae4b9ae27e1f7b440e/README.md"
+   },
+   "drag-drop-or-web-import": {
+    "value": "yes",
+    "quote": "image import",
+    "source": "https://github.com/bchristopher23/Photoshop-Clone/blob/3275c412b21730bf297efaae4b9ae27e1f7b440e/README.md"
+   }
+  },
+  "ronreiter/openshop": {
+   "runs-as-desktop-app": {
+    "value": "yes",
+    "quote": "A free, open-source Photoshop-like image editor for the desktop",
+    "source": "https://github.com/ronreiter/openshop/blob/f307f1d6ebd1a03c1cbc2c251b8bfb25fbe77aef/README.md"
+   }
+  }
+ }
+}

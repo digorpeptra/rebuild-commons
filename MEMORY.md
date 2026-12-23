@@ -20,7 +20,7 @@ What is left and the next step: [ROADMAP.md](ROADMAP.md). Known limits and what 
 
 ## State (2026-12-23)
 
-- 2,524 software, 5,273 projects, 2,831 of them alternatives (420 unofficial clients): 21 curated (Outlook, Power BI), the others sorted by AI (`auto`).
+- 2,515 software, 5,262 projects, 2,821 of them alternatives (419 unofficial clients): 21 curated (Outlook, Power BI), the others sorted by AI (`auto`).
   Error rate on samples: gap G1.
 - Daily, `.github/workflows/site.yml`: `refresh.py` (stars, downloads, releases, votes), build, deploy, save the history. No AI.
 - Weekly, on the owner's PC: `scan.py`, `refresh.py`, `build.py`. The owner validates before any commit or push.
@@ -42,6 +42,10 @@ What is left and the next step: [ROADMAP.md](ROADMAP.md). Known limits and what 
   alternative, with `"client": true` and a note that it still needs the original service. Libraries, bots and web wrappers stay out.
 - A project that says it replaces several software is under each: its entry is in one file and `also` names the others. A file with
   no project of its own is a page made only of such entries. Totals count a project once.
+- Feature tables (owner, 2026-12-23): on 10 pages for now, in `data/features/`. The criteria are what the projects of the page announce, taken
+  together; an AI model reads up to 15 projects a page, and each answer keeps the project's own words and their source. "Partial" and "no"
+  passed a second reading. 63% of the cells are "Not stated". The owner agreed the same day to extend them to the pages with 10 projects or more.
+- A fork that keeps the original's code (Valkey, KeyDB, ClassicPress, HyFetch) is not a rebuild or an alternative to it, and is not listed.
 - A rebuild of a shell command with no star is left out (2026-12-23): 105 were exercises, such as 17 copies of `wc`.
 - `claude-code` holds alternatives with their own code, checked by hand (README only). Copies stay out: its source leaked.
 - Never listed: leaked or decompiled code, original artwork, no source code.

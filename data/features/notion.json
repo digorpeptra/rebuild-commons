@@ -1,0 +1,1809 @@
+{
+ "software": "Notion",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "imports-notion-content",
+   "name": "Imports Notion content",
+   "group": "Import and export"
+  },
+  {
+   "id": "database-views",
+   "name": "Database views",
+   "group": "Databases and tasks"
+  },
+  {
+   "id": "block-based-editor",
+   "name": "Block-based editor",
+   "group": "Pages and editing"
+  },
+  {
+   "id": "real-time-co-editing",
+   "name": "Real-time co-editing",
+   "group": "Sharing and teamwork"
+  },
+  {
+   "id": "works-offline",
+   "name": "Works offline",
+   "group": "Data and hosting"
+  },
+  {
+   "id": "self-hosting",
+   "name": "Self-hosting",
+   "group": "Data and hosting"
+  },
+  {
+   "id": "nested-pages",
+   "name": "Nested pages",
+   "group": "Pages and editing"
+  },
+  {
+   "id": "database-relations-or-formulas",
+   "name": "Database relations or formulas",
+   "group": "Databases and tasks"
+  },
+  {
+   "id": "kanban-or-calendar-views",
+   "name": "Kanban or calendar views",
+   "group": "Databases and tasks"
+  },
+  {
+   "id": "imports-other-file-formats",
+   "name": "Imports other file formats",
+   "group": "Import and export"
+  },
+  {
+   "id": "exports-pdf-or-word",
+   "name": "Exports PDF or Word",
+   "group": "Import and export"
+  },
+  {
+   "id": "exports-to-other-formats",
+   "name": "Exports to other formats",
+   "group": "Import and export"
+  },
+  {
+   "id": "local-data-storage",
+   "name": "Local data storage",
+   "group": "Data and hosting"
+  },
+  {
+   "id": "cloud-sync-or-hosting",
+   "name": "Cloud sync or hosting",
+   "group": "Data and hosting"
+  },
+  {
+   "id": "web-app",
+   "name": "Web app",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "desktop-apps",
+   "name": "Desktop apps",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "mobile-apps",
+   "name": "Mobile apps",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "page-links-or-backlinks",
+   "name": "Page links or backlinks",
+   "group": "Pages and editing"
+  },
+  {
+   "id": "templates",
+   "name": "Templates",
+   "group": "Pages and editing"
+  },
+  {
+   "id": "searches-all-content",
+   "name": "Searches all content",
+   "group": "Pages and editing"
+  },
+  {
+   "id": "permission-controls",
+   "name": "Permission controls",
+   "group": "Sharing and teamwork"
+  },
+  {
+   "id": "sharing-or-publishing",
+   "name": "Sharing or publishing",
+   "group": "Sharing and teamwork"
+  },
+  {
+   "id": "comments-or-approvals",
+   "name": "Comments or approvals",
+   "group": "Sharing and teamwork"
+  },
+  {
+   "id": "version-history-or-backups",
+   "name": "Version history or backups",
+   "group": "Data and hosting"
+  },
+  {
+   "id": "custom-fields-or-types",
+   "name": "Custom fields or types",
+   "group": "Databases and tasks"
+  },
+  {
+   "id": "forms-or-automations",
+   "name": "Forms or automations",
+   "group": "Databases and tasks"
+  },
+  {
+   "id": "task-or-project-management",
+   "name": "Task or project management",
+   "group": "Databases and tasks"
+  },
+  {
+   "id": "calendar-sync-or-reminders",
+   "name": "Calendar sync or reminders",
+   "group": "Databases and tasks"
+  },
+  {
+   "id": "rich-text-formatting",
+   "name": "Rich text formatting",
+   "group": "Pages and editing"
+  },
+  {
+   "id": "markdown-editing",
+   "name": "Markdown editing",
+   "group": "Pages and editing"
+  },
+  {
+   "id": "math-or-diagrams",
+   "name": "Math or diagrams",
+   "group": "Pages and editing"
+  },
+  {
+   "id": "embeds-external-content",
+   "name": "Embeds external content",
+   "group": "Pages and editing"
+  },
+  {
+   "id": "file-or-pdf-tools",
+   "name": "File or PDF tools",
+   "group": "Pages and editing"
+  },
+  {
+   "id": "wiki-or-knowledge-base",
+   "name": "Wiki or knowledge base",
+   "group": "Pages and editing"
+  },
+  {
+   "id": "web-clipping-or-quick-capture",
+   "name": "Web clipping or quick capture",
+   "group": "Pages and editing"
+  },
+  {
+   "id": "whiteboard-canvas",
+   "name": "Whiteboard canvas",
+   "group": "Pages and editing"
+  },
+  {
+   "id": "presentation-mode",
+   "name": "Presentation mode",
+   "group": "Pages and editing"
+  },
+  {
+   "id": "spaced-repetition-flashcards",
+   "name": "Spaced repetition flashcards",
+   "group": "Pages and editing"
+  },
+  {
+   "id": "chat-or-meeting-tools",
+   "name": "Chat or meeting tools",
+   "group": "Sharing and teamwork"
+  },
+  {
+   "id": "email-inbox",
+   "name": "Email inbox",
+   "group": "Sharing and teamwork"
+  },
+  {
+   "id": "crm-or-hr-tools",
+   "name": "CRM or HR tools",
+   "group": "Databases and tasks"
+  },
+  {
+   "id": "multiple-workspaces-or-users",
+   "name": "Multiple workspaces or users",
+   "group": "Sharing and teamwork"
+  },
+  {
+   "id": "single-sign-on",
+   "name": "Single sign-on",
+   "group": "Sharing and teamwork"
+  },
+  {
+   "id": "password-encryption-or-sign-in-security",
+   "name": "Password, encryption or sign-in security",
+   "group": "Data and hosting"
+  },
+  {
+   "id": "server-deployment-options",
+   "name": "Server deployment options",
+   "group": "Data and hosting"
+  },
+  {
+   "id": "ai-writing-assistant",
+   "name": "AI writing assistant",
+   "group": "AI and extensions"
+  },
+  {
+   "id": "choice-of-ai-model",
+   "name": "Choice of AI model",
+   "group": "AI and extensions"
+  },
+  {
+   "id": "ai-agents",
+   "name": "AI agents",
+   "group": "AI and extensions"
+  },
+  {
+   "id": "mcp-support",
+   "name": "MCP support",
+   "group": "AI and extensions"
+  },
+  {
+   "id": "api-or-integrations",
+   "name": "API or integrations",
+   "group": "AI and extensions"
+  },
+  {
+   "id": "plugins",
+   "name": "Plugins",
+   "group": "AI and extensions"
+  },
+  {
+   "id": "build-your-own-apps",
+   "name": "Build your own apps",
+   "group": "AI and extensions"
+  },
+  {
+   "id": "terminal-or-agent-tools",
+   "name": "Terminal or agent tools",
+   "group": "AI and extensions"
+  },
+  {
+   "id": "keyboard-shortcuts",
+   "name": "Keyboard shortcuts",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "themes-or-dark-mode",
+   "name": "Themes or dark mode",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "interface-in-other-languages",
+   "name": "Interface in other languages",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "tabs-or-split-view",
+   "name": "Tabs or split view",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "app-window-or-update-options",
+   "name": "App window or update options",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "desktop-wrapper-for-notion",
+   "name": "Desktop wrapper for Notion",
+   "group": "Apps and interface"
+  }
+ ],
+ "answers": {
+  "toeverything/AFFiNE": {
+   "database-views": {
+    "value": "yes",
+    "quote": "rich text, sticky notes, any embedded web pages, multi-view databases, linked pages, shapes",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "block-based-editor": {
+    "value": "yes",
+    "quote": "allows you to put any building block on an edgeless canvas -- rich text, sticky notes",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "real-time-co-editing": {
+    "value": "yes",
+    "quote": "AFFiNE supports real-time sync and collaborations on web and cross-platform clients.",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "You have the freedom to manage, self-host, fork and build your own AFFiNE.",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "you always own your data on your disk, independent of the cloud",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "cloud-sync-or-hosting": {
+    "value": "yes",
+    "quote": "AFFiNE supports real-time sync and collaborations on web and cross-platform clients.",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "real-time sync and collaborations on web and cross-platform clients",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "page-links-or-backlinks": {
+    "value": "yes",
+    "quote": "multi-view databases, linked pages, shapes and even slides",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "templates": {
+    "value": "yes",
+    "quote": "AFFiNE now provides pre-built [templates] from our team.",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "rich-text-formatting": {
+    "value": "yes",
+    "quote": "put any building block on an edgeless canvas -- rich text, sticky notes",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "embeds-external-content": {
+    "value": "yes",
+    "quote": "rich text, sticky notes, any embedded web pages, multi-view databases",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "wiki-or-knowledge-base": {
+    "value": "yes",
+    "quote": "building blocks that assemble your knowledge base and much more -- wiki, knowledge management",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "whiteboard-canvas": {
+    "value": "yes",
+    "quote": "Docs and whiteboard are now fully merged.",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "presentation-mode": {
+    "value": "yes",
+    "quote": "wiki, knowledge management, presentation and digital assets",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "single-sign-on": {
+    "value": "no",
+    "quote": "AFFiNE Enterprise Edition (EE) is yet to be published, it will have more advanced features",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md",
+    "second_check": true
+   },
+   "server-deployment-options": {
+    "value": "yes",
+    "quote": "Begin with Docker to deploy your own feature-rich, unrestricted version of AFFiNE.",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "ai-writing-assistant": {
+    "value": "yes",
+    "quote": "Write up a professional work report? Turn an outline into expressive and presentable slides?",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md"
+   },
+   "plugins": {
+    "value": "no",
+    "quote": "Plugin community and third-party blocks are coming soon.",
+    "source": "https://github.com/toeverything/AFFiNE/blob/c591280764af4972f835fff047b21fe567bcad49/README.md",
+    "second_check": true
+   }
+  },
+  "AppFlowy-IO/AppFlowy": {
+   "self-hosting": {
+    "value": "yes",
+    "quote": "[Self-hosting AppFlowy]",
+    "source": "https://github.com/AppFlowy-IO/AppFlowy/blob/8fcee27d9bd93aad4ee0191d5d8d915d6a9a4e93/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "Download AppFlowy Desktop (macOS, Windows, and Linux)",
+    "source": "https://github.com/AppFlowy-IO/AppFlowy/blob/8fcee27d9bd93aad4ee0191d5d8d915d6a9a4e93/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "[App Store] : iPhone - [Play Store] : Android 10 or above",
+    "source": "https://github.com/AppFlowy-IO/AppFlowy/blob/8fcee27d9bd93aad4ee0191d5d8d915d6a9a4e93/README.md"
+   },
+   "task-or-project-management": {
+    "value": "yes",
+    "quote": "Notion has been our favourite project and knowledge management tool",
+    "source": "https://github.com/AppFlowy-IO/AppFlowy/blob/8fcee27d9bd93aad4ee0191d5d8d915d6a9a4e93/README.md"
+   },
+   "interface-in-other-languages": {
+    "value": "yes",
+    "quote": "To add translations, you can manually edit the JSON translation files",
+    "source": "https://github.com/AppFlowy-IO/AppFlowy/blob/8fcee27d9bd93aad4ee0191d5d8d915d6a9a4e93/README.md"
+   }
+  },
+  "siyuan-note/siyuan": {
+   "database-views": {
+    "value": "yes",
+    "quote": "- Database - Table view",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "block-based-editor": {
+    "value": "yes",
+    "quote": "Block-style - Markdown WYSIWYG",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "The easiest way to serve SiYuan on a server is to deploy it through Docker.",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "exports-pdf-or-word": {
+    "value": "yes",
+    "quote": "PDF, Word and HTML",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "exports-to-other-formats": {
+    "value": "yes",
+    "quote": "Standard Markdown with assets - PDF, Word and HTML",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "Does not support desktop and mobile application connections, only supports use on browsers",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "Desktop: - [Microsoft Store]",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "Android/iOS/HarmonyOS App",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "page-links-or-backlinks": {
+    "value": "yes",
+    "quote": "Block-level reference and two-way links",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "templates": {
+    "value": "yes",
+    "quote": "Template snippet",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "custom-fields-or-types": {
+    "value": "yes",
+    "quote": "Custom attributes",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "markdown-editing": {
+    "value": "yes",
+    "quote": "supporting fine-grained block-level reference and Markdown WYSIWYG",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "math-or-diagrams": {
+    "value": "yes",
+    "quote": "Mathematical formulas, charts, flowcharts, Gantt charts, timing charts, staves, etc.",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "file-or-pdf-tools": {
+    "value": "yes",
+    "quote": "PDF Annotation link",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "wiki-or-knowledge-base": {
+    "value": "yes",
+    "quote": "SiYuan is a privacy-first personal knowledge management system",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "web-clipping-or-quick-capture": {
+    "value": "yes",
+    "quote": "Web clipping",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "spaced-repetition-flashcards": {
+    "value": "yes",
+    "quote": "Flashcard spaced repetition",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "OIDC can replace the lock screen password as the required Docker access authentication.",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "password-encryption-or-sign-in-security": {
+    "value": "yes",
+    "quote": "`--accessAuthCode`: Specifies the lock screen password",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "server-deployment-options": {
+    "value": "yes",
+    "quote": "Docker Hosting] - [Kubernetes Hosting] - [Unraid Hosting] - [TrueNAS Hosting]",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "ai-writing-assistant": {
+    "value": "yes",
+    "quote": "AI writing and Q/A chat via OpenAI API",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "api-or-integrations": {
+    "value": "yes",
+    "quote": "Docker deployment - [API] - Community marketplace",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "plugins": {
+    "value": "yes",
+    "quote": "| [petal] | Plugin API |",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "themes-or-dark-mode": {
+    "value": "yes",
+    "quote": "appearance: icon, theme, languages",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "interface-in-other-languages": {
+    "value": "yes",
+    "quote": "`SIYUAN_LANG`: Interface language (optional, defaults to `en` if unset in Docker).",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   },
+   "tabs-or-split-view": {
+    "value": "yes",
+    "quote": "Multi-tab, drag and drop to split screen",
+    "source": "https://github.com/siyuan-note/siyuan/blob/b490d02338e40b2e3b48f92120b0db8f63d99c82/README.md"
+   }
+  },
+  "hcengineering/platform": {
+   "self-hosting": {
+    "value": "yes",
+    "quote": "You can continue using Huly with a self-hosted setup or another hosted option.",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "cloud-sync-or-hosting": {
+    "value": "partial",
+    "quote": "The hosted platform is no longer available.",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md",
+    "second_check": true
+   },
+   "server-deployment-options": {
+    "value": "yes",
+    "quote": "This project offers a convenient method to host Huly using `docker`",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "Accessing the URL will lead you to the app in development mode.",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "chat-or-meeting-tools": {
+    "value": "yes",
+    "quote": "This repository includes several applications, such as Chat, Project Management, CRM, HRM, and ATS.",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "task-or-project-management": {
+    "value": "yes",
+    "quote": "includes several applications, such as Chat, Project Management, CRM, HRM, and ATS.",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "crm-or-hr-tools": {
+    "value": "yes",
+    "quote": "such as Chat, Project Management, CRM, HRM, and ATS.",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "api-or-integrations": {
+    "value": "yes",
+    "quote": "The API client provides a typed interface for all Huly operations",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "build-your-own-apps": {
+    "value": "yes",
+    "quote": "a robust framework designed to accelerate the development of business applications",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "multiple-workspaces-or-users": {
+    "value": "yes",
+    "quote": "Enter the new user's credentials, then proceed to create a workspace for them.",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "version-history-or-backups": {
+    "value": "yes",
+    "quote": "For backup and restoration instructions, see the [backup & restore guide]",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   }
+  },
+  "mattermost-community/focalboard": {
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Focalboard is an open source, multilingual, self-hosted project management tool",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "interface-in-other-languages": {
+    "value": "yes",
+    "quote": "Focalboard is an open source, multilingual, self-hosted project management tool",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "task-or-project-management": {
+    "value": "yes",
+    "quote": "It helps define, organize, track and manage work across individuals and teams.",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "A standalone, single-user [macOS] , [Windows] , or [Linux] desktop app",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "You can build standalone apps that package the server to run locally against SQLite",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "Then navigate your browser to [`http://localhost:8000`] to access your Focalboard server.",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "multiple-workspaces-or-users": {
+    "value": "yes",
+    "quote": "A standalone, multi-user server for development and personal use.",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "server-deployment-options": {
+    "value": "yes",
+    "quote": "`docker run -it -p 80:8000 mattermost/focalboard`",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "api-or-integrations": {
+    "value": "yes",
+    "quote": "Boards API docs can be found over at",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   }
+  },
+  "docmost/docmost": {
+   "imports-notion-content": {
+    "value": "yes",
+    "quote": "Import and export (Markdown, HTML, ZIP and Notion import)",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "database-views": {
+    "value": "yes",
+    "quote": "Bases with table, kanban, calendar and timeline views (paid)",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "real-time-co-editing": {
+    "value": "yes",
+    "quote": "- Real-time collaboration",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "nested-pages": {
+    "value": "yes",
+    "quote": "Nested pages with drag-and-drop",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "kanban-or-calendar-views": {
+    "value": "yes",
+    "quote": "Bases with table, kanban, calendar and timeline views (paid)",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "imports-other-file-formats": {
+    "value": "yes",
+    "quote": "Confluence, DOCX and PDF import",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "exports-pdf-or-word": {
+    "value": "yes",
+    "quote": "- Print to PDF",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "exports-to-other-formats": {
+    "value": "yes",
+    "quote": "Import and export (Markdown, HTML, ZIP and Notion import)",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "cloud-sync-or-hosting": {
+    "value": "yes",
+    "quote": "please refer to our [documentation] or try our [cloud version]",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "page-links-or-backlinks": {
+    "value": "yes",
+    "quote": "@mentions for people and pages",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "templates": {
+    "value": "yes",
+    "quote": "- Templates - Page-level permissions",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "searches-all-content": {
+    "value": "yes",
+    "quote": "Full-text search in PDF and DOCX attachments",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "permission-controls": {
+    "value": "yes",
+    "quote": "- Permissions management",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "sharing-or-publishing": {
+    "value": "yes",
+    "quote": "- Public sharing",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "comments-or-approvals": {
+    "value": "yes",
+    "quote": "Comments with resolvable threads",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "version-history-or-backups": {
+    "value": "yes",
+    "quote": "- Page history",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "rich-text-formatting": {
+    "value": "yes",
+    "quote": "Tables (resizable columns, merged cells, header rows and cell colors)",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "markdown-editing": {
+    "value": "yes",
+    "quote": "Markdown and keyboard shortcuts",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "math-or-diagrams": {
+    "value": "yes",
+    "quote": "Diagrams (Draw.io, Excalidraw and Mermaid)",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "embeds-external-content": {
+    "value": "yes",
+    "quote": "Embeds (Airtable, Loom, Miro and more)",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "file-or-pdf-tools": {
+    "value": "yes",
+    "quote": "- File attachments",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "wiki-or-knowledge-base": {
+    "value": "yes",
+    "quote": "Open-source collaborative wiki and documentation software.",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "multiple-workspaces-or-users": {
+    "value": "yes",
+    "quote": "Public sharing and export controls per workspace or space",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "SSO (SAML 2.0 and OIDC)",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "ai-writing-assistant": {
+    "value": "yes",
+    "quote": "AI (chat, writing assistant, AI answers and MCP)",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "choice-of-ai-model": {
+    "value": "yes",
+    "quote": "AI answers and MCP), with cloud or local models",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "AI (chat, writing assistant, AI answers and MCP)",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "api-or-integrations": {
+    "value": "yes",
+    "quote": "Integrations with GitHub, GitLab, Jira, Azure DevOps, Linear, Figma and Microsoft 365",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Markdown and keyboard shortcuts",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "themes-or-dark-mode": {
+    "value": "yes",
+    "quote": "- Dark mode",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   },
+   "interface-in-other-languages": {
+    "value": "yes",
+    "quote": "Translations (12+ languages)",
+    "source": "https://github.com/docmost/docmost/blob/e7bb434a530cdea79ecd6ee82634554e8e960ffd/README.md"
+   }
+  },
+  "suitenumerique/docs": {
+   "block-based-editor": {
+    "value": "yes",
+    "quote": "Slash commands & block system",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "real-time-co-editing": {
+    "value": "yes",
+    "quote": "open-source collaborative editor that helps teams write, organize, and share knowledge together - in real time",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Offline editing",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Docs supports Kubernetes, Docker Compose, and community-provided methods such as Nix and YunoHost.",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "nested-pages": {
+    "value": "yes",
+    "quote": "Subpages & hierarchy",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "imports-other-file-formats": {
+    "value": "yes",
+    "quote": "Import to `.docx` and `.md`",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "exports-pdf-or-word": {
+    "value": "yes",
+    "quote": "Export to `.docx`, `.odt`, `.pdf`",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "exports-to-other-formats": {
+    "value": "yes",
+    "quote": "Export to `.docx`, `.odt`, `.pdf`",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "Experience Docs instantly - no installation required.",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "searches-all-content": {
+    "value": "yes",
+    "quote": "Searchable content",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "permission-controls": {
+    "value": "yes",
+    "quote": "Granular access control",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "comments-or-approvals": {
+    "value": "yes",
+    "quote": "Comments & sharing",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "rich-text-formatting": {
+    "value": "yes",
+    "quote": "Rich-text & Markdown editing",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "markdown-editing": {
+    "value": "yes",
+    "quote": "Rich-text & Markdown editing",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "wiki-or-knowledge-base": {
+    "value": "yes",
+    "quote": "helps teams write, organize, and share knowledge together",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "presentation-mode": {
+    "value": "yes",
+    "quote": "Simple structure, based on delimiter (`---`) - Full screen option",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "server-deployment-options": {
+    "value": "yes",
+    "quote": "Docs supports Kubernetes, Docker Compose, and community-provided methods such as Nix and YunoHost.",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "ai-writing-assistant": {
+    "value": "yes",
+    "quote": "Optional AI writing helpers (rewrite, summarize, translate, fix typos)",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "choice-of-ai-model": {
+    "value": "yes",
+    "quote": "They're model agnostic and gateway agnostic.",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   },
+   "api-or-integrations": {
+    "value": "yes",
+    "quote": "Docs comes with a [resource server API] and a [server to server API]",
+    "source": "https://github.com/suitenumerique/docs/blob/3c7a51e96e7dec53076c3b852b6da7264e229538/README.md"
+   }
+  },
+  "anyproto/anytype-ts": {
+   "database-views": {
+    "value": "yes",
+    "quote": "text, databases, kanban, calendar & custom Types",
+    "source": "https://github.com/anyproto/anytype-ts/blob/a18a7e6de03581d73693aa635e3d54bfae46764d/README.md"
+   },
+   "block-based-editor": {
+    "value": "yes",
+    "quote": "Composable blocks**: text, databases, kanban, calendar & custom Types.",
+    "source": "https://github.com/anyproto/anytype-ts/blob/a18a7e6de03581d73693aa635e3d54bfae46764d/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Offline‑first, local storage** with optional peer‑to‑peer sync.",
+    "source": "https://github.com/anyproto/anytype-ts/blob/a18a7e6de03581d73693aa635e3d54bfae46764d/README.md"
+   },
+   "kanban-or-calendar-views": {
+    "value": "yes",
+    "quote": "text, databases, kanban, calendar & custom Types",
+    "source": "https://github.com/anyproto/anytype-ts/blob/a18a7e6de03581d73693aa635e3d54bfae46764d/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "Offline‑first, local storage",
+    "source": "https://github.com/anyproto/anytype-ts/blob/a18a7e6de03581d73693aa635e3d54bfae46764d/README.md"
+   },
+   "cloud-sync-or-hosting": {
+    "value": "yes",
+    "quote": "local storage** with optional peer‑to‑peer sync",
+    "source": "https://github.com/anyproto/anytype-ts/blob/a18a7e6de03581d73693aa635e3d54bfae46764d/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "knowledge OS for macOS, Windows & Linux",
+    "source": "https://github.com/anyproto/anytype-ts/blob/a18a7e6de03581d73693aa635e3d54bfae46764d/README.md"
+   },
+   "custom-fields-or-types": {
+    "value": "yes",
+    "quote": "*define your own data model*",
+    "source": "https://github.com/anyproto/anytype-ts/blob/a18a7e6de03581d73693aa635e3d54bfae46764d/README.md"
+   },
+   "task-or-project-management": {
+    "value": "yes",
+    "quote": "Create pages, tasks, wikis, journals",
+    "source": "https://github.com/anyproto/anytype-ts/blob/a18a7e6de03581d73693aa635e3d54bfae46764d/README.md"
+   },
+   "wiki-or-knowledge-base": {
+    "value": "yes",
+    "quote": "Anytype is a **personal knowledge base**",
+    "source": "https://github.com/anyproto/anytype-ts/blob/a18a7e6de03581d73693aa635e3d54bfae46764d/README.md"
+   },
+   "web-clipping-or-quick-capture": {
+    "value": "yes",
+    "quote": "### Web Clipper Extension",
+    "source": "https://github.com/anyproto/anytype-ts/blob/a18a7e6de03581d73693aa635e3d54bfae46764d/README.md"
+   },
+   "password-encryption-or-sign-in-security": {
+    "value": "yes",
+    "quote": "Zero‑knowledge encryption** powered by *any‑sync*.",
+    "source": "https://github.com/anyproto/anytype-ts/blob/a18a7e6de03581d73693aa635e3d54bfae46764d/README.md"
+   },
+   "api-or-integrations": {
+    "value": "yes",
+    "quote": "Extensible** through a gRPC API",
+    "source": "https://github.com/anyproto/anytype-ts/blob/a18a7e6de03581d73693aa635e3d54bfae46764d/README.md"
+   },
+   "interface-in-other-languages": {
+    "value": "yes",
+    "quote": "Translations live on [Crowdin]",
+    "source": "https://github.com/anyproto/anytype-ts/blob/a18a7e6de03581d73693aa635e3d54bfae46764d/README.md"
+   }
+  },
+  "macro-inc/macro": {
+   "database-views": {
+    "value": "yes",
+    "quote": "Tables with typed columns, relations, saved views, and agent queries.",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "real-time-co-editing": {
+    "value": "yes",
+    "quote": "Real-time collaborative, markdown-native docs built on CRDTs",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Offline editing and reconciliation.",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "kanban-or-calendar-views": {
+    "value": "yes",
+    "quote": "To track your work use lists, boards, and saved views.",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "in our [iOS app] , [Android app] , or on the web.",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "Mobile-friendly, in our [iOS app] , [Android app]",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "page-links-or-backlinks": {
+    "value": "yes",
+    "quote": "cross-references between a doc and a task, or a channel message and an email, are natively stored as a **bidirectional graph**",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "searches-all-content": {
+    "value": "yes",
+    "quote": "Everything in your workspace is @linked and searchable",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "permission-controls": {
+    "value": "yes",
+    "quote": "your email is brought into the fold with all of your tools, and your team, in the same permissions system",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "version-history-or-backups": {
+    "value": "yes",
+    "quote": "Version control: history and forking, with a neat UI for scrubbing history.",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "custom-fields-or-types": {
+    "value": "yes",
+    "quote": "build your own tables for things like recruiting, customer requests, or a content calendar, with custom columns",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "task-or-project-management": {
+    "value": "yes",
+    "quote": "Group related tasks into projects and assign responsibility to team members or agents.",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "calendar-sync-or-reminders": {
+    "value": "yes",
+    "quote": "Calendar sync, availability, and personal or team booking links.",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "markdown-editing": {
+    "value": "yes",
+    "quote": "Native markdown compatibility.",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "file-or-pdf-tools": {
+    "value": "yes",
+    "quote": "Auto-imported from email and channels, fully searchable.",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "whiteboard-canvas": {
+    "value": "yes",
+    "quote": "2D board with embedded @links to tasks, files, and emails.",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "chat-or-meeting-tools": {
+    "value": "yes",
+    "quote": "Channels and direct messages designed for focused technical discussions.",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "email-inbox": {
+    "value": "yes",
+    "quote": "Multi-account unified inbox, keyboard shortcuts, and shared inboxes.",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "crm-or-hr-tools": {
+    "value": "yes",
+    "quote": "Macro has native CRM capability",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "multiple-workspaces-or-users": {
+    "value": "yes",
+    "quote": "the all-in-one workspace for you and your team",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "ai-writing-assistant": {
+    "value": "yes",
+    "quote": "You can also draft, edit and send emails right from AI chats",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "choice-of-ai-model": {
+    "value": "yes",
+    "quote": "Use the models we provide, connect Cursor with your own API key, or bring agents running on your own machine",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "Have agents research a customer, draft a reply, update a document, maintain a database",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "Point Claude Code, Codex, or any MCP client at your workspace",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "api-or-integrations": {
+    "value": "yes",
+    "quote": "Via external MCP, API or SDK.",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "terminal-or-agent-tools": {
+    "value": "yes",
+    "quote": "Your coding agents can use Macro too.",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Multi-account unified inbox, keyboard shortcuts, and shared inboxes.",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   },
+   "tabs-or-split-view": {
+    "value": "yes",
+    "quote": "built-in window manager that lets you create 3+ splits",
+    "source": "https://github.com/macro-inc/macro/blob/8d27174a725df4d697d1ea607f7533f270637d39/README.md"
+   }
+  },
+  "colanode/colanode": {
+   "database-views": {
+    "value": "yes",
+    "quote": "structured data, custom fields and dynamic views (table, kanban, calendar)",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "block-based-editor": {
+    "value": "yes",
+    "quote": "Create documents, wikis, and notes using an intuitive editor, similar to Notion.",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "real-time-co-editing": {
+    "value": "yes",
+    "quote": "allow real-time collaboration on entries like pages or database records",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "you can keep working even if your computer or the server goes offline",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Open-source & local-first collaboration workspace that you can self-host",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "kanban-or-calendar-views": {
+    "value": "yes",
+    "quote": "dynamic views (table, kanban, calendar)",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "All changes you make are saved to a local SQLite database first",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "cloud-sync-or-hosting": {
+    "value": "yes",
+    "quote": "connect to any of our free beta cloud servers",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "web-app": {
+    "value": "partial",
+    "quote": "the web app is currently in early preview and under testing",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md",
+    "second_check": true
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "For optimal performance, you can install our **desktop app**",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "custom-fields-or-types": {
+    "value": "yes",
+    "quote": "Organize information with structured data, custom fields and dynamic views",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "task-or-project-management": {
+    "value": "yes",
+    "quote": "helps teams communicate, organize, and manage projects",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "rich-text-formatting": {
+    "value": "yes",
+    "quote": "**Rich Text Pages:** Create documents, wikis, and notes",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "file-or-pdf-tools": {
+    "value": "yes",
+    "quote": "Store, share, and manage files effortlessly within secure workspaces.",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "wiki-or-knowledge-base": {
+    "value": "yes",
+    "quote": "Create documents, wikis, and notes using an intuitive editor",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "chat-or-meeting-tools": {
+    "value": "yes",
+    "quote": "Stay connected with instant messaging for teams and individuals.",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "multiple-workspaces-or-users": {
+    "value": "yes",
+    "quote": "each containing one or more **workspaces** for different teams or projects",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   },
+   "server-deployment-options": {
+    "value": "yes",
+    "quote": "Docker Compose file and deployment configurations. For Kubernetes deployments",
+    "source": "https://github.com/colanode/colanode/blob/d649523637f0f059c936418488165d4a689da27c/README.md"
+   }
+  },
+  "puneetsl/lotion": {
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "Lotion is an unofficial, Electron-based desktop client for [Notion.so]",
+    "source": "https://github.com/puneetsl/lotion/blob/aee524c23ee8b6da50413adb2c5a1afa49ba7768/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "| Back | `Alt + Left` |",
+    "source": "https://github.com/puneetsl/lotion/blob/aee524c23ee8b6da50413adb2c5a1afa49ba7768/README.md"
+   },
+   "themes-or-dark-mode": {
+    "value": "yes",
+    "quote": "**10 built-in themes**: Default, Dracula, Nord, Gruvbox Dark",
+    "source": "https://github.com/puneetsl/lotion/blob/aee524c23ee8b6da50413adb2c5a1afa49ba7768/README.md"
+   },
+   "tabs-or-split-view": {
+    "value": "yes",
+    "quote": "**Multi-tab** with click-to-switch, drag-and-drop reordering, pinning",
+    "source": "https://github.com/puneetsl/lotion/blob/aee524c23ee8b6da50413adb2c5a1afa49ba7768/README.md"
+   },
+   "app-window-or-update-options": {
+    "value": "yes",
+    "quote": "**Frameless window** with custom 32px title bar and integrated tab bar",
+    "source": "https://github.com/puneetsl/lotion/blob/aee524c23ee8b6da50413adb2c5a1afa49ba7768/README.md"
+   },
+   "desktop-wrapper-for-notion": {
+    "value": "yes",
+    "quote": "unofficial, Electron-based desktop client for [Notion.so] , focused on Linux",
+    "source": "https://github.com/puneetsl/lotion/blob/aee524c23ee8b6da50413adb2c5a1afa49ba7768/README.md"
+   }
+  },
+  "ontola/atomic-server": {
+   "database-views": {
+    "value": "yes",
+    "quote": "**Kanban, calendar, dashboard and timer views** on any table.",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "real-time-co-editing": {
+    "value": "yes",
+    "quote": "**Real-time collaboration**: live cursors, typing indicators",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "**Local-first**: works offline in the browser, syncs when you reconnect",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "can sync through a self-hosted AtomicServer or the hosted service",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "kanban-or-calendar-views": {
+    "value": "yes",
+    "quote": "**Kanban, calendar, dashboard and timer views** on any table.",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "your data is encrypted on your own devices",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "cloud-sync-or-hosting": {
+    "value": "yes",
+    "quote": "sync through a self-hosted AtomicServer or the hosted service at",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "**atomic.place**, the workspace in the [browser]",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "Runs everywhere**: linux, windows, mac, arm, plus desktop and mobile apps.",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "plus desktop and mobile apps",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "templates": {
+    "value": "yes",
+    "quote": "**Templates**: issue tracker, CRM, project tasks, time tracker and more.",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "searches-all-content": {
+    "value": "yes",
+    "quote": "**Full-text search**: typeahead and fuzzy, often under 3ms",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "permission-controls": {
+    "value": "yes",
+    "quote": "**Authorization**: read / write rights, [hierarchies] and [invite links]",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "sharing-or-publishing": {
+    "value": "yes",
+    "quote": "**Websites**: design pages in the browser, publish in one click",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "version-history-or-backups": {
+    "value": "yes",
+    "quote": "**Versioning**: full history, every write a signed [Atomic Commit]",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "custom-fields-or-types": {
+    "value": "yes",
+    "quote": "**Custom data models**: your own classes and properties in the Ontology Editor",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "task-or-project-management": {
+    "value": "yes",
+    "quote": "**Templates**: issue tracker, CRM, project tasks, time tracker",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "rich-text-formatting": {
+    "value": "yes",
+    "quote": "**Documents**: collaborative rich text, like Google Docs or Notion.",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "file-or-pdf-tools": {
+    "value": "yes",
+    "quote": "**Files**: upload, download and preview attachments.",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "whiteboard-canvas": {
+    "value": "yes",
+    "quote": "**Canvas**: an infinite drawing surface, shared live.",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "chat-or-meeting-tools": {
+    "value": "yes",
+    "quote": "**Meetings**: video calls with shared notes and presence.",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "crm-or-hr-tools": {
+    "value": "yes",
+    "quote": "**Templates**: issue tracker, CRM, project tasks",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "password-encryption-or-sign-in-security": {
+    "value": "yes",
+    "quote": "each agent's local database is encrypted under their own key.",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "choice-of-ai-model": {
+    "value": "yes",
+    "quote": "any model via OpenRouter or local Ollama",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "**AI** with [MCP] support",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "api-or-integrations": {
+    "value": "yes",
+    "quote": "**RESTful API** with [JSON-AD]",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "plugins": {
+    "value": "yes",
+    "quote": "**Plugins and integrations**: Wasm plugins, and syncing from GitHub",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "build-your-own-apps": {
+    "value": "yes",
+    "quote": "**Apps**: custom screens in plain JavaScript, backed by your own data.",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "**Tables**: strict schema, keyboard navigation, copy / paste.",
+    "source": "https://github.com/ontola/atomic-server/blob/fa31f14b0d7413ef0c17f1e94d7bc6c16a3f7497/README.md"
+   }
+  },
+  "Aarav2709/Morrow": {
+   "imports-notion-content": {
+    "value": "yes",
+    "quote": "Notion exports, databases included, import in one step.",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "database-views": {
+    "value": "yes",
+    "quote": "table, board, calendar, list and gallery views of pages",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "block-based-editor": {
+    "value": "yes",
+    "quote": "Link to one block with `[[Page#^id]]` or a section with `[[Page#Heading]]`",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "It works with the network cable unplugged.",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "nested-pages": {
+    "value": "yes",
+    "quote": "subpages in a folder named after their page",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "database-relations-or-formulas": {
+    "value": "yes",
+    "quote": "date, checkbox, link, relation and formula properties",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "kanban-or-calendar-views": {
+    "value": "yes",
+    "quote": "table, board, calendar, list and gallery views of pages",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "imports-other-file-formats": {
+    "value": "yes",
+    "quote": "Import from Notion (pages and databases) or any folder of Markdown files",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "exports-pdf-or-word": {
+    "value": "yes",
+    "quote": "**Export as PDF**, and **edit as Markdown**",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "exports-to-other-formats": {
+    "value": "yes",
+    "quote": "export to Markdown, full backups",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "Every page is a plain Markdown file in a folder you choose.",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "cloud-sync-or-hosting": {
+    "value": "yes",
+    "quote": "Settings finds your Dropbox, iCloud Drive, Google Drive, OneDrive, Syncthing or Nextcloud folder and moves the vault",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "Releases are built for Windows (x64 and ARM64), macOS (Apple silicon and Intel), Linux (x64)",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "The **Android** app is built from the same code, as an APK on the release page.",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "page-links-or-backlinks": {
+    "value": "yes",
+    "quote": "`[[` to link pages, with aliases and headings, live titles, backlinks",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "templates": {
+    "value": "yes",
+    "quote": "**Templates** with `{{date}}`, `{{time}}` and `{{title}}`, and a daily note template",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "searches-all-content": {
+    "value": "yes",
+    "quote": "**Search** across every page from the command palette",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "sharing-or-publishing": {
+    "value": "yes",
+    "quote": "**Publish** a page or the whole vault as a static website, free",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "version-history-or-backups": {
+    "value": "yes",
+    "quote": "Page history with a view of what changed since each version",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "custom-fields-or-types": {
+    "value": "yes",
+    "quote": "text, number, select, multi-select, date, checkbox, link, relation and formula properties",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "task-or-project-management": {
+    "value": "yes",
+    "quote": "A Tasks view gathers every checklist item",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "rich-text-formatting": {
+    "value": "yes",
+    "quote": "**A rich editor**: headings, lists, checklists, quotes, callouts",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "markdown-editing": {
+    "value": "yes",
+    "quote": "**edit as Markdown** to work on a page's source directly",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "math-or-diagrams": {
+    "value": "yes",
+    "quote": "highlights, maths, syntax highlighted code, Mermaid diagrams",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "file-or-pdf-tools": {
+    "value": "yes",
+    "quote": "audio, video and PDF files that play right on the page",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "wiki-or-knowledge-base": {
+    "value": "yes",
+    "quote": "Wiki links, callouts, tags, properties, maths and canvases",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "web-clipping-or-quick-capture": {
+    "value": "yes",
+    "quote": "**Quick capture** from any app with Ctrl/Cmd + Alt + M",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "whiteboard-canvas": {
+    "value": "yes",
+    "quote": "**Canvases**: an infinite whiteboard of cards, pages, images and groups",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "spaced-repetition-flashcards": {
+    "value": "yes",
+    "quote": "write `question :: answer` anywhere and review with spaced repetition",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "multiple-workspaces-or-users": {
+    "value": "yes",
+    "quote": "**Vaults**: open any folder, switch between folders, keep work and home apart",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "password-encryption-or-sign-in-security": {
+    "value": "yes",
+    "quote": "lock any page with a password, AES-256 on disk",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "ai-writing-assistant": {
+    "value": "yes",
+    "quote": "**An optional assistant** that searches, reads and edits your pages",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "choice-of-ai-model": {
+    "value": "yes",
+    "quote": "with Claude, ChatGPT, Gemini, OpenRouter, Groq or a local model through Ollama or LM Studio",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "**An optional assistant** that searches, reads and edits your pages",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "**An MCP server** so Claude Desktop, Cursor, VS Code and other MCP apps",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "plugins": {
+    "value": "yes",
+    "quote": "JavaScript in your vault's `.morrow/plugins` folder can add commands",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Keyboard first: press Ctrl/Cmd + / to see every shortcut",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "themes-or-dark-mode": {
+    "value": "yes",
+    "quote": "Light and dark themes, a choice of sans, serif or mono writing fonts",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "interface-in-other-languages": {
+    "value": "yes",
+    "quote": "English, Spanish, Portuguese and Russian, chosen in Settings",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "tabs-or-split-view": {
+    "value": "yes",
+    "quote": "**Tabs and split panes**: back and forward in every tab",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   },
+   "app-window-or-update-options": {
+    "value": "yes",
+    "quote": "Installed Windows copies and Linux AppImages download, verify and install the new version themselves",
+    "source": "https://github.com/Aarav2709/Morrow/blob/bb7f3e7499d90f6e1171b019a7370b83ded5bd6c/README.md"
+   }
+  },
+  "kusule1351-hue/thought-desk": {
+   "database-views": {
+    "value": "yes",
+    "quote": "Databases you can see as a table, board, gallery, list, calendar, chart, timeline or form",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "block-based-editor": {
+    "value": "yes",
+    "quote": "Pages inside pages, a block editor with / commands and Markdown shortcuts",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "real-time-co-editing": {
+    "value": "yes",
+    "quote": "Invite a friend to a page and write at the same time",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Everything lives in one file on your disk and works offline.",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "nested-pages": {
+    "value": "yes",
+    "quote": "**Pages:** nested pages, sub-page blocks (`/page`)",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/docs/FEATURES.md"
+   },
+   "database-relations-or-formulas": {
+    "value": "yes",
+    "quote": "with formulas, relations and automations.",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "kanban-or-calendar-views": {
+    "value": "yes",
+    "quote": "boards that carry your tasks and assignments from To do to Done",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "imports-other-file-formats": {
+    "value": "yes",
+    "quote": "import a `.csv` (column types are guessed",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/docs/FEATURES.md"
+   },
+   "exports-pdf-or-word": {
+    "value": "yes",
+    "quote": "Export to Word and Markdown (and PDF on Windows)",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "exports-to-other-formats": {
+    "value": "yes",
+    "quote": "Export every page to Markdown (it opens as an Obsidian vault) and every database to CSV",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "Your notes stay on your computer.** Everything lives in one file on your disk",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "cloud-sync-or-hosting": {
+    "value": "partial",
+    "quote": "or sync, once it is open to you and you turn it on",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md",
+    "second_check": true
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "[**Download for Windows**] &nbsp;·&nbsp; [**Mac**] &nbsp;·&nbsp; [**Linux**]",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "mobile-apps": {
+    "value": "no",
+    "quote": "Sponsor it**] to help bring it to your phone, with sync.",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md",
+    "second_check": true
+   },
+   "page-links-or-backlinks": {
+    "value": "yes",
+    "quote": "inline page links (`@`) that stay in sync when pages are renamed",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/docs/FEATURES.md"
+   },
+   "templates": {
+    "value": "yes",
+    "quote": "a template is a row to start from: its values, icon and page",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/docs/FEATURES.md"
+   },
+   "searches-all-content": {
+    "value": "yes",
+    "quote": "Search everything with Ctrl K",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "custom-fields-or-types": {
+    "value": "yes",
+    "quote": "select, multi-select, status (to do / in progress / done stages), date",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/docs/FEATURES.md"
+   },
+   "forms-or-automations": {
+    "value": "yes",
+    "quote": "a form view is the quickest way to add a row",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/docs/FEATURES.md"
+   },
+   "task-or-project-management": {
+    "value": "yes",
+    "quote": "Assignments sorted by when they're due",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "calendar-sync-or-reminders": {
+    "value": "yes",
+    "quote": "Reminders before things are due",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "rich-text-formatting": {
+    "value": "yes",
+    "quote": "bold, italic, underline, strike, code, highlight, links",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/docs/FEATURES.md"
+   },
+   "markdown-editing": {
+    "value": "yes",
+    "quote": "**Markdown shortcuts** (`#`, `-`, `1.`, `[]`, `>`",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/docs/FEATURES.md"
+   },
+   "math-or-diagrams": {
+    "value": "yes",
+    "quote": "math you type as LaTeX",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "web-clipping-or-quick-capture": {
+    "value": "yes",
+    "quote": "Quick Capture from anywhere",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "whiteboard-canvas": {
+    "value": "yes",
+    "quote": "Infinite canvases for pages, sticky notes, pictures and arrows",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "spaced-repetition-flashcards": {
+    "value": "yes",
+    "quote": "Spaced repetition brings each card back just before you'd forget it.",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "ai-writing-assistant": {
+    "value": "yes",
+    "quote": "the assistant (only what you ask and the notes it reads to answer",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Every shortcut can be changed",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "themes-or-dark-mode": {
+    "value": "yes",
+    "quote": "Light, dark and color themes",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "tabs-or-split-view": {
+    "value": "yes",
+    "quote": "Tabs and split view",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   },
+   "app-window-or-update-options": {
+    "value": "yes",
+    "quote": "Thought Desk updates itself: it checks for a new version when it starts",
+    "source": "https://github.com/kusule1351-hue/thought-desk/blob/78a96b77496f78269fc9d069c7fc7d9186fb2b65/README.md"
+   }
+  },
+  "smarzban/tsk": {
+   "web-clipping-or-quick-capture": {
+    "value": "yes",
+    "quote": "`prefix+a` opens quick capture.",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   },
+   "task-or-project-management": {
+    "value": "yes",
+    "quote": "Keep the next task, the work in progress, and the things waiting on you in view.",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "Starting an assigned task dispatches it: tsk creates a Git worktree",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   },
+   "api-or-integrations": {
+    "value": "yes",
+    "quote": "a TUI for you, a CLI for them.",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   },
+   "terminal-or-agent-tools": {
+    "value": "yes",
+    "quote": "press `@` to assign a task, and press `ctrl+s` to start it",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "| `?` | Show every shortcut |",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   }
+  }
+ }
+}

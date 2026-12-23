@@ -19,6 +19,9 @@ CREDIT = f"Data under CC BY 4.0 ({DATA_LICENSE}): credit Rebuild Commons ({BASE}
 AUTO = "Entries marked “Sorted automatically” were read and grouped by an AI model, and no person has reviewed them."
 MEANING = "A rebuild does the job the way the original does; an alternative has a design of its own."
 AUTO_FIELD = "`auto` is the date an AI model sorted the entry from its README; no person has reviewed it."
+CLAIMS = "These answers are what the projects say about themselves, read in their own pages by an AI model and not verified."
+SILENCE = "“Not stated” means that the pages read do not say, not that the feature is missing."
+FEATURES = 12  # rows of the feature table before "Show all"
 WORDS = {"yes": "Yes", "partial": "Partial", "no": "No", "info": "", None: "Not stated"}
 # The colors GitHub gives to the most common languages here (github-linguist, languages.yml). The others get a gray dot.
 COLORS = {"Rust": "#dea584", "Python": "#3572a5", "Go": "#00add8", "C++": "#f34b7d", "JavaScript": "#f1e05a", "TypeScript": "#3178c6", "C": "#555555",
@@ -73,6 +76,28 @@ def distinct(targets):
     return list({p["repo"]: p for t in targets for p in t["projects"]}.values())
 
 
+def announced(stem, repos):
+    """The features that the projects of a page state, as displayed, or None. A project missing from `answers` was not read."""
+    path = ROOT / f"data/features/{stem}.json"
+    if not path.exists():
+        return None
+    found = json.loads(path.read_text("utf-8"))
+    answers = {}
+    for repo in repos:
+        if repo in found["answers"]:
+            answers[repo] = {}
+            for key, a in found["answers"][repo].items():
+                if a["value"] not in ("yes", "partial", "no") or not a["quote"] or not a["source"].startswith("https://"):
+                    fail(f"features/{stem}.json: {repo}: {key}: needs yes, partial or no, a quote and an https source")
+                if a["value"] == "yes" or a.get("second_check") is True:  # partial and no need a second reading
+                    answers[repo][key] = {x: a[x] for x in ("value", "quote", "source")}
+    criteria = [c for c in found["criteria"] if any(c["id"] in cells for cells in answers.values())]
+    groups = list(dict.fromkeys(c["group"] for c in criteria))
+    criteria.sort(key=lambda c: groups.index(c["group"]))
+    return {"checked": found["checked"], "about": f"{CLAIMS} {SILENCE} A project missing from `answers` was not read.",
+            "criteria": criteria, "answers": answers} if criteria else None
+
+
 def load():
     live = json.loads((ROOT / "data/github.json").read_text("utf-8"))
     followed = trends(live)
@@ -118,6 +143,7 @@ def load():
                                                        if c.get("based_on") == p["repo"]), key=name)]
         target["names"] = {r: p["name"] for r, p in by_repo.items()}
         target["wishes"] = [w for w in live["wishes"] if w["target"] == target["slug"]]
+        target["features"] = announced(stem, [p["repo"] for p in target["projects"]])
         targets.append(target)
     return targets, [w for w in live["wishes"] if not w["target"]], live["refreshed"]
 
@@ -538,6 +564,41 @@ def all_projects(t, facts):
 <div id="tray" class="tray glass" role="region" aria-label="Projects to compare" hidden><p id="chosen"></p><button id="clear" type="button">Clear</button><a id="compare" class="get" href="?">Compare</a></div>"""
 
 
+def feature_table(t):
+    """One row per feature, one column per project that was read. site.js first shows the rows that most projects state."""
+    if not t["features"]:
+        return ""
+    criteria, answers = t["features"]["criteria"], t["features"]["answers"]
+    read, unread = [p for p in t["projects"] if p["repo"] in answers], [p for p in t["projects"] if p["repo"] not in answers]
+    stated = {c["id"]: sum(c["id"] in cells for cells in answers.values()) for c in criteria}
+    first = [k for k in sorted(stated, key=stated.get, reverse=True) if stated[k] > 1][:FEATURES]
+
+    def cell(row, column, c, p):
+        a = answers[p["repo"]].get(c["id"])
+        if not a:
+            return f'<td>{none("Not stated")}</td>'
+        # A native popover: it opens by mouse, touch and keyboard, also without JavaScript.
+        return (f'<td><button type="button" class="open" popovertarget="f{row}-{column}"><span class="{a["value"]}">{WORDS[a["value"]]}</span></button>'
+                f'<div id="f{row}-{column}" class="full" popover><q>{e(a["quote"])}</q> <a class="source" href="{e(a["source"])}" aria-label="Source: {e(c["name"])}, {e(p["name"])}">Source</a></div></td>')
+    bodies, group = "", None
+    for row, c in enumerate(criteria):
+        if c["group"] != group:
+            group = c["group"]
+            bodies += f'{"</tbody>" if bodies else ""}\n<tbody><tr class="group"><th scope="rowgroup" colspan="{len(read) + 1}"><span>{e(group)}</span></th></tr>'
+        bodies += (f'\n<tr{"" if c["id"] in first else ' class="rest"'}><th scope="row">{e(c["name"])}</th>'
+                   + "".join(cell(row, column, c, p) for column, p in enumerate(read)) + "</tr>")
+    kind = lambda p: ' <small class="kind">Alternative</small>' if p.get("alternative") else ""
+    heads = "".join(f'<th scope="col" data-repo="{e(p["repo"])}">{project_name(p)}{kind(p)}</th>' for p in read)
+    names = "".join(f'<li data-repo="{e(p["repo"])}">{e(p["name"])}</li>' for p in unread)
+    more = f'<button id="rest" type="button" class="pill js" aria-controls="grid">Show all {len(criteria)} features</button>' if 0 < len(first) < len(criteria) else ""
+    return f"""
+<section id="features"><div class="heading"><h2 id="stated">Features</h2><p id="columns" class="fine">{count(len(read), "project")} read{f", {len(unread)} not read" if unread else ""}</p></div>
+<p class="fine">{CLAIMS} {SILENCE} Select an answer to see the project’s own words.</p>
+<div class="panel box"><table id="grid" aria-labelledby="stated"><thead><tr><td></td>{heads}</tr></thead>{bodies}</tbody></table></div>
+{more}
+{f'<details id="unread"{" open" if len(unread) < 5 else ""}><summary>{count(len(unread), "project")} not read: features unknown</summary><ul>{names}</ul></details>' if unread else ""}</section>"""
+
+
 def disclosure(t):
     """Said once per page; entries carry their own mark only when a page mixes both kinds."""
     n, ways = len(t["projects"]), {bool(p.get("auto")) for p in t["projects"]}
@@ -568,7 +629,7 @@ def target_page(t, targets, refreshed):
 <h1>{e(phrase(t))}</h1>
 <p class="lead">{e(t['what'])} Made by {e(t['vendor'])}.</p>
 <p class="fine">{kinds(t)}: {e(some(names))}. {MEANING if any(p.get("alternative") for p in t["projects"]) else ""} {disclosure(t)}</p>
-{one_project(t["projects"][0], facts) if single else all_projects(t, facts)}
+{one_project(t["projects"][0], facts) if single else all_projects(t, facts)}{feature_table(t)}
 {wanted("Wanted features", f"Is a feature you need missing in {'this project' if single else 'these projects'}? Suggest it.", t["wishes"], "Suggest a feature")}
 {related(t, targets)}"""
     return page(headline(t), outline(t), body, f"targets/{t['slug']}/", 2,
@@ -610,10 +671,26 @@ def about_page(targets, refreshed):
                 [SITE, {"@type": "AboutPage", "@id": url, "url": url, "name": title, "description": description, "isPartOf": {"@id": SITE["@id"]}}])
 
 
+def feature_lines(t, p):
+    """The feature table for one project, as text."""
+    if not t["features"]:
+        return []
+    answers = t["features"]["answers"].get(p["repo"])
+    if answers is None:
+        return ["- Features: not read, so unknown"]
+    criteria = t["features"]["criteria"]
+    silent = [c["name"] for c in criteria if c["id"] not in answers]
+    return (["- Features, by its own account:"]
+            + [f"  - {c['name']}: {a['value']}, “{a['quote']}” (source: {a['source']})" for c in criteria if (a := answers.get(c["id"]))]
+            + ([f"  - Not stated: {', '.join(silent)}"] if silent else []))
+
+
 def markdown(t, refreshed):
     lines = [f"# {headline(t)}", "", f"{t['what']} Made by {t['vendor']}. {tally(t)}", "",
              f"Page to cite: {BASE}/targets/{t['slug']}/", "",
              f"GitHub facts from {refreshed}; project pages read on {t['checked']}. {' '.join(filter(None, [CAVEAT, unreviewed(t)]))}", "", CREDIT, ""]
+    if t["features"]:
+        lines += [f"Features read on {t['features']['checked']}. {CLAIMS} {SILENCE}", ""]
     for p in t["projects"]:
         g = p["github"]
         lines += [f"## {p['name']}", "", p["summary"], "", f"- Repository: {address(p['repo'])}"]
@@ -624,6 +701,7 @@ def markdown(t, refreshed):
         for k, q in t["questions"].items():
             value, text, source = verdict(p["answers"].get(k))
             lines.append(f"- {q}: " + ". ".join(filter(None, [WORDS[value].lower(), text])) + (f" (source: {source})" if source else ""))
+        lines += feature_lines(t, p)
         if p.get("auto"):
             lines.append(f"- Entry: sorted automatically on {p['auto']}, not reviewed by a person")
         if p.get("note"):
@@ -675,14 +753,14 @@ def main():
     write("index.html", home(targets, new_wishes, refreshed))
     write("search.json", json.dumps({t["slug"]: search_words(t) for t in targets}, ensure_ascii=False))
     write("about/index.html", about_page(targets, refreshed))
-    public = [{"url": f"{BASE}/targets/{t['slug']}/", **{k: v for k, v in t.items() if k not in ("names", "graded", "followed")}} for t in targets]
+    public = [{"url": f"{BASE}/targets/{t['slug']}/", **{k: v for k, v in t.items() if k not in ("names", "graded", "followed", "features")}} for t in targets]
     about = {"refreshed": refreshed, "caveat": CAVEAT, "auto": AUTO_FIELD, "data_license": CREDIT}
     dump = lambda data: json.dumps(data, indent=1, ensure_ascii=False) + "\n"
     for t, clean in zip(targets, public):
         folder = f"targets/{t['slug']}/"
         write(folder + "index.html", target_page(t, targets, refreshed))
         write(folder + "index.md", markdown(t, refreshed))
-        write(folder + "data.json", dump({**about, **clean}))
+        write(folder + "data.json", dump({**about, **clean, **({"features": t["features"]} if t["features"] else {})}))
     write("catalog.json", dump({**about, "targets": public, "wanted_software": new_wishes}))
     write("llms.txt", "\n".join([
         "# Rebuild Commons", "", "> Open-source rebuilds of existing software and alternatives to it, grouped by the software they replace.", "",
@@ -690,6 +768,7 @@ def main():
         MEANING + " In JSON, `alternative` is true for the second kind and missing for a rebuild.",
         "A project that replaces several software is on the page of each; `also` names the others, and `placed` those that the project does not name itself. `client` marks an unofficial application that needs the original service.",
         "An answer is true, false, or an object with `value` (yes, partial, no, or info for a description), `text` and `source`.",
+        "Where the features of the projects were read, `features` in the page's data.json has the answers: a missing answer is not stated, and a project missing from `answers` was not read.",
         "`platforms` lists the systems stated in a project's documentation and takes precedence over those of its release files.",
         "`stars_7d` and `downloads_7d` are what was gained in 7 days: missing under 7 days of history, null when unknown.",
         "`license` is the SPDX expression the project declares; there, null means that no license was found.",

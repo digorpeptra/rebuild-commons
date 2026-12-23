@@ -1,0 +1,1648 @@
+{
+ "software": "Redis",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "works-with-redis-clients",
+   "name": "Works with Redis clients",
+   "group": "Redis compatibility"
+  },
+  {
+   "id": "drop-in-redis-replacement",
+   "name": "Drop-in Redis replacement",
+   "group": "Redis compatibility"
+  },
+  {
+   "id": "redis-data-migration",
+   "name": "Redis data migration",
+   "group": "Redis compatibility"
+  },
+  {
+   "id": "memcached-api-compatible",
+   "name": "Memcached API compatible",
+   "group": "Redis compatibility"
+  },
+  {
+   "id": "offers-non-redis-access-protocols",
+   "name": "Offers non-Redis access protocols",
+   "group": "Redis compatibility"
+  },
+  {
+   "id": "own-client-libraries",
+   "name": "Own client libraries",
+   "group": "Redis compatibility"
+  },
+  {
+   "id": "in-memory-data-store",
+   "name": "In-memory data store",
+   "group": "Data and features"
+  },
+  {
+   "id": "core-redis-data-types",
+   "name": "Core Redis data types",
+   "group": "Data and features"
+  },
+  {
+   "id": "transactions-or-atomic-operations",
+   "name": "Transactions or atomic operations",
+   "group": "Data and features"
+  },
+  {
+   "id": "lua-or-server-scripting",
+   "name": "Lua or server scripting",
+   "group": "Data and features"
+  },
+  {
+   "id": "modules-or-plugins",
+   "name": "Modules or plugins",
+   "group": "Data and features"
+  },
+  {
+   "id": "key-expiry-ttl",
+   "name": "Key expiry (TTL)",
+   "group": "Data and features"
+  },
+  {
+   "id": "per-field-expiry",
+   "name": "Per-field expiry",
+   "group": "Data and features"
+  },
+  {
+   "id": "memory-management",
+   "name": "Memory management",
+   "group": "Data and features"
+  },
+  {
+   "id": "publish-and-subscribe-messaging",
+   "name": "Publish and subscribe messaging",
+   "group": "Data and features"
+  },
+  {
+   "id": "streams",
+   "name": "Streams",
+   "group": "Data and features"
+  },
+  {
+   "id": "queues-or-blocking-commands",
+   "name": "Queues or blocking commands",
+   "group": "Data and features"
+  },
+  {
+   "id": "key-change-subscriptions",
+   "name": "Key change subscriptions",
+   "group": "Data and features"
+  },
+  {
+   "id": "json-documents",
+   "name": "JSON documents",
+   "group": "Data and features"
+  },
+  {
+   "id": "vector-similarity-search",
+   "name": "Vector similarity search",
+   "group": "Data and features"
+  },
+  {
+   "id": "full-text-or-hybrid-search",
+   "name": "Full-text or hybrid search",
+   "group": "Data and features"
+  },
+  {
+   "id": "geospatial-commands",
+   "name": "Geospatial commands",
+   "group": "Data and features"
+  },
+  {
+   "id": "time-series-data",
+   "name": "Time series data",
+   "group": "Data and features"
+  },
+  {
+   "id": "hyperloglog-or-probabilistic-structures",
+   "name": "HyperLogLog or probabilistic structures",
+   "group": "Data and features"
+  },
+  {
+   "id": "locks-or-rate-limiting",
+   "name": "Locks or rate limiting",
+   "group": "Data and features"
+  },
+  {
+   "id": "database-or-ai-caching",
+   "name": "Database or AI caching",
+   "group": "Data and features"
+  },
+  {
+   "id": "relational-tables-or-schema-migrations",
+   "name": "Relational tables or schema migrations",
+   "group": "Data and features"
+  },
+  {
+   "id": "multiple-databases-or-namespaces",
+   "name": "Multiple databases or namespaces",
+   "group": "Data and features"
+  },
+  {
+   "id": "snapshots-to-disk",
+   "name": "Snapshots to disk",
+   "group": "Persistence"
+  },
+  {
+   "id": "append-only-or-write-ahead-log",
+   "name": "Append-only or write-ahead log",
+   "group": "Persistence"
+  },
+  {
+   "id": "selectable-durability-level",
+   "name": "Selectable durability level",
+   "group": "Persistence"
+  },
+  {
+   "id": "stores-data-on-disk",
+   "name": "Stores data on disk",
+   "group": "Persistence"
+  },
+  {
+   "id": "backup-and-restore-tools",
+   "name": "Backup and restore tools",
+   "group": "Persistence"
+  },
+  {
+   "id": "primary-replica-replication",
+   "name": "Primary-replica replication",
+   "group": "Scaling and availability"
+  },
+  {
+   "id": "automatic-failover",
+   "name": "Automatic failover",
+   "group": "Scaling and availability"
+  },
+  {
+   "id": "cluster-mode",
+   "name": "Cluster mode",
+   "group": "Scaling and availability"
+  },
+  {
+   "id": "cluster-scaling-or-rebalancing",
+   "name": "Cluster scaling or rebalancing",
+   "group": "Scaling and availability"
+  },
+  {
+   "id": "active-active-replication",
+   "name": "Active-active replication",
+   "group": "Scaling and availability"
+  },
+  {
+   "id": "multithreaded-processing",
+   "name": "Multithreaded processing",
+   "group": "Performance"
+  },
+  {
+   "id": "pipelining-or-advanced-networking",
+   "name": "Pipelining or advanced networking",
+   "group": "Performance"
+  },
+  {
+   "id": "tls-encryption",
+   "name": "TLS encryption",
+   "group": "Security"
+  },
+  {
+   "id": "password-authentication",
+   "name": "Password authentication",
+   "group": "Security"
+  },
+  {
+   "id": "user-access-control",
+   "name": "User access control",
+   "group": "Security"
+  },
+  {
+   "id": "encrypts-data-at-rest",
+   "name": "Encrypts data at rest",
+   "group": "Security"
+  },
+  {
+   "id": "audit-logging",
+   "name": "Audit logging",
+   "group": "Security"
+  },
+  {
+   "id": "docker-images",
+   "name": "Docker images",
+   "group": "Deployment and operations"
+  },
+  {
+   "id": "runs-on-linux-or-unix",
+   "name": "Runs on Linux or Unix",
+   "group": "Deployment and operations"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Deployment and operations"
+  },
+  {
+   "id": "kubernetes-support",
+   "name": "Kubernetes support",
+   "group": "Deployment and operations"
+  },
+  {
+   "id": "managed-cloud-hosting",
+   "name": "Managed cloud hosting",
+   "group": "Deployment and operations"
+  },
+  {
+   "id": "embeddable-as-a-library",
+   "name": "Embeddable as a library",
+   "group": "Deployment and operations"
+  },
+  {
+   "id": "prebuilt-packages-or-tooling",
+   "name": "Prebuilt packages or tooling",
+   "group": "Deployment and operations"
+  },
+  {
+   "id": "runs-as-a-service",
+   "name": "Runs as a service",
+   "group": "Deployment and operations"
+  },
+  {
+   "id": "configuration-by-file-or-flags",
+   "name": "Configuration by file or flags",
+   "group": "Deployment and operations"
+  },
+  {
+   "id": "changes-settings-at-runtime",
+   "name": "Changes settings at runtime",
+   "group": "Deployment and operations"
+  },
+  {
+   "id": "network-or-connection-controls",
+   "name": "Network or connection controls",
+   "group": "Deployment and operations"
+  },
+  {
+   "id": "monitoring-tools",
+   "name": "Monitoring tools",
+   "group": "Deployment and operations"
+  },
+  {
+   "id": "logging-or-performance-diagnostics",
+   "name": "Logging or performance diagnostics",
+   "group": "Deployment and operations"
+  },
+  {
+   "id": "command-line-client",
+   "name": "Command-line client",
+   "group": "Deployment and operations"
+  },
+  {
+   "id": "web-or-graphical-console",
+   "name": "Web or graphical console",
+   "group": "Deployment and operations"
+  }
+ ],
+ "answers": {
+  "dragonflydb/dragonfly": {
+   "works-with-redis-clients": {
+    "value": "yes",
+    "quote": "Fully compatible with Redis and Memcached APIs, Dragonfly requires no code changes to adopt.",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "drop-in-redis-replacement": {
+    "value": "yes",
+    "quote": "Fully compatible with Redis and Memcached APIs, Dragonfly requires no code changes to adopt.",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "memcached-api-compatible": {
+    "value": "yes",
+    "quote": "Fully compatible with Redis and Memcached APIs",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "offers-non-redis-access-protocols": {
+    "value": "yes",
+    "quote": "`memcached_port`: The port to enable Memcached-compatible API on",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "in-memory-data-store": {
+    "value": "yes",
+    "quote": "Dragonfly is an in-memory data store built for modern application workloads.",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "transactions-or-atomic-operations": {
+    "value": "yes",
+    "quote": "allowed us to compose atomic multi-key operations without using mutexes or spinlocks",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "key-expiry-ttl": {
+    "value": "yes",
+    "quote": "Efficient record expiry for TTL records.",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "per-field-expiry": {
+    "value": "yes",
+    "quote": "Key expiration deadlines beyond that limit are clamped to it, while hash field expirations reject them.",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "memory-management": {
+    "value": "yes",
+    "quote": "Dragonfly will evict items least likely to be accessed in the future, but only when it is near the `maxmemory` limit.",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "database-or-ai-caching": {
+    "value": "yes",
+    "quote": "Dragonfly has a single, unified, adaptive caching algorithm that is simple and memory efficient.",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "multiple-databases-or-namespaces": {
+    "value": "yes",
+    "quote": "`dbnum`: Maximum number of supported databases for `select`.",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "snapshots-to-disk": {
+    "value": "yes",
+    "quote": "`snapshot_cron`: Cron schedule expression for automatic backup snapshots",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "stores-data-on-disk": {
+    "value": "yes",
+    "quote": "Dragonfly Docker uses the `/data` folder for snapshotting by default",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "primary-replica-replication": {
+    "value": "yes",
+    "quote": "The port that cluster commands announce to the client, and to replication master.",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "cluster-mode": {
+    "value": "yes",
+    "quote": "`cluster_mode`: Enables cluster mode (`default: \"\"`). Supports `emulated` and `yes`.",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "multithreaded-processing": {
+    "value": "yes",
+    "quote": "partition the keyspace of the memory store between threads so that each thread can manage its own slice",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "pipelining-or-advanced-networking": {
+    "value": "yes",
+    "quote": "In pipeline mode `--pipeline=30`, Dragonfly reaches **10M QPS** for SET",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "For more options like logs management or TLS support, run `dragonfly --help`.",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "password-authentication": {
+    "value": "yes",
+    "quote": "`requirepass`: The password for AUTH authentication",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "docker-images": {
+    "value": "yes",
+    "quote": "Dragonfly Docker uses the `/data` folder for snapshotting by default",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "managed-cloud-hosting": {
+    "value": "yes",
+    "quote": "[AI Agents Guide] • [Dragonfly Cloud]",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "configuration-by-file-or-flags": {
+    "value": "yes",
+    "quote": "`--flagfile `: The file should list one flag per line",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "network-or-connection-controls": {
+    "value": "yes",
+    "quote": "`bind`: Use `localhost` to only allow localhost connections or a public IP address",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "monitoring-tools": {
+    "value": "yes",
+    "quote": "Go to the URL `:6379/metrics` to view Prometheus-compatible metrics.",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md"
+   },
+   "web-or-graphical-console": {
+    "value": "partial",
+    "quote": "HTTP access currently does not have much info but will include useful debugging and management info",
+    "source": "https://github.com/dragonflydb/dragonfly/blob/bc146f96725cde65dc5a76dae72adf55a660d489/README.md",
+    "second_check": true
+   }
+  },
+  "ideawu/ssdb": {
+   "works-with-redis-clients": {
+    "value": "yes",
+    "quote": "Redis clients are supported",
+    "source": "https://github.com/ideawu/ssdb/blob/f229ba277c7f7d0ca5a441c0c6fb3d1209af68e4/README.md"
+   },
+   "own-client-libraries": {
+    "value": "yes",
+    "quote": "Client API supports including C++, PHP, Python, Cpy, Java, nodejs, Ruby, Go",
+    "source": "https://github.com/ideawu/ssdb/blob/f229ba277c7f7d0ca5a441c0c6fb3d1209af68e4/README.md"
+   },
+   "core-redis-data-types": {
+    "value": "yes",
+    "quote": "Persistent key-value, key-zset, key-map('hashmap'), key-list storage",
+    "source": "https://github.com/ideawu/ssdb/blob/f229ba277c7f7d0ca5a441c0c6fb3d1209af68e4/README.md"
+   },
+   "queues-or-blocking-commands": {
+    "value": "yes",
+    "quote": "Persistent queue service",
+    "source": "https://github.com/ideawu/ssdb/blob/f229ba277c7f7d0ca5a441c0c6fb3d1209af68e4/README.md"
+   },
+   "stores-data-on-disk": {
+    "value": "yes",
+    "quote": "A Redis compatible NoSQL database stored on disk",
+    "source": "https://github.com/ideawu/ssdb/blob/f229ba277c7f7d0ca5a441c0c6fb3d1209af68e4/README.md"
+   },
+   "primary-replica-replication": {
+    "value": "yes",
+    "quote": "Replication(master-slave), load balance",
+    "source": "https://github.com/ideawu/ssdb/blob/f229ba277c7f7d0ca5a441c0c6fb3d1209af68e4/README.md"
+   },
+   "web-or-graphical-console": {
+    "value": "yes",
+    "quote": "GUI administration tool([phpssdbadmin] )",
+    "source": "https://github.com/ideawu/ssdb/blob/f229ba277c7f7d0ca5a441c0c6fb3d1209af68e4/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "# ssdb command line $ ./tools/ssdb-cli -p 8888",
+    "source": "https://github.com/ideawu/ssdb/blob/f229ba277c7f7d0ca5a441c0c6fb3d1209af68e4/README.md"
+   },
+   "runs-as-a-service": {
+    "value": "yes",
+    "quote": "# or start as daemon $ ./ssdb-server -d ssdb.conf",
+    "source": "https://github.com/ideawu/ssdb/blob/f229ba277c7f7d0ca5a441c0c6fb3d1209af68e4/README.md"
+   },
+   "configuration-by-file-or-flags": {
+    "value": "yes",
+    "quote": "$ ./ssdb-server ssdb.conf",
+    "source": "https://github.com/ideawu/ssdb/blob/f229ba277c7f7d0ca5a441c0c6fb3d1209af68e4/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Download ssdb-server.exe from here",
+    "source": "https://github.com/ideawu/ssdb/blob/f229ba277c7f7d0ca5a441c0c6fb3d1209af68e4/README.md"
+   },
+   "embeddable-as-a-library": {
+    "value": "yes",
+    "quote": "Drag the static libraies files into your iOS project.",
+    "source": "https://github.com/ideawu/ssdb/blob/f229ba277c7f7d0ca5a441c0c6fb3d1209af68e4/README.md"
+   },
+   "monitoring-tools": {
+    "value": "yes",
+    "quote": "Built-in CLI nagios self-checks",
+    "source": "https://github.com/ideawu/ssdb/blob/f229ba277c7f7d0ca5a441c0c6fb3d1209af68e4/README.md"
+   }
+  },
+  "apache/kvrocks": {
+   "works-with-redis-clients": {
+    "value": "yes",
+    "quote": "Users can access Apache Kvrocks via any Redis client.",
+    "source": "https://github.com/apache/kvrocks/blob/f1932f222bb517ddef740db13acf78f7b9cf265b/README.md"
+   },
+   "redis-data-migration": {
+    "value": "yes",
+    "quote": "To migrate from Redis to Kvrocks, use [RedisShake]",
+    "source": "https://github.com/apache/kvrocks/blob/f1932f222bb517ddef740db13acf78f7b9cf265b/README.md"
+   },
+   "multiple-databases-or-namespaces": {
+    "value": "yes",
+    "quote": "Namespace is used to isolate data between users.",
+    "source": "https://github.com/apache/kvrocks/blob/f1932f222bb517ddef740db13acf78f7b9cf265b/README.md"
+   },
+   "primary-replica-replication": {
+    "value": "yes",
+    "quote": "Replication: Async replication using binlog like MySQL.",
+    "source": "https://github.com/apache/kvrocks/blob/f1932f222bb517ddef740db13acf78f7b9cf265b/README.md"
+   },
+   "automatic-failover": {
+    "value": "yes",
+    "quote": "Support Redis sentinel to failover when master or slave was failed.",
+    "source": "https://github.com/apache/kvrocks/blob/f1932f222bb517ddef740db13acf78f7b9cf265b/README.md"
+   },
+   "cluster-mode": {
+    "value": "yes",
+    "quote": "Kvrocks implements a proxyless centralized cluster solution",
+    "source": "https://github.com/apache/kvrocks/blob/f1932f222bb517ddef740db13acf78f7b9cf265b/README.md"
+   },
+   "cluster-scaling-or-rebalancing": {
+    "value": "yes",
+    "quote": "To manage Kvrocks clusters for failover, scaling up/down and more, use [kvrocks-controller]",
+    "source": "https://github.com/apache/kvrocks/blob/f1932f222bb517ddef740db13acf78f7b9cf265b/README.md"
+   },
+   "stores-data-on-disk": {
+    "value": "yes",
+    "quote": "uses RocksDB as storage engine",
+    "source": "https://github.com/apache/kvrocks/blob/f1932f222bb517ddef740db13acf78f7b9cf265b/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "To build with TLS support, you'll need OpenSSL development libraries",
+    "source": "https://github.com/apache/kvrocks/blob/f1932f222bb517ddef740db13acf78f7b9cf265b/README.md"
+   },
+   "password-authentication": {
+    "value": "yes",
+    "quote": "all the Redis databases can be visited by `requirepass`, we use one token per namespace",
+    "source": "https://github.com/apache/kvrocks/blob/f1932f222bb517ddef740db13acf78f7b9cf265b/README.md"
+   },
+   "user-access-control": {
+    "value": "yes",
+    "quote": "only admin token allows to access the namespace command",
+    "source": "https://github.com/apache/kvrocks/blob/f1932f222bb517ddef740db13acf78f7b9cf265b/README.md"
+   },
+   "docker-images": {
+    "value": "yes",
+    "quote": "docker run -it -p 6666:6666 apache/kvrocks --bind 0.0.0.0",
+    "source": "https://github.com/apache/kvrocks/blob/f1932f222bb517ddef740db13acf78f7b9cf265b/README.md"
+   },
+   "runs-on-linux-or-unix": {
+    "value": "yes",
+    "quote": "OS: Linux and macOS",
+    "source": "https://github.com/apache/kvrocks/blob/f1932f222bb517ddef740db13acf78f7b9cf265b/README.md"
+   },
+   "configuration-by-file-or-flags": {
+    "value": "yes",
+    "quote": "$ ./build/kvrocks -c kvrocks.conf",
+    "source": "https://github.com/apache/kvrocks/blob/f1932f222bb517ddef740db13acf78f7b9cf265b/README.md"
+   },
+   "monitoring-tools": {
+    "value": "yes",
+    "quote": "To export the Kvrocks monitor metrics, use [kvrocks_exporter]",
+    "source": "https://github.com/apache/kvrocks/blob/f1932f222bb517ddef740db13acf78f7b9cf265b/README.md"
+   }
+  },
+  "seppo0010/rsedis": {
+   "drop-in-redis-replacement": {
+    "value": "yes",
+    "quote": "Windows users can run it as a replacement of Redis.",
+    "source": "https://github.com/seppo0010/rsedis/blob/e50029606295cb9e0980c04a09f5bf888afa309a/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Windows users can run it as a replacement of Redis.",
+    "source": "https://github.com/seppo0010/rsedis/blob/e50029606295cb9e0980c04a09f5bf888afa309a/README.md"
+   },
+   "multithreaded-processing": {
+    "value": "yes",
+    "quote": "rsedis uses multiple threads which may be more useful in machines with multiple",
+    "source": "https://github.com/seppo0010/rsedis/blob/e50029606295cb9e0980c04a09f5bf888afa309a/README.md"
+   }
+  },
+  "kividbio/kividb": {
+   "works-with-redis-clients": {
+    "value": "yes",
+    "quote": "speaks the Redis protocol (RESP2 and RESP3), so existing Redis clients, `redis-cli` and",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "drop-in-redis-replacement": {
+    "value": "yes",
+    "quote": "**Redis 8.10 compatible**: strings, lists, hashes, sets, sorted sets, streams, bitmaps,",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "in-memory-data-store": {
+    "value": "yes",
+    "quote": "core on a sharded in-memory key-value design, and persists to snapshots",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "core-redis-data-types": {
+    "value": "yes",
+    "quote": "strings, lists, hashes, sets, sorted sets, streams, bitmaps,",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "transactions-or-atomic-operations": {
+    "value": "yes",
+    "quote": "HyperLogLog, geo, pub/sub and transactions over RESP2 and RESP3",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "lua-or-server-scripting": {
+    "value": "yes",
+    "quote": "**Lua scripting**: `EVAL`, `FUNCTION` and `FCALL` in the `lua` and `full` builds",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "publish-and-subscribe-messaging": {
+    "value": "yes",
+    "quote": "HyperLogLog, geo, pub/sub and transactions over RESP2 and RESP3",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "streams": {
+    "value": "yes",
+    "quote": "strings, lists, hashes, sets, sorted sets, streams, bitmaps,",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "json-documents": {
+    "value": "yes",
+    "quote": "**JSON and time series**: `JSON.*` and `TS.*` commands",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "vector-similarity-search": {
+    "value": "yes",
+    "quote": "geo and vector (FLAT / HNSW) search, hybrid search, and vector sets",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "full-text-or-hybrid-search": {
+    "value": "yes",
+    "quote": "Redis Stack–style `FT.*` commands for full-text, tag, numeric,",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "geospatial-commands": {
+    "value": "yes",
+    "quote": "HyperLogLog, geo, pub/sub and transactions over RESP2 and RESP3",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "time-series-data": {
+    "value": "yes",
+    "quote": "**JSON and time series**: `JSON.*` and `TS.*` commands",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "hyperloglog-or-probabilistic-structures": {
+    "value": "yes",
+    "quote": "**Probabilistic types**: Bloom and Cuckoo filters, Count-min sketches, Top-K and",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "snapshots-to-disk": {
+    "value": "yes",
+    "quote": "**Persistence**: snapshots (`dump.kdb`), optionally compressed, and an optional",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "append-only-or-write-ahead-log": {
+    "value": "yes",
+    "quote": "persists to snapshots and an optional append-only file",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "stores-data-on-disk": {
+    "value": "yes",
+    "quote": "persists to snapshots and an optional",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "primary-replica-replication": {
+    "value": "yes",
+    "quote": "**Replication and cluster**: `--replicaof`, cluster mode with gossip, failure detection,",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "automatic-failover": {
+    "value": "yes",
+    "quote": "cluster mode with gossip, failure detection, failover and atomic slot migration, and Redis Sentinel",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "cluster-mode": {
+    "value": "yes",
+    "quote": "`--replicaof`, cluster mode with gossip, failure detection,",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "cluster-scaling-or-rebalancing": {
+    "value": "yes",
+    "quote": "failover and atomic slot migration, and Redis Sentinel",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "multithreaded-processing": {
+    "value": "yes",
+    "quote": "**KiviDB** is a fast, multi-threaded alternative to Redis® and Valkey, written in Rust.",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "pipelining-or-advanced-networking": {
+    "value": "yes",
+    "quote": "KiviDB 1.3.0 serves **21.5 million pipelined GETs per second",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "protected mode, and TLS with client certificates",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "password-authentication": {
+    "value": "yes",
+    "quote": "**Security**: ACL users, `requirepass`, protected mode",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "user-access-control": {
+    "value": "yes",
+    "quote": "**Security**: ACL users, `requirepass`, protected mode",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "docker-images": {
+    "value": "yes",
+    "quote": "Docker images are on Docker Hub and the GitHub Container Registry",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "runs-on-linux-or-unix": {
+    "value": "yes",
+    "quote": "cargo install --locked kividb # Linux and macOS, from crates.io",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "kubernetes-support": {
+    "value": "yes",
+    "quote": "**Kubernetes**: the [KiviDB operator]",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "prebuilt-packages-or-tooling": {
+    "value": "yes",
+    "quote": "the release tarballs and `.deb`/`.rpm` files on",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "runs-as-a-service": {
+    "value": "yes",
+    "quote": "The apt and dnf packages start KiviDB as a systemd service",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "configuration-by-file-or-flags": {
+    "value": "yes",
+    "quote": "lists the flags and the configuration file, TLS, logs",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "network-or-connection-controls": {
+    "value": "yes",
+    "quote": "until you set a password or a bind address, only clients on the same",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   },
+   "monitoring-tools": {
+    "value": "yes",
+    "quote": "**Monitoring**: `INFO`, redis_exporter and a Grafana dashboard",
+    "source": "https://github.com/kividbio/kividb/blob/a6e9a5ac019baca1979f2659836382db40d7a21c/README.md"
+   }
+  },
+  "EchoVault/SugarDB": {
+   "works-with-redis-clients": {
+    "value": "yes",
+    "quote": "SugarDB uses RESP, which makes it compatible with existing Redis clients.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "in-memory-data-store": {
+    "value": "yes",
+    "quote": "distributed, in-memory data store and cache implemented in Go.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "core-redis-data-types": {
+    "value": "yes",
+    "quote": "Sets, Sorted Sets, Hashes, Lists and more.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "transactions-or-atomic-operations": {
+    "value": "no",
+    "quote": "Features in the roadmap include: 1) Sharding 2) Streams 3) Transactions",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md",
+    "second_check": true
+   },
+   "lua-or-server-scripting": {
+    "value": "yes",
+    "quote": "Command extension via Lua Modules.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "modules-or-plugins": {
+    "value": "yes",
+    "quote": "Command extension via shared object files.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "key-expiry-ttl": {
+    "value": "yes",
+    "quote": "* [EXPIRE] * [EXPIRETIME]",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "per-field-expiry": {
+    "value": "yes",
+    "quote": "* [HEXPIRE]",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "memory-management": {
+    "value": "yes",
+    "quote": "Key Eviction Policies.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "publish-and-subscribe-messaging": {
+    "value": "yes",
+    "quote": "Distributed Pub/Sub functionality.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "streams": {
+    "value": "no",
+    "quote": "Features in the roadmap include: 1) Sharding 2) Streams",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md",
+    "second_check": true
+   },
+   "json-documents": {
+    "value": "no",
+    "quote": "5) HyperLogLog 6) JSON 7) Improved Observability",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md",
+    "second_check": true
+   },
+   "hyperloglog-or-probabilistic-structures": {
+    "value": "no",
+    "quote": "4) Bitmap 5) HyperLogLog 6) JSON",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md",
+    "second_check": true
+   },
+   "database-or-ai-caching": {
+    "value": "yes",
+    "quote": "in-memory data store and cache implemented in Go.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "multiple-databases-or-namespaces": {
+    "value": "yes",
+    "quote": "Multi-database support for key namespacing.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "snapshots-to-disk": {
+    "value": "yes",
+    "quote": "Persistence layer with Snapshots and Append-Only files.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "append-only-or-write-ahead-log": {
+    "value": "yes",
+    "quote": "Persistence layer with Snapshots and Append-Only files.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "stores-data-on-disk": {
+    "value": "yes",
+    "quote": "snapshots can be used to persist data in the disk for recovery",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "primary-replica-replication": {
+    "value": "yes",
+    "quote": "Replication cluster support using the RAFT algorithm.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "TLS and mTLS support for multiple server and client RootCAs.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "password-authentication": {
+    "value": "yes",
+    "quote": "ACL Layer for user Authentication and Authorization.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "user-access-control": {
+    "value": "yes",
+    "quote": "ACL Layer for user Authentication and Authorization.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "docker-images": {
+    "value": "yes",
+    "quote": "`docker pull echovault/sugardb`",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "embeddable-as-a-library": {
+    "value": "yes",
+    "quote": "It can be imported as a Go library or run as an independent service.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "prebuilt-packages-or-tooling": {
+    "value": "yes",
+    "quote": "You can download the binaries by clicking on a release tag",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "runs-as-a-service": {
+    "value": "yes",
+    "quote": "It can be imported as a Go library or run as an independent service.",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   },
+   "configuration-by-file-or-flags": {
+    "value": "yes",
+    "quote": "`sugardb --bind-addr=localhost --data-dir=\"path/to/persistence/directory\"`",
+    "source": "https://github.com/EchoVault/SugarDB/blob/b0744d9160b5018b203f0b80239d48720a901cb4/README.md"
+   }
+  },
+  "lunar-landing/rudis": {
+   "works-with-redis-clients": {
+    "value": "yes",
+    "quote": "保障了 Redis 客户端与服务器之间的高效稳定通信",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "in-memory-data-store": {
+    "value": "yes",
+    "quote": "Rudis is a high-performance in memory database.",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "core-redis-data-types": {
+    "value": "yes",
+    "quote": "兼容 字符串、集合、哈希、列表、有序集合、HyperLogLog、JSON数据结构。",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "transactions-or-atomic-operations": {
+    "value": "yes",
+    "quote": "以及服务器管理、事务处理、主从复制等高级功能命令",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "key-expiry-ttl": {
+    "value": "yes",
+    "quote": "该模块还内置了键的过期时间管理、惰性删除等高级特性",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "json-documents": {
+    "value": "yes",
+    "quote": "兼容 字符串、集合、哈希、列表、有序集合、HyperLogLog、JSON数据结构。",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "hyperloglog-or-probabilistic-structures": {
+    "value": "yes",
+    "quote": "兼容 字符串、集合、哈希、列表、有序集合、HyperLogLog、JSON数据结构。",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "multiple-databases-or-namespaces": {
+    "value": "yes",
+    "quote": "数据库数量 (databases): Rudis数据库数量，默认16。",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "snapshots-to-disk": {
+    "value": "yes",
+    "quote": "RDB保存策略 (save): 设置RDB自动保存条件。",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "append-only-or-write-ahead-log": {
+    "value": "yes",
+    "quote": "AOF 机制通过记录每个写操作并将它们追加到 AOF 文件中",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "stores-data-on-disk": {
+    "value": "yes",
+    "quote": "数据持久化目录 (dir): RDB和AOF文件存储目录",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "primary-replica-replication": {
+    "value": "yes",
+    "quote": "Replication 模块实现了 Rudis 的主从复制功能",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "multithreaded-processing": {
+    "value": "yes",
+    "quote": "多个线程中并发创建和删除键值。",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "password-authentication": {
+    "value": "yes",
+    "quote": "务必通过 `--requirepass` 设置访问密码",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "docker-images": {
+    "value": "yes",
+    "quote": "docker run --rm -p 6379:6379 -p 7379:7379 ghcr.io/lunar-landing/rudis:latest",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "runs-on-linux-or-unix": {
+    "value": "yes",
+    "quote": "跨平台，兼容 windows、linux、macos 系统。",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "跨平台，兼容 windows、linux、macos 系统。",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "prebuilt-packages-or-tooling": {
+    "value": "yes",
+    "quote": "根据系统环境要求，[下载] 匹配的 Rudis 版本",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "runs-as-a-service": {
+    "value": "yes",
+    "quote": "通过系统常规命令启动 Rudis 服务",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "configuration-by-file-or-flags": {
+    "value": "yes",
+    "quote": "该模块基于 clap 库实现，支持丰富的命令行参数和配置文件加载功能",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   },
+   "network-or-connection-controls": {
+    "value": "yes",
+    "quote": "会话上限 (maxclients): 最大客户端连接数，默认1000。",
+    "source": "https://github.com/lunar-landing/rudis/blob/10aa0fa27b042a1169b0ec64f2cf23c436afc84c/README.md"
+   }
+  },
+  "IBM-Cloud/redli": {
+   "command-line-client": {
+    "value": "yes",
+    "quote": "Redli is a Go-based alternative to the official Redis-cli application.",
+    "source": "https://github.com/IBM-Cloud/redli/blob/ff2a05811323c62d9a498af9448718d458a13c40/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "allowing it to connect to TLS/SSL secured Redis without the need for tunnels",
+    "source": "https://github.com/IBM-Cloud/redli/blob/ff2a05811323c62d9a498af9448718d458a13c40/README.md"
+   },
+   "prebuilt-packages-or-tooling": {
+    "value": "yes",
+    "quote": "If you use Homebrew, run the following command to install the package",
+    "source": "https://github.com/IBM-Cloud/redli/blob/ff2a05811323c62d9a498af9448718d458a13c40/README.md"
+   },
+   "configuration-by-file-or-flags": {
+    "value": "yes",
+    "quote": "It also has a number of flags and environment variables for passing server certificates",
+    "source": "https://github.com/IBM-Cloud/redli/blob/ff2a05811323c62d9a498af9448718d458a13c40/README.md"
+   },
+   "runs-on-linux-or-unix": {
+    "value": "yes",
+    "quote": "Un-tar the file, then `chmod +x` the binary, and move it into your `$PATH`.",
+    "source": "https://github.com/IBM-Cloud/redli/blob/ff2a05811323c62d9a498af9448718d458a13c40/README.md"
+   }
+  },
+  "lux-db/lux": {
+   "works-with-redis-clients": {
+    "value": "yes",
+    "quote": "The engine speaks RESP, so supported Redis clients can connect directly.",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "offers-non-redis-access-protocols": {
+    "value": "yes",
+    "quote": "built-in JSON API on a separate port for browser, edge, serverless, and MCP-style access",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "own-client-libraries": {
+    "value": "yes",
+    "quote": "reach for the Lux SDK and CLI",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "core-redis-data-types": {
+    "value": "yes",
+    "quote": "strings, lists, hashes, sets, sorted sets, streams, vectors, geo",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "transactions-or-atomic-operations": {
+    "value": "yes",
+    "quote": "time series, tables, HyperLogLog, bitops, pub/sub, and transactions",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "lua-or-server-scripting": {
+    "value": "yes",
+    "quote": "EVAL, EVALSHA, SCRIPT with redis.call/pcall, cmsgpack, and cjson",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "key-expiry-ttl": {
+    "value": "yes",
+    "quote": "EX, PX, EXPIRE, PEXPIRE, PERSIST, TTL, PTTL",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "memory-management": {
+    "value": "yes",
+    "quote": "maxmemory with allkeys-lru, volatile-lru, allkeys-random, volatile-random policies",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "publish-and-subscribe-messaging": {
+    "value": "yes",
+    "quote": "SUBSCRIBE, PSUBSCRIBE, PUBLISH, plus KSUB/KUNSUB for realtime key change events",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "streams": {
+    "value": "yes",
+    "quote": "XADD, XREAD, XREADGROUP, XACK, consumer groups, blocking reads",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "queues-or-blocking-commands": {
+    "value": "yes",
+    "quote": "BLPOP, BRPOP, BLMOVE, BZPOPMIN, BZPOPMAX",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "key-change-subscriptions": {
+    "value": "yes",
+    "quote": "subscribe to key patterns and receive events when matching keys are mutated",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "json-documents": {
+    "value": "yes",
+    "quote": "JSON dot-path queries with `IS VALID`, array `CONTAINS`, declared JSON-path indexes",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "vector-similarity-search": {
+    "value": "yes",
+    "quote": "Lux has native vector storage and cosine similarity search.",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "geospatial-commands": {
+    "value": "yes",
+    "quote": "GEOADD, GEOSEARCH, GEODIST, GEOPOS, GEOHASH, GEORADIUS",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "time-series-data": {
+    "value": "yes",
+    "quote": "TSADD, TSGET, TSRANGE, TSMRANGE with aggregation",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "hyperloglog-or-probabilistic-structures": {
+    "value": "yes",
+    "quote": "time series, tables, HyperLogLog, bitops, pub/sub, and transactions",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "database-or-ai-caching": {
+    "value": "yes",
+    "quote": "Lux should be easy to adopt for cache, queues, BullMQ, pub/sub",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "relational-tables-or-schema-migrations": {
+    "value": "yes",
+    "quote": "typed fields (str, int, float, bool, timestamp, uuid, vector, json, array), unique constraints, foreign keys",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "snapshots-to-disk": {
+    "value": "yes",
+    "quote": "automatic and asynchronous on-demand snapshots, write-ahead log (WAL) with CRC32 checksums",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "append-only-or-write-ahead-log": {
+    "value": "yes",
+    "quote": "write-ahead log (WAL) with CRC32 checksums",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "stores-data-on-disk": {
+    "value": "yes",
+    "quote": "tiered hot/cold storage with automatic eviction to disk",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "multithreaded-processing": {
+    "value": "yes",
+    "quote": "auto-tuned shards, parking_lot RwLocks, tokio async runtime",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "pipelining-or-advanced-networking": {
+    "value": "yes",
+    "quote": "consecutive same-shard commands batched under a single lock",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "password-authentication": {
+    "value": "yes",
+    "quote": "project secret/publishable keys or the `LUX_PASSWORD` operator credential",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "user-access-control": {
+    "value": "yes",
+    "quote": "optional app auth with users, identities, sessions, OAuth providers, JWTs",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "docker-images": {
+    "value": "yes",
+    "quote": "-e LUX_PASSWORD=\"$LUX_PASSWORD\" ghcr.io/lux-db/lux:latest",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "managed-cloud-hosting": {
+    "value": "yes",
+    "quote": "is the managed product built on the open-source Lux engine",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "embeddable-as-a-library": {
+    "value": "yes",
+    "quote": "Lux can run inside a Rust process without opening a RESP socket",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "prebuilt-packages-or-tooling": {
+    "value": "yes",
+    "quote": "curl -fsSL https://luxdb.dev/install.sh | sh",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "configuration-by-file-or-flags": {
+    "value": "yes",
+    "quote": "Select `LUX_LOG_LEVEL` and `LUX_LOG_FORMAT` when starting the process",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "monitoring-tools": {
+    "value": "yes",
+    "quote": "The unauthenticated `/health/live` and `/health/ready` endpoints expose only those states.",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "logging-or-performance-diagnostics": {
+    "value": "yes",
+    "quote": "The binary writes timestamped events to stderr.",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "lux exec local --host 127.0.0.1 --port 6379 --password SET hello world",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   },
+   "web-or-graphical-console": {
+    "value": "yes",
+    "quote": "`lux start` launches the Engine and Lux Studio on loopback",
+    "source": "https://github.com/lux-db/lux/blob/759c027d52ae52422a9fe03f2b0a4fcf9dae88a9/README.md"
+   }
+  },
+  "salihcantekin/ruvio": {
+   "works-with-redis-clients": {
+    "value": "yes",
+    "quote": "`redis-cli` and existing RESP clients connect.",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "drop-in-redis-replacement": {
+    "value": "partial",
+    "quote": "RESP2 subset, listed in CI",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md",
+    "second_check": true
+   },
+   "own-client-libraries": {
+    "value": "yes",
+    "quote": "Rust, C#, Go, Java, Python and Node.js, each with a typed method",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "in-memory-data-store": {
+    "value": "yes",
+    "quote": "Rust, in-memory shard + WAL",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "transactions-or-atomic-operations": {
+    "value": "yes",
+    "quote": "Moves an amount between two integer strings of one slot in one WAL record",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "key-expiry-ttl": {
+    "value": "yes",
+    "quote": "At most N holders at once, each with its own TTL.",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "publish-and-subscribe-messaging": {
+    "value": "yes",
+    "quote": "A browser view of one running server: data, command forms, Pub/Sub and ACL users.",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "streams": {
+    "value": "yes",
+    "quote": "The stream entry is stored now. `XREADGROUP` skips it until the delay passes.",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "queues-or-blocking-commands": {
+    "value": "yes",
+    "quote": "Take the due members of a sorted set, or move them to a list",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "key-change-subscriptions": {
+    "value": "yes",
+    "quote": "A resumable push stream of this shard's WAL, with a cursor to continue from",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "json-documents": {
+    "value": "yes",
+    "quote": "A field index over JSON documents with a key prefix",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "locks-or-rate-limiting": {
+    "value": "yes",
+    "quote": "A fixed-window, sliding-window or token-bucket rate limit in one call",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "database-or-ai-caching": {
+    "value": "yes",
+    "quote": "One caller refills a missing or stale cache entry while the others get `BUSY`",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "snapshots-to-disk": {
+    "value": "yes",
+    "quote": "`memory`, `snapshot`, `everysec` or `always`, chosen at startup.",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "append-only-or-write-ahead-log": {
+    "value": "yes",
+    "quote": "A write is checked, appended, then applied.",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "selectable-durability-level": {
+    "value": "yes",
+    "quote": "`memory`, `snapshot`, `everysec` or `always`, chosen at startup.",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "stores-data-on-disk": {
+    "value": "yes",
+    "quote": "Holds this connection's replies until `n` replicas have the writes on disk",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "primary-replica-replication": {
+    "value": "yes",
+    "quote": "automatic failover of a primary and its replicas with `ruvio coordinator`",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "automatic-failover": {
+    "value": "yes",
+    "quote": "automatic failover of a primary and its replicas with `ruvio coordinator`",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "cluster-mode": {
+    "value": "yes",
+    "quote": "Static 16,384 slots, misrouted keys forwarded; automatic failover of a primary and its replicas",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "multithreaded-processing": {
+    "value": "yes",
+    "quote": "one process with 8 shards (`port_mode = \"per-shard\"`)",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "pipelining-or-advanced-networking": {
+    "value": "yes",
+    "quote": "one shard, `memory` durability, 50 clients, pipeline 16, 64-byte values",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "password-authentication": {
+    "value": "yes",
+    "quote": "If the server was started with `RUVIO_REQUIREPASS`, type that password",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "user-access-control": {
+    "value": "yes",
+    "quote": "Users are `ACL` identities: `default` always exists",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "docker-images": {
+    "value": "yes",
+    "quote": "Server image (amd64, arm64)",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "runs-on-linux-or-unix": {
+    "value": "yes",
+    "quote": "Prebuilt binary (Linux x64/arm64, macOS arm64, Windows x64)",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "On Windows, unzip `ruvio- -windows-x64.zip` and run `ruvio.exe`.",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "prebuilt-packages-or-tooling": {
+    "value": "yes",
+    "quote": "Install the prebuilt binary package from the Arch User Repository (AUR)",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "runs-as-a-service": {
+    "value": "yes",
+    "quote": "Start and enable the systemd service",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "configuration-by-file-or-flags": {
+    "value": "yes",
+    "quote": "built-in defaults, `ruvio.toml`",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "logging-or-performance-diagnostics": {
+    "value": "yes",
+    "quote": "Which keys take the traffic and which values are large, sampled",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   },
+   "web-or-graphical-console": {
+    "value": "yes",
+    "quote": "is a browser for one running server",
+    "source": "https://github.com/salihcantekin/ruvio/blob/74bde586583de386829ec1f988f8c929538390fa/README.md"
+   }
+  },
+  "Saxy/Tellstone": {
+   "works-with-redis-clients": {
+    "value": "yes",
+    "quote": "`redis-benchmark`, `memtier_benchmark`, and existing Redis client libraries (GET/SET/PING/DEL).",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "offers-non-redis-access-protocols": {
+    "value": "yes",
+    "quote": "It speaks two protocols over TCP — a compact custom **binary protocol**",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "in-memory-data-store": {
+    "value": "yes",
+    "quote": "**in‑memory key/value store** written",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "key-expiry-ttl": {
+    "value": "yes",
+    "quote": "An active timing‑wheel (chronometer) evicts expired keys in",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "memory-management": {
+    "value": "yes",
+    "quote": "Total engine memory ceiling",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "snapshots-to-disk": {
+    "value": "yes",
+    "quote": "Time between periodic snapshots (e.g. `5m`); requires `--enable-persistence`",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "append-only-or-write-ahead-log": {
+    "value": "yes",
+    "quote": "Per-shard append-only WAL for crash recovery.",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "stores-data-on-disk": {
+    "value": "yes",
+    "quote": "SET and DEL operations are persisted (deletes as tombstones) and replayed on restart.",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "multithreaded-processing": {
+    "value": "yes",
+    "quote": "N independent shards, each containing one `map[string]Item` plus a",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "By default, both listeners require TLS from the first byte.",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "password-authentication": {
+    "value": "yes",
+    "quote": "Start with `--require-pass` for a single shared password",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "user-access-control": {
+    "value": "yes",
+    "quote": "per-user authentication with role-based access control",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "encrypts-data-at-rest": {
+    "value": "yes",
+    "quote": "**Optional At‑Rest Encryption** – ChaCha20‑Poly1305, off by default.",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "audit-logging": {
+    "value": "yes",
+    "quote": "an opt-in structured audit trail for security events.",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "runs-on-linux-or-unix": {
+    "value": "yes",
+    "quote": "[Releases] page for Linux, macOS, and Windows",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "[Releases] page for Linux, macOS, and Windows",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "prebuilt-packages-or-tooling": {
+    "value": "yes",
+    "quote": "Pre-built binaries are available on the",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "configuration-by-file-or-flags": {
+    "value": "yes",
+    "quote": "Every option is available as a flag and an environment variable.",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "network-or-connection-controls": {
+    "value": "yes",
+    "quote": "Per‑message size limit",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "monitoring-tools": {
+    "value": "yes",
+    "quote": "Built‑in Prometheus exporter, optional OpenTelemetry tracing",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   },
+   "logging-or-performance-diagnostics": {
+    "value": "yes",
+    "quote": "`TSD_ENABLE_PROFILING` (serves `pprof` on",
+    "source": "https://github.com/Saxy/Tellstone/blob/641f282f8b3bfa4a8ee34f3778d5d5bec10991f5/README.md"
+   }
+  },
+  "Rana718/FyroDB": {
+   "works-with-redis-clients": {
+    "value": "yes",
+    "quote": "Works with standard clients (`redis-cli`, `redis-py`, `ioredis`, `go-redis`, `redis-rs`) for the supported commands.",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "offers-non-redis-access-protocols": {
+    "value": "yes",
+    "quote": "caching layer that speaks the PostgreSQL wire protocol",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "in-memory-data-store": {
+    "value": "yes",
+    "quote": "high-performance in-memory database and caching layer built in Rust.",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "core-redis-data-types": {
+    "value": "yes",
+    "quote": "FyroDB implements all primary Redis data structures and popular extensions",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "transactions-or-atomic-operations": {
+    "value": "yes",
+    "quote": "Optimistic serializable multi-key transactions and Lua 5.4 scripting",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "lua-or-server-scripting": {
+    "value": "yes",
+    "quote": "Optimistic serializable multi-key transactions and Lua 5.4 scripting",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "key-expiry-ttl": {
+    "value": "yes",
+    "quote": "| **`TTL`** | `0.370 us` → `0.290 us` |",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "publish-and-subscribe-messaging": {
+    "value": "yes",
+    "quote": "`PUBLISH`, `SUBSCRIBE`, `PSUBSCRIBE`, `UNSUBSCRIBE`",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "streams": {
+    "value": "yes",
+    "quote": "Append-only event streams with monotonic ID generation",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "queues-or-blocking-commands": {
+    "value": "yes",
+    "quote": "`LPUSH`, `RPUSH`, `LPOP`, `RPOP`, `LRANGE`, `LINDEX`, `LLEN`, `BLPOP`",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "json-documents": {
+    "value": "yes",
+    "quote": "Full JSON document querying and mutation (`JSON.*`).",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "vector-similarity-search": {
+    "value": "yes",
+    "quote": "High-performance HNSW indexing with cosine, Euclidean, and inner-product distance metrics",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "full-text-or-hybrid-search": {
+    "value": "yes",
+    "quote": "Full-text/tag/numeric search and HNSW ANN vector sets",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "geospatial-commands": {
+    "value": "yes",
+    "quote": "`GEOADD`, `GEODIST`, `GEOPOS`, `GEOHASH`, `GEOSEARCH`, `GEOSEARCHSTORE`",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "hyperloglog-or-probabilistic-structures": {
+    "value": "yes",
+    "quote": "RFC-8259 JSON documents (`JSON.*`), Bloom/Cuckoo/CMS/Top-K sketches",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "locks-or-rate-limiting": {
+    "value": "yes",
+    "quote": "Sketches, agent memory/tasks, throttling, and semantic cache",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "database-or-ai-caching": {
+    "value": "yes",
+    "quote": "An intelligent read-through/write-through caching layer that speaks the PostgreSQL wire protocol",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "snapshots-to-disk": {
+    "value": "yes",
+    "quote": "Point-in-time snapshotting (RDB v5 with CRC-32)",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "append-only-or-write-ahead-log": {
+    "value": "yes",
+    "quote": "Append-Only File (AOF) persistence for crash-safe durability.",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "selectable-durability-level": {
+    "value": "yes",
+    "quote": "AOF fsync policy (`always`, `everysec`, `no`)",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "stores-data-on-disk": {
+    "value": "yes",
+    "quote": "Target destination file for point-in-time snapshots",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "primary-replica-replication": {
+    "value": "yes",
+    "quote": "epoch-based master-replica replication with failure quorum",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "cluster-mode": {
+    "value": "yes",
+    "quote": "16,384 hash slots, epoch-based master-replica replication",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "cluster-scaling-or-rebalancing": {
+    "value": "yes",
+    "quote": "failure quorum, gossip bus, and slot migration.",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "multithreaded-processing": {
+    "value": "yes",
+    "quote": "Thread-per-core `mio` event loops",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "pipelining-or-advanced-networking": {
+    "value": "yes",
+    "quote": "Enable Linux `io_uring` batched socket sends",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "password-authentication": {
+    "value": "yes",
+    "quote": "Require authentication password (`AUTH `)",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "docker-images": {
+    "value": "yes",
+    "quote": "The fastest way to get started with FyroDB is using our official Docker image.",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "runs-on-linux-or-unix": {
+    "value": "yes",
+    "quote": "Measured on a Linux x86-64 laptop",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "configuration-by-file-or-flags": {
+    "value": "yes",
+    "quote": "All configuration options can be passed via command-line arguments or environment variables",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   },
+   "network-or-connection-controls": {
+    "value": "yes",
+    "quote": "Maximum simultaneous client connections",
+    "source": "https://github.com/Rana718/FyroDB/blob/1c12a113c79d3a7e4f7b8d334bb65ea01163980d/README.md"
+   }
+  }
+ }
+}

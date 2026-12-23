@@ -259,6 +259,28 @@ legend { position: absolute; left: 0; padding: 0; line-height: var(--tap) }
 #filters label > span { flex: none; width: 7.5rem }
 select { min-width: 0; min-height: 2.25rem; padding-inline: .5rem; background: var(--panel); border: 1px solid var(--edge); border-radius: .5rem }
 
+/* Features: it scrolls on its own, like the table, under the names of the projects and beside those of the features. */
+#features .heading + .fine { margin: .25rem 0 .875rem }
+#features .box { isolation: isolate; margin-inline: calc(1.375rem - var(--gutter)); max-height: calc(100dvh - 4.5rem); overflow: auto; scroll-padding: 5rem 1rem 1rem 17rem; overscroll-behavior-x: contain }
+body:has(#comparison:not([hidden])) #features .box { margin-inline: 0 }
+#grid { border-collapse: separate; border-spacing: 0 }
+#grid :is(th, td) { min-width: 8.5rem; padding: .625rem .75rem; border-bottom: 1px solid var(--line); background: var(--panel) }
+#grid :is(th, td):first-child { position: sticky; left: 0; z-index: 1; width: 16rem; min-width: 16rem; padding-left: 1.5rem; box-shadow: 1px 0 var(--line); overflow-wrap: anywhere }
+#grid thead :is(th, td) { position: sticky; top: 0; z-index: 2; background: var(--raised); border-bottom-color: var(--edge) }
+#grid thead td:first-child { z-index: 3 }
+#grid thead .name { font-size: .9375rem }
+#grid thead .kind.kind.kind { display: block; width: fit-content; margin: .125rem 0 0 }
+#grid .group th { position: static; padding-top: 1.5rem; box-shadow: none; font-weight: 600 }
+#grid .group span { position: sticky; left: 1.5rem }
+#grid.short :is(.rest, .group) { display: none }
+#features .full { margin-inline: .375rem }
+#features q { display: block; overflow-wrap: anywhere }
+#features .full .source { display: inline-flex; align-items: center; min-height: var(--tap) }
+#rest { margin-top: 1.125rem }
+#unread { margin-top: 1.125rem; color: var(--soft); font-size: .9375rem }
+#unread summary { display: list-item; width: fit-content; line-height: var(--tap); cursor: pointer }
+#unread ul { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; overflow-wrap: anywhere }
+
 /* Comparison: one line per fact, one column per project. */
 body:has(#comparison:not([hidden])) :is(#wanted, #wanted ~ section, .lead, .lead + .fine) { display: none }
 body:has(#comparison:not([hidden])) h1 { margin-bottom: 2.25rem }
@@ -299,6 +321,7 @@ body:has(.tray:not([hidden])) { padding-bottom: 5rem }
   .path { padding-block: 1.25rem .5rem }
   /* A larger area to tap, for the same place on the page. */
   .name, .one h2 a { display: inline-block; padding-block: .625rem; margin-block: -.625rem }
+  #grid thead .name { padding-block: .75rem; margin-block: -.75rem }
   .open, :root:not([data-view=list]) #list .pick label { padding-block: .875rem; margin-block: -.875rem }
   :root:not([data-view=list]) #list .get, #versus .get { padding-block: .75rem }
 }
@@ -343,6 +366,11 @@ body:has(.tray:not([hidden])) { padding-bottom: 5rem }
   :root:not([data-view=list]) #list .pick { min-width: 3rem; padding: .75rem 0 .75rem 1rem }
   :root:not([data-view=list]) #list .pick + th { left: 3rem; min-width: 9rem; max-width: 9rem }
   #list thead .pick span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+
+  #features .box { scroll-padding-left: 9.5rem }
+  #grid :is(th, td) { min-width: 7.5rem }
+  #grid :is(th, td):first-child { width: 8.5rem; min-width: 8.5rem; padding-left: 1rem }
+  #grid .group span { left: 1rem }
 
   /* The comparison lists the projects under each fact. */
   #versus, #versus :is(thead, tbody, tr, th, td) { display: block; width: auto; padding: 0; border: 0 }
