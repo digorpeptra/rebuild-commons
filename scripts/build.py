@@ -2,10 +2,12 @@
 
 Standard library only. Run scripts/refresh.py first for up-to-date GitHub facts.
 """
-import csv, datetime, html, json, os, pathlib, shutil, urllib.parse
+import csv, datetime, hashlib, html, json, os, pathlib, shutil, urllib.parse
 from scan import INDEX, LISTS, MIN_STARS
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+# In the address of the style and the script: a browser keeps files for ten minutes, and would show a new page with the old ones.
+VERSION = hashlib.sha256(b"".join((ROOT / "assets" / name).read_bytes().replace(b"\r\n", b"\n") for name in ("site.css", "site.js"))).hexdigest()[:8]
 OUT = ROOT / "dist"
 BASE = os.environ.get("SITE_URL", "https://digorpeptra.github.io/rebuild-commons").rstrip("/")
 REPO = "https://github.com/" + os.environ.get("SITE_REPO", "digorpeptra/rebuild-commons")
@@ -326,10 +328,10 @@ try {{ if (localStorage.rebuildCommonsTheme === "light") {{ document.documentEle
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Rebuild Commons: who is already rebuilding it?">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="{up}assets/site.css">
+<link rel="stylesheet" href="{up}assets/site.css?v={VERSION}">
 <link rel="icon" href="{up}assets/icon.svg" type="image/svg+xml">
 {alternates}{ld}
-<script src="{up}assets/site.js" defer blocking="render"></script>
+<script src="{up}assets/site.js?v={VERSION}" defer blocking="render"></script>
 <noscript><style>.js,.pick{{display:none!important}}.pick+th{{left:0!important;padding-left:1.5rem!important}}</style></noscript>
 </head>
 <body>
