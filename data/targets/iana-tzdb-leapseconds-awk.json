@@ -1,0 +1,26 @@
+{
+  "name": "IANA tzdb leapseconds.awk",
+  "vendor": "IANA",
+  "kind": "Developer tools",
+  "what": "Script that generates the leapseconds file from the published leap-second list.",
+  "keywords": [
+    "UTC leap seconds",
+    "file generator",
+    "time synchronization",
+    "secondes intercalaires",
+    "générateur de fichier",
+    "synchronisation horaire"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "infinityabundance/leapseconds-rs",
+      "name": "leapseconds-rs",
+      "summary": "Rust tool that generates the zic leapseconds source file from the NIST/IERS leap-seconds list.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    }
+  ]
+}

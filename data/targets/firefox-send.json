@@ -1,0 +1,38 @@
+{
+  "name": "Firefox Send",
+  "vendor": "Mozilla",
+  "kind": "Files and backup",
+  "what": "Discontinued service for sharing end-to-end encrypted files through expiring links.",
+  "keywords": [
+    "file transfer",
+    "send large files",
+    "temporary link",
+    "transfert de fichiers",
+    "envoyer gros fichiers",
+    "lien temporaire"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "timvisee/ffsend",
+      "name": "ffsend",
+      "summary": "Command line client for sharing encrypted files through the Send service.",
+      "stage": "Beta",
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "client": true
+    },
+    {
+      "repo": "ehuggett/send-cli",
+      "name": "send-cli",
+      "summary": "Command line client that uploads, downloads and manages files on Firefox Send servers.",
+      "stage": "Experimental/alpha",
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "client": true
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "GnuPG scdaemon",
+  "vendor": "GnuPG Project",
+  "kind": "Security and network",
+  "what": "Daemon that gives GnuPG access to smartcards.",
+  "keywords": [
+    "démon carte à puce",
+    "GPG smartcard",
+    "security key",
+    "clé de sécurité",
+    "card reader",
+    "lecteur de carte"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "quickvm/scd-rs",
+      "name": "scd-rs",
+      "summary": "Smartcard daemon for OpenPGP cards that works with gpg-agent and opens PC/SC handles per operation.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "cPanel",
+  "vendor": "cPanel (WebPros)",
+  "kind": "Databases and servers",
+  "what": "Web hosting control panel for managing sites, domains, email and databases.",
+  "keywords": [
+    "website management",
+    "webmail setup",
+    "panneau d'hébergement",
+    "gestion de sites",
+    "administration serveur"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "Glyndor/helmly",
+      "name": "Helmly",
+      "summary": "Self-hosted panel managing containers, firewall and WireGuard VPN across one or many servers.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "also": [
+        "Plesk",
+        "Coolify"
+      ]
+    },
+    {
+      "repo": "rbaindourov/cpanel-clean-room",
+      "name": "CleanPanel",
+      "summary": "A Linux web hosting control panel in TypeScript that manages sites, DNS and mail and imports cPanel backups.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "ovexro/dockpanel",
+      "name": "DockPanel",
+      "summary": "Self-hosted Linux server panel for sites, databases, Docker apps, mail, DNS, monitoring and backups.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "also": [
+        "Plesk"
+      ],
+      "placed": [
+        "cPanel",
+        "Plesk"
+      ]
+    }
+  ]
+}

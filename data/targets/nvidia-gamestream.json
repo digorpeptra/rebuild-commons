@@ -1,0 +1,40 @@
+{
+  "name": "NVIDIA GameStream",
+  "vendor": "NVIDIA",
+  "kind": "Audio and video",
+  "what": "Streams games from a GeForce PC to other devices on the network.",
+  "keywords": [
+    "game streaming",
+    "remote play",
+    "PC to TV",
+    "diffusion de jeux",
+    "jouer à distance",
+    "PC vers télé"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "moonlight-stream/moonlight-windows",
+      "name": "Moonlight Windows",
+      "summary": "Client that streams PC games over NVIDIA GameStream to Windows and Windows Phone devices.",
+      "stage": "Discontinued",
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "client": true
+    },
+    {
+      "repo": "SunshineStream/Sunshine",
+      "name": "Sunshine",
+      "summary": "Self-hosted host that streams games from your computer to Moonlight clients with low latency.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "placed": [
+        "NVIDIA GameStream"
+      ]
+    }
+  ]
+}

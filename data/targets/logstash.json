@@ -1,0 +1,30 @@
+{
+  "name": "Logstash",
+  "vendor": "Elastic",
+  "kind": "Databases and servers",
+  "what": "Data pipeline that collects, transforms and forwards logs and events.",
+  "keywords": [
+    "log ingestion",
+    "ETL",
+    "log shipper",
+    "collecte de logs",
+    "pipeline de données",
+    "ELK"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "awslabs/flowgger",
+      "name": "Flowgger",
+      "summary": "Data collector that reads, validates, converts and forwards log entries to remote data stores.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "also": [
+        "Fluentd"
+      ]
+    }
+  ]
+}

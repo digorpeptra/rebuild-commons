@@ -1,0 +1,26 @@
+{
+  "name": "IANA tzdb zishrink.awk",
+  "vendor": "IANA",
+  "kind": "Developer tools",
+  "what": "Script that compacts time zone source data into the tzdata.zi file.",
+  "keywords": [
+    "tzdata minifier",
+    "data compression",
+    "compact timezone file",
+    "compactage de données",
+    "fuseaux horaires",
+    "réduction de taille"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "infinityabundance/zishrink-rs",
+      "name": "zishrink-rs",
+      "summary": "Rust version of the tzdb source compactor that produces tzdata.zi, matching the awk output byte for byte.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    }
+  ]
+}

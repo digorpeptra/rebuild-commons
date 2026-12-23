@@ -39,7 +39,8 @@
         "Safari",
         "UC Browser",
         "Yandex Browser",
-        "360 Secure Browser"
+        "360 Secure Browser",
+        "Brave"
       ],
       "placed": [
         "Google Chrome",
@@ -50,7 +51,8 @@
         "Safari",
         "UC Browser",
         "Yandex Browser",
-        "360 Secure Browser"
+        "360 Secure Browser",
+        "Brave"
       ]
     },
     {
@@ -62,8 +64,28 @@
       "auto": "2026-12-22",
       "alternative": true,
       "placed": [
-        "Google Chrome"
+        "Google Chrome",
+        "Firefox"
+      ],
+      "also": [
+        "Firefox"
       ]
+    },
+    {
+      "repo": "skmandal3240/SHADE",
+      "name": "Shade",
+      "summary": "Rust headless browser engine with V8, a DevTools Protocol server, stealth mode and an MCP server.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "dj3400/rust-chrome",
+      "name": "Google Chrome Rust",
+      "summary": "Windows browser in Rust on WebView2 with a Chrome-like UI that reads your Chrome profile read-only.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "name": "systemd-stub",
+  "vendor": "systemd project",
+  "kind": "Operating systems",
+  "what": "UEFI boot stub that loads a Linux kernel from a unified kernel image.",
+  "keywords": [
+    "UKI",
+    "secure boot",
+    "amorçage UEFI",
+    "démarrage du noyau",
+    "image noyau unifiée"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "behrmann/sd-stub-rs",
+      "name": "sd-stub-rs",
+      "summary": "Rust version of the systemd boot stub, aiming for feature parity and drop-in compatibility.",
+      "stage": "Work in progress",
+      "answers": {},
+      "auto": "2026-12-23"
+    }
+  ]
+}

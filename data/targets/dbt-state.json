@@ -1,0 +1,27 @@
+{
+  "name": "dbt State",
+  "vendor": "dbt Labs",
+  "kind": "Developer tools",
+  "what": "Feature that reuses unchanged dbt models and rebuilds only those whose code or data changed.",
+  "keywords": [
+    "incremental builds",
+    "skip unchanged models",
+    "build caching",
+    "reconstruction sélective",
+    "éviter les recalculs",
+    "cache de modèles"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "alaturqua/dbt-hodor",
+      "name": "dbt-hodor",
+      "summary": "Self-hosted tool that reuses unchanged dbt nodes and rebuilds only when code or upstream data changed.",
+      "stage": "Early development",
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true
+    }
+  ]
+}

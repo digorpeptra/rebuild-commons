@@ -1,0 +1,38 @@
+{
+  "name": "PgBouncer",
+  "vendor": "PgBouncer project",
+  "kind": "Databases and servers",
+  "what": "Lightweight connection pooler for PostgreSQL.",
+  "keywords": [
+    "connection pooling",
+    "database proxy",
+    "pool de connexions",
+    "proxy de base de données",
+    "mise en commun des connexions"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "ozontech/pg_doorman",
+      "name": "PgDoorman",
+      "summary": "Multithreaded PostgreSQL connection pooler written in Rust.",
+      "stage": "In production",
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "also": [
+        "Odyssey"
+      ]
+    },
+    {
+      "repo": "postgresml/pgcat",
+      "name": "PgCat",
+      "summary": "PostgreSQL connection pooler and proxy with sharding, load balancing, failover and mirroring.",
+      "stage": "Stable",
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true
+    }
+  ]
+}

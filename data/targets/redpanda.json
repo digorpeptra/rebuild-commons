@@ -1,0 +1,42 @@
+{
+  "name": "Redpanda",
+  "vendor": "Redpanda Data",
+  "kind": "Databases and servers",
+  "what": "Kafka-compatible streaming data platform written in C++.",
+  "keywords": [
+    "event streaming",
+    "message broker",
+    "real-time data",
+    "flux de données",
+    "courtier de messages",
+    "données en temps réel"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "nubskr/walrus",
+      "name": "Walrus",
+      "summary": "A distributed message streaming engine with Raft-coordinated, segment-based log storage.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "placed": [
+        "Redpanda"
+      ]
+    },
+    {
+      "repo": "PicoMQ/picomq",
+      "name": "PicoMQ",
+      "summary": "Serves durable real-time streams over HTTP and the Kafka protocol, stored on S3-compatible object storage.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "placed": [
+        "Redpanda"
+      ]
+    }
+  ]
+}

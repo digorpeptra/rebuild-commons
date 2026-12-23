@@ -1,0 +1,26 @@
+{
+  "name": "SBFspot",
+  "vendor": "SBFspot project",
+  "kind": "Device control",
+  "what": "Reads production data from SMA solar inverters over Bluetooth or Speedwire.",
+  "keywords": [
+    "solar monitoring",
+    "PV yield",
+    "inverter logger",
+    "suivi photovoltaïque",
+    "production solaire",
+    "relevé d'onduleur"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "MaximV93/hass-sma-rs",
+      "name": "hass-sma-rs",
+      "summary": "Rust daemon that reads SMA Sunny Boy inverters over Bluetooth and publishes to Home Assistant via MQTT.",
+      "stage": "Live",
+      "answers": {},
+      "auto": "2026-12-23"
+    }
+  ]
+}

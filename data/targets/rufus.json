@@ -1,0 +1,45 @@
+{
+  "name": "Rufus",
+  "vendor": "Pete Batard",
+  "kind": "Utilities",
+  "what": "Creates bootable USB drives from operating system images.",
+  "keywords": [
+    "iso to usb",
+    "install media",
+    "clé usb bootable",
+    "clé d'installation",
+    "graver une iso"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "balena-io/etcher",
+      "name": "Etcher",
+      "summary": "Flashes operating system images to SD cards and USB drives, verifying what was written.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "placed": [
+        "Rufus"
+      ]
+    },
+    {
+      "repo": "ventoy/Ventoy",
+      "name": "Ventoy",
+      "summary": "Creates a bootable USB drive that boots image files simply copied onto it.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "also": [
+        "balenaEtcher"
+      ],
+      "placed": [
+        "Rufus",
+        "balenaEtcher"
+      ]
+    }
+  ]
+}

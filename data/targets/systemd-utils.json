@@ -1,0 +1,26 @@
+{
+  "name": "systemd-utils",
+  "vendor": "Gentoo",
+  "kind": "Operating systems",
+  "what": "Package of udev, tmpfiles and sysctl taken from systemd for OpenRC systems.",
+  "keywords": [
+    "device manager",
+    "standalone udev",
+    "non-systemd distro",
+    "gestionnaire de périphériques",
+    "utilitaires système",
+    "distribution sans systemd"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "scottfk/systemd-utils-rs",
+      "name": "systemd-utils-rs",
+      "summary": "Rust port of Gentoo's systemd-utils: udev, libudev, hwdb, tmpfiles and sysctl for OpenRC systems.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    }
+  ]
+}

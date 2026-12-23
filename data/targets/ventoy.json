@@ -1,0 +1,32 @@
+{
+  "name": "Ventoy",
+  "vendor": "longpanda",
+  "kind": "Utilities",
+  "what": "Makes bootable USB drives that start ISO files copied onto them.",
+  "keywords": [
+    "multiboot",
+    "clé USB bootable",
+    "clé multiboot",
+    "démarrer une ISO"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "pbatard/rufus",
+      "name": "Rufus",
+      "summary": "Utility that formats USB flash drives and makes them bootable from ISO or disk images.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "also": [
+        "balenaEtcher"
+      ],
+      "placed": [
+        "Ventoy",
+        "balenaEtcher"
+      ]
+    }
+  ]
+}

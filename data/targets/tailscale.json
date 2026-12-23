@@ -1,0 +1,34 @@
+{
+  "name": "Tailscale",
+  "vendor": "Tailscale",
+  "kind": "Security and network",
+  "what": "Mesh VPN built on WireGuard that connects devices into a private network.",
+  "keywords": [
+    "remote access",
+    "VPN maillé",
+    "réseau privé",
+    "accès à distance"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "bropines/tailsocks",
+      "name": "TailSocks",
+      "summary": "Android client for Tailscale networks offering proxy, VPN or root routing modes.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "client": true
+    },
+    {
+      "repo": "viogus/keelscale",
+      "name": "Keelscale",
+      "summary": "Rust node daemon, CLI, relay and file-configured control server for Tailscale and Headscale networks.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    }
+  ]
+}

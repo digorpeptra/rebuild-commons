@@ -1,0 +1,42 @@
+{
+  "name": "CodeQL",
+  "vendor": "GitHub",
+  "kind": "Security and network",
+  "what": "Code analysis engine that queries source code to find vulnerabilities.",
+  "keywords": [
+    "static analysis",
+    "SAST",
+    "vulnerability scanning",
+    "analyse statique",
+    "détection de vulnérabilités",
+    "audit de code"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "seqra/opentaint",
+      "name": "OpenTaint",
+      "summary": "Self-hostable inter-procedural taint analysis engine for application security, designed for use by AI agents.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "also": [
+        "Semgrep"
+      ]
+    },
+    {
+      "repo": "0sec-labs/foxguard",
+      "name": "foxguard",
+      "summary": "Scans source code, secrets and dependencies for security issues locally and in CI.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "placed": [
+        "CodeQL"
+      ]
+    }
+  ]
+}

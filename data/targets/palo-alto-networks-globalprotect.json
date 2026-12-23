@@ -1,0 +1,38 @@
+{
+  "name": "Palo Alto Networks GlobalProtect",
+  "vendor": "Palo Alto Networks",
+  "kind": "Security and network",
+  "what": "VPN client that connects devices to Palo Alto Networks gateways.",
+  "keywords": [
+    "remote access",
+    "virtual private network",
+    "secure connection",
+    "accès à distance",
+    "réseau privé virtuel",
+    "connexion sécurisée"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "yuezk/GlobalProtect-openconnect",
+      "name": "GP Connect",
+      "summary": "GlobalProtect VPN client built on OpenConnect, with a desktop app, command line and SSO support.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "client": true
+    },
+    {
+      "repo": "kyaky/openprotect",
+      "name": "OpenProtect",
+      "summary": "GlobalProtect VPN client in Rust with command line and desktop app for Windows, Linux and macOS.",
+      "stage": "Alpha",
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "client": true
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Confluent Kafka Connect Delta Sink",
+  "vendor": "Confluent",
+  "kind": "Databases and servers",
+  "what": "Kafka Connect connector that writes Kafka topic data into Delta Lake tables.",
+  "keywords": [
+    "data pipeline",
+    "streaming ingestion",
+    "lakehouse connector",
+    "pipeline de données",
+    "ingestion en continu",
+    "connecteur de données"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "delta-io/kafka-delta-ingest",
+      "name": "kafka-delta-ingest",
+      "summary": "Daemon that streams data from Kafka into Delta Lake.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "placed": [
+        "Confluent Kafka Connect Delta Sink"
+      ]
+    }
+  ]
+}

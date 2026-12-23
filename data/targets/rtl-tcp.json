@@ -1,0 +1,25 @@
+{
+  "name": "rtl_tcp",
+  "vendor": "Osmocom",
+  "kind": "Device control",
+  "what": "Server that streams samples from RTL-SDR radio receivers over TCP.",
+  "keywords": [
+    "remote radio receiver",
+    "IQ streaming",
+    "radio logicielle",
+    "récepteur à distance",
+    "diffusion d'échantillons IQ"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "niclashoyer/rtltcp",
+      "name": "rtltcp",
+      "summary": "Rust version of rtl-tcp with better buffering and systemd socket activation support.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    }
+  ]
+}

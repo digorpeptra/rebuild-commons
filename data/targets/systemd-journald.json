@@ -1,0 +1,25 @@
+{
+  "name": "systemd-journald",
+  "vendor": "systemd project",
+  "kind": "Operating systems",
+  "what": "System service that collects and stores logs on Linux.",
+  "keywords": [
+    "logging daemon",
+    "journalctl",
+    "journaux système",
+    "gestion des logs",
+    "journalisation"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "artemist/rjournald",
+      "name": "rjournald",
+      "summary": "The systemd-journald logging daemon written again in Rust.",
+      "stage": "Proof of Concept",
+      "answers": {},
+      "auto": "2026-12-23"
+    }
+  ]
+}

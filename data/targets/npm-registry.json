@@ -1,0 +1,35 @@
+{
+  "name": "npm registry",
+  "vendor": "npm (GitHub)",
+  "kind": "Developer tools",
+  "what": "Server that hosts and distributes JavaScript packages for npm clients.",
+  "keywords": [
+    "package repository",
+    "publish packages",
+    "node modules",
+    "dépôt de paquets",
+    "registre de paquets",
+    "publier un paquet"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "mbrevoort/node-reggie",
+      "name": "Reggie",
+      "summary": "Small private package registry with flat file storage that supports a subset of the npm registry protocol.",
+      "stage": "Experimental",
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true
+    },
+    {
+      "repo": "Tanuel/baggy",
+      "name": "Baggy",
+      "summary": "Modular NPM registry server with pluggable storage for artifacts and metadata.",
+      "stage": "Not production-ready",
+      "answers": {},
+      "auto": "2026-12-23"
+    }
+  ]
+}

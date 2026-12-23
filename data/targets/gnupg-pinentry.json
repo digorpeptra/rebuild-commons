@@ -1,0 +1,41 @@
+{
+  "name": "GnuPG pinentry",
+  "vendor": "GnuPG Project",
+  "kind": "Security and network",
+  "what": "Dialog programs that prompt for passphrases and PINs on behalf of GnuPG.",
+  "keywords": [
+    "saisie de passphrase",
+    "saisie du PIN",
+    "password dialog",
+    "fenêtre mot de passe",
+    "GPG"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "flejz/pinentry-win",
+      "name": "pinentry-win",
+      "summary": "Windows passphrase dialog for GnuPG written in Rust on the native Win32 API.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "etnperlong/pinentry-tern",
+      "name": "pinentry-tern",
+      "summary": "GnuPG passphrase prompt that opens in a Tern pane and falls back to the previous pinentry.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "SethDigerati/pinentry-gpui",
+      "name": "pinentry-gpui",
+      "summary": "Wayland passphrase dialog for GnuPG built with GPUI, without Qt or GTK.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    }
+  ]
+}

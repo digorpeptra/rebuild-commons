@@ -752,6 +752,8 @@ def write():
         original = wanted(x) and names.get(x["original"].strip())
         if original in BY_HAND and x["repo"].lower() not in known:
             report.append(f"to check by hand: {x['repo']} ({original})")
+        elif original and facts.get(original) and facts[original]["kind"] == "Command line" and x["rebuild"] and not x.get("stars") and x["repo"].lower() not in known:
+            continue  # nearly always an exercise: twenty people wrote `wc` to learn Rust
         elif original and (facts.get(original) or {}).get("known") and x["repo"].lower() not in known:
             known.add(x["repo"].lower())
             entry = {"repo": x["repo"], "name": clean(x["name"], 60), "summary": clean(x["summary"], 160),

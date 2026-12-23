@@ -1,0 +1,61 @@
+{
+  "name": "Cloudflare WARP",
+  "vendor": "Cloudflare",
+  "kind": "Security and network",
+  "what": "VPN-like client that routes device traffic through Cloudflare's network.",
+  "keywords": [
+    "VPN app",
+    "encrypted connection",
+    "private browsing",
+    "application VPN",
+    "connexion chiffrée",
+    "navigation privée"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "GeorgeXie2333/usque-app",
+      "name": "Usque",
+      "summary": "Unofficial WARP client for desktop and Android offering system VPN and local proxies over MASQUE.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "client": true
+    },
+    {
+      "repo": "ryanmcgrath/1.1.1.1-macOS",
+      "name": "1.1.1.1 on macOS",
+      "summary": "macOS status bar app that switches DNS to Cloudflare's 1.1.1.1 through a basic VPN tunnel.",
+      "stage": "Experimental",
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "client": true
+    },
+    {
+      "repo": "bepass-org/oblivion",
+      "name": "Oblivion",
+      "summary": "An unofficial Cloudflare WARP client for Android, Windows and Linux, with Psiphon and Tor options.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "client": true,
+      "placed": [
+        "Cloudflare WARP"
+      ]
+    },
+    {
+      "repo": "Diniboy1123/usque",
+      "name": "usque",
+      "summary": "Reimplements the Cloudflare WARP client's MASQUE mode, with native tunnel, SOCKS5 and HTTP proxy modes.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "client": true
+    }
+  ]
+}

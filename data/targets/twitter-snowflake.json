@@ -1,0 +1,42 @@
+{
+  "name": "Twitter Snowflake",
+  "vendor": "Twitter",
+  "kind": "Databases and servers",
+  "what": "Service that generates unique, time-ordered 64-bit IDs across distributed machines.",
+  "keywords": [
+    "ID generator",
+    "unique identifiers",
+    "distributed systems",
+    "générateur d'identifiants",
+    "identifiants uniques",
+    "systèmes distribués"
+  ],
+  "questions": {},
+  "checked": "2026-12-23",
+  "projects": [
+    {
+      "repo": "seancribbs/riak_id",
+      "name": "riak_id",
+      "summary": "ID generation service modelled on Twitter's Snowflake and built on riak_core.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "lilezek/rust-snowflake",
+      "name": "rust-snowflake",
+      "summary": "Basic implementation of X's Snowflake served over HTTP.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "dustinpianalto/snowflake",
+      "name": "snowflake",
+      "summary": "Server implementing Twitter's Snowflake.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    }
+  ]
+}

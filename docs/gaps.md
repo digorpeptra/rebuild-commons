@@ -15,4 +15,5 @@ risk not seen yet. **P3** is nice to have. Ids are never reused. A closed gap mo
 | G4 | Downloads can be inflated by bots. | P2 | Risk, no case recorded | Not planned |
 | G5 | A day missed by the daily workflow means no 7-day figures a week later, for one day. | P2 | `trends` in `build.py` needs the exact day | Not planned |
 | G7 | A `target:<slug>` issue label is created by hand when a first request for that software is accepted. | P3 | How `refresh.py` reads accepted requests | Not planned |
-| G8 | The scan missed known projects that do not say what they replace, or that belong to a page never searched by name. | P1 | 2026-12-23: 5 found by hand. `guess`, `famous` and `review` now keep all 5 in a test of 4 model calls; the full run is not done. A project under 300 stars that names no software is still missed. | Run the corrected scan |
+| G8 | The scan misses a project under 300 stars that names no software. | P2 | The corrected full run of 2026-12-23 added 2,159 projects; `guess` starts at 300 stars (`FAMOUS_STARS`). | Not planned |
+| G9 | The daily run reads 1,284 projects one by one, over GitHub's 1,000 an hour, so it waits for the next hour. That wait never ran on GitHub. | P2 | `refresh.py`, 2026-12-23 | Check the first nightly run |

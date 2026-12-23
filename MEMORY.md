@@ -18,9 +18,9 @@ What is left and the next step: [ROADMAP.md](ROADMAP.md). Known limits and what 
 - Links go to each project's GitHub release page; no binary is hosted.
 - Commits here use the `digorpeptra` identity with its GitHub noreply address (repository Git config).
 
-## State (2026-12-22)
+## State (2026-12-23)
 
-- 1,711 software, 3,109 projects, 1,726 of them alternatives: 21 curated (Outlook, Power BI), the others sorted by AI (`auto`).
+- 2,524 software, 5,273 projects, 2,831 of them alternatives (420 unofficial clients): 21 curated (Outlook, Power BI), the others sorted by AI (`auto`).
   Error rate on samples: gap G1.
 - Daily, `.github/workflows/site.yml`: `refresh.py` (stars, downloads, releases, votes), build, deploy, save the history. No AI.
 - Weekly, on the owner's PC: `scan.py`, `refresh.py`, `build.py`. The owner validates before any commit or push.
@@ -42,13 +42,14 @@ What is left and the next step: [ROADMAP.md](ROADMAP.md). Known limits and what 
   alternative, with `"client": true` and a note that it still needs the original service. Libraries, bots and web wrappers stay out.
 - A project that says it replaces several software is under each: its entry is in one file and `also` names the others. A file with
   no project of its own is a page made only of such entries. Totals count a project once.
+- A rebuild of a shell command with no star is left out (2026-12-23): 105 were exercises, such as 17 copies of `wc`.
 - `claude-code` holds alternatives with their own code, checked by hand (README only). Copies stay out: its source leaked.
 - Never listed: leaked or decompiled code, original artwork, no source code.
   Claude Code rebuilds are only added by hand, because its source leaked.
 - Some projects name their target only in AGENTS.md or ROADMAP.md, so the scan reads both.
 - GitLab allows few anonymous reads and Codeberg refuses automated search: respect both, never work around.
 - `keywords` (English and French) feed the home search through `data-keywords`; they are never page text.
-- `refresh.py` groups projects with up to 30 releases in one query, and reads the others one by one: 895 single reads for 3,100
+- `refresh.py` groups projects with up to 30 releases in one query, and reads the others one by one: 1,284 single reads for 5,273
   projects. GitHub Actions allows 1,000 an hour for the repository. A push therefore reuses the numbers that the daily run read the
   same day (`read_today`). Past the limit, `in_turns` waits for
   the next hour and goes on, so a run can last over an hour.
@@ -57,7 +58,7 @@ What is left and the next step: [ROADMAP.md](ROADMAP.md). Known limits and what 
 
 - Design rules: [docs/design.md](docs/design.md).
 - Home order (owner): most downloads first. Never presented as a quality ranking.
-- All facts are in the HTML; `site.js` only filters, sorts and draws the charts. Home page: 182 KB gzipped;
+- All facts are in the HTML; `site.js` only filters, sorts and draws the charts. Home page: 277 KB gzipped;
   the words of the descriptions are in `search.json`, loaded when a search starts.
 - Google Search Console: registered, according to the owner, 2026-12-23; not checked in the console.
 - Pages with one unreviewed project are `noindex` and left out of the sitemap (`indexed` in `build.py`).

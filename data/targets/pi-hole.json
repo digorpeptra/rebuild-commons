@@ -31,6 +31,83 @@
       "answers": {},
       "auto": "2026-12-22",
       "alternative": true
+    },
+    {
+      "repo": "LuckyTurtleDev/crab-hole",
+      "name": "crab-hole",
+      "summary": "DNS server in Rust that blocks ads and trackers network-wide, with encrypted DNS support.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "tsutsu3/pi-hole-client",
+      "name": "Pi-hole client",
+      "summary": "Mobile app for managing Pi-hole servers, with statistics, query logs and domain lists.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "client": true
+    },
+    {
+      "repo": "tien/pi-hole-connect",
+      "name": "pi-hole-connect",
+      "summary": "Android client for Pi-hole.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "client": true
+    },
+    {
+      "repo": "pyhole/pyhole",
+      "name": "pyhole",
+      "summary": "DNS ad blocker written in Python for Debian-based systems, with a web admin interface.",
+      "stage": "Not stable",
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "purge-cc/warden",
+      "name": "warden",
+      "summary": "Network-wide DNS filtering server for Linux in one Rust binary, with a TOML file and terminal dashboard.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "also": [
+        "AdGuard Home"
+      ]
+    },
+    {
+      "repo": "jaoppb/styx",
+      "name": "styx",
+      "summary": "Filtering DNS resolver for home networks with recursion, forwarding, per-client blocking and a web admin UI.",
+      "stage": "Early development",
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "pasTa4667/fenrir",
+      "name": "fenrir",
+      "summary": "A Pi-hole implementation written in Rust.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "mrrfv/cloudflare-gateway-pihole-scripts",
+      "name": "Cloudflare Gateway Pi-hole Scripts",
+      "summary": "Scripts that load blocklists into Cloudflare Gateway to block ads and trackers without running a server.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "also": [
+        "NextDNS",
+        "AdGuard"
+      ]
     }
   ]
 }

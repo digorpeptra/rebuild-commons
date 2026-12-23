@@ -29,6 +29,84 @@
       "placed": [
         "Cloudflare Tunnel"
       ]
+    },
+    {
+      "repo": "AkinoKaede/asport",
+      "name": "Asport",
+      "summary": "Reverse tunnel written in Rust that exposes services over its own QUIC-based protocol.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true,
+      "also": [
+        "ngrok"
+      ]
+    },
+    {
+      "repo": "Nu0vo1212/Rust-Frp",
+      "name": "NFrp",
+      "summary": "Rust client and server for frp that speaks its wire protocols and interoperates with official binaries.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "liudf0716/rust-frp-client",
+      "name": "rust-frp-client",
+      "summary": "An frp client written in Rust that speaks the frp protocol to an frp server.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "wengjing086/rust-frp-wss-ip4p",
+      "name": "rust-frp-wss-ip4p",
+      "summary": "Rust frps and frpc that reuse frp config files and add same-port WSS and IP4P address resolution.",
+      "stage": null,
+      "based_on": "Nu0vo1212/Rust-Frp",
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "xbclub/rabbithole",
+      "name": "RabbitHole",
+      "summary": "Self-hosted port forwarding platform with a web console that manages all client rules from the server.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23",
+      "alternative": true
+    },
+    {
+      "repo": "bit-hot/frp",
+      "name": "frp",
+      "summary": "A version of the frp reverse proxy, with client and server, developed in Rust.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "viogus/frp-rs",
+      "name": "frp-rs",
+      "summary": "Reverse proxy in Rust that speaks frp's wire protocol and can replace either its client or server.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "HuChengSheng/rfrp",
+      "name": "rfrp",
+      "summary": "Reverse proxy in Rust with a native mode and a mode that interoperates with frp clients and servers.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
+    },
+    {
+      "repo": "qianqianjie-999/rust_frp",
+      "name": "Rust FRP",
+      "summary": "Reverse proxy in Rust that reuses frp configuration files but has its own incompatible wire protocol.",
+      "stage": null,
+      "answers": {},
+      "auto": "2026-12-23"
     }
   ]
 }
