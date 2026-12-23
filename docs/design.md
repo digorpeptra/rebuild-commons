@@ -37,6 +37,7 @@ Rules and reasons for anyone who changes the pages. Values live in `assets/site.
 - Search reads names, makers, categories, keywords and descriptions, and ignores accents. The words of the descriptions are in `search.json`, loaded when a search starts, to keep the home page light. Names come first whatever the sort, because people usually type a name.
 - Software page: one table shown as a list, a table or a comparison. A derived project sits under the one it is based on.
 - On a page with both kinds, "All, Rebuilds, Alternatives" stands beside the title, not in the filter panel, where the owner did not see it.
+- On a phone, a row of the table has two lines: the name and its note across the whole width, then the facts, which slide under heads that stay. The feature table does the same with the feature above the answers. A column of names left room for one fact only (owner, 2026-12-23).
 - Feature table: under the projects, one row per feature and one column per project that was read. It starts with the 12 features that most projects state; "Show all" adds the others, by group. It shows the projects picked, else those that the filters leave.
 - An answer of the feature table opens the project's own words and their source in a native popover, so it works by mouse, touch and keyboard, also without JavaScript.
 - "Partial" and "No" appear in the feature table only after a second reading (`second_check`); otherwise the answer is "Not stated", also in `data.json` and `index.md`.

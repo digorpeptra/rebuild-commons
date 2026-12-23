@@ -362,15 +362,38 @@ body:has(.tray:not([hidden])) { padding-bottom: 5rem }
   [data-view=list] #list .release { position: static; order: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 0 .75rem; max-width: calc(100% - 7rem) }
   [data-view=list] #list .pick { position: static; order: 3; margin-left: auto }
   [data-view=list] #list .child { --in: 1rem }
-  :root:not([data-view=list]) .scroll { scroll-padding-left: 12.5rem }
-  :root:not([data-view=list]) #list .pick { min-width: 3rem; padding: .75rem 0 .75rem 1rem }
-  :root:not([data-view=list]) #list .pick + th { left: 3rem; min-width: 9rem; max-width: 9rem }
+  /* Table: the name has a line of its own, which stays in place while the facts below it slide. Every row gives a column the same width. */
+  :root:not([data-view=list]) .scroll { container-type: inline-size; scroll-padding-left: 1rem }
+  :root:not([data-view=list]) #list { display: block; width: max-content }
+  :root:not([data-view=list]) #list :is(thead, tbody) { display: block }
+  :root:not([data-view=list]) #list thead { position: sticky; top: 0; z-index: 3 }
+  :root:not([data-view=list]) #list tr { display: grid; grid-auto-columns: max-content; border-bottom: 1px solid var(--line); background: var(--panel) }
+  :root:not([data-view=list]) #list :is(th, td) { grid-row: 2; width: 7.25rem; min-width: 0; padding: .125rem .25rem .875rem 1rem; border: 0; background: none; overflow-wrap: anywhere }
+  :root:not([data-view=list]) #list .release { width: 9.5rem }
+  :root:not([data-view=list]) #list .wide { width: 14rem }
+  :root:not([data-view=list]) #list thead tr { align-items: center; background: var(--raised) }
+  :root:not([data-view=list]) #list thead th { position: static; padding-block: .125rem }
+  #list thead button { white-space: normal; text-align: left }
+  :root:not([data-view=list]) #list .pick + th { grid-area: 1 / 1 / auto / span 40; justify-self: start; left: 0; width: 100cqw; padding: .75rem 3.5rem .5rem 1rem; box-shadow: none }
+  :root:not([data-view=list]) #list .pick { grid-area: 1 / 1 / auto / span 40; justify-self: start; left: calc(100cqw - 3rem); z-index: 2; width: 3rem; min-width: 0; padding: .75rem 0 0 }
+  :root:not([data-view=list]) #list .pick label { padding-inline: .8125rem }
+  :root:not([data-view=list]) #list thead :is(.pick, .pick + th:not(:focus-within)) { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%) } /* the filter panel sorts by name */
+  :root:not([data-view=list]) #list thead .pick + th { position: sticky }
   #list thead .pick span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
 
-  #features .box { scroll-padding-left: 9.5rem }
-  #grid :is(th, td) { min-width: 7.5rem }
-  #grid :is(th, td):first-child { width: 8.5rem; min-width: 8.5rem; padding-left: 1rem }
-  #grid .group span { left: 1rem }
+  /* Features: the same, with the feature on the line of its own. */
+  #features .box { container-type: inline-size; scroll-padding-left: 1rem }
+  #grid { display: block; width: max-content; min-width: 100% }
+  #grid :is(thead, tbody) { display: block }
+  #grid thead { position: sticky; top: 0; z-index: 3 }
+  #grid tr { display: grid; grid-auto-columns: max-content; border-bottom: 1px solid var(--line); background: var(--panel) }
+  #grid thead tr { background: var(--raised); border-bottom-color: var(--edge) }
+  #grid :is(th, td) { grid-row: 2; width: 6.5rem; min-width: 0; padding: .125rem .25rem .75rem 1rem; border: 0; background: none; overflow-wrap: anywhere }
+  #grid thead th { position: static; padding-block: .625rem; background: none }
+  #grid thead td:first-child { display: none }
+  #grid tbody th:first-child { grid-area: 1 / 1 / auto / span 200; justify-self: start; width: 100cqw; min-width: 0; margin-right: -100cqw; padding: .625rem 1rem .25rem; box-shadow: none; color: var(--soft) } /* the margin keeps it from widening the columns */
+  #grid tbody .group th:first-child { position: sticky; padding-block: 1.5rem .5rem; color: var(--ink) }
+  #grid .group span { position: static }
 
   /* The comparison lists the projects under each fact. */
   #versus, #versus :is(thead, tbody, tr, th, td) { display: block; width: auto; padding: 0; border: 0 }

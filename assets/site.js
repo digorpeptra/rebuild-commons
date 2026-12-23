@@ -210,6 +210,15 @@ if (rest) {
   rest.addEventListener("click", () => fold(!grid.classList.contains("short")));
   fold(true);
 }
+// On a phone the rows are laid out as grids: the roles keep it a table for screen readers.
+if (grid) {
+  grid.role = "table";
+  for (const part of [grid.tHead, ...grid.tBodies]) part.role = "rowgroup";
+  for (const row of grid.rows) {
+    row.role = "row";
+    for (const cell of row.cells) cell.role = cell.tagName === "TD" ? "cell" : cell.scope === "col" ? "columnheader" : "rowheader";
+  }
+}
 function follow(repos) {
   if (!grid) return;
   const heads = [...grid.tHead.rows[0].cells].slice(1), out = heads.map(head => !repos.includes(head.dataset.repo));
