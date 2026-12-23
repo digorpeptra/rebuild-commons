@@ -513,14 +513,17 @@ def all_projects(t, facts):
     stated = [x for p in t["projects"] for x in systems(p)]
     licenses = [x for p in t["projects"] if p["github"] and p["github"]["license"] for x in p["github"]["license"].split(" OR ")]
     check = lambda name, value: f'<label><input type="checkbox" name="{name}" value="{e(value)}"> {e(value)}</label>'
+    others = sum(bool(p.get("alternative")) for p in t["projects"])
+    kind = lambda value, text, n, on="false": f'<button type="button" value="{value}" aria-pressed="{on}">{text} <small>{n}</small></button>'
+    choice = ('<div id="kind" class="views js" role="group" aria-label="Kind">' + kind("", "All", len(t["projects"]), "true")
+              + kind("Rebuild", "Rebuilds", len(t["projects"]) - others) + kind("Alternative", "Alternatives", others) + "</div>\n") if mixed(t) else ""
     return f"""<p id="notice" hidden>Some projects in this link were left out: they are not listed here, or the link names more than 4.</p>
 <section id="all"><div class="controls"><h2 id="rebuilds" tabindex="-1">{count(len(t["projects"]), "project")}</h2>
 <div id="chips" class="chips"></div>
-<button id="filter" type="button" class="pill js" popovertarget="filters">Filter</button>
+{choice}<button id="filter" type="button" class="pill js" popovertarget="filters">Filter</button>
 <form id="filters" class="glass" popover aria-label="Filter">
 <label><span>Sort by</span><select name="sort"></select></label>
 <label><span>Runs on</span><select name="system"><option value="">Any system</option>{options(stated)}</select></label>
-{'<label><span>Kind</span><select name="kind"><option value="">Rebuilds and alternatives</option><option value="Rebuild">Rebuilds</option><option value="Alternative">Alternatives</option></select></label>' if mixed(t) else ""}
 <label><span>License</span><select name="license"><option value="">Any license</option>{options(licenses)}</select></label>
 {f'<fieldset><legend>Answers yes to</legend>{"".join(check("yes", q) for q in t["graded"].values())}</fieldset>' if t["graded"] else ""}
 <fieldset><legend>Only</legend>{check("downloads", "With downloads")}{check("independent", "Independent")}</fieldset></form>

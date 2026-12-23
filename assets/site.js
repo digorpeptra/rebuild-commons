@@ -213,6 +213,7 @@ if (list) {
   const box = row => row.querySelector(".pick input");
   const fact = (row, label) => row.querySelector(`[data-label="${CSS.escape(label)}"]`);
   const filters = $("filters"), versus = $("versus");
+  const kinds = [...document.querySelectorAll("#kind button")]; // only on a page with both kinds
   let picked = rows.filter(row => box(row).checked); // the browser may restore ticks and filters
 
   // The table shows the short answer; it opens the full one, with its source.
@@ -256,7 +257,7 @@ if (list) {
       : row.matches(".child") ? "No" : "Yes");
     const system = filters.system.value;
     const license = filters.license.value;
-    const kind = filters.kind?.value;
+    const kind = kinds.find(button => button.ariaPressed === "true")?.value;
     if (kind) tests.push(row => kindOf(row) === kind ? "Yes" : "No");
     if (system) tests.push(row => fact(row, "Systems").textContent.split(", ").includes(system) ? "Yes" : "Not stated");
     if (license) tests.push(row => fact(row, "License").textContent.split(" or ").includes(license) ? "Yes" : "No");
@@ -268,6 +269,12 @@ if (list) {
         row.hidden = answers.some(answer => answer !== "Yes");
         if (!row.hidden) shown++;
         else if (!answers.includes("No")) unsure++;
+      }
+      // The longest bar is the largest count still shown.
+      for (const label of ["Stars", "Downloads"]) {
+        const cells = rows.filter(row => !row.hidden).map(row => fact(row, label)).filter(cell => +cell.dataset.sort);
+        const most = Math.max(...cells.map(cell => +cell.dataset.sort));
+        for (const cell of cells) cell.style.setProperty("--share", `${100 * cell.dataset.sort / most}%`);
       }
       const [groups, others] = sorted === heads[1] ? [families, alone] : [alone, families];
       groups.forEach((group, i) => group.append(...(groups === families ? members[i] : [rows[i]])));
@@ -282,12 +289,16 @@ if (list) {
 
     // The active filters stay visible while the panel is closed.
     const after = undo => () => { undo(); update(); $("filter").focus(); };
-    chips([...[filters.system, filters.kind, filters.license].filter(choice => choice?.value).map(choice => chip(choice.selectedOptions[0].textContent, after(() => { choice.value = ""; }))),
+    chips([...[filters.system, filters.license].filter(choice => choice.value).map(choice => chip(choice.selectedOptions[0].textContent, after(() => { choice.value = ""; }))),
       ...active.map(input => chip(input.value, after(() => { input.checked = false; })))], after(() => filters.reset()));
   }
   const update = () => { arrange(); say($("rebuilds").textContent); };
   filters.addEventListener("change", ({ target }) => {
     if (target === filters.sort) { sorted = heads[target.value]; down = keyed[target.value]; }
+    update();
+  });
+  for (const button of kinds) button.addEventListener("click", () => {
+    for (const other of kinds) other.ariaPressed = other === button;
     update();
   });
   filters.addEventListener("submit", event => event.preventDefault());

@@ -15,7 +15,7 @@ Rules and reasons for anyone who changes the pages. Values live in `assets/site.
 - Answers to a software's criteria have a mark: green check, yellow half circle, red cross. The word stays, and the shapes differ, so color is never needed to read them.
 - The heads of the table have their own background and bold text, so that they stand out from the rows, also while scrolling.
 - In the table, a fact's icon is in the column head, once. In the cells, only an update of the last 30 days gets the green clock.
-- Stars and downloads have a blue bar in the table, from zero to the largest count on the page. The number stays, and zero has no bar. The home table has none: a few huge counts would leave the other bars empty.
+- Stars and downloads have a blue bar in the table, from zero to the largest count shown, so a filter redraws them. The number stays, and zero has no bar. The home table has none: a few huge counts would leave the other bars empty.
 - "+120 in 7 days" stands under a total, in gray: a fact, not a verdict, so no green and no arrow. The home column "Last 7 days" counts downloads.
 - An alternative carries the framed word "Alternative" next to its name, everywhere it appears; a rebuild carries nothing. Never call an alternative a copy, a clone or a rebuild.
 - Sorted by name, a derived project stays under the one it is based on. Sorted by anything else, each project has its own place.
@@ -34,6 +34,7 @@ Rules and reasons for anyone who changes the pages. Values live in `assets/site.
 - Home order: most downloads first, unknown counts last, then most projects. The arrow shows it; the order is not a verdict. The HTML and `site.js` must start from the same order.
 - Search reads names, makers, categories, keywords and descriptions, and ignores accents. The words of the descriptions are in `search.json`, loaded when a search starts, to keep the home page light. Names come first whatever the sort, because people usually type a name.
 - Software page: one table shown as a list, a table or a comparison. A derived project sits under the one it is based on.
+- On a page with both kinds, "All, Rebuilds, Alternatives" stands beside the title, not in the filter panel, where the owner did not see it.
 - One project on a page: no filter, sort or comparison, only its facts.
 - `.fact` draws a fact and its icon, in the list and on one-project pages. Reuse it instead of drawing a new kind.
 - Every fact is in the HTML. JavaScript sorts and filters; hide a control that does nothing without it.

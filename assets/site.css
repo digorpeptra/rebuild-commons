@@ -170,11 +170,12 @@ h2 + .rows { margin-top: .875rem }
 .one dd .code { display: none } /* the button above says it */
 
 .views { display: flex; padding: 2px; border-radius: 1.375rem; background: var(--panel) }
-.views a { display: flex; align-items: center; min-height: calc(var(--tap) - 4px); padding: 0 1rem; border-radius: 1.25rem; color: inherit; font-size: .9375rem }
+.views :is(a, button) { display: flex; align-items: center; min-height: calc(var(--tap) - 4px); padding: 0 1rem; border-radius: 1.25rem; color: inherit; font-size: .9375rem }
 .views a:hover { text-decoration: none }
-.views [aria-current] { background: var(--raised) }
+.views :is([aria-current], [aria-pressed=true]) { background: var(--raised) }
+.views small { margin-left: .375rem; color: var(--soft); font-size: inherit }
 [data-theme=light] .views { background: #e3e3e8 }
-[data-theme=light] .views [aria-current] { background: #fff }
+[data-theme=light] .views :is([aria-current], [aria-pressed=true]) { background: #fff }
 
 /* The list, the table and the comparison come from one table; each view leaves out what belongs to another. */
 [data-view=list] .in-table, [data-view=table] .in-list, [data-view=list] #list .day, [data-view=list] #list td:has(.blank) { display: none }
@@ -294,7 +295,7 @@ body:has(.tray:not([hidden])) { padding-bottom: 5rem }
 }
 @media (pointer: coarse), (max-width: 45em) {
   .facets button { min-height: 2.75rem }
-  .links a, .path li, .views a { min-height: 2.75rem }
+  .links a, .path li, .views :is(a, button) { min-height: 2.75rem }
   .path { padding-block: 1.25rem .5rem }
   /* A larger area to tap, for the same place on the page. */
   .name, .one h2 a { display: inline-block; padding-block: .625rem; margin-block: -.625rem }
@@ -358,6 +359,7 @@ body:has(.tray:not([hidden])) { padding-bottom: 5rem }
   .tray p { flex: 1; font-size: .875rem }
 }
 
+@media (max-width: 24em) { #kind button { padding-inline: .5rem } }
 @media (prefers-reduced-motion: no-preference) {
   @view-transition { navigation: auto }
   ::view-transition { pointer-events: none }
@@ -368,5 +370,5 @@ body:has(.tray:not([hidden])) { padding-bottom: 5rem }
 /* Solid layers when glass is not available or not wanted. */
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .glass { background: var(--panel) } }
 @media (prefers-reduced-transparency: reduce), (forced-colors: active) { .glass { background: var(--panel); -webkit-backdrop-filter: none; backdrop-filter: none } }
-@media (forced-colors: active) { .facets i { forced-color-adjust: none } :is(.pill, .get, .panel, .views a) { border: 1px solid } }
+@media (forced-colors: active) { .facets i { forced-color-adjust: none } :is(.pill, .get, .panel, .views a, .views button) { border: 1px solid } }
 @media print { .js, .tray { display: none } }
