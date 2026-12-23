@@ -1,0 +1,2082 @@
+{
+ "software": "Google NotebookLM",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "chat-with-your-documents",
+   "name": "Chat with your documents",
+   "group": "Chat and answers"
+  },
+  {
+   "id": "answers-cite-sources",
+   "name": "Answers cite sources",
+   "group": "Chat and answers"
+  },
+  {
+   "id": "citations-open-exact-passage",
+   "name": "Citations open exact passage",
+   "group": "Chat and answers"
+  },
+  {
+   "id": "podcast-style-audio-overviews",
+   "name": "Podcast-style audio overviews",
+   "group": "Generated outputs"
+  },
+  {
+   "id": "imports-pdf-or-text-files",
+   "name": "Imports PDF or text files",
+   "group": "Sources"
+  },
+  {
+   "id": "imports-web-pages",
+   "name": "Imports web pages",
+   "group": "Sources"
+  },
+  {
+   "id": "imports-youtube-videos",
+   "name": "Imports YouTube videos",
+   "group": "Sources"
+  },
+  {
+   "id": "runs-local-models",
+   "name": "Runs local models",
+   "group": "AI models"
+  },
+  {
+   "id": "choice-of-ai-providers",
+   "name": "Choice of AI providers",
+   "group": "AI models"
+  },
+  {
+   "id": "self-hosted",
+   "name": "Self-hosted",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "stores-data-locally",
+   "name": "Stores data locally",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "web-app",
+   "name": "Web app",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "mobile-or-cross-device-access",
+   "name": "Mobile or cross-device access",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "imports-audio-or-video",
+   "name": "Imports audio or video",
+   "group": "Sources"
+  },
+  {
+   "id": "transcribes-speech-to-text",
+   "name": "Transcribes speech to text",
+   "group": "Sources"
+  },
+  {
+   "id": "imports-office-or-ebook-files",
+   "name": "Imports Office or ebook files",
+   "group": "Sources"
+  },
+  {
+   "id": "reads-scanned-pages",
+   "name": "Reads scanned pages",
+   "group": "Sources"
+  },
+  {
+   "id": "pasted-text-as-source",
+   "name": "Pasted text as source",
+   "group": "Sources"
+  },
+  {
+   "id": "searches-the-web",
+   "name": "Searches the web",
+   "group": "Sources"
+  },
+  {
+   "id": "syncs-folders-or-repositories",
+   "name": "Syncs folders or repositories",
+   "group": "Sources"
+  },
+  {
+   "id": "connects-to-cloud-apps",
+   "name": "Connects to cloud apps",
+   "group": "Sources"
+  },
+  {
+   "id": "writing-notes",
+   "name": "Writing notes",
+   "group": "Notes and organization"
+  },
+  {
+   "id": "separate-notebooks-for-projects",
+   "name": "Separate notebooks for projects",
+   "group": "Notes and organization"
+  },
+  {
+   "id": "searches-across-your-library",
+   "name": "Searches across your library",
+   "group": "Chat and answers"
+  },
+  {
+   "id": "guards-against-unsupported-answers",
+   "name": "Guards against unsupported answers",
+   "group": "Chat and answers"
+  },
+  {
+   "id": "generates-reports-or-study-guides",
+   "name": "Generates reports or study guides",
+   "group": "Generated outputs"
+  },
+  {
+   "id": "generates-summaries-or-outlines",
+   "name": "Generates summaries or outlines",
+   "group": "Generated outputs"
+  },
+  {
+   "id": "generates-mind-maps",
+   "name": "Generates mind maps",
+   "group": "Generated outputs"
+  },
+  {
+   "id": "generates-flashcards",
+   "name": "Generates flashcards",
+   "group": "Generated outputs"
+  },
+  {
+   "id": "generates-quizzes",
+   "name": "Generates quizzes",
+   "group": "Generated outputs"
+  },
+  {
+   "id": "generates-slide-presentations",
+   "name": "Generates slide presentations",
+   "group": "Generated outputs"
+  },
+  {
+   "id": "generates-infographics-or-images",
+   "name": "Generates infographics or images",
+   "group": "Generated outputs"
+  },
+  {
+   "id": "generates-data-tables",
+   "name": "Generates data tables",
+   "group": "Generated outputs"
+  },
+  {
+   "id": "podcast-script-or-speaker-control",
+   "name": "Podcast script or speaker control",
+   "group": "Generated outputs"
+  },
+  {
+   "id": "choice-of-voice-engines",
+   "name": "Choice of voice engines",
+   "group": "AI models"
+  },
+  {
+   "id": "exports-your-work",
+   "name": "Exports your work",
+   "group": "Notes and organization"
+  },
+  {
+   "id": "custom-generation-prompts",
+   "name": "Custom generation prompts",
+   "group": "Generated outputs"
+  },
+  {
+   "id": "edits-office-or-pdf-files",
+   "name": "Edits Office or PDF files",
+   "group": "Generated outputs"
+  },
+  {
+   "id": "creates-web-pages-or-apps",
+   "name": "Creates web pages or apps",
+   "group": "Generated outputs"
+  },
+  {
+   "id": "works-offline",
+   "name": "Works offline",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "usable-without-an-account",
+   "name": "Usable without an account",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "runs-with-docker",
+   "name": "Runs with Docker",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "multiple-user-accounts",
+   "name": "Multiple user accounts",
+   "group": "Sharing and extending"
+  },
+  {
+   "id": "sharing-with-others",
+   "name": "Sharing with others",
+   "group": "Sharing and extending"
+  },
+  {
+   "id": "multi-language-support",
+   "name": "Multi-language support",
+   "group": "Sharing and extending"
+  },
+  {
+   "id": "security-safeguards",
+   "name": "Security safeguards",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "openai-compatible-endpoints",
+   "name": "OpenAI-compatible endpoints",
+   "group": "AI models"
+  },
+  {
+   "id": "different-models-per-task",
+   "name": "Different models per task",
+   "group": "AI models"
+  },
+  {
+   "id": "swappable-embeddings-or-databases",
+   "name": "Swappable embeddings or databases",
+   "group": "AI models"
+  },
+  {
+   "id": "customizable-chat-behavior",
+   "name": "Customizable chat behavior",
+   "group": "Chat and answers"
+  },
+  {
+   "id": "ai-agents",
+   "name": "AI agents",
+   "group": "Chat and answers"
+  },
+  {
+   "id": "customizable-retrieval-pipeline",
+   "name": "Customizable retrieval pipeline",
+   "group": "Chat and answers"
+  },
+  {
+   "id": "study-planning-tools",
+   "name": "Study planning tools",
+   "group": "Notes and organization"
+  },
+  {
+   "id": "tabs-or-split-view",
+   "name": "Tabs or split view",
+   "group": "Notes and organization"
+  },
+  {
+   "id": "mcp-support",
+   "name": "MCP support",
+   "group": "Sharing and extending"
+  },
+  {
+   "id": "developer-api",
+   "name": "Developer API",
+   "group": "Sharing and extending"
+  },
+  {
+   "id": "browser-extension",
+   "name": "Browser extension",
+   "group": "Sharing and extending"
+  },
+  {
+   "id": "automated-background-tasks",
+   "name": "Automated background tasks",
+   "group": "Sharing and extending"
+  },
+  {
+   "id": "themes-or-shortcuts",
+   "name": "Themes or shortcuts",
+   "group": "Sharing and extending"
+  },
+  {
+   "id": "usage-analytics",
+   "name": "Usage analytics",
+   "group": "Sharing and extending"
+  }
+ ],
+ "answers": {
+  "Mintplex-Labs/anything-llm": {
+   "chat-with-your-documents": {
+    "value": "yes",
+    "quote": "Chat with your docs, use AI Agents, hyper-configurable, multi-user",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "answers-cite-sources": {
+    "value": "yes",
+    "quote": "Intuitive chat UI with drag-and-drop uploads and source citations.",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "imports-pdf-or-text-files": {
+    "value": "yes",
+    "quote": "Multiple document type support (PDF, TXT, DOCX, etc)",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "imports-office-or-ebook-files": {
+    "value": "yes",
+    "quote": "Multiple document type support (PDF, TXT, DOCX, etc)",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Run local models on your CPU or GPU",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "Works with all popular [closed and open-source LLM providers]",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "deployment methods, scripts, and templates that you can use to run AnythingLLM locally",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "runs locally by default with zero setup friction",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "A viteJS + React frontend that you can run to easily create and manage all your content",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "AnythingLLM for desktop (Mac, Windows, & Linux)!",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "mobile-or-cross-device-access": {
+    "value": "yes",
+    "quote": "AnythingLLM Mobile (Android) is open source!",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "transcribes-speech-to-text": {
+    "value": "yes",
+    "quote": "**Audio Transcription models:** - [AnythingLLM Built-in] (default)",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "searches-the-web": {
+    "value": "yes",
+    "quote": "Agents inside your workspace (browse the web, etc.)",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "separate-notebooks-for-projects": {
+    "value": "yes",
+    "quote": "Have your LLM remember important information about you or your workspace.",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "choice-of-voice-engines": {
+    "value": "yes",
+    "quote": "**TTS (text-to-speech) support:** - Native Browser Built-in (default) - [PiperTTSLocal - runs in browser] - [OpenAI TTS]",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "`docker`: Docker instructions and build process + information for building from source.",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "multiple-user-accounts": {
+    "value": "yes",
+    "quote": "AnythingLLM supports multiple users as well where you can control the access",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "security-safeguards": {
+    "value": "yes",
+    "quote": "Build your own user roles and choose exactly what each person on your team can do.",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "Generic OpenAI-compatible embedding APIs",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "different-models-per-task": {
+    "value": "yes",
+    "quote": "Automatically route chats to the best provider & model for the conversation",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "swappable-embeddings-or-databases": {
+    "value": "yes",
+    "quote": "Supported LLMs, Embedder Models, Speech models, and Vector Databases",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "Out of the box you get built-in agents, multi-user support",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "[MCP-compatibility]",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "Full Developer API for custom integrations!",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "browser-extension": {
+    "value": "yes",
+    "quote": "A browser extension that allows you to use AnythingLLM in your browser.",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "automated-background-tasks": {
+    "value": "yes",
+    "quote": "Run recurring tasks or prompts on a cron schedule with full agent capabilities.",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "themes-or-shortcuts": {
+    "value": "yes",
+    "quote": "Pick a built-in palette like True Dark or create your own from your brand colors",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   }
+  },
+  "lfnovo/open-notebook": {
+   "chat-with-your-documents": {
+    "value": "yes",
+    "quote": "AI conversations powered by your research materials",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "answers-cite-sources": {
+    "value": "yes",
+    "quote": "Answers cite the sources, notes and insights they used",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "podcast-style-audio-overviews": {
+    "value": "yes",
+    "quote": "Advanced multi-speaker podcast generation",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "imports-pdf-or-text-files": {
+    "value": "yes",
+    "quote": "PDFs, videos, audio, web pages, Office docs, and more",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "imports-web-pages": {
+    "value": "yes",
+    "quote": "PDFs, videos, audio, web pages, Office docs, and more",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "imports-audio-or-video": {
+    "value": "yes",
+    "quote": "PDFs, videos, audio, web pages, Office docs, and more",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "imports-office-or-ebook-files": {
+    "value": "yes",
+    "quote": "PDFs, videos, audio, web pages, Office docs, and more",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Run models locally without API costs",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "20+ providers including OpenAI, Anthropic, Google, Mistral, Ollama",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Self-hosted; with local models nothing leaves your machine",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "Self-hosted; with local models nothing leaves your machine",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "It runs two services: `surrealdb` (the database) and `open_notebook` (UI, API and background worker).",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "writing-notes": {
+    "value": "yes",
+    "quote": "Generate insights or write notes manually",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "separate-notebooks-for-projects": {
+    "value": "yes",
+    "quote": "Manage multiple research projects seamlessly",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "searches-across-your-library": {
+    "value": "yes",
+    "quote": "Full-text and vector search across all your content",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "generates-summaries-or-outlines": {
+    "value": "yes",
+    "quote": "Powerful customizable actions to summarize and extract insights",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "podcast-script-or-speaker-control": {
+    "value": "yes",
+    "quote": "Full script control and multi-speaker flexibility",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "choice-of-voice-engines": {
+    "value": "yes",
+    "quote": "The columns show the model types each provider offers",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "custom-generation-prompts": {
+    "value": "yes",
+    "quote": "| **Content Transformations** | Custom and built-in | Limited options |",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "This is the official [docker-compose.yml] from this repository.",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "multi-language-support": {
+    "value": "yes",
+    "quote": "**Multi-language UI** - English, Arabic, Bengali, Catalan, Chinese",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "security-safeguards": {
+    "value": "yes",
+    "quote": "Secure public deployments with authentication",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "Supports LM Studio and any OpenAI-compatible endpoint.",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "different-models-per-task": {
+    "value": "yes",
+    "quote": "Under **Default Model Assignments**, click **Auto-assign Defaults** (or pick the models yourself).",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "swappable-embeddings-or-databases": {
+    "value": "yes",
+    "quote": "Add at least one **Language** model and one **Embedding** model.",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "Connect with Claude Desktop, VS Code and other MCP clients",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "Full programmatic access for custom integrations",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md"
+   },
+   "multiple-user-accounts": {
+    "value": "no",
+    "quote": "bigger directions under consideration, such as multi-user support, new output formats",
+    "source": "https://github.com/lfnovo/open-notebook/blob/f8a0c6765345bfaf3fd29d48c6b357d961f94e15/README.md",
+    "second_check": true
+   }
+  },
+  "Cinnamon/kotaemon": {
+   "chat-with-your-documents": {
+    "value": "yes",
+    "quote": "An open-source clean & customizable RAG UI for chatting with your documents.",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "answers-cite-sources": {
+    "value": "yes",
+    "quote": "the system will provide detailed citations to ensure the correctness of LLM answers",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "citations-open-exact-passage": {
+    "value": "yes",
+    "quote": "View your citations (incl. relevant score) directly in the _in-browser PDF viewer_ with highlights.",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "imports-pdf-or-text-files": {
+    "value": "yes",
+    "quote": "files other than `.pdf`, `.html`, `.mhtml`, and `.xlsx` documents",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "imports-office-or-ebook-files": {
+    "value": "yes",
+    "quote": "can support additional file types (`.doc`, `.docx`, ...)",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "reads-scanned-pages": {
+    "value": "yes",
+    "quote": "Setup multimodal document parsing (OCR, table parsing, figure extraction)",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "and local LLMs (via `ollama` and `llama-cpp-python`)",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "Compatible with LLM API providers (OpenAI, AzureOpenAI, Cohere, etc.)",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Host your own document QA (RAG) web-UI",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "all application data is stored in the `./ktem_app_data` folder",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "Host your own document QA (RAG) web-UI",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "separate-notebooks-for-projects": {
+    "value": "yes",
+    "quote": "organize your files in private/public collections",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "guards-against-unsupported-answers": {
+    "value": "yes",
+    "quote": "Warning when retrieval pipeline return low relevant articles.",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "We support both `lite` & `full` version of Docker images.",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "multiple-user-accounts": {
+    "value": "yes",
+    "quote": "Support multi-user login, organize your files in private/public collections",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "sharing-with-others": {
+    "value": "yes",
+    "quote": "collaborate and share your favorite chat with others",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "Using `ollama` OpenAI compatible server:",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "swappable-embeddings-or-databases": {
+    "value": "yes",
+    "quote": "KH_VECTORSTORE=(ChromaDB | LanceDB | InMemory | Milvus | Qdrant)",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "customizable-chat-behavior": {
+    "value": "yes",
+    "quote": "adjust most important aspects of retrieval & generation process on the UI (incl. prompts)",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "Support agent-based reasoning with `ReAct`, `ReWOO` and other agents.",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   },
+   "customizable-retrieval-pipeline": {
+    "value": "yes",
+    "quote": "developers who want to build their own RAG pipeline",
+    "source": "https://github.com/Cinnamon/kotaemon/blob/9ad3e4e49aa35b8acddd235918a5d9753c1cfdf9/README.md"
+   }
+  },
+  "MODSetter/SurfSense": {
+   "chat-with-your-documents": {
+    "value": "yes",
+    "quote": "Ask the agent to search or extract or edit your files.",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "answers-cite-sources": {
+    "value": "yes",
+    "quote": "Research (cited answers)",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "podcast-style-audio-overviews": {
+    "value": "yes",
+    "quote": "✓ with a transcript, voiced on your machine by default",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "imports-pdf-or-text-files": {
+    "value": "yes",
+    "quote": "**Markdown**, plain text | ✓ | ✓ Markdown",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "imports-web-pages": {
+    "value": "yes",
+    "quote": "read pages and YouTube transcripts on your own connection",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "imports-youtube-videos": {
+    "value": "yes",
+    "quote": "read pages and YouTube transcripts on your own connection",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "you pick the model, local or remote",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "Any OpenAI-compatible API, or a local one",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Docker self-hosts it on a server you open from any device",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "The index stays on your disk",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "Docker self-hosts it on a server you open from any device on your network.",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "SurfSense is a free, open-source desktop app for confidential documents.",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "mobile-or-cross-device-access": {
+    "value": "yes",
+    "quote": "a server you open from any device on your network",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "imports-audio-or-video": {
+    "value": "yes",
+    "quote": "**Recordings** WAV, MP3, FLAC, Ogg Vorbis | ✓ transcribed on your machine",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "transcribes-speech-to-text": {
+    "value": "yes",
+    "quote": "✓ transcribed on your machine",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "imports-office-or-ebook-files": {
+    "value": "yes",
+    "quote": "**Books** EPUB, MOBI, AZW3 | ✓ without DRM",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "reads-scanned-pages": {
+    "value": "yes",
+    "quote": "✓ scanned pages too",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "searches-the-web": {
+    "value": "yes",
+    "quote": "search the web through a SearXNG server you add in Settings",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "generates-mind-maps": {
+    "value": "yes",
+    "quote": "**Mind maps, flashcards, quizzes** | — | ✓ in the app",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "generates-flashcards": {
+    "value": "yes",
+    "quote": "**Mind maps, flashcards, quizzes** | — | ✓ in the app",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "generates-quizzes": {
+    "value": "yes",
+    "quote": "**Mind maps, flashcards, quizzes** | — | ✓ in the app",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "generates-slide-presentations": {
+    "value": "yes",
+    "quote": "✓ or from your own `.pptx` as a template",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "generates-infographics-or-images": {
+    "value": "yes",
+    "quote": "Images and infographics, edited by instruction",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "edits-office-or-pdf-files": {
+    "value": "yes",
+    "quote": "✓ body text, as tracked changes and comments",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "creates-web-pages-or-apps": {
+    "value": "yes",
+    "quote": "Add sources from the web, then turn them into a web page",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Runs offline / air-gapped | No | **Yes**",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "usable-without-an-account": {
+    "value": "yes",
+    "quote": "and there is no account",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "Docker self-hosts it on a server you open from any device",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "multi-language-support": {
+    "value": "yes",
+    "quote": "OCR reads Latin, Chinese and Japanese script.",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "Any OpenAI-compatible API, or a local one",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "AI agent that researches, transforms and edits your documents",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "MCP servers from the [plugin registry]",
+    "source": "https://github.com/MODSetter/SurfSense/blob/5d9e1294f59d58e8f037072fff5501885380101c/README.md"
+   }
+  },
+  "deta/surf": {
+   "chat-with-your-documents": {
+    "value": "yes",
+    "quote": "_PDF Notes_: open a PDF and ask a question",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "answers-cite-sources": {
+    "value": "yes",
+    "quote": "Integrated [citations] deeplinked to original sources",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "citations-open-exact-passage": {
+    "value": "yes",
+    "quote": "deeplinked to original sources, whether a section on a webpage, a timestamp in a video, or a page",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "imports-pdf-or-text-files": {
+    "value": "yes",
+    "quote": "_PDF Notes_: open a PDF and ask a question",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "imports-web-pages": {
+    "value": "yes",
+    "quote": "Support for local files, sites & links from the web",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "imports-youtube-videos": {
+    "value": "yes",
+    "quote": "_YouTube Notes_: visit a YouTube video and ask a question",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Use Local Language Models",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "powered by large language models of your choice",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "stores data locally in open formats",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "runs on MacOS, Windows & Linux",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "pasted-text-as-source": {
+    "value": "yes",
+    "quote": "Paste in images, tables or data from other applications and have Surf understand and incorporate them.",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "searches-the-web": {
+    "value": "yes",
+    "quote": "Trigger [web searches] to do research, and bring the results back in your notes.",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "writing-notes": {
+    "value": "yes",
+    "quote": "Use rich formating, code blocks, to-do lists and more in your notes.",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "separate-notebooks-for-projects": {
+    "value": "yes",
+    "quote": "Organize this library into Notebooks.",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "creates-web-pages-or-apps": {
+    "value": "yes",
+    "quote": "Generate interactive applications without writing code using [Surflets]",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "tabs-or-split-view": {
+    "value": "yes",
+    "quote": "Surf is built around tabs, split view and a sidebar for easy navigation.",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "themes-or-shortcuts": {
+    "value": "yes",
+    "quote": "Find the most common shortcuts [here]",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md"
+   },
+   "works-offline": {
+    "value": "partial",
+    "quote": "Open and use much of your library offline.",
+    "source": "https://github.com/deta/surf/blob/5e36a177faf550a680934c577a94f7e8e9ca3099/README.md",
+    "second_check": true
+   }
+  },
+  "run-llama/notebookllama": {
+   "self-hosted": {
+    "value": "yes",
+    "quote": "And start exploring the app at `http://localhost:8501/`.",
+    "source": "https://github.com/run-llama/notebookllama/blob/849e221a7e0d01ce5ceb84527335a2950f753f7f/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "launch the Streamlit app",
+    "source": "https://github.com/run-llama/notebookllama/blob/849e221a7e0d01ce5ceb84527335a2950f753f7f/README.md"
+   },
+   "swappable-embeddings-or-databases": {
+    "value": "yes",
+    "quote": "To use a different embedding model, select **\"With Custom Settings\"**",
+    "source": "https://github.com/run-llama/notebookllama/blob/849e221a7e0d01ce5ceb84527335a2950f753f7f/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "First, run the **MCP** server:",
+    "source": "https://github.com/run-llama/notebookllama/blob/849e221a7e0d01ce5ceb84527335a2950f753f7f/README.md"
+   },
+   "runs-with-docker": {
+    "value": "partial",
+    "quote": "This command will start the required Postgres and Jaeger containers.",
+    "source": "https://github.com/run-llama/notebookllama/blob/849e221a7e0d01ce5ceb84527335a2950f753f7f/README.md",
+    "second_check": true
+   }
+  },
+  "panyanyany/Twocast": {
+   "podcast-style-audio-overviews": {
+    "value": "yes",
+    "quote": "Generate 3-5 minute podcasts with one click",
+    "source": "https://github.com/panyanyany/Twocast/blob/b2644ac50f52145d1b364d2a8c70c869425ce007/README.md"
+   },
+   "imports-pdf-or-text-files": {
+    "value": "yes",
+    "quote": "**Document** (doc/pdf/txt)",
+    "source": "https://github.com/panyanyany/Twocast/blob/b2644ac50f52145d1b364d2a8c70c869425ce007/README.md"
+   },
+   "imports-web-pages": {
+    "value": "yes",
+    "quote": "multiple generation methods: **Topic**, **Link**, **Document**",
+    "source": "https://github.com/panyanyany/Twocast/blob/b2644ac50f52145d1b364d2a8c70c869425ce007/README.md"
+   },
+   "imports-office-or-ebook-files": {
+    "value": "yes",
+    "quote": "**Document** (doc/pdf/txt)",
+    "source": "https://github.com/panyanyany/Twocast/blob/b2644ac50f52145d1b364d2a8c70c869425ce007/README.md"
+   },
+   "searches-the-web": {
+    "value": "yes",
+    "quote": "**Search**: Get API Key from [x.ai]",
+    "source": "https://github.com/panyanyany/Twocast/blob/b2644ac50f52145d1b364d2a8c70c869425ce007/README.md"
+   },
+   "generates-summaries-or-outlines": {
+    "value": "yes",
+    "quote": "Podcast content includes: **Audio, Outline, Script**",
+    "source": "https://github.com/panyanyany/Twocast/blob/b2644ac50f52145d1b364d2a8c70c869425ce007/README.md"
+   },
+   "choice-of-voice-engines": {
+    "value": "yes",
+    "quote": "Supports three major platforms: **Fish Audio**, **Minimax**, **Google Gemini**",
+    "source": "https://github.com/panyanyany/Twocast/blob/b2644ac50f52145d1b364d2a8c70c869425ce007/README.md"
+   },
+   "exports-your-work": {
+    "value": "yes",
+    "quote": "⬇️ Downloadable audio",
+    "source": "https://github.com/panyanyany/Twocast/blob/b2644ac50f52145d1b364d2a8c70c869425ce007/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "Method 2: Docker One-Click Start",
+    "source": "https://github.com/panyanyany/Twocast/blob/b2644ac50f52145d1b364d2a8c70c869425ce007/README.md"
+   },
+   "multi-language-support": {
+    "value": "yes",
+    "quote": "🌍 Multi-language support",
+    "source": "https://github.com/panyanyany/Twocast/blob/b2644ac50f52145d1b364d2a8c70c869425ce007/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Method 1: Local Setup",
+    "source": "https://github.com/panyanyany/Twocast/blob/b2644ac50f52145d1b364d2a8c70c869425ce007/README.md"
+   }
+  },
+  "SourceWeft/SourceWeft": {
+   "chat-with-your-documents": {
+    "value": "yes",
+    "quote": "Add sources** by uploading files, pasting URLs, writing notes, or connecting your existing tools.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "answers-cite-sources": {
+    "value": "yes",
+    "quote": "follow citations back to the original material",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "podcast-style-audio-overviews": {
+    "value": "yes",
+    "quote": "Produce reports, presentations, HTML pages, learning guides, comparison tables, audio overviews, and images.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "imports-pdf-or-text-files": {
+    "value": "yes",
+    "quote": "Bring in PDFs, web pages, notes, YouTube",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "imports-web-pages": {
+    "value": "yes",
+    "quote": "Bring in PDFs, web pages, notes, YouTube",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "imports-youtube-videos": {
+    "value": "yes",
+    "quote": "Bring in PDFs, web pages, notes, YouTube, Notion, Google Drive",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "Choose supported model providers and bring your own API keys.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "open-source alternative to ChatGPT and NotebookLM that you can self-host",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "Work through the web app or macOS, Windows, and Linux desktop clients.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Work through the web app or macOS, Windows, and Linux desktop clients.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "mobile-or-cross-device-access": {
+    "value": "yes",
+    "quote": "Access your deployed workstation remotely and return to saved conversations and files across devices.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "searches-the-web": {
+    "value": "yes",
+    "quote": "Extend agents with MCP servers, web search, and web extraction.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "connects-to-cloud-apps": {
+    "value": "yes",
+    "quote": "Notion, Google Drive, Dropbox, GitHub, Linear, Jira, Confluence, Gmail, Slack",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "writing-notes": {
+    "value": "yes",
+    "quote": "uploading files, pasting URLs, writing notes, or connecting your existing tools",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "separate-notebooks-for-projects": {
+    "value": "yes",
+    "quote": "**Create a workspace** for yourself or your team.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "generates-reports-or-study-guides": {
+    "value": "yes",
+    "quote": "Study guides, FAQs, and quiz drafts",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "generates-quizzes": {
+    "value": "yes",
+    "quote": "Study guides, FAQs, and quiz drafts",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "generates-slide-presentations": {
+    "value": "yes",
+    "quote": "use built-in Skills for presentations, HTML pages, images",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "generates-infographics-or-images": {
+    "value": "yes",
+    "quote": "learning guides, comparison tables, audio overviews, and images",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "generates-data-tables": {
+    "value": "yes",
+    "quote": "Comparison tables with a quoted source behind every value, exported to CSV",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "generates-summaries-or-outlines": {
+    "value": "yes",
+    "quote": "built-in Skills for presentations, HTML pages, images, meeting summaries, and learning",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "exports-your-work": {
+    "value": "yes",
+    "quote": "Comparison tables with a quoted source behind every value, exported to CSV",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "custom-generation-prompts": {
+    "value": "yes",
+    "quote": "add custom Skills to reuse your own ways of working",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "creates-web-pages-or-apps": {
+    "value": "yes",
+    "quote": "Produce reports, presentations, HTML pages, learning guides",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "Self-host with Docker",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "multiple-user-accounts": {
+    "value": "yes",
+    "quote": "organize shared workspaces with roles and access controls",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "sharing-with-others": {
+    "value": "yes",
+    "quote": "organize shared workspaces with roles and access controls",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "security-safeguards": {
+    "value": "yes",
+    "quote": "Run approved commands and process files in an isolated, temporary execution environment",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "different-models-per-task": {
+    "value": "yes",
+    "quote": "Configure models for chat and indexing to fit your deployment.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "Delegate research, exploration, planning, and execution to focused sub-agents.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "Extend agents with MCP servers, web search, and web extraction.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "automated-background-tasks": {
+    "value": "yes",
+    "quote": "runs the web app, API, background jobs, database, and file storage",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   }
+  },
+  "theaiautomators/insights-lm-public": {
+   "chat-with-your-documents": {
+    "value": "yes",
+    "quote": "Upload your documents and get instant, context-aware answers.",
+    "source": "https://github.com/theaiautomators/insights-lm-public/blob/76cf9d808056c3b7afac3c1cb9bd180014ff6f64/README.md"
+   },
+   "answers-cite-sources": {
+    "value": "yes",
+    "quote": "**Verifiable Citations:** Jump directly to the source of the information",
+    "source": "https://github.com/theaiautomators/insights-lm-public/blob/76cf9d808056c3b7afac3c1cb9bd180014ff6f64/README.md"
+   },
+   "citations-open-exact-passage": {
+    "value": "yes",
+    "quote": "Jump directly to the source of the information to ensure the AI isn't hallucinating.",
+    "source": "https://github.com/theaiautomators/insights-lm-public/blob/76cf9d808056c3b7afac3c1cb9bd180014ff6f64/README.md"
+   },
+   "podcast-style-audio-overviews": {
+    "value": "yes",
+    "quote": "Create audio summaries and discussions from your source materials, just like in NotebookLM.",
+    "source": "https://github.com/theaiautomators/insights-lm-public/blob/76cf9d808056c3b7afac3c1cb9bd180014ff6f64/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Use local models if you wish.",
+    "source": "https://github.com/theaiautomators/insights-lm-public/blob/76cf9d808056c3b7afac3c1cb9bd180014ff6f64/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "open-source, self-hostable alternative to NotebookLM",
+    "source": "https://github.com/theaiautomators/insights-lm-public/blob/76cf9d808056c3b7afac3c1cb9bd180014ff6f64/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "The frontend app calls the published version of each workflow",
+    "source": "https://github.com/theaiautomators/insights-lm-public/blob/76cf9d808056c3b7afac3c1cb9bd180014ff6f64/README.md"
+   },
+   "guards-against-unsupported-answers": {
+    "value": "yes",
+    "quote": "grounds its responses exclusively in the sources you provide",
+    "source": "https://github.com/theaiautomators/insights-lm-public/blob/76cf9d808056c3b7afac3c1cb9bd180014ff6f64/README.md"
+   },
+   "multiple-user-accounts": {
+    "value": "yes",
+    "quote": "for database, authentication, and storage.",
+    "source": "https://github.com/theaiautomators/insights-lm-public/blob/76cf9d808056c3b7afac3c1cb9bd180014ff6f64/README.md"
+   }
+  },
+  "smallnest/notex": {
+   "chat-with-your-documents": {
+    "value": "yes",
+    "quote": "Ask questions and get answers based on your sources",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "answers-cite-sources": {
+    "value": "yes",
+    "quote": "Responses include references to relevant sources",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "imports-pdf-or-text-files": {
+    "value": "yes",
+    "quote": "Upload PDFs, text files, Markdown, DOCX, HTML documents",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "imports-web-pages": {
+    "value": "yes",
+    "quote": "Supports web pages and video URLs (YouTube, Bilibili)",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "imports-youtube-videos": {
+    "value": "yes",
+    "quote": "video URLs (YouTube, Bilibili with automatic subtitle extraction)",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Ollama runs locally on your machine and is completely free",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "Works with OpenAI, Ollama, and other compatible APIs",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "go run . -server",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "Local SQLite storage, optional cloud backends",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "Open your browser to `http://localhost:8080`",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "imports-audio-or-video": {
+    "value": "yes",
+    "quote": "audio files (MP3, WAV, M4A, etc.), and video URLs",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "transcribes-speech-to-text": {
+    "value": "yes",
+    "quote": "Audio files: MP3, WAV, M4A, AAC, FLAC, OGG, WMA, OPUS (auto-transcribed to text)",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "imports-office-or-ebook-files": {
+    "value": "yes",
+    "quote": "Supported: PDF, TXT, MD, DOCX, HTML",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "pasted-text-as-source": {
+    "value": "yes",
+    "quote": "Enter a title and paste your content",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "separate-notebooks-for-projects": {
+    "value": "yes",
+    "quote": "create intelligent notebooks from your documents",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "generates-reports-or-study-guides": {
+    "value": "yes",
+    "quote": "Generate summaries, FAQs, study guides, outlines, timelines",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "generates-summaries-or-outlines": {
+    "value": "yes",
+    "quote": "Generate summaries, FAQs, study guides, outlines",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "generates-mind-maps": {
+    "value": "yes",
+    "quote": "Visual hierarchical diagram of your sources using Mermaid.js",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "generates-quizzes": {
+    "value": "yes",
+    "quote": "Assessment questions with answer key",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "generates-infographics-or-images": {
+    "value": "yes",
+    "quote": "Create beautiful, hand-drawn style infographics from your content",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "custom-generation-prompts": {
+    "value": "yes",
+    "quote": "Or use the custom prompt field for any other transformation.",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "You can also use compatible OpenAI APIs like Azure OpenAI or other providers",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "swappable-embeddings-or-databases": {
+    "value": "yes",
+    "quote": "Options: sqlite, memory, supabase, postgres, redis",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   },
+   "customizable-retrieval-pipeline": {
+    "value": "yes",
+    "quote": "MAX_SOURCES=5 # Maximum sources to retrieve for context",
+    "source": "https://github.com/smallnest/notex/blob/be5469be6974376df9e9b24793b61407e1ec318a/README.md"
+   }
+  },
+  "theaiautomators/insights-lm-local-package": {
+   "chat-with-your-documents": {
+    "value": "yes",
+    "quote": "Upload PDFs, text files, and audio files to get instant, context-aware answers",
+    "source": "https://github.com/theaiautomators/insights-lm-local-package/blob/5eabf72ff727ff613e546cde752abb9ef863c7e8/README.md"
+   },
+   "answers-cite-sources": {
+    "value": "yes",
+    "quote": "Jump directly to the source of the information within your documents",
+    "source": "https://github.com/theaiautomators/insights-lm-local-package/blob/5eabf72ff727ff613e546cde752abb9ef863c7e8/README.md"
+   },
+   "citations-open-exact-passage": {
+    "value": "yes",
+    "quote": "Jump directly to the source of the information within your documents to verify",
+    "source": "https://github.com/theaiautomators/insights-lm-local-package/blob/5eabf72ff727ff613e546cde752abb9ef863c7e8/README.md"
+   },
+   "imports-pdf-or-text-files": {
+    "value": "yes",
+    "quote": "Upload PDFs, text files, and audio files",
+    "source": "https://github.com/theaiautomators/insights-lm-local-package/blob/5eabf72ff727ff613e546cde752abb9ef863c7e8/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "work with local models for inference, embeddings, transcription, and text-to-speech",
+    "source": "https://github.com/theaiautomators/insights-lm-local-package/blob/5eabf72ff727ff613e546cde752abb9ef863c7e8/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "run a **fully local, private, and self-hosted** version",
+    "source": "https://github.com/theaiautomators/insights-lm-local-package/blob/5eabf72ff727ff613e546cde752abb9ef863c7e8/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "Your data never leaves your machine.",
+    "source": "https://github.com/theaiautomators/insights-lm-local-package/blob/5eabf72ff727ff613e546cde752abb9ef863c7e8/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "Access the InsightsLM frontend (usually at `http://localhost:3010`).",
+    "source": "https://github.com/theaiautomators/insights-lm-local-package/blob/5eabf72ff727ff613e546cde752abb9ef863c7e8/README.md"
+   },
+   "imports-audio-or-video": {
+    "value": "yes",
+    "quote": "Upload PDFs, text files, and audio files",
+    "source": "https://github.com/theaiautomators/insights-lm-local-package/blob/5eabf72ff727ff613e546cde752abb9ef863c7e8/README.md"
+   },
+   "transcribes-speech-to-text": {
+    "value": "yes",
+    "quote": "Transcribe audio files using a local Whisper container.",
+    "source": "https://github.com/theaiautomators/insights-lm-local-package/blob/5eabf72ff727ff613e546cde752abb9ef863c7e8/README.md"
+   },
+   "pasted-text-as-source": {
+    "value": "yes",
+    "quote": "when uploading documents, pasting text, or submitting links",
+    "source": "https://github.com/theaiautomators/insights-lm-local-package/blob/5eabf72ff727ff613e546cde752abb9ef863c7e8/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "run your own AI research assistant completely offline",
+    "source": "https://github.com/theaiautomators/insights-lm-local-package/blob/5eabf72ff727ff613e546cde752abb9ef863c7e8/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "All services run locally in Docker containers.",
+    "source": "https://github.com/theaiautomators/insights-lm-local-package/blob/5eabf72ff727ff613e546cde752abb9ef863c7e8/README.md"
+   },
+   "multiple-user-accounts": {
+    "value": "yes",
+    "quote": "Create a user in your local Supabase dashboard (under Authentication) to log in.",
+    "source": "https://github.com/theaiautomators/insights-lm-local-package/blob/5eabf72ff727ff613e546cde752abb9ef863c7e8/README.md"
+   },
+   "reads-scanned-pages": {
+    "value": "no",
+    "quote": "This system doesn't currently perform OCR on documents",
+    "source": "https://github.com/theaiautomators/insights-lm-local-package/blob/5eabf72ff727ff613e546cde752abb9ef863c7e8/README.md",
+    "second_check": true
+   }
+  },
+  "tom1030507/OpenNotebookLM": {
+   "chat-with-your-documents": {
+    "value": "yes",
+    "quote": "Ask questions about your sources, check the cited passages",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "answers-cite-sources": {
+    "value": "yes",
+    "quote": "Stream answers, ask follow-up questions, choose sources, and open inline citations",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "citations-open-exact-passage": {
+    "value": "yes",
+    "quote": "open inline citations at their supporting passage",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "podcast-style-audio-overviews": {
+    "value": "yes",
+    "quote": "Choose **Deep dive**, **Brief**, **Critique**, or **Debate**, set the length",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "imports-pdf-or-text-files": {
+    "value": "yes",
+    "quote": "`.pdf`, `.docx`, `.pptx`, `.xlsx`, `.epub`, `.txt`, `.md`",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "imports-web-pages": {
+    "value": "yes",
+    "quote": "import web pages, PDF URLs, YouTube videos or playlists",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "imports-youtube-videos": {
+    "value": "yes",
+    "quote": "Single videos, playlists, or batches of URLs; transcripts first",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "a local server such as Ollama",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "Use Claude, OpenAI, another OpenAI-compatible provider, or a local server such as Ollama.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "A self-hosted alternative to Google NotebookLM.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "Documents, extracted text, embeddings, conversations, and notes stay in local storage.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "Browser requests use the same-origin `/api` path, which Next.js proxies to the backend.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "mobile-or-cross-device-access": {
+    "value": "yes",
+    "quote": "open sources and Studio in drawers on smaller screens",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "imports-audio-or-video": {
+    "value": "yes",
+    "quote": "`.mp3`, `.m4a`, `.wav`, `.ogg`, `.webm`, `.flac`; transcribed locally with Whisper",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "transcribes-speech-to-text": {
+    "value": "yes",
+    "quote": "transcribed locally with Whisper",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "imports-office-or-ebook-files": {
+    "value": "yes",
+    "quote": "`.pdf`, `.docx`, `.pptx`, `.xlsx`, `.epub`, `.txt`, `.md`",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "reads-scanned-pages": {
+    "value": "yes",
+    "quote": "local OCR also handles scanned PDF pages",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "pasted-text-as-source": {
+    "value": "yes",
+    "quote": "Add a title and text directly from the Add Source dialog",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "searches-the-web": {
+    "value": "yes",
+    "quote": "discover web sources through an optional search provider",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "syncs-folders-or-repositories": {
+    "value": "yes",
+    "quote": "Periodic imports from an administrator-approved server directory; originals stay in place",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "writing-notes": {
+    "value": "yes",
+    "quote": "Write and edit notes, save cited answers and Studio outputs",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "separate-notebooks-for-projects": {
+    "value": "yes",
+    "quote": "Create a project and choose **Add Source**.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "searches-across-your-library": {
+    "value": "yes",
+    "quote": "Search source passages across accessible projects",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "guards-against-unsupported-answers": {
+    "value": "yes",
+    "quote": "Potentially unsupported citations are flagged for review.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "generates-reports-or-study-guides": {
+    "value": "yes",
+    "quote": "Generate cited reports in briefing, study guide, FAQ, timeline, or custom formats",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "generates-summaries-or-outlines": {
+    "value": "yes",
+    "quote": "Get an overview, suggested questions, and guides for individual sources.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "generates-mind-maps": {
+    "value": "yes",
+    "quote": "mind maps; two-host audio; narrated slides; and tables with cited cells",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "generates-flashcards": {
+    "value": "yes",
+    "quote": "Generate flashcards and quizzes from selected sources.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "generates-quizzes": {
+    "value": "yes",
+    "quote": "Generate flashcards and quizzes from selected sources.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "generates-slide-presentations": {
+    "value": "yes",
+    "quote": "Play a narrated walkthrough, move between scenes, and export the displayed summary as `.pptx`",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "generates-data-tables": {
+    "value": "yes",
+    "quote": "narrated slides; and tables with cited cells",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "podcast-script-or-speaker-control": {
+    "value": "yes",
+    "quote": "set the length, and optionally focus the hosts on a question",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "exports-your-work": {
+    "value": "yes",
+    "quote": "Notes, individually or in bulk | Markdown, PDF, DOCX",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "custom-generation-prompts": {
+    "value": "yes",
+    "quote": "Customize focus, audience, and length.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "docker compose up -d --build",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "multiple-user-accounts": {
+    "value": "yes",
+    "quote": "Add an existing account by username or email.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "sharing-with-others": {
+    "value": "yes",
+    "quote": "grant viewer or editor access",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "multi-language-support": {
+    "value": "yes",
+    "quote": "Set the chat role, custom instructions, answer length, and output language.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "security-safeguards": {
+    "value": "yes",
+    "quote": "Copy each key when it is shown; the server stores only its hash.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "set it to the provider's OpenAI-compatible base URL",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "customizable-chat-behavior": {
+    "value": "yes",
+    "quote": "Set the chat role, custom instructions, answer length, and output language.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "Create personal API keys for scripts.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "automated-background-tasks": {
+    "value": "yes",
+    "quote": "Source processing runs in a durable background queue",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "themes-or-shortcuts": {
+    "value": "yes",
+    "quote": "Use light or dark mode, collapse workspace panels",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   },
+   "usage-analytics": {
+    "value": "yes",
+    "quote": "Configured administrators can inspect server-wide usage and estimated costs.",
+    "source": "https://github.com/tom1030507/OpenNotebookLM/blob/c1f78f9d304d9d0eb4f96588da4d2803eac8f4e7/README.md"
+   }
+  },
+  "open-biz/OpenBookLM": {
+   "podcast-style-audio-overviews": {
+    "value": "yes",
+    "quote": "Create and share educational podcasts",
+    "source": "https://github.com/open-biz/OpenBookLM/blob/52ae476377a032ac0a7c71e9811119078fc51010/README.md"
+   },
+   "imports-pdf-or-text-files": {
+    "value": "yes",
+    "quote": "heavy text-to-audio and PDF parsing tasks are handled by a Python backend",
+    "source": "https://github.com/open-biz/OpenBookLM/blob/52ae476377a032ac0a7c71e9811119078fc51010/README.md"
+   },
+   "imports-web-pages": {
+    "value": "yes",
+    "quote": "Add Sources: Upload URLs, documents, or other study materials",
+    "source": "https://github.com/open-biz/OpenBookLM/blob/52ae476377a032ac0a7c71e9811119078fc51010/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "Integration with various AI models",
+    "source": "https://github.com/open-biz/OpenBookLM/blob/52ae476377a032ac0a7c71e9811119078fc51010/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "To get a local copy up and running, follow these steps.",
+    "source": "https://github.com/open-biz/OpenBookLM/blob/52ae476377a032ac0a7c71e9811119078fc51010/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "Users can access the site and utilize \"Guest Mode\"",
+    "source": "https://github.com/open-biz/OpenBookLM/blob/52ae476377a032ac0a7c71e9811119078fc51010/README.md"
+   },
+   "writing-notes": {
+    "value": "yes",
+    "quote": "Use the AI-powered interface to take and organize notes",
+    "source": "https://github.com/open-biz/OpenBookLM/blob/52ae476377a032ac0a7c71e9811119078fc51010/README.md"
+   },
+   "separate-notebooks-for-projects": {
+    "value": "yes",
+    "quote": "Start by creating a new notebook for your study topic",
+    "source": "https://github.com/open-biz/OpenBookLM/blob/52ae476377a032ac0a7c71e9811119078fc51010/README.md"
+   },
+   "multiple-user-accounts": {
+    "value": "yes",
+    "quote": "they can easily sign in via GitHub to unlock higher limits and persistent storage",
+    "source": "https://github.com/open-biz/OpenBookLM/blob/52ae476377a032ac0a7c71e9811119078fc51010/README.md"
+   },
+   "sharing-with-others": {
+    "value": "yes",
+    "quote": "Our platform empowers users to create and share interactive, audio-based courses",
+    "source": "https://github.com/open-biz/OpenBookLM/blob/52ae476377a032ac0a7c71e9811119078fc51010/README.md"
+   },
+   "multi-language-support": {
+    "value": "yes",
+    "quote": "Multilingual text-to-audio generation using Suno bark",
+    "source": "https://github.com/open-biz/OpenBookLM/blob/52ae476377a032ac0a7c71e9811119078fc51010/README.md"
+   },
+   "usable-without-an-account": {
+    "value": "partial",
+    "quote": "Guest users are assigned temporary identities using cookies and receive a limited pool of credits",
+    "source": "https://github.com/open-biz/OpenBookLM/blob/52ae476377a032ac0a7c71e9811119078fc51010/README.md",
+    "second_check": true
+   },
+   "runs-with-docker": {
+    "value": "partial",
+    "quote": "Docker & Docker Compose (for DB and Redis)",
+    "source": "https://github.com/open-biz/OpenBookLM/blob/52ae476377a032ac0a7c71e9811119078fc51010/README.md",
+    "second_check": true
+   }
+  },
+  "PndaMan/cortex": {
+   "chat-with-your-documents": {
+    "value": "yes",
+    "quote": "Ask questions across a subject and get answers backed by your own sources.",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "answers-cite-sources": {
+    "value": "yes",
+    "quote": "answers cite inline as `⟦source · location⟧`",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "podcast-style-audio-overviews": {
+    "value": "yes",
+    "quote": "two-host, podcast-style spoken walkthroughs, rendered to real audio via cloud TTS",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "imports-pdf-or-text-files": {
+    "value": "yes",
+    "quote": "PDF, PPTX, DOCX, plain text/Markdown, web pages, YouTube, audio recordings",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "imports-web-pages": {
+    "value": "yes",
+    "quote": "plain text/Markdown, web pages, YouTube, audio recordings",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "imports-youtube-videos": {
+    "value": "yes",
+    "quote": "web pages, YouTube, audio recordings, and images via vision-model OCR",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "point at a local **Ollama** / custom OpenAI-compatible endpoint",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "Gemini, OpenRouter, OpenAI, Claude, or local Ollama",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "your sources, embeddings, and generated study material live in a local database on your machine",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "a desktop study OS for serious learners",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "mobile-or-cross-device-access": {
+    "value": "yes",
+    "quote": "a live-sync service (instant cross-device deltas over WebSocket)",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "imports-audio-or-video": {
+    "value": "yes",
+    "quote": "web pages, YouTube, audio recordings, and images",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "transcribes-speech-to-text": {
+    "value": "yes",
+    "quote": "a **lecture recorder** with a near-real-time live transcript",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "imports-office-or-ebook-files": {
+    "value": "yes",
+    "quote": "DOCX/PPTX **text ingests natively with no tools**",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "reads-scanned-pages": {
+    "value": "yes",
+    "quote": "images via vision-model OCR — **including photographed handwritten notes**",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "searches-the-web": {
+    "value": "yes",
+    "quote": "**Web mode** 🌐 pulls in live web results",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "connects-to-cloud-apps": {
+    "value": "yes",
+    "quote": "Moodle deadlines/exams are pre-scheduled as local alerts on your phone",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "writing-notes": {
+    "value": "yes",
+    "quote": "an **automatic lecture summary** saved to Notes after every recording",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "separate-notebooks-for-projects": {
+    "value": "yes",
+    "quote": "into a clean **Subjects → Topics → Sources** hierarchy",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "searches-across-your-library": {
+    "value": "yes",
+    "quote": "**Global semantic search** (`Ctrl+K`) across notes, sources, transcripts, events, and materials",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "generates-reports-or-study-guides": {
+    "value": "yes",
+    "quote": "**Cheatsheets** — exhaustive, exam-focused, completeness-checked synthesis",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "generates-summaries-or-outlines": {
+    "value": "yes",
+    "quote": "an **automatic lecture summary** saved to Notes after every recording",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "generates-mind-maps": {
+    "value": "yes",
+    "quote": "**Mind maps** — hierarchical concept maps.",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "generates-flashcards": {
+    "value": "yes",
+    "quote": "**Flashcards** with **FSRS spaced repetition**",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "generates-quizzes": {
+    "value": "yes",
+    "quote": "**Quizzes** — multiple-choice with explanations.",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "generates-infographics-or-images": {
+    "value": "yes",
+    "quote": "**Infographics** — detailed HTML posters with a **timeline of events**",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "exports-your-work": {
+    "value": "yes",
+    "quote": "**Anki `.apkg` import _and_ export** for flashcard decks, **PDF export**",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "custom-generation-prompts": {
+    "value": "yes",
+    "quote": "Every generator accepts an optional **custom prompt**",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "point at a local **Ollama** / custom OpenAI-compatible endpoint",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "different-models-per-task": {
+    "value": "yes",
+    "quote": "Assign a provider/model to each task (chat, cheatsheet, flashcards, quiz, audio, embeddings)",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "swappable-embeddings-or-databases": {
+    "value": "yes",
+    "quote": "Assign a provider/model to each task (chat, cheatsheet, flashcards, quiz, audio, embeddings)",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "study-planning-tools": {
+    "value": "yes",
+    "quote": "track exams and assignments, with a deadline study checklist",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "automated-background-tasks": {
+    "value": "yes",
+    "quote": "closing the window keeps ingest/generation/music running behind a tray icon",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "themes-or-shortcuts": {
+    "value": "yes",
+    "quote": "**10 themes** and live re-skinning",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "usage-analytics": {
+    "value": "yes",
+    "quote": "**Insights** — a study-analytics dashboard",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md"
+   },
+   "generates-slide-presentations": {
+    "value": "partial",
+    "quote": "**Slideshows** — presentation outlines.",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md",
+    "second_check": true
+   },
+   "runs-with-docker": {
+    "value": "partial",
+    "quote": "folder has a `docker compose` stack that runs SearXNG",
+    "source": "https://github.com/PndaMan/cortex/blob/1589a0bc853f2ef2ddb22b191b29c7635cc264ea/README.md",
+    "second_check": true
+   }
+  },
+  "robzilla1738/Memorwise": {
+   "chat-with-your-documents": {
+    "value": "yes",
+    "quote": "**Chat with your documents** — RAG-powered Q&A with source citations",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "answers-cite-sources": {
+    "value": "yes",
+    "quote": "RAG-powered Q&A with source citations",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "podcast-style-audio-overviews": {
+    "value": "yes",
+    "quote": "Generate a podcast-style multi-speaker discussion from your documents",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "imports-pdf-or-text-files": {
+    "value": "yes",
+    "quote": "Drop in PDFs, images, audio, video, URLs, or YouTube links.",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "imports-web-pages": {
+    "value": "yes",
+    "quote": "Paste any web URL into the URL input",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "imports-youtube-videos": {
+    "value": "yes",
+    "quote": "Paste a YouTube link (transcript is pulled automatically)",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "use whatever combination makes sense for you: - **Chat** — Any provider (e.g., OpenAI GPT-5.4, Claude, local Ollama model)",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "**8 LLM providers** — Ollama, OpenAI, Anthropic, Gemini, Groq, Mistral, OpenRouter, LM Studio",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Memorwise runs locally, but imported content is still treated as untrusted.",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "All your data stays local in `.memorwise/` at the project root",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "starts the server, and opens your browser to **http://localhost:4747**",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "imports-audio-or-video": {
+    "value": "yes",
+    "quote": "Drop in PDFs, images, audio, video, URLs, or YouTube links.",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "transcribes-speech-to-text": {
+    "value": "yes",
+    "quote": "Audio and video are transcribed with Whisper.",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "imports-office-or-ebook-files": {
+    "value": "yes",
+    "quote": "PDF, DOCX, XLSX, images (OCR), audio/video (Whisper), URLs, YouTube",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "pasted-text-as-source": {
+    "value": "yes",
+    "quote": "list, add URL, add text, delete, get content",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "writing-notes": {
+    "value": "yes",
+    "quote": "**Notes** — Markdown editor with backlinks and templates",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "separate-notebooks-for-projects": {
+    "value": "yes",
+    "quote": "create a notebook, add sources, and start chatting",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "generates-reports-or-study-guides": {
+    "value": "yes",
+    "quote": "Flashcards, quizzes, study guides, and summaries, all saved per notebook",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "generates-summaries-or-outlines": {
+    "value": "yes",
+    "quote": "Flashcards, quizzes, study guides, and summaries, all saved per notebook",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "generates-flashcards": {
+    "value": "yes",
+    "quote": "Flashcards, quizzes, study guides, and summaries",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "generates-quizzes": {
+    "value": "yes",
+    "quote": "Flashcards, quizzes, study guides, and summaries",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "choice-of-voice-engines": {
+    "value": "yes",
+    "quote": "**Text-to-Speech** — OpenAI voices or Kokoro (local, free)",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "exports-your-work": {
+    "value": "yes",
+    "quote": "| Export | full notebook export |",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "usable-without-an-account": {
+    "value": "yes",
+    "quote": "All data lives on your machine. No cloud. No account.",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "security-safeguards": {
+    "value": "yes",
+    "quote": "URL imports only fetch public `http` or `https` addresses.",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "different-models-per-task": {
+    "value": "yes",
+    "quote": "Different models for chat, embeddings, transcription, and TTS",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "swappable-embeddings-or-databases": {
+    "value": "yes",
+    "quote": "**Embeddings** — Local model recommended (e.g., Ollama `nomic-embed-text`)",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "Memorwise ships with an MCP server",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md"
+   },
+   "desktop-app": {
+    "value": "partial",
+    "quote": "waits for it to be ready, then opens your browser",
+    "source": "https://github.com/robzilla1738/Memorwise/blob/20dceeae3b3ba583aa00d1837de54ed575cdaed7/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

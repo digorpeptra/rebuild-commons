@@ -1,0 +1,1581 @@
+{
+ "software": "Lavalink",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "lavalink-v4-compatible",
+   "name": "Lavalink v4 compatible",
+   "group": "Lavalink and API"
+  },
+  {
+   "id": "runs-without-java",
+   "name": "Runs without Java",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "reads-lavalink-config",
+   "name": "Reads Lavalink config",
+   "group": "Lavalink and API"
+  },
+  {
+   "id": "plays-youtube",
+   "name": "Plays YouTube",
+   "group": "Sources"
+  },
+  {
+   "id": "handles-youtube-bot-checks",
+   "name": "Handles YouTube bot checks",
+   "group": "Sources"
+  },
+  {
+   "id": "youtube-account-sign-in",
+   "name": "YouTube account sign-in",
+   "group": "Sources"
+  },
+  {
+   "id": "plays-spotify-links",
+   "name": "Plays Spotify links",
+   "group": "Sources"
+  },
+  {
+   "id": "plays-soundcloud",
+   "name": "Plays SoundCloud",
+   "group": "Sources"
+  },
+  {
+   "id": "discord-dave-encryption",
+   "name": "Discord DAVE encryption",
+   "group": "Playback and voice"
+  },
+  {
+   "id": "session-resuming",
+   "name": "Session resuming",
+   "group": "Lavalink and API"
+  },
+  {
+   "id": "plugin-support",
+   "name": "Plugin support",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "audio-effect-filters",
+   "name": "Audio effect filters",
+   "group": "Audio processing"
+  },
+  {
+   "id": "equalizer",
+   "name": "Equalizer",
+   "group": "Audio processing"
+  },
+  {
+   "id": "volume-control",
+   "name": "Volume control",
+   "group": "Audio processing"
+  },
+  {
+   "id": "plays-web-streams",
+   "name": "Plays web streams",
+   "group": "Sources"
+  },
+  {
+   "id": "plays-local-files",
+   "name": "Plays local files",
+   "group": "Sources"
+  },
+  {
+   "id": "plays-deezer",
+   "name": "Plays Deezer",
+   "group": "Sources"
+  },
+  {
+   "id": "plays-jiosaavn",
+   "name": "Plays JioSaavn",
+   "group": "Sources"
+  },
+  {
+   "id": "more-music-services",
+   "name": "More music services",
+   "group": "Sources"
+  },
+  {
+   "id": "plays-video-or-social-sites",
+   "name": "Plays video or social sites",
+   "group": "Sources"
+  },
+  {
+   "id": "mirrors-unplayable-tracks",
+   "name": "Mirrors unplayable tracks",
+   "group": "Sources"
+  },
+  {
+   "id": "ip-rotation-or-proxy",
+   "name": "IP rotation or proxy",
+   "group": "Sources"
+  },
+  {
+   "id": "lyrics-retrieval",
+   "name": "Lyrics retrieval",
+   "group": "Playback and voice"
+  },
+  {
+   "id": "sponsorblock-support",
+   "name": "SponsorBlock support",
+   "group": "Playback and voice"
+  },
+  {
+   "id": "crossfade-between-tracks",
+   "name": "Crossfade between tracks",
+   "group": "Audio processing"
+  },
+  {
+   "id": "gapless-playback",
+   "name": "Gapless playback",
+   "group": "Audio processing"
+  },
+  {
+   "id": "track-seeking",
+   "name": "Track seeking",
+   "group": "Playback and voice"
+  },
+  {
+   "id": "playback-events",
+   "name": "Playback events",
+   "group": "Lavalink and API"
+  },
+  {
+   "id": "docker-support",
+   "name": "Docker support",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "prebuilt-or-standalone-binaries",
+   "name": "Prebuilt or standalone binaries",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "flexible-configuration",
+   "name": "Flexible configuration",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "api-authentication",
+   "name": "API authentication",
+   "group": "Operations and security"
+  },
+  {
+   "id": "prometheus-metrics",
+   "name": "Prometheus metrics",
+   "group": "Operations and security"
+  },
+  {
+   "id": "status-endpoints",
+   "name": "Status endpoints",
+   "group": "Operations and security"
+  },
+  {
+   "id": "multi-node-scaling",
+   "name": "Multi-node scaling",
+   "group": "Operations and security"
+  },
+  {
+   "id": "separate-worker-processes",
+   "name": "Separate worker processes",
+   "group": "Operations and security"
+  },
+  {
+   "id": "works-without-ffmpeg",
+   "name": "Works without FFmpeg",
+   "group": "Audio processing"
+  },
+  {
+   "id": "opus-passthrough",
+   "name": "Opus passthrough",
+   "group": "Audio processing"
+  },
+  {
+   "id": "decodes-many-audio-formats",
+   "name": "Decodes many audio formats",
+   "group": "Audio processing"
+  },
+  {
+   "id": "loudness-normalization",
+   "name": "Loudness normalization",
+   "group": "Audio processing"
+  },
+  {
+   "id": "layered-audio-mixing",
+   "name": "Layered audio mixing",
+   "group": "Audio processing"
+  },
+  {
+   "id": "stutter-protection",
+   "name": "Stutter protection",
+   "group": "Playback and voice"
+  },
+  {
+   "id": "standalone-discord-audio-server",
+   "name": "Standalone Discord audio server",
+   "group": "Lavalink and API"
+  },
+  {
+   "id": "remote-control-api",
+   "name": "Remote control API",
+   "group": "Lavalink and API"
+  },
+  {
+   "id": "usable-as-code-library",
+   "name": "Usable as code library",
+   "group": "Lavalink and API"
+  },
+  {
+   "id": "encrypted-voice-transport",
+   "name": "Encrypted voice transport",
+   "group": "Playback and voice"
+  },
+  {
+   "id": "text-to-speech",
+   "name": "Text-to-speech",
+   "group": "Sources"
+  },
+  {
+   "id": "built-for-internet-radio",
+   "name": "Built for internet radio",
+   "group": "Sources"
+  },
+  {
+   "id": "extended-playlist-loading",
+   "name": "Extended playlist loading",
+   "group": "Sources"
+  },
+  {
+   "id": "caches-track-lookups",
+   "name": "Caches track lookups",
+   "group": "Sources"
+  },
+  {
+   "id": "shared-source-credentials",
+   "name": "Shared source credentials",
+   "group": "Sources"
+  },
+  {
+   "id": "extra-track-information",
+   "name": "Extra track information",
+   "group": "Playback and voice"
+  },
+  {
+   "id": "receives-voice-audio",
+   "name": "Receives voice audio",
+   "group": "Playback and voice"
+  },
+  {
+   "id": "audio-download-mode",
+   "name": "Audio download mode",
+   "group": "Playback and voice"
+  },
+  {
+   "id": "no-bot-token-needed",
+   "name": "No bot token needed",
+   "group": "Playback and voice"
+  },
+  {
+   "id": "changes-without-restart",
+   "name": "Changes without restart",
+   "group": "Operations and security"
+  },
+  {
+   "id": "admin-management-tools",
+   "name": "Admin management tools",
+   "group": "Operations and security"
+  },
+  {
+   "id": "network-protection-features",
+   "name": "Network protection features",
+   "group": "Operations and security"
+  },
+  {
+   "id": "logging-or-error-reporting",
+   "name": "Logging or error reporting",
+   "group": "Operations and security"
+  },
+  {
+   "id": "built-in-maintenance-tools",
+   "name": "Built-in maintenance tools",
+   "group": "Operations and security"
+  },
+  {
+   "id": "extra-deployment-templates",
+   "name": "Extra deployment templates",
+   "group": "Setup and hosting"
+  }
+ ],
+ "answers": {
+  "PerformanC/NodeLink": {
+   "lavalink-v4-compatible": {
+    "value": "yes",
+    "quote": "its standard HTTP and WebSocket interface is compatible with the Lavalink v4 protocol",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "runs-without-java": {
+    "value": "yes",
+    "quote": "NodeLink runs on Node.js and the default server port is 3000",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "Put your own `config.ts` or `config.js` and optional `plugins/` in the working directory.",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "audio-effect-filters": {
+    "value": "yes",
+    "quote": "19 filter implementations, layered audio mixing, ducking, fades and transition components.",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "plays-web-streams": {
+    "value": "yes",
+    "quote": "Direct HTTP passthrough keeps upstream range handling.",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "more-music-services": {
+    "value": "yes",
+    "quote": "52 source modules are present in the repository, with 49 enabled in the default configuration.",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "mirrors-unplayable-tracks": {
+    "value": "yes",
+    "quote": "others resolve metadata and delegate audio retrieval",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "lyrics-retrieval": {
+    "value": "yes",
+    "quote": "lyrics, chapters, music meaning, SponsorBlock, incoming voice frames",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "sponsorblock-support": {
+    "value": "yes",
+    "quote": "lyrics, chapters, music meaning, SponsorBlock, incoming voice frames",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "docker run -d --name nodelink -p 3000:3000 ghcr.io/performanc/nodelink:latest",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "prebuilt-or-standalone-binaries": {
+    "value": "yes",
+    "quote": "Build a standalone executable with Bun AOT",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "flexible-configuration": {
+    "value": "yes",
+    "quote": "To adjust sources, filters, workers, authentication or the listening address, take a look at the [Configuration Guide]",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "api-authentication": {
+    "value": "yes",
+    "quote": "Session routes and Discord WebSocket upgrades return HTTP 404 after authentication.",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "Prometheus metrics and a built-in profiler interface for inspecting the running server.",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "separate-worker-processes": {
+    "value": "yes",
+    "quote": "in cluster mode, NodeLink distributes playback across workers.",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "works-without-ffmpeg": {
+    "value": "yes",
+    "quote": "The production runtime does not depend on FFmpeg.",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "decodes-many-audio-formats": {
+    "value": "yes",
+    "quote": "decoding paths for Opus, AAC, MP3, FLAC, Ogg Vorbis, WAV/PCM and ALAC",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "layered-audio-mixing": {
+    "value": "yes",
+    "quote": "19 filter implementations, layered audio mixing, ducking, fades",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "standalone-discord-audio-server": {
+    "value": "yes",
+    "quote": "NodeLink is a standalone audio server built around the Node.js ecosystem.",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "remote-control-api": {
+    "value": "yes",
+    "quote": "Your application connects directly to NodeLink through its HTTP API or WebSocket gateway.",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "extra-track-information": {
+    "value": "yes",
+    "quote": "lyrics, chapters, music meaning, SponsorBlock",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "receives-voice-audio": {
+    "value": "yes",
+    "quote": "SponsorBlock, incoming voice frames, YouTube live chat and stream access endpoints.",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "audio-download-mode": {
+    "value": "yes",
+    "quote": "restart NodeLink to serve downloads with Discord player processing disabled",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   },
+   "built-in-maintenance-tools": {
+    "value": "yes",
+    "quote": "a built-in profiler interface for inspecting the running server",
+    "source": "https://github.com/PerformanC/NodeLink/blob/266bd72b05706a56b4e23859858a35d6bf320c5e/README.md"
+   }
+  },
+  "HearthAudio/Hearth": {
+   "runs-without-java": {
+    "value": "yes",
+    "quote": "Hearth is a LavaLink Alternative written in Rust.",
+    "source": "https://github.com/HearthAudio/Hearth/blob/8c76d96bafd1ac204ca742a6cd61228e1eaaf1b3/README.md"
+   },
+   "multi-node-scaling": {
+    "value": "yes",
+    "quote": "Hearth is designed from the ground up for massive scale and is horizontaly scalable.",
+    "source": "https://github.com/HearthAudio/Hearth/blob/8c76d96bafd1ac204ca742a6cd61228e1eaaf1b3/README.md"
+   },
+   "usable-as-code-library": {
+    "value": "yes",
+    "quote": "easy to integrate into your project with a native Rust client library",
+    "source": "https://github.com/HearthAudio/Hearth/blob/8c76d96bafd1ac204ca742a6cd61228e1eaaf1b3/README.md"
+   },
+   "plays-soundcloud": {
+    "value": "no",
+    "quote": "We are planning tons of new features to make Hearth even better!",
+    "source": "https://github.com/HearthAudio/Hearth/blob/8c76d96bafd1ac204ca742a6cd61228e1eaaf1b3/README.md",
+    "second_check": true
+   },
+   "audio-effect-filters": {
+    "value": "no",
+    "quote": "We are planning tons of new features to make Hearth even better!",
+    "source": "https://github.com/HearthAudio/Hearth/blob/8c76d96bafd1ac204ca742a6cd61228e1eaaf1b3/README.md",
+    "second_check": true
+   }
+  },
+  "bongodevs/Kairo": {
+   "lavalink-v4-compatible": {
+    "value": "yes",
+    "quote": "It implements the Lavalink v4 REST and WebSocket protocol",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "runs-without-java": {
+    "value": "yes",
+    "quote": "Kairo is a Rust-based audio node for Discord bots.",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "plays-youtube": {
+    "value": "yes",
+    "quote": "service supports YouTube client paths that need signature resolution or PO tokens",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "handles-youtube-bot-checks": {
+    "value": "yes",
+    "quote": "supports YouTube client paths that need signature resolution or PO tokens",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "plays-spotify-links": {
+    "value": "yes",
+    "quote": "Spotify and other metadata-only sources need a playable provider configured under `sources.mirror.providers`.",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "audio-effect-filters": {
+    "value": "yes",
+    "quote": "Audio sources, filters, crossfade, lyrics, and optional Prometheus metrics",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "plays-web-streams": {
+    "value": "yes",
+    "quote": "the generic HTTP source is enabled",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "mirrors-unplayable-tracks": {
+    "value": "yes",
+    "quote": "metadata-only sources need a playable provider configured under `sources.mirror.providers`",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "lyrics-retrieval": {
+    "value": "yes",
+    "quote": "Audio sources, filters, crossfade, lyrics, and optional Prometheus metrics",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "crossfade-between-tracks": {
+    "value": "yes",
+    "quote": "Audio sources, filters, crossfade, lyrics, and optional Prometheus metrics",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "Docker image: `ghcr.io/bongodevs/kairo`",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "prebuilt-or-standalone-binaries": {
+    "value": "yes",
+    "quote": "Latest release binaries for Linux, macOS, and Windows",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "flexible-configuration": {
+    "value": "yes",
+    "quote": "Kairo reads the config path from the first command-line argument, then `KAIRO_CONFIG`, then `config.toml`.",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "api-authentication": {
+    "value": "yes",
+    "quote": "use the password from `lavalink.server.password`",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "The Prometheus endpoint is disabled by default; when enabled, it is served at `/metrics`",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "status-endpoints": {
+    "value": "yes",
+    "quote": "For a quick check, request the node info endpoint",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "standalone-discord-audio-server": {
+    "value": "yes",
+    "quote": "Kairo is a Rust-based audio node for Discord bots.",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "remote-control-api": {
+    "value": "yes",
+    "quote": "It implements the Lavalink v4 REST and WebSocket protocol",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "shared-source-credentials": {
+    "value": "yes",
+    "quote": "[keys-api] can provide shared credentials for supported sources.",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   },
+   "logging-or-error-reporting": {
+    "value": "yes",
+    "quote": "optional file logging can use the mounted `./logs` directory",
+    "source": "https://github.com/bongodevs/Kairo/blob/a5979b8e86a6340d60e13ce0fa50b162d21d9b2d/README.md"
+   }
+  },
+  "CrateHost-in/CrateLink": {
+   "lavalink-v4-compatible": {
+    "value": "yes",
+    "quote": "A standalone, Lavalink v4-compatible Discord audio node written in Rust.",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "runs-without-java": {
+    "value": "yes",
+    "quote": "implements the [Lavalink v4] REST and WebSocket specification as a single native binary",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "plays-youtube": {
+    "value": "yes",
+    "quote": "local files, YouTube (`ytsearch:` / `ytmsearch:` + SABR/`yt-dlp` fallback), SoundCloud",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "plays-soundcloud": {
+    "value": "yes",
+    "quote": "YouTube (`ytsearch:` / `ytmsearch:` + SABR/`yt-dlp` fallback), SoundCloud, Bandcamp, JioSaavn",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "audio-effect-filters": {
+    "value": "yes",
+    "quote": "karaoke, timescale, tremolo, vibrato, rotation, distortion, channel mix, low/high-pass",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "equalizer": {
+    "value": "yes",
+    "quote": "an identity-bypass `FilterChain` (volume, 15-band EQ",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "volume-control": {
+    "value": "yes",
+    "quote": "an identity-bypass `FilterChain` (volume, 15-band EQ",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "plays-local-files": {
+    "value": "yes",
+    "quote": "Pooled HTTP/2 keep-alive streaming with range-request seeking, local files",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "plays-jiosaavn": {
+    "value": "yes",
+    "quote": "SoundCloud, Bandcamp, JioSaavn, Flowery TTS",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "more-music-services": {
+    "value": "yes",
+    "quote": "SoundCloud, Bandcamp, JioSaavn, Flowery TTS",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "mirrors-unplayable-tracks": {
+    "value": "yes",
+    "quote": "Flowery TTS, mirror resolution, and an in-memory TTL `LoadCache`.",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "ip-rotation-or-proxy": {
+    "value": "yes",
+    "quote": "IPv4/IPv6 `RoutePlanner` supporting `RotateOnBan`, `LoadBalance`, `NanoSwitch`, and `RotatingNanoSwitch`.",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "lyrics-retrieval": {
+    "value": "yes",
+    "quote": "Synced and plain lyrics via LRCLIB with LRC/word-timing parsing",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "sponsorblock-support": {
+    "value": "yes",
+    "quote": "Structured logging, SponsorBlock segment skipping, and optional Prometheus metrics",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "crossfade-between-tracks": {
+    "value": "yes",
+    "quote": "linear and 4-point Hermite resampling, crossfade/gapless transitions",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "gapless-playback": {
+    "value": "yes",
+    "quote": "linear and 4-point Hermite resampling, crossfade/gapless transitions",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "track-seeking": {
+    "value": "yes",
+    "quote": "Play, seek, pause, filter, or update voice state",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "playback-events": {
+    "value": "yes",
+    "quote": "Lavalink v4 WebSocket event and stats stream",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "cp config.example.toml config.toml docker compose up -d",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "flexible-configuration": {
+    "value": "yes",
+    "quote": "First CLI argument (`cratelink /path/to/config.toml`) 2. `CRATELINK_CONFIG` environment variable",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "api-authentication": {
+    "value": "yes",
+    "quote": "curl -H \"Authorization: your-password\" http://127.0.0.1:2333/v4/info",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "optional Prometheus metrics (`/metrics`)",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "status-endpoints": {
+    "value": "yes",
+    "quote": "Active players, CPU load, memory, and frame statistics",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "decodes-many-audio-formats": {
+    "value": "yes",
+    "quote": "Multi-format decoding via Symphonia, 48 kHz stereo Opus encoding",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "loudness-normalization": {
+    "value": "yes",
+    "quote": "channel mix, low/high-pass, normalization, echo",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "standalone-discord-audio-server": {
+    "value": "yes",
+    "quote": "A standalone, Lavalink v4-compatible Discord audio node written in Rust.",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "remote-control-api": {
+    "value": "yes",
+    "quote": "implements the [Lavalink v4] REST and WebSocket specification",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "encrypted-voice-transport": {
+    "value": "yes",
+    "quote": "zero-allocation in-place RTP encryption (`aead_xchacha20_poly1305_rtpsize`, `aead_aes256_gcm_rtpsize`",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "SoundCloud, Bandcamp, JioSaavn, Flowery TTS",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "caches-track-lookups": {
+    "value": "yes",
+    "quote": "mirror resolution, and an in-memory TTL `LoadCache`.",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   },
+   "logging-or-error-reporting": {
+    "value": "yes",
+    "quote": "Structured logging, SponsorBlock segment skipping",
+    "source": "https://github.com/CrateHost-in/CrateLink/blob/721da367d4bd51106f89e98ecd68a521bba3b80e/README.md"
+   }
+  },
+  "Feralthedogg/Lixi": {
+   "lavalink-v4-compatible": {
+    "value": "yes",
+    "quote": "**Lixi** is a Lavalink v4-compatible audio server built with Elixir/OTP",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "discord-dave-encryption": {
+    "value": "yes",
+    "quote": "The Voice sender applies DAVE and transport encryption at send time.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "session-resuming": {
+    "value": "yes",
+    "quote": "Lavalink v4 REST, WebSocket events, track encoding, and session resume.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "BEAM plugin packages with source/HTTP callbacks and version leases.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "audio-effect-filters": {
+    "value": "yes",
+    "quote": "karaoke, timescale, tremolo, vibrato, rotation, distortion, channelMix, and lowPass filters.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "equalizer": {
+    "value": "yes",
+    "quote": "Volume, equalizer, karaoke, timescale, tremolo",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "volume-control": {
+    "value": "yes",
+    "quote": "Volume, equalizer, karaoke, timescale, tremolo",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "plays-local-files": {
+    "value": "yes",
+    "quote": "WAV PCM, MP3, and WebM/Opus playback from allowed local files or finite HTTP resources.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "crossfade-between-tracks": {
+    "value": "yes",
+    "quote": "ready-next playback, AutoMix transitions and Sound Check.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "track-seeking": {
+    "value": "yes",
+    "quote": "WebM probing and seeking scan the source; the 10-second open deadline applies.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "playback-events": {
+    "value": "yes",
+    "quote": "Sessions, playback events, updates, and resume",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "api-authentication": {
+    "value": "yes",
+    "quote": "Use the password directly in `Authorization`, without `Bearer`.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "status-endpoints": {
+    "value": "yes",
+    "quote": "`/health/live`, `/health/ready` | Liveness and readiness",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "separate-worker-processes": {
+    "value": "yes",
+    "quote": "A separate Rust process decodes media, applies filters, and produces Opus frames.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "loudness-normalization": {
+    "value": "yes",
+    "quote": "ready-next playback, AutoMix transitions and Sound Check.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "standalone-discord-audio-server": {
+    "value": "yes",
+    "quote": "Lavalink v4-compatible audio server built with Elixir/OTP",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "remote-control-api": {
+    "value": "yes",
+    "quote": "Lixi receives its Voice connection information through the Lavalink API",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "encrypted-voice-transport": {
+    "value": "yes",
+    "quote": "The Voice sender applies DAVE and transport encryption at send time.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "no-bot-token-needed": {
+    "value": "yes",
+    "quote": "Lixi receives its Voice connection information through the Lavalink API and does not require a bot token.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "changes-without-restart": {
+    "value": "yes",
+    "quote": "Compatible live BEAM patches, rollback, drain, and readiness checks.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "admin-management-tools": {
+    "value": "yes",
+    "quote": "`/v4/lixi/*` | Admin management API",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md"
+   },
+   "plays-web-streams": {
+    "value": "partial",
+    "quote": "Built-in sources support finite WAV PCM, MP3, and mono/stereo WebM/Opus.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md",
+    "second_check": true
+   },
+   "ip-rotation-or-proxy": {
+    "value": "no",
+    "quote": "Java JAR plugins, and an active RoutePlanner are not included.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md",
+    "second_check": true
+   },
+   "extra-deployment-templates": {
+    "value": "partial",
+    "quote": "the supplied Linux/Kubernetes deployment examples remain unverified.",
+    "source": "https://github.com/Feralthedogg/Lixi/blob/50429faa1b443dda54581e498f662d176a3810b7/README.md",
+    "second_check": true
+   }
+  },
+  "meomaybe/rustlink": {
+   "lavalink-v4-compatible": {
+    "value": "yes",
+    "quote": "compatible with standard Lavalink v4 clients",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "runs-without-java": {
+    "value": "yes",
+    "quote": "built from the ground up with zero JVM, zero Node.js, zero `yt-dlp`",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "plays-youtube": {
+    "value": "yes",
+    "quote": "YouTube (`youtube.com`, `youtu.be`, `music.youtube.com`, playlists, mixes, `ytsearch:`, `ytmsearch:`)",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "handles-youtube-bot-checks": {
+    "value": "yes",
+    "quote": "Compiles & caches YouTube integrity tokens at startup and mints content-bound `poToken`s",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "youtube-account-sign-in": {
+    "value": "yes",
+    "quote": "YouTube Multi-Client + TV OAuth2 + Native SABR/UMP",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "plays-spotify-links": {
+    "value": "yes",
+    "quote": "Spotify metadata mirroring (`open.spotify.com` tracks, albums, playlists)",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "plays-soundcloud": {
+    "value": "yes",
+    "quote": "SoundCloud (`soundcloud.com`, `scsearch:`)",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "discord-dave-encryption": {
+    "value": "yes",
+    "quote": "AEAD XChaCha20-Poly1305 / AES-256-GCM RTP encryption, and Discord **DAVE** E2EE",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "audio-effect-filters": {
+    "value": "yes",
+    "quote": "`timescale`, `karaoke`, `tremolo`, `vibrato`, `rotation`/8D, `lowPass`, `distortion`, `channelMix`",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "equalizer": {
+    "value": "yes",
+    "quote": "`volume`, 15-band `equalizer`, `timescale`",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "volume-control": {
+    "value": "yes",
+    "quote": "when any filter is enabled (`volume`, 15-band `equalizer`",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "plays-web-streams": {
+    "value": "yes",
+    "quote": "HLS `.m3u8`, Direct HTTP streams, and Local files",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "plays-local-files": {
+    "value": "yes",
+    "quote": "HLS `.m3u8`, Direct HTTP streams, and Local files",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "playback-events": {
+    "value": "yes",
+    "quote": "Events (`TrackStartEvent`, `TrackEndEvent`, `TrackExceptionEvent`, `TrackStuckEvent`, `WebSocketClosedEvent`",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "flexible-configuration": {
+    "value": "yes",
+    "quote": "# Optional environment variables: # SERVER_ADDRESS=0.0.0.0 # SERVER_PORT=2333",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "status-endpoints": {
+    "value": "yes",
+    "quote": "`/version`, `/v4/info`, `/v4/stats`",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "opus-passthrough": {
+    "value": "yes",
+    "quote": "Streams 48 kHz WebM Opus & Ogg Opus directly from demuxer to UDP pacer without decoding/re-encoding.",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "stutter-protection": {
+    "value": "yes",
+    "quote": "Dedicated OS-thread 20ms pacing loop fed by lock-free `rtrb` SPSC ring buffers.",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "standalone-discord-audio-server": {
+    "value": "yes",
+    "quote": "as a **standalone Lavalink v4 HTTP/WebSocket node** (`rustlink-server`)",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "remote-control-api": {
+    "value": "yes",
+    "quote": "Standalone HTTP/WebSocket v4 server",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "usable-as-code-library": {
+    "value": "yes",
+    "quote": "Run **Rustlink** either **in-process** (zero REST/WS loopback overhead directly inside your Rust Discord bot)",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   },
+   "encrypted-voice-transport": {
+    "value": "yes",
+    "quote": "AEAD XChaCha20-Poly1305 / AES-256-GCM RTP encryption",
+    "source": "https://github.com/meomaybe/rustlink/blob/f762afa67f4a2ee0de1a6f81e2eebe8690e3432d/README.md"
+   }
+  },
+  "titanxdevz/cinder": {
+   "lavalink-v4-compatible": {
+    "value": "yes",
+    "quote": "A standalone audio sending node compatible with the Lavalink v4 API, written in Rust.",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "runs-without-java": {
+    "value": "yes",
+    "quote": "Sends Discord voice audio directly without requiring a JVM or `yt-dlp`.",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "plays-youtube": {
+    "value": "yes",
+    "quote": "Built-in YouTube InnerTube (search, videos, playlists, Radio mix) without `yt-dlp`",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "plays-spotify-links": {
+    "value": "yes",
+    "quote": "| Spotify | `spsearch:` | `open.spotify.com`, `spotify:` | Optional client credentials; oEmbed fallback |",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "plays-soundcloud": {
+    "value": "yes",
+    "quote": "Built-in JioSaavn, Deezer, Spotify, SoundCloud, and HTTP sources",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "discord-dave-encryption": {
+    "value": "yes",
+    "quote": "Support for [DAVE] E2EE via `davey`",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "session-resuming": {
+    "value": "yes",
+    "quote": "Lavalink v4 REST API, WebSocket, session resuming, and binary track codec (v1/v2/v3)",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "audio-effect-filters": {
+    "value": "yes",
+    "quote": "Volume, 15-band equalizer, stereo-linked limiter, and built-in filter presets",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "equalizer": {
+    "value": "yes",
+    "quote": "Volume, 15-band equalizer, stereo-linked limiter",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "volume-control": {
+    "value": "yes",
+    "quote": "Volume, 15-band equalizer, stereo-linked limiter, and built-in filter presets",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "plays-web-streams": {
+    "value": "yes",
+    "quote": "| HTTP | — | `http://`, `https://` | SSRF-guarded by default |",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "plays-deezer": {
+    "value": "yes",
+    "quote": "| Deezer | `dzsearch:` | `deezer.com` | Public API with ISRC, no key |",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "plays-jiosaavn": {
+    "value": "yes",
+    "quote": "| JioSaavn | `jssearch:` | `jiosaavn.com`, `saavn.com` | Public JSON API, no key |",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "lyrics-retrieval": {
+    "value": "yes",
+    "quote": "SponsorBlock segment API helper and LRCLIB synced lyrics endpoint",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "sponsorblock-support": {
+    "value": "yes",
+    "quote": "SponsorBlock segment API helper and LRCLIB synced lyrics endpoint",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "track-seeking": {
+    "value": "yes",
+    "quote": "Seeking and Lavalink v4 event system",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "playback-events": {
+    "value": "yes",
+    "quote": "Lavalink v4 event system (`TrackStart`, `TrackEnd`, `TrackException`, `TrackStuck`, `WebSocketClosed`)",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "Docker image and `cinder doctor` diagnostics",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "flexible-configuration": {
+    "value": "yes",
+    "quote": "See [`cinder.example.toml`] for all options. Environment variables override file values",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "api-authentication": {
+    "value": "yes",
+    "quote": "`CINDER_PASSWORD` — admin password (required, non-empty)",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "Prometheus metrics (`/metrics`)",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "status-endpoints": {
+    "value": "yes",
+    "quote": "The implemented Lavalink wire version is reported via `GET /version` (`4.0.8`).",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "works-without-ffmpeg": {
+    "value": "yes",
+    "quote": "`ffmpeg` is optional at runtime",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "opus-passthrough": {
+    "value": "yes",
+    "quote": "Native Symphonia + Rubato + `libopus` audio pipeline with Opus passthrough",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "loudness-normalization": {
+    "value": "yes",
+    "quote": "Set `normalize_volume = true` under `[lavalink]` for gradual RMS gain adjustment",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "standalone-discord-audio-server": {
+    "value": "yes",
+    "quote": "A standalone audio sending node compatible with the Lavalink v4 API",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "remote-control-api": {
+    "value": "yes",
+    "quote": "Lavalink v4 REST API, WebSocket, session resuming",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "usable-as-code-library": {
+    "value": "yes",
+    "quote": "Library users can implement `cinder::sources::matching::MatchPlugin` and call `matching::register` once before serving.",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "encrypted-voice-transport": {
+    "value": "yes",
+    "quote": "Support for [DAVE] E2EE via `davey`",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "changes-without-restart": {
+    "value": "yes",
+    "quote": "Reload configuration without restarting using `POST /v4/config/reload` with the admin password.",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "admin-management-tools": {
+    "value": "yes",
+    "quote": "Multi-tenant API keys (`[[tenants]]`) and live config reload",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "network-protection-features": {
+    "value": "yes",
+    "quote": "HTTP SSRF protection (`allow_private_http = false` by default)",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "built-in-maintenance-tools": {
+    "value": "yes",
+    "quote": "doctor Check config, libopus, DNS, DAVE, and SSRF guard",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "extra-deployment-templates": {
+    "value": "yes",
+    "quote": "The optional [systemd unit] uses `/usr/local/bin/cinder`",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md"
+   },
+   "gapless-playback": {
+    "value": "partial",
+    "quote": "The worker can continue on the next frame if preparation finishes in time.",
+    "source": "https://github.com/titanxdevz/cinder/blob/95444e7115e0cd0d9362c6efd2a1dade38ec62eb/README.md",
+    "second_check": true
+   }
+  },
+  "thinnguyendev/Lavalink-Rust": {
+   "lavalink-v4-compatible": {
+    "value": "yes",
+    "quote": "It keeps the Lavalink v4 REST/WebSocket protocol, session resumption, player API",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "runs-without-java": {
+    "value": "yes",
+    "quote": "A native Rust rewrite of [Lavalink v4] (the Java/Kotlin audio sending node).",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "reads-lavalink-config": {
+    "value": "yes",
+    "quote": "YAML configuration compatible with the Java `application.yml`, plus environment variable overrides",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "plays-youtube": {
+    "value": "yes",
+    "quote": "Native YouTube client built on `innertube-rs`",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "handles-youtube-bot-checks": {
+    "value": "yes",
+    "quote": "reduce the \"Sign in to confirm you're not a bot\" error, connect a YouTube account",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "youtube-account-sign-in": {
+    "value": "yes",
+    "quote": "YouTube account authentication via OAuth TV device flow, browser cookies, `visitorData` and `poToken`",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "plays-soundcloud": {
+    "value": "yes",
+    "quote": "native source managers for SoundCloud (tracks, playlists, search)",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "discord-dave-encryption": {
+    "value": "yes",
+    "quote": "Discord DAVE end-to-end encryption through `davey`",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "session-resuming": {
+    "value": "yes",
+    "quote": "Sessions, resumable sessions, event queue replay and player updates",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "Native plugin C ABI (`src/plugins.rs`, example in `examples/native_plugin`)",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "audio-effect-filters": {
+    "value": "yes",
+    "quote": "All built-in filters: `volume`, `equalizer`, `karaoke`, `timescale`, `tremolo`, `vibrato`, `distortion`",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "equalizer": {
+    "value": "yes",
+    "quote": "All built-in filters: `volume`, `equalizer`, `karaoke`, `timescale`",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "volume-control": {
+    "value": "yes",
+    "quote": "Player features: play/stop, pause, seek, volume, end-time markers",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "plays-web-streams": {
+    "value": "yes",
+    "quote": "Native media probing and decoding with `symphonia` (local files, HTTP, HLS master/media playlists, live refresh",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "plays-local-files": {
+    "value": "yes",
+    "quote": "Native media probing and decoding with `symphonia` (local files, HTTP",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "more-music-services": {
+    "value": "yes",
+    "quote": "Bandcamp (tracks, albums)",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "plays-video-or-social-sites": {
+    "value": "yes",
+    "quote": "Twitch (live, VOD, clips), Vimeo (progressive/non-DRM streams) and NicoNico (DOMAND HLS)",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "ip-rotation-or-proxy": {
+    "value": "yes",
+    "quote": "Route planner status/free APIs and outbound IP selection for HTTP/media clients",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "track-seeking": {
+    "value": "yes",
+    "quote": "Player features: play/stop, pause, seek, volume",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "playback-events": {
+    "value": "yes",
+    "quote": "stuck detection, track start/end/exception/stuck events and `WebSocketClosedEvent`",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "docker build -t lavalink-rust .",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "flexible-configuration": {
+    "value": "yes",
+    "quote": "YAML configuration compatible with the Java `application.yml`, plus environment variable overrides",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "api-authentication": {
+    "value": "yes",
+    "quote": "REST returns `401` when the `Authorization` header is missing and `403` when it is wrong",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "optional Prometheus `/metrics`",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "status-endpoints": {
+    "value": "yes",
+    "quote": "Stats (memory, CPU, uptime, players, frame stats), `/v4/info`, `/version`",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "works-without-ffmpeg": {
+    "value": "yes",
+    "quote": "No external `ffmpeg`, `ffprobe` or `yt-dlp` binaries are used.",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "decodes-many-audio-formats": {
+    "value": "yes",
+    "quote": "Native media probing and decoding with `symphonia` (local files, HTTP, HLS master/media playlists",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "standalone-discord-audio-server": {
+    "value": "yes",
+    "quote": "Lavalink is a send-only audio node",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "remote-control-api": {
+    "value": "yes",
+    "quote": "Lavalink v4 REST API and WebSocket server",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "encrypted-voice-transport": {
+    "value": "yes",
+    "quote": "`aead_aes256_gcm_rtpsize` and `aead_xchacha20_poly1305_rtpsize` encryption",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "logging-or-error-reporting": {
+    "value": "yes",
+    "quote": "Optional Sentry error reporting when `sentry.dsn` / `SENTRY_DSN` is set",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md"
+   },
+   "receives-voice-audio": {
+    "value": "no",
+    "quote": "DAVE media decryption of inbound voice is not used** because Lavalink is a send-only audio node",
+    "source": "https://github.com/thinnguyendev/Lavalink-Rust/blob/c45121aa8251e8130322574837bbcad6b567a779/README.md",
+    "second_check": true
+   }
+  },
+  "Nikhil309-dev/Kizunalink": {
+   "runs-without-java": {
+    "value": "yes",
+    "quote": "A Rust server binary without a JVM or garbage collector",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "plays-youtube": {
+    "value": "yes",
+    "quote": "YouTube needs no account for most playback",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "handles-youtube-bot-checks": {
+    "value": "yes",
+    "quote": "datacenter IPs are blocked (\"Sign in to confirm you're not a bot\" / HTTP 403). There are two fixes",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "youtube-account-sign-in": {
+    "value": "yes",
+    "quote": "the console prints a link and a code to approve on a **burner** Google account",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "plays-spotify-links": {
+    "value": "yes",
+    "quote": "| YouTube | Spotify | Apple Music |",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "plays-soundcloud": {
+    "value": "yes",
+    "quote": "| Deezer | SoundCloud | Tidal |",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "discord-dave-encryption": {
+    "value": "yes",
+    "quote": "Voice gateway transport, RTP encryption, and DAVE integration through the patched `davey` crate",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "session-resuming": {
+    "value": "yes",
+    "quote": "Resumption support and bounded event queues",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "audio-effect-filters": {
+    "value": "yes",
+    "quote": "| Timescale | Tempo and pitch processing | | Karaoke | Center-channel cancellation | | Reverb | Reverberation effect |",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "equalizer": {
+    "value": "yes",
+    "quote": "| Equalizer | 15-band frequency shaping |",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "plays-web-streams": {
+    "value": "yes",
+    "quote": "| HTTP URLs | Local files | |",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "plays-local-files": {
+    "value": "yes",
+    "quote": "| HTTP URLs | Local files | |",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "plays-deezer": {
+    "value": "yes",
+    "quote": "| Deezer | SoundCloud | Tidal |",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "plays-jiosaavn": {
+    "value": "yes",
+    "quote": "| JioSaavn | Gaana | Mixcloud |",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "more-music-services": {
+    "value": "yes",
+    "quote": "| Qobuz | Amazon Music | Anghami |",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "plays-video-or-social-sites": {
+    "value": "yes",
+    "quote": "| TikTok | Tumblr | Newgrounds |",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "mirrors-unplayable-tracks": {
+    "value": "yes",
+    "quote": "Integrated sources and metadata-to-audio mirror matching",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "ip-rotation-or-proxy": {
+    "value": "yes",
+    "quote": "Configure `sources.youtube.proxy` where appropriate.",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "lyrics-retrieval": {
+    "value": "yes",
+    "quote": "Concurrent providers with synced and unsynced results",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "sponsorblock-support": {
+    "value": "yes",
+    "quote": "Segment lookup, automatic skipping, and events",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "playback-events": {
+    "value": "yes",
+    "quote": "Lavalink v4-style REST control and WebSocket events",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "docker compose up -d --build",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "prebuilt-or-standalone-binaries": {
+    "value": "yes",
+    "quote": "The recommended asset is `kizunalink-linux-x86_64-musl` (fully static",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "flexible-configuration": {
+    "value": "yes",
+    "quote": "`AUDIUM_CONFIG_PATH` selects an explicit configuration path.",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "api-authentication": {
+    "value": "yes",
+    "quote": "`server.authorization` is the shared secret every REST and WebSocket client must send.",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "Health probe, authenticated Prometheus metrics, TLS configuration, and per-IP rate limiting",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "status-endpoints": {
+    "value": "yes",
+    "quote": "`/health` is unauthenticated by design (for orchestrator probes).",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "layered-audio-mixing": {
+    "value": "yes",
+    "quote": "Decoding, stereo resampling, DSP, mixing, and Opus encoding",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "standalone-discord-audio-server": {
+    "value": "yes",
+    "quote": "A standalone audio node designed for **Lavalink v4 clients**",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "remote-control-api": {
+    "value": "yes",
+    "quote": "Lavalink v4-style REST control and WebSocket events",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "encrypted-voice-transport": {
+    "value": "yes",
+    "quote": "encodes Opus, and sends encrypted voice packets to Discord",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "| Google TTS | Flowery TTS | LazyPy TTS |",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "network-protection-features": {
+    "value": "yes",
+    "quote": "TLS configuration, and per-IP rate limiting",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "logging-or-error-reporting": {
+    "value": "yes",
+    "quote": "The Compose setup mounts `config.toml` read-only, persists logs in a named volume",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "extra-deployment-templates": {
+    "value": "yes",
+    "quote": "import [`pterodactyl/egg-audium-binary.json`] , and start",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md"
+   },
+   "lavalink-v4-compatible": {
+    "value": "partial",
+    "quote": "Successful CI checks do not establish complete client compatibility, source availability, or production readiness.",
+    "source": "https://github.com/Nikhil309-dev/Kizunalink/blob/148b85aa8b1d2d6bb0933de2ea8b230f503e9cdb/README.md",
+    "second_check": true
+   }
+  },
+  "BreathFM/aerolink": {
+   "lavalink-v4-compatible": {
+    "value": "yes",
+    "quote": "It speaks the Lavalink v4 protocol, so your bot keeps its client",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md"
+   },
+   "plays-web-streams": {
+    "value": "yes",
+    "quote": "plays 24/7 internet radio (Icecast, AzuraCast, any `http(s)` stream)",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md"
+   },
+   "built-for-internet-radio": {
+    "value": "yes",
+    "quote": "A Lavalink replacement built for Discord radio bots.",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md"
+   },
+   "volume-control": {
+    "value": "yes",
+    "quote": "Guilds at a lower volume (e.g. 50 %) | encoded per guild | **one encode per volume level**, shared",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md"
+   },
+   "stutter-protection": {
+    "value": "yes",
+    "quote": "Every station plays from a steady buffer 4 s behind live, in exact real time.",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md"
+   },
+   "gapless-playback": {
+    "value": "yes",
+    "quote": "**Gapless track changes** on chained Ogg streams (AzuraCast, Liquidsoap).",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md"
+   },
+   "opus-passthrough": {
+    "value": "yes",
+    "quote": "**Opus stations at 100 % go straight through** to Discord, without decoding or re-encoding.",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "image: ghcr.io/breathfm/aerolink:latest",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md"
+   },
+   "api-authentication": {
+    "value": "yes",
+    "quote": "NODE_PASSWORD: ${AEROLINK_PASSWORD:?set me} # required",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md"
+   },
+   "status-endpoints": {
+    "value": "yes",
+    "quote": "curl http://localhost:2333/v4/health # 200 = ready",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md"
+   },
+   "session-resuming": {
+    "value": "yes",
+    "quote": "Reconnect, resume and node failover keep working.",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md"
+   },
+   "standalone-discord-audio-server": {
+    "value": "yes",
+    "quote": "It plays 24/7 internet radio (Icecast, AzuraCast, any `http(s)` stream) to many servers at once",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md"
+   },
+   "remote-control-api": {
+    "value": "yes",
+    "quote": "Load a station with `/v4/loadtracks?identifier=https://…` and play it like any Lavalink track.",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md"
+   },
+   "plays-youtube": {
+    "value": "no",
+    "quote": "Only `http(s)` streams: no YouTube & co., plugins, filters or seeking.",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md",
+    "second_check": true
+   },
+   "plugin-support": {
+    "value": "no",
+    "quote": "no YouTube & co., plugins, filters or seeking.",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md",
+    "second_check": true
+   },
+   "audio-effect-filters": {
+    "value": "no",
+    "quote": "no YouTube & co., plugins, filters or seeking.",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md",
+    "second_check": true
+   },
+   "track-seeking": {
+    "value": "no",
+    "quote": "no YouTube & co., plugins, filters or seeking.",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md",
+    "second_check": true
+   },
+   "plays-spotify-links": {
+    "value": "no",
+    "quote": "**Keep Lavalink** for YouTube, Spotify, search, seeking and filters.",
+    "source": "https://github.com/BreathFM/aerolink/blob/07950b5fdd25ed237b41f00e11dfd5f6c814a713/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

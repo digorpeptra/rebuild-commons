@@ -1,0 +1,1624 @@
+{
+ "software": "WinDirStat",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Platforms"
+  },
+  {
+   "id": "treemap-view",
+   "name": "Treemap view",
+   "group": "Views"
+  },
+  {
+   "id": "fast-ntfs-table-scan",
+   "name": "Fast NTFS table scan",
+   "group": "Scanning"
+  },
+  {
+   "id": "folder-tree-view",
+   "name": "Folder tree view",
+   "group": "Find and list"
+  },
+  {
+   "id": "file-type-breakdown",
+   "name": "File type breakdown",
+   "group": "Find and list"
+  },
+  {
+   "id": "colour-coded-map",
+   "name": "Colour-coded map",
+   "group": "Views"
+  },
+  {
+   "id": "finds-duplicate-files",
+   "name": "Finds duplicate files",
+   "group": "Find and list"
+  },
+  {
+   "id": "lists-largest-files",
+   "name": "Lists largest files",
+   "group": "Find and list"
+  },
+  {
+   "id": "deletes-to-trash",
+   "name": "Deletes to Trash",
+   "group": "Cleanup"
+  },
+  {
+   "id": "permanent-deletion",
+   "name": "Permanent deletion",
+   "group": "Cleanup"
+  },
+  {
+   "id": "parallel-scanning",
+   "name": "Parallel scanning",
+   "group": "Scanning"
+  },
+  {
+   "id": "shows-size-on-disk",
+   "name": "Shows size on disk",
+   "group": "Scanning"
+  },
+  {
+   "id": "shows-free-space",
+   "name": "Shows free space",
+   "group": "Scanning"
+  },
+  {
+   "id": "counts-hard-links-once",
+   "name": "Counts hard links once",
+   "group": "Scanning"
+  },
+  {
+   "id": "file-search",
+   "name": "File search",
+   "group": "Find and list"
+  },
+  {
+   "id": "zoomable-folder-navigation",
+   "name": "Zoomable folder navigation",
+   "group": "Views"
+  },
+  {
+   "id": "runs-on-macos",
+   "name": "Runs on macOS",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Platforms"
+  },
+  {
+   "id": "portable-version",
+   "name": "Portable version",
+   "group": "Platforms"
+  },
+  {
+   "id": "choose-what-to-scan",
+   "name": "Choose what to scan",
+   "group": "Scanning"
+  },
+  {
+   "id": "scan-exclusion-filters",
+   "name": "Scan exclusion filters",
+   "group": "Scanning"
+  },
+  {
+   "id": "reports-unreadable-folders",
+   "name": "Reports unreadable folders",
+   "group": "Scanning"
+  },
+  {
+   "id": "controls-scan-boundaries",
+   "name": "Controls scan boundaries",
+   "group": "Scanning"
+  },
+  {
+   "id": "scans-several-drives-together",
+   "name": "Scans several drives together",
+   "group": "Scanning"
+  },
+  {
+   "id": "pauses-scans",
+   "name": "Pauses scans",
+   "group": "Scanning"
+  },
+  {
+   "id": "live-scan-progress",
+   "name": "Live scan progress",
+   "group": "Scanning"
+  },
+  {
+   "id": "refreshes-scan-results",
+   "name": "Refreshes scan results",
+   "group": "Scanning"
+  },
+  {
+   "id": "scans-remote-storage",
+   "name": "Scans remote storage",
+   "group": "Scanning"
+  },
+  {
+   "id": "inspects-archives-or-backups",
+   "name": "Inspects archives or backups",
+   "group": "Scanning"
+  },
+  {
+   "id": "protects-important-files",
+   "name": "Protects important files",
+   "group": "Cleanup"
+  },
+  {
+   "id": "reviews-before-cleanup",
+   "name": "Reviews before cleanup",
+   "group": "Cleanup"
+  },
+  {
+   "id": "opens-in-file-manager",
+   "name": "Opens in file manager",
+   "group": "Interface"
+  },
+  {
+   "id": "file-action-menu",
+   "name": "File action menu",
+   "group": "Interface"
+  },
+  {
+   "id": "shows-item-details",
+   "name": "Shows item details",
+   "group": "Views"
+  },
+  {
+   "id": "sortable-file-table",
+   "name": "Sortable file table",
+   "group": "Find and list"
+  },
+  {
+   "id": "saves-scan-results",
+   "name": "Saves scan results",
+   "group": "Automation and export"
+  },
+  {
+   "id": "exports-reports",
+   "name": "Exports reports",
+   "group": "Automation and export"
+  },
+  {
+   "id": "moves-files-elsewhere",
+   "name": "Moves files elsewhere",
+   "group": "Cleanup"
+  },
+  {
+   "id": "windows-system-cleanup",
+   "name": "Windows system cleanup",
+   "group": "Cleanup"
+  },
+  {
+   "id": "custom-cleanup-commands",
+   "name": "Custom cleanup commands",
+   "group": "Cleanup"
+  },
+  {
+   "id": "cleans-app-junk",
+   "name": "Cleans app junk",
+   "group": "Cleanup"
+  },
+  {
+   "id": "cleans-developer-caches",
+   "name": "Cleans developer caches",
+   "group": "Cleanup"
+  },
+  {
+   "id": "manages-local-ai-models",
+   "name": "Manages local AI models",
+   "group": "Cleanup"
+  },
+  {
+   "id": "compresses-files",
+   "name": "Compresses files",
+   "group": "Cleanup"
+  },
+  {
+   "id": "compares-past-scans",
+   "name": "Compares past scans",
+   "group": "Find and list"
+  },
+  {
+   "id": "charts-beyond-treemaps",
+   "name": "Charts beyond treemaps",
+   "group": "Views"
+  },
+  {
+   "id": "adjustable-view-detail",
+   "name": "Adjustable view detail",
+   "group": "Views"
+  },
+  {
+   "id": "graphical-desktop-app",
+   "name": "Graphical desktop app",
+   "group": "Platforms"
+  },
+  {
+   "id": "command-line-use",
+   "name": "Command-line use",
+   "group": "Automation and export"
+  },
+  {
+   "id": "terminal-interface",
+   "name": "Terminal interface",
+   "group": "Platforms"
+  },
+  {
+   "id": "web-interface",
+   "name": "Web interface",
+   "group": "Platforms"
+  },
+  {
+   "id": "automation-or-ai-integration",
+   "name": "Automation or AI integration",
+   "group": "Automation and export"
+  },
+  {
+   "id": "keeps-your-data-private",
+   "name": "Keeps your data private",
+   "group": "Interface"
+  },
+  {
+   "id": "customisable-remembered-layout",
+   "name": "Customisable remembered layout",
+   "group": "Interface"
+  },
+  {
+   "id": "colour-themes",
+   "name": "Colour themes",
+   "group": "Interface"
+  },
+  {
+   "id": "multiple-interface-languages",
+   "name": "Multiple interface languages",
+   "group": "Interface"
+  },
+  {
+   "id": "keyboard-shortcuts",
+   "name": "Keyboard shortcuts",
+   "group": "Interface"
+  },
+  {
+   "id": "tracks-cleanup-progress",
+   "name": "Tracks cleanup progress",
+   "group": "Cleanup"
+  },
+  {
+   "id": "updates-itself-automatically",
+   "name": "Updates itself automatically",
+   "group": "Platforms"
+  },
+  {
+   "id": "sound-effects",
+   "name": "Sound effects",
+   "group": "Interface"
+  }
+ ],
+ "answers": {
+  "adileo/squirreldisk": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "For macOS, Windows and Linux. Free.",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "For macOS, Windows and Linux. Free.",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "For macOS, Windows and Linux. Free.",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "Portable mode (Windows and Linux)",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "treemap-view": {
+    "value": "yes",
+    "quote": "Prefer boxes to rings? Switch to the treemap in Settings",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "charts-beyond-treemaps": {
+    "value": "yes",
+    "quote": "Every folder becomes a slice of a colourful sunburst, sized by the space it takes.",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "colour-coded-map": {
+    "value": "yes",
+    "quote": "Every folder becomes a slice of a colourful sunburst",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "live-scan-progress": {
+    "value": "yes",
+    "quote": "The chart builds up live while the scan runs",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "zoomable-folder-navigation": {
+    "value": "yes",
+    "quote": "Click a slice to zoom in, click the centre to go back.",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "lists-largest-files": {
+    "value": "yes",
+    "quote": "the side list shows what's inside, biggest first",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "yes",
+    "quote": "move everything to the Trash, delete it for good",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "permanent-deletion": {
+    "value": "yes",
+    "quote": "move everything to the Trash, delete it for good",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "moves-files-elsewhere": {
+    "value": "yes",
+    "quote": "copy it to an external drive or to the cloud first",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "tracks-cleanup-progress": {
+    "value": "yes",
+    "quote": "A progress view keeps you posted, with a little celebration at the end.",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "protects-important-files": {
+    "value": "yes",
+    "quote": "System folders, your home folder, whole drives and other essential locations are protected.",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "reviews-before-cleanup": {
+    "value": "yes",
+    "quote": "Drag slices or list rows into the collector at the bottom.",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "shows-size-on-disk": {
+    "value": "yes",
+    "quote": "SquirrelDisk shows the space files really take on disk.",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "refreshes-scan-results": {
+    "value": "yes",
+    "quote": "Delete something in Finder, Explorer or your file manager and the chart updates on its own.",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "scans-remote-storage": {
+    "value": "yes",
+    "quote": "Scan any machine you can reach over SSH, or S3 buckets, Google Drive, Dropbox",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "file-action-menu": {
+    "value": "yes",
+    "quote": "right-clicking a folder offers \"Scan with SquirrelDisk\"",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "`squirreldisk scan ` prints the biggest items without opening a window",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "`squirreldisk ` opens the app on that folder",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "automation-or-ai-integration": {
+    "value": "yes",
+    "quote": "as a tree (`--depth`, `--top`) or as JSON (`--json`) for scripts",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "exports-reports": {
+    "value": "yes",
+    "quote": "as a tree (`--depth`, `--top`) or as JSON (`--json`) for scripts",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "SquirrelDisk is available in 25 languages",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "colour-themes": {
+    "value": "yes",
+    "quote": "Seven colour themes, optional sound effects, and an adjustable chart depth.",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "sound-effects": {
+    "value": "yes",
+    "quote": "Seven colour themes, optional sound effects, and an adjustable chart depth.",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "adjustable-view-detail": {
+    "value": "yes",
+    "quote": "optional sound effects, and an adjustable chart depth.",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   },
+   "updates-itself-automatically": {
+    "value": "yes",
+    "quote": "SquirrelDisk updates itself when a new version comes out.",
+    "source": "https://github.com/adileo/squirreldisk/blob/1f13a1487d90df8572a543507533a788207b2e5c/README.md"
+   }
+  },
+  "alexkads/MAC-LIMPO": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Free up disk space on your Mac",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "treemap-view": {
+    "value": "yes",
+    "quote": "a treemap colored by file type, a folder tree, a file-type panel and the largest files",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "colour-coded-map": {
+    "value": "yes",
+    "quote": "a treemap colored by file type",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "folder-tree-view": {
+    "value": "yes",
+    "quote": "a treemap colored by file type, a folder tree, a file-type panel",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "file-type-breakdown": {
+    "value": "yes",
+    "quote": "a folder tree, a file-type panel and the largest files",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "lists-largest-files": {
+    "value": "yes",
+    "quote": "a file-type panel and the largest files",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "zoomable-folder-navigation": {
+    "value": "yes",
+    "quote": "Double-click to zoom into a folder",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "yes",
+    "quote": "cleans them — moving files to the Trash whenever possible",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "reviews-before-cleanup": {
+    "value": "yes",
+    "quote": "scan first, confirm before cleaning",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "protects-important-files": {
+    "value": "yes",
+    "quote": "caches only (never your documents)",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "opens-in-file-manager": {
+    "value": "yes",
+    "quote": "Quick Look, Show in Finder, Move to Trash.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "cleans-app-junk": {
+    "value": "yes",
+    "quote": "Safari/Chrome/Firefox caches, Spotify, Adobe, Notion, creative apps, leftovers of uninstalled apps.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "cleans-developer-caches": {
+    "value": "yes",
+    "quote": "Xcode DerivedData and archives, iOS simulators, Docker images/build cache, `node_modules`",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "manages-local-ai-models": {
+    "value": "yes",
+    "quote": "IDE caches (VS Code, Cursor, JetBrains, Zed), Playwright, Cypress, Expo, local AI models.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "charts-beyond-treemaps": {
+    "value": "yes",
+    "quote": "Switch to the **3D map**, drawn on the GPU with Metal as lit cushions",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "It is a native SwiftUI + AppKit app that lives in the menu bar",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "automation-or-ai-integration": {
+    "value": "yes",
+    "quote": "App Intents expose cleaning to Shortcuts and Siri.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "keeps-your-data-private": {
+    "value": "yes",
+    "quote": "No telemetry, no account, no subscription.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "colour-themes": {
+    "value": "yes",
+    "quote": "Classic, Cyberpunk and Matrix themes are one click away.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "**English and Portuguese** — the app follows your Mac's language",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "⌘↩ flies to the selected item.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   }
+  },
+  "KarlssonChristoffer/DiskLens": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "A disk usage analyzer for Windows 11",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "treemap-view": {
+    "value": "yes",
+    "quote": "a cushion treemap, a folder tree, file",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "folder-tree-view": {
+    "value": "yes",
+    "quote": "a folder tree with configurable columns",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "file-type-breakdown": {
+    "value": "yes",
+    "quote": "file types, largest files, search results;",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "colour-coded-map": {
+    "value": "yes",
+    "quote": "zoom with a breadcrumb; highlight every file of one type;",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "finds-duplicate-files": {
+    "value": "yes",
+    "quote": "duplicates found by comparing content in stages, skipping online-only",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "lists-largest-files": {
+    "value": "yes",
+    "quote": "file types, largest files, search results;",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "yes",
+    "quote": "delete to the Recycle Bin (Windows asks when something is too big for it)",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "permanent-deletion": {
+    "value": "yes",
+    "quote": "or permanently; empty folder; move to;",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "a parallel scanner using the same Windows call as WinDirStat",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "shows-size-on-disk": {
+    "value": "yes",
+    "quote": "\"size on disk\" corrections",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "shows-free-space": {
+    "value": "yes",
+    "quote": "free and unknown space for drives;",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "file types, largest files, search results;",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "zoomable-folder-navigation": {
+    "value": "yes",
+    "quote": "zoom with a breadcrumb",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "choose-what-to-scan": {
+    "value": "yes",
+    "quote": "several drives at once, or all local drives; recent folders;",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "scan-exclusion-filters": {
+    "value": "yes",
+    "quote": "scanning, exclusion filters, refreshing one folder, multi-drive scans;",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "scans-several-drives-together": {
+    "value": "yes",
+    "quote": "several drives at once, or all local drives",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "pauses-scans": {
+    "value": "yes",
+    "quote": "pause, resume, and stop while keeping the results;",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "refreshes-scan-results": {
+    "value": "yes",
+    "quote": "scanning, exclusion filters, refreshing one folder, multi-drive scans;",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "opens-in-file-manager": {
+    "value": "yes",
+    "quote": "open, show in Explorer, Command Prompt or PowerShell here",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "file-action-menu": {
+    "value": "yes",
+    "quote": "Explorer's own context menu, and your own cleanup commands",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "shows-item-details": {
+    "value": "yes",
+    "quote": "on disk, file size, items, files, folders, last change, attributes, owner",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "saves-scan-results": {
+    "value": "yes",
+    "quote": "save and load results as CSV, and save the duplicates list;",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "exports-reports": {
+    "value": "yes",
+    "quote": "save and load results as CSV, and save the duplicates list;",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "moves-files-elsewhere": {
+    "value": "yes",
+    "quote": "or permanently; empty folder; move to;",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "windows-system-cleanup": {
+    "value": "yes",
+    "quote": "shadow copies, old user profiles, DISM, hibernation.",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "custom-cleanup-commands": {
+    "value": "yes",
+    "quote": "your own cleanup commands (Ctrl+0…9)",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "compresses-files": {
+    "value": "yes",
+    "quote": "NTFS and WOF compression; VHD compaction;",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "adjustable-view-detail": {
+    "value": "yes",
+    "quote": "Fluent and WinDirStat palettes, with adjustable lighting.",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "It has a Rust engine and a Tauri + Svelte interface",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "colour-themes": {
+    "value": "yes",
+    "quote": "Fluent and WinDirStat palettes",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "**Clean up** (WinDirStat's menu and shortcuts):",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md"
+   },
+   "fast-ntfs-table-scan": {
+    "value": "no",
+    "quote": "No fast admin-only scan that reads the NTFS master file table",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md",
+    "second_check": true
+   },
+   "counts-hard-links-once": {
+    "value": "no",
+    "quote": "Hard links aren't de-duplicated: a file with several hard links counts once",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md",
+    "second_check": true
+   },
+   "multiple-interface-languages": {
+    "value": "no",
+    "quote": "No Pacman progress animation, and no translations.",
+    "source": "https://github.com/KarlssonChristoffer/DiskLens/blob/c7d67f4b084b408d9b3e1bb22ee8723727494488/README.md",
+    "second_check": true
+   }
+  },
+  "letokruh/mac-dir-stat": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Treemap directory-size visualizer for macOS.",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "treemap-view": {
+    "value": "yes",
+    "quote": "**Treemap rendering** of directory contents — area = file size",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "folder-tree-view": {
+    "value": "yes",
+    "quote": "**Folder list with a ledger**, synced to the treemap.",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "file-type-breakdown": {
+    "value": "yes",
+    "quote": "**File-type breakdown** showing total bytes, percentage, and **file count** per extension",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "colour-coded-map": {
+    "value": "yes",
+    "quote": "cushioned gradient colors per file type, depth, or modification age",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "lists-largest-files": {
+    "value": "yes",
+    "quote": "It shows disks and free space, the largest folders and files, cleanup groups",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "yes",
+    "quote": "Copy Path, Refresh, Zoom Into, Move to Trash.",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "parallel filesystem walk via [jwalk]",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "shows-free-space": {
+    "value": "yes",
+    "quote": "scanning any volume root (`/` or a mounted volume under `/Volumes`) adds",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "| `⌘F` | Search files in scanned tree |",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "zoomable-folder-navigation": {
+    "value": "yes",
+    "quote": "Zoom into a folder and the list starts there.",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "choose-what-to-scan": {
+    "value": "yes",
+    "quote": "**Drag-and-drop** a folder onto the window to scan it.",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "reports-unreadable-folders": {
+    "value": "yes",
+    "quote": "counts, bytes, current path, and skipped-error count surfaced as the walker progresses",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "live-scan-progress": {
+    "value": "yes",
+    "quote": "**Live scan progress** — counts, bytes, current path, and skipped-error count",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "refreshes-scan-results": {
+    "value": "yes",
+    "quote": "right-click a folder (or `⇧⌘R` on a selected one) to re-scan only that subtree",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "protects-important-files": {
+    "value": "yes",
+    "quote": "what only you have (Photos, Documents, Movies, Music, Mail), shown with sizes and never offered for deletion",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "reviews-before-cleanup": {
+    "value": "yes",
+    "quote": "The plan lists every item with its size, destination, errors and warnings. Nothing runs until you press **Approve**.",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "opens-in-file-manager": {
+    "value": "yes",
+    "quote": "**Open**, Reveal in Finder, **Open Terminal Here**",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "file-action-menu": {
+    "value": "yes",
+    "quote": "**Right-click menu** on every node",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "shows-item-details": {
+    "value": "yes",
+    "quote": "**Hover tooltip** with name, full path, size, type, and relative modified time.",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "sortable-file-table": {
+    "value": "yes",
+    "quote": "Cycle the sort between **Size · Name · Items · Recent**",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "moves-files-elsewhere": {
+    "value": "yes",
+    "quote": "right-click a file or folder to copy it to another disk, verify the copy, send the original to the Trash",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "cleans-app-junk": {
+    "value": "yes",
+    "quote": "what a tool can rebuild (Xcode DerivedData / Archives / Simulators / DeviceSupport, `node_modules`, `target`, Application Caches",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "cleans-developer-caches": {
+    "value": "yes",
+    "quote": "`node_modules`, `target`, Application Caches, Docker / Cargo / rustup / Gradle / Maven",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "compares-past-scans": {
+    "value": "yes",
+    "quote": "shows the scanned folder over its last six scans, side by side",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "Rust + [egui]",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "The command-line tool is the app's own binary.",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "**Headless server with a web UI, REST API and MCP endpoint**",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "automation-or-ai-integration": {
+    "value": "yes",
+    "quote": "**Headless server with a web UI, REST API and MCP endpoint**",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Press `?` at any time for the keyboard shortcut list.",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   },
+   "tracks-cleanup-progress": {
+    "value": "yes",
+    "quote": "**Freed-this-session counter** in the status bar — accumulates bytes trashed since the last scan started.",
+    "source": "https://github.com/letokruh/mac-dir-stat/blob/ce82d57693fb3781a1244f20f8ee13fb687ab14e/README.md"
+   }
+  },
+  "itinerant-bot/dirstat-rs": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "inspect a WSL distribution's `ext4.vhdx` from the normal Windows GUI.",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Build the desktop app and CLI with Rust and the Xcode Command Line Tools",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "treemap-view": {
+    "value": "yes",
+    "quote": "Rows, squarified, locality-preserving curve treemaps",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "folder-tree-view": {
+    "value": "yes",
+    "quote": "Desktop tree, file-type pane, largest/search tabs, interactive treemap",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "file-type-breakdown": {
+    "value": "yes",
+    "quote": "Desktop tree, file-type pane, largest/search tabs",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "finds-duplicate-files": {
+    "value": "yes",
+    "quote": "progressive duplicate detection (MD5, SHA-1, SHA-2, and XXH3)",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "lists-largest-files": {
+    "value": "yes",
+    "quote": "Extension totals, largest files, bounded search",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "shows-size-on-disk": {
+    "value": "yes",
+    "quote": "independent logical/physical size perspectives",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "largest/search tabs",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "choose-what-to-scan": {
+    "value": "yes",
+    "quote": "**Disk** lists the home folder, startup disk, and browsable mounted volumes.",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "scan-exclusion-filters": {
+    "value": "yes",
+    "quote": "allocation/identity adapters, filter policies",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "scans-several-drives-together": {
+    "value": "yes",
+    "quote": "pass a quoted, pipe-separated list of mounted volume roots as one CLI argument",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "pauses-scans": {
+    "value": "yes",
+    "quote": "Deterministic Unicode traversal with pause/cancel checkpoints",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "inspects-archives-or-backups": {
+    "value": "yes",
+    "quote": "**Backup** opens a local Rustic repository and accounts for snapshot history",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "saves-scan-results": {
+    "value": "yes",
+    "quote": "cargo run --release -- -saveto scan.json \"$HOME/Documents\"",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "exports-reports": {
+    "value": "yes",
+    "quote": "RFC 4180 CSV and RFC 8259 JSON save/load adapters",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "It provides a responsive desktop application",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "a presentation-independent library/CLI for scanning",
+    "source": "https://github.com/itinerant-bot/dirstat-rs/blob/de00c5ead6af60f2f3c2ee0831072571b4f8a7d7/README.md"
+   }
+  },
+  "freeknet/rustdirstat": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Both run anywhere Rust does: Linux, macOS, and Windows.",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Both run anywhere Rust does: Linux, macOS, and Windows.",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Both run anywhere Rust does: Linux, macOS, and Windows.",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "treemap-view": {
+    "value": "yes",
+    "quote": "a squarified, recursively-nested treemap",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "folder-tree-view": {
+    "value": "yes",
+    "quote": "an expandable directory tree, exact-extension list",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "file-type-breakdown": {
+    "value": "yes",
+    "quote": "and a breakdown by file type",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "colour-coded-map": {
+    "value": "yes",
+    "quote": "Color is reserved for where it's informative — the treemap, the extension legend, and highlighting",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "finds-duplicate-files": {
+    "value": "yes",
+    "quote": "find duplicate files by content hash",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "lists-largest-files": {
+    "value": "yes",
+    "quote": "list the largest files",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "yes",
+    "quote": "Delete to the Recycle Bin/Trash (permanent delete is deliberately harder)",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "permanent-deletion": {
+    "value": "yes",
+    "quote": "Delete **permanently**, bypassing the Recycle Bin/Trash",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "only directories above a size threshold get parallelized with `rayon`",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "shows-size-on-disk": {
+    "value": "yes",
+    "quote": "Logical vs. physical (on-disk) size everywhere.",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "Search the whole scan by glob or regex",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "zoomable-folder-navigation": {
+    "value": "yes",
+    "quote": "| `→`/`l`/`Enter` | Open the selected directory |",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "choose-what-to-scan": {
+    "value": "yes",
+    "quote": "rustdirstat [PATH] # launch the interactive TUI (defaults to '.')",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "controls-scan-boundaries": {
+    "value": "yes",
+    "quote": "Scans stay on one filesystem by default; mount points stay visible as markers",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "live-scan-progress": {
+    "value": "yes",
+    "quote": "rescans show live file, folder, and byte counters while the existing result remains browsable",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "refreshes-scan-results": {
+    "value": "yes",
+    "quote": "| `r` | Rescan from the root (keeps your current location) |",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "reviews-before-cleanup": {
+    "value": "yes",
+    "quote": "the **Yes/No buttons** in the delete confirmation popup",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "opens-in-file-manager": {
+    "value": "yes",
+    "quote": "Reveal the selected item in the OS file manager",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "file-action-menu": {
+    "value": "yes",
+    "quote": "The directory tree supports right-click actions",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "shows-item-details": {
+    "value": "yes",
+    "quote": "Show properties (path, size, type, counts, modified) for the selected item",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "sortable-file-table": {
+    "value": "yes",
+    "quote": "a sortable size-ranked file list",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "exports-reports": {
+    "value": "yes",
+    "quote": "Text and CSV reports for scripting",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "moves-files-elsewhere": {
+    "value": "yes",
+    "quote": "Move the selected item to another folder",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "windows-system-cleanup": {
+    "value": "yes",
+    "quote": "Windows system tools (Disk Cleanup, DISM, shadow copies, ...)",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "a native desktop window (egui/wgpu) with resizable panes",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "Also does one-shot text and CSV reports for scripting.",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "the same three coupled views in a fast terminal UI",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "customisable-remembered-layout": {
+    "value": "yes",
+    "quote": "Layout, visibility, sizing mode, and treemap presentation preferences are restored on the next launch.",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "colour-themes": {
+    "value": "yes",
+    "quote": "Text and CSV reports for scripting; themes; layout preferences",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "fully driven by either the keyboard or the mouse",
+    "source": "https://github.com/freeknet/rustdirstat/blob/6ad2b86c51ee70eca588a119bcad0eec77211bc6/README.md"
+   }
+  },
+  "pruthvi2103/strata": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "windirstat for macos, in rust.",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "treemap-view": {
+    "value": "yes",
+    "quote": "**treemap** | cushioned, windirstat style. finding the one huge file",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "charts-beyond-treemaps": {
+    "value": "yes",
+    "quote": "**sunburst** | how depth is distributed. which branch of the tree is heavy",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "colour-coded-map": {
+    "value": "yes",
+    "quote": "folders take the colour of their heaviest content",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "a thread pool reads directories, one builder thread owns the tree",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "shows-size-on-disk": {
+    "value": "yes",
+    "quote": "both logical size and what is actually allocated on disk.",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "counts-hard-links-once": {
+    "value": "yes",
+    "quote": "hard links counted once, like du.",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "reports-unreadable-folders": {
+    "value": "yes",
+    "quote": "unreadable folders get reported, not silently skipped.",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "controls-scan-boundaries": {
+    "value": "yes",
+    "quote": "scans dont wander onto other mounted volumes.",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "scan-exclusion-filters": {
+    "value": "yes",
+    "quote": "`--no-hidden`, `--exclude NAME`, `--save scan.strata`",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "choose-what-to-scan": {
+    "value": "yes",
+    "quote": "pick a disk, watch it scan, then dig in.",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "live-scan-progress": {
+    "value": "yes",
+    "quote": "the hardlink table and the progress counters need zero locks",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "scans-remote-storage": {
+    "value": "yes",
+    "quote": "roughly one per core for a local disk, 16-64 for a network share",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "zoomable-folder-navigation": {
+    "value": "yes",
+    "quote": "click to select, double click to zoom in, `esc` to go back",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "saves-scan-results": {
+    "value": "yes",
+    "quote": "`--save` writes a snapshot that reopens basically instantly",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "exports-reports": {
+    "value": "yes",
+    "quote": "strata scan / --json # for scripting",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "adjustable-view-detail": {
+    "value": "yes",
+    "quote": "`--alloc` (space on disk instead of file size), `--threads N`, `--depth N`",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "a scanner, a terminal ui, and a tauri app",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "strata scan ~ --top 30 # or just name one",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "`strata` — terminal ui, including an ansi treemap",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "`esc` to go back, `1`/`2`/`3` to switch view.",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md"
+   },
+   "runs-on-windows": {
+    "value": "no",
+    "quote": "linux and windows need a mount table implementation and would then work through that fallback.",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md",
+    "second_check": true
+   },
+   "runs-on-linux": {
+    "value": "no",
+    "quote": "linux and windows need a mount table implementation and would then work through that fallback.",
+    "source": "https://github.com/pruthvi2103/strata/blob/111cead43079a48b2f9f9247817b1abb68b82cd5/README.md",
+    "second_check": true
+   }
+  },
+  "FedXL/rustwindirstat": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Fast Windows disk usage analyzer written in Rust.",
+    "source": "https://github.com/FedXL/rustwindirstat/blob/88bc424f2e6b9f91244dc7d9673bbe8247b8cb4f/README.md"
+   },
+   "fast-ntfs-table-scan": {
+    "value": "yes",
+    "quote": "Reads NTFS metadata through the Master File Table when scanning a drive root",
+    "source": "https://github.com/FedXL/rustwindirstat/blob/88bc424f2e6b9f91244dc7d9673bbe8247b8cb4f/README.md"
+   },
+   "treemap-view": {
+    "value": "yes",
+    "quote": "Shows a directory tree, an interactive size treemap",
+    "source": "https://github.com/FedXL/rustwindirstat/blob/88bc424f2e6b9f91244dc7d9673bbe8247b8cb4f/README.md"
+   },
+   "folder-tree-view": {
+    "value": "yes",
+    "quote": "Shows a directory tree, an interactive size treemap",
+    "source": "https://github.com/FedXL/rustwindirstat/blob/88bc424f2e6b9f91244dc7d9673bbe8247b8cb4f/README.md"
+   },
+   "file-type-breakdown": {
+    "value": "yes",
+    "quote": "largest search matches, and a summary by file extension.",
+    "source": "https://github.com/FedXL/rustwindirstat/blob/88bc424f2e6b9f91244dc7d9673bbe8247b8cb4f/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "Keeps search, directory views, and treemap work responsive during large scans.",
+    "source": "https://github.com/FedXL/rustwindirstat/blob/88bc424f2e6b9f91244dc7d9673bbe8247b8cb4f/README.md"
+   },
+   "lists-largest-files": {
+    "value": "yes",
+    "quote": "an interactive size treemap, largest search matches",
+    "source": "https://github.com/FedXL/rustwindirstat/blob/88bc424f2e6b9f91244dc7d9673bbe8247b8cb4f/README.md"
+   },
+   "reviews-before-cleanup": {
+    "value": "yes",
+    "quote": "Deletion requires a confirmation dialog.",
+    "source": "https://github.com/FedXL/rustwindirstat/blob/88bc424f2e6b9f91244dc7d9673bbe8247b8cb4f/README.md"
+   },
+   "opens-in-file-manager": {
+    "value": "yes",
+    "quote": "Offers Explorer and delete actions for the selected file or directory.",
+    "source": "https://github.com/FedXL/rustwindirstat/blob/88bc424f2e6b9f91244dc7d9673bbe8247b8cb4f/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "Improves parallel directory-tree construction and treemap rendering responsiveness.",
+    "source": "https://github.com/FedXL/rustwindirstat/blob/88bc424f2e6b9f91244dc7d9673bbe8247b8cb4f/README.md"
+   },
+   "choose-what-to-scan": {
+    "value": "yes",
+    "quote": "To scan another drive or folder, type its path in the Path field.",
+    "source": "https://github.com/FedXL/rustwindirstat/blob/88bc424f2e6b9f91244dc7d9673bbe8247b8cb4f/README.md"
+   },
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "Keeps the window responsive while the scan runs in a background thread.",
+    "source": "https://github.com/FedXL/rustwindirstat/blob/88bc424f2e6b9f91244dc7d9673bbe8247b8cb4f/README.md"
+   },
+   "counts-hard-links-once": {
+    "value": "no",
+    "quote": "hard-linked paths may be counted separately.",
+    "source": "https://github.com/FedXL/rustwindirstat/blob/88bc424f2e6b9f91244dc7d9673bbe8247b8cb4f/README.md",
+    "second_check": true
+   }
+  },
+  "mhmdeve/windirstat-rust": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Windows zip, Linux `.deb`, Linux tar.gz.",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Windows zip, Linux `.deb`, Linux tar.gz.",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md"
+   },
+   "treemap-view": {
+    "value": "yes",
+    "quote": "Squarified treemap: every file is a block, area = size",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md"
+   },
+   "colour-coded-map": {
+    "value": "yes",
+    "quote": "every file is a block, area = size, colour = file type",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md"
+   },
+   "folder-tree-view": {
+    "value": "yes",
+    "quote": "Folder tree with size and percentage of total",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md"
+   },
+   "file-type-breakdown": {
+    "value": "yes",
+    "quote": "File-type statistics (size, percentage, file count per extension)",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "Parallel directory scanning with live progress",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md"
+   },
+   "live-scan-progress": {
+    "value": "yes",
+    "quote": "Parallel directory scanning with live progress",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md"
+   },
+   "shows-item-details": {
+    "value": "yes",
+    "quote": "Hover any treemap block to see its path and size",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "CLI for terminals and scripts: `windirstat [PATH] [--depth N] [--min-pct P]`",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md"
+   },
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "GUI + CLI, written in Rust, fully offline.",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md"
+   },
+   "keeps-your-data-private": {
+    "value": "yes",
+    "quote": "GUI + CLI, written in Rust, fully offline.",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md"
+   },
+   "adjustable-view-detail": {
+    "value": "yes",
+    "quote": "`windirstat [PATH] [--depth N] [--min-pct P]`",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "no",
+    "quote": "Cleanup actions (delete / move to trash from the treemap)",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md",
+    "second_check": true
+   },
+   "permanent-deletion": {
+    "value": "no",
+    "quote": "Cleanup actions (delete / move to trash from the treemap)",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md",
+    "second_check": true
+   },
+   "finds-duplicate-files": {
+    "value": "no",
+    "quote": "Duplicate file detection",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md",
+    "second_check": true
+   },
+   "shows-free-space": {
+    "value": "no",
+    "quote": "Drive overview / free-space view",
+    "source": "https://github.com/mhmdeve/windirstat-rust/blob/425c1109051224c5e85765eedd1f89d0e7b3014f/README.md",
+    "second_check": true
+   }
+  },
+  "cgfixit/SpaceTree": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "SpaceTree is a macOS disk usage app in the spirit of WinDirStat",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "treemap-view": {
+    "value": "yes",
+    "quote": "A sortable table and a treemap show the same allocated bytes",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "folder-tree-view": {
+    "value": "yes",
+    "quote": "Use the disclosure arrow to expand a folder and its name to select or zoom.",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "file-type-breakdown": {
+    "value": "yes",
+    "quote": "**Legend.** The extension colors in the scan, each with its size and share.",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "colour-coded-map": {
+    "value": "yes",
+    "quote": "Area is allocated size and color is the file extension.",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "walks subdirectories in parallel",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "shows-size-on-disk": {
+    "value": "yes",
+    "quote": "**Physical Size** is allocated bytes (`st_blocks * 512`) for regular files.",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "shows-free-space": {
+    "value": "yes",
+    "quote": "a green `Whole volume: ~N% free` line appears as soon as the scan starts",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "counts-hard-links-once": {
+    "value": "yes",
+    "quote": "A file with several hard links counts once.",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "zoomable-folder-navigation": {
+    "value": "yes",
+    "quote": "Double-click a folder or its label to zoom in",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "choose-what-to-scan": {
+    "value": "yes",
+    "quote": "pick a folder or a whole disk",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "reports-unreadable-folders": {
+    "value": "yes",
+    "quote": "The tooltip shows up to 24 paths and the CLI lists up to 64.",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "controls-scan-boundaries": {
+    "value": "yes",
+    "quote": "The scan does not enter other mounts (`/Volumes/*`, `/dev`, mounted disk images)",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "scans-remote-storage": {
+    "value": "yes",
+    "quote": "**A network share** scans like a folder",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "opens-in-file-manager": {
+    "value": "yes",
+    "quote": "Right-click a table row, tile, or folder label to reveal it in Finder or copy its path.",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "file-action-menu": {
+    "value": "yes",
+    "quote": "Right-click a table row, tile, or folder label to reveal it in Finder or copy its path.",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "shows-item-details": {
+    "value": "yes",
+    "quote": "Hover a tile for its size, kind, and share of the view and of the scan.",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "sortable-file-table": {
+    "value": "yes",
+    "quote": "click a header to sort",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "SpaceTree is a macOS disk usage app",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "cargo run -- --scan /path/to/folder # text report of a scan",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "keeps-your-data-private": {
+    "value": "yes",
+    "quote": "scans stay on your machine (no uploads, no telemetry)",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "press Esc or Zoom out to go up one level",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md"
+   },
+   "permanent-deletion": {
+    "value": "no",
+    "quote": "SpaceTree is read-only: it never deletes anything",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md",
+    "second_check": true
+   },
+   "deletes-to-trash": {
+    "value": "no",
+    "quote": "SpaceTree is read-only: it never deletes anything",
+    "source": "https://github.com/cgfixit/SpaceTree/blob/679225f40efbcab52dee6919579d999ea18ee3ef/README.md",
+    "second_check": true
+   }
+  },
+  "eladkarako/win_dir_stat": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "only thing needed is MSVC by installing Visual Studio (2026 community) with C++ desktop development",
+    "source": "https://github.com/eladkarako/win_dir_stat/blob/b214b8ed2a2c5e76aedd5db55938e1069d8d0269/README.md"
+   },
+   "treemap-view": {
+    "value": "yes",
+    "quote": "decent tree-map is KDirStat-style, with (currently) flat fills.",
+    "source": "https://github.com/eladkarako/win_dir_stat/blob/b214b8ed2a2c5e76aedd5db55938e1069d8d0269/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "yes",
+    "quote": "`SHFileOperationW`, `ShellExecuteExW` | recycle bin and shell actions",
+    "source": "https://github.com/eladkarako/win_dir_stat/blob/b214b8ed2a2c5e76aedd5db55938e1069d8d0269/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "Directories are walked by a pool of background threads",
+    "source": "https://github.com/eladkarako/win_dir_stat/blob/b214b8ed2a2c5e76aedd5db55938e1069d8d0269/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "it is lean, fast and portable - one file plus optional `ini` for settings.",
+    "source": "https://github.com/eladkarako/win_dir_stat/blob/b214b8ed2a2c5e76aedd5db55938e1069d8d0269/README.md"
+   },
+   "choose-what-to-scan": {
+    "value": "yes",
+    "quote": "with a folder argument - that folder is scanned immediately.",
+    "source": "https://github.com/eladkarako/win_dir_stat/blob/b214b8ed2a2c5e76aedd5db55938e1069d8d0269/README.md"
+   },
+   "controls-scan-boundaries": {
+    "value": "yes",
+    "quote": "Junctions and directory symlinks are not descended into, so scans never loop.",
+    "source": "https://github.com/eladkarako/win_dir_stat/blob/b214b8ed2a2c5e76aedd5db55938e1069d8d0269/README.md"
+   },
+   "live-scan-progress": {
+    "value": "yes",
+    "quote": "During a scan the status bar shows live file/folder/byte counts and the current path",
+    "source": "https://github.com/eladkarako/win_dir_stat/blob/b214b8ed2a2c5e76aedd5db55938e1069d8d0269/README.md"
+   },
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "a Rust+FLTK rebuilt of WinDirStat (basic functionality)",
+    "source": "https://github.com/eladkarako/win_dir_stat/blob/b214b8ed2a2c5e76aedd5db55938e1069d8d0269/README.md"
+   },
+   "customisable-remembered-layout": {
+    "value": "yes",
+    "quote": "Settings (last folder, sort order, panel visibility, window size) are saved to an INI",
+    "source": "https://github.com/eladkarako/win_dir_stat/blob/b214b8ed2a2c5e76aedd5db55938e1069d8d0269/README.md"
+   },
+   "fast-ntfs-table-scan": {
+    "value": "no",
+    "quote": "limited by I/O, unless I'll piggyback NTFS/WMI/USN Journal or rely on partial updates",
+    "source": "https://github.com/eladkarako/win_dir_stat/blob/b214b8ed2a2c5e76aedd5db55938e1069d8d0269/README.md",
+    "second_check": true
+   },
+   "shows-free-space": {
+    "value": "partial",
+    "quote": "Free/unknown space is only computed for drive roots.",
+    "source": "https://github.com/eladkarako/win_dir_stat/blob/b214b8ed2a2c5e76aedd5db55938e1069d8d0269/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

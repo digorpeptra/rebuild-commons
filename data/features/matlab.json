@@ -1,0 +1,1739 @@
+{
+ "software": "MATLAB",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "runs-matlab-code",
+   "name": "Runs MATLAB code",
+   "group": "MATLAB compatibility"
+  },
+  {
+   "id": "works-without-matlab",
+   "name": "Works without MATLAB",
+   "group": "MATLAB compatibility"
+  },
+  {
+   "id": "opens-matlab-live-scripts",
+   "name": "Opens MATLAB live scripts",
+   "group": "MATLAB compatibility"
+  },
+  {
+   "id": "reads-or-writes-mat-files",
+   "name": "Reads or writes MAT files",
+   "group": "Plots and files"
+  },
+  {
+   "id": "opens-simulink-models",
+   "name": "Opens Simulink models",
+   "group": "MATLAB compatibility"
+  },
+  {
+   "id": "runs-app-designer-apps",
+   "name": "Runs App Designer apps",
+   "group": "MATLAB compatibility"
+  },
+  {
+   "id": "opens-matlab-fig-files",
+   "name": "Opens MATLAB FIG files",
+   "group": "MATLAB compatibility"
+  },
+  {
+   "id": "connects-to-real-matlab",
+   "name": "Connects to real MATLAB",
+   "group": "MATLAB compatibility"
+  },
+  {
+   "id": "matrix-language-core",
+   "name": "Matrix language core",
+   "group": "Language"
+  },
+  {
+   "id": "user-defined-functions",
+   "name": "User-defined functions",
+   "group": "Language"
+  },
+  {
+   "id": "structs-cell-arrays-or-maps",
+   "name": "Structs, cell arrays or maps",
+   "group": "Language"
+  },
+  {
+   "id": "object-oriented-classes",
+   "name": "Object-oriented classes",
+   "group": "Language"
+  },
+  {
+   "id": "data-tables",
+   "name": "Data tables",
+   "group": "Language"
+  },
+  {
+   "id": "text-processing",
+   "name": "Text processing",
+   "group": "Language"
+  },
+  {
+   "id": "helpful-error-handling",
+   "name": "Helpful error handling",
+   "group": "Language"
+  },
+  {
+   "id": "add-on-packages",
+   "name": "Add-on packages",
+   "group": "Language"
+  },
+  {
+   "id": "calls-compiled-libraries",
+   "name": "Calls compiled libraries",
+   "group": "Language"
+  },
+  {
+   "id": "linear-algebra",
+   "name": "Linear algebra",
+   "group": "Math and simulation"
+  },
+  {
+   "id": "sparse-matrices",
+   "name": "Sparse matrices",
+   "group": "Math and simulation"
+  },
+  {
+   "id": "signal-processing",
+   "name": "Signal processing",
+   "group": "Math and simulation"
+  },
+  {
+   "id": "statistics-functions",
+   "name": "Statistics functions",
+   "group": "Math and simulation"
+  },
+  {
+   "id": "optimization-solvers",
+   "name": "Optimization solvers",
+   "group": "Math and simulation"
+  },
+  {
+   "id": "differential-equation-solvers",
+   "name": "Differential equation solvers",
+   "group": "Math and simulation"
+  },
+  {
+   "id": "control-system-tools",
+   "name": "Control system tools",
+   "group": "Math and simulation"
+  },
+  {
+   "id": "block-diagram-simulation",
+   "name": "Block diagram simulation",
+   "group": "Math and simulation"
+  },
+  {
+   "id": "symbolic-math",
+   "name": "Symbolic math",
+   "group": "Math and simulation"
+  },
+  {
+   "id": "image-processing",
+   "name": "Image processing",
+   "group": "Math and simulation"
+  },
+  {
+   "id": "gpu-acceleration",
+   "name": "GPU acceleration",
+   "group": "Math and simulation"
+  },
+  {
+   "id": "connects-to-hardware-targets",
+   "name": "Connects to hardware targets",
+   "group": "Math and simulation"
+  },
+  {
+   "id": "2d-plotting",
+   "name": "2D plotting",
+   "group": "Plots and files"
+  },
+  {
+   "id": "3d-plotting",
+   "name": "3D plotting",
+   "group": "Plots and files"
+  },
+  {
+   "id": "interactive-plots",
+   "name": "Interactive plots",
+   "group": "Plots and files"
+  },
+  {
+   "id": "exports-figures",
+   "name": "Exports figures",
+   "group": "Plots and files"
+  },
+  {
+   "id": "reads-spreadsheet-data",
+   "name": "Reads spreadsheet data",
+   "group": "Plots and files"
+  },
+  {
+   "id": "handles-other-file-formats",
+   "name": "Handles other file formats",
+   "group": "Plots and files"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-in-web-browser",
+   "name": "Runs in web browser",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Platforms"
+  },
+  {
+   "id": "works-offline",
+   "name": "Works offline",
+   "group": "Platforms"
+  },
+  {
+   "id": "free-of-telemetry",
+   "name": "Free of telemetry",
+   "group": "Platforms"
+  },
+  {
+   "id": "embeddable-in-other-software",
+   "name": "Embeddable in other software",
+   "group": "Platforms"
+  },
+  {
+   "id": "code-editor",
+   "name": "Code editor",
+   "group": "Editor and interface"
+  },
+  {
+   "id": "debugger",
+   "name": "Debugger",
+   "group": "Editor and interface"
+  },
+  {
+   "id": "variable-inspector",
+   "name": "Variable inspector",
+   "group": "Editor and interface"
+  },
+  {
+   "id": "runs-code-by-sections",
+   "name": "Runs code by sections",
+   "group": "Editor and interface"
+  },
+  {
+   "id": "notebook-style-inline-results",
+   "name": "Notebook-style inline results",
+   "group": "Editor and interface"
+  },
+  {
+   "id": "interactive-live-controls",
+   "name": "Interactive live controls",
+   "group": "Editor and interface"
+  },
+  {
+   "id": "stops-running-code",
+   "name": "Stops running code",
+   "group": "Editor and interface"
+  },
+  {
+   "id": "built-in-file-browser",
+   "name": "Built-in file browser",
+   "group": "Editor and interface"
+  },
+  {
+   "id": "customisable-interface",
+   "name": "Customisable interface",
+   "group": "Editor and interface"
+  },
+  {
+   "id": "help-resources",
+   "name": "Help resources",
+   "group": "Editor and interface"
+  },
+  {
+   "id": "external-editor-support",
+   "name": "External editor support",
+   "group": "Editor and interface"
+  },
+  {
+   "id": "checks-code-without-running",
+   "name": "Checks code without running",
+   "group": "Editor and interface"
+  },
+  {
+   "id": "unit-testing",
+   "name": "Unit testing",
+   "group": "Editor and interface"
+  },
+  {
+   "id": "interactive-command-line",
+   "name": "Interactive command line",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "runs-scripts-headless",
+   "name": "Runs scripts headless",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "mcp-server",
+   "name": "MCP server",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "ai-chat-assistant",
+   "name": "AI chat assistant",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "ai-code-completions",
+   "name": "AI code completions",
+   "group": "Automation and AI"
+  }
+ ],
+ "answers": {
+  "sagemath/sage": {
+   "works-without-matlab": {
+    "value": "yes",
+    "quote": "Sage is open source mathematical software released under the GNU General Public",
+    "source": "https://github.com/sagemath/sage/blob/592a6a7341d3063dfc135deed2946b029a629eb5/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Sage attempts to support all major Linux distributions",
+    "source": "https://github.com/sagemath/sage/blob/592a6a7341d3063dfc135deed2946b029a629eb5/README.md"
+   },
+   "runs-in-web-browser": {
+    "value": "yes",
+    "quote": "Those who are impatient may use prebuilt Sage available online",
+    "source": "https://github.com/sagemath/sage/blob/592a6a7341d3063dfc135deed2946b029a629eb5/README.md"
+   },
+   "add-on-packages": {
+    "value": "yes",
+    "quote": "Optional: Install optional packages of interest to you",
+    "source": "https://github.com/sagemath/sage/blob/592a6a7341d3063dfc135deed2946b029a629eb5/README.md"
+   },
+   "help-resources": {
+    "value": "yes",
+    "quote": "[Full documentation] is available online.",
+    "source": "https://github.com/sagemath/sage/blob/592a6a7341d3063dfc135deed2946b029a629eb5/README.md"
+   },
+   "interactive-command-line": {
+    "value": "yes",
+    "quote": "Ctrl + D or `quit` to quit Sage.",
+    "source": "https://github.com/sagemath/sage/blob/592a6a7341d3063dfc135deed2946b029a629eb5/README.md"
+   },
+   "notebook-style-inline-results": {
+    "value": "yes",
+    "quote": "Set up SageMath as a Jupyter kernel in an existing Jupyter notebook",
+    "source": "https://github.com/sagemath/sage/blob/592a6a7341d3063dfc135deed2946b029a629eb5/README.md"
+   }
+  },
+  "campuslivre/matlivre": {
+   "runs-matlab-code": {
+    "value": "yes",
+    "quote": "MatLivre is a fast live script editor and runtime for MATLAB code.",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "works-without-matlab": {
+    "value": "yes",
+    "quote": "no MATLAB installation, license or Java runtime is needed.",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "opens-matlab-live-scripts": {
+    "value": "yes",
+    "quote": "MATLAB live scripts (`.mlx`) and plain scripts (`.m`) with results, tables and figures inline",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "reads-or-writes-mat-files": {
+    "value": "yes",
+    "quote": "**Files:** text and CSV, Excel, MAT files, images, audio",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "opens-matlab-fig-files": {
+    "value": "yes",
+    "quote": "`savefig` and `openfig` save and reopen MATLAB `.fig` files.",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "matrix-language-core": {
+    "value": "yes",
+    "quote": "**Core:** N-D arrays of every numeric type, strings, complex numbers",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "user-defined-functions": {
+    "value": "yes",
+    "quote": "the script's folder is on the search path, so it can call the functions next to it",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "structs-cell-arrays-or-maps": {
+    "value": "yes",
+    "quote": "cells, structs, function handles, `containers.Map`",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "object-oriented-classes": {
+    "value": "yes",
+    "quote": "`classdef` (inheritance, handle and value semantics, events",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "data-tables": {
+    "value": "yes",
+    "quote": "`dictionary`, `categorical`, `table`, `timetable`, `timeseries`",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "text-processing": {
+    "value": "yes",
+    "quote": "regular expressions and text patterns",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "helpful-error-handling": {
+    "value": "yes",
+    "quote": "warnings and errors go to stderr (`Error (line N): message`).",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "linear-algebra": {
+    "value": "yes",
+    "quote": "**Mathematics:** linear algebra and factorizations, polynomials and interpolation",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "sparse-matrices": {
+    "value": "yes",
+    "quote": "sparse matrices with iterative solvers, `ichol`, `ilu`, reorderings and `spy`.",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "optimization-solvers": {
+    "value": "yes",
+    "quote": "integration, optimization, statistics, FFT and filtering",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "differential-equation-solvers": {
+    "value": "yes",
+    "quote": "ODE solvers (stiff, DAE, implicit, `ode` objects)",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "symbolic-math": {
+    "value": "yes",
+    "quote": "**Symbolic Math:** exact arithmetic, `diff`, `int`, `limit`, `taylor`, `solve`",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "image-processing": {
+    "value": "yes",
+    "quote": "special functions, image resizing and indexed color.",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "2d-plotting": {
+    "value": "yes",
+    "quote": "Figures drawn inline: 2-D and 3-D plots, surfaces with lighting, contours",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "3d-plotting": {
+    "value": "yes",
+    "quote": "Figures drawn inline: 2-D and 3-D plots, surfaces with lighting",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "interactive-plots": {
+    "value": "yes",
+    "quote": "data tips and colorbars, with a crosshair that reads values off",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "exports-figures": {
+    "value": "yes",
+    "quote": "`saveas`, `print` and `exportgraphics` write PNG and SVG",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "reads-spreadsheet-data": {
+    "value": "yes",
+    "quote": "**Files:** text and CSV, Excel, MAT files",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "handles-other-file-formats": {
+    "value": "yes",
+    "quote": "images, audio, `Tiff`, JSON, XML, zip and tar.",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "in a native Windows 11 app.",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "it runs on any Windows 10/11 machine",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Windows is the main platform (Linux builds and runs, macOS builds natively)",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "code-editor": {
+    "value": "yes",
+    "quote": "MatLivre is a fast live script editor and runtime for MATLAB code.",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "variable-inspector": {
+    "value": "yes",
+    "quote": "A variable viewer, like MATLAB's Variables editor (read-only)",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "runs-code-by-sections": {
+    "value": "yes",
+    "quote": "run a section (Ctrl+Enter), run and advance (Ctrl+Shift+Enter) or run all (F5)",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "notebook-style-inline-results": {
+    "value": "yes",
+    "quote": "Live scripts with formatted text, code, and results inline or on the right",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "interactive-live-controls": {
+    "value": "yes",
+    "quote": "Live controls (sliders, drop-downs, check boxes, edit fields) in `.mlx` files.",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "stops-running-code": {
+    "value": "yes",
+    "quote": "and stop between statements.",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "built-in-file-browser": {
+    "value": "yes",
+    "quote": "A files panel (open a folder as the project root, like VS Code)",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "customisable-interface": {
+    "value": "yes",
+    "quote": "tabs that can be dragged between windows; light and dark themes.",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "external-editor-support": {
+    "value": "yes",
+    "quote": "Files changed by another program (an editor, Claude Code, git) reload in their tab",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "interactive-command-line": {
+    "value": "yes",
+    "quote": "workspace browser, command window and floating figure windows",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "runs-scripts-headless": {
+    "value": "yes",
+    "quote": "`matlivre-cli script.m` runs a script headless and prints its output.",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "MatLivre is an MCP server for Claude Code and other MCP clients.",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "ai-chat-assistant": {
+    "value": "yes",
+    "quote": "**Claude panel** (Ctrl+L): chat with Claude, which can run code in your workspace",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "ai-code-completions": {
+    "value": "yes",
+    "quote": "**Code completions**: after a pause in typing, Claude suggests the rest of the line",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md"
+   },
+   "signal-processing": {
+    "value": "partial",
+    "quote": "**Signal Processing (in progress):** 258 functions so far",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md",
+    "second_check": true
+   },
+   "statistics-functions": {
+    "value": "partial",
+    "quote": "**Statistics and Machine Learning (in progress):** 260 functions so far",
+    "source": "https://github.com/campuslivre/matlivre/blob/d23190b63305c1cb27c28a47b3ee28a22331a515/README.md",
+    "second_check": true
+   }
+  },
+  "NibrasAz7/matcraft": {
+   "works-without-matlab": {
+    "value": "yes",
+    "quote": "A numerical-computing workbench; open source, agent-drivable, built in pure Rust.",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "matrix-language-core": {
+    "value": "yes",
+    "quote": "Real M-code: column-major matrices, cell arrays, structs, function files",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "user-defined-functions": {
+    "value": "yes",
+    "quote": "cell arrays, structs, function files, `end`-indexing, grow-on-assign",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "structs-cell-arrays-or-maps": {
+    "value": "yes",
+    "quote": "column-major matrices, cell arrays, structs",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "calls-compiled-libraries": {
+    "value": "yes",
+    "quote": "`loadlibrary`/`calllib` reaches plain-C libraries.",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "linear-algebra": {
+    "value": "yes",
+    "quote": "`eig` returns complex eigenpairs, `A\\b` does least-squares",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "sparse-matrices": {
+    "value": "yes",
+    "quote": "column-major `f64`/`complex`/`sparse` matrices, pure-Rust linalg",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "block-diagram-simulation": {
+    "value": "yes",
+    "quote": "block-diagram simulation inside your session, scopes land as matplot figures",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "an opt-in `gpu` feature on wgpu",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "2d-plotting": {
+    "value": "yes",
+    "quote": "`plot`/`loglog` with styled lines",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "3d-plotting": {
+    "value": "yes",
+    "quote": "**Interactive 3-D figures.** `surf`, `mesh` and `plot3` open in a real wgpu viewport",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "interactive-plots": {
+    "value": "yes",
+    "quote": "orbit, zoom and pan on the GPU, with colormap shading and axes.",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "exports-figures": {
+    "value": "yes",
+    "quote": "the CLI (`saveas` → PNG/SVG/PDF)",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "egui + wgpu desktop app — ribbon, command window, workspace/figure docks",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "runs-in-web-browser": {
+    "value": "yes",
+    "quote": "The same session powers the desktop Studio and the WASM web shell",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "macOS · Windows · Linux · FreeBSD · the web",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "macOS · Windows · Linux · FreeBSD · the web",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "No account, no telemetry, no cloud.",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "free-of-telemetry": {
+    "value": "yes",
+    "quote": "No account, no telemetry, no cloud.",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "embeddable-in-other-software": {
+    "value": "yes",
+    "quote": "the engine can live inside commercial and proprietary software.",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "code-editor": {
+    "value": "yes",
+    "quote": "Studio UI: ribbon, docks, wgpu figure viewport, editor",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "variable-inspector": {
+    "value": "yes",
+    "quote": "ribbon, command window, workspace/figure docks",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "external-editor-support": {
+    "value": "yes",
+    "quote": "builtin completion/hover, document symbols; point any editor at it",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "checks-code-without-running": {
+    "value": "yes",
+    "quote": "stdio language server — parse diagnostics, builtin completion/hover",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "interactive-command-line": {
+    "value": "yes",
+    "quote": "cargo run -p matcraft-cli -- repl # interactive session",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "runs-scripts-headless": {
+    "value": "yes",
+    "quote": "Every interface is headless-reachable: CLI, stdio LSP, newline JSON-RPC MCP",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "newline-delimited JSON-RPC 2.0 on stdio — `execute`, `eval`, `run_script`",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md"
+   },
+   "runs-matlab-code": {
+    "value": "partial",
+    "quote": "MatCraft is pre-alpha: Octave's maturity and coverage are far ahead today.",
+    "source": "https://github.com/NibrasAz7/matcraft/blob/ade42b1eddf4075797c48ca69583858453860221/README.md",
+    "second_check": true
+   }
+  },
+  "varunkumar898/MatRust-Studio": {
+   "runs-matlab-code": {
+    "value": "yes",
+    "quote": "MATLAB-Compatible Numerical Platform & App Designer Runtime",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "works-without-matlab": {
+    "value": "yes",
+    "quote": "A high-performance, license-free, clean-room numerical computing platform",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "reads-or-writes-mat-files": {
+    "value": "yes",
+    "quote": "MAT-file (Level 5 / v7 binary) reader and writer.",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "opens-simulink-models": {
+    "value": "yes",
+    "quote": "Simulink `.slx` Open Packaging Conventions archive inspector, XML block diagram parser",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "runs-app-designer-apps": {
+    "value": "yes",
+    "quote": "MATLAB App Designer (`.mlapp` / `.mlappinstall`) runtime implemented in Rust.",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "connects-to-real-matlab": {
+    "value": "yes",
+    "quote": "Inter-process bridge to real MATLAB installations for automated oracle conformance testing and fallback runtime execution",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "matrix-language-core": {
+    "value": "yes",
+    "quote": "Column-major multidimensional tensor storage (`DenseArray `), implicit broadcasting",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "helpful-error-handling": {
+    "value": "yes",
+    "quote": "Syntax and runtime errors report exact line, column, and caret pointers.",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "linear-algebra": {
+    "value": "yes",
+    "quote": "Standard mathematical library (linear algebra, matrix generators, elementary math, signal processing",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "signal-processing": {
+    "value": "yes",
+    "quote": "linear algebra, matrix generators, elementary math, signal processing, machine learning, and robotics",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "statistics-functions": {
+    "value": "yes",
+    "quote": "Clean-room descriptive statistics and RFC 4180 CSV matrix I/O.",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "block-diagram-simulation": {
+    "value": "yes",
+    "quote": "XML block diagram parser, continuous/discrete simulation solver",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "2d-plotting": {
+    "value": "yes",
+    "quote": "Renderer-agnostic 2D plotting model (`AxesModel`), series management",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "exports-figures": {
+    "value": "yes",
+    "quote": "series management, and deterministic SVG generator.",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "reads-spreadsheet-data": {
+    "value": "yes",
+    "quote": "Clean-room descriptive statistics and RFC 4180 CSV matrix I/O.",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "### Running the Desktop IDE (`matrust_studio`)",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "CI builds on x64 Windows with the MSVC toolchain",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "The IDE shell and engine are completely offline, clean-room numerical computing tools",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "free-of-telemetry": {
+    "value": "yes",
+    "quote": "zero AI dependencies, zero network telemetry, and zero LLM calls",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "embeddable-in-other-software": {
+    "value": "yes",
+    "quote": "C ABI embedding interface with integer handle safety",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "stops-running-code": {
+    "value": "yes",
+    "quote": "Interrupts infinite `while true` loops and long builtins",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "help-resources": {
+    "value": "yes",
+    "quote": "The right dock panel is exclusively an offline Help & Documentation browser.",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "checks-code-without-running": {
+    "value": "yes",
+    "quote": "Static compatibility analyzer",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "runs-scripts-headless": {
+    "value": "yes",
+    "quote": "Command-line interface for inspecting, validating, extracting, and executing MATLAB apps.",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md"
+   },
+   "structs-cell-arrays-or-maps": {
+    "value": "partial",
+    "quote": "Struct dot access works; full cellfun/containers.Map partial",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md",
+    "second_check": true
+   },
+   "object-oriented-classes": {
+    "value": "partial",
+    "quote": "Evaluates core statements; complex OOP/listeners missing",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md",
+    "second_check": true
+   },
+   "ai-chat-assistant": {
+    "value": "no",
+    "quote": "**AI / Copilot features**: Intentionally not included by design.",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md",
+    "second_check": true
+   },
+   "ai-code-completions": {
+    "value": "no",
+    "quote": "**AI / Copilot features**: Intentionally not included by design.",
+    "source": "https://github.com/varunkumar898/MatRust-Studio/blob/9cdefa46fb0bfc1aa292f465a011123dea5c066b/README.md",
+    "second_check": true
+   }
+  },
+  "kitakitaaura/matro": {
+   "runs-matlab-code": {
+    "value": "yes",
+    "quote": "**zero-external-dependency** MATLAB/Octave bytecode virtual machine",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "works-without-matlab": {
+    "value": "yes",
+    "quote": "pure-Rust, **zero-external-dependency** MATLAB/Octave bytecode virtual machine",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "reads-or-writes-mat-files": {
+    "value": "yes",
+    "quote": "Level 5 `.mat` reader/writer with built-in RFC 1950/1951 zlib/DEFLATE",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "matrix-language-core": {
+    "value": "yes",
+    "quote": "Column-major N-D real, complex (`3 + 4i`), logical, `single`",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "user-defined-functions": {
+    "value": "yes",
+    "quote": "Functions: multi-return `[a, b] = f(x)`, `varargin`/`varargout`, `nargin`/`nargout`",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "structs-cell-arrays-or-maps": {
+    "value": "yes",
+    "quote": "Closures, Structs, N-D Cells & Full `classdef` OOP",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "object-oriented-classes": {
+    "value": "yes",
+    "quote": "Closures, Structs, N-D Cells & Full `classdef` OOP",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "data-tables": {
+    "value": "yes",
+    "quote": "**`table`** (`T.col`, `T(r,c)`, `T{r,c}`, `height`, `width`, `summary`, `sortrows`",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "text-processing": {
+    "value": "yes",
+    "quote": "Pure-Rust `regexp`, `regexpi`, `regexprep`, `jsondecode`/`jsonencode`",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "helpful-error-handling": {
+    "value": "yes",
+    "quote": "`try`/`catch ME` with `MException` / `rethrow`",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "linear-algebra": {
+    "value": "yes",
+    "quote": "Real & **complex** `lu`, `qr`, `chol`, `svd`, `eig`",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "sparse-matrices": {
+    "value": "yes",
+    "quote": "**Real & Complex Sparse CSC matrices & large-scale solvers**",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "signal-processing": {
+    "value": "yes",
+    "quote": "**Signal Processing**: `fft`/`ifft`, `fft2`/`ifft2`, `fftshift`/`ifftshift`, windows",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "statistics-functions": {
+    "value": "yes",
+    "quote": "**Statistics & Machine Learning**: `std`, `var`, `median`, `prctile`, `quantile`",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "optimization-solvers": {
+    "value": "yes",
+    "quote": "**Optimization**: `fminunc` (BFGS), `fminbnd` (Brent), **`quadprog`** (QP)",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "differential-equation-solvers": {
+    "value": "yes",
+    "quote": "ODE, BVP, PDE & Quadrature solvers: **`ode23`**, **`ode45`**",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "control-system-tools": {
+    "value": "yes",
+    "quote": "**Control Systems**: `tf`, **`ss`**, `tf2ss`/`ss2tf`, `series`/`parallel`/`feedback`",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "image-processing": {
+    "value": "yes",
+    "quote": "**Image Processing**: `rgb2gray`, `im2double`/`im2uint8`, `imresize`, `imfilter`",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "2d-plotting": {
+    "value": "yes",
+    "quote": "`plot`, `semilogx`, `semilogy`, `loglog`, `scatter`, `bar`, `barh`",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "3d-plotting": {
+    "value": "yes",
+    "quote": "3D perspective SVG renderer with painter's algorithm: `surf`, `mesh`, `plot3`",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "interactive-plots": {
+    "value": "yes",
+    "quote": "interactive 2D hover `(x, y)` readout + wheel zoom & drag pan",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "exports-figures": {
+    "value": "yes",
+    "quote": "one-click SVG/PNG export",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "reads-spreadsheet-data": {
+    "value": "yes",
+    "quote": "matro_loader (VFS, addpath/.m autoload, CSV, Level 5 .mat + zlib inflate)",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "handles-other-file-formats": {
+    "value": "yes",
+    "quote": "`imread`/`imwrite` (**PNG** & **BMP** returning `uint8` RGB/grayscale arrays)",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "runs-in-web-browser": {
+    "value": "yes",
+    "quote": "SIMD-accelerated WebAssembly in the browser",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "embeddable-in-other-software": {
+    "value": "yes",
+    "quote": "### Embed with `@matro/wasm` (Browser & Node.js)",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "code-editor": {
+    "value": "yes",
+    "quote": "MATLAB syntax highlighting, synchronized line-number & red error-line gutter",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "variable-inspector": {
+    "value": "yes",
+    "quote": "Share URL (`#code=...`), Workspace inspector, VFS upload",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "interactive-command-line": {
+    "value": "yes",
+    "quote": "# Interactive multiline REPL",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "runs-scripts-headless": {
+    "value": "yes",
+    "quote": "# Run a script and export figure to SVG or workspace to .mat",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   },
+   "checks-code-without-running": {
+    "value": "yes",
+    "quote": "# Evaluate inline code, syntax-check, disassemble bytecode, or benchmark",
+    "source": "https://github.com/kitakitaaura/matro/blob/ef79eccbc57805fd77508854fe13bcd98a7dc3e3/README.md"
+   }
+  },
+  "Mr-DS-ML-85/Matbox": {
+   "works-without-matlab": {
+    "value": "yes",
+    "quote": "a fully independent, ground-up reimplementation of the MATLAB",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md"
+   },
+   "matrix-language-core": {
+    "value": "yes",
+    "quote": "Every number is a complex-valued N-dimensional array, every operation is vectorized",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md"
+   },
+   "user-defined-functions": {
+    "value": "yes",
+    "quote": "| Function definitions (incl. `varargin`/`varargout`) | ✅ |",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md"
+   },
+   "structs-cell-arrays-or-maps": {
+    "value": "yes",
+    "quote": "| Cell arrays & conversion functions | ✅ |",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md"
+   },
+   "text-processing": {
+    "value": "yes",
+    "quote": "| String operations (incl. regex) | ✅ |",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md"
+   },
+   "helpful-error-handling": {
+    "value": "yes",
+    "quote": "| Exception identifiers (`error`/`catch`/`rethrow`) | ✅ |",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md"
+   },
+   "linear-algebra": {
+    "value": "yes",
+    "quote": "| Linear algebra (eig, QR, SVD, LU, Cholesky) | ✅ |",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md"
+   },
+   "signal-processing": {
+    "value": "yes",
+    "quote": "| Signal processing (FFT, conv, filter) | ✅ |",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md"
+   },
+   "statistics-functions": {
+    "value": "yes",
+    "quote": "| Statistics (std, var, median, mode, corrcoef, cov) | ✅ |",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "| Platform | Linux |",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md"
+   },
+   "embeddable-in-other-software": {
+    "value": "yes",
+    "quote": "C FFI for embedding (`matbox.h`)",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md"
+   },
+   "external-editor-support": {
+    "value": "yes",
+    "quote": "MATBOX includes a built-in LSP server for IDE integration.",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md"
+   },
+   "checks-code-without-running": {
+    "value": "yes",
+    "quote": "Check syntax without execution",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md"
+   },
+   "interactive-command-line": {
+    "value": "yes",
+    "quote": "Start interactive REPL",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md"
+   },
+   "runs-scripts-headless": {
+    "value": "yes",
+    "quote": "| `matbox run ` | Execute a MATBOX script |",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md"
+   },
+   "runs-matlab-code": {
+    "value": "partial",
+    "quote": "not all MATLAB language features or built-in functions are currently supported.",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md",
+    "second_check": true
+   },
+   "block-diagram-simulation": {
+    "value": "partial",
+    "quote": "| Simulink solver | 🚧 In progress |",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md",
+    "second_check": true
+   },
+   "2d-plotting": {
+    "value": "partial",
+    "quote": "| Graphics engine | 🚧 In progress |",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md",
+    "second_check": true
+   },
+   "desktop-app": {
+    "value": "partial",
+    "quote": "| Tauri desktop app | 🚧 In progress |",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md",
+    "second_check": true
+   },
+   "runs-in-web-browser": {
+    "value": "no",
+    "quote": "| Web (TypeScript) engine | 📋 Planned |",
+    "source": "https://github.com/Mr-DS-ML-85/Matbox/blob/bbc9e45d9c1a90ef32a31fe54847f3f6d0436f72/README.md",
+    "second_check": true
+   }
+  },
+  "3NT3RTAiN3R26/openmat": {
+   "works-without-matlab": {
+    "value": "yes",
+    "quote": "openmat is an open-source interpreter for a MATLAB-like language, written in Rust.",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "matrix-language-core": {
+    "value": "yes",
+    "quote": "Matrix literals: `[1 -2]` is two elements, `[1 - 2]` and `[1-2]` are subtraction",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "user-defined-functions": {
+    "value": "yes",
+    "quote": "`function` files and anonymous functions `@(x) x+1`",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "structs-cell-arrays-or-maps": {
+    "value": "yes",
+    "quote": "Values: real and complex matrices (column-major), strings, logicals, cells, structs",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "text-processing": {
+    "value": "yes",
+    "quote": "[Core] : arrays, linear algebra, text, plots",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "linear-algebra": {
+    "value": "yes",
+    "quote": "[Core] : arrays, linear algebra, text, plots",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "signal-processing": {
+    "value": "yes",
+    "quote": "windows, filtering, IIR and FIR design, spectra, resampling",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "control-system-tools": {
+    "value": "yes",
+    "quote": "[Control and fixed-point] : `tf`, `ss`, `step`, `bode`, `fi`",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "connects-to-hardware-targets": {
+    "value": "yes",
+    "quote": "talk to a loopback target or to `openmat-agent` over UDP or TCP. JTAG uses Vivado.",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "2d-plotting": {
+    "value": "yes",
+    "quote": "`examples/plot_sine.m` draws sine and cosine in two docked figures",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "The desktop window has the file browser on the left, the editor, command window",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "code-editor": {
+    "value": "yes",
+    "quote": "The editor shows line numbers. Click a number to set or clear a breakpoint",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "debugger": {
+    "value": "yes",
+    "quote": "**Run** executes the script and stops at breakpoints. **Step** starts at the first statement",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "variable-inspector": {
+    "value": "yes",
+    "quote": "**Workspace** shows Name, Value, Size, and Class after a run.",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "stops-running-code": {
+    "value": "yes",
+    "quote": "**Stop** aborts and keeps the variables already set.",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "built-in-file-browser": {
+    "value": "yes",
+    "quote": "**Files** lists the current folder with Name, Size, Date Modified, and Type.",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "checks-code-without-running": {
+    "value": "yes",
+    "quote": "**Lint** under the editor reports syntax errors, more than one command on a line",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "interactive-command-line": {
+    "value": "yes",
+    "quote": "Without a file, `openmat` starts a REPL when the terminal is interactive.",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "runs-scripts-headless": {
+    "value": "yes",
+    "quote": "cargo run -p openmat-cli -- examples/linalg.m",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md"
+   },
+   "runs-matlab-code": {
+    "value": "partial",
+    "quote": "This is not a complete MATLAB replacement. Simulink is missing.",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md",
+    "second_check": true
+   },
+   "opens-simulink-models": {
+    "value": "no",
+    "quote": "This is not a complete MATLAB replacement. Simulink is missing.",
+    "source": "https://github.com/3NT3RTAiN3R26/openmat/blob/354c7087919167b7c5e98222a219fd11f7db1298/README.md",
+    "second_check": true
+   }
+  },
+  "bbonsen/Numera": {
+   "works-without-matlab": {
+    "value": "yes",
+    "quote": "Open-source math for engineers: a MATLAB-style language, notebooks, symbolic math",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "reads-or-writes-mat-files": {
+    "value": "yes",
+    "quote": "CSV, Excel, MAT (v5 and v7.3), HDF5, Parquet and Arrow files",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "matrix-language-core": {
+    "value": "yes",
+    "quote": "a MATLAB/Octave-style matrix language with functions",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "user-defined-functions": {
+    "value": "yes",
+    "quote": "matrix language with functions, anonymous functions",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "structs-cell-arrays-or-maps": {
+    "value": "yes",
+    "quote": "structs, cell arrays, N-D arrays, integer types",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "data-tables": {
+    "value": "yes",
+    "quote": "sparse matrices, tables, dates and strings",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "text-processing": {
+    "value": "yes",
+    "quote": "tables, dates and strings",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "helpful-error-handling": {
+    "value": "yes",
+    "quote": "and friendly errors that point at the problem.",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "add-on-packages": {
+    "value": "yes",
+    "quote": "Your own function folders and installable packages.",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "linear-algebra": {
+    "value": "yes",
+    "quote": "**Numerics:** linear algebra on [faer]",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "sparse-matrices": {
+    "value": "yes",
+    "quote": "integer types, sparse matrices, tables",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "signal-processing": {
+    "value": "yes",
+    "quote": "signal processing and filter design, statistics",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "statistics-functions": {
+    "value": "yes",
+    "quote": "signal processing and filter design, statistics, and PDEs",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "optimization-solvers": {
+    "value": "yes",
+    "quote": "optimisation (`fzero` to `fmincon`, `linprog`, `quadprog`)",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "differential-equation-solvers": {
+    "value": "yes",
+    "quote": "ODE solvers (stiff and DAEs too)",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "control-system-tools": {
+    "value": "yes",
+    "quote": "transfer functions and state space (MIMO, delays), Bode and Nyquist plots",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "block-diagram-simulation": {
+    "value": "yes",
+    "quote": "a graphical simulator with 70 blocks, subsystems, conditional subsystems",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "symbolic-math": {
+    "value": "yes",
+    "quote": "its own engine for simplification, calculus, solving equations and ODEs",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "connects-to-hardware-targets": {
+    "value": "yes",
+    "quote": "complete projects for STM32 and Raspberry Pi (GPIO, ADC, PWM, CAN, I²C, SPI, live tuning)",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "2d-plotting": {
+    "value": "yes",
+    "quote": "more than 20 kinds in 2-D and 3-D, interactive in the app",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "3d-plotting": {
+    "value": "yes",
+    "quote": "more than 20 kinds in 2-D and 3-D",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "interactive-plots": {
+    "value": "yes",
+    "quote": "2-D and 3-D, interactive in the app",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "exports-figures": {
+    "value": "yes",
+    "quote": "saved as PNG, PDF or SVG.",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "reads-spreadsheet-data": {
+    "value": "yes",
+    "quote": "**Data:** CSV, Excel, MAT (v5 and v7.3)",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "handles-other-file-formats": {
+    "value": "yes",
+    "quote": "HDF5, Parquet and Arrow files; images in six formats.",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "The desktop app also needs Node.js",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "runs-in-web-browser": {
+    "value": "yes",
+    "quote": "`numera web` opens the same app in your browser.",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "In one app, for Windows, macOS and Linux.",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "**Linux:** the [AppImage] , a [.deb] for Debian and Ubuntu",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "notebook-style-inline-results": {
+    "value": "yes",
+    "quote": "Results appear typeset in the text and update when you rerun",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "help-resources": {
+    "value": "yes",
+    "quote": "Every function is in the app's Help (`F1`), which is also [online]",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "runs-scripts-headless": {
+    "value": "yes",
+    "quote": "run scripts, notebooks and simulations, and generate code, without the app.",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "a built-in MCP server, and an assistant panel",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   },
+   "ai-chat-assistant": {
+    "value": "yes",
+    "quote": "an assistant panel for a cloud or local model that can propose changes to your diagrams.",
+    "source": "https://github.com/bbonsen/Numera/blob/f82aaf47ed05388fae5ba832a75339192e8d534a/README.md"
+   }
+  },
+  "superche/openmatlab": {
+   "works-without-matlab": {
+    "value": "yes",
+    "quote": "built from **public specs** — not from proprietary MATLAB binaries.",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md"
+   },
+   "reads-or-writes-mat-files": {
+    "value": "yes",
+    "quote": "file I/O and save/load, containers.Map, datetime",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md"
+   },
+   "matrix-language-core": {
+    "value": "yes",
+    "quote": "Works today: matrix REPL (`-e` / bare), NumPy arrays",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md"
+   },
+   "user-defined-functions": {
+    "value": "yes",
+    "quote": "scripts and `.m` functions, cells",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md"
+   },
+   "structs-cell-arrays-or-maps": {
+    "value": "yes",
+    "quote": "file I/O and save/load, containers.Map",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md"
+   },
+   "object-oriented-classes": {
+    "value": "yes",
+    "quote": "containers.Map, datetime, `classdef` OOP",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md"
+   },
+   "data-tables": {
+    "value": "yes",
+    "quote": "Tables and data types (M10, 10/10, closed 2026-10-16",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md"
+   },
+   "helpful-error-handling": {
+    "value": "yes",
+    "quote": "try/catch, varargin, file I/O",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md"
+   },
+   "add-on-packages": {
+    "value": "yes",
+    "quote": "community plugin host (`openmatlab plugins`)",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md"
+   },
+   "2d-plotting": {
+    "value": "yes",
+    "quote": "handle graphics (figure/axes/get/set, hold, subplot, saveas)",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md"
+   },
+   "exports-figures": {
+    "value": "yes",
+    "quote": "handle graphics (figure/axes/get/set, hold, subplot, saveas)",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Desktop-style workbench (`openmatlab workbench`)",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md"
+   },
+   "debugger": {
+    "value": "yes",
+    "quote": "Debugger and Workbench (M11, 10/10, closed 2026-10-16",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md"
+   },
+   "interactive-command-line": {
+    "value": "yes",
+    "quote": "Works today: matrix REPL (`-e` / bare)",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md"
+   },
+   "runs-matlab-code": {
+    "value": "partial",
+    "quote": "Language is a **matrix+procedural MVP**, not full MATLAB.",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md",
+    "second_check": true
+   },
+   "opens-simulink-models": {
+    "value": "no",
+    "quote": "Simulink-class environments: non-goal / far future",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md",
+    "second_check": true
+   },
+   "differential-equation-solvers": {
+    "value": "partial",
+    "quote": "In this tree, `ode45` and `ode23` are both `_solver`",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md",
+    "second_check": true
+   },
+   "block-diagram-simulation": {
+    "value": "no",
+    "quote": "Simulink-class — *out of scope near-term*",
+    "source": "https://github.com/superche/openmatlab/blob/7167f8e8683a3c343861babbe7a10853dc9cba45/README.md",
+    "second_check": true
+   }
+  },
+  "Matt-DESTROYER/matlab": {
+   "interactive-command-line": {
+    "value": "yes",
+    "quote": "A Rust CLI tool intending to incrementally clone functionality of matlab.",
+    "source": "https://github.com/Matt-DESTROYER/matlab/blob/05a2b82c62d0c272576066dc9f01f49dfb2fcafa/README.md"
+   },
+   "runs-matlab-code": {
+    "value": "partial",
+    "quote": "A Rust CLI tool intending to incrementally clone functionality of matlab.",
+    "source": "https://github.com/Matt-DESTROYER/matlab/blob/05a2b82c62d0c272576066dc9f01f49dfb2fcafa/README.md",
+    "second_check": true
+   },
+   "matrix-language-core": {
+    "value": "partial",
+    "quote": "Matrix: Denoted with `[]` with values separated with commas (`,`) or spaces",
+    "source": "https://github.com/Matt-DESTROYER/matlab/blob/05a2b82c62d0c272576066dc9f01f49dfb2fcafa/README.md",
+    "second_check": true
+   }
+  },
+  "MariusYvard/matlab-free-vscode": {
+   "runs-matlab-code": {
+    "value": "yes",
+    "quote": "Run MATLAB scripts offline in VS Code with a built-in Rust engine.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "works-without-matlab": {
+    "value": "yes",
+    "quote": "Aucune installation de MATLAB, de Python ou de Rust n’est nécessaire pour utiliser l’extension.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "reads-or-writes-mat-files": {
+    "value": "yes",
+    "quote": "La 0.57 étend aussi la lecture des [structures et matrices creuses MAT v7.3]",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "user-defined-functions": {
+    "value": "yes",
+    "quote": "Les deux fonctions de `lab053.signal053` produisent **45**.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "structs-cell-arrays-or-maps": {
+    "value": "yes",
+    "quote": "passez `gain` à 10 et la cellule (2,1) de A à −4,5",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "object-oriented-classes": {
+    "value": "yes",
+    "quote": "Exécutez un projet avec héritage de classes handle",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "text-processing": {
+    "value": "yes",
+    "quote": "[Assembler et découper du texte] avec `strcat` et `strsplit`.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "linear-algebra": {
+    "value": "yes",
+    "quote": "Les [produits de matrices et FFT] réutilisent davantage de données préparées.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "block-diagram-simulation": {
+    "value": "yes",
+    "quote": "Exécutez les montages électrothermiques documentés à partir des fichiers SLX instrumentés.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "2d-plotting": {
+    "value": "yes",
+    "quote": "La sortie affiche `201` et la figure montre six oscillations d’amplitude décroissante.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "3d-plotting": {
+    "value": "yes",
+    "quote": "Faites pivoter la surface, activez **Synchroniser** et comparez-la à son maillage",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "interactive-plots": {
+    "value": "yes",
+    "quote": "Dans une courbe, cliquez sur un point puis survolez le suivant pour lire ΔX et ΔY.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "handles-other-file-formats": {
+    "value": "yes",
+    "quote": "un accès au pic et un export CSV des mesures.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "le moteur Rust natif et WebAssembly sur Windows x64, Linux x64 ou ARM64",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "le moteur Rust natif et WebAssembly sur Windows x64, Linux x64 ou ARM64",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Le moteur Rust embarqué fonctionne hors ligne.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "code-editor": {
+    "value": "yes",
+    "quote": "Ouvrez un fichier `.m`, exécutez une section et inspectez le résultat dans la même fenêtre.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "debugger": {
+    "value": "yes",
+    "quote": "posez un point d’arrêt sur la ligne de calcul de `result`.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "variable-inspector": {
+    "value": "yes",
+    "quote": "Ouvrez une matrice dans Variables pour atteindre une cellule par ses coordonnées.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "runs-code-by-sections": {
+    "value": "yes",
+    "quote": "Exécuter la section `%%` | Ctrl+Alt+Entrée",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "stops-running-code": {
+    "value": "yes",
+    "quote": "Utilisez le bouton d’arrêt dans l’éditeur MATLAB pendant un calcul de la session principale.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "help-resources": {
+    "value": "yes",
+    "quote": "Survolez une fonction pour consulter un exemple ciblé et la page correspondante chez MathWorks.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "unit-testing": {
+    "value": "yes",
+    "quote": "[Lancer des tests structurés] depuis le panneau Tests de VS Code.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md"
+   },
+   "opens-simulink-models": {
+    "value": "partial",
+    "quote": "Les [limites de compatibilité] restent applicables aux projets et modèles non couverts.",
+    "source": "https://github.com/MariusYvard/matlab-free-vscode/blob/4be92360798e65f0896b4030cd22de05b18e0c91/README.md",
+    "second_check": true
+   }
+  },
+  "gao322759/TensorLab": {
+   "runs-matlab-code": {
+    "value": "yes",
+    "quote": "**m-script 兼容**：矩阵字面量、1-based 索引、`end`、隐式广播、控制流、函数文件、多输出、复数运算",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "matrix-language-core": {
+    "value": "yes",
+    "quote": "**m-script 兼容**：矩阵字面量、1-based 索引、`end`、隐式广播、控制流、函数文件、多输出、复数运算",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "user-defined-functions": {
+    "value": "yes",
+    "quote": "隐式广播、控制流、函数文件、多输出、复数运算",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "linear-algebra": {
+    "value": "yes",
+    "quote": "**1000+ 内置函数**（由 RunMat 内核提供）：线性代数、信号处理、统计、绘图等",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "signal-processing": {
+    "value": "yes",
+    "quote": "信号工具箱：xcorr / dct / stft / czt / fir2",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "statistics-functions": {
+    "value": "yes",
+    "quote": "统计工具箱：anova1 / mle / glmfit / nlinfit",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "optimization-solvers": {
+    "value": "yes",
+    "quote": "优化工具箱：fmincon / lsqlin / intlinprog / ga / PSO",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "control-system-tools": {
+    "value": "yes",
+    "quote": "控制工具箱：bode / margin / c2d / dlqr / kalman",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "image-processing": {
+    "value": "yes",
+    "quote": "图像工具箱：imresize / edge / medfilt2 / bwlabel",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "2d-plotting": {
+    "value": "yes",
+    "quote": "`demos/plot_demo.m` | plot / subplot / legend / grid",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "**桌面端**：Tauri 2 + 自研编辑器（overlay 高亮）+ 变量面板 + 控制台 REPL",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "### Windows（预编译） 从 [Releases] 下载：",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "自研 SVG 图窗渲染器（离线、无 CDN）",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "code-editor": {
+    "value": "yes",
+    "quote": "Tauri 2 + 自研编辑器（overlay 高亮）+ 变量面板",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "debugger": {
+    "value": "yes",
+    "quote": "**脚本调试器**（断点 / 单步 / 继续 / 停止，对齐 MATLAB `dbstop`/`dbstep`/`dbcont`/`dbquit`）",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "variable-inspector": {
+    "value": "yes",
+    "quote": "自研编辑器（overlay 高亮）+ 变量面板 + 控制台 REPL",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "interactive-command-line": {
+    "value": "yes",
+    "quote": "自研编辑器（overlay 高亮）+ 变量面板 + 控制台 REPL",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "runs-scripts-headless": {
+    "value": "yes",
+    "quote": "cargo run -p tl-cli -- run demos/plot_demo.m",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "`tl-mcp-server` 让 Claude / Cursor 等 AI Agent 直接运行 m 代码并取回图窗数据",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md"
+   },
+   "calls-compiled-libraries": {
+    "value": "partial",
+    "quote": "透明 m 调用按「编译期通用包装」路线推进",
+    "source": "https://github.com/gao322759/TensorLab/blob/a9ad5ccc38e368df90f8295662cda1e145d3443b/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

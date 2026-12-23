@@ -1,0 +1,1793 @@
+{
+ "software": "Nextcloud",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "works-with-nextcloud-apps",
+   "name": "Works with Nextcloud apps",
+   "group": "Sync and clients"
+  },
+  {
+   "id": "desktop-sync-app",
+   "name": "Desktop sync app",
+   "group": "Sync and clients"
+  },
+  {
+   "id": "mobile-app",
+   "name": "Mobile app",
+   "group": "Sync and clients"
+  },
+  {
+   "id": "on-demand-files",
+   "name": "On-demand files",
+   "group": "Sync and clients"
+  },
+  {
+   "id": "webdav-access",
+   "name": "WebDAV access",
+   "group": "Files and search"
+  },
+  {
+   "id": "web-file-browser",
+   "name": "Web file browser",
+   "group": "Files and search"
+  },
+  {
+   "id": "calendar-sync",
+   "name": "Calendar sync",
+   "group": "Office and groupware"
+  },
+  {
+   "id": "contact-sync",
+   "name": "Contact sync",
+   "group": "Office and groupware"
+  },
+  {
+   "id": "public-share-links",
+   "name": "Public share links",
+   "group": "Sharing"
+  },
+  {
+   "id": "share-with-users",
+   "name": "Share with users",
+   "group": "Sharing"
+  },
+  {
+   "id": "protected-share-links",
+   "name": "Protected share links",
+   "group": "Sharing"
+  },
+  {
+   "id": "file-version-history",
+   "name": "File version history",
+   "group": "Files and search"
+  },
+  {
+   "id": "trash-bin",
+   "name": "Trash bin",
+   "group": "Files and search"
+  },
+  {
+   "id": "selective-sync",
+   "name": "Selective sync",
+   "group": "Sync and clients"
+  },
+  {
+   "id": "browser-office-editing",
+   "name": "Browser office editing",
+   "group": "Office and groupware"
+  },
+  {
+   "id": "file-search",
+   "name": "File search",
+   "group": "Files and search"
+  },
+  {
+   "id": "full-text-search",
+   "name": "Full-text search",
+   "group": "Files and search"
+  },
+  {
+   "id": "file-previews",
+   "name": "File previews",
+   "group": "Files and search"
+  },
+  {
+   "id": "photo-gallery",
+   "name": "Photo gallery",
+   "group": "Office and groupware"
+  },
+  {
+   "id": "chunked-uploads",
+   "name": "Chunked uploads",
+   "group": "Files and search"
+  },
+  {
+   "id": "file-management",
+   "name": "File management",
+   "group": "Files and search"
+  },
+  {
+   "id": "network-drive-mounting",
+   "name": "Network drive mounting",
+   "group": "Sync and clients"
+  },
+  {
+   "id": "file-manager-integration",
+   "name": "File manager integration",
+   "group": "Sync and clients"
+  },
+  {
+   "id": "command-line-client",
+   "name": "Command line client",
+   "group": "Sync and clients"
+  },
+  {
+   "id": "client-settings-options",
+   "name": "Client settings options",
+   "group": "Sync and clients"
+  },
+  {
+   "id": "two-factor-authentication",
+   "name": "Two-factor authentication",
+   "group": "Security and accounts"
+  },
+  {
+   "id": "single-sign-on",
+   "name": "Single sign-on",
+   "group": "Security and accounts"
+  },
+  {
+   "id": "app-passwords",
+   "name": "App passwords",
+   "group": "Security and accounts"
+  },
+  {
+   "id": "browser-based-login",
+   "name": "Browser-based login",
+   "group": "Security and accounts"
+  },
+  {
+   "id": "user-management",
+   "name": "User management",
+   "group": "Security and accounts"
+  },
+  {
+   "id": "end-to-end-encryption",
+   "name": "End-to-end encryption",
+   "group": "Security and accounts"
+  },
+  {
+   "id": "login-attack-protection",
+   "name": "Login attack protection",
+   "group": "Security and accounts"
+  },
+  {
+   "id": "antivirus-scanning",
+   "name": "Antivirus scanning",
+   "group": "Security and accounts"
+  },
+  {
+   "id": "storage-quotas",
+   "name": "Storage quotas",
+   "group": "Hosting and admin"
+  },
+  {
+   "id": "self-hosted",
+   "name": "Self-hosted",
+   "group": "Hosting and admin"
+  },
+  {
+   "id": "container-deployment",
+   "name": "Container deployment",
+   "group": "Hosting and admin"
+  },
+  {
+   "id": "single-self-contained-binary",
+   "name": "Single self-contained binary",
+   "group": "Hosting and admin"
+  },
+  {
+   "id": "choice-of-database",
+   "name": "Choice of database",
+   "group": "Hosting and admin"
+  },
+  {
+   "id": "runs-on-several-platforms",
+   "name": "Runs on several platforms",
+   "group": "Hosting and admin"
+  },
+  {
+   "id": "network-access-options",
+   "name": "Network access options",
+   "group": "Hosting and admin"
+  },
+  {
+   "id": "admin-tools",
+   "name": "Admin tools",
+   "group": "Hosting and admin"
+  },
+  {
+   "id": "backup-tools",
+   "name": "Backup tools",
+   "group": "Hosting and admin"
+  },
+  {
+   "id": "external-storage-backends",
+   "name": "External storage backends",
+   "group": "Files and search"
+  },
+  {
+   "id": "uses-existing-folders",
+   "name": "Uses existing folders",
+   "group": "Files and search"
+  },
+  {
+   "id": "change-notifications",
+   "name": "Change notifications",
+   "group": "Interface"
+  },
+  {
+   "id": "file-locking",
+   "name": "File locking",
+   "group": "Files and search"
+  },
+  {
+   "id": "favorite-files",
+   "name": "Favorite files",
+   "group": "Files and search"
+  },
+  {
+   "id": "file-tags",
+   "name": "File tags",
+   "group": "Files and search"
+  },
+  {
+   "id": "real-time-co-editing",
+   "name": "Real-time co-editing",
+   "group": "Office and groupware"
+  },
+  {
+   "id": "email-client",
+   "name": "Email client",
+   "group": "Office and groupware"
+  },
+  {
+   "id": "team-chat",
+   "name": "Team chat",
+   "group": "Office and groupware"
+  },
+  {
+   "id": "video-calls",
+   "name": "Video calls",
+   "group": "Office and groupware"
+  },
+  {
+   "id": "extra-productivity-apps",
+   "name": "Extra productivity apps",
+   "group": "Office and groupware"
+  },
+  {
+   "id": "ai-features",
+   "name": "AI features",
+   "group": "Office and groupware"
+  },
+  {
+   "id": "developer-api",
+   "name": "Developer API",
+   "group": "Hosting and admin"
+  },
+  {
+   "id": "plugin-support",
+   "name": "Plugin support",
+   "group": "Hosting and admin"
+  },
+  {
+   "id": "multi-tenant-support",
+   "name": "Multi-tenant support",
+   "group": "Hosting and admin"
+  },
+  {
+   "id": "file-deduplication",
+   "name": "File deduplication",
+   "group": "Files and search"
+  },
+  {
+   "id": "custom-themes",
+   "name": "Custom themes",
+   "group": "Interface"
+  },
+  {
+   "id": "multiple-languages",
+   "name": "Multiple languages",
+   "group": "Interface"
+  }
+ ],
+ "answers": {
+  "AtalayaLabs/OxiCloud": {
+   "webdav-access": {
+    "value": "yes",
+    "quote": "Standard protocols first: WebDAV, CalDAV, and CardDAV are built in",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "web-file-browser": {
+    "value": "yes",
+    "quote": "| File storage and web UI | Ready | Uploads, previews, sharing, trash, and search |",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "calendar-sync": {
+    "value": "yes",
+    "quote": "| Calendars via CalDAV | `https://your-host/caldav/` |",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "contact-sync": {
+    "value": "yes",
+    "quote": "| Contacts via CardDAV | `https://your-host/carddav/` |",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "public-share-links": {
+    "value": "yes",
+    "quote": "JWT auth, Argon2id, OIDC/SSO, shared links, quotas, admin/user roles",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "trash-bin": {
+    "value": "yes",
+    "quote": "files, previews, sharing, trash, search, favorites, and recent items",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "browser-office-editing": {
+    "value": "yes",
+    "quote": "| WOPI office editing | Ready | Works with Collabora or OnlyOffice |",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "Uploads, previews, sharing, trash, and search",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "file-previews": {
+    "value": "yes",
+    "quote": "Multi-file upload, folders, inline previews, thumbnails, chunked uploads",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "chunked-uploads": {
+    "value": "yes",
+    "quote": "inline previews, thumbnails, chunked uploads, deduplication, trash",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "file-management": {
+    "value": "yes",
+    "quote": "Multi-file upload, folders, inline previews",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "network-drive-mounting": {
+    "value": "yes",
+    "quote": "OxiCloud uses standard DAV protocols, so it works with native clients",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "| OIDC / SSO | Ready | Documentation and config examples included |",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "user-management": {
+    "value": "yes",
+    "quote": "Modern auth and admin basics: OIDC/SSO, quotas, roles, and shared links",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "storage-quotas": {
+    "value": "yes",
+    "quote": "OIDC/SSO, shared links, quotas, admin/user roles",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "A fast self-hosted cloud for people who want files, calendars, contacts",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "Docker image, Docker Compose, env-driven config, PostgreSQL backend",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "single-self-contained-binary": {
+    "value": "yes",
+    "quote": "operator subcommands + migrations bake into a single self-contained executable",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "runs-on-several-platforms": {
+    "value": "yes",
+    "quote": "Binary releases (Linux musl amd64/arm64, macOS Intel/Apple Silicon)",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "favorite-files": {
+    "value": "yes",
+    "quote": "files, previews, sharing, trash, search, favorites, and recent items",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "REST API and WOPI for Collabora or OnlyOffice",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "file-deduplication": {
+    "value": "yes",
+    "quote": "thumbnails, chunked uploads, deduplication, trash",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md"
+   },
+   "desktop-sync-app": {
+    "value": "no",
+    "quote": "| Desktop sync client | Planned | Not yet available |",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md",
+    "second_check": true
+   },
+   "mobile-app": {
+    "value": "no",
+    "quote": "| Mobile apps | Planned | Not yet available |",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md",
+    "second_check": true
+   },
+   "end-to-end-encryption": {
+    "value": "no",
+    "quote": "| End-to-end encryption | Planned | Roadmap item |",
+    "source": "https://github.com/AtalayaLabs/OxiCloud/blob/d6c1f821c272b39fffe035e39c6cd5694ad16edd/README.md",
+    "second_check": true
+   }
+  },
+  "bewcloud/bewcloud": {
+   "desktop-sync-app": {
+    "value": "yes",
+    "quote": "If you're looking for the desktop sync app, it's at [`bewcloud-desktop`]",
+    "source": "https://github.com/bewcloud/bewcloud/blob/e83d8873f4278abd1a5d4df574d24e4399ef47d5/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "If you're looking for the mobile app, it's at [`bewcloud-mobile`]",
+    "source": "https://github.com/bewcloud/bewcloud/blob/e83d8873f4278abd1a5d4df574d24e4399ef47d5/README.md"
+   },
+   "calendar-sync": {
+    "value": "yes",
+    "quote": "necessary only if you're using CalDav/CardDav/Contacts",
+    "source": "https://github.com/bewcloud/bewcloud/blob/e83d8873f4278abd1a5d4df574d24e4399ef47d5/README.md"
+   },
+   "contact-sync": {
+    "value": "yes",
+    "quote": "these last two are necessary only if you're using CalDav/CardDav/Contacts",
+    "source": "https://github.com/bewcloud/bewcloud/blob/e83d8873f4278abd1a5d4df574d24e4399ef47d5/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "To run on your own machine/server, start with these commands:",
+    "source": "https://github.com/bewcloud/bewcloud/blob/e83d8873f4278abd1a5d4df574d24e4399ef47d5/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "built with [Deno] and deployed using [docker compose]",
+    "source": "https://github.com/bewcloud/bewcloud/blob/e83d8873f4278abd1a5d4df574d24e4399ef47d5/README.md"
+   }
+  },
+  "BRF-Tech/filex": {
+   "desktop-sync-app": {
+    "value": "yes",
+    "quote": "A desktop app with live folder sync",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "on-demand-files": {
+    "value": "yes",
+    "quote": "a storage can show in File Explorer with every file listed and downloaded when you open it",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "webdav-access": {
+    "value": "yes",
+    "quote": "Reach the same tree as **S3**, **SFTP**, **FTPS**, **NFSv3** and **WebDAV**",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "web-file-browser": {
+    "value": "yes",
+    "quote": "Web-based file browser for local, S3, SFTP, WebDAV, FTP and SMB storage",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "public-share-links": {
+    "value": "yes",
+    "quote": "Public links with a PIN, an expiry and a download limit",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "share-with-users": {
+    "value": "yes",
+    "quote": "Share a folder with a person or a group and it appears under their **Shared with me**",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "protected-share-links": {
+    "value": "yes",
+    "quote": "Links with a PIN, an expiry and a download limit.",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "file-version-history": {
+    "value": "yes",
+    "quote": "Trash, version history and end-to-end encrypted folders.",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "trash-bin": {
+    "value": "yes",
+    "quote": "Deletes are reversible within a retention window and writes keep snapshots",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "browser-office-editing": {
+    "value": "yes",
+    "quote": "it edits them in the browser and needs no other container",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "Search names and the text inside files",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "full-text-search": {
+    "value": "yes",
+    "quote": "Search names and the text inside files - scanned PDFs too, with optional OCR",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "file-previews": {
+    "value": "yes",
+    "quote": "search index, thumbnail cache",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "chunked-uploads": {
+    "value": "yes",
+    "quote": "a file that comes in through the staged upload (anything above the chunk size, 8 MiB by default",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/docs/FEATURES.md"
+   },
+   "file-management": {
+    "value": "yes",
+    "quote": "copy or cut in one storage and paste in another",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "network-drive-mounting": {
+    "value": "yes",
+    "quote": "`filex mount` attaches a remote server over ordinary HTTPS: a folder on Linux, a drive letter on Windows",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "file-manager-integration": {
+    "value": "yes",
+    "quote": "On Windows, a storage can show in File Explorer with every file listed",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "`filex mount` attaches a remote server over ordinary HTTPS",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "client-settings-options": {
+    "value": "yes",
+    "quote": "the keyboard shortcuts and the notification switches all live in **user settings**",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/docs/FEATURES.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "OIDC, LDAP / Active Directory or the Windows and Linux accounts of the server.",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "user-management": {
+    "value": "yes",
+    "quote": "Everyone has one role - Administrator, User, Viewer or one of your own",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "end-to-end-encryption": {
+    "value": "yes",
+    "quote": "End-to-end encrypted folders: encrypted in the browser, and the server never receives a key.",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "login-attack-protection": {
+    "value": "yes",
+    "quote": "wrong passwords are counted per account and per address",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "antivirus-scanning": {
+    "value": "yes",
+    "quote": "Optional ClamAV scanning of every file written.",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "storage-quotas": {
+    "value": "yes",
+    "quote": "The same filex permissions (per person, group and folder), trash, version history and quota apply",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "**Self-hosted file manager & sharing with a web UI, in one Go binary",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "For a real deployment there are Compose stacks and a Helm chart",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "single-self-contained-binary": {
+    "value": "yes",
+    "quote": "Self-hosted file manager & sharing with a web UI, in one Go binary",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "runs-on-several-platforms": {
+    "value": "yes",
+    "quote": "Download the archive for your platform from the [latest release]",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "network-access-options": {
+    "value": "yes",
+    "quote": "each tenant has its own sign-in providers, its own domain and certificate",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "admin-tools": {
+    "value": "yes",
+    "quote": "add more storages from the admin panel later",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "external-storage-backends": {
+    "value": "yes",
+    "quote": "Mount local disks, S3, FTP, SFTP, WebDAV and SMB/NAS shares side by side",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "uses-existing-folders": {
+    "value": "yes",
+    "quote": "That serves **the folder you ran it in** - open the UI and your files are already there.",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "change-notifications": {
+    "value": "yes",
+    "quote": "Presence avatars and file changes arrive live, over WebSocket.",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "favorite-files": {
+    "value": "yes",
+    "quote": "what you opened last and what you starred",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/docs/FEATURES.md"
+   },
+   "file-tags": {
+    "value": "yes",
+    "quote": "Tags - your own, or your team's; a tag opens every file carrying it",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "ai-features": {
+    "value": "yes",
+    "quote": "an AI assistant in the explorer that can run fully local",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "The same UI as a Vue 3 component, a React component and a",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "for a storage filex does not ship, install a plugin from the admin panel",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "multi-tenant-support": {
+    "value": "yes",
+    "quote": "Multi-tenant by design, behind one switch",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "Compose a theme in your own colors and make it the default",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "English and Turkish are built in, other languages install as packs",
+    "source": "https://github.com/BRF-Tech/filex/blob/ccf2c8b2b0590e55f6a1327381e632d33fa13be9/README.md"
+   }
+  },
+  "budde25/nxcloud": {
+   "command-line-client": {
+    "value": "yes",
+    "quote": "A CLI client to interact with a NextCloud server.",
+    "source": "https://github.com/budde25/nxcloud/blob/c8ff7d0e1182520b269ab4e0576b6f072035c3c9/README.md"
+   },
+   "file-management": {
+    "value": "yes",
+    "quote": "Creating and Deleting remote directories.",
+    "source": "https://github.com/budde25/nxcloud/blob/c8ff7d0e1182520b269ab4e0576b6f072035c3c9/README.md"
+   },
+   "app-passwords": {
+    "value": "yes",
+    "quote": "Use an app password as opposed your account password.",
+    "source": "https://github.com/budde25/nxcloud/blob/c8ff7d0e1182520b269ab4e0576b6f072035c3c9/README.md"
+   },
+   "runs-on-several-platforms": {
+    "value": "partial",
+    "quote": "It has also been built with Windows and MacOs in mind, they are untested at the moment",
+    "source": "https://github.com/budde25/nxcloud/blob/c8ff7d0e1182520b269ab4e0576b6f072035c3c9/README.md",
+    "second_check": true
+   }
+  },
+  "itbh-at/wusel": {
+   "on-demand-files": {
+    "value": "yes",
+    "quote": "files are \"online only\" by default and are only fetched on access (on-demand hydration)",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md"
+   },
+   "webdav-access": {
+    "value": "yes",
+    "quote": "Engine** (`wusel-core`: Login Flow v2, WebDAV, sync, state)",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md"
+   },
+   "network-drive-mounting": {
+    "value": "yes",
+    "quote": "wusel mount ~/Wusel # mount (binary built with --features fuse)",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md"
+   },
+   "file-manager-integration": {
+    "value": "yes",
+    "quote": "`wusel-nautilus` is the GNOME Files integration (emblems, context menu)",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "| `wusel` | Daemon/CLI — the product |",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md"
+   },
+   "client-settings-options": {
+    "value": "yes",
+    "quote": "`~/.config/wusel/config.toml` — cache budget/age, revalidation TTL, TLS trust",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md"
+   },
+   "selective-sync": {
+    "value": "yes",
+    "quote": "you can pin the ones to keep offline",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md"
+   },
+   "browser-based-login": {
+    "value": "yes",
+    "quote": "wusel login https://cloud.example.org # Login Flow v2 — confirm in the browser",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md"
+   },
+   "app-passwords": {
+    "value": "yes",
+    "quote": "a default-on, fail-soft OS keyring for the app password",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md"
+   },
+   "chunked-uploads": {
+    "value": "yes",
+    "quote": "create/edit/rename/delete, chunked upload for large files",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md"
+   },
+   "file-management": {
+    "value": "yes",
+    "quote": "**Read-write mount** — create/edit/rename/delete",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "a GNOME Shell search provider backed by Nextcloud Unified Search.",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md"
+   },
+   "change-notifications": {
+    "value": "yes",
+    "quote": "change detection via `notify_push` (periodic polling when it is unavailable)",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md"
+   },
+   "admin-tools": {
+    "value": "yes",
+    "quote": "`wusel doctor` is the other half — a name-free diagnostics bundle you can attach to a ticket.",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md"
+   },
+   "file-locking": {
+    "value": "no",
+    "quote": "Next up are refinements rather than new pillars — see the roadmap: gettext i18n for the file-manager labels, advisory locking",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md",
+    "second_check": true
+   },
+   "runs-on-several-platforms": {
+    "value": "partial",
+    "quote": "A native macOS frontend (File Provider, in [`macos/`] ) is in the tree as experimental work",
+    "source": "https://github.com/itbh-at/wusel/blob/f68cedcf4e8982210221a09c47c96948087ae562/README.md",
+    "second_check": true
+   }
+  },
+  "rgon/ncrsDesktop": {
+   "on-demand-files": {
+    "value": "yes",
+    "quote": "Unofficial Nextcloud Desktop client with proper VFS support on *nix.",
+    "source": "https://github.com/rgon/ncrsDesktop/blob/b11653b75ce8d6d76261277d5d5d76b4c8a7866b/README.md"
+   },
+   "desktop-sync-app": {
+    "value": "yes",
+    "quote": "Unofficial Nextcloud Desktop client with proper VFS support on *nix.",
+    "source": "https://github.com/rgon/ncrsDesktop/blob/b11653b75ce8d6d76261277d5d5d76b4c8a7866b/README.md"
+   },
+   "webdav-access": {
+    "value": "yes",
+    "quote": "the daemon mounts WebDAV at your configured `mount_point` automatically.",
+    "source": "https://github.com/rgon/ncrsDesktop/blob/b11653b75ce8d6d76261277d5d5d76b4c8a7866b/README.md"
+   },
+   "network-drive-mounting": {
+    "value": "yes",
+    "quote": "the daemon mounts WebDAV at your configured `mount_point` automatically.",
+    "source": "https://github.com/rgon/ncrsDesktop/blob/b11653b75ce8d6d76261277d5d5d76b4c8a7866b/README.md"
+   },
+   "file-manager-integration": {
+    "value": "yes",
+    "quote": "the service detects which browsers are installed (Nautilus, Dolphin, Nemo) and applies each one's profile",
+    "source": "https://github.com/rgon/ncrsDesktop/blob/b11653b75ce8d6d76261277d5d5d76b4c8a7866b/README.md"
+   },
+   "client-settings-options": {
+    "value": "yes",
+    "quote": "you may modify them via the cogwheel icon in the application menu.",
+    "source": "https://github.com/rgon/ncrsDesktop/blob/b11653b75ce8d6d76261277d5d5d76b4c8a7866b/README.md"
+   },
+   "browser-based-login": {
+    "value": "yes",
+    "quote": "following the interactive 'Authorize Device'-type login from the web browser.",
+    "source": "https://github.com/rgon/ncrsDesktop/blob/b11653b75ce8d6d76261277d5d5d76b4c8a7866b/README.md"
+   },
+   "app-passwords": {
+    "value": "yes",
+    "quote": "This issues a revocable Nextcloud app password, which is saved in your OS keyring",
+    "source": "https://github.com/rgon/ncrsDesktop/blob/b11653b75ce8d6d76261277d5d5d76b4c8a7866b/README.md"
+   },
+   "file-previews": {
+    "value": "yes",
+    "quote": "| Nextcloud-generated thumbnails | ❌ | ❌ | ✅ (even for RAW images!) |",
+    "source": "https://github.com/rgon/ncrsDesktop/blob/b11653b75ce8d6d76261277d5d5d76b4c8a7866b/README.md"
+   },
+   "file-locking": {
+    "value": "yes",
+    "quote": "locks a document on the server while LibreOffice, Office, Vim or Kate has it open",
+    "source": "https://github.com/rgon/ncrsDesktop/blob/b11653b75ce8d6d76261277d5d5d76b4c8a7866b/README.md"
+   },
+   "change-notifications": {
+    "value": "yes",
+    "quote": "| HPB Support/Sync speed | ✅ NC HPB | ❌ | ✅ NC HPB |",
+    "source": "https://github.com/rgon/ncrsDesktop/blob/b11653b75ce8d6d76261277d5d5d76b4c8a7866b/README.md"
+   },
+   "selective-sync": {
+    "value": "yes",
+    "quote": "Files explicitly pinned via \"Keep Locally\"",
+    "source": "https://github.com/rgon/ncrsDesktop/blob/b11653b75ce8d6d76261277d5d5d76b4c8a7866b/README.md"
+   }
+  },
+  "keeojxexod/rustcloud": {
+   "works-with-nextcloud-apps": {
+    "value": "yes",
+    "quote": "Works seamlessly with official Nextcloud desktop and mobile apps",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "desktop-sync-app": {
+    "value": "yes",
+    "quote": "Works seamlessly with official Nextcloud desktop and mobile apps",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "Automatic backup for your photos and videos via the official Android/iOS Nextcloud app.",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "on-demand-files": {
+    "value": "yes",
+    "quote": "Fully compatible with Windows VFS (Cloud Files API) on-demand file streaming.",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "webdav-access": {
+    "value": "yes",
+    "quote": "**Full WebDAV**: PROPFIND / GET / PUT / MKCOL / MOVE / COPY / DELETE / PROPPATCH",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "share-with-users": {
+    "value": "yes",
+    "quote": "Share events are sent only to the owner and, for a user share, the recipient.",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "**File Search**: Implements the client search API (search providers) over the served folder.",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "file-previews": {
+    "value": "yes",
+    "quote": "JPEG/PNG/GIF/WebP/BMP previews are generated automatically",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "photo-gallery": {
+    "value": "yes",
+    "quote": "Photos Albums endpoints are supported.",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "chunked-uploads": {
+    "value": "yes",
+    "quote": "chunked upload (`/remote.php/dav/uploads`) and `Range` resume for large files.",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "file-management": {
+    "value": "yes",
+    "quote": "PROPFIND / GET / PUT / MKCOL / MOVE / COPY / DELETE / PROPPATCH",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "browser-based-login": {
+    "value": "yes",
+    "quote": "Clients authenticate through the standard browser login flow.",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "user-management": {
+    "value": "yes",
+    "quote": "### 2. Add More Users (Optional) ``` rustcloud --adduser",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "can be overkill for single users or lightweight home servers.",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "single-self-contained-binary": {
+    "value": "yes",
+    "quote": "**Single Binary**: Zero external dependencies, minimal RAM usage, and instant startup time.",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "runs-on-several-platforms": {
+    "value": "yes",
+    "quote": "**Cross-Platform**: Windows (x64) and Linux (x64 glibc, x64 static musl, arm64 musl)",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "network-access-options": {
+    "value": "yes",
+    "quote": "**Reverse-Proxy Friendly**: Correct absolute URLs behind HTTPS reverse proxies",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "admin-tools": {
+    "value": "yes",
+    "quote": "--adduser Add a user (name, password, their folder) and exit;",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "uses-existing-folders": {
+    "value": "yes",
+    "quote": "It serves your existing disk directories directly without proprietary storage layers",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "change-notifications": {
+    "value": "yes",
+    "quote": "connected clients are notified over WebSocket (`notify_push`) and rescan immediately.",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "favorite-files": {
+    "value": "yes",
+    "quote": "The \"Favorites\" view in mobile and desktop clients works via SEARCH/REPORT",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md"
+   },
+   "calendar-sync": {
+    "value": "no",
+    "quote": "[ ] CalDAV / CardDAV support over plain .ics / .vcf files",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md",
+    "second_check": true
+   },
+   "contact-sync": {
+    "value": "no",
+    "quote": "[ ] CalDAV / CardDAV support over plain .ics / .vcf files",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md",
+    "second_check": true
+   },
+   "public-share-links": {
+    "value": "no",
+    "quote": "[ ] Public sharing links & File Drop web interface",
+    "source": "https://github.com/keeojxexod/rustcloud/blob/7fca942e37f508700d6a28ef8516bb4b461b74fd/README.md",
+    "second_check": true
+   }
+  },
+  "gonolab/gono.cloud": {
+   "works-with-nextcloud-apps": {
+    "value": "yes",
+    "quote": "Gono Cloud is a self-hosted WebDAV file server compatible with Nextcloud clients.",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "desktop-sync-app": {
+    "value": "yes",
+    "quote": "The desktop client is tested with `nextcloudcmd` in CI",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "the mobile apps with [`docs/mobile-checklist.md`]",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "webdav-access": {
+    "value": "yes",
+    "quote": "WebDAV under `/remote.php/dav/files/ /` with Nextcloud live properties",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "web-file-browser": {
+    "value": "yes",
+    "quote": "a web file UI and account page in the browser",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "chunked-uploads": {
+    "value": "yes",
+    "quote": "chunked upload v2",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "two-factor-authentication": {
+    "value": "yes",
+    "quote": "two-step verification of web sign-ins",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "sign-in with Google, GitHub and a WeChat mini program",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "app-passwords": {
+    "value": "yes",
+    "quote": "read-only or scoped app passwords",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "browser-based-login": {
+    "value": "yes",
+    "quote": "Login Flow v2 with an explicit consent page",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "user-management": {
+    "value": "yes",
+    "quote": "services that administrators turn on per account",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "storage-quotas": {
+    "value": "yes",
+    "quote": "payments, auto-renewal, storage quotas, metered usage with credits and bills",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Gono Cloud is a self-hosted WebDAV file server",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "single-self-contained-binary": {
+    "value": "yes",
+    "quote": "static binaries for any distribution",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "choice-of-database": {
+    "value": "yes",
+    "quote": "kept in SQLite, which is built in, or in MySQL 5.7.44 or later, chosen in the configuration",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "network-access-options": {
+    "value": "yes",
+    "quote": "a relay and remote access for Gono devices",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "admin-tools": {
+    "value": "yes",
+    "quote": "a web admin UI",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "change-notifications": {
+    "value": "yes",
+    "quote": "notify_push for real-time change notifications",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "file-locking": {
+    "value": "yes",
+    "quote": "Nextcloud live properties, ETags and locks",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "favorite-files": {
+    "value": "yes",
+    "quote": "favorites with the `filter-files` REPORT",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "an S3-compatible API whose buckets are folders of the users' trees",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "extended by WebAssembly plugins",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   },
+   "multi-tenant-support": {
+    "value": "yes",
+    "quote": "and organizations with seats",
+    "source": "https://github.com/gonolab/gono.cloud/blob/2347534b06e05c2a13ccdee23d5288b7f0ea0c2d/README.md"
+   }
+  },
+  "robot-head/crabcloud": {
+   "works-with-nextcloud-apps": {
+    "value": "yes",
+    "quote": "existing Nextcloud desktop, mobile, and WebDAV clients pair against it without modification.",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "desktop-sync-app": {
+    "value": "yes",
+    "quote": "existing Nextcloud desktop, mobile, and WebDAV clients pair against it without modification.",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "existing Nextcloud desktop, mobile, and WebDAV clients pair against it without modification.",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "webdav-access": {
+    "value": "yes",
+    "quote": "| WebDAV at `/dav/files/{user}/...` and `/remote.php/dav/...` | ✅ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "web-file-browser": {
+    "value": "yes",
+    "quote": "| Files web UI (browse, mkdir, rename, delete, move, upload) | ✅ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "public-share-links": {
+    "value": "yes",
+    "quote": "| Public link shares | ✅ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "share-with-users": {
+    "value": "yes",
+    "quote": "| User shares | ✅ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "protected-share-links": {
+    "value": "yes",
+    "quote": "| Password-protected public links | ✅ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "chunked-uploads": {
+    "value": "yes",
+    "quote": "| Chunked uploads (`/dav/uploads/{user}/{id}/...`) | ✅ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "file-management": {
+    "value": "yes",
+    "quote": "| Files web UI (browse, mkdir, rename, delete, move, upload) | ✅ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "app-passwords": {
+    "value": "yes",
+    "quote": "| App passwords (per-device tokens) | ✅ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "browser-based-login": {
+    "value": "yes",
+    "quote": "to use Nextcloud's authorize-in-browser flow.",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "user-management": {
+    "value": "yes",
+    "quote": "| User & group management via OCS (`/cloud/users`, `/cloud/groups`) | ✅ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "A self-hosted cloud platform written in Rust",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "single-self-contained-binary": {
+    "value": "yes",
+    "quote": "**One static binary.** A single executable serves the WASM client",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "choice-of-database": {
+    "value": "yes",
+    "quote": "| Database migrations (SQLite / PostgreSQL / MySQL) | ✅ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "runs-on-several-platforms": {
+    "value": "yes",
+    "quote": "Builds and runs on Linux, macOS, and Windows",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "admin-tools": {
+    "value": "yes",
+    "quote": "| CLI admin subcommands | ✅ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "file-locking": {
+    "value": "yes",
+    "quote": "| WebDAV properties & locks | ✅ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "| Nextcloud-compatible OCS API (`/ocs/v2.php`) | ✅ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "| Localization (gettext `.po` catalogs) | ✅ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md"
+   },
+   "calendar-sync": {
+    "value": "no",
+    "quote": "| Calendar (CalDAV) | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "contact-sync": {
+    "value": "no",
+    "quote": "| Contacts (CardDAV) | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "file-version-history": {
+    "value": "no",
+    "quote": "| File versioning | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "trash-bin": {
+    "value": "no",
+    "quote": "| Trashbin | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "browser-office-editing": {
+    "value": "no",
+    "quote": "| Collabora / OnlyOffice integration | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "full-text-search": {
+    "value": "no",
+    "quote": "| Full-text & metadata search | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "file-previews": {
+    "value": "no",
+    "quote": "| Thumbnails / previews | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "photo-gallery": {
+    "value": "no",
+    "quote": "| Photos | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "two-factor-authentication": {
+    "value": "no",
+    "quote": "| Two-factor authentication | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "single-sign-on": {
+    "value": "no",
+    "quote": "| SAML / OIDC SSO | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "end-to-end-encryption": {
+    "value": "no",
+    "quote": "| End-to-end encryption | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "login-attack-protection": {
+    "value": "partial",
+    "quote": "| Brute-force throttling (global) | ❌ | | Rate-limited public-link password attempts | ✅ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "external-storage-backends": {
+    "value": "no",
+    "quote": "| SMB / FTP / WebDAV external storage | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "favorite-files": {
+    "value": "no",
+    "quote": "| Favorites | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "file-tags": {
+    "value": "no",
+    "quote": "| Tags & comments | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "team-chat": {
+    "value": "no",
+    "quote": "| Talk (chat / calls) | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "video-calls": {
+    "value": "no",
+    "quote": "| Talk (chat / calls) | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "extra-productivity-apps": {
+    "value": "no",
+    "quote": "| Notes | ❌ | | Deck (kanban) | ❌ | | Tasks | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "plugin-support": {
+    "value": "no",
+    "quote": "| App store / third-party apps | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   },
+   "custom-themes": {
+    "value": "no",
+    "quote": "| Theming & branding | ❌ |",
+    "source": "https://github.com/robot-head/crabcloud/blob/89e3365e41f2c351a22c16dc8042725ec6bb3cd9/README.md",
+    "second_check": true
+   }
+  },
+  "jsnapoli1/ferrite": {
+   "web-file-browser": {
+    "value": "yes",
+    "quote": "Upload/download (drag and drop, multi-file progress), folders, rename/move/copy, favorites, recent, quotas",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "file-management": {
+    "value": "yes",
+    "quote": "folders, rename/move/copy, favorites, recent, quotas",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "webdav-access": {
+    "value": "yes",
+    "quote": "WebDAV, 64 MiB file | upload ~260–320 MiB/s · download ~510–550 MiB/s",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "calendar-sync": {
+    "value": "yes",
+    "quote": "CalDAV and CardDAV at Nextcloud-compatible URLs.",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "contact-sync": {
+    "value": "yes",
+    "quote": "CalDAV and CardDAV at Nextcloud-compatible URLs.",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "public-share-links": {
+    "value": "yes",
+    "quote": "Public links can have a password, an expiry, and an \"upload\" mode (file drop).",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "share-with-users": {
+    "value": "yes",
+    "quote": "Share with users, groups or a Talk conversation",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "protected-share-links": {
+    "value": "yes",
+    "quote": "Public links can have a password, an expiry",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "file-version-history": {
+    "value": "yes",
+    "quote": "**versions** (restore any)",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "trash-bin": {
+    "value": "yes",
+    "quote": "**trash** (30-day retention, restore)",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "One search across files, messages, cards, events, contacts and mail.",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "full-text-search": {
+    "value": "yes",
+    "quote": "full-text search inside text files",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "file-previews": {
+    "value": "yes",
+    "quote": "previews for images, PDF, text, audio and video.",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "two-factor-authentication": {
+    "value": "yes",
+    "quote": "**Two-factor authentication** (TOTP authenticator apps, one-time recovery codes; optionally required for everyone)",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "**single sign-on** with any OpenID Connect provider",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "app-passwords": {
+    "value": "yes",
+    "quote": "app tokens with scopes",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "user-management": {
+    "value": "yes",
+    "quote": "Users, groups, quotas, disabling, password reset, app tokens with scopes",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "storage-quotas": {
+    "value": "yes",
+    "quote": "Users, groups, quotas, disabling, password reset",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Ferrite is a self-hosted collaboration server written in Rust",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "single-self-contained-binary": {
+    "value": "yes",
+    "quote": "It is one binary with one data directory.",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "admin-tools": {
+    "value": "yes",
+    "quote": "server stats (memory, dedup savings, SFU traffic and recordings)",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "change-notifications": {
+    "value": "yes",
+    "quote": "Live in the app, and **Web Push** to browsers and phones",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "file-locking": {
+    "value": "yes",
+    "quote": "**trash** (30-day retention, restore), **locks**",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "favorite-files": {
+    "value": "yes",
+    "quote": "folders, rename/move/copy, favorites, recent",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "real-time-co-editing": {
+    "value": "yes",
+    "quote": "Real-time co-editing (CRDT, Yjs-compatible) of **Markdown/text**, **spreadsheets**",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "email-client": {
+    "value": "yes",
+    "quote": "Webmail for your existing **IMAP/SMTP accounts**",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "team-chat": {
+    "value": "yes",
+    "quote": "Group, public, one-to-one and note-to-self conversations.",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "video-calls": {
+    "value": "yes",
+    "quote": "**Video/audio calls** at **720p, 30 fps** by default",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "extra-productivity-apps": {
+    "value": "yes",
+    "quote": "Kanban boards with columns, cards (drag or keyboard), labels, due dates, assignees",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "ai-features": {
+    "value": "yes",
+    "quote": "Bring your own model: any **OpenAI-compatible** server",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "Ferrite is an **MCP server**: 103 tools, resources and prompts over Streamable HTTP and stdio",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   },
+   "file-deduplication": {
+    "value": "yes",
+    "quote": "content-addressed storage with **deduplication** (BLAKE3)",
+    "source": "https://github.com/jsnapoli1/ferrite/blob/0a9100d8cd4270c926de5eb18211a2b90b38fef0/README.md"
+   }
+  },
+  "standardbus/RustCloud": {
+   "webdav-access": {
+    "value": "yes",
+    "quote": "built to serve WebDAV, CalDAV and CardDAV to Nextcloud clients",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "web-file-browser": {
+    "value": "yes",
+    "quote": "**Web interface**: private workspace for files, upload with retry",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "calendar-sync": {
+    "value": "yes",
+    "quote": "calendar collections, address books, contacts, calendars with VTODO and sync tokens.",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "contact-sync": {
+    "value": "yes",
+    "quote": "calendar collections, address books, contacts, calendars with VTODO and sync tokens.",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "public-share-links": {
+    "value": "yes",
+    "quote": "internal sharing, public links, photos, notes, bookmarks",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "share-with-users": {
+    "value": "yes",
+    "quote": "**Personal cloud services**: internal sharing, public links",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "file-version-history": {
+    "value": "yes",
+    "quote": "**Durable storage**: version history, trash bin with per-user quota",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "trash-bin": {
+    "value": "yes",
+    "quote": "version history, trash bin with per-user quota",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "full-text-search": {
+    "value": "yes",
+    "quote": "mail, location, full-text search and archives",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "photo-gallery": {
+    "value": "yes",
+    "quote": "internal sharing, public links, photos, notes, bookmarks",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "chunked-uploads": {
+    "value": "yes",
+    "quote": "chunked uploads v1 and v2, file versions and a trash bin",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "two-factor-authentication": {
+    "value": "yes",
+    "quote": "**Security model**: TOTP second factor, web sessions",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "app-passwords": {
+    "value": "yes",
+    "quote": "application passwords with scopes",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "browser-based-login": {
+    "value": "yes",
+    "quote": "Login Flow v2 with explicit consent",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "A self-hosted personal cloud written in Rust",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "admin-tools": {
+    "value": "yes",
+    "quote": "private workspace for files, upload with retry, calendar, contacts and administration panels",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "backup-tools": {
+    "value": "yes",
+    "quote": "cold full and incremental backups with a separate key and authenticated manifest",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "file-locking": {
+    "value": "yes",
+    "quote": "MKCOL, COPY, MOVE, DELETE, LOCK/UNLOCK, REPORT sync-collection",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "email-client": {
+    "value": "yes",
+    "quote": "notes, bookmarks, feeds, mail, location, full-text search",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "extra-productivity-apps": {
+    "value": "yes",
+    "quote": "internal sharing, public links, photos, notes, bookmarks, feeds",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "The API contract is in [`docs/api/openapi.yaml`]",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md"
+   },
+   "works-with-nextcloud-apps": {
+    "value": "partial",
+    "quote": "Partial means only part of the client workflow was tested.",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md",
+    "second_check": true
+   },
+   "desktop-sync-app": {
+    "value": "partial",
+    "quote": "Partial Nextcloud Desktop flows.** Windows and Linux results still miss parts",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md",
+    "second_check": true
+   },
+   "mobile-app": {
+    "value": "partial",
+    "quote": "Nextcloud Android | 35.1.0 build 350010090 | Partial | Login Flow v2 with consent",
+    "source": "https://github.com/standardbus/RustCloud/blob/cc933778cd666ffcc67d4481135d4864ea6a4985/README.md",
+    "second_check": true
+   }
+  },
+  "Le-Syl21/nextcloud-client-rs": {
+   "on-demand-files": {
+    "value": "yes",
+    "quote": "Windows virtual files (`wincfapi`) on Windows, suffix mode elsewhere",
+    "source": "https://github.com/Le-Syl21/nextcloud-client-rs/blob/5cb9e2239d4b34792779a20775a2c18d26a13747/README.md"
+   },
+   "selective-sync": {
+    "value": "yes",
+    "quote": "account wizard with Login Flow v2, choose what to sync, folder pages",
+    "source": "https://github.com/Le-Syl21/nextcloud-client-rs/blob/5cb9e2239d4b34792779a20775a2c18d26a13747/README.md"
+   },
+   "file-manager-integration": {
+    "value": "yes",
+    "quote": "its menu entry, and the emblems in Nautilus, Nemo and Caja",
+    "source": "https://github.com/Le-Syl21/nextcloud-client-rs/blob/5cb9e2239d4b34792779a20775a2c18d26a13747/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "`nc-client`, a command-line tool, `ncsync`, and a headless daemon",
+    "source": "https://github.com/Le-Syl21/nextcloud-client-rs/blob/5cb9e2239d4b34792779a20775a2c18d26a13747/README.md"
+   },
+   "client-settings-options": {
+    "value": "yes",
+    "quote": "the General, Advanced and Info pages. It speaks English and French, follows the system theme",
+    "source": "https://github.com/Le-Syl21/nextcloud-client-rs/blob/5cb9e2239d4b34792779a20775a2c18d26a13747/README.md"
+   },
+   "app-passwords": {
+    "value": "yes",
+    "quote": "then Login Flow v2 in the browser (or an app password)",
+    "source": "https://github.com/Le-Syl21/nextcloud-client-rs/blob/5cb9e2239d4b34792779a20775a2c18d26a13747/README.md"
+   },
+   "browser-based-login": {
+    "value": "yes",
+    "quote": "the server address, then Login Flow v2 in the browser",
+    "source": "https://github.com/Le-Syl21/nextcloud-client-rs/blob/5cb9e2239d4b34792779a20775a2c18d26a13747/README.md"
+   },
+   "runs-on-several-platforms": {
+    "value": "yes",
+    "quote": "Windows 10 and 11, x86_64 (signed): installer, or portable archive",
+    "source": "https://github.com/Le-Syl21/nextcloud-client-rs/blob/5cb9e2239d4b34792779a20775a2c18d26a13747/README.md"
+   },
+   "change-notifications": {
+    "value": "yes",
+    "quote": "Desktop notifications: errors and conflicts at the end of a sync",
+    "source": "https://github.com/Le-Syl21/nextcloud-client-rs/blob/5cb9e2239d4b34792779a20775a2c18d26a13747/README.md"
+   },
+   "file-locking": {
+    "value": "yes",
+    "quote": "is locked on the server while its lock file exists",
+    "source": "https://github.com/Le-Syl21/nextcloud-client-rs/blob/5cb9e2239d4b34792779a20775a2c18d26a13747/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "It speaks English and French",
+    "source": "https://github.com/Le-Syl21/nextcloud-client-rs/blob/5cb9e2239d4b34792779a20775a2c18d26a13747/README.md"
+   },
+   "desktop-sync-app": {
+    "value": "partial",
+    "quote": "it has > not run for long on real desktops yet",
+    "source": "https://github.com/Le-Syl21/nextcloud-client-rs/blob/5cb9e2239d4b34792779a20775a2c18d26a13747/README.md",
+    "second_check": true
+   },
+   "network-drive-mounting": {
+    "value": "partial",
+    "quote": "### Mount without syncing: `ncsync mount` (Linux, Windows, preview)",
+    "source": "https://github.com/Le-Syl21/nextcloud-client-rs/blob/5cb9e2239d4b34792779a20775a2c18d26a13747/README.md",
+    "second_check": true
+   }
+  },
+  "pierrejochem/rostdav": {
+   "works-with-nextcloud-apps": {
+    "value": "yes",
+    "quote": "A lean, self-hosted file server in Rust with WebDAV that works with the official Nextcloud apps.",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "used with the real Nextcloud Android app (35.0.1)",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "webdav-access": {
+    "value": "yes",
+    "quote": "WebDAV for files and folders, streaming of large files, chunked upload",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "public-share-links": {
+    "value": "yes",
+    "quote": "versions, shares and public links, trash",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "file-version-history": {
+    "value": "yes",
+    "quote": "sync and share files, restore older versions and deleted files",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "trash-bin": {
+    "value": "yes",
+    "quote": "versions, shares and public links, trash",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "Search by name and by the text of files, over everything you can reach",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "full-text-search": {
+    "value": "yes",
+    "quote": "Search by name and by the text of files",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "chunked-uploads": {
+    "value": "yes",
+    "quote": "WebDAV for files and folders, streaming of large files, chunked upload",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "optional two-factor authentication, and an admin CLI with backup",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "two-factor-authentication": {
+    "value": "yes",
+    "quote": "Web interface with light and dark mode, administration, optional two-factor authentication",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "app-passwords": {
+    "value": "yes",
+    "quote": "Sign-in from the Nextcloud app via Login Flow v2 with a separate app password per device",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "browser-based-login": {
+    "value": "yes",
+    "quote": "Sign-in from the Nextcloud app via Login Flow v2",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "user-management": {
+    "value": "yes",
+    "quote": "manage users in a built-in web interface",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "A lean, self-hosted file server in Rust",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "for Linux on x86-64 and arm64, as a binary or a container image.",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "single-self-contained-binary": {
+    "value": "yes",
+    "quote": "Rostdav is one small program with one data folder: no PHP, no web server stack, no separate database server.",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "runs-on-several-platforms": {
+    "value": "yes",
+    "quote": "Free and open source (Apache-2.0 or MIT) for Linux on x86-64 and arm64",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "admin-tools": {
+    "value": "yes",
+    "quote": "Maintenance mode, event log, consistency check, backup and restore from the command line",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "backup-tools": {
+    "value": "yes",
+    "quote": "backup and restore from the command line",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "favorite-files": {
+    "value": "yes",
+    "quote": "chunked upload, favorites, versions, shares and public links",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "[docs/api.md] | Implemented endpoints",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "built-in web interface (light and dark, English and German)",
+    "source": "https://github.com/pierrejochem/rostdav/blob/5e3b08d77a79f3c2bf9d13dee0fac482154b13a5/README.md"
+   }
+  }
+ }
+}

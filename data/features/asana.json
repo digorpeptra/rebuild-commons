@@ -1,0 +1,1390 @@
+{
+ "software": "Asana",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "task-management",
+   "name": "Task management",
+   "group": "Tasks and planning"
+  },
+  {
+   "id": "subtasks",
+   "name": "Subtasks",
+   "group": "Tasks and planning"
+  },
+  {
+   "id": "task-dependencies",
+   "name": "Task dependencies",
+   "group": "Tasks and planning"
+  },
+  {
+   "id": "core-task-fields",
+   "name": "Core task fields",
+   "group": "Tasks and planning"
+  },
+  {
+   "id": "custom-fields",
+   "name": "Custom fields",
+   "group": "Tasks and planning"
+  },
+  {
+   "id": "custom-workflows",
+   "name": "Custom workflows",
+   "group": "Tasks and planning"
+  },
+  {
+   "id": "kanban-boards",
+   "name": "Kanban boards",
+   "group": "Views and roadmaps"
+  },
+  {
+   "id": "list-or-table-views",
+   "name": "List or table views",
+   "group": "Views and roadmaps"
+  },
+  {
+   "id": "timeline-or-gantt-view",
+   "name": "Timeline or Gantt view",
+   "group": "Views and roadmaps"
+  },
+  {
+   "id": "calendar-view",
+   "name": "Calendar view",
+   "group": "Views and roadmaps"
+  },
+  {
+   "id": "my-tasks-view",
+   "name": "My tasks view",
+   "group": "Views and roadmaps"
+  },
+  {
+   "id": "multi-project-overview",
+   "name": "Multi-project overview",
+   "group": "Views and roadmaps"
+  },
+  {
+   "id": "import-from-other-tools",
+   "name": "Import from other tools",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "hosted-cloud-version",
+   "name": "Hosted cloud version",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "self-hosting",
+   "name": "Self-hosting",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "mobile-apps",
+   "name": "Mobile apps",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "web-browser-access",
+   "name": "Web browser access",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "recurring-tasks",
+   "name": "Recurring tasks",
+   "group": "Tasks and planning"
+  },
+  {
+   "id": "milestones",
+   "name": "Milestones",
+   "group": "Tasks and planning"
+  },
+  {
+   "id": "project-templates",
+   "name": "Project templates",
+   "group": "Tasks and planning"
+  },
+  {
+   "id": "task-tags",
+   "name": "Task tags",
+   "group": "Tasks and planning"
+  },
+  {
+   "id": "file-attachments",
+   "name": "File attachments",
+   "group": "Collaboration"
+  },
+  {
+   "id": "task-comments",
+   "name": "Task comments",
+   "group": "Collaboration"
+  },
+  {
+   "id": "notifications",
+   "name": "Notifications",
+   "group": "Collaboration"
+  },
+  {
+   "id": "docs-or-wiki",
+   "name": "Docs or wiki",
+   "group": "Collaboration"
+  },
+  {
+   "id": "team-chat-or-forums",
+   "name": "Team chat or forums",
+   "group": "Collaboration"
+  },
+  {
+   "id": "real-time-updates",
+   "name": "Real-time updates",
+   "group": "Collaboration"
+  },
+  {
+   "id": "reporting-dashboards",
+   "name": "Reporting dashboards",
+   "group": "Reporting and time"
+  },
+  {
+   "id": "time-tracking",
+   "name": "Time tracking",
+   "group": "Reporting and time"
+  },
+  {
+   "id": "goal-tracking",
+   "name": "Goal tracking",
+   "group": "Reporting and time"
+  },
+  {
+   "id": "budget-or-billing-tracking",
+   "name": "Budget or billing tracking",
+   "group": "Reporting and time"
+  },
+  {
+   "id": "sprint-cycles",
+   "name": "Sprint cycles",
+   "group": "Views and roadmaps"
+  },
+  {
+   "id": "product-roadmaps",
+   "name": "Product roadmaps",
+   "group": "Views and roadmaps"
+  },
+  {
+   "id": "search-or-filtering",
+   "name": "Search or filtering",
+   "group": "Views and roadmaps"
+  },
+  {
+   "id": "saved-views",
+   "name": "Saved views",
+   "group": "Views and roadmaps"
+  },
+  {
+   "id": "strategy-or-retrospective-boards",
+   "name": "Strategy or retrospective boards",
+   "group": "Views and roadmaps"
+  },
+  {
+   "id": "user-roles-or-permissions",
+   "name": "User roles or permissions",
+   "group": "Admin and security"
+  },
+  {
+   "id": "single-sign-on",
+   "name": "Single sign-on",
+   "group": "Admin and security"
+  },
+  {
+   "id": "two-factor-authentication",
+   "name": "Two-factor authentication",
+   "group": "Admin and security"
+  },
+  {
+   "id": "user-account-management",
+   "name": "User account management",
+   "group": "Admin and security"
+  },
+  {
+   "id": "separate-workspaces",
+   "name": "Separate workspaces",
+   "group": "Admin and security"
+  },
+  {
+   "id": "no-telemetry",
+   "name": "No telemetry",
+   "group": "Admin and security"
+  },
+  {
+   "id": "instance-administration-tools",
+   "name": "Instance administration tools",
+   "group": "Admin and security"
+  },
+  {
+   "id": "activity-history",
+   "name": "Activity history",
+   "group": "Collaboration"
+  },
+  {
+   "id": "public-api",
+   "name": "Public API",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "github-or-gitlab-integration",
+   "name": "GitHub or GitLab integration",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "other-app-integrations",
+   "name": "Other app integrations",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "data-export",
+   "name": "Data export",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command-line interface",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "ai-assistance",
+   "name": "AI assistance",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "mcp-server",
+   "name": "MCP server",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "docker-deployment",
+   "name": "Docker deployment",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "kubernetes-deployment",
+   "name": "Kubernetes deployment",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "local-data-storage",
+   "name": "Local data storage",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "multilingual-interface",
+   "name": "Multilingual interface",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "visual-customization",
+   "name": "Visual customization",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "rich-text-descriptions",
+   "name": "Rich text descriptions",
+   "group": "Tasks and planning"
+  },
+  {
+   "id": "screen-recording",
+   "name": "Screen recording",
+   "group": "Collaboration"
+  },
+  {
+   "id": "suits-non-specialist-users",
+   "name": "Suits non-specialist users",
+   "group": "Tasks and planning"
+  }
+ ],
+ "answers": {
+  "makeplane/plane": {
+   "task-management": {
+    "value": "yes",
+    "quote": "Efficiently create and manage tasks with a robust rich text editor",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "sprint-cycles": {
+    "value": "yes",
+    "quote": "Maintain your team’s momentum with Cycles. Track progress effortlessly using burn-down charts",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "product-roadmaps": {
+    "value": "yes",
+    "quote": "track issues, run ~sprints~ cycles, and manage product roadmaps",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "Sign up for a free account on [Plane Cloud]",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Install and run Plane on your own servers.",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "| Docker | [ ] |",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "kubernetes-deployment": {
+    "value": "yes",
+    "quote": "| Kubernetes | [ ] |",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "instance-administration-tools": {
+    "value": "yes",
+    "quote": "`Instance admins` can configure instance settings with [God mode]",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "rich-text-descriptions": {
+    "value": "yes",
+    "quote": "create and manage tasks with a robust rich text editor",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "robust rich text editor that supports file uploads",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "search-or-filtering": {
+    "value": "yes",
+    "quote": "creating filters to display only the most relevant issues",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "saved-views": {
+    "value": "yes",
+    "quote": "Save and share these views with ease.",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "docs-or-wiki": {
+    "value": "yes",
+    "quote": "Capture and organize ideas using Plane Pages",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "ai-assistance": {
+    "value": "yes",
+    "quote": "Plane Pages, complete with AI capabilities and a rich text editor",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "reporting-dashboards": {
+    "value": "yes",
+    "quote": "Access real-time insights across all your Plane data. Visualize trends, remove blockers",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   }
+  },
+  "mattermost-community/focalboard": {
+   "task-management": {
+    "value": "yes",
+    "quote": "It helps define, organize, track and manage work across individuals and teams.",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "open source, multilingual, self-hosted project management tool",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "multilingual-interface": {
+    "value": "yes",
+    "quote": "Focalboard is an open source, multilingual, self-hosted project management tool",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "A standalone, single-user [macOS] , [Windows] , or [Linux] desktop app",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "Then navigate your browser to [`http://localhost:8000`] to access your Focalboard server.",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "Boards API docs can be found over at",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "To run it locally from offical image:",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "standalone apps that package the server to run locally against SQLite",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   }
+  },
+  "opf/openproject": {
+   "task-management": {
+    "value": "yes",
+    "quote": "Manage projects, portfolios, products, tasks, bugs, agile workflows, roadmaps",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "OpenProject is a web-based open source project management software",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "[Agile boards, Kanban, Scrum, SAFe]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "sprint-cycles": {
+    "value": "yes",
+    "quote": "[Agile boards, Kanban, Scrum, SAFe]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "timeline-or-gantt-view": {
+    "value": "yes",
+    "quote": "[Project planning and scheduling with Gantt charts]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "product-roadmaps": {
+    "value": "yes",
+    "quote": "tasks, bugs, agile workflows, roadmaps, and team collaboration",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "multi-project-overview": {
+    "value": "yes",
+    "quote": "[Project and portfolio management]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "time-tracking": {
+    "value": "yes",
+    "quote": "[Time tracking, cost reporting, and budgeting]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "budget-or-billing-tracking": {
+    "value": "yes",
+    "quote": "[Time tracking, cost reporting, and budgeting]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "docs-or-wiki": {
+    "value": "yes",
+    "quote": "[Team collaboration, wikis, forums, news]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "team-chat-or-forums": {
+    "value": "yes",
+    "quote": "[Team collaboration, wikis, forums, news]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "github-or-gitlab-integration": {
+    "value": "yes",
+    "quote": "[Integrations: Nextcloud, XWiki, GitHub, GitLab, and more]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "other-app-integrations": {
+    "value": "yes",
+    "quote": "[Integrations: Nextcloud, XWiki, GitHub, GitLab, and more]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "OpenProject can be self-hosted",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "Sign up for the Enterprise version, choose between cloud or on-premises",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   }
+  },
+  "Leantime/leantime": {
+   "task-management": {
+    "value": "yes",
+    "quote": "Task management via kanban boards, gantt, table, list and calendar views",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "subtasks": {
+    "value": "yes",
+    "quote": "Unlimited subtasks and dependencies",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "task-dependencies": {
+    "value": "yes",
+    "quote": "Unlimited subtasks and dependencies",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "Task management via kanban boards, gantt, table, list and calendar views",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "list-or-table-views": {
+    "value": "yes",
+    "quote": "Task management via kanban boards, gantt, table, list and calendar views",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "timeline-or-gantt-view": {
+    "value": "yes",
+    "quote": "Task management via kanban boards, gantt, table, list and calendar views",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "calendar-view": {
+    "value": "yes",
+    "quote": "Task management via kanban boards, gantt, table, list and calendar views",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "We offer [managed hosting plans] as well as a [SaaS product]",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "There are two main ways to install LeanTime for production.",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "Once started you can go to ` /install` and run the installation script.",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "milestones": {
+    "value": "yes",
+    "quote": "Milestone management",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "File Storage via S3 or local filesystem",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "task-comments": {
+    "value": "yes",
+    "quote": "Comments/discussions on everything",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "docs-or-wiki": {
+    "value": "yes",
+    "quote": "Wikis / Docs",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "reporting-dashboards": {
+    "value": "yes",
+    "quote": "Project Dashboards, reports & status updates",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "time-tracking": {
+    "value": "yes",
+    "quote": "Timetracking & timesheets",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "goal-tracking": {
+    "value": "yes",
+    "quote": "Goal & metrics tracking",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "sprint-cycles": {
+    "value": "yes",
+    "quote": "Sprint Management",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "strategy-or-retrospective-boards": {
+    "value": "yes",
+    "quote": "Lean & Business Model Canvas | Retrospectives",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "user-roles-or-permissions": {
+    "value": "yes",
+    "quote": "Multiple user roles and per project permissions",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "LDAP, OIDC integration",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "two-factor-authentication": {
+    "value": "yes",
+    "quote": "Two factor authentication",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "user-account-management": {
+    "value": "yes",
+    "quote": "Follow instructions to install database and set up first user account",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "using our json-rpc API: [API Docs]",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "other-app-integrations": {
+    "value": "yes",
+    "quote": "Integrates with Slack, Mattermost, Discord",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Run `php bin/leantime system:update`",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "We maintain an official Docker image on dockerhub",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "multilingual-interface": {
+    "value": "yes",
+    "quote": "Available in over 40 languages",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "screen-recording": {
+    "value": "yes",
+    "quote": "Screen & webcam recording",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   },
+   "suits-non-specialist-users": {
+    "value": "yes",
+    "quote": "Leantime is an open source project management system for non-project managers.",
+    "source": "https://github.com/Leantime/leantime/blob/4b52b52065b8404261d7f6077bb17c6597752e67/README.md"
+   }
+  },
+  "kanboard/kanboard": {
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "Kanboard is project management software that focuses on the Kanban methodology.",
+    "source": "https://github.com/kanboard/kanboard/blob/a19bc1ee79ed54a2a805f6f67789594fa58d2a8f/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "[Installation instructions] - [Upgrade to a new version]",
+    "source": "https://github.com/kanboard/kanboard/blob/a19bc1ee79ed54a2a805f6f67789594fa58d2a8f/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "[Use Kanboard with Docker]",
+    "source": "https://github.com/kanboard/kanboard/blob/a19bc1ee79ed54a2a805f6f67789594fa58d2a8f/README.md"
+   }
+  },
+  "go-vikunja/vikunja": {
+   "task-management": {
+    "value": "yes",
+    "quote": "The task manager you actually own.",
+    "source": "https://github.com/go-vikunja/vikunja/blob/b1f51f6b2cec42ea42b5e937100308a9895d682d/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "We're also offering [a hosted version of Vikunja]",
+    "source": "https://github.com/go-vikunja/vikunja/blob/b1f51f6b2cec42ea42b5e937100308a9895d682d/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "if you want a hassle-free solution for yourself or your team.",
+    "source": "https://github.com/go-vikunja/vikunja/blob/b1f51f6b2cec42ea42b5e937100308a9895d682d/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "The contents of [`desktop/`] are licensed under",
+    "source": "https://github.com/go-vikunja/vikunja/blob/b1f51f6b2cec42ea42b5e937100308a9895d682d/README.md"
+   },
+   "time-tracking": {
+    "value": "yes",
+    "quote": "needs admin panel, audit logs or time tracking, check out [Vikunja Pro]",
+    "source": "https://github.com/go-vikunja/vikunja/blob/b1f51f6b2cec42ea42b5e937100308a9895d682d/README.md"
+   },
+   "instance-administration-tools": {
+    "value": "yes",
+    "quote": "needs admin panel, audit logs or time tracking, check out [Vikunja Pro]",
+    "source": "https://github.com/go-vikunja/vikunja/blob/b1f51f6b2cec42ea42b5e937100308a9895d682d/README.md"
+   },
+   "activity-history": {
+    "value": "yes",
+    "quote": "needs admin panel, audit logs or time tracking, check out [Vikunja Pro]",
+    "source": "https://github.com/go-vikunja/vikunja/blob/b1f51f6b2cec42ea42b5e937100308a9895d682d/README.md"
+   }
+  },
+  "Gimanh/taskview-community": {
+   "task-management": {
+    "value": "yes",
+    "quote": "TaskView combines task management, custom workflows, developer integrations",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "subtasks": {
+    "value": "yes",
+    "quote": "Projects, lists, tasks, and nested subtasks",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "task-dependencies": {
+    "value": "yes",
+    "quote": "Task dependency graph",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "core-task-fields": {
+    "value": "yes",
+    "quote": "Priorities, tags, deadlines, and assignees",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "custom-workflows": {
+    "value": "yes",
+    "quote": "build custom workflows, track dependencies and time",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "Custom Kanban boards and task statuses",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "TaskView Cloud · Documentation",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Self-hosted project management for software teams.",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "use TaskView from the web, iOS, and Android.",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "use TaskView from the web, iOS, and Android.",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "recurring-tasks": {
+    "value": "yes",
+    "quote": "Sprints and recurring tasks",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "task-tags": {
+    "value": "yes",
+    "quote": "Priorities, tags, deadlines, and assignees",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "* Real-time updates * Notifications",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "real-time-updates": {
+    "value": "yes",
+    "quote": "* Real-time updates * Notifications",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "reporting-dashboards": {
+    "value": "yes",
+    "quote": "Project and team workload reports * Productivity analytics",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "time-tracking": {
+    "value": "yes",
+    "quote": "Built-in time tracking",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "budget-or-billing-tracking": {
+    "value": "yes",
+    "quote": "Income and expense tracking",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "sprint-cycles": {
+    "value": "yes",
+    "quote": "Sprints and recurring tasks",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "search-or-filtering": {
+    "value": "yes",
+    "quote": "Search and filtering",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "user-roles-or-permissions": {
+    "value": "yes",
+    "quote": "User invites and granular permissions",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "* SAML 2.0 * OpenID Connect",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "user-account-management": {
+    "value": "yes",
+    "quote": "Organization-level user management",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "separate-workspaces": {
+    "value": "yes",
+    "quote": "Multiple organizations and projects",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "No advertising or behavioral tracking",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "activity-history": {
+    "value": "yes",
+    "quote": "Task history and activity tracking",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "Public HTTP API",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "github-or-gitlab-integration": {
+    "value": "yes",
+    "quote": "* GitHub integration * GitLab integration",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "other-app-integrations": {
+    "value": "yes",
+    "quote": "connect GitHub, GitLab, API clients, and webhooks.",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "ai-assistance": {
+    "value": "yes",
+    "quote": "allow MCP-compatible assistants to work with tasks and projects.",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "TaskView includes an MCP server that allows compatible AI tools",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "The recommended way to run TaskView is with Docker Compose.",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "rich-text-descriptions": {
+    "value": "yes",
+    "quote": "* Markdown content",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "desktop-app": {
+    "value": "no",
+    "quote": "Planned areas of development include: * [ ] Desktop application",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md",
+    "second_check": true
+   }
+  },
+  "usetuff/tuff": {
+   "task-management": {
+    "value": "yes",
+    "quote": "Tuff puts tasks, docs and chat in one place",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "subtasks": {
+    "value": "yes",
+    "quote": "with labels, due dates, sub-tasks and blockers.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "task-dependencies": {
+    "value": "yes",
+    "quote": "Arrows show what blocks what.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "core-task-fields": {
+    "value": "yes",
+    "quote": "with labels, due dates, sub-tasks and blockers.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "Every project has a list and a board",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "list-or-table-views": {
+    "value": "yes",
+    "quote": "Every project has a list and a board",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "timeline-or-gantt-view": {
+    "value": "yes",
+    "quote": "Tasks with a start and a due date are bars on a scale of days",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "my-tasks-view": {
+    "value": "yes",
+    "quote": "**My Tasks**: everything assigned to you, across every project.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "import-from-other-tools": {
+    "value": "yes",
+    "quote": "**Import** from Asana, Jira, Linear, Plane, ClickUp, Trello, Slack",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "[usetuff.com] is Tuff as a hosted service",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "The open-source, self-hosted alternative to Linear, ClickUp, Asana and Basecamp",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "The iPhone and Android apps only connect to usetuff.com.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "the MCP endpoint for agents, and the React web app.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Install Tuff from the browser as an app on your phone or computer.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "task-tags": {
+    "value": "yes",
+    "quote": "with labels, due dates, sub-tasks and blockers.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "**Notifications** in the app, by email, and as push in the browser.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "docs-or-wiki": {
+    "value": "yes",
+    "quote": "Documents, pictures, uploads and links for each project.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "team-chat-or-forums": {
+    "value": "yes",
+    "quote": "Each project has its channels, and you can message anyone directly.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "real-time-updates": {
+    "value": "yes",
+    "quote": "live updates over websockets",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "search-or-filtering": {
+    "value": "yes",
+    "quote": "Press ⌘K to search tasks, documents, announcements and messages as you type.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "user-roles-or-permissions": {
+    "value": "yes",
+    "quote": "An agent works with the permissions you give it",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "or with Google, Apple or GitHub using your own keys.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "two-factor-authentication": {
+    "value": "yes",
+    "quote": "**Sign-in** by email with a second factor",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "user-account-management": {
+    "value": "yes",
+    "quote": "sign-up is closed and everyone else joins by invitation to a workspace.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "separate-workspaces": {
+    "value": "yes",
+    "quote": "**Workspaces kept apart by the database**",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "Your own server sends us nothing: no analytics and no counts.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "instance-administration-tools": {
+    "value": "yes",
+    "quote": "As the owner you get **Server settings**, under your picture",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "activity-history": {
+    "value": "yes",
+    "quote": "an **Activity** feed of what happened.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "a Node.js server with the REST API",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "github-or-gitlab-integration": {
+    "value": "yes",
+    "quote": "Link a repository to a project. Pull requests that name a task show on it",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "other-app-integrations": {
+    "value": "yes",
+    "quote": "It sends mail and push, delivers webhooks",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "ai-assistance": {
+    "value": "yes",
+    "quote": "Agents connect over MCP and take tasks next to everyone else.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "The MCP server is part of the app",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "You need a Linux machine with Docker and Docker Compose 2.24 or newer",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "multilingual-interface": {
+    "value": "yes",
+    "quote": "**Sixteen languages**: English, French, Brazilian Portuguese, Spanish",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   }
+  },
+  "Orangescrum/opensource-community-edition": {
+   "task-management": {
+    "value": "yes",
+    "quote": "Plan projects, track tasks on lists & kanban boards",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "subtasks": {
+    "value": "yes",
+    "quote": "Subtasks and task groups (milestones)",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "core-task-fields": {
+    "value": "yes",
+    "quote": "Tasks with priorities, due dates, assignees, labels and task types",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "custom-workflows": {
+    "value": "yes",
+    "quote": "Custom statuses and workflows per project",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "List, Kanban board, calendar and overview views",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "list-or-table-views": {
+    "value": "yes",
+    "quote": "List, Kanban board, calendar and overview views",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "calendar-view": {
+    "value": "yes",
+    "quote": "List, Kanban board, calendar and overview views",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "in the paid Orangescrum Self-Hosted and Cloud editions",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Free and open-source self-hosted alternative to Jira, Asana, Trello",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "Then open **http://localhost:8080** and follow the setup wizard",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "A Windows desktop client lives in [`desktop/`]",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "milestones": {
+    "value": "yes",
+    "quote": "Subtasks and task groups (milestones)",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "task-tags": {
+    "value": "yes",
+    "quote": "Tasks with priorities, due dates, assignees, labels and task types",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "File attachments on tasks",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "task-comments": {
+    "value": "yes",
+    "quote": "Comments, mentions and activity feeds",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "Email notifications (SMTP)",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "reporting-dashboards": {
+    "value": "yes",
+    "quote": "Reports and analytics dashboards",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "time-tracking": {
+    "value": "yes",
+    "quote": "Time logging and timesheets",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "budget-or-billing-tracking": {
+    "value": "yes",
+    "quote": "Time logging, a timer, billable and non-billable hours",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "user-roles-or-permissions": {
+    "value": "yes",
+    "quote": "Five built-in roles (Owner, Admin, User, Client, Guest)",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "user-account-management": {
+    "value": "yes",
+    "quote": "Projects with members, roles and per-project workflows",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "separate-workspaces": {
+    "value": "yes",
+    "quote": "Company/workspace-scoped data isolation",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "activity-history": {
+    "value": "yes",
+    "quote": "Comments, mentions and activity feeds",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "data-export": {
+    "value": "yes",
+    "quote": "CSV import/export",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "PHP, PostgreSQL and the web server all run inside Docker.",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "timeline-or-gantt-view": {
+    "value": "no",
+    "quote": "Sprints and Gantt charts are not in the Community Edition",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md",
+    "second_check": true
+   },
+   "docs-or-wiki": {
+    "value": "no",
+    "quote": "Look elsewhere when you need Gantt charts, sprints, a wiki or a REST API",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md",
+    "second_check": true
+   },
+   "sprint-cycles": {
+    "value": "no",
+    "quote": "Sprints and Gantt charts are not in the Community Edition",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md",
+    "second_check": true
+   },
+   "public-api": {
+    "value": "no",
+    "quote": "Not in the Community Edition. The paid Self-Hosted and Cloud editions have one",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md",
+    "second_check": true
+   }
+  },
+  "vincentsch/asana-cli": {
+   "task-management": {
+    "value": "yes",
+    "quote": "Use it to inspect and manage Asana workspaces, projects, sections, tasks, users,",
+    "source": "https://github.com/vincentsch/asana-cli/blob/bfd14a878f47667717c1c6c880ad192ff484802d/README.md"
+   },
+   "core-task-fields": {
+    "value": "yes",
+    "quote": "asana task create \"Review launch checklist\" --project \"Launch Plan\" --assignee me",
+    "source": "https://github.com/vincentsch/asana-cli/blob/bfd14a878f47667717c1c6c880ad192ff484802d/README.md"
+   },
+   "custom-fields": {
+    "value": "yes",
+    "quote": "teams, tags, attachments, custom fields, goals, and portfolios from the shell.",
+    "source": "https://github.com/vincentsch/asana-cli/blob/bfd14a878f47667717c1c6c880ad192ff484802d/README.md"
+   },
+   "task-tags": {
+    "value": "yes",
+    "quote": "teams, tags, attachments, custom fields, goals, and portfolios from the shell.",
+    "source": "https://github.com/vincentsch/asana-cli/blob/bfd14a878f47667717c1c6c880ad192ff484802d/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "teams, tags, attachments, custom fields, goals, and portfolios from the shell.",
+    "source": "https://github.com/vincentsch/asana-cli/blob/bfd14a878f47667717c1c6c880ad192ff484802d/README.md"
+   },
+   "goal-tracking": {
+    "value": "yes",
+    "quote": "teams, tags, attachments, custom fields, goals, and portfolios from the shell.",
+    "source": "https://github.com/vincentsch/asana-cli/blob/bfd14a878f47667717c1c6c880ad192ff484802d/README.md"
+   },
+   "separate-workspaces": {
+    "value": "yes",
+    "quote": "Use it to inspect and manage Asana workspaces, projects, sections, tasks, users,",
+    "source": "https://github.com/vincentsch/asana-cli/blob/bfd14a878f47667717c1c6c880ad192ff484802d/README.md"
+   },
+   "other-app-integrations": {
+    "value": "yes",
+    "quote": "`asana-cli` is an unofficial Asana CLI for terminals, scripts, and CI",
+    "source": "https://github.com/vincentsch/asana-cli/blob/bfd14a878f47667717c1c6c880ad192ff484802d/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "`asana-cli` is an unofficial Asana CLI for terminals, scripts, and CI",
+    "source": "https://github.com/vincentsch/asana-cli/blob/bfd14a878f47667717c1c6c880ad192ff484802d/README.md"
+   }
+  },
+  "vocso-com/workbase": {
+   "task-management": {
+    "value": "yes",
+    "quote": "A local-first, open source project manager for people who think in trees, not columns.",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "subtasks": {
+    "value": "yes",
+    "quote": "Project → module → task → subtask → as deep as the work goes.",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "task-dependencies": {
+    "value": "yes",
+    "quote": "dependencies with blocked-state propagation",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "core-task-fields": {
+    "value": "yes",
+    "quote": "Status, priority, size, due date, colour and tags; dependencies; a description;",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "custom-workflows": {
+    "value": "yes",
+    "quote": "Each has its own projects, tags and stages.",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "### Kanban — by stage, with drag and drop",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "list-or-table-views": {
+    "value": "yes",
+    "quote": "One list, pulled from every project in the WorkBase, each item showing the path",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "my-tasks-view": {
+    "value": "yes",
+    "quote": "### My Work — everything due, across every project",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "multi-project-overview": {
+    "value": "yes",
+    "quote": "### Projects home — every project with its rolled-up progress",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "An offline desktop alternative to Trello, Asana and Monday",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "project-templates": {
+    "value": "yes",
+    "quote": "Client onboarding, website project, monthly retainer, brand identity, SEO engagement,",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "task-tags": {
+    "value": "yes",
+    "quote": "Status, priority, size, due date, colour and tags",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "attachments; a checklist you can keep adding sub-items to",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "task-comments": {
+    "value": "yes",
+    "quote": "and a comment and activity trail.",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "search-or-filtering": {
+    "value": "yes",
+    "quote": "full-text search · a My Work view across every project",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "separate-workspaces": {
+    "value": "yes",
+    "quote": "Keep client work, internal projects and personal things in separate WorkBases",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "No account, no server, no telemetry, no network",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "activity-history": {
+    "value": "yes",
+    "quote": "and a comment and activity trail.",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "data-export": {
+    "value": "yes",
+    "quote": "export to **PNG, PDF, Markdown, CSV and JSON**",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "Everything is stored on your own disk.",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "visual-customization": {
+    "value": "yes",
+    "quote": "light and dark themes",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "timeline-or-gantt-view": {
+    "value": "no",
+    "quote": "**Deliberately not here:** no Gantt charts (probably ever), no calendar view yet",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md",
+    "second_check": true
+   },
+   "calendar-view": {
+    "value": "no",
+    "quote": "no Gantt charts (probably ever), no calendar view yet, no web",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md",
+    "second_check": true
+   },
+   "hosted-cloud-version": {
+    "value": "no",
+    "quote": "no calendar view yet, no web version, no accounts.",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md",
+    "second_check": true
+   },
+   "web-browser-access": {
+    "value": "no",
+    "quote": "no calendar view yet, no web version, no accounts.",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md",
+    "second_check": true
+   },
+   "user-account-management": {
+    "value": "no",
+    "quote": "no calendar view yet, no web version, no accounts.",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

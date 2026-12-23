@@ -1,0 +1,1916 @@
+{
+ "software": "Elasticsearch",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "elasticsearch-compatible-api",
+   "name": "Elasticsearch-compatible API",
+   "group": "Elasticsearch compatibility"
+  },
+  {
+   "id": "elasticsearch-compatible-ingestion",
+   "name": "Elasticsearch-compatible ingestion",
+   "group": "Elasticsearch compatibility"
+  },
+  {
+   "id": "elasticsearch-query-dsl",
+   "name": "Elasticsearch query DSL",
+   "group": "Elasticsearch compatibility"
+  },
+  {
+   "id": "migration-from-elasticsearch",
+   "name": "Migration from Elasticsearch",
+   "group": "Elasticsearch compatibility"
+  },
+  {
+   "id": "full-text-search",
+   "name": "Full-text search",
+   "group": "Search features"
+  },
+  {
+   "id": "aggregations",
+   "name": "Aggregations",
+   "group": "Search features"
+  },
+  {
+   "id": "result-filtering",
+   "name": "Result filtering",
+   "group": "Search features"
+  },
+  {
+   "id": "result-sorting",
+   "name": "Result sorting",
+   "group": "Search features"
+  },
+  {
+   "id": "relevance-tuning",
+   "name": "Relevance tuning",
+   "group": "Search features"
+  },
+  {
+   "id": "typo-tolerance",
+   "name": "Typo tolerance",
+   "group": "Search features"
+  },
+  {
+   "id": "autocomplete",
+   "name": "Autocomplete",
+   "group": "Search features"
+  },
+  {
+   "id": "language-text-analysis",
+   "name": "Language text analysis",
+   "group": "Search features"
+  },
+  {
+   "id": "result-highlighting",
+   "name": "Result highlighting",
+   "group": "Search features"
+  },
+  {
+   "id": "vector-search",
+   "name": "Vector search",
+   "group": "Search features"
+  },
+  {
+   "id": "hybrid-search",
+   "name": "Hybrid search",
+   "group": "Search features"
+  },
+  {
+   "id": "geo-search",
+   "name": "Geo search",
+   "group": "Search features"
+  },
+  {
+   "id": "automatic-embeddings",
+   "name": "Automatic embeddings",
+   "group": "Search features"
+  },
+  {
+   "id": "ai-assistant-features",
+   "name": "AI assistant features",
+   "group": "Search features"
+  },
+  {
+   "id": "schemaless-indexing",
+   "name": "Schemaless indexing",
+   "group": "Data and ingestion"
+  },
+  {
+   "id": "typed-field-schemas",
+   "name": "Typed field schemas",
+   "group": "Data and ingestion"
+  },
+  {
+   "id": "bulk-ingestion",
+   "name": "Bulk ingestion",
+   "group": "Data and ingestion"
+  },
+  {
+   "id": "real-time-indexing",
+   "name": "Real-time indexing",
+   "group": "Data and ingestion"
+  },
+  {
+   "id": "index-management-apis",
+   "name": "Index management APIs",
+   "group": "Data and ingestion"
+  },
+  {
+   "id": "searches-across-multiple-indexes",
+   "name": "Searches across multiple indexes",
+   "group": "Search features"
+  },
+  {
+   "id": "http-api",
+   "name": "HTTP API",
+   "group": "APIs and interface"
+  },
+  {
+   "id": "official-client-libraries",
+   "name": "Official client libraries",
+   "group": "APIs and interface"
+  },
+  {
+   "id": "sql-queries",
+   "name": "SQL queries",
+   "group": "APIs and interface"
+  },
+  {
+   "id": "built-in-web-interface",
+   "name": "Built-in web interface",
+   "group": "APIs and interface"
+  },
+  {
+   "id": "custom-dashboards",
+   "name": "Custom dashboards",
+   "group": "APIs and interface"
+  },
+  {
+   "id": "built-in-authentication",
+   "name": "Built-in authentication",
+   "group": "Security and access"
+  },
+  {
+   "id": "role-based-access-control",
+   "name": "Role-based access control",
+   "group": "Security and access"
+  },
+  {
+   "id": "tls-encryption",
+   "name": "TLS encryption",
+   "group": "Security and access"
+  },
+  {
+   "id": "single-sign-on",
+   "name": "Single sign-on",
+   "group": "Security and access"
+  },
+  {
+   "id": "audit-logs",
+   "name": "Audit logs",
+   "group": "Security and access"
+  },
+  {
+   "id": "compliance-data-controls",
+   "name": "Compliance data controls",
+   "group": "Security and access"
+  },
+  {
+   "id": "multi-tenancy",
+   "name": "Multi-tenancy",
+   "group": "Security and access"
+  },
+  {
+   "id": "high-availability",
+   "name": "High availability",
+   "group": "Deployment and scaling"
+  },
+  {
+   "id": "sharding-across-nodes",
+   "name": "Sharding across nodes",
+   "group": "Deployment and scaling"
+  },
+  {
+   "id": "snapshot-backups",
+   "name": "Snapshot backups",
+   "group": "Deployment and scaling"
+  },
+  {
+   "id": "self-hosted",
+   "name": "Self-hosted",
+   "group": "Deployment and scaling"
+  },
+  {
+   "id": "managed-cloud-hosting",
+   "name": "Managed cloud hosting",
+   "group": "Deployment and scaling"
+  },
+  {
+   "id": "runs-with-docker",
+   "name": "Runs with Docker",
+   "group": "Deployment and scaling"
+  },
+  {
+   "id": "kubernetes-deployment",
+   "name": "Kubernetes deployment",
+   "group": "Deployment and scaling"
+  },
+  {
+   "id": "single-binary-deployment",
+   "name": "Single binary deployment",
+   "group": "Deployment and scaling"
+  },
+  {
+   "id": "low-resource-usage",
+   "name": "Low resource usage",
+   "group": "Deployment and scaling"
+  },
+  {
+   "id": "object-storage-support",
+   "name": "Object storage support",
+   "group": "Storage and reliability"
+  },
+  {
+   "id": "local-disk-storage",
+   "name": "Local disk storage",
+   "group": "Storage and reliability"
+  },
+  {
+   "id": "compressed-data-storage",
+   "name": "Compressed data storage",
+   "group": "Storage and reliability"
+  },
+  {
+   "id": "crash-safe-writes",
+   "name": "Crash-safe writes",
+   "group": "Storage and reliability"
+  },
+  {
+   "id": "data-lifecycle-management",
+   "name": "Data lifecycle management",
+   "group": "Storage and reliability"
+  },
+  {
+   "id": "external-data-connectors",
+   "name": "External data connectors",
+   "group": "Data and ingestion"
+  },
+  {
+   "id": "ingest-pipelines",
+   "name": "Ingest pipelines",
+   "group": "Data and ingestion"
+  },
+  {
+   "id": "opentelemetry-ingestion",
+   "name": "OpenTelemetry ingestion",
+   "group": "Data and ingestion"
+  },
+  {
+   "id": "log-management",
+   "name": "Log management",
+   "group": "Observability and operations"
+  },
+  {
+   "id": "distributed-tracing",
+   "name": "Distributed tracing",
+   "group": "Observability and operations"
+  },
+  {
+   "id": "application-performance-monitoring",
+   "name": "Application performance monitoring",
+   "group": "Observability and operations"
+  },
+  {
+   "id": "alert-notifications",
+   "name": "Alert notifications",
+   "group": "Observability and operations"
+  },
+  {
+   "id": "server-health-monitoring",
+   "name": "Server health monitoring",
+   "group": "Observability and operations"
+  },
+  {
+   "id": "configurable-server-settings",
+   "name": "Configurable server settings",
+   "group": "Observability and operations"
+  },
+  {
+   "id": "vendor-support-resources",
+   "name": "Vendor support resources",
+   "group": "Observability and operations"
+  }
+ ],
+ "answers": {
+  "typesense/typesense": {
+   "full-text-search": {
+    "value": "yes",
+    "quote": "Typesense is a fast, typo-tolerant search engine",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "result-filtering": {
+    "value": "yes",
+    "quote": "quickly build powerful search experiences, complete with filtering, sorting, pagination and more.",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "result-sorting": {
+    "value": "yes",
+    "quote": "complete with filtering, sorting, pagination and more.",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "relevance-tuning": {
+    "value": "yes",
+    "quote": "these settings can be configured at search time via query parameters",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "typo-tolerance": {
+    "value": "yes",
+    "quote": "Typesense handles typographic errors out-of-the-box!",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "autocomplete": {
+    "value": "yes",
+    "quote": "Spellchecker with type-ahead, with 333K English words",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "vector-search": {
+    "value": "yes",
+    "quote": "Semantic / Hybrid search on 300K HN comments",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "hybrid-search": {
+    "value": "yes",
+    "quote": "Semantic / Hybrid search on 300K HN comments",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "geo-search": {
+    "value": "yes",
+    "quote": "GeoSearch / Browsing experience",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "typed-field-schemas": {
+    "value": "yes",
+    "quote": "{\"name\": \"num_employees\", \"type\": \"int32\" },",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "index-management-apis": {
+    "value": "yes",
+    "quote": "create_response = client.collections.create({",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "use any popular HTTP client library to access Typesense's APIs directly.",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "official-client-libraries": {
+    "value": "yes",
+    "quote": "we offer official API clients to simplify using Typesense from your language of choice.",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "built-in-authentication": {
+    "value": "yes",
+    "quote": "--data-dir /data --api-key=Hu52dwsas2AdxdE",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "high-availability": {
+    "value": "yes",
+    "quote": "API calls made via them are resilient, especially in an HA setup.",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "open-source product that you can run on your own infrastructure",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "managed-cloud-hosting": {
+    "value": "yes",
+    "quote": "use our managed SaaS offering - [Typesense Cloud]",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "Let's begin by starting the Typesense server via Docker",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "single-binary-deployment": {
+    "value": "yes",
+    "quote": "is a single light-weight self-contained native binary",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "low-resource-usage": {
+    "value": "yes",
+    "quote": "A fresh Typesense server will consume about 30 MB of memory.",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "local-disk-storage": {
+    "value": "yes",
+    "quote": "typesense/typesense:29.0 --data-dir /data",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   },
+   "vendor-support-resources": {
+    "value": "yes",
+    "quote": "We offer Paid Support options described [here]",
+    "source": "https://github.com/typesense/typesense/blob/107fca9068542f5abc12c524b359c4a9d7389b1a/README.md"
+   }
+  },
+  "openobserve/openobserve": {
+   "full-text-search": {
+    "value": "yes",
+    "quote": "Centralized log management with full-text search, SQL queries, quick filters",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "aggregations": {
+    "value": "yes",
+    "quote": "The columnar Parquet format is particularly effective for complex aggregations and analytics.",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "result-filtering": {
+    "value": "yes",
+    "quote": "full-text search, SQL queries, quick filters, and a visual query builder.",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "ai-assistant-features": {
+    "value": "yes",
+    "quote": "Autobot, the in-product AI assistant, writes your SQL, VRL, and PromQL",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "sql-queries": {
+    "value": "yes",
+    "quote": "Query logs and traces with SQL, metrics with SQL or PromQL",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "built-in-web-interface": {
+    "value": "yes",
+    "quote": "OpenObserve ships with a powerful, unified web UI for every signal",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "custom-dashboards": {
+    "value": "yes",
+    "quote": "Build custom dashboards from any signal with 19+ built-in chart types",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "built-in-authentication": {
+    "value": "yes",
+    "quote": "Then open [http://localhost:5080] and log in with the credentials above.",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "**Role-Based Access Control (RBAC)** — granular permissions *(Enterprise)*",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "**Data encryption** at rest and in transit",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "**Single Sign-On (SSO)** — OIDC, OAuth, SAML, LDAP/AD integration *(Enterprise)*",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "audit-logs": {
+    "value": "yes",
+    "quote": "**Audit trails** — comprehensive immutable audit logs with configurable retention",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "compliance-data-controls": {
+    "value": "yes",
+    "quote": "automatically redact sensitive data at ingestion and query time",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "multi-tenancy": {
+    "value": "yes",
+    "quote": "**Native multi-tenancy** — organizations and streams as first-class concepts with complete data isolation",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "high-availability": {
+    "value": "yes",
+    "quote": "Deploy in High Availability mode with clustering for mission-critical workloads",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "| Deployment | Self-hosted or Cloud | SaaS only |",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "managed-cloud-hosting": {
+    "value": "yes",
+    "quote": "Get started in minutes without managing infrastructure.",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "docker run -d \\ --name openobserve",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "single-binary-deployment": {
+    "value": "yes",
+    "quote": "Up and running in under 2 minutes — no complex cluster setup required",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "low-resource-usage": {
+    "value": "yes",
+    "quote": "Better query performance than Elasticsearch on a quarter of the hardware",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "object-storage-support": {
+    "value": "yes",
+    "quote": "**S3-native design** — inexpensive object storage with intelligent caching",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "compressed-data-storage": {
+    "value": "yes",
+    "quote": "**Parquet columnar storage** — efficient compression and fast analytical queries",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "data-lifecycle-management": {
+    "value": "yes",
+    "quote": "once ingested, it cannot be modified or deleted (only entire retention periods can be dropped)",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "ingest-pipelines": {
+    "value": "yes",
+    "quote": "Enrich, redact, reduce, or normalize data at ingest time with a visual editor.",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "opentelemetry-ingestion": {
+    "value": "yes",
+    "quote": "| OpenTelemetry | Native OTLP | Supported |",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "log-management": {
+    "value": "yes",
+    "quote": "Centralized log management with full-text search",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "distributed-tracing": {
+    "value": "yes",
+    "quote": "tracing helps you follow requests across services and pinpoint performance bottlenecks",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "application-performance-monitoring": {
+    "value": "yes",
+    "quote": "Real User Monitoring with Core Web Vitals, error tracking, performance analytics",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "alert-notifications": {
+    "value": "yes",
+    "quote": "Define thresholds, scheduled or real-time alerts, and notification channels",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "vendor-support-resources": {
+    "value": "yes",
+    "quote": "Dedicated support with contractual SLA guarantees and priority response times",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   }
+  },
+  "valeriansaliou/sonic": {
+   "full-text-search": {
+    "value": "yes",
+    "quote": "It ingests search texts and identifier tuples that can then be queried against",
+    "source": "https://github.com/valeriansaliou/sonic/blob/45c3cffb223348d222bdd9ec9e79235d9d791ee2/README.md"
+   },
+   "typo-tolerance": {
+    "value": "yes",
+    "quote": "Sonic tries to correct the word and tries against alternate words.",
+    "source": "https://github.com/valeriansaliou/sonic/blob/45c3cffb223348d222bdd9ec9e79235d9d791ee2/README.md"
+   },
+   "autocomplete": {
+    "value": "yes",
+    "quote": "**Auto-complete any word** in real-time via the suggest operation.",
+    "source": "https://github.com/valeriansaliou/sonic/blob/45c3cffb223348d222bdd9ec9e79235d9d791ee2/README.md"
+   },
+   "language-text-analysis": {
+    "value": "yes",
+    "quote": "Sonic removes useless stop words from any text",
+    "source": "https://github.com/valeriansaliou/sonic/blob/45c3cffb223348d222bdd9ec9e79235d9d791ee2/README.md"
+   },
+   "schemaless-indexing": {
+    "value": "yes",
+    "quote": "Sonic is a fast, lightweight and schema-less search backend.",
+    "source": "https://github.com/valeriansaliou/sonic/blob/45c3cffb223348d222bdd9ec9e79235d9d791ee2/README.md"
+   },
+   "real-time-indexing": {
+    "value": "yes",
+    "quote": "entries you have pushed or popped are quickly made available for search.",
+    "source": "https://github.com/valeriansaliou/sonic/blob/45c3cffb223348d222bdd9ec9e79235d9d791ee2/README.md"
+   },
+   "index-management-apis": {
+    "value": "yes",
+    "quote": "push in the index, pop from the index, flush a collection, flush a bucket",
+    "source": "https://github.com/valeriansaliou/sonic/blob/45c3cffb223348d222bdd9ec9e79235d9d791ee2/README.md"
+   },
+   "official-client-libraries": {
+    "value": "yes",
+    "quote": "Sonic distributes official libraries, that let you integrate Sonic to your apps easily.",
+    "source": "https://github.com/valeriansaliou/sonic/blob/45c3cffb223348d222bdd9ec9e79235d9d791ee2/README.md"
+   },
+   "multi-tenancy": {
+    "value": "yes",
+    "quote": "you may use a single bucket, or a bucket per user on your platform",
+    "source": "https://github.com/valeriansaliou/sonic/blob/45c3cffb223348d222bdd9ec9e79235d9d791ee2/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Sonic provides [pre-built packages] for Debian-based systems",
+    "source": "https://github.com/valeriansaliou/sonic/blob/45c3cffb223348d222bdd9ec9e79235d9d791ee2/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "You might find it convenient to run Sonic via Docker.",
+    "source": "https://github.com/valeriansaliou/sonic/blob/45c3cffb223348d222bdd9ec9e79235d9d791ee2/README.md"
+   },
+   "low-resource-usage": {
+    "value": "yes",
+    "quote": "responds to search queries in the μs range, eats ~30MB RAM",
+    "source": "https://github.com/valeriansaliou/sonic/blob/45c3cffb223348d222bdd9ec9e79235d9d791ee2/README.md"
+   },
+   "local-disk-storage": {
+    "value": "yes",
+    "quote": "`store.kv.path` is set to `/var/lib/sonic/store/kv/`",
+    "source": "https://github.com/valeriansaliou/sonic/blob/45c3cffb223348d222bdd9ec9e79235d9d791ee2/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "Use the sample [config.cfg] configuration file and adjust it to your own environment.",
+    "source": "https://github.com/valeriansaliou/sonic/blob/45c3cffb223348d222bdd9ec9e79235d9d791ee2/README.md"
+   },
+   "http-api": {
+    "value": "no",
+    "quote": "Sonic does not offer a HTTP endpoint or similar",
+    "source": "https://github.com/valeriansaliou/sonic/blob/45c3cffb223348d222bdd9ec9e79235d9d791ee2/README.md",
+    "second_check": true
+   }
+  },
+  "zincsearch/zincsearch": {
+   "elasticsearch-compatible-ingestion": {
+    "value": "yes",
+    "quote": "Compatibility with Elasticsearch APIs for ingestion of data (single record and bulk API)",
+    "source": "https://github.com/zincsearch/zincsearch/blob/c72e6ee64229b45117dad52d9aa67cb5ff6a289f/README.md"
+   },
+   "full-text-search": {
+    "value": "yes",
+    "quote": "ZincSearch is a search engine that does full text indexing.",
+    "source": "https://github.com/zincsearch/zincsearch/blob/c72e6ee64229b45117dad52d9aa67cb5ff6a289f/README.md"
+   },
+   "aggregations": {
+    "value": "yes",
+    "quote": "8. aggregation support",
+    "source": "https://github.com/zincsearch/zincsearch/blob/c72e6ee64229b45117dad52d9aa67cb5ff6a289f/README.md"
+   },
+   "schemaless-indexing": {
+    "value": "yes",
+    "quote": "Schema less - No need to define schema upfront",
+    "source": "https://github.com/zincsearch/zincsearch/blob/c72e6ee64229b45117dad52d9aa67cb5ff6a289f/README.md"
+   },
+   "bulk-ingestion": {
+    "value": "yes",
+    "quote": "ingestion of data (single record and bulk API)",
+    "source": "https://github.com/zincsearch/zincsearch/blob/c72e6ee64229b45117dad52d9aa67cb5ff6a289f/README.md"
+   },
+   "built-in-web-interface": {
+    "value": "yes",
+    "quote": "Web UI for querying data written in React (embedded in the binary)",
+    "source": "https://github.com/zincsearch/zincsearch/blob/c72e6ee64229b45117dad52d9aa67cb5ff6a289f/README.md"
+   },
+   "built-in-authentication": {
+    "value": "yes",
+    "quote": "Out of the box authentication",
+    "source": "https://github.com/zincsearch/zincsearch/blob/c72e6ee64229b45117dad52d9aa67cb5ff6a289f/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Single binary for installation and running. Binaries available under releases for multiple platforms.",
+    "source": "https://github.com/zincsearch/zincsearch/blob/c72e6ee64229b45117dad52d9aa67cb5ff6a289f/README.md"
+   },
+   "single-binary-deployment": {
+    "value": "yes",
+    "quote": "Single binary for installation and running.",
+    "source": "https://github.com/zincsearch/zincsearch/blob/c72e6ee64229b45117dad52d9aa67cb5ff6a289f/README.md"
+   },
+   "low-resource-usage": {
+    "value": "yes",
+    "quote": "It is a lightweight alternative to Elasticsearch and runs using a fraction of the resources.",
+    "source": "https://github.com/zincsearch/zincsearch/blob/c72e6ee64229b45117dad52d9aa67cb5ff6a289f/README.md"
+   },
+   "local-disk-storage": {
+    "value": "yes",
+    "quote": "Index storage in disk",
+    "source": "https://github.com/zincsearch/zincsearch/blob/c72e6ee64229b45117dad52d9aa67cb5ff6a289f/README.md"
+   },
+   "high-availability": {
+    "value": "no",
+    "quote": "| High availability | Not available | Yes |",
+    "source": "https://github.com/zincsearch/zincsearch/blob/c72e6ee64229b45117dad52d9aa67cb5ff6a289f/README.md",
+    "second_check": true
+   }
+  },
+  "opensearch-project/OpenSearch": {
+   "vendor-support-resources": {
+    "value": "yes",
+    "quote": "Need help? Try [Forums] or [Slack]",
+    "source": "https://github.com/opensearch-project/OpenSearch/blob/0349b41b49064b74cd214f724dcc52538f12d65f/README.md"
+   }
+  },
+  "manticoresoftware/manticoresearch": {
+   "elasticsearch-compatible-ingestion": {
+    "value": "yes",
+    "quote": "HTTP JSON API and Elasticsearch-compatible writes",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "full-text-search": {
+    "value": "yes",
+    "quote": "**Full-text search** works seamlessly with both small and large datasets.",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "aggregations": {
+    "value": "yes",
+    "quote": "- [Faceted search]",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "result-filtering": {
+    "value": "yes",
+    "quote": "- [Rich filtering functionality]",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "relevance-tuning": {
+    "value": "yes",
+    "quote": "Over 20 [full-text operators] and over 20 ranking factors",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "typo-tolerance": {
+    "value": "yes",
+    "quote": "- [Fuzzy search]",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "autocomplete": {
+    "value": "yes",
+    "quote": "- [Autocomplete]",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "language-text-analysis": {
+    "value": "yes",
+    "quote": "- [Stemming] - [Lemmatization] - [Stopwords]",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "result-highlighting": {
+    "value": "yes",
+    "quote": "- [Text highlighting]",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "vector-search": {
+    "value": "yes",
+    "quote": "**Hybrid search** combines full-text and vector retrieval in a single query",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "hybrid-search": {
+    "value": "yes",
+    "quote": "**Hybrid search** combines full-text and vector retrieval in a single query",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "geo-search": {
+    "value": "yes",
+    "quote": "- [Geo-spatial search]",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "automatic-embeddings": {
+    "value": "yes",
+    "quote": "**Auto-embeddings with automatic chunking** generate vectors from text",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "ai-assistant-features": {
+    "value": "yes",
+    "quote": "**Conversational search** lets existing vectorized tables answer questions with KNN retrieval",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "typed-field-schemas": {
+    "value": "yes",
+    "quote": "int, bigint and float numeric fields in row-wise and columnar fashion",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "bulk-ingestion": {
+    "value": "yes",
+    "quote": "**Direct-to-disk bulk import** loads large batches into real-time tables",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "real-time-indexing": {
+    "value": "yes",
+    "quote": "**Real-time inserts** make newly added or updated documents immediately accessible.",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "index-management-apis": {
+    "value": "yes",
+    "quote": "support versatile data and schema management.",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "HTTP JSON API and Elasticsearch-compatible writes",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "official-client-libraries": {
+    "value": "yes",
+    "quote": "**Official clients** for [PHP] , [Python] , [Python asyncio] [JavaScript]",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "sql-queries": {
+    "value": "yes",
+    "quote": "**SQL-first and MySQL-compatible**: use SQL as the native syntax",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "built-in-authentication": {
+    "value": "yes",
+    "quote": "**Built-in authentication and authorization** secure MySQL, HTTP/HTTPS",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "with users, bearer tokens, and fine-grained permissions.",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "- [https support]",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "high-availability": {
+    "value": "yes",
+    "quote": "**Virtually synchronous multi-master replication** uses Galera and includes load balancing.",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "sharding-across-nodes": {
+    "value": "yes",
+    "quote": "**Sharded tables** transparently distribute reads and writes across physical shards",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "snapshot-backups": {
+    "value": "yes",
+    "quote": "**Backup and recovery** include `manticore-backup`, SQL `BACKUP`, and S3-compatible backup/restore support.",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "For Linux and macOS with Homebrew, use the one-line installer:",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "Docker image is available on [Docker Hub] .",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "low-resource-usage": {
+    "value": "yes",
+    "quote": "starts quickly and uses around 40MB RSS for an empty instance.",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "object-storage-support": {
+    "value": "yes",
+    "quote": "[S3-compatible backup and restore]",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "local-disk-storage": {
+    "value": "yes",
+    "quote": "building disk chunks directly instead of staging the data in RAM chunks.",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "external-data-connectors": {
+    "value": "yes",
+    "quote": "**Data synchronization** supports sources such as MySQL, PostgreSQL, ODBC, XML, and CSV.",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "vendor-support-resources": {
+    "value": "yes",
+    "quote": "Should your company require any help - we provide full-cycle services:",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md"
+   },
+   "crash-safe-writes": {
+    "value": "partial",
+    "quote": "while not fully ACID-compliant, Manticore supports isolated transactions and binary logging.",
+    "source": "https://github.com/manticoresoftware/manticoresearch/blob/e16fcfed1ca5e941ace43d9d1ec6305fd7ca823c/README.md",
+    "second_check": true
+   }
+  },
+  "quickwit-oss/quickwit": {
+   "elasticsearch-compatible-api": {
+    "value": "yes",
+    "quote": "Elasticsearch-compatible API, use Quickwit with any Elasticsearch or OpenSearch client",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "elasticsearch-compatible-ingestion": {
+    "value": "yes",
+    "quote": "it has an ES-compatible ingest API to make it easier to migrate your log shippers",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "elasticsearch-query-dsl": {
+    "value": "yes",
+    "quote": "the most popular Elasticsearch endpoints, query DSL, and even aggregations are supported.",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "migration-from-elasticsearch": {
+    "value": "yes",
+    "quote": "it has an ES-compatible ingest API to make it easier to migrate your log shippers",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "full-text-search": {
+    "value": "yes",
+    "quote": "Full-text search and aggregation queries",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "aggregations": {
+    "value": "yes",
+    "quote": "Full-text search and aggregation queries",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "schemaless-indexing": {
+    "value": "yes",
+    "quote": "[Schemaless] or strict schema indexing",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "typed-field-schemas": {
+    "value": "yes",
+    "quote": "[Schemaless] or strict schema indexing",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "RESTful API",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "multi-tenancy": {
+    "value": "yes",
+    "quote": "Multi-tenancy: indexing with many indexes and partitioning",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Kubernetes ready - See our [helm-chart]",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "kubernetes-deployment": {
+    "value": "yes",
+    "quote": "Kubernetes ready - See our [helm-chart]",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "object-storage-support": {
+    "value": "yes",
+    "quote": "Sub-second search on cloud storage (Amazon S3, Azure Blob Storage, Google Cloud Storage, …)",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "data-lifecycle-management": {
+    "value": "yes",
+    "quote": "Retention policies",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "external-data-connectors": {
+    "value": "yes",
+    "quote": "Multiple [data sources] Kafka / Kinesis / Pulsar native",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "opentelemetry-ingestion": {
+    "value": "yes",
+    "quote": "OTEL-native for [logs] and [traces]",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "log-management": {
+    "value": "yes",
+    "quote": "It's the perfect fit for observability use cases** - [Log management]",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "distributed-tracing": {
+    "value": "yes",
+    "quote": "[Distributed tracing] - Metrics support is on the roadmap",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "compliance-data-controls": {
+    "value": "yes",
+    "quote": "Delete tasks (for GDPR use cases)",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "sharding-across-nodes": {
+    "value": "yes",
+    "quote": "Distributed and highly available* engine that scales out in seconds",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "you can use the `extra_headers` option in the [node configuration]",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md"
+   },
+   "high-availability": {
+    "value": "partial",
+    "quote": "HA is available for search, for indexing it's available only with a Kafka source.",
+    "source": "https://github.com/quickwit-oss/quickwit/blob/8c757b64db0a1db524e01cd27bdddb3eafc528c1/README.md",
+    "second_check": true
+   }
+  },
+  "toshi-search/Toshi": {
+   "typo-tolerance": {
+    "value": "yes",
+    "quote": "##### Fuzzy Term Query",
+    "source": "https://github.com/toshi-search/Toshi/blob/a13a51820bdb025b1c0556a4e49be2e5b97fbeca/README.md"
+   },
+   "result-filtering": {
+    "value": "yes",
+    "quote": "{ \"query\": {\"range\": { \"test_i64\": { \"gte\": 2012, \"lte\": 2015 } } }, \"limit\": 10 }",
+    "source": "https://github.com/toshi-search/Toshi/blob/a13a51820bdb025b1c0556a4e49be2e5b97fbeca/README.md"
+   },
+   "bulk-ingestion": {
+    "value": "yes",
+    "quote": "When Toshi does a bulk ingest of documents it will spin up a number of threads",
+    "source": "https://github.com/toshi-search/Toshi/blob/a13a51820bdb025b1c0556a4e49be2e5b97fbeca/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "curl -X POST http://localhost:8080/test_index -H 'Content-Type: application/json'",
+    "source": "https://github.com/toshi-search/Toshi/blob/a13a51820bdb025b1c0556a4e49be2e5b97fbeca/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Once Toshi is built you can run `./target/release/toshi` from the top level directory",
+    "source": "https://github.com/toshi-search/Toshi/blob/a13a51820bdb025b1c0556a4e49be2e5b97fbeca/README.md"
+   },
+   "local-disk-storage": {
+    "value": "yes",
+    "quote": "The data path where Toshi will store its data and indices.",
+    "source": "https://github.com/toshi-search/Toshi/blob/a13a51820bdb025b1c0556a4e49be2e5b97fbeca/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "There is a default configuration file in config/config.toml",
+    "source": "https://github.com/toshi-search/Toshi/blob/a13a51820bdb025b1c0556a4e49be2e5b97fbeca/README.md"
+   },
+   "full-text-search": {
+    "value": "partial",
+    "quote": "Please note that this is far from production ready, also Toshi is still under active development",
+    "source": "https://github.com/toshi-search/Toshi/blob/a13a51820bdb025b1c0556a4e49be2e5b97fbeca/README.md",
+    "second_check": true
+   },
+   "sharding-across-nodes": {
+    "value": "partial",
+    "quote": "Right now the distribution of Toshi is behind this flag",
+    "source": "https://github.com/toshi-search/Toshi/blob/a13a51820bdb025b1c0556a4e49be2e5b97fbeca/README.md",
+    "second_check": true
+   }
+  },
+  "kaedroho/rusticsearch": {
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Lightweight Elasticsearch compatible search server.",
+    "source": "https://github.com/kaedroho/rusticsearch/blob/de4d510a35baa343ecdc6b6d4f793f4fb9a8f39f/README.md"
+   },
+   "elasticsearch-compatible-api": {
+    "value": "partial",
+    "quote": "It currently only supports a subset of Elasticsearch's APIs",
+    "source": "https://github.com/kaedroho/rusticsearch/blob/de4d510a35baa343ecdc6b6d4f793f4fb9a8f39f/README.md",
+    "second_check": true
+   },
+   "bulk-ingestion": {
+    "value": "partial",
+    "quote": "the bulk indexer is quite slow at the moment",
+    "source": "https://github.com/kaedroho/rusticsearch/blob/de4d510a35baa343ecdc6b6d4f793f4fb9a8f39f/README.md",
+    "second_check": true
+   },
+   "http-api": {
+    "value": "partial",
+    "quote": "It currently only supports a subset of Elasticsearch's APIs",
+    "source": "https://github.com/kaedroho/rusticsearch/blob/de4d510a35baa343ecdc6b6d4f793f4fb9a8f39f/README.md",
+    "second_check": true
+   },
+   "configurable-server-settings": {
+    "value": "no",
+    "quote": "[ ] Implement a method of configuring the server from an external configuration file",
+    "source": "https://github.com/kaedroho/rusticsearch/blob/de4d510a35baa343ecdc6b6d4f793f4fb9a8f39f/README.md",
+    "second_check": true
+   }
+  },
+  "openwit-oss/openwit": {
+   "full-text-search": {
+    "value": "yes",
+    "quote": "**Full-Text Search**: Tantivy-based text indexing (Lucene-like)",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "bulk-ingestion": {
+    "value": "yes",
+    "quote": "Batches incoming requests (configurable window)",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "REST API for OTLP data ingestion",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "sql-queries": {
+    "value": "yes",
+    "quote": "**SQL Query Engine**: Apache DataFusion 48.0",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "multi-tenancy": {
+    "value": "yes",
+    "quote": "**Multi-Tenant**: Client-based data isolation",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "sharding-across-nodes": {
+    "value": "yes",
+    "quote": "**Distributed Queries**: Scale query execution across nodes",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "# Run in monolith mode (all services in one process)",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "# Start all services (includes PostgreSQL) docker-compose up -d",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "kubernetes-deployment": {
+    "value": "yes",
+    "quote": "**Kubernetes 1.24+** (optional, for production deployment)",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "object-storage-support": {
+    "value": "yes",
+    "quote": "**AWS S3**: S3-compatible (MinIO, LocalStack supported)",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "local-disk-storage": {
+    "value": "yes",
+    "quote": "**Local**: File-based storage (default)",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "compressed-data-storage": {
+    "value": "yes",
+    "quote": "**Columnar Storage**: Apache Parquet with ZSTD compression",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "crash-safe-writes": {
+    "value": "yes",
+    "quote": "**WAL-Based**: No data loss even on crashes",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "data-lifecycle-management": {
+    "value": "yes",
+    "quote": "**Retention Management**: Data lifecycle management",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "external-data-connectors": {
+    "value": "yes",
+    "quote": "**Kafka Consumer** - Consumes messages in configurable batches",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "opentelemetry-ingestion": {
+    "value": "yes",
+    "quote": "Native OTLP traces, metrics, and logs services",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "log-management": {
+    "value": "yes",
+    "quote": "designed to ingest, store, and query telemetry data (traces, logs, metrics) at scale",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "distributed-tracing": {
+    "value": "yes",
+    "quote": "designed to ingest, store, and query telemetry data (traces, logs, metrics) at scale",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "server-health-monitoring": {
+    "value": "yes",
+    "quote": "**Health Monitoring**: Tracks status of all nodes in the cluster",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "All batch parameters (size, timeout, max bytes) are fully configurable via YAML.",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   }
+  },
+  "SurgicalSteel/elasthink": {
+   "autocomplete": {
+    "value": "yes",
+    "quote": "Keyword Suggestion by prefix (needs `document_type` and `keyword_prefix`)",
+    "source": "https://github.com/SurgicalSteel/elasthink/blob/683a4be25933c7caff02ec911ea0d0dc3e612cfa/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "your elasthink web service should run on `localhost:9000`",
+    "source": "https://github.com/SurgicalSteel/elasthink/blob/683a4be25933c7caff02ec911ea0d0dc3e612cfa/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "To run elasthink, run `$ ./elasthink -env={your-environment}",
+    "source": "https://github.com/SurgicalSteel/elasthink/blob/683a4be25933c7caff02ec911ea0d0dc3e612cfa/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "you need to specify your redis addresses for each environment in `files/config/redis` folder",
+    "source": "https://github.com/SurgicalSteel/elasthink/blob/683a4be25933c7caff02ec911ea0d0dc3e612cfa/README.md"
+   },
+   "full-text-search": {
+    "value": "partial",
+    "quote": "Search document_id by document name using search term",
+    "source": "https://github.com/SurgicalSteel/elasthink/blob/683a4be25933c7caff02ec911ea0d0dc3e612cfa/README.md",
+    "second_check": true
+   },
+   "language-text-analysis": {
+    "value": "partial",
+    "quote": "we only support stopwords removal for bahasa Indonesia (Indonesian).",
+    "source": "https://github.com/SurgicalSteel/elasthink/blob/683a4be25933c7caff02ec911ea0d0dc3e612cfa/README.md",
+    "second_check": true
+   }
+  },
+  "vcaesar/zedsearch": {
+   "elasticsearch-compatible-api": {
+    "value": "yes",
+    "quote": "It is a drop-in replacement for Elasticsearch if you only ingest and search data through its APIs.",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "elasticsearch-compatible-ingestion": {
+    "value": "yes",
+    "quote": "Compatibility with Elasticsearch APIs for ingestion of data (single record and bulk API)",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "elasticsearch-query-dsl": {
+    "value": "yes",
+    "quote": "Aggregations and broad Elasticsearch API compatibility and full features support",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "full-text-search": {
+    "value": "yes",
+    "quote": "ZedSearch is a search engine that does full text and vector indexing",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "aggregations": {
+    "value": "yes",
+    "quote": "Aggregations and broad Elasticsearch API compatibility and full features support",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "result-filtering": {
+    "value": "yes",
+    "quote": "a filtered term query, an OR over two fields, a sort by price",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "result-sorting": {
+    "value": "yes",
+    "quote": "a sort by price over all documents, page 101",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "relevance-tuning": {
+    "value": "yes",
+    "quote": "query rules (`/es/_query_rules`) that pin or exclude documents",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "language-text-analysis": {
+    "value": "yes",
+    "quote": "Multi-language analysis, including CJK",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "result-highlighting": {
+    "value": "yes",
+    "quote": "a terms and a histogram aggregation, and highlighting.",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "vector-search": {
+    "value": "yes",
+    "quote": "kNN vector search and geo queries",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "hybrid-search": {
+    "value": "yes",
+    "quote": "Hybrid search fusing full text and kNN hits",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "geo-search": {
+    "value": "yes",
+    "quote": "geo queries (`geo_distance`, `geo_bounding_box`, `geo_polygon`, `geo_shape`)",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "automatic-embeddings": {
+    "value": "yes",
+    "quote": "Inference endpoints (`/es/_inference`): text embedding and rerank with OpenAI-compatible",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "schemaless-indexing": {
+    "value": "yes",
+    "quote": "Schema less - No need to define schema upfront",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "typed-field-schemas": {
+    "value": "yes",
+    "quote": "MySQL `CREATE TABLE` [schemas as mappings]",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "bulk-ingestion": {
+    "value": "yes",
+    "quote": "ingestion of data (single record and bulk API)",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "index-management-apis": {
+    "value": "yes",
+    "quote": "`_reindex`, `_field_caps`, aliases, index templates, `_cat/indices`",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "searches-across-multiple-indexes": {
+    "value": "yes",
+    "quote": "register remote clusters (`/api/cluster/remotes`, `/es/_cluster/settings`, `/es/_remote/info`) and search them",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "SQL queries through the Elasticsearch SQL API (`/es/_sql`, `/api/_sql`, `/es/_sql/translate`)",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "official-client-libraries": {
+    "value": "yes",
+    "quote": "[sdk-go] , [sdk-node] , [sdk-python] , [sdk-java] and others",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "sql-queries": {
+    "value": "yes",
+    "quote": "SQL queries through the Elasticsearch SQL API",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "built-in-web-interface": {
+    "value": "yes",
+    "quote": "Web UI for querying data written in React (embedded in the binary)",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "built-in-authentication": {
+    "value": "yes",
+    "quote": "Out of the box authentication",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "`ZED_SERVER_TLS_KEY_FILE` on every node (or a TLS proxy in front of it)",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "high-availability": {
+    "value": "yes",
+    "quote": "High-availability [cluster] : etcd-coordinated partition ownership, fenced handoff, replicas",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "sharding-across-nodes": {
+    "value": "yes",
+    "quote": "`settings.cluster_shards` spreads an index over shard indexes with their own owners and replicas",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "snapshot-backups": {
+    "value": "yes",
+    "quote": "shard allocation, quorum coordination, peer recovery, snapshots, hot/warm tiering",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Single binary for installation and running.",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "Images are on [Docker Hub] as `riotgo/zedsearch`",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "kubernetes-deployment": {
+    "value": "yes",
+    "quote": "[k8s/cluster.yaml] runs a three-node StatefulSet `zedsearch-cluster`",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "single-binary-deployment": {
+    "value": "yes",
+    "quote": "Single binary for installation and running.",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "low-resource-usage": {
+    "value": "yes",
+    "quote": "runs using a fraction of the resources",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "object-storage-support": {
+    "value": "yes",
+    "quote": "Index storage in disk, s3, minio and others",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "local-disk-storage": {
+    "value": "yes",
+    "quote": "Index storage in disk, s3, minio and others",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "data-lifecycle-management": {
+    "value": "yes",
+    "quote": "index lifecycle (`warm_after`, `cold_after`, `delete_after`) and ILM policies",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "external-data-connectors": {
+    "value": "yes",
+    "quote": "Robots-aware [web crawler] (`cmd/zedcrawl`) with PageRank and bulk indexing into ZedSearch",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "ingest-pipelines": {
+    "value": "yes",
+    "quote": "ingesting JSON, Splunk HEC, Loki and OTLP/HTTP JSON (OpenObserve-compatible) and Logstash events",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "opentelemetry-ingestion": {
+    "value": "yes",
+    "quote": "ingesting JSON, Splunk HEC, Loki and OTLP/HTTP JSON",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "log-management": {
+    "value": "yes",
+    "quote": "cloud-native platform for observability logs, metrics, traces, analytics, monitoring",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "distributed-tracing": {
+    "value": "yes",
+    "quote": "cloud-native platform for observability logs, metrics, traces, analytics, monitoring",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "server-health-monitoring": {
+    "value": "yes",
+    "quote": "`_cat/indices`, `_cat/health` and `_cluster/health`",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "Every node needs a unique `ZED_CLUSTER_NODE_ID`, a `ZED_CLUSTER_ADVERTISE_ADDR`",
+    "source": "https://github.com/vcaesar/zedsearch/blob/13112759955b122701ac7179b6c7bfbb66d73510/README.md"
+   }
+  },
+  "ryntar/ryntar": {
+   "elasticsearch-compatible-api": {
+    "value": "yes",
+    "quote": "It speaks the Elasticsearch 9 REST API, so you keep your",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "migration-from-elasticsearch": {
+    "value": "yes",
+    "quote": "Already have an application? Change the address in its Elasticsearch client",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "full-text-search": {
+    "value": "yes",
+    "quote": "Full text, aggregations, geo, vectors, ES|QL, snapshots, clusters with replicas.",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "aggregations": {
+    "value": "yes",
+    "quote": "Full text, aggregations, geo, vectors, ES|QL, snapshots",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "vector-search": {
+    "value": "yes",
+    "quote": "Full text, aggregations, geo, vectors, ES|QL",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "geo-search": {
+    "value": "yes",
+    "quote": "Full text, aggregations, geo, vectors",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "ai-assistant-features": {
+    "value": "yes",
+    "quote": "[MCP for AI agents] in the same process.",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "It speaks the Elasticsearch 9 REST API",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "sql-queries": {
+    "value": "yes",
+    "quote": "Full text, aggregations, geo, vectors, ES|QL",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "built-in-authentication": {
+    "value": "yes",
+    "quote": "Without credentials the API is open to everyone who reaches the port.",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "[users and TLS] before you expose it.",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "high-availability": {
+    "value": "yes",
+    "quote": "A [cluster] with replicas keeps them.",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "snapshot-backups": {
+    "value": "yes",
+    "quote": "geo, vectors, ES|QL, snapshots, clusters with replicas.",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Ryntar is an open-source search and analytics server.",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "One binary, no JVM, a 36 MB Docker image.",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "kubernetes-deployment": {
+    "value": "yes",
+    "quote": "[Kubernetes] · [binary or source]",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "single-binary-deployment": {
+    "value": "yes",
+    "quote": "One binary, no JVM, a 36 MB Docker image.",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "low-resource-usage": {
+    "value": "yes",
+    "quote": "6 MB of memory when idle, runs from 256 MB.",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "local-disk-storage": {
+    "value": "yes",
+    "quote": "docker run -p 127.0.0.1:9200:9200 -v ryntar-data:/data",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "server-health-monitoring": {
+    "value": "yes",
+    "quote": "[Configuration] · [Memory] · [Monitoring] · [Snapshots]",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "**Operate** | [Configuration] · [Memory]",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "vendor-support-resources": {
+    "value": "yes",
+    "quote": "Commercial licenses under other terms are available from the author.",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md"
+   },
+   "crash-safe-writes": {
+    "value": "partial",
+    "quote": "A crash of a single server can lose the writes of the last second.",
+    "source": "https://github.com/ryntar/ryntar/blob/9730e0eb1eaa6e852b398ef234b469e373453111/README.md",
+    "second_check": true
+   }
+  },
+  "yuhuotech/rustsearch": {
+   "elasticsearch-compatible-api": {
+    "value": "yes",
+    "quote": "Elasticsearch 8.x 协议兼容分布式搜索与分析引擎",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "elasticsearch-compatible-ingestion": {
+    "value": "yes",
+    "quote": "现有 ES 客户端与采集器（Filebeat / Logstash / Fluent Bit）修改端点地址即可直接复用",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "elasticsearch-query-dsl": {
+    "value": "yes",
+    "quote": "全量 Query DSL 与高级检索",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "migration-from-elasticsearch": {
+    "value": "yes",
+    "quote": "从现有 Elasticsearch 7.x/8.x 或 RustSearch 高速迁移数据并抽样校验一致性",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "full-text-search": {
+    "value": "yes",
+    "quote": "BM25 全文 + HNSW 向量 RRF 混合检索",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "aggregations": {
+    "value": "yes",
+    "quote": "向量化列存聚合与两阶段分布式归并",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "result-filtering": {
+    "value": "yes",
+    "quote": "`collapse` + `inner_hits` / `suggest`（`term`/`phrase`/`completion`）/ `post_filter`",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "relevance-tuning": {
+    "value": "yes",
+    "quote": "多函数 `function_score`（含 `gauss`/`exp`/`linear`/`random_score`）",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "typo-tolerance": {
+    "value": "yes",
+    "quote": "`bool` / `nested`（含 `inner_hits`）/ `fuzzy` / `dis_max`",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "autocomplete": {
+    "value": "yes",
+    "quote": "`suggest`（`term`/`phrase`/`completion`）",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "language-text-analysis": {
+    "value": "yes",
+    "quote": "原生映射 `ik_smart` / `ik_max_word` / `smartcn`",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "vector-search": {
+    "value": "yes",
+    "quote": "内置 **HNSW + SQ8 8-bit 标量量化**",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "hybrid-search": {
+    "value": "yes",
+    "quote": "**BM25 + 向量 RRF 融合排序**",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "geo-search": {
+    "value": "yes",
+    "quote": "`geo_distance` / `geo_bounding_box` / `geo_polygon` / `geo_shape`",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "schemaless-indexing": {
+    "value": "yes",
+    "quote": "写入测试文档（自动动态推断 Mapping）",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "typed-field-schemas": {
+    "value": "yes",
+    "quote": "全量 ES 字段类型支持",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "bulk-ingestion": {
+    "value": "yes",
+    "quote": "单文档 CRUD、ES 7.x `/{index}/{type}/{id}` 兼容、`_bulk`",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "index-management-apis": {
+    "value": "yes",
+    "quote": "索引生命周期（`_open`/`_close`/`_clone`/`_shrink`/`_split`）",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "searches-across-multiple-indexes": {
+    "value": "yes",
+    "quote": "`_bulk`、`_mget`、`_msearch`、`_count`、`_search`",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "**ES 8.x REST API**：`http://127.0.0.1:9200/`",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "built-in-web-interface": {
+    "value": "yes",
+    "quote": "单二进制内置 Web 管理台",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "built-in-authentication": {
+    "value": "yes",
+    "quote": "Basic Auth、ES 兼容 API Key",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "索引通配符 RBAC、**文档级安全（DLS）与字段级安全（FLS）**",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "原生 `rustls` HTTPS/TLS 与节点间传输层 TLS/mTLS",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "audit-logs": {
+    "value": "yes",
+    "quote": "持久化安全审计日志（`/_security/_audit`）",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "compliance-data-controls": {
+    "value": "yes",
+    "quote": "**文档级安全（DLS）与字段级安全（FLS）**",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "high-availability": {
+    "value": "yes",
+    "quote": "写复制、自动主分片故障转移（Primary Promotion）",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "sharding-across-nodes": {
+    "value": "yes",
+    "quote": "承载主副分片均衡路由、写复制、自动主分片故障转移",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "snapshot-backups": {
+    "value": "yes",
+    "quote": "与 `_snapshot` 备份恢复",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "./target/release/rustsearch --data-dir ./data",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "single-binary-deployment": {
+    "value": "yes",
+    "quote": "**单一可执行文件（~22 MB）**，启动即带 `/_ui` 管理台",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "object-storage-support": {
+    "value": "yes",
+    "quote": "AWS S3 / MinIO / OSS（Signature V4，`s3://`）冷层对象存储",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "local-disk-storage": {
+    "value": "yes",
+    "quote": "本地 WAL、`.rseg` 段文件与元数据存储目录",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "compressed-data-storage": {
+    "value": "yes",
+    "quote": "64 文档 Zstd 压缩 `_source` 行存",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "crash-safe-writes": {
+    "value": "yes",
+    "quote": "崩溃安全分代 WAL（CRC32 校验、Group Commit 与半写尾部自动截断恢复）",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "data-lifecycle-management": {
+    "value": "yes",
+    "quote": "内置完整 ILM 生命周期运维",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "ingest-pipelines": {
+    "value": "yes",
+    "quote": "28 种 Ingest Pipeline 处理器",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "log-management": {
+    "value": "yes",
+    "quote": "按索引和时间范围快速检索、字段分布统计、JSON 文档展开",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "server-health-monitoring": {
+    "value": "yes",
+    "quote": "内置 Prometheus `/_metrics` 指标暴露、慢查询自动采集",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "所有核心参数均支持命令行标志、环境变量或 `--config ` 配置文件",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md"
+   },
+   "alert-notifications": {
+    "value": "no",
+    "quote": "X-Pack Machine Learning、Watcher、跨集群复制（CCR）、ES\\|QL | ⛔ 不在范围",
+    "source": "https://github.com/yuhuotech/rustsearch/blob/311bf6953b611b701848730012c3bd75029c5632/README.md",
+    "second_check": true
+   }
+  },
+  "subramanya1997/ruskdb": {
+   "elasticsearch-compatible-api": {
+    "value": "yes",
+    "quote": "A search engine with an Elasticsearch-compatible API",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "elasticsearch-compatible-ingestion": {
+    "value": "yes",
+    "quote": "**Ingest**: `_bulk` and `_doc`, with per-item errors",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "full-text-search": {
+    "value": "yes",
+    "quote": "**Queries**: `match`, `multi_match` (field boosts as `name^3`",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "aggregations": {
+    "value": "yes",
+    "quote": "**Aggregations**: `terms`, `histogram`, `date_histogram`, `range`, `avg`",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "result-filtering": {
+    "value": "yes",
+    "quote": "`scripts/product-bench.py` times filters, facets and sorts",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "relevance-tuning": {
+    "value": "yes",
+    "quote": "`multi_match` (field boosts as `name^3`; best, most, phrase and prefix types)",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "typo-tolerance": {
+    "value": "yes",
+    "quote": "`match` accepts `\"fuzziness\": \"AUTO\"` for typo tolerance",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "autocomplete": {
+    "value": "yes",
+    "quote": "returns completions for the last word and a correction for misspelt ones.",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "language-text-analysis": {
+    "value": "yes",
+    "quote": "filters (`lowercase`, `asciifolding`, `stop`, `stemmer`",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "result-highlighting": {
+    "value": "yes",
+    "quote": "`highlight` returns fragments of the named fields with matched words marked.",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "typed-field-schemas": {
+    "value": "yes",
+    "quote": "`text`, `keyword`, `long`, `double`, `boolean`, `date` fields.",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "bulk-ingestion": {
+    "value": "yes",
+    "quote": "**Ingest**: `_bulk` and `_doc`, with per-item errors",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "real-time-indexing": {
+    "value": "yes",
+    "quote": "An acknowledged write is already in the bucket and already searchable.",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "index-management-apis": {
+    "value": "yes",
+    "quote": "**Indexes**: create, get, delete;",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "searches-across-multiple-indexes": {
+    "value": "yes",
+    "quote": "**Several indexes at once**: `/a,b/_search`, `/prod-*/_search`",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "`ruskdb-server` | REST API, logging, the `ruskdb` binary",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "built-in-web-interface": {
+    "value": "yes",
+    "quote": "A single-file fallback with the core features is built into the node",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "built-in-authentication": {
+    "value": "yes",
+    "quote": "Set `RUSKDB_ADMIN_KEY` (16 characters or more) to require keys.",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "API keys with read, write and admin roles, stored hashed in the bucket.",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "cargo run --release -p ruskdb-server -- serve --storage ./data",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "runs-with-docker": {
+    "value": "yes",
+    "quote": "runs a node on Cloudflare Containers",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "object-storage-support": {
+    "value": "yes",
+    "quote": "keeps all durable state in an object store (Cloudflare R2, S3, or a local directory).",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "local-disk-storage": {
+    "value": "yes",
+    "quote": "state in an object store (Cloudflare R2, S3, or a local directory).",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "`--search-threads` bounds the cores searches use.",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md"
+   },
+   "result-sorting": {
+    "value": "partial",
+    "quote": "**Results**: relevance or single-field sort, paging",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md",
+    "second_check": true
+   },
+   "vector-search": {
+    "value": "no",
+    "quote": "Vector search, updates and deletes, and multi-node operation are designed but not built.",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md",
+    "second_check": true
+   },
+   "high-availability": {
+    "value": "no",
+    "quote": "multi-node operation are designed but not built.",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md",
+    "second_check": true
+   },
+   "sharding-across-nodes": {
+    "value": "no",
+    "quote": "multi-node operation are designed but not built.",
+    "source": "https://github.com/subramanya1997/ruskdb/blob/736c18c3c4652b27e7e8653ff69634d75d87f246/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

@@ -1,0 +1,1048 @@
+{
+ "software": "memcached",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "speaks-memcached-protocol",
+   "name": "Speaks memcached protocol",
+   "group": "Compatibility"
+  },
+  {
+   "id": "binary-protocol",
+   "name": "Binary protocol",
+   "group": "Compatibility"
+  },
+  {
+   "id": "meta-text-commands",
+   "name": "Meta text commands",
+   "group": "Compatibility"
+  },
+  {
+   "id": "works-behind-mcrouter",
+   "name": "Works behind mcrouter",
+   "group": "Compatibility"
+  },
+  {
+   "id": "works-with-php",
+   "name": "Works with PHP",
+   "group": "Compatibility"
+  },
+  {
+   "id": "data-survives-restarts",
+   "name": "Data survives restarts",
+   "group": "Persistence"
+  },
+  {
+   "id": "memory-only-mode",
+   "name": "Memory-only mode",
+   "group": "Persistence"
+  },
+  {
+   "id": "replicates-data-between-nodes",
+   "name": "Replicates data between nodes",
+   "group": "Replication and scaling"
+  },
+  {
+   "id": "scales-out-across-nodes",
+   "name": "Scales out across nodes",
+   "group": "Replication and scaling"
+  },
+  {
+   "id": "basic-key-value-operations",
+   "name": "Basic key-value operations",
+   "group": "Commands"
+  },
+  {
+   "id": "compare-and-swap",
+   "name": "Compare-and-swap",
+   "group": "Commands"
+  },
+  {
+   "id": "multi-key-retrieval",
+   "name": "Multi-key retrieval",
+   "group": "Commands"
+  },
+  {
+   "id": "noreply-writes",
+   "name": "Noreply writes",
+   "group": "Commands"
+  },
+  {
+   "id": "flush-all-items",
+   "name": "Flush all items",
+   "group": "Commands"
+  },
+  {
+   "id": "key-expiration",
+   "name": "Key expiration",
+   "group": "Commands"
+  },
+  {
+   "id": "actively-removes-expired-items",
+   "name": "Actively removes expired items",
+   "group": "Memory and eviction"
+  },
+  {
+   "id": "configurable-memory-limit",
+   "name": "Configurable memory limit",
+   "group": "Memory and eviction"
+  },
+  {
+   "id": "evicts-items-when-full",
+   "name": "Evicts items when full",
+   "group": "Memory and eviction"
+  },
+  {
+   "id": "choice-of-eviction-policy",
+   "name": "Choice of eviction policy",
+   "group": "Memory and eviction"
+  },
+  {
+   "id": "evictions-can-be-disabled",
+   "name": "Evictions can be disabled",
+   "group": "Memory and eviction"
+  },
+  {
+   "id": "item-count-limit",
+   "name": "Item count limit",
+   "group": "Memory and eviction"
+  },
+  {
+   "id": "item-size-limit",
+   "name": "Item size limit",
+   "group": "Memory and eviction"
+  },
+  {
+   "id": "data-compression",
+   "name": "Data compression",
+   "group": "Memory and eviction"
+  },
+  {
+   "id": "keeps-only-hot-data-in-memory",
+   "name": "Keeps only hot data in memory",
+   "group": "Memory and eviction"
+  },
+  {
+   "id": "pluggable-storage-engine",
+   "name": "Pluggable storage engine",
+   "group": "Persistence"
+  },
+  {
+   "id": "disk-usage-limit",
+   "name": "Disk usage limit",
+   "group": "Persistence"
+  },
+  {
+   "id": "append-only-disk-log",
+   "name": "Append-only disk log",
+   "group": "Persistence"
+  },
+  {
+   "id": "recoverable-snapshots",
+   "name": "Recoverable snapshots",
+   "group": "Persistence"
+  },
+  {
+   "id": "safeguards-for-data-files",
+   "name": "Safeguards for data files",
+   "group": "Persistence"
+  },
+  {
+   "id": "keeps-serving-if-disk-fails",
+   "name": "Keeps serving if disk fails",
+   "group": "Persistence"
+  },
+  {
+   "id": "restarted-or-lagging-nodes-resync",
+   "name": "Restarted or lagging nodes resync",
+   "group": "Replication and scaling"
+  },
+  {
+   "id": "cluster-wide-deletes-or-flushes",
+   "name": "Cluster-wide deletes or flushes",
+   "group": "Replication and scaling"
+  },
+  {
+   "id": "secured-replication",
+   "name": "Secured replication",
+   "group": "Replication and scaling"
+  },
+  {
+   "id": "configurable-address-or-port",
+   "name": "Configurable address or port",
+   "group": "Connections and threading"
+  },
+  {
+   "id": "unix-socket-connections",
+   "name": "Unix socket connections",
+   "group": "Connections and threading"
+  },
+  {
+   "id": "connection-limit",
+   "name": "Connection limit",
+   "group": "Connections and threading"
+  },
+  {
+   "id": "configurable-connection-backlog",
+   "name": "Configurable connection backlog",
+   "group": "Connections and threading"
+  },
+  {
+   "id": "idle-client-timeout",
+   "name": "Idle client timeout",
+   "group": "Connections and threading"
+  },
+  {
+   "id": "configurable-thread-count",
+   "name": "Configurable thread count",
+   "group": "Connections and threading"
+  },
+  {
+   "id": "threading-runtime-tuning",
+   "name": "Threading runtime tuning",
+   "group": "Connections and threading"
+  },
+  {
+   "id": "concurrent-request-handling",
+   "name": "Concurrent request handling",
+   "group": "Connections and threading"
+  },
+  {
+   "id": "command-line-configuration",
+   "name": "Command-line configuration",
+   "group": "Operations"
+  },
+  {
+   "id": "config-file",
+   "name": "Config file",
+   "group": "Operations"
+  },
+  {
+   "id": "environment-variable-configuration",
+   "name": "Environment variable configuration",
+   "group": "Operations"
+  },
+  {
+   "id": "runs-in-docker",
+   "name": "Runs in Docker",
+   "group": "Operations"
+  },
+  {
+   "id": "runs-as-system-service",
+   "name": "Runs as system service",
+   "group": "Operations"
+  },
+  {
+   "id": "background-daemon-mode",
+   "name": "Background daemon mode",
+   "group": "Operations"
+  },
+  {
+   "id": "graceful-shutdown",
+   "name": "Graceful shutdown",
+   "group": "Operations"
+  },
+  {
+   "id": "remote-shutdown-command",
+   "name": "Remote shutdown command",
+   "group": "Operations"
+  },
+  {
+   "id": "server-statistics",
+   "name": "Server statistics",
+   "group": "Operations"
+  },
+  {
+   "id": "prometheus-metrics",
+   "name": "Prometheus metrics",
+   "group": "Operations"
+  },
+  {
+   "id": "health-check-endpoints",
+   "name": "Health check endpoints",
+   "group": "Operations"
+  },
+  {
+   "id": "adjustable-log-verbosity",
+   "name": "Adjustable log verbosity",
+   "group": "Operations"
+  },
+  {
+   "id": "structured-logs",
+   "name": "Structured logs",
+   "group": "Operations"
+  },
+  {
+   "id": "logs-to-file-or-journald",
+   "name": "Logs to file or journald",
+   "group": "Operations"
+  },
+  {
+   "id": "includes-load-generator",
+   "name": "Includes load generator",
+   "group": "Operations"
+  }
+ ],
+ "answers": {
+  "memc-rs/memc-rs": {
+   "speaks-memcached-protocol": {
+    "value": "yes",
+    "quote": "It is compatible with binary protocol of memcached server.",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "binary-protocol": {
+    "value": "yes",
+    "quote": "It is compatible with binary protocol of memcached server.",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "memory-only-mode": {
+    "value": "yes",
+    "quote": "use the Moka-based memory store (default)",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "basic-key-value-operations": {
+    "value": "yes",
+    "quote": "binary set [pass]",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "noreply-writes": {
+    "value": "yes",
+    "quote": "binary setq [pass]",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "flush-all-items": {
+    "value": "yes",
+    "quote": "binary flush [pass]",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "configurable-memory-limit": {
+    "value": "yes",
+    "quote": "`--memory-limit `: memory limit in megabytes. Default: `64MiB`.",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "evicts-items-when-full": {
+    "value": "yes",
+    "quote": "`--eviction-policy `: eviction policy to use.",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "choice-of-eviction-policy": {
+    "value": "yes",
+    "quote": "`tiny-lfu`: tiny LFU, - `lru`: least recently used (default).",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "item-count-limit": {
+    "value": "yes",
+    "quote": "`--max-capacity `: maximum Moka cache capacity (key->value pairs).",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "item-size-limit": {
+    "value": "yes",
+    "quote": "maximum allowed size for a single item (between 1KiB and 1024MiB).",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "pluggable-storage-engine": {
+    "value": "yes",
+    "quote": "`-s, --store-engine `: which underlying storage engine to use.",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "configurable-address-or-port": {
+    "value": "yes",
+    "quote": "`-p, --port `: TCP port the server will bind to for incoming connections.",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "connection-limit": {
+    "value": "yes",
+    "quote": "maximum number of simultaneous client connections allowed.",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "configurable-connection-backlog": {
+    "value": "yes",
+    "quote": "backlog queue size for pending TCP connections.",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "idle-client-timeout": {
+    "value": "yes",
+    "quote": "disconnect a client that sends no complete request within this many seconds.",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "configurable-thread-count": {
+    "value": "yes",
+    "quote": "`-t, --threads `: number of worker threads (defaults to number of CPU cores).",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "threading-runtime-tuning": {
+    "value": "yes",
+    "quote": "`-r, --runtime-type `: execution runtime: `current-thread` or `multi-thread`.",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "concurrent-request-handling": {
+    "value": "yes",
+    "quote": "`multi-thread`: work stealing threadpool runtime",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "command-line-configuration": {
+    "value": "yes",
+    "quote": "`memcrsd` is configured via command-line options.",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "For information about building, publishing, and running the Docker image, see [DOCKER.md]",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "server-statistics": {
+    "value": "yes",
+    "quote": "binary stat [pass]",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   },
+   "adjustable-log-verbosity": {
+    "value": "yes",
+    "quote": "`-v, --verbose...`: increase log verbosity (can be repeated).",
+    "source": "https://github.com/memc-rs/memc-rs/blob/d0f25b354914a18c1fd8945d0b0e5623a351d802/README.md"
+   }
+  },
+  "numerodix/emcache": {
+   "speaks-memcached-protocol": {
+    "value": "yes",
+    "quote": "Implements the [memcached protocol] .",
+    "source": "https://github.com/numerodix/emcache/blob/e681301c623af8cbf127801e7b1400b571b3a67c/README.md"
+   },
+   "evicts-items-when-full": {
+    "value": "yes",
+    "quote": "Bounded cache with LRU behavior.",
+    "source": "https://github.com/numerodix/emcache/blob/e681301c623af8cbf127801e7b1400b571b3a67c/README.md"
+   },
+   "concurrent-request-handling": {
+    "value": "yes",
+    "quote": "Concurrency model based on thread-per-connection.",
+    "source": "https://github.com/numerodix/emcache/blob/e681301c623af8cbf127801e7b1400b571b3a67c/README.md"
+   },
+   "config-file": {
+    "value": "no",
+    "quote": "No config file, logging or daemonization yet.",
+    "source": "https://github.com/numerodix/emcache/blob/e681301c623af8cbf127801e7b1400b571b3a67c/README.md",
+    "second_check": true
+   },
+   "background-daemon-mode": {
+    "value": "no",
+    "quote": "No config file, logging or daemonization yet.",
+    "source": "https://github.com/numerodix/emcache/blob/e681301c623af8cbf127801e7b1400b571b3a67c/README.md",
+    "second_check": true
+   },
+   "adjustable-log-verbosity": {
+    "value": "no",
+    "quote": "No config file, logging or daemonization yet.",
+    "source": "https://github.com/numerodix/emcache/blob/e681301c623af8cbf127801e7b1400b571b3a67c/README.md",
+    "second_check": true
+   },
+   "structured-logs": {
+    "value": "no",
+    "quote": "No config file, logging or daemonization yet.",
+    "source": "https://github.com/numerodix/emcache/blob/e681301c623af8cbf127801e7b1400b571b3a67c/README.md",
+    "second_check": true
+   },
+   "logs-to-file-or-journald": {
+    "value": "no",
+    "quote": "No config file, logging or daemonization yet.",
+    "source": "https://github.com/numerodix/emcache/blob/e681301c623af8cbf127801e7b1400b571b3a67c/README.md",
+    "second_check": true
+   }
+  },
+  "ketralnis/rustcached": {
+   "speaks-memcached-protocol": {
+    "value": "yes",
+    "quote": "A memcached-compatible clone written in rust",
+    "source": "https://github.com/ketralnis/rustcached/blob/83751c68dd785cb61bc4b8efcc1111dba367be05/README.md"
+   },
+   "basic-key-value-operations": {
+    "value": "yes",
+    "quote": "we support all memcached commands and are fully compatible",
+    "source": "https://github.com/ketralnis/rustcached/blob/83751c68dd785cb61bc4b8efcc1111dba367be05/README.md"
+   },
+   "compare-and-swap": {
+    "value": "yes",
+    "quote": "we support all memcached commands and are fully compatible",
+    "source": "https://github.com/ketralnis/rustcached/blob/83751c68dd785cb61bc4b8efcc1111dba367be05/README.md"
+   },
+   "flush-all-items": {
+    "value": "yes",
+    "quote": "we support all memcached commands and are fully compatible",
+    "source": "https://github.com/ketralnis/rustcached/blob/83751c68dd785cb61bc4b8efcc1111dba367be05/README.md"
+   },
+   "evicts-items-when-full": {
+    "value": "yes",
+    "quote": "we use LRU right now like memcached does",
+    "source": "https://github.com/ketralnis/rustcached/blob/83751c68dd785cb61bc4b8efcc1111dba367be05/README.md"
+   },
+   "command-line-configuration": {
+    "value": "yes",
+    "quote": "command line arguments parsed, and the server started",
+    "source": "https://github.com/ketralnis/rustcached/blob/83751c68dd785cb61bc4b8efcc1111dba367be05/README.md"
+   },
+   "binary-protocol": {
+    "value": "no",
+    "quote": "# Missing: * binary protocol",
+    "source": "https://github.com/ketralnis/rustcached/blob/83751c68dd785cb61bc4b8efcc1111dba367be05/README.md",
+    "second_check": true
+   },
+   "actively-removes-expired-items": {
+    "value": "no",
+    "quote": "* eager deletion of expired items during idle periods",
+    "source": "https://github.com/ketralnis/rustcached/blob/83751c68dd785cb61bc4b8efcc1111dba367be05/README.md",
+    "second_check": true
+   },
+   "item-size-limit": {
+    "value": "partial",
+    "quote": "you can't `set` values larger than the memcached length limits, but you can `append`/`prepend` past them",
+    "source": "https://github.com/ketralnis/rustcached/blob/83751c68dd785cb61bc4b8efcc1111dba367be05/README.md",
+    "second_check": true
+   },
+   "unix-socket-connections": {
+    "value": "no",
+    "quote": "* `stats` * UDP * unix sockets",
+    "source": "https://github.com/ketralnis/rustcached/blob/83751c68dd785cb61bc4b8efcc1111dba367be05/README.md",
+    "second_check": true
+   },
+   "server-statistics": {
+    "value": "no",
+    "quote": "* binary protocol * `stats` * UDP",
+    "source": "https://github.com/ketralnis/rustcached/blob/83751c68dd785cb61bc4b8efcc1111dba367be05/README.md",
+    "second_check": true
+   },
+   "adjustable-log-verbosity": {
+    "value": "no",
+    "quote": "`verbosity` is recognised but ignored",
+    "source": "https://github.com/ketralnis/rustcached/blob/83751c68dd785cb61bc4b8efcc1111dba367be05/README.md",
+    "second_check": true
+   }
+  },
+  "umit/petra-cache": {
+   "speaks-memcached-protocol": {
+    "value": "yes",
+    "quote": "**Memcached Protocol**: Drop-in replacement for memcached, works with any memcached client",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "works-behind-mcrouter": {
+    "value": "yes",
+    "quote": "designed to run behind mcrouter",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "data-survives-restarts": {
+    "value": "yes",
+    "quote": "Same protocol, same tools, same mcrouter config — but data survives restarts.",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "replicates-data-between-nodes": {
+    "value": "yes",
+    "quote": "**Replication**: Synchronous or async writes to N replicas",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "scales-out-across-nodes": {
+    "value": "yes",
+    "quote": "Scale by adding more PetraCache instances behind mcrouter with consistent hashing.",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "basic-key-value-operations": {
+    "value": "yes",
+    "quote": "Memcached is the simplest cache protocol: `get`, `set`, `delete`.",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "multi-key-retrieval": {
+    "value": "yes",
+    "quote": "| `get` | `get *` | Retrieve one or more keys |",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "noreply-writes": {
+    "value": "yes",
+    "quote": "| `set` | `set [noreply]` | Store a key |",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "key-expiration": {
+    "value": "yes",
+    "quote": "PetraCache supports memcached-compatible TTL expiration",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "actively-removes-expired-items": {
+    "value": "yes",
+    "quote": "**Compaction filter**: RocksDB removes expired keys during compaction",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "configurable-memory-limit": {
+    "value": "yes",
+    "quote": "**Configurable Memory**: Tune block cache size based on your memory budget",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "data-compression": {
+    "value": "yes",
+    "quote": "enable_compression = false",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "keeps-only-hot-data-in-memory": {
+    "value": "yes",
+    "quote": "Hot data in memory via RocksDB block cache, all data persisted to disk",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "configurable-address-or-port": {
+    "value": "yes",
+    "quote": "| `PETRACACHE_LISTEN_ADDR` | Server listen address | `127.0.0.1:11211` |",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "connection-limit": {
+    "value": "yes",
+    "quote": "| `PETRACACHE_MAX_CONNECTIONS` | Max concurrent connections | `10000` |",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "concurrent-request-handling": {
+    "value": "yes",
+    "quote": "Zero-copy parsing, efficient buffer management, async I/O with Tokio",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "config-file": {
+    "value": "yes",
+    "quote": "Create a `config.toml` file:",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "environment-variable-configuration": {
+    "value": "yes",
+    "quote": "# With environment variables PETRACACHE_LISTEN_ADDR=127.0.0.1:11211",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "graceful-shutdown": {
+    "value": "yes",
+    "quote": "**Production Ready**: Prometheus metrics, health checks, graceful shutdown",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "| `/metrics` | Prometheus metrics |",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "health-check-endpoints": {
+    "value": "yes",
+    "quote": "| `/health` | Liveness probe (always returns 200) |",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "adjustable-log-verbosity": {
+    "value": "yes",
+    "quote": "# Run with logging RUST_LOG=info cargo run -- config.toml",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md"
+   },
+   "flush-all-items": {
+    "value": "no",
+    "quote": "| `flush_all` | `flush_all [delay] [noreply]` | Invalidate all keys |",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md",
+    "second_check": true
+   },
+   "server-statistics": {
+    "value": "no",
+    "quote": "| `stats` | `stats` | Server statistics |",
+    "source": "https://github.com/umit/petra-cache/blob/710bf4c1eeaceee1db637773abbc90ea3df243e9/README.md",
+    "second_check": true
+   }
+  },
+  "Sakura-501/molt": {
+   "speaks-memcached-protocol": {
+    "value": "yes",
+    "quote": "compatible with the memcached protocol",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "binary-protocol": {
+    "value": "yes",
+    "quote": "Both the memcached 1.6.x text protocol and the core binary protocol are implemented.",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "memory-only-mode": {
+    "value": "yes",
+    "quote": "**A memory-safe, memcached-compatible in-memory cache server, written in Rust.**",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "compare-and-swap": {
+    "value": "yes",
+    "quote": "active expiration, CAS, configuration flags and integration tests are in place",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "noreply-writes": {
+    "value": "yes",
+    "quote": "match its observable behaviour (expiration, CAS, `noreply`, error strings, stats)",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "key-expiration": {
+    "value": "yes",
+    "quote": "item store: TTL, CAS, arithmetic, SLRU eviction",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "actively-removes-expired-items": {
+    "value": "yes",
+    "quote": "amortized LRU and active expiration",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "configurable-memory-limit": {
+    "value": "yes",
+    "quote": "| `MOLT_MAX_BYTES` | `67108864` (64 MiB) | Store capacity |",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "evicts-items-when-full": {
+    "value": "yes",
+    "quote": "a sharded store with O(1) > amortized LRU",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "evictions-can-be-disabled": {
+    "value": "yes",
+    "quote": "`-M` (disable evictions)",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "configurable-address-or-port": {
+    "value": "yes",
+    "quote": "| `MOLT_ADDR` | `127.0.0.1:11211` | Listen address |",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "idle-client-timeout": {
+    "value": "yes",
+    "quote": "`--shards `, `--idle-timeout `.",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "configurable-thread-count": {
+    "value": "yes",
+    "quote": "cargo run --release -p molt-server -- -p 11211 -m 128 -t 4",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "command-line-configuration": {
+    "value": "yes",
+    "quote": "Configuration accepts memcached-style flags (`molt --help` for the full list)",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "environment-variable-configuration": {
+    "value": "yes",
+    "quote": "Configuration accepts memcached-style flags (`molt --help` for the full list) and environment variables",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "server-statistics": {
+    "value": "yes",
+    "quote": "**Observable** — memcached-compatible `stats`, structured tracing and a health endpoint.",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "health-check-endpoints": {
+    "value": "yes",
+    "quote": "memcached-compatible `stats`, structured tracing and a health endpoint",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "adjustable-log-verbosity": {
+    "value": "yes",
+    "quote": "| `RUST_LOG` | unset | `tracing` filter, e.g. `molt=debug` |",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   },
+   "includes-load-generator": {
+    "value": "yes",
+    "quote": "molt-bench/ load generator used for the benchmark numbers",
+    "source": "https://github.com/Sakura-501/molt/blob/0e11b0d42447fe98c9eef3863fa479899b00b0bc/README.md"
+   }
+  },
+  "ryanlai/rdiskcached": {
+   "speaks-memcached-protocol": {
+    "value": "yes",
+    "quote": "相容 Memcached 協定的磁碟快取伺服器",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "binary-protocol": {
+    "value": "yes",
+    "quote": "支援 Memcached 文字與二進位協定",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "works-with-php": {
+    "value": "yes",
+    "quote": "PHP 的 `memcache` 與 `memcached` extension 都可以直接連線",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "data-survives-restarts": {
+    "value": "yes",
+    "quote": "所以程式當機或伺服器重啟之後，快取還在",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "basic-key-value-operations": {
+    "value": "yes",
+    "quote": "$m->set('hello', 'world', 60); echo $m->get('hello');",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "key-expiration": {
+    "value": "yes",
+    "quote": "過期資料由背景自動清理",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "actively-removes-expired-items": {
+    "value": "yes",
+    "quote": "過期資料由背景自動清理",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "configurable-memory-limit": {
+    "value": "yes",
+    "quote": "| `use_memory` | `256` | 記憶體預算（MB），實際用量會再高一些 |",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "evicts-items-when-full": {
+    "value": "yes",
+    "quote": "可設定磁碟資料量上限，超過時自動淘汰較舊的資料",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "item-size-limit": {
+    "value": "yes",
+    "quote": "單筆資料上限預設 2MB（可用 `max_item_mb` 調到 16MB）",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "keeps-only-hot-data-in-memory": {
+    "value": "yes",
+    "quote": "常用的資料放在記憶體（**Moka**），全部的資料保存在磁碟（**fjall**）",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "disk-usage-limit": {
+    "value": "yes",
+    "quote": "| `max_disk_mb` | `10240` | 磁碟資料量上限（MB），`0` = 不限制 |",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "configurable-address-or-port": {
+    "value": "yes",
+    "quote": "| `listen_port` | `11211` | 監聽的 Port，與 Memcached 同機時請更改 |",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "connection-limit": {
+    "value": "yes",
+    "quote": "| `max_connections` | `10000` | 最大連線數",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "idle-client-timeout": {
+    "value": "yes",
+    "quote": "| `read_timeout` | `0` | 閒置幾秒後斷線",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "configurable-thread-count": {
+    "value": "yes",
+    "quote": "| `threads` | `0` | 工作執行緒數量，`0` = 依 CPU 核心數 |",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "config-file": {
+    "value": "yes",
+    "quote": "設定檔位置為 `/etc/rdiskcached.conf`，修改後需重新啟動服務",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "runs-as-system-service": {
+    "value": "yes",
+    "quote": "sudo systemctl enable --now rdiskcached",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "background-daemon-mode": {
+    "value": "yes",
+    "quote": "| `daemonize` | `false` | 背景執行，使用 systemd 時必須為 `false` |",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "server-statistics": {
+    "value": "yes",
+    "quote": "輸入 `stats` 查看伺服器狀態",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "內建 Prometheus metrics",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "adjustable-log-verbosity": {
+    "value": "yes",
+    "quote": "| `debug` | `0` | `1` = 輸出 DEBUG 等級 |",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "structured-logs": {
+    "value": "yes",
+    "quote": "| `log_json` | `false` | 輸出 JSON 格式 log |",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   },
+   "logs-to-file-or-journald": {
+    "value": "yes",
+    "quote": "log 檔，刪除此行則輸出到 journald",
+    "source": "https://github.com/ryanlai/rdiskcached/blob/6f811c6227b8124dfe0f066c54584f747f1c677d/README.md"
+   }
+  },
+  "Dhanush-arch/memcached-rs": {
+   "speaks-memcached-protocol": {
+    "value": "yes",
+    "quote": "custom implementation of a Memcached-compatible server written in Rust",
+    "source": "https://github.com/Dhanush-arch/memcached-rs/blob/f9b1a497cb645f59f03b6f66d9108de2ad825511/README.md"
+   },
+   "memory-only-mode": {
+    "value": "yes",
+    "quote": "designed for efficient in-memory key-value storage",
+    "source": "https://github.com/Dhanush-arch/memcached-rs/blob/f9b1a497cb645f59f03b6f66d9108de2ad825511/README.md"
+   },
+   "basic-key-value-operations": {
+    "value": "yes",
+    "quote": "Implements essential Memcached commands (`set`, `get`, `add`, `replace`, `append`, `prepend`)",
+    "source": "https://github.com/Dhanush-arch/memcached-rs/blob/f9b1a497cb645f59f03b6f66d9108de2ad825511/README.md"
+   },
+   "key-expiration": {
+    "value": "yes",
+    "quote": "Supports configurable expiration times for cached items",
+    "source": "https://github.com/Dhanush-arch/memcached-rs/blob/f9b1a497cb645f59f03b6f66d9108de2ad825511/README.md"
+   },
+   "concurrent-request-handling": {
+    "value": "yes",
+    "quote": "Utilizes Rust's multithreading to manage multiple client connections simultaneously",
+    "source": "https://github.com/Dhanush-arch/memcached-rs/blob/f9b1a497cb645f59f03b6f66d9108de2ad825511/README.md"
+   },
+   "configurable-address-or-port": {
+    "value": "yes",
+    "quote": "Or specify a custom port:",
+    "source": "https://github.com/Dhanush-arch/memcached-rs/blob/f9b1a497cb645f59f03b6f66d9108de2ad825511/README.md"
+   },
+   "command-line-configuration": {
+    "value": "yes",
+    "quote": "./target/release/memcached -p",
+    "source": "https://github.com/Dhanush-arch/memcached-rs/blob/f9b1a497cb645f59f03b6f66d9108de2ad825511/README.md"
+   }
+  },
+  "pbhogan/ferrited": {
+   "speaks-memcached-protocol": {
+    "value": "yes",
+    "quote": "It speaks memcached's meta and classic text protocols",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "meta-text-commands": {
+    "value": "yes",
+    "quote": "It speaks memcached's meta and classic text protocols",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "data-survives-restarts": {
+    "value": "yes",
+    "quote": "After a restart or a crash, ferrited reloads its data before it opens the client port.",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "memory-only-mode": {
+    "value": "yes",
+    "quote": "Without one, ferrited keeps everything in memory, like memcached, and writes no files.",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "replicates-data-between-nodes": {
+    "value": "yes",
+    "quote": "Nodes can replicate every change to each other.",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "basic-key-value-operations": {
+    "value": "yes",
+    "quote": "A plain delete leaves one even when the key is not stored",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "compare-and-swap": {
+    "value": "yes",
+    "quote": "`incr`, `decr`, `append`, `prepend` and `cas` are atomic on one node only",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "flush-all-items": {
+    "value": "yes",
+    "quote": "`flush_all` reaches every node.",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "key-expiration": {
+    "value": "yes",
+    "quote": "and so does every evicted or expired item",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "configurable-memory-limit": {
+    "value": "yes",
+    "quote": "`-m`, `--memory-limit` | Memory limit in megabytes",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "evicts-items-when-full": {
+    "value": "yes",
+    "quote": "an evicted item can reappear until memory pressure evicts it again",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "item-size-limit": {
+    "value": "yes",
+    "quote": "`-I`, `--max-item-size` | Largest value, e.g. `1m`, `512k`",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "append-only-disk-log": {
+    "value": "yes",
+    "quote": "a background thread appends it to a log on disk and fsyncs the log on a timer",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "recoverable-snapshots": {
+    "value": "yes",
+    "quote": "a damaged newest snapshot falls back to the previous one",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "safeguards-for-data-files": {
+    "value": "yes",
+    "quote": "Only one ferrited can use a directory at a time.",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "keeps-serving-if-disk-fails": {
+    "value": "yes",
+    "quote": "If the disk fails, ferrited logs the error, keeps serving from memory",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "restarted-or-lagging-nodes-resync": {
+    "value": "yes",
+    "quote": "A peer that comes back resumes where it left off",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "cluster-wide-deletes-or-flushes": {
+    "value": "yes",
+    "quote": "`flush_all` reaches every node.",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "configurable-address-or-port": {
+    "value": "yes",
+    "quote": "`-l`, `--listen` | Listen address | 127.0.0.1",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "unix-socket-connections": {
+    "value": "yes",
+    "quote": "`-s`, `--socket` | Unix socket path (instead of TCP)",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "connection-limit": {
+    "value": "yes",
+    "quote": "`-c`, `--conn-limit` | Maximum simultaneous connections",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "configurable-thread-count": {
+    "value": "yes",
+    "quote": "`-t`, `--threads` | Event loop threads serving clients",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "command-line-configuration": {
+    "value": "yes",
+    "quote": "ferrited -p 11211 -m 1024",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "runs-as-system-service": {
+    "value": "yes",
+    "quote": "which also installs a systemd unit",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "graceful-shutdown": {
+    "value": "yes",
+    "quote": "A clean stop (SIGTERM, Ctrl-C or the `shutdown` command) stops accepting, lets each connection finish",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "remote-shutdown-command": {
+    "value": "yes",
+    "quote": "`-A`, `--enable-shutdown` | Allow the `shutdown` command",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "server-statistics": {
+    "value": "yes",
+    "quote": "`stats` reports `persist_enabled` and, when it is 1, `persist_degraded`",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "Address of the Prometheus metrics endpoint, `HOST:PORT`",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md"
+   },
+   "secured-replication": {
+    "value": "partial",
+    "quote": "The link is not encrypted, so it can read every record",
+    "source": "https://github.com/pbhogan/ferrited/blob/3a10c127aff7b04b0f3b65046f6351dff94e4191/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

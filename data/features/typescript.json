@@ -1,0 +1,1181 @@
+{
+ "software": "TypeScript",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "type-checks-code",
+   "name": "Type checks code",
+   "group": "Type checking"
+  },
+  {
+   "id": "emits-javascript",
+   "name": "Emits JavaScript",
+   "group": "Compiling output"
+  },
+  {
+   "id": "replaces-tsc-directly",
+   "name": "Replaces tsc directly",
+   "group": "TypeScript compatibility"
+  },
+  {
+   "id": "matches-typescript-results",
+   "name": "Matches TypeScript results",
+   "group": "TypeScript compatibility"
+  },
+  {
+   "id": "reads-tsconfig-files",
+   "name": "Reads tsconfig files",
+   "group": "TypeScript compatibility"
+  },
+  {
+   "id": "checks-without-emitting",
+   "name": "Checks without emitting",
+   "group": "Type checking"
+  },
+  {
+   "id": "language-server",
+   "name": "Language server",
+   "group": "Editor support"
+  },
+  {
+   "id": "editor-extensions",
+   "name": "Editor extensions",
+   "group": "Editor support"
+  },
+  {
+   "id": "watch-mode",
+   "name": "Watch mode",
+   "group": "Build and speed"
+  },
+  {
+   "id": "incremental-builds",
+   "name": "Incremental builds",
+   "group": "Build and speed"
+  },
+  {
+   "id": "project-references",
+   "name": "Project references",
+   "group": "TypeScript compatibility"
+  },
+  {
+   "id": "declaration-files",
+   "name": "Declaration files",
+   "group": "Compiling output"
+  },
+  {
+   "id": "source-maps",
+   "name": "Source maps",
+   "group": "Compiling output"
+  },
+  {
+   "id": "path-aliases",
+   "name": "Path aliases",
+   "group": "TypeScript compatibility"
+  },
+  {
+   "id": "runs-typescript-directly",
+   "name": "Runs TypeScript directly",
+   "group": "Runtime and distribution"
+  },
+  {
+   "id": "parallel-processing",
+   "name": "Parallel processing",
+   "group": "Build and speed"
+  },
+  {
+   "id": "transpiles-without-type-checking",
+   "name": "Transpiles without type checking",
+   "group": "Compiling output"
+  },
+  {
+   "id": "strips-type-syntax",
+   "name": "Strips type syntax",
+   "group": "Language syntax"
+  },
+  {
+   "id": "transforms-typescript-only-features",
+   "name": "Transforms TypeScript-only features",
+   "group": "Language syntax"
+  },
+  {
+   "id": "compiles-jsx",
+   "name": "Compiles JSX",
+   "group": "Language syntax"
+  },
+  {
+   "id": "command-line-tool",
+   "name": "Command line tool",
+   "group": "Runtime and distribution"
+  },
+  {
+   "id": "usable-as-library",
+   "name": "Usable as library",
+   "group": "Runtime and distribution"
+  },
+  {
+   "id": "selectable-output-format",
+   "name": "Selectable output format",
+   "group": "Compiling output"
+  },
+  {
+   "id": "strict-mode",
+   "name": "Strict mode",
+   "group": "Type checking"
+  },
+  {
+   "id": "checks-javascript-files",
+   "name": "Checks JavaScript files",
+   "group": "Type checking"
+  },
+  {
+   "id": "detailed-error-diagnostics",
+   "name": "Detailed error diagnostics",
+   "group": "Type checking"
+  },
+  {
+   "id": "configurable-warnings",
+   "name": "Configurable warnings",
+   "group": "Type checking"
+  },
+  {
+   "id": "type-aware-linting",
+   "name": "Type-aware linting",
+   "group": "Type checking"
+  },
+  {
+   "id": "code-completion",
+   "name": "Code completion",
+   "group": "Editor support"
+  },
+  {
+   "id": "inline-type-help",
+   "name": "Inline type help",
+   "group": "Editor support"
+  },
+  {
+   "id": "code-navigation",
+   "name": "Code navigation",
+   "group": "Editor support"
+  },
+  {
+   "id": "renames-symbols",
+   "name": "Renames symbols",
+   "group": "Editor support"
+  },
+  {
+   "id": "code-actions",
+   "name": "Code actions",
+   "group": "Editor support"
+  },
+  {
+   "id": "compiles-to-native-code",
+   "name": "Compiles to native code",
+   "group": "Runtime and distribution"
+  },
+  {
+   "id": "standalone-native-binary",
+   "name": "Standalone native binary",
+   "group": "Runtime and distribution"
+  },
+  {
+   "id": "runs-on-node-js",
+   "name": "Runs on Node.js",
+   "group": "Runtime and distribution"
+  },
+  {
+   "id": "supports-node-js-apis",
+   "name": "Supports Node.js APIs",
+   "group": "Runtime and distribution"
+  },
+  {
+   "id": "runs-in-browsers",
+   "name": "Runs in browsers",
+   "group": "Runtime and distribution"
+  },
+  {
+   "id": "webassembly-build",
+   "name": "WebAssembly build",
+   "group": "Runtime and distribution"
+  },
+  {
+   "id": "online-playground",
+   "name": "Online playground",
+   "group": "Runtime and distribution"
+  },
+  {
+   "id": "creates-starter-config",
+   "name": "Creates starter config",
+   "group": "TypeScript compatibility"
+  },
+  {
+   "id": "tracks-typescript-versions",
+   "name": "Tracks TypeScript versions",
+   "group": "TypeScript compatibility"
+  },
+  {
+   "id": "optional-performance-settings",
+   "name": "Optional performance settings",
+   "group": "Build and speed"
+  },
+  {
+   "id": "low-memory-use",
+   "name": "Low memory use",
+   "group": "Build and speed"
+  },
+  {
+   "id": "persistent-background-process",
+   "name": "Persistent background process",
+   "group": "Build and speed"
+  },
+  {
+   "id": "modern-javascript-syntax",
+   "name": "Modern JavaScript syntax",
+   "group": "Language syntax"
+  },
+  {
+   "id": "rewrites-relative-imports",
+   "name": "Rewrites relative imports",
+   "group": "Compiling output"
+  },
+  {
+   "id": "minifies-output",
+   "name": "Minifies output",
+   "group": "Compiling output"
+  },
+  {
+   "id": "preserves-original-source",
+   "name": "Preserves original source",
+   "group": "Compiling output"
+  },
+  {
+   "id": "controls-input-files",
+   "name": "Controls input files",
+   "group": "Compiling output"
+  },
+  {
+   "id": "standard-input-or-output",
+   "name": "Standard input or output",
+   "group": "Compiling output"
+  },
+  {
+   "id": "external-type-checker",
+   "name": "External type checker",
+   "group": "Type checking"
+  },
+  {
+   "id": "partial-results-on-failure",
+   "name": "Partial results on failure",
+   "group": "Type checking"
+  },
+  {
+   "id": "file-structure-view",
+   "name": "File structure view",
+   "group": "Editor support"
+  },
+  {
+   "id": "multi-root-workspaces",
+   "name": "Multi-root workspaces",
+   "group": "Editor support"
+  },
+  {
+   "id": "answers-codebase-questions",
+   "name": "Answers codebase questions",
+   "group": "Code analysis"
+  },
+  {
+   "id": "dependency-analysis",
+   "name": "Dependency analysis",
+   "group": "Code analysis"
+  },
+  {
+   "id": "edit-impact-analysis",
+   "name": "Edit impact analysis",
+   "group": "Code analysis"
+  },
+  {
+   "id": "reports-side-effects",
+   "name": "Reports side effects",
+   "group": "Code analysis"
+  },
+  {
+   "id": "audits-external-packages",
+   "name": "Audits external packages",
+   "group": "Code analysis"
+  }
+ ],
+ "answers": {
+  "oxc-project/tsrs": {
+   "type-checks-code": {
+    "value": "yes",
+    "quote": "much lower memory use and faster type checking",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "emits-javascript": {
+    "value": "yes",
+    "quote": "Try checking and emitting code in the [browser playground]",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "replaces-tsc-directly": {
+    "value": "yes",
+    "quote": "`tsrs` is a drop-in replacement for the TypeScript 7 compiler and language server",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "reads-tsconfig-files": {
+    "value": "yes",
+    "quote": "keep a separate `tsrs --noEmit` run to check whole tsconfig programs",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "checks-without-emitting": {
+    "value": "yes",
+    "quote": "pnpm exec tsrs --noEmit --fast",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "language-server": {
+    "value": "yes",
+    "quote": "drop-in replacement for the TypeScript 7 compiler and language server",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "incremental-builds": {
+    "value": "yes",
+    "quote": "for configuration, behavior and incremental-cache details.",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "parallel-processing": {
+    "value": "yes",
+    "quote": "By default, tsrs follows the pinned TypeScript compiler's checker settings: four checkers (capped by file count)",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "[CLI usage and memory tuning]",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "usable-as-library": {
+    "value": "yes",
+    "quote": "[Node API]",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "strict-mode": {
+    "value": "yes",
+    "quote": "It keeps `strict`, `skipLibCheck`, `noCheck` and other checking options as configured.",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "type-aware-linting": {
+    "value": "yes",
+    "quote": "`tsrs-lint` can replace tsgolint as the backend for [Oxlint] 's type-aware rules.",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "webassembly-build": {
+    "value": "yes",
+    "quote": "[`@tsrs/wasm`] provides WebAssembly support targeting `wasm32-wasip1` (WASI Preview 1).",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "runs-in-browsers": {
+    "value": "yes",
+    "quote": "[WebAssembly for Node and browsers]",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "online-playground": {
+    "value": "yes",
+    "quote": "Try checking and emitting code in the [browser playground]",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "tracks-typescript-versions": {
+    "value": "yes",
+    "quote": "tsrs takes its major and minor version from the TypeScript release it ports",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "optional-performance-settings": {
+    "value": "yes",
+    "quote": "`--fast` enables performance optimizations, including adaptive checker counts and additional caches.",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "low-memory-use": {
+    "value": "yes",
+    "quote": "with much lower memory use and faster type checking",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md"
+   },
+   "matches-typescript-results": {
+    "value": "partial",
+    "quote": "See [compatibility and evidence] for supported features and known gaps.",
+    "source": "https://github.com/oxc-project/tsrs/blob/9cb24ea7c20d6dbe4670e5edf97fd035945b53e0/README.md",
+    "second_check": true
+   }
+  },
+  "lulu-berlin/rusty-typescript": {
+   "emits-javascript": {
+    "value": "partial",
+    "quote": "This is a very experimental project in its initial phase.",
+    "source": "https://github.com/lulu-berlin/rusty-typescript/blob/827bf2ad346d198c4f3c4d655e4751c732ddb5e1/README.md",
+    "second_check": true
+   },
+   "webassembly-build": {
+    "value": "partial",
+    "quote": "Its goal is to create a [WebAssembly] implementation of [TypeScript]",
+    "source": "https://github.com/lulu-berlin/rusty-typescript/blob/827bf2ad346d198c4f3c4d655e4751c732ddb5e1/README.md",
+    "second_check": true
+   }
+  },
+  "bvanjoi/bolt-ts": {
+   "type-checks-code": {
+    "value": "partial",
+    "quote": "Type Checking: various edge-case bugs.",
+    "source": "https://github.com/bvanjoi/bolt-ts/blob/800a639a851051e36c084d0ad237b5d41cfa3b88/README.md",
+    "second_check": true
+   },
+   "emits-javascript": {
+    "value": "partial",
+    "quote": "Output Generation: sourcemap generation, different module systems.",
+    "source": "https://github.com/bvanjoi/bolt-ts/blob/800a639a851051e36c084d0ad237b5d41cfa3b88/README.md",
+    "second_check": true
+   },
+   "source-maps": {
+    "value": "no",
+    "quote": "Key pending improvements include: - Module Resolution",
+    "source": "https://github.com/bvanjoi/bolt-ts/blob/800a639a851051e36c084d0ad237b5d41cfa3b88/README.md",
+    "second_check": true
+   },
+   "selectable-output-format": {
+    "value": "no",
+    "quote": "Output Generation: sourcemap generation, different module systems.",
+    "source": "https://github.com/bvanjoi/bolt-ts/blob/800a639a851051e36c084d0ad237b5d41cfa3b88/README.md",
+    "second_check": true
+   },
+   "language-server": {
+    "value": "no",
+    "quote": "And others: language service..",
+    "source": "https://github.com/bvanjoi/bolt-ts/blob/800a639a851051e36c084d0ad237b5d41cfa3b88/README.md",
+    "second_check": true
+   }
+  },
+  "mohd-akram/tisk": {
+   "emits-javascript": {
+    "value": "yes",
+    "quote": "# Output: dist/lib/main.js: import * as vendor from '../../vendor'",
+    "source": "https://github.com/mohd-akram/tisk/blob/f03b64cc41da53badf4f27a8e3619b90895210aa/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "usage: tisk [-h] [-v] [-o OUTPUT] [-d] [-m] [-p PATH]",
+    "source": "https://github.com/mohd-akram/tisk/blob/f03b64cc41da53badf4f27a8e3619b90895210aa/README.md"
+   },
+   "declaration-files": {
+    "value": "yes",
+    "quote": "# Declarations tisk -d -o lib src",
+    "source": "https://github.com/mohd-akram/tisk/blob/f03b64cc41da53badf4f27a8e3619b90895210aa/README.md"
+   },
+   "source-maps": {
+    "value": "yes",
+    "quote": "# Source maps tisk -m -o lib src",
+    "source": "https://github.com/mohd-akram/tisk/blob/f03b64cc41da53badf4f27a8e3619b90895210aa/README.md"
+   },
+   "standard-input-or-output": {
+    "value": "yes",
+    "quote": "echo \"console.log('Hello, world')\" | tisk | node",
+    "source": "https://github.com/mohd-akram/tisk/blob/f03b64cc41da53badf4f27a8e3619b90895210aa/README.md"
+   },
+   "configurable-warnings": {
+    "value": "yes",
+    "quote": "# Specific warnings as errors tisk -Werror=implicit-any -Wimplicit-this -o lib src",
+    "source": "https://github.com/mohd-akram/tisk/blob/f03b64cc41da53badf4f27a8e3619b90895210aa/README.md"
+   },
+   "strict-mode": {
+    "value": "yes",
+    "quote": "'strict': 'strict', 'implicit-any': 'noImplicitAny',",
+    "source": "https://github.com/mohd-akram/tisk/blob/f03b64cc41da53badf4f27a8e3619b90895210aa/README.md"
+   },
+   "rewrites-relative-imports": {
+    "value": "yes",
+    "quote": "`tisk` will automatically fix relative import paths among the set of input",
+    "source": "https://github.com/mohd-akram/tisk/blob/f03b64cc41da53badf4f27a8e3619b90895210aa/README.md"
+   },
+   "controls-input-files": {
+    "value": "yes",
+    "quote": "`tisk` only compiles the input files provided.",
+    "source": "https://github.com/mohd-akram/tisk/blob/f03b64cc41da53badf4f27a8e3619b90895210aa/README.md"
+   }
+  },
+  "gosuda/bamTiScript": {
+   "type-checks-code": {
+    "value": "yes",
+    "quote": "Check TypeScript, run it, or compile it to a native executable.",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md"
+   },
+   "emits-javascript": {
+    "value": "yes",
+    "quote": "This writes `js/hello.js`, `js/hello.d.ts` and `js/hello.js.map`.",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md"
+   },
+   "reads-tsconfig-files": {
+    "value": "yes",
+    "quote": "Without explicit files, `bamts` looks for `tsconfig.json`.",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md"
+   },
+   "checks-without-emitting": {
+    "value": "yes",
+    "quote": "create a file in a new directory, check it without writing output",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md"
+   },
+   "project-references": {
+    "value": "yes",
+    "quote": "| Build project references | `bamts --build` |",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md"
+   },
+   "declaration-files": {
+    "value": "yes",
+    "quote": "To generate JavaScript, declarations and a source map for the same file:",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md"
+   },
+   "source-maps": {
+    "value": "yes",
+    "quote": "To generate JavaScript, declarations and a source map for the same file:",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md"
+   },
+   "runs-typescript-directly": {
+    "value": "yes",
+    "quote": "bamts --run --jit hello.ts",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "Its `bamts` command accepts familiar `tsc` options.",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md"
+   },
+   "usable-as-library": {
+    "value": "yes",
+    "quote": "Embed the compiler through the [Rust library]",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md"
+   },
+   "detailed-error-diagnostics": {
+    "value": "yes",
+    "quote": "read [diagnostics] with UTF-16 source positions.",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md"
+   },
+   "compiles-to-native-code": {
+    "value": "yes",
+    "quote": "Check TypeScript, run it, or compile it to a native executable.",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md"
+   },
+   "creates-starter-config": {
+    "value": "yes",
+    "quote": "Use `bamts --init` to create one. It will not overwrite an existing file.",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md"
+   },
+   "replaces-tsc-directly": {
+    "value": "partial",
+    "quote": "Its `bamts` command accepts familiar `tsc` options.",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md",
+    "second_check": true
+   },
+   "matches-typescript-results": {
+    "value": "partial",
+    "quote": "[TypeScript 7.0.2] is the reference for comparisons, not a claim of full compatibility.",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md",
+    "second_check": true
+   },
+   "supports-node-js-apis": {
+    "value": "partial",
+    "quote": "The runtime implements a [subset of Node.js APIs]",
+    "source": "https://github.com/gosuda/bamTiScript/blob/286b0409892eacb4ce46c034acbc670320bfc547/README.md",
+    "second_check": true
+   }
+  },
+  "0x000000000000000000001/typurs": {
+   "standalone-native-binary": {
+    "value": "yes",
+    "quote": "so `rustc` builds a standalone binary that turns `.ts` files into `.js`.",
+    "source": "https://github.com/0x000000000000000000001/typurs/blob/13ad043266577ce89e735ff3399950b9c27b91be/README.md"
+   },
+   "runs-on-node-js": {
+    "value": "yes",
+    "quote": "The prototype runs today on Rust and [Node]",
+    "source": "https://github.com/0x000000000000000000001/typurs/blob/13ad043266577ce89e735ff3399950b9c27b91be/README.md"
+   },
+   "type-checks-code": {
+    "value": "partial",
+    "quote": "The native prototype checks a subset of TypeScript and generates JavaScript.",
+    "source": "https://github.com/0x000000000000000000001/typurs/blob/13ad043266577ce89e735ff3399950b9c27b91be/README.md",
+    "second_check": true
+   },
+   "emits-javascript": {
+    "value": "partial",
+    "quote": "The native prototype checks a subset of TypeScript and generates JavaScript.",
+    "source": "https://github.com/0x000000000000000000001/typurs/blob/13ad043266577ce89e735ff3399950b9c27b91be/README.md",
+    "second_check": true
+   },
+   "replaces-tsc-directly": {
+    "value": "partial",
+    "quote": "**typurs** is an experimental rewrite of the TypeScript 7 compiler.",
+    "source": "https://github.com/0x000000000000000000001/typurs/blob/13ad043266577ce89e735ff3399950b9c27b91be/README.md",
+    "second_check": true
+   },
+   "language-server": {
+    "value": "no",
+    "quote": "strict ESNext without JSX or LSP yet",
+    "source": "https://github.com/0x000000000000000000001/typurs/blob/13ad043266577ce89e735ff3399950b9c27b91be/README.md",
+    "second_check": true
+   },
+   "compiles-jsx": {
+    "value": "no",
+    "quote": "strict ESNext without JSX or LSP yet",
+    "source": "https://github.com/0x000000000000000000001/typurs/blob/13ad043266577ce89e735ff3399950b9c27b91be/README.md",
+    "second_check": true
+   }
+  },
+  "tsoxide/tsox": {
+   "type-checks-code": {
+    "value": "yes",
+    "quote": "One incremental engine checks types for the command line, the language server and the browser",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "emits-javascript": {
+    "value": "yes",
+    "quote": "Strips types from TypeScript and prints JavaScript with Oxc's code generator.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "reads-tsconfig-files": {
+    "value": "yes",
+    "quote": "It reads the config, checks the files it selects, follows imports, and prints diagnostics.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "language-server": {
+    "value": "yes",
+    "quote": "`tsox-lsp` serves the features listed above.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "editor-extensions": {
+    "value": "yes",
+    "quote": "A [VS Code extension] and a [Zed extension] start it for you",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "watch-mode": {
+    "value": "yes",
+    "quote": "`--incremental` and `--watch` keep it in memory (build with `--features incremental`).",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "incremental-builds": {
+    "value": "yes",
+    "quote": "re-checks only what an edit can affect. The language server and the WebAssembly build use it.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "project-references": {
+    "value": "yes",
+    "quote": "module resolution from `tsconfig.json` (`paths`, `baseUrl`, `extends`, `references`)",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "path-aliases": {
+    "value": "yes",
+    "quote": "module resolution from `tsconfig.json` (`paths`, `baseUrl`,",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "strips-type-syntax": {
+    "value": "yes",
+    "quote": "Strips types from TypeScript and prints JavaScript with Oxc's code generator.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "`tsox --project tsconfig.json` checks a project and prints diagnostics.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "usable-as-library": {
+    "value": "yes",
+    "quote": "In JavaScript, the WebAssembly build: `npm install @tsox/wasm`.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "detailed-error-diagnostics": {
+    "value": "yes",
+    "quote": "[{ severity: \"Error\", message: \"Type 'number' is not assignable to type 'string'.\", ... }]",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "code-completion": {
+    "value": "yes",
+    "quote": "Diagnostics, hover, completion, signature help, go to definition, references, rename",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "inline-type-help": {
+    "value": "yes",
+    "quote": "Diagnostics, hover, completion, signature help, go to definition",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "code-navigation": {
+    "value": "yes",
+    "quote": "go to definition, references, rename, outline, folding, workspace symbols.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "renames-symbols": {
+    "value": "yes",
+    "quote": "go to definition, references, rename, outline, folding, workspace symbols.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "standalone-native-binary": {
+    "value": "yes",
+    "quote": "Prebuilt programs (`tsox`, `tsox-lsp`) for Linux x86_64 and Windows x86_64",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "runs-on-node-js": {
+    "value": "yes",
+    "quote": "The same checker in JavaScript, for the browser or Node.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "runs-in-browsers": {
+    "value": "yes",
+    "quote": "The same checker in JavaScript, for the browser or Node.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "webassembly-build": {
+    "value": "yes",
+    "quote": "In JavaScript, the WebAssembly build: `npm install @tsox/wasm`.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "partial-results-on-failure": {
+    "value": "yes",
+    "quote": "a scheduler, and partial results when a file cannot be fully checked.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "file-structure-view": {
+    "value": "yes",
+    "quote": "go to definition, references, rename, outline, folding, workspace symbols.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md"
+   },
+   "replaces-tsc-directly": {
+    "value": "partial",
+    "quote": "tsox is **experimental**. Do not use it as your only TypeScript check.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md",
+    "second_check": true
+   },
+   "matches-typescript-results": {
+    "value": "partial",
+    "quote": "it misses some errors (gaps) and, less often, reports an error",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md",
+    "second_check": true
+   },
+   "answers-codebase-questions": {
+    "value": "partial",
+    "quote": "These are behind Cargo features and off by default.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md",
+    "second_check": true
+   },
+   "dependency-analysis": {
+    "value": "partial",
+    "quote": "`tsox insight deps `: what an item reads, and what reads it, transitively.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md",
+    "second_check": true
+   },
+   "edit-impact-analysis": {
+    "value": "partial",
+    "quote": "`tsox insight impact `: which of the other files an edit affects.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md",
+    "second_check": true
+   },
+   "reports-side-effects": {
+    "value": "partial",
+    "quote": "`tsox insight effects `: what each function does beyond returning a value: I/O, throws, async.",
+    "source": "https://github.com/tsoxide/tsox/blob/7b3cb0c8fd1ccc631d3225f48ee8d25a6d96bac3/README.md",
+    "second_check": true
+   }
+  },
+  "JackieMaHatesDogEyes/nanotsc": {
+   "emits-javascript": {
+    "value": "yes",
+    "quote": "If you wanted to transpile TypeScript to JS without having to install tsc.",
+    "source": "https://github.com/JackieMaHatesDogEyes/nanotsc/blob/056a34cb502a9705ad71e267902107db73dbbb57/README.md"
+   },
+   "transpiles-without-type-checking": {
+    "value": "yes",
+    "quote": "If you wanted to transpile TypeScript to JS without having to install tsc.",
+    "source": "https://github.com/JackieMaHatesDogEyes/nanotsc/blob/056a34cb502a9705ad71e267902107db73dbbb57/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "Just run *nanotsc* followed the names of the files you want to compile",
+    "source": "https://github.com/JackieMaHatesDogEyes/nanotsc/blob/056a34cb502a9705ad71e267902107db73dbbb57/README.md"
+   },
+   "controls-input-files": {
+    "value": "yes",
+    "quote": "Just run *nanotsc* followed the names of the files you want to compile",
+    "source": "https://github.com/JackieMaHatesDogEyes/nanotsc/blob/056a34cb502a9705ad71e267902107db73dbbb57/README.md"
+   },
+   "type-checks-code": {
+    "value": "no",
+    "quote": "add a flag to enable/disable error checking (currently doesn't check for errors",
+    "source": "https://github.com/JackieMaHatesDogEyes/nanotsc/blob/056a34cb502a9705ad71e267902107db73dbbb57/README.md",
+    "second_check": true
+   },
+   "webassembly-build": {
+    "value": "no",
+    "quote": "# To-Do: * add a flag to enable/disable error checking",
+    "source": "https://github.com/JackieMaHatesDogEyes/nanotsc/blob/056a34cb502a9705ad71e267902107db73dbbb57/README.md",
+    "second_check": true
+   }
+  },
+  "abby-1b/rstsc": {
+   "transpiles-without-type-checking": {
+    "value": "yes",
+    "quote": "excluding the time it takes to do type-checking, since `rstsc` doesn't do that",
+    "source": "https://github.com/abby-1b/rstsc/blob/95a7f713e09c4b1fac444fafe54507d2263d76e7/README.md"
+   },
+   "strips-type-syntax": {
+    "value": "yes",
+    "quote": "- [x] Function type-hint removal - [x] Type declaration removal",
+    "source": "https://github.com/abby-1b/rstsc/blob/95a7f713e09c4b1fac444fafe54507d2263d76e7/README.md"
+   },
+   "type-checks-code": {
+    "value": "no",
+    "quote": "excluding the time it takes to do type-checking, since `rstsc` doesn't do that",
+    "source": "https://github.com/abby-1b/rstsc/blob/95a7f713e09c4b1fac444fafe54507d2263d76e7/README.md",
+    "second_check": true
+   },
+   "emits-javascript": {
+    "value": "partial",
+    "quote": "Note that this is very early on, some features are missing from the compiler.",
+    "source": "https://github.com/abby-1b/rstsc/blob/95a7f713e09c4b1fac444fafe54507d2263d76e7/README.md",
+    "second_check": true
+   },
+   "source-maps": {
+    "value": "no",
+    "quote": "- [ ] Source map generation",
+    "source": "https://github.com/abby-1b/rstsc/blob/95a7f713e09c4b1fac444fafe54507d2263d76e7/README.md",
+    "second_check": true
+   },
+   "transforms-typescript-only-features": {
+    "value": "partial",
+    "quote": "- [x] Enum transformation",
+    "source": "https://github.com/abby-1b/rstsc/blob/95a7f713e09c4b1fac444fafe54507d2263d76e7/README.md",
+    "second_check": true
+   }
+  },
+  "benfavre/ts-rs": {
+   "emits-javascript": {
+    "value": "yes",
+    "quote": "binder, type checker, JavaScript/declaration emitter and a language server",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "reads-tsconfig-files": {
+    "value": "yes",
+    "quote": "`tsc-rs` applies the common `compilerOptions`",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "editor-extensions": {
+    "value": "yes",
+    "quote": "Language server and VS Code extension",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "watch-mode": {
+    "value": "yes",
+    "quote": "tsc-rs -w -p tsconfig.json # watch mode",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "incremental-builds": {
+    "value": "yes",
+    "quote": "incremental and projects: `incremental`, `composite`, `tsBuildInfoFile`",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "project-references": {
+    "value": "yes",
+    "quote": "tsc-rs -b tsconfig.json # build project references",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "declaration-files": {
+    "value": "yes",
+    "quote": "JavaScript, source map, and declaration emit",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "source-maps": {
+    "value": "yes",
+    "quote": "JavaScript, source map, and declaration emit",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "path-aliases": {
+    "value": "yes",
+    "quote": "paths: `baseUrl`, `paths`, `lib`, `rootDir`",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "transpiles-without-type-checking": {
+    "value": "yes",
+    "quote": "`--transpileOnly` skips type checking and only parses and emits.",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "strips-type-syntax": {
+    "value": "yes",
+    "quote": "`tsc` strips all type information. `tsc-rs` can keep some of it",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "compiles-jsx": {
+    "value": "yes",
+    "quote": "tsc-rs --transpileOnly --jsx react-jsx --module esnext button.tsx",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "`tsc_rs_cli` | The `tsc-rs` binary",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "selectable-output-format": {
+    "value": "yes",
+    "quote": "target and modules: `target`, `module`, `moduleResolution`, `jsx`",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "strict-mode": {
+    "value": "yes",
+    "quote": "strictness: `strict`, `noImplicitAny`, `noImplicitReturns`",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "checks-javascript-files": {
+    "value": "yes",
+    "quote": "`allowJs`, `checkJs`, `resolveJsonModule`",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "detailed-error-diagnostics": {
+    "value": "yes",
+    "quote": "user.ts(7,27): error TS2339: Property 'nmae' does not exist on type 'User'.",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "code-navigation": {
+    "value": "yes",
+    "quote": "hover, go-to-definition and find references, within a file and across files",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "renames-symbols": {
+    "value": "yes",
+    "quote": "rename, document symbols and workspace symbol search",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "standalone-native-binary": {
+    "value": "yes",
+    "quote": "The npm package ships the Linux x64 compiler",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "webassembly-build": {
+    "value": "yes",
+    "quote": "`tsc_rs_wasm` | WebAssembly build of the compiler",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "online-playground": {
+    "value": "yes",
+    "quote": "You can try it without installing anything in the",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "creates-starter-config": {
+    "value": "yes",
+    "quote": "tsc-rs --init # write a starter tsconfig.json",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "persistent-background-process": {
+    "value": "yes",
+    "quote": "a persistent transpile pipe, a type-check daemon",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "standard-input-or-output": {
+    "value": "yes",
+    "quote": "answer newline-delimited JSON requests on stdin",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "external-type-checker": {
+    "value": "yes",
+    "quote": "optional external [tsrs checker] for project checking",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "file-structure-view": {
+    "value": "yes",
+    "quote": "rename, document symbols and workspace symbol search",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "multi-root-workspaces": {
+    "value": "yes",
+    "quote": "tsconfig / jsconfig project awareness, multi-root workspaces",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "dependency-analysis": {
+    "value": "yes",
+    "quote": "tsc-rs analyze dep-graph # dependency fan-out from entry files",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "audits-external-packages": {
+    "value": "yes",
+    "quote": "audit serverExternalPackages against the import graph",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md"
+   },
+   "type-checks-code": {
+    "value": "partial",
+    "quote": "The native checker and language server are experimental",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md",
+    "second_check": true
+   },
+   "matches-typescript-results": {
+    "value": "partial",
+    "quote": "Native diagnostics** match a subset of upstream cases.",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md",
+    "second_check": true
+   },
+   "language-server": {
+    "value": "partial",
+    "quote": "The native checker and language server are experimental",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md",
+    "second_check": true
+   },
+   "code-completion": {
+    "value": "partial",
+    "quote": "| Completions | 860 | 271 | 0 | 76.0% |",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md",
+    "second_check": true
+   },
+   "inline-type-help": {
+    "value": "partial",
+    "quote": "| QuickInfo (hover) | 311 | 218 | 10 | 58.8% |",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md",
+    "second_check": true
+   },
+   "preserves-original-source": {
+    "value": "partial",
+    "quote": "tsc-rs --preserveWhitespace file.ts # keep original layout (partial)",
+    "source": "https://github.com/benfavre/ts-rs/blob/1d1b7024b0a45db7122005678975c0e4f50d1188/README.md",
+    "second_check": true
+   }
+  },
+  "ShigrafS/rtsc": {
+   "type-checks-code": {
+    "value": "no",
+    "quote": "- [ ] Core Type Inference Engine",
+    "source": "https://github.com/ShigrafS/rtsc/blob/cf7da20a1d93dd325c59afc81ee86d85b2b99ad8/README.md",
+    "second_check": true
+   },
+   "reads-tsconfig-files": {
+    "value": "no",
+    "quote": "- [ ] `tsconfig.json` parsing & path mapping",
+    "source": "https://github.com/ShigrafS/rtsc/blob/cf7da20a1d93dd325c59afc81ee86d85b2b99ad8/README.md",
+    "second_check": true
+   },
+   "path-aliases": {
+    "value": "no",
+    "quote": "- [ ] `tsconfig.json` parsing & path mapping",
+    "source": "https://github.com/ShigrafS/rtsc/blob/cf7da20a1d93dd325c59afc81ee86d85b2b99ad8/README.md",
+    "second_check": true
+   },
+   "watch-mode": {
+    "value": "no",
+    "quote": "- [ ] Incremental compilation & Watch mode",
+    "source": "https://github.com/ShigrafS/rtsc/blob/cf7da20a1d93dd325c59afc81ee86d85b2b99ad8/README.md",
+    "second_check": true
+   },
+   "incremental-builds": {
+    "value": "no",
+    "quote": "- [ ] Incremental compilation & Watch mode",
+    "source": "https://github.com/ShigrafS/rtsc/blob/cf7da20a1d93dd325c59afc81ee86d85b2b99ad8/README.md",
+    "second_check": true
+   },
+   "language-server": {
+    "value": "no",
+    "quote": "- [ ] Language Server Protocol (LSP) integration",
+    "source": "https://github.com/ShigrafS/rtsc/blob/cf7da20a1d93dd325c59afc81ee86d85b2b99ad8/README.md",
+    "second_check": true
+   }
+  },
+  "BrunoCostaPrado/Eletrolitic": {
+   "emits-javascript": {
+    "value": "yes",
+    "quote": "TypeScript-to-JavaScript compiler written in Rust.",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "reads-tsconfig-files": {
+    "value": "yes",
+    "quote": "It strips comments (JSONC format), reads `compilerOptions`, and resolves path aliases.",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "incremental-builds": {
+    "value": "yes",
+    "quote": "| **Incremental builds** | **Yes** | Yes |",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "declaration-files": {
+    "value": "yes",
+    "quote": "Declaration files (`.d.ts`)",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "source-maps": {
+    "value": "yes",
+    "quote": "Source maps with multi-file support",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "path-aliases": {
+    "value": "yes",
+    "quote": "Path aliases from tsconfig.json",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "parallel-processing": {
+    "value": "yes",
+    "quote": "Multiple files compile in parallel (when using config)",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "strips-type-syntax": {
+    "value": "yes",
+    "quote": "TypeScript → JavaScript compilation (strip types, enums, decorators)",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "transforms-typescript-only-features": {
+    "value": "yes",
+    "quote": "TypeScript → JavaScript compilation (strip types, enums, decorators)",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "compiles-jsx": {
+    "value": "yes",
+    "quote": "JSX → `React.createElement()` transform",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "eletrolitic src/index.ts --tsconfig ./tsconfig.json",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "selectable-output-format": {
+    "value": "yes",
+    "quote": "Module format (`esm` or `cjs`)",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "strict-mode": {
+    "value": "yes",
+    "quote": "| `--strict` | Enable strict mode |",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "standalone-native-binary": {
+    "value": "yes",
+    "quote": "Or use the npm package (ships the binary)",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "minifies-output": {
+    "value": "yes",
+    "quote": "Minification (`minify: true` in config)",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "partial-results-on-failure": {
+    "value": "yes",
+    "quote": "Parser continues after errors, reports multiple issues per file",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md"
+   },
+   "type-checks-code": {
+    "value": "partial",
+    "quote": "| Type checking | Partial (growing) | Full |",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md",
+    "second_check": true
+   },
+   "replaces-tsc-directly": {
+    "value": "partial",
+    "quote": "You need fast compilation, are okay with partial type checking",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md",
+    "second_check": true
+   },
+   "watch-mode": {
+    "value": "no",
+    "quote": "| Watch mode | No | Yes |",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md",
+    "second_check": true
+   },
+   "project-references": {
+    "value": "no",
+    "quote": "**No project references** — Compiles files independently, no dependency graph",
+    "source": "https://github.com/BrunoCostaPrado/Eletrolitic/blob/54272f4a64c8dadea0e57e10c1ae2a372043148a/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

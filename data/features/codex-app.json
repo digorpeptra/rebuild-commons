@@ -1,0 +1,1989 @@
+{
+ "software": "Codex app",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "runs-multiple-coding-agents",
+   "name": "Runs multiple coding agents",
+   "group": "Agents and models"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Workspace and interface"
+  },
+  {
+   "id": "parallel-agents",
+   "name": "Parallel agents",
+   "group": "Running and hosting"
+  },
+  {
+   "id": "git-worktree-isolation",
+   "name": "Git worktree isolation",
+   "group": "Running and hosting"
+  },
+  {
+   "id": "diff-review",
+   "name": "Diff review",
+   "group": "Code and review"
+  },
+  {
+   "id": "commits-or-pull-requests",
+   "name": "Commits or pull requests",
+   "group": "Code and review"
+  },
+  {
+   "id": "built-in-coding-agent",
+   "name": "Built-in coding agent",
+   "group": "Agents and models"
+  },
+  {
+   "id": "permission-controls",
+   "name": "Permission controls",
+   "group": "Agents and models"
+  },
+  {
+   "id": "existing-subscription-sign-in",
+   "name": "Existing subscription sign-in",
+   "group": "Agents and models"
+  },
+  {
+   "id": "choice-of-model-providers",
+   "name": "Choice of model providers",
+   "group": "Agents and models"
+  },
+  {
+   "id": "model-choice-per-task",
+   "name": "Model choice per task",
+   "group": "Agents and models"
+  },
+  {
+   "id": "local-model-support",
+   "name": "Local model support",
+   "group": "Agents and models"
+  },
+  {
+   "id": "resumes-past-sessions",
+   "name": "Resumes past sessions",
+   "group": "Workspace and interface"
+  },
+  {
+   "id": "built-in-terminal",
+   "name": "Built-in terminal",
+   "group": "Workspace and interface"
+  },
+  {
+   "id": "structured-chat-view",
+   "name": "Structured chat view",
+   "group": "Workspace and interface"
+  },
+  {
+   "id": "plan-mode",
+   "name": "Plan mode",
+   "group": "Agents and models"
+  },
+  {
+   "id": "cloud-workspaces",
+   "name": "Cloud workspaces",
+   "group": "Running and hosting"
+  },
+  {
+   "id": "sandboxed-agent-execution",
+   "name": "Sandboxed agent execution",
+   "group": "Running and hosting"
+  },
+  {
+   "id": "remote-host-execution",
+   "name": "Remote host execution",
+   "group": "Running and hosting"
+  },
+  {
+   "id": "mobile-app",
+   "name": "Mobile app",
+   "group": "Remote and mobile"
+  },
+  {
+   "id": "controls-agents-from-phone",
+   "name": "Controls agents from phone",
+   "group": "Remote and mobile"
+  },
+  {
+   "id": "agent-notifications",
+   "name": "Agent notifications",
+   "group": "Remote and mobile"
+  },
+  {
+   "id": "remote-access-to-sessions",
+   "name": "Remote access to sessions",
+   "group": "Remote and mobile"
+  },
+  {
+   "id": "web-interface",
+   "name": "Web interface",
+   "group": "Remote and mobile"
+  },
+  {
+   "id": "built-in-browser-preview",
+   "name": "Built-in browser preview",
+   "group": "Code and review"
+  },
+  {
+   "id": "built-in-file-editor",
+   "name": "Built-in file editor",
+   "group": "Code and review"
+  },
+  {
+   "id": "ide-integration",
+   "name": "IDE integration",
+   "group": "Code and review"
+  },
+  {
+   "id": "sends-review-comments-to-agent",
+   "name": "Sends review comments to agent",
+   "group": "Code and review"
+  },
+  {
+   "id": "acts-on-ci-checks",
+   "name": "Acts on CI checks",
+   "group": "Code and review"
+  },
+  {
+   "id": "scheduled-automations",
+   "name": "Scheduled automations",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "event-triggered-runs",
+   "name": "Event-triggered runs",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "mcp-server-support",
+   "name": "MCP server support",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "custom-agent-instructions",
+   "name": "Custom agent instructions",
+   "group": "Agents and models"
+  },
+  {
+   "id": "plugin-support",
+   "name": "Plugin support",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "agent-orchestration",
+   "name": "Agent orchestration",
+   "group": "Agents and models"
+  },
+  {
+   "id": "hands-tasks-between-agents",
+   "name": "Hands tasks between agents",
+   "group": "Agents and models"
+  },
+  {
+   "id": "session-checkpoints",
+   "name": "Session checkpoints",
+   "group": "Workspace and interface"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command-line interface",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "usage-tracking",
+   "name": "Usage tracking",
+   "group": "Privacy, team and cost"
+  },
+  {
+   "id": "project-organization",
+   "name": "Project organization",
+   "group": "Workspace and interface"
+  },
+  {
+   "id": "file-attachments-in-prompts",
+   "name": "File attachments in prompts",
+   "group": "Workspace and interface"
+  },
+  {
+   "id": "voice-dictation",
+   "name": "Voice dictation",
+   "group": "Workspace and interface"
+  },
+  {
+   "id": "issue-tracker-integration",
+   "name": "Issue tracker integration",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "task-board",
+   "name": "Task board",
+   "group": "Workspace and interface"
+  },
+  {
+   "id": "browser-or-computer-use",
+   "name": "Browser or computer use",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "page-element-picking",
+   "name": "Page element picking",
+   "group": "Code and review"
+  },
+  {
+   "id": "file-previews",
+   "name": "File previews",
+   "group": "Workspace and interface"
+  },
+  {
+   "id": "mobile-device-emulators",
+   "name": "Mobile device emulators",
+   "group": "Code and review"
+  },
+  {
+   "id": "messaging-platform-chat",
+   "name": "Messaging platform chat",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "workplace-app-connections",
+   "name": "Workplace app connections",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "external-control-of-app",
+   "name": "External control of app",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "developer-sdk-or-api",
+   "name": "Developer SDK or API",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "self-hosted-server",
+   "name": "Self-hosted server",
+   "group": "Running and hosting"
+  },
+  {
+   "id": "local-data-storage",
+   "name": "Local data storage",
+   "group": "Privacy, team and cost"
+  },
+  {
+   "id": "telemetry-can-be-disabled",
+   "name": "Telemetry can be disabled",
+   "group": "Privacy, team and cost"
+  },
+  {
+   "id": "team-collaboration",
+   "name": "Team collaboration",
+   "group": "Privacy, team and cost"
+  },
+  {
+   "id": "organization-admin-controls",
+   "name": "Organization admin controls",
+   "group": "Privacy, team and cost"
+  },
+  {
+   "id": "non-coding-assistant-tasks",
+   "name": "Non-coding assistant tasks",
+   "group": "Agents and models"
+  },
+  {
+   "id": "assisted-setup-or-upkeep",
+   "name": "Assisted setup or upkeep",
+   "group": "Running and hosting"
+  },
+  {
+   "id": "interface-customization",
+   "name": "Interface customization",
+   "group": "Workspace and interface"
+  }
+ ],
+ "answers": {
+  "anomalyco/opencode": {
+   "built-in-coding-agent": {
+    "value": "yes",
+    "quote": "OpenCode includes two built-in agents you can switch between with the `Tab` key.",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "plan-mode": {
+    "value": "yes",
+    "quote": "**plan** - Read-only agent for analysis and code exploration",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "permission-controls": {
+    "value": "yes",
+    "quote": "Asks permission before running bash commands",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "agent-orchestration": {
+    "value": "yes",
+    "quote": "Also included is a **general** subagent for complex searches and multistep tasks.",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "desktop-app": {
+    "value": "partial",
+    "quote": "### Desktop App (BETA) OpenCode is also available as a desktop application.",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md",
+    "second_check": true
+   }
+  },
+  "stablyai/orca": {
+   "runs-multiple-coding-agents": {
+    "value": "yes",
+    "quote": "Works with **any CLI agent** — if it runs in a terminal, it runs in Orca.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "### Desktop — macOS, Windows, Linux",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "parallel-agents": {
+    "value": "yes",
+    "quote": "so multiple agents can work side by side without interfering with each other",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "git-worktree-isolation": {
+    "value": "yes",
+    "quote": "### Parallel Worktrees Quickly split tasks into isolated environments",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "diff-review": {
+    "value": "yes",
+    "quote": "Review diffs, leave notes on exact changed lines, and send focused feedback back to an agent.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "commits-or-pull-requests": {
+    "value": "yes",
+    "quote": "Draft commit messages and pull requests from the diff",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "existing-subscription-sign-in": {
+    "value": "yes",
+    "quote": "It runs on your own Claude Code or Codex.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "built-in-terminal": {
+    "value": "yes",
+    "quote": "Put agents, terminals, browsers, and diffs side by side in split panes",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "structured-chat-view": {
+    "value": "yes",
+    "quote": "Run any agent in Chat UI or as the raw CLI",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "cloud-workspaces": {
+    "value": "yes",
+    "quote": "or give a worktree its own cloud VM.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "remote-host-execution": {
+    "value": "yes",
+    "quote": "Pair a Remote Orca Server, work on any SSH host",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "### Mobile App — iOS, Android",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "controls-agents-from-phone": {
+    "value": "yes",
+    "quote": "Pair with your desktop app to monitor and steer your agents from your phone.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "agent-notifications": {
+    "value": "yes",
+    "quote": "Pair Orca with the mobile app to get pinged when an agent needs you",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "remote-access-to-sessions": {
+    "value": "yes",
+    "quote": "keep work moving on any of your machines when you are away from your desk.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "built-in-browser-preview": {
+    "value": "yes",
+    "quote": "Click any element in Orca's browser to copy its HTML, styles, and selector",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "sends-review-comments-to-agent": {
+    "value": "yes",
+    "quote": "send failing checks or PR review comments back to an agent to fix.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "acts-on-ci-checks": {
+    "value": "yes",
+    "quote": "send failing checks or PR review comments back to an agent to fix.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "scheduled-automations": {
+    "value": "yes",
+    "quote": "schedule prompts to run on any repo: nightly dependency bumps, weekly triage",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "event-triggered-runs": {
+    "value": "yes",
+    "quote": "or when a pull request opens, a check fails, or a webhook fires.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "custom-agent-instructions": {
+    "value": "yes",
+    "quote": "a bot's soul and memory are plain Markdown files (`SOUL.md`, `MEMORY.md`) you can read and edit.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "Themes, editors, languages, and panels from the community, installed in a click.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "agent-orchestration": {
+    "value": "yes",
+    "quote": "It splits the work, starts worker agents in their own workspaces, and brings their results back to you.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "create worktrees, start workers, drive the browser and desktop apps, and schedule automations, all from the command line.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "usage-tracking": {
+    "value": "yes",
+    "quote": "see how much of your agent limits you've used and when they reset",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "file-attachments-in-prompts": {
+    "value": "yes",
+    "quote": "drag files from the explorer, or images from your desktop, straight into an agent's prompt.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "voice-dictation": {
+    "value": "yes",
+    "quote": "press a shortcut and talk. Orca types what you say into the agent's prompt or terminal.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "issue-tracker-integration": {
+    "value": "yes",
+    "quote": "See your GitHub and Linear tasks in one place, and start a workspace for each",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "browser-or-computer-use": {
+    "value": "yes",
+    "quote": "agents can see and drive desktop apps and external browsers.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "page-element-picking": {
+    "value": "yes",
+    "quote": "Click any element in Orca's browser to copy its HTML, styles, and selector",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "file-previews": {
+    "value": "yes",
+    "quote": "open images, PDFs, and Markdown right in the workspace",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "mobile-device-emulators": {
+    "value": "yes",
+    "quote": "run an iOS Simulator or Android emulator beside your agent",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "messaging-platform-chat": {
+    "value": "yes",
+    "quote": "Ask a bot in Slack, Linear, or GitHub to fix a bug",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "external-control-of-app": {
+    "value": "yes",
+    "quote": "Anything you can do in Orca, your agents can do too",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Pair a Remote Orca Server, work on any SSH host",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "telemetry-can-be-disabled": {
+    "value": "yes",
+    "quote": "what anonymous usage data Orca collects and how to opt out.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   },
+   "interface-customization": {
+    "value": "yes",
+    "quote": "Themes, editors, languages, and panels from the community, installed in a click.",
+    "source": "https://github.com/stablyai/orca/blob/0970f73e1311cbecf3d425be291ca9650d8d5745/README.md"
+   }
+  },
+  "pingdotgg/t3code": {
+   "runs-multiple-coding-agents": {
+    "value": "yes",
+    "quote": "It works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "[Download T3 Code] for macOS, Windows, or Linux.",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "git-worktree-isolation": {
+    "value": "yes",
+    "quote": "Each thread can work in its own worktree.",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "diff-review": {
+    "value": "yes",
+    "quote": "Review the diff, then commit, push, and open a pull request with one button.",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "commits-or-pull-requests": {
+    "value": "yes",
+    "quote": "commit, push, and open a pull request with one button.",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "permission-controls": {
+    "value": "yes",
+    "quote": "Start a thread at your desk, then approve the next step from your phone.",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "existing-subscription-sign-in": {
+    "value": "yes",
+    "quote": "It drives the agents you are already signed in to.",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "model-choice-per-task": {
+    "value": "yes",
+    "quote": "Change models in the middle of a thread.",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "remote-host-execution": {
+    "value": "yes",
+    "quote": "Run agents on any machine.",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "There are apps for iOS and Android.",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "controls-agents-from-phone": {
+    "value": "yes",
+    "quote": "Start a thread at your desk, then approve the next step from your phone.",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "remote-access-to-sessions": {
+    "value": "yes",
+    "quote": "Connect over your local network, Tailscale, or [T3 Connect]",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Run `t3` to start the server and open the web app.",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "hands-tasks-between-agents": {
+    "value": "yes",
+    "quote": "Let Claude hand a task to Codex.",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "This installs the `t3` command. Run `t3` to start the server",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "external-control-of-app": {
+    "value": "yes",
+    "quote": "[Connect outside agents over MCP]",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "One server, and every client shows the same threads.",
+    "source": "https://github.com/pingdotgg/t3code/blob/aa0864ea861fbf24c6375e6de9ca54d5053a48db/README.md"
+   }
+  },
+  "OpenHands/OpenHands": {
+   "runs-multiple-coding-agents": {
+    "value": "yes",
+    "quote": "Run OpenHands, Claude Code, Codex, Gemini, Pi, OpenCode, or any ACP-compatible agent",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "parallel-agents": {
+    "value": "yes",
+    "quote": "This is useful for running several agents concurrently.",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "built-in-coding-agent": {
+    "value": "yes",
+    "quote": "Agent Canvas runs the open source OpenHands agent out-of-the-box",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "choice-of-model-providers": {
+    "value": "yes",
+    "quote": "Use with any LLM",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "cloud-workspaces": {
+    "value": "yes",
+    "quote": "You can optionally choose to run agents on OpenHands Cloud or OpenHands Enterprise infrastructure.",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "sandboxed-agent-execution": {
+    "value": "yes",
+    "quote": "Run each new conversation in its own Docker container, with its own Agent Server and tools.",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "remote-host-execution": {
+    "value": "yes",
+    "quote": "Run agents locally, in Docker, on VMs, or anywhere you can run an agent server backend",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "remote-access-to-sessions": {
+    "value": "yes",
+    "quote": "to reach it through ngrok or a reverse proxy that forwards its public hostname",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "When the startup summary shows `Main UI: http://localhost:8000/`, open [http://localhost:8000]",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "scheduled-automations": {
+    "value": "yes",
+    "quote": "Run on a schedule or in response to webhook events",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "event-triggered-runs": {
+    "value": "yes",
+    "quote": "Run on a schedule or in response to webhook events",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "The `agent-canvas` command starts the full local stack by default.",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "issue-tracker-integration": {
+    "value": "yes",
+    "quote": "automatically decomposing GitHub issues into tasks",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "workplace-app-connections": {
+    "value": "yes",
+    "quote": "Connect your automations with third-party services like Slack, GitHub, Notion, and more",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "developer-sdk-or-api": {
+    "value": "yes",
+    "quote": "a REST API for running multiple agents on a single machine",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "The self-hosted developer control center for coding agents and automations.",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "A named Docker volume stores settings, secrets, and conversations",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "team-collaboration": {
+    "value": "yes",
+    "quote": "you can share an Agent Server with your team for agents doing code review and dependency updates",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   },
+   "non-coding-assistant-tasks": {
+    "value": "yes",
+    "quote": "automating everyday tasks — like generating reports that publish to Slack",
+    "source": "https://github.com/OpenHands/OpenHands/blob/f4f74910c07e2bb42829096668bab14a63626357/README.md"
+   }
+  },
+  "cline/cline": {
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Cline as a native app for macOS and Windows.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "parallel-agents": {
+    "value": "yes",
+    "quote": "Coordinate multiple agents working together on complex tasks.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "diff-review": {
+    "value": "yes",
+    "quote": "every edit shows up as a diff you can review, modify, or revert",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "built-in-coding-agent": {
+    "value": "yes",
+    "quote": "The open source coding agent in your IDE, terminal, & desktop!",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "permission-controls": {
+    "value": "yes",
+    "quote": "Every file edit and terminal command requires your approval",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "choice-of-model-providers": {
+    "value": "yes",
+    "quote": "Cline is not locked to a single AI provider.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "local-model-support": {
+    "value": "yes",
+    "quote": "Ollama / LM Studio | Run local models on your machine",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "plan-mode": {
+    "value": "yes",
+    "quote": "Toggle between Plan mode and Act mode.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "ide-integration": {
+    "value": "yes",
+    "quote": "The same Cline experience in IntelliJ IDEA, PyCharm, WebStorm, GoLand",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "scheduled-automations": {
+    "value": "yes",
+    "quote": "Run agents on cron schedules for recurring automations.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "mcp-server-support": {
+    "value": "yes",
+    "quote": "use [MCPs] to connect to databases, query APIs, manage cloud infrastructure",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "custom-agent-instructions": {
+    "value": "yes",
+    "quote": "Define project-specific rules in `.clinerules` files that guide how Cline works",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "Extend Cline's capabilities with plugins.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "agent-orchestration": {
+    "value": "yes",
+    "quote": "A coordinator agent breaks the work into subtasks and delegates to specialist agents",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "session-checkpoints": {
+    "value": "yes",
+    "quote": "All changes are tracked with checkpoints, so you can easily undo the agent's work.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Run Cline in your terminal. Interactive chat or fully headless",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "browser-or-computer-use": {
+    "value": "yes",
+    "quote": "Create files, run commands, browse the web",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "messaging-platform-chat": {
+    "value": "yes",
+    "quote": "Chat with your agent from any messaging platform: Telegram, Slack, Discord, Google Chat, WhatsApp",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "developer-sdk-or-api": {
+    "value": "yes",
+    "quote": "Build your own AI agents and integrations powered by the same engine",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   }
+  },
+  "aaif-goose/goose": {
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Use the native desktop app on macOS, Linux, or Windows",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "built-in-coding-agent": {
+    "value": "yes",
+    "quote": "goose is a general-purpose agent for coding, research, writing, automation, and data analysis.",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "permission-controls": {
+    "value": "yes",
+    "quote": "Your app sends prompts and receives streamed responses, tool activity, and permission requests.",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "choice-of-model-providers": {
+    "value": "yes",
+    "quote": "connect to [over 85 providers] , including Anthropic, OpenAI, Gemini, OpenRouter, and Amazon Bedrock",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "local-model-support": {
+    "value": "yes",
+    "quote": "Load local models directly inside goose, without a separate model server",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "resumes-past-sessions": {
+    "value": "yes",
+    "quote": "goose supplies the agent, model connections, tools, and saved conversations",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "mcp-server-support": {
+    "value": "yes",
+    "quote": "Connect tools and data through the [Model Context Protocol (MCP)]",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "work from the terminal with the CLI",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "external-control-of-app": {
+    "value": "yes",
+    "quote": "Use the pre-built goose binary as the agent behind your own application",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "developer-sdk-or-api": {
+    "value": "yes",
+    "quote": "[oi-kit] provides the reusable Rust components for building agents.",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "non-coding-assistant-tasks": {
+    "value": "yes",
+    "quote": "general-purpose agent for coding, research, writing, automation, and data analysis",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   }
+  },
+  "BloopAI/vibe-kanban": {
+   "runs-multiple-coding-agents": {
+    "value": "yes",
+    "quote": "Switch between 10+ coding agents",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "git-worktree-isolation": {
+    "value": "yes",
+    "quote": "Disable all git worktree cleanup including orphan and expired workspace cleanup",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "diff-review": {
+    "value": "yes",
+    "quote": "Review diffs and leave inline comments",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "commits-or-pull-requests": {
+    "value": "yes",
+    "quote": "open PRs with AI-generated descriptions, review on GitHub, and merge",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "built-in-terminal": {
+    "value": "yes",
+    "quote": "each workspace gives an agent a branch, a terminal, and a dev server",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "remote-access-to-sessions": {
+    "value": "yes",
+    "quote": "Use Cloudflare Tunnel, ngrok, or similar to expose the web UI",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "This will start the backend and web app.",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "built-in-browser-preview": {
+    "value": "yes",
+    "quote": "built-in browser with devtools, inspect mode, and device emulation",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "ide-integration": {
+    "value": "yes",
+    "quote": "the \"Open in VSCode\" buttons will generate URLs",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "sends-review-comments-to-agent": {
+    "value": "yes",
+    "quote": "send feedback directly to the agent without leaving the UI",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "mcp-server-support": {
+    "value": "yes",
+    "quote": "MCP server connection host",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "task-board": {
+    "value": "yes",
+    "quote": "create, prioritise, and assign issues on a kanban board",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "page-element-picking": {
+    "value": "yes",
+    "quote": "built-in browser with devtools, inspect mode, and device emulation",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Want to host your own Vibe Kanban Cloud instance?",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "telemetry-can-be-disabled": {
+    "value": "yes",
+    "quote": "PostHog analytics API key (disables analytics if empty)",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "team-collaboration": {
+    "value": "yes",
+    "quote": "Use kanban issues to plan work, either privately or with your team.",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "One command. Describe the work, review the diff, ship it.",
+    "source": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md"
+   }
+  },
+  "slopus/happy": {
+   "runs-multiple-coding-agents": {
+    "value": "yes",
+    "quote": "Any model: Claude, Codex, Grok, Gemini, and more.",
+    "source": "https://github.com/slopus/happy/blob/4a05dc47be87deb7d80572adaaba56285a7f76fe/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "The desktop app for macOS, Windows, and Linux",
+    "source": "https://github.com/slopus/happy/blob/4a05dc47be87deb7d80572adaaba56285a7f76fe/README.md"
+   },
+   "built-in-coding-agent": {
+    "value": "yes",
+    "quote": "Happy Agent, the open-source agent runtime the desktop app runs on",
+    "source": "https://github.com/slopus/happy/blob/4a05dc47be87deb7d80572adaaba56285a7f76fe/README.md"
+   },
+   "existing-subscription-sign-in": {
+    "value": "yes",
+    "quote": "Sign in with the Claude, Codex, and Grok subscriptions you already pay for",
+    "source": "https://github.com/slopus/happy/blob/4a05dc47be87deb7d80572adaaba56285a7f76fe/README.md"
+   },
+   "choice-of-model-providers": {
+    "value": "yes",
+    "quote": "Any model: Claude, Codex, Grok, Gemini, and more.",
+    "source": "https://github.com/slopus/happy/blob/4a05dc47be87deb7d80572adaaba56285a7f76fe/README.md"
+   },
+   "model-choice-per-task": {
+    "value": "yes",
+    "quote": "Give every task the model that fits",
+    "source": "https://github.com/slopus/happy/blob/4a05dc47be87deb7d80572adaaba56285a7f76fe/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "The mobile app (iOS, Android, web), the original CLI, and the relay server",
+    "source": "https://github.com/slopus/happy/blob/4a05dc47be87deb7d80572adaaba56285a7f76fe/README.md"
+   },
+   "controls-agents-from-phone": {
+    "value": "yes",
+    "quote": "terminal and lets you continue from your phone.",
+    "source": "https://github.com/slopus/happy/blob/4a05dc47be87deb7d80572adaaba56285a7f76fe/README.md"
+   },
+   "agent-notifications": {
+    "value": "yes",
+    "quote": "Cloudflare Worker that delivers push notifications via APNs/FCM",
+    "source": "https://github.com/slopus/happy/blob/4a05dc47be87deb7d80572adaaba56285a7f76fe/README.md"
+   },
+   "remote-access-to-sessions": {
+    "value": "yes",
+    "quote": "Left your desk? The same sessions are already on your phone",
+    "source": "https://github.com/slopus/happy/blob/4a05dc47be87deb7d80572adaaba56285a7f76fe/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "The mobile app (iOS, Android, web)",
+    "source": "https://github.com/slopus/happy/blob/4a05dc47be87deb7d80572adaaba56285a7f76fe/README.md"
+   },
+   "agent-orchestration": {
+    "value": "yes",
+    "quote": "delegate to subagents on any of them.",
+    "source": "https://github.com/slopus/happy/blob/4a05dc47be87deb7d80572adaaba56285a7f76fe/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "The original CLI wraps the Claude Code and Codex harnesses directly in your terminal",
+    "source": "https://github.com/slopus/happy/blob/4a05dc47be87deb7d80572adaaba56285a7f76fe/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "It runs on your own hardware and your projects stay ordinary folders.",
+    "source": "https://github.com/slopus/happy/blob/4a05dc47be87deb7d80572adaaba56285a7f76fe/README.md"
+   },
+   "team-collaboration": {
+    "value": "yes",
+    "quote": "Invite a colleague or a friend into the session.",
+    "source": "https://github.com/slopus/happy/blob/4a05dc47be87deb7d80572adaaba56285a7f76fe/README.md"
+   }
+  },
+  "different-ai/openwork": {
+   "desktop-app": {
+    "value": "yes",
+    "quote": "a desktop app for macOS, Windows, and Linux where AI agents do real work",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "built-in-coding-agent": {
+    "value": "yes",
+    "quote": "a desktop app for macOS, Windows, and Linux where AI agents do real work on your own files.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "existing-subscription-sign-in": {
+    "value": "yes",
+    "quote": "Bring your own API key, sign in with ChatGPT",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "choice-of-model-providers": {
+    "value": "yes",
+    "quote": "works with any model (50+ providers and your own API keys)",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "local-model-support": {
+    "value": "yes",
+    "quote": "or connect any OpenAI-compatible server.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Workbot web chat",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "scheduled-automations": {
+    "value": "yes",
+    "quote": "Slack replies or scheduled summaries using connected apps",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "mcp-server-support": {
+    "value": "yes",
+    "quote": "lets teams share skills and MCP servers.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "custom-agent-instructions": {
+    "value": "yes",
+    "quote": "Share skills and MCP servers with your team.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "Skills, Claude-compatible plugins, and MCP servers carry over.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "browser-or-computer-use": {
+    "value": "yes",
+    "quote": "Have Workbot operate Chrome or run shell commands",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "messaging-platform-chat": {
+    "value": "yes",
+    "quote": "Slack replies or scheduled summaries using connected apps",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "workplace-app-connections": {
+    "value": "yes",
+    "quote": "MCP connections, Google Workspace, and Microsoft 365 capabilities into any compatible agent.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "external-control-of-app": {
+    "value": "yes",
+    "quote": "Add one OpenWork MCP to Codex, Claude Code, Cursor, or another compatible agent",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Self-host** the team control plane on your own infrastructure.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "team-collaboration": {
+    "value": "yes",
+    "quote": "lets teams share skills and MCP servers.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "organization-admin-controls": {
+    "value": "yes",
+    "quote": "Set desktop policies, and control which models and app versions your organization can use.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "non-coding-assistant-tasks": {
+    "value": "yes",
+    "quote": "open-source alternative to Claude Cowork and Codex",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "assisted-setup-or-upkeep": {
+    "value": "yes",
+    "quote": "Install OpenWork on my computer, set up my first workspace, and open it ready to use.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   }
+  },
+  "winfunc/opcode": {
+   "desktop-app": {
+    "value": "yes",
+    "quote": "opcode is a powerful desktop application that transforms how you interact with Claude Code.",
+    "source": "https://github.com/winfunc/opcode/blob/c24004d3bbc910bd30b49d402daec254dac26ab2/README.md"
+   },
+   "diff-review": {
+    "value": "yes",
+    "quote": "**Diff Viewer**: See exactly what changed between checkpoints",
+    "source": "https://github.com/winfunc/opcode/blob/c24004d3bbc910bd30b49d402daec254dac26ab2/README.md"
+   },
+   "permission-controls": {
+    "value": "yes",
+    "quote": "**Permission Control**: Configure file and network access per agent",
+    "source": "https://github.com/winfunc/opcode/blob/c24004d3bbc910bd30b49d402daec254dac26ab2/README.md"
+   },
+   "model-choice-per-task": {
+    "value": "yes",
+    "quote": "**Configure Model**: Choose between available Claude models",
+    "source": "https://github.com/winfunc/opcode/blob/c24004d3bbc910bd30b49d402daec254dac26ab2/README.md"
+   },
+   "resumes-past-sessions": {
+    "value": "yes",
+    "quote": "**Session History**: View and resume past coding sessions with full context",
+    "source": "https://github.com/winfunc/opcode/blob/c24004d3bbc910bd30b49d402daec254dac26ab2/README.md"
+   },
+   "scheduled-automations": {
+    "value": "yes",
+    "quote": "run secure background agents",
+    "source": "https://github.com/winfunc/opcode/blob/c24004d3bbc910bd30b49d402daec254dac26ab2/README.md"
+   },
+   "mcp-server-support": {
+    "value": "yes",
+    "quote": "Manage Model Context Protocol servers from a central UI",
+    "source": "https://github.com/winfunc/opcode/blob/c24004d3bbc910bd30b49d402daec254dac26ab2/README.md"
+   },
+   "custom-agent-instructions": {
+    "value": "yes",
+    "quote": "Create specialized agents with custom system prompts and behaviors",
+    "source": "https://github.com/winfunc/opcode/blob/c24004d3bbc910bd30b49d402daec254dac26ab2/README.md"
+   },
+   "session-checkpoints": {
+    "value": "yes",
+    "quote": "Create checkpoints at any point in your coding session",
+    "source": "https://github.com/winfunc/opcode/blob/c24004d3bbc910bd30b49d402daec254dac26ab2/README.md"
+   },
+   "usage-tracking": {
+    "value": "yes",
+    "quote": "Monitor your Claude API usage and costs in real-time",
+    "source": "https://github.com/winfunc/opcode/blob/c24004d3bbc910bd30b49d402daec254dac26ab2/README.md"
+   },
+   "project-organization": {
+    "value": "yes",
+    "quote": "Navigate through all your Claude Code projects in `~/.claude/projects/`",
+    "source": "https://github.com/winfunc/opcode/blob/c24004d3bbc910bd30b49d402daec254dac26ab2/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "**Local Storage**: All data stays on your machine",
+    "source": "https://github.com/winfunc/opcode/blob/c24004d3bbc910bd30b49d402daec254dac26ab2/README.md"
+   },
+   "telemetry-can-be-disabled": {
+    "value": "yes",
+    "quote": "**No Telemetry**: No data collection or tracking",
+    "source": "https://github.com/winfunc/opcode/blob/c24004d3bbc910bd30b49d402daec254dac26ab2/README.md"
+   },
+   "built-in-file-editor": {
+    "value": "partial",
+    "quote": "**Built-in Editor**: Edit CLAUDE.md files directly within the app",
+    "source": "https://github.com/winfunc/opcode/blob/c24004d3bbc910bd30b49d402daec254dac26ab2/README.md",
+    "second_check": true
+   }
+  },
+  "ParadevAI/Paradev": {
+   "runs-multiple-coding-agents": {
+    "value": "yes",
+    "quote": "Paradev runs Claude Code, Codex, OpenCode, Gemini, Cursor Agent, and any other CLI agent",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Paradev is a desktop app, not a terminal app.",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "parallel-agents": {
+    "value": "yes",
+    "quote": "Paradev is the workspace for running parallel coding agents.",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "git-worktree-isolation": {
+    "value": "yes",
+    "quote": "Every agent runs in its own Git worktree and branch, keeping working files separate.",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "diff-review": {
+    "value": "yes",
+    "quote": "Inspect, comment on, and edit agent changes in the diff viewer.",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "commits-or-pull-requests": {
+    "value": "yes",
+    "quote": "where you commit, push, and open a pull request",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "permission-controls": {
+    "value": "yes",
+    "quote": "you approve or decline the agent's actions with a click",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "existing-subscription-sign-in": {
+    "value": "yes",
+    "quote": "Agents use your own subscriptions and API keys, and Paradev does not proxy model calls.",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "resumes-past-sessions": {
+    "value": "yes",
+    "quote": "Paradev can resume the agent session for agents that support resume",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "built-in-terminal": {
+    "value": "yes",
+    "quote": "Every task gets its own worktree, branch, and terminal.",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "structured-chat-view": {
+    "value": "yes",
+    "quote": "Paradev can show an agent session as a chat instead of a terminal",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "cloud-workspaces": {
+    "value": "yes",
+    "quote": "Each workspace gets its own cloud machine and keeps working when your laptop is closed.",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "remote-host-execution": {
+    "value": "yes",
+    "quote": "you open workspaces hosted on another machine, such as a Mac mini or a server",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "Start agents, follow them live, and review the diff on iOS or Android.",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "controls-agents-from-phone": {
+    "value": "yes",
+    "quote": "Paradev for iOS and Android lets you start agents, follow their sessions live, answer them",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "agent-notifications": {
+    "value": "yes",
+    "quote": "desktop app notifies you when an agent finishes or stops to wait for your input",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "remote-access-to-sessions": {
+    "value": "yes",
+    "quote": "For workspaces on your computer, turn on Remote Access and keep the computer awake",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Check in from anywhere** with our mobile and web apps.",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "built-in-browser-preview": {
+    "value": "yes",
+    "quote": "Preview your dev server next to your terminals",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "built-in-file-editor": {
+    "value": "yes",
+    "quote": "you get a diff viewer, pull requests, an in-app browser, and a file editor",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "ide-integration": {
+    "value": "yes",
+    "quote": "it opens a workspace in Cursor when you want to edit there",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "sends-review-comments-to-agent": {
+    "value": "yes",
+    "quote": "Select diff lines to send feedback to an agent.",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "scheduled-automations": {
+    "value": "yes",
+    "quote": "Paradev automations run an agent on an hourly, daily, weekly, or custom schedule.",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "event-triggered-runs": {
+    "value": "yes",
+    "quote": "automations start an agent when a GitHub pull request event, a Slack message, a Linear issue",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "mcp-server-support": {
+    "value": "yes",
+    "quote": "Drive the entire app and cloud from the CLI, the SDK, or over MCP.",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "[Pages] · [plugins] · [terminal]",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "agent-orchestration": {
+    "value": "yes",
+    "quote": "an orchestrate skill that lets one agent coordinate workers in separate workspaces",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "hands-tasks-between-agents": {
+    "value": "yes",
+    "quote": "use **Continue with another agent** to start a session of a different agent with the recent context",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "the Paradev CLI creates workspaces and starts agents in them from a shell script",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "usage-tracking": {
+    "value": "yes",
+    "quote": "some agents report status, resume after a restart, and appear on the Usage page",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "project-organization": {
+    "value": "yes",
+    "quote": "Paradev shows every agent session in one sidebar, grouped by project",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "issue-tracker-integration": {
+    "value": "yes",
+    "quote": "a Slack message, a Linear issue, a Sentry issue, or a webhook arrives",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "browser-or-computer-use": {
+    "value": "yes",
+    "quote": "Your agent can click through the page and check its own work.",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "page-element-picking": {
+    "value": "yes",
+    "quote": "open your dev server, turn on **Design**, and click the element",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "messaging-platform-chat": {
+    "value": "yes",
+    "quote": "mention the Paradev bot in Slack to start a cloud workspace and agent",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "workplace-app-connections": {
+    "value": "yes",
+    "quote": "Run agents on a schedule or when something happens: a review request, a Slack message",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "external-control-of-app": {
+    "value": "yes",
+    "quote": "Our CLI, MCP server, and skills let agents drive the entire app",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "developer-sdk-or-api": {
+    "value": "yes",
+    "quote": "Create workspaces, start agents, and read their terminals from a shell, a TypeScript program",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "team-collaboration": {
+    "value": "yes",
+    "quote": "a Paradev host can be a shared machine, such as a Mac mini, that teammates reach",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "assisted-setup-or-upkeep": {
+    "value": "yes",
+    "quote": "Paradev offers to install it for you.",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   },
+   "interface-customization": {
+    "value": "yes",
+    "quote": "[model providers] · [themes] · [shortcuts]",
+    "source": "https://github.com/ParadevAI/Paradev/blob/030cc7a1449c01952ced91cc685036e1a4fbfd4c/README.md"
+   }
+  },
+  "OrchestratorInc/agent-orchestrator": {
+   "runs-multiple-coding-agents": {
+    "value": "yes",
+    "quote": "Orchestrator ships adapters for the 45 agents below.",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Orchestrator.inc is a local desktop workspace for that",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "parallel-agents": {
+    "value": "yes",
+    "quote": "Run a fleet of coding agents while keeping branches, reviews, and CI failures manageable.",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "git-worktree-isolation": {
+    "value": "yes",
+    "quote": "every task gets its own agent, branch, and worktree",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "commits-or-pull-requests": {
+    "value": "yes",
+    "quote": "go back to the worker that owns the branch until the PR is approved",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "permission-controls": {
+    "value": "yes",
+    "quote": "Answer in chat, approve the request, or open the agent's terminal.",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "model-choice-per-task": {
+    "value": "yes",
+    "quote": "Pick the agent and model per task",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "built-in-terminal": {
+    "value": "yes",
+    "quote": "Each session opens with a tab bar for its chat, extra terminals, and files.",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "structured-chat-view": {
+    "value": "yes",
+    "quote": "work in structured chat or the agent's own terminal UI",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "cloud-workspaces": {
+    "value": "yes",
+    "quote": "Run workers in hosted workspaces instead of on your machine.",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "Install the app for [iPhone] or [Android]",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "controls-agents-from-phone": {
+    "value": "yes",
+    "quote": "Control the agents running on your desktop from your phone.",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "agent-notifications": {
+    "value": "yes",
+    "quote": "A push notification tells you when an agent has a question or needs approval.",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "remote-access-to-sessions": {
+    "value": "yes",
+    "quote": "It works on your home Wi-Fi and away from home.",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "built-in-browser-preview": {
+    "value": "yes",
+    "quote": "Each worker also gets a browser to preview and test its app.",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "sends-review-comments-to-agent": {
+    "value": "yes",
+    "quote": "Failed checks, review comments, and merge conflicts go back to the worker that owns the branch",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "acts-on-ci-checks": {
+    "value": "yes",
+    "quote": "Failed checks, review comments, and merge conflicts go back to the worker",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "agent-orchestration": {
+    "value": "yes",
+    "quote": "It plans the work, starts a worker for each piece in its own worktree",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "The app bundles the `ao` CLI and links it onto your `PATH`",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "project-organization": {
+    "value": "yes",
+    "quote": "pin a session or project to keep it at the top",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "task-board": {
+    "value": "yes",
+    "quote": "Sessions sort themselves into lanes from the agent, its PR, CI, and reviews",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "browser-or-computer-use": {
+    "value": "yes",
+    "quote": "Each worker also gets a browser to preview and test its app.",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "mobile-device-emulators": {
+    "value": "yes",
+    "quote": "a **Device** tab opens an iOS Simulator or Android Emulator for local workers",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "external-control-of-app": {
+    "value": "yes",
+    "quote": "Ask your coding agent to \"set up Orchestrator\"",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "your code stays on your machine",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "telemetry-can-be-disabled": {
+    "value": "yes",
+    "quote": "Turn it all off in Settings > General > Privacy > Share usage analytics",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "assisted-setup-or-upkeep": {
+    "value": "yes",
+    "quote": "Ask your coding agent to \"set up Orchestrator\" and point it at",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md"
+   },
+   "remote-host-execution": {
+    "value": "partial",
+    "quote": "Run Orchestrator on your own Linux VM and use it from the desktop and mobile apps.",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md",
+    "second_check": true
+   },
+   "self-hosted-server": {
+    "value": "partial",
+    "quote": "Run Orchestrator on your own Linux VM and use it from the desktop and mobile apps.",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/blob/7a7a22e3abfa5481bc3fe4910cbb3fe324a51e67/README.md",
+    "second_check": true
+   }
+  },
+  "siteboon/claudecodeui": {
+   "runs-multiple-coding-agents": {
+    "value": "yes",
+    "quote": "A desktop and mobile UI for Claude Code , Cursor CLI , and Codex .",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "CloudCLI Desktop is an optional native companion for CloudCLI Cloud and Local CloudCLI.",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "commits-or-pull-requests": {
+    "value": "yes",
+    "quote": "View, stage and commit your changes. You can also switch branches",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "permission-controls": {
+    "value": "yes",
+    "quote": "All Claude Code tools are **disabled by default**.",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "existing-subscription-sign-in": {
+    "value": "yes",
+    "quote": "All options use your own AI subscriptions (Claude, Cursor, etc.)",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "resumes-past-sessions": {
+    "value": "yes",
+    "quote": "Resume conversations, manage multiple sessions, and track history",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "built-in-terminal": {
+    "value": "yes",
+    "quote": "Direct access to the Agents CLI through built-in shell functionality",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "structured-chat-view": {
+    "value": "yes",
+    "quote": "Built-in chat interface for seamless communication with the Agents",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "cloud-workspaces": {
+    "value": "yes",
+    "quote": "Get a fully managed, containerized development environment accessible from the web, mobile app, API",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "remote-host-execution": {
+    "value": "yes",
+    "quote": "To use a CloudCLI server running on another computer, such as a home server, choose **Remote servers**",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "controls-agents-from-phone": {
+    "value": "yes",
+    "quote": "Works seamlessly across desktop, tablet, and mobile so you can also use Agents from mobile",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "remote-access-to-sessions": {
+    "value": "yes",
+    "quote": "Use it locally or remotely to view your active projects and sessions from everywhere.",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "open `[yourip]:port` in any browser on your network",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "built-in-file-editor": {
+    "value": "yes",
+    "quote": "Interactive file tree with syntax highlighting and live editing",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "scheduled-automations": {
+    "value": "yes",
+    "quote": "Create workspace-scoped scheduled prompts and execute them through a local CLI",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "mcp-server-support": {
+    "value": "yes",
+    "quote": "MCP servers you add via the UI show up in Claude Code immediately",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "Extend CloudCLI with custom plugins — add new tabs, backend services, and integrations.",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "agent-orchestration": {
+    "value": "yes",
+    "quote": "Lets a Claude or Codex session lead worker sessions on either provider",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "hands-tasks-between-agents": {
+    "value": "yes",
+    "quote": "hands the open session to the other agent with its conversation history",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "git-worktree-isolation": {
+    "value": "yes",
+    "quote": "each writer in its own git worktree",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "usage-tracking": {
+    "value": "yes",
+    "quote": "Calculate API costs from model prices and token usage",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "project-organization": {
+    "value": "yes",
+    "quote": "Main interface showing project overview and chat",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "issue-tracker-integration": {
+    "value": "yes",
+    "quote": "Kanban board for GitHub Issues with bidirectional TaskMaster sync",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "task-board": {
+    "value": "yes",
+    "quote": "Task queue dashboard to view, filter, and launch agent tasks",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "browser-or-computer-use": {
+    "value": "yes",
+    "quote": "Open browser sessions for web research, testing, and agent-driven browser tasks",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "developer-sdk-or-api": {
+    "value": "yes",
+    "quote": "Browser, any IDE, REST API, n8n",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "You can self-host it on your own machine, run it in a Docker sandbox",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md"
+   },
+   "sandboxed-agent-execution": {
+    "value": "partial",
+    "quote": "Docker Sandboxes (Experimental) Run agents in isolated sandboxes with hypervisor-level isolation.",
+    "source": "https://github.com/siteboon/claudecodeui/blob/fc003ea6ec45882a59e49ed26a718f36f9f186ab/README.md",
+    "second_check": true
+   }
+  },
+  "spacering-net/codeg": {
+   "runs-multiple-coding-agents": {
+    "value": "yes",
+    "quote": "Run every AI coding agent in one place — and let them work together.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "**Desktop** — installers for macOS, Windows, and Linux are on [Releases]",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "parallel-agents": {
+    "value": "yes",
+    "quote": "Run agents side by side and watch their progress stream into your conversation.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "git-worktree-isolation": {
+    "value": "yes",
+    "quote": "queue to-dos that run unattended in their own worktrees.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "diff-review": {
+    "value": "yes",
+    "quote": "a code editor, live diffs, [Git & worktrees] , a three-pane merge editor",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "commits-or-pull-requests": {
+    "value": "yes",
+    "quote": "issues, pull requests, checks, and merges for GitHub, GitLab, Gitea, and Forgejo",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "resumes-past-sessions": {
+    "value": "yes",
+    "quote": "Import, search, and resume any agent's history.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "built-in-terminal": {
+    "value": "yes",
+    "quote": "a three-pane merge editor, terminals, and split views",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "structured-chat-view": {
+    "value": "yes",
+    "quote": "all rendered as the same structured conversation, not a terminal.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "remote-host-execution": {
+    "value": "yes",
+    "quote": "**Server** — run Codeg headless and reach it from any browser.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "install the [iOS app] or the [Android APK]",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "controls-agents-from-phone": {
+    "value": "yes",
+    "quote": "Desktop app, self-hosted server or Docker, iPhone, iPad, and Android",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "agent-notifications": {
+    "value": "yes",
+    "quote": "desktop notifications, sounds, and a flashing taskbar button or bouncing Dock icon when a turn ends",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "remote-access-to-sessions": {
+    "value": "yes",
+    "quote": "point it at the **Web Service** of your desktop app or at your own `codeg-server`",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "run Codeg headless and reach it from any browser.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "built-in-browser-preview": {
+    "value": "yes",
+    "quote": "Share pages and errors from the desktop browser.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "built-in-file-editor": {
+    "value": "yes",
+    "quote": "a code editor, live diffs, [Git & worktrees]",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "sends-review-comments-to-agent": {
+    "value": "yes",
+    "quote": "**Watches pull requests** and passes on review feedback",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "scheduled-automations": {
+    "value": "yes",
+    "quote": "save a configured composer and run it headlessly, on a cron schedule or on demand",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "mcp-server-support": {
+    "value": "yes",
+    "quote": "skill packs per agent, a local MCP scan, and registry search and install",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "custom-agent-instructions": {
+    "value": "yes",
+    "quote": "Assistants with their own persona and memory.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "Add panels, commands, themes, and hooks to Codeg, or give agents new tools.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "agent-orchestration": {
+    "value": "yes",
+    "quote": "Delegate across agents with an @",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "hands-tasks-between-agents": {
+    "value": "yes",
+    "quote": "Import, search, and resume the history every agent keeps on disk, then hand it to a different agent.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Run prompts from scripts or CI with `codeg-cli`.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "usage-tracking": {
+    "value": "yes",
+    "quote": "trends, cache hit rate, an activity heatmap, usage by folder, agent, model, and session",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "project-organization": {
+    "value": "yes",
+    "quote": "Share sessions with `@` mentions and organize them with tags.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "issue-tracker-integration": {
+    "value": "yes",
+    "quote": "any issue or PR can become a to-do",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "file-previews": {
+    "value": "yes",
+    "quote": "Create Office files with live previews and view PDFs beside chat.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "messaging-platform-chat": {
+    "value": "yes",
+    "quote": "Reach your agents through Telegram, Lark, and WeChat.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "external-control-of-app": {
+    "value": "yes",
+    "quote": "Connect to a running Codeg for replies or JSON events.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Desktop app, self-hosted server or Docker",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "local-first: parsing, storage, and project operations stay on your machine",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "non-coding-assistant-tasks": {
+    "value": "yes",
+    "quote": "Create Office files with live previews and view PDFs beside chat. Research skills work with any agent.",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "assisted-setup-or-upkeep": {
+    "value": "yes",
+    "quote": "Twenty come built in, and Codeg installs, pins, and updates most of them for you",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "interface-customization": {
+    "value": "yes",
+    "quote": "twelve themes you can recolor token by token, wallpapers, corner radius, chat width, custom CSS",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md"
+   },
+   "browser-or-computer-use": {
+    "value": "partial",
+    "quote": "Let agents operate shared windows with Computer Use (preview).",
+    "source": "https://github.com/spacering-net/codeg/blob/99904e7b13beaa70e774a607c3bea9718147d6e1/README.md",
+    "second_check": true
+   }
+  },
+  "zhukunpenglinyutong/desktop-cc-gui": {
+   "runs-multiple-coding-agents": {
+    "value": "yes",
+    "quote": "Run Claude Code, Codex and other coding CLIs in one desktop app.",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Run Claude Code, Codex and other coding CLIs in one desktop app.",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "diff-review": {
+    "value": "yes",
+    "quote": "Follow the conversation, inspect files and review Git diffs side by side.",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "commits-or-pull-requests": {
+    "value": "yes",
+    "quote": "rerun tests in the built-in terminal before committing from the Git panel.",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "permission-controls": {
+    "value": "yes",
+    "quote": "These modes apply to local workspaces. Each CLI enforces permissions differently.",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "existing-subscription-sign-in": {
+    "value": "yes",
+    "quote": "Sign in through the CLI or configure a supported provider",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "choice-of-model-providers": {
+    "value": "yes",
+    "quote": "Claude Code, Codex and Grok can import providers from [CC Switch]",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "model-choice-per-task": {
+    "value": "yes",
+    "quote": "Each tab can use its own model and reasoning effort, depending on the engine.",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "resumes-past-sessions": {
+    "value": "yes",
+    "quote": "Reopen a project to resume a previous session.",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "built-in-terminal": {
+    "value": "yes",
+    "quote": "rerun tests in the built-in terminal before committing",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "structured-chat-view": {
+    "value": "yes",
+    "quote": "expand its tool calls to see which files it read, what it edited",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "plan-mode": {
+    "value": "yes",
+    "quote": "| Claude Code, Codex CLI, MiniMax Code | Auto, Manual, Plan mode, Bypass all |",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "controls-agents-from-phone": {
+    "value": "yes",
+    "quote": "To continue from a phone or another computer, open **Settings → Remote access**",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "remote-access-to-sessions": {
+    "value": "yes",
+    "quote": "To continue from a phone or another computer, open **Settings → Remote access**",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "built-in-file-editor": {
+    "value": "yes",
+    "quote": "You can also open files in the editor",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "Browse **Plugins → Marketplace** and open a listing to check its author and permissions.",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "usage-tracking": {
+    "value": "yes",
+    "quote": "[TokenTracker] informed the usage and subscription limit features.",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "project-organization": {
+    "value": "yes",
+    "quote": "The sidebar groups sessions by workspace.",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "file-attachments-in-prompts": {
+    "value": "yes",
+    "quote": "Type `@` to reference project files, paste an image as an attachment",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "developer-sdk-or-api": {
+    "value": "yes",
+    "quote": "You can also build with the [plugin SDK]",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "Settings and session history are stored locally by default.",
+    "source": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/blob/385764b61f3aa4eec0ab763e01dc8374895cacb4/README.md"
+   }
+  }
+ }
+}

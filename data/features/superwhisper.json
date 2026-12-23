@@ -1,0 +1,2412 @@
+{
+ "software": "Superwhisper",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "transcribes-offline-on-device",
+   "name": "Transcribes offline on device",
+   "group": "Speech models"
+  },
+  {
+   "id": "dictates-into-any-app",
+   "name": "Dictates into any app",
+   "group": "Dictation"
+  },
+  {
+   "id": "runs-on-macos",
+   "name": "Runs on macOS",
+   "group": "App and platforms"
+  },
+  {
+   "id": "choice-of-speech-models",
+   "name": "Choice of speech models",
+   "group": "Speech models"
+  },
+  {
+   "id": "cloud-transcription-option",
+   "name": "Cloud transcription option",
+   "group": "Speech models"
+  },
+  {
+   "id": "uses-your-own-api-key",
+   "name": "Uses your own API key",
+   "group": "Speech models"
+  },
+  {
+   "id": "ai-text-cleanup",
+   "name": "AI text cleanup",
+   "group": "Text cleanup"
+  },
+  {
+   "id": "on-device-text-cleanup",
+   "name": "On-device text cleanup",
+   "group": "Text cleanup"
+  },
+  {
+   "id": "custom-cleanup-prompts",
+   "name": "Custom cleanup prompts",
+   "group": "Text cleanup"
+  },
+  {
+   "id": "switchable-writing-modes",
+   "name": "Switchable writing modes",
+   "group": "Text cleanup"
+  },
+  {
+   "id": "per-app-settings",
+   "name": "Per-app settings",
+   "group": "Text cleanup"
+  },
+  {
+   "id": "reads-screen-for-context",
+   "name": "Reads screen for context",
+   "group": "Text cleanup"
+  },
+  {
+   "id": "custom-vocabulary",
+   "name": "Custom vocabulary",
+   "group": "Text cleanup"
+  },
+  {
+   "id": "push-to-talk",
+   "name": "Push-to-talk",
+   "group": "Dictation"
+  },
+  {
+   "id": "hands-free-toggle-recording",
+   "name": "Hands-free toggle recording",
+   "group": "Dictation"
+  },
+  {
+   "id": "customizable-shortcuts",
+   "name": "Customizable shortcuts",
+   "group": "Dictation"
+  },
+  {
+   "id": "live-transcription-preview",
+   "name": "Live transcription preview",
+   "group": "Dictation"
+  },
+  {
+   "id": "removes-filler-words",
+   "name": "Removes filler words",
+   "group": "Text cleanup"
+  },
+  {
+   "id": "applies-spoken-self-corrections",
+   "name": "Applies spoken self-corrections",
+   "group": "Text cleanup"
+  },
+  {
+   "id": "spoken-formatting-commands",
+   "name": "Spoken formatting commands",
+   "group": "Text cleanup"
+  },
+  {
+   "id": "edits-text-by-voice",
+   "name": "Edits text by voice",
+   "group": "Text cleanup"
+  },
+  {
+   "id": "voice-text-snippets",
+   "name": "Voice text snippets",
+   "group": "Text cleanup"
+  },
+  {
+   "id": "imports-or-exports-dictionary",
+   "name": "Imports or exports dictionary",
+   "group": "Text cleanup"
+  },
+  {
+   "id": "supports-many-languages",
+   "name": "Supports many languages",
+   "group": "Speech models"
+  },
+  {
+   "id": "detects-spoken-language-automatically",
+   "name": "Detects spoken language automatically",
+   "group": "Speech models"
+  },
+  {
+   "id": "translates-speech",
+   "name": "Translates speech",
+   "group": "Speech models"
+  },
+  {
+   "id": "accepts-custom-model-files",
+   "name": "Accepts custom model files",
+   "group": "Speech models"
+  },
+  {
+   "id": "connects-to-own-server",
+   "name": "Connects to own server",
+   "group": "Speech models"
+  },
+  {
+   "id": "gpu-acceleration",
+   "name": "GPU acceleration",
+   "group": "Speech models"
+  },
+  {
+   "id": "searchable-dictation-history",
+   "name": "Searchable dictation history",
+   "group": "History and privacy"
+  },
+  {
+   "id": "controls-saved-audio-history",
+   "name": "Controls saved audio history",
+   "group": "History and privacy"
+  },
+  {
+   "id": "re-transcribes-saved-recordings",
+   "name": "Re-transcribes saved recordings",
+   "group": "History and privacy"
+  },
+  {
+   "id": "exports-your-data",
+   "name": "Exports your data",
+   "group": "History and privacy"
+  },
+  {
+   "id": "no-account-required",
+   "name": "No account required",
+   "group": "History and privacy"
+  },
+  {
+   "id": "no-telemetry",
+   "name": "No telemetry",
+   "group": "History and privacy"
+  },
+  {
+   "id": "excludes-sensitive-fields",
+   "name": "Excludes sensitive fields",
+   "group": "History and privacy"
+  },
+  {
+   "id": "text-insertion-options",
+   "name": "Text insertion options",
+   "group": "Dictation"
+  },
+  {
+   "id": "cancels-a-recording",
+   "name": "Cancels a recording",
+   "group": "Dictation"
+  },
+  {
+   "id": "re-pastes-last-dictation",
+   "name": "Re-pastes last dictation",
+   "group": "Dictation"
+  },
+  {
+   "id": "quiets-other-audio",
+   "name": "Quiets other audio",
+   "group": "Dictation"
+  },
+  {
+   "id": "microphone-input-controls",
+   "name": "Microphone input controls",
+   "group": "Dictation"
+  },
+  {
+   "id": "recording-indicator-or-cues",
+   "name": "Recording indicator or cues",
+   "group": "Dictation"
+  },
+  {
+   "id": "transcribes-audio-files",
+   "name": "Transcribes audio files",
+   "group": "Meetings and files"
+  },
+  {
+   "id": "records-meetings",
+   "name": "Records meetings",
+   "group": "Meetings and files"
+  },
+  {
+   "id": "labels-speakers",
+   "name": "Labels speakers",
+   "group": "Meetings and files"
+  },
+  {
+   "id": "meeting-summaries",
+   "name": "Meeting summaries",
+   "group": "Meetings and files"
+  },
+  {
+   "id": "editable-meeting-transcripts",
+   "name": "Editable meeting transcripts",
+   "group": "Meetings and files"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "App and platforms"
+  },
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "App and platforms"
+  },
+  {
+   "id": "runs-on-intel-macs",
+   "name": "Runs on Intel Macs",
+   "group": "App and platforms"
+  },
+  {
+   "id": "runs-quietly-in-background",
+   "name": "Runs quietly in background",
+   "group": "App and platforms"
+  },
+  {
+   "id": "automatic-updates",
+   "name": "Automatic updates",
+   "group": "App and platforms"
+  },
+  {
+   "id": "voice-commands-control-computer",
+   "name": "Voice commands control computer",
+   "group": "Dictation"
+  },
+  {
+   "id": "scriptable-from-other-tools",
+   "name": "Scriptable from other tools",
+   "group": "App and platforms"
+  },
+  {
+   "id": "works-with-ai-agents",
+   "name": "Works with AI agents",
+   "group": "App and platforms"
+  },
+  {
+   "id": "setup-or-troubleshooting-help",
+   "name": "Setup or troubleshooting help",
+   "group": "App and platforms"
+  },
+  {
+   "id": "interface-appearance-options",
+   "name": "Interface appearance options",
+   "group": "App and platforms"
+  },
+  {
+   "id": "usage-statistics",
+   "name": "Usage statistics",
+   "group": "History and privacy"
+  },
+  {
+   "id": "takes-screenshots",
+   "name": "Takes screenshots",
+   "group": "Screen capture"
+  },
+  {
+   "id": "records-the-screen",
+   "name": "Records the screen",
+   "group": "Screen capture"
+  }
+ ],
+ "answers": {
+  "altic-dev/FluidVoice": {
+   "transcribes-offline-on-device": {
+    "value": "yes",
+    "quote": "Dictation with a local speech model works offline after the first model download.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "dictates-into-any-app": {
+    "value": "yes",
+    "quote": "direct insertion into any app via accessibility APIs for reliable, app-independent text entry",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "This repository is the **macOS app**, open source under GPLv3.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "choice-of-speech-models": {
+    "value": "yes",
+    "quote": "Pick the model that fits your language and Mac",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "uses-your-own-api-key": {
+    "value": "yes",
+    "quote": "add an OpenAI, Groq, or custom provider API key for cloud-based enhancement.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "ai-text-cleanup": {
+    "value": "yes",
+    "quote": "optional post-processing via OpenAI, Groq, custom providers, or local Fluid Intelligence for cleaner, more accurate transcripts",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "on-device-text-cleanup": {
+    "value": "yes",
+    "quote": "**Fluid 1.1** powers on-device dictation cleanup through Fluid Intelligence.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "custom-cleanup-prompts": {
+    "value": "yes",
+    "quote": "assign different prompt sets to different apps, so your dictation adapts to whatever you're working in.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "per-app-settings": {
+    "value": "yes",
+    "quote": "assign different prompt sets to different apps",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "reads-screen-for-context": {
+    "value": "yes",
+    "quote": "Optional screen context is off by default.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "custom-vocabulary": {
+    "value": "yes",
+    "quote": "save names, jargon, and instant replacements, with experimental pronunciation training for supported speech models",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "hands-free-toggle-recording": {
+    "value": "yes",
+    "quote": "To pause listening without ending a hands-free dictation",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "customizable-shortcuts": {
+    "value": "yes",
+    "quote": "pick a global hotkey in settings that triggers voice capture from anywhere.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "live-transcription-preview": {
+    "value": "yes",
+    "quote": "real-time transcription overlay with notch support, so you see words appear as you speak",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "removes-filler-words": {
+    "value": "yes",
+    "quote": "remove fillers and false starts, format lists, and apply the writing style you choose for each app.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "applies-spoken-self-corrections": {
+    "value": "yes",
+    "quote": "More accurate cleanup, including harder corrections",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "supports-many-languages": {
+    "value": "yes",
+    "quote": "Whisper supports up to 99 languages, depending on the model size you choose.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "detects-spoken-language-automatically": {
+    "value": "yes",
+    "quote": "another local speech option on Apple Silicon, with automatic detection of 30 languages.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "searchable-dictation-history": {
+    "value": "yes",
+    "quote": "find dictations, meeting transcripts, dictionary entries, cleanup styles, and settings from one place",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "controls-saved-audio-history": {
+    "value": "yes",
+    "quote": "optional local recording history with budget controls and ZIP export",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "re-transcribes-saved-recordings": {
+    "value": "yes",
+    "quote": "transcribe saved audio again in another supported language",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "exports-your-data": {
+    "value": "yes",
+    "quote": "export Markdown, text, and JSON with timestamps and speaker names.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "no-account-required": {
+    "value": "yes",
+    "quote": "No cloud account or API key is needed for local cleanup.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "microphone-input-controls": {
+    "value": "yes",
+    "quote": "choose the meeting app and microphone, with start/end prompts",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "recording-indicator-or-cues": {
+    "value": "yes",
+    "quote": "transcription overlay that fits cleanly around the MacBook notch, or use a standard overlay",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "transcribes-audio-files": {
+    "value": "yes",
+    "quote": "turn saved audio files and voice notes into text locally",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "records-meetings": {
+    "value": "yes",
+    "quote": "Record online or in-person meetings without a bot on an Apple Silicon Mac",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "labels-speakers": {
+    "value": "yes",
+    "quote": "Recording, transcription, and automatic speaker labeling run locally.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "meeting-summaries": {
+    "value": "yes",
+    "quote": "generate a summary on your Mac or with a cloud AI provider you choose",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "editable-meeting-transcripts": {
+    "value": "yes",
+    "quote": "replay individual segments, correct text, rename speakers, and merge speaker labels.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "runs-on-intel-macs": {
+    "value": "yes",
+    "quote": "Use Whisper on Intel Macs.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "runs-quietly-in-background": {
+    "value": "yes",
+    "quote": "quick access, status, and settings from the menu bar",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "seamless updates with an optional beta channel for early previews",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "voice-commands-control-computer": {
+    "value": "yes",
+    "quote": "control your Mac by voice: launch apps, run shortcuts, trigger system actions, and automate workflows",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "scriptable-from-other-tools": {
+    "value": "yes",
+    "quote": "The bundled `fluidvoice` CLI lets you list and search saved FluidMeet meetings",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "let Claude Code, Codex, and other local tools read meeting transcripts",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "setup-or-troubleshooting-help": {
+    "value": "yes",
+    "quote": "See [Hotkey troubleshooting] for mouse buttons and F13–F19.",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "interface-appearance-options": {
+    "value": "yes",
+    "quote": "light/dark theme that follows your system, with a compact toolbar switcher",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "usage-statistics": {
+    "value": "yes",
+    "quote": "daily usage tracking at a glance with a stats header card and toolbar pill",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md"
+   },
+   "edits-text-by-voice": {
+    "value": "partial",
+    "quote": "**Edit Mode (Beta)** — write or rewrite text in place",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md",
+    "second_check": true
+   },
+   "runs-on-windows": {
+    "value": "partial",
+    "quote": "| Windows | Beta | [Get the Windows beta] |",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md",
+    "second_check": true
+   },
+   "runs-on-linux": {
+    "value": "partial",
+    "quote": "| Linux | Early beta | [Get the Linux beta] |",
+    "source": "https://github.com/altic-dev/FluidVoice/blob/683edfa3e39ca04572d9f2896af96772a30123ab/README.md",
+    "second_check": true
+   }
+  },
+  "anomalyco/hex": {
+   "transcribes-offline-on-device": {
+    "value": "yes",
+    "quote": "the first run downloads a speech model; after that nothing leaves your machine",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "dictates-into-any-app": {
+    "value": "yes",
+    "quote": "Hex transcribes on your device and pastes into whatever app you're in",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Hex is local voice dictation for Mac, Windows and Linux.",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "choice-of-speech-models": {
+    "value": "yes",
+    "quote": "Settings' picker offers more, among others:",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "ai-text-cleanup": {
+    "value": "yes",
+    "quote": "built-in cleanups, your own scripts, an optional OpenCode rewrite",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "per-app-settings": {
+    "value": "yes",
+    "quote": "different steps per app or website",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "custom-vocabulary": {
+    "value": "yes",
+    "quote": "Vocabulary is one list of names Hex should know",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "push-to-talk": {
+    "value": "yes",
+    "quote": "hold the shortcut, speak, then let go",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "hands-free-toggle-recording": {
+    "value": "yes",
+    "quote": "set Shortcut mode to Tap to start and stop",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "customizable-shortcuts": {
+    "value": "yes",
+    "quote": "If macOS uses that shortcut, choose another in the Lab.",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "live-transcription-preview": {
+    "value": "yes",
+    "quote": "Parakeet Unified English: it writes while you talk",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "supports-many-languages": {
+    "value": "yes",
+    "quote": "Whisper large-v3-turbo: almost any language, and it reads your vocabulary",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "detects-spoken-language-automatically": {
+    "value": "yes",
+    "quote": "Parakeet v3: 25 European languages, and it hears which one you speak",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "accepts-custom-model-files": {
+    "value": "yes",
+    "quote": "Add a GGUF model of your own with \"Add model file…\" in the picker.",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "searchable-dictation-history": {
+    "value": "yes",
+    "quote": "History keeps your dictations, searchable, for 7 days by default",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "text-insertion-options": {
+    "value": "yes",
+    "quote": "the text lands at the cursor in whatever app you're in",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "re-pastes-last-dictation": {
+    "value": "yes",
+    "quote": "Option-Shift-V pastes the last dictation again",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "microphone-input-controls": {
+    "value": "yes",
+    "quote": "Choose a microphone and whether to record computer audio in the Lab",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "transcribes-audio-files": {
+    "value": "yes",
+    "quote": "`hex transcribe meeting.m4a` prints a recording's transcript",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "records-meetings": {
+    "value": "yes",
+    "quote": "Meetings records a call and writes the transcript on macOS, Windows and Linux",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "meeting-summaries": {
+    "value": "yes",
+    "quote": "`get_meeting_notes`: the stored title and summary, when there is one",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Hex is local voice dictation for Mac, Windows and Linux.",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Hex is local voice dictation for Mac, Windows and Linux.",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "scriptable-from-other-tools": {
+    "value": "yes",
+    "quote": "an authenticated local API and the [TypeScript SDK]",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "Hex includes a built-in local Model Context Protocol (MCP) server.",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   },
+   "records-the-screen": {
+    "value": "yes",
+    "quote": "Annotate records the screen while you draw and talk, on macOS, Linux and",
+    "source": "https://github.com/anomalyco/hex/blob/4f97c66ef422eba5dad5b09edfa42d0964123ae2/README.md"
+   }
+  },
+  "Beingpax/VoiceInk": {
+   "transcribes-offline-on-device": {
+    "value": "yes",
+    "quote": "100% offline processing ensures your data never leaves your device",
+    "source": "https://github.com/Beingpax/VoiceInk/blob/83c3e45cfc01fbdca742efaed2d99020a5b12265/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "VoiceInk is a native macOS application that transcribes what you say to text",
+    "source": "https://github.com/Beingpax/VoiceInk/blob/83c3e45cfc01fbdca742efaed2d99020a5b12265/README.md"
+   },
+   "choice-of-speech-models": {
+    "value": "yes",
+    "quote": "used for local GGUF transcription models",
+    "source": "https://github.com/Beingpax/VoiceInk/blob/83c3e45cfc01fbdca742efaed2d99020a5b12265/README.md"
+   },
+   "switchable-writing-modes": {
+    "value": "yes",
+    "quote": "Instantly switch between AI-powered modes optimized for different writing styles and contexts",
+    "source": "https://github.com/Beingpax/VoiceInk/blob/83c3e45cfc01fbdca742efaed2d99020a5b12265/README.md"
+   },
+   "per-app-settings": {
+    "value": "yes",
+    "quote": "automatically applies your perfect pre-configured settings based on the app/ URL you're on",
+    "source": "https://github.com/Beingpax/VoiceInk/blob/83c3e45cfc01fbdca742efaed2d99020a5b12265/README.md"
+   },
+   "reads-screen-for-context": {
+    "value": "yes",
+    "quote": "Smart AI that understands your screen content and adapts to the context",
+    "source": "https://github.com/Beingpax/VoiceInk/blob/83c3e45cfc01fbdca742efaed2d99020a5b12265/README.md"
+   },
+   "custom-vocabulary": {
+    "value": "yes",
+    "quote": "Train the AI to understand your unique terminology with custom words",
+    "source": "https://github.com/Beingpax/VoiceInk/blob/83c3e45cfc01fbdca742efaed2d99020a5b12265/README.md"
+   },
+   "push-to-talk": {
+    "value": "yes",
+    "quote": "Configurable keyboard or mouse shortcuts for quick recording and push-to-talk functionality",
+    "source": "https://github.com/Beingpax/VoiceInk/blob/83c3e45cfc01fbdca742efaed2d99020a5b12265/README.md"
+   },
+   "customizable-shortcuts": {
+    "value": "yes",
+    "quote": "Configurable keyboard or mouse shortcuts for quick recording and push-to-talk functionality",
+    "source": "https://github.com/Beingpax/VoiceInk/blob/83c3e45cfc01fbdca742efaed2d99020a5b12265/README.md"
+   },
+   "supports-many-languages": {
+    "value": "yes",
+    "quote": "[SenseVoice Small] by FunAudioLLM / Alibaba - Multilingual model available",
+    "source": "https://github.com/Beingpax/VoiceInk/blob/83c3e45cfc01fbdca742efaed2d99020a5b12265/README.md"
+   },
+   "quiets-other-audio": {
+    "value": "yes",
+    "quote": "[MediaRemoteAdapter] - Media playback control during recording",
+    "source": "https://github.com/Beingpax/VoiceInk/blob/83c3e45cfc01fbdca742efaed2d99020a5b12265/README.md"
+   },
+   "runs-quietly-in-background": {
+    "value": "yes",
+    "quote": "[LaunchAtLogin] - Launch at login functionality",
+    "source": "https://github.com/Beingpax/VoiceInk/blob/83c3e45cfc01fbdca742efaed2d99020a5b12265/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "the compiled version includes additional benefits like automatic updates",
+    "source": "https://github.com/Beingpax/VoiceInk/blob/83c3e45cfc01fbdca742efaed2d99020a5b12265/README.md"
+   }
+  },
+  "zachlatta/freeflow": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "FreeFlow is a free Mac dictation app",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "runs-on-intel-macs": {
+    "value": "yes",
+    "quote": "Works on all Macs (Apple Silicon + Intel)",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "dictates-into-any-app": {
+    "value": "yes",
+    "quote": "have whatever you say pasted into the current text field",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "cloud-transcription-option": {
+    "value": "yes",
+    "quote": "Get a free Groq API key from [groq.com]",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "uses-your-own-api-key": {
+    "value": "yes",
+    "quote": "Get a free Groq API key from [groq.com]",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "ai-text-cleanup": {
+    "value": "yes",
+    "quote": "It gives you fast AI transcription, context-aware cleanup",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "on-device-text-cleanup": {
+    "value": "yes",
+    "quote": "configure the API base URL and model IDs for your local LLM provider, such as Ollama",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "custom-cleanup-prompts": {
+    "value": "yes",
+    "quote": "paste this simpler prompt into the custom system prompt setting",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "reads-screen-for-context": {
+    "value": "yes",
+    "quote": "FreeFlow can read nearby app context so names, terms, and phrases are spelled correctly",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "custom-vocabulary": {
+    "value": "yes",
+    "quote": "Add names, jargon, and project-specific words that FreeFlow should preserve during cleanup.",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "push-to-talk": {
+    "value": "yes",
+    "quote": "Hold `Fn` to talk",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "hands-free-toggle-recording": {
+    "value": "yes",
+    "quote": "tap `Command-Fn` to start and stop dictation",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "customizable-shortcuts": {
+    "value": "yes",
+    "quote": "Customize both hold-to-talk and toggle dictation shortcuts.",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "removes-filler-words": {
+    "value": "yes",
+    "quote": "Remove filler words (um, uh, you know, like) unless they carry meaning.",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "edits-text-by-voice": {
+    "value": "yes",
+    "quote": "Edit Mode lets you highlight existing text and transform it with a spoken instruction",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "connects-to-own-server": {
+    "value": "yes",
+    "quote": "FreeFlow can use OpenAI-compatible local or self-hosted providers instead of Groq.",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "text-insertion-options": {
+    "value": "yes",
+    "quote": "Enable **Insert into the original field** in Settings → General → Text insertion",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "re-pastes-last-dictation": {
+    "value": "yes",
+    "quote": "leave the transcript available through Paste Again",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   },
+   "microphone-input-controls": {
+    "value": "yes",
+    "quote": "enable **Settings → General → Microphone → Keep AirPods mic ready**",
+    "source": "https://github.com/zachlatta/freeflow/blob/27d82a67668f4e43f9862907647da3222b5c92bb/README.md"
+   }
+  },
+  "ideaplexa/voicetypr": {
+   "transcribes-offline-on-device": {
+    "value": "yes",
+    "quote": "Recorded audio and transcription stay on the device.",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "dictates-into-any-app": {
+    "value": "yes",
+    "quote": "Speak in any app. Voicetypr transcribes your voice and places the result at your cursor.",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Offline-first voice-to-text dictation for macOS and Windows.",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Offline-first voice-to-text dictation for macOS and Windows.",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "choice-of-speech-models": {
+    "value": "yes",
+    "quote": "Open Voicetypr and choose a local or cloud transcription model.",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "cloud-transcription-option": {
+    "value": "yes",
+    "quote": "**Optional cloud speech-to-text:** Soniox, OpenAI, Groq, Deepgram, and Cohere.",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "ai-text-cleanup": {
+    "value": "yes",
+    "quote": "clean up rough dictation with OpenAI, Anthropic, Gemini, or a custom OpenAI-compatible endpoint",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "push-to-talk": {
+    "value": "yes",
+    "quote": "system-wide shortcuts, push-to-talk, toggle recording, and automatic insertion",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "hands-free-toggle-recording": {
+    "value": "yes",
+    "quote": "system-wide shortcuts, push-to-talk, toggle recording, and automatic insertion",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "customizable-shortcuts": {
+    "value": "yes",
+    "quote": "Set the primary recording shortcut in General settings.",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "connects-to-own-server": {
+    "value": "yes",
+    "quote": "use another Voicetypr installation as a private transcription server on your LAN",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Optional Vulkan acceleration runs in an isolated sidecar process",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "searchable-dictation-history": {
+    "value": "yes",
+    "quote": "**Transcript history:** search, filter, inspect metadata",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "re-transcribes-saved-recordings": {
+    "value": "yes",
+    "quote": "compare original and formatted text, copy, save, or re-transcribe",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "transcribes-audio-files": {
+    "value": "yes",
+    "quote": "**File transcription:** transcribe audio and video files",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "labels-speakers": {
+    "value": "yes",
+    "quote": "with supported cloud providers offering speaker diarization",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "[Direct installer] — updated through Voicetypr's Stable or Beta channel.",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "scriptable-from-other-tools": {
+    "value": "yes",
+    "quote": "Voicetypr's CLI gives scripts and AI agents access to local transcription",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "give scripts and local AI agents audio-to-text and microphone capture",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "setup-or-troubleshooting-help": {
+    "value": "yes",
+    "quote": "Use the in-app **Report a problem** page when logs and system configuration would help diagnosis.",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md"
+   },
+   "runs-on-intel-macs": {
+    "value": "partial",
+    "quote": "Apple Silicon (fully supported) or Intel (legacy/best-effort)",
+    "source": "https://github.com/ideaplexa/voicetypr/blob/6b3cfb7964906d7b931fc449d456a95361453b95/README.md",
+    "second_check": true
+   }
+  },
+  "Infatoshi/phonon": {
+   "transcribes-offline-on-device": {
+    "value": "yes",
+    "quote": "Parakeet TDT 0.6B v2 transcribes on your Mac",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "dictates-into-any-app": {
+    "value": "yes",
+    "quote": "release to type into the frontmost app",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "macOS and [iOS] are shipped",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "ai-text-cleanup": {
+    "value": "yes",
+    "quote": "misheard terms fixed, filler and false starts gone",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "on-device-text-cleanup": {
+    "value": "yes",
+    "quote": "everything after it is local and offline",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "switchable-writing-modes": {
+    "value": "yes",
+    "quote": "**Writing mode** in the tray menu (Windows and Linux) picks how the refiner rewrites every",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "per-app-settings": {
+    "value": "yes",
+    "quote": "**Mode:** picked from the app you dictate into: casual in chat apps",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "reads-screen-for-context": {
+    "value": "yes",
+    "quote": "With screen context on, Phonon reads the windows visible on each display",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "custom-vocabulary": {
+    "value": "yes",
+    "quote": "phonon dictionary --help # terms, replacements, Wispr Flow import, evaluation",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "push-to-talk": {
+    "value": "yes",
+    "quote": "Hold Globe (fn) to talk and release to type into the frontmost app.",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "hands-free-toggle-recording": {
+    "value": "yes",
+    "quote": "Or tap Globe once to keep recording; tap again to stop and type.",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "customizable-shortcuts": {
+    "value": "yes",
+    "quote": "Settings can switch the hold key to Right",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "live-transcription-preview": {
+    "value": "yes",
+    "quote": "a card above the capsule shows the corrected text so far",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "removes-filler-words": {
+    "value": "yes",
+    "quote": "filler and false starts gone",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "applies-spoken-self-corrections": {
+    "value": "yes",
+    "quote": "only the final version kept when you correct yourself",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "imports-or-exports-dictionary": {
+    "value": "yes",
+    "quote": "phonon dictionary import-txt # add one term per line from a text file",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "connects-to-own-server": {
+    "value": "yes",
+    "quote": "with optional opt-in remote ASR/dictation support",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "correction runs on an NVIDIA, AMD or Intel GPU through Vulkan when it decodes fast enough",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "searchable-dictation-history": {
+    "value": "yes",
+    "quote": "phonon corpus list --search Blackwell",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "controls-saved-audio-history": {
+    "value": "yes",
+    "quote": "Settings carries the retention window (keep until deleted, or 7 / 30 / 90 days)",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "exports-your-data": {
+    "value": "yes",
+    "quote": "deletes it, and exports everything including the corpus",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "excludes-sensitive-fields": {
+    "value": "yes",
+    "quote": "Apps and sites on the private list (Settings › Private apps and sites) are never read",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "recording-indicator-or-cues": {
+    "value": "yes",
+    "quote": "One capsule at the bottom of the screen; it widens with your voice while listening",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "runs-quietly-in-background": {
+    "value": "yes",
+    "quote": "adds Phonon to the Start menu and to sign-in, and starts it",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "scriptable-from-other-tools": {
+    "value": "yes",
+    "quote": "phonon bench # time speech recognition and correction",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "setup-or-troubleshooting-help": {
+    "value": "yes",
+    "quote": "phonon doctor # check the runtime, models and data files",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "interface-appearance-options": {
+    "value": "yes",
+    "quote": "Settings › System › Show in Dock off keeps it in the menu bar only",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "usage-statistics": {
+    "value": "yes",
+    "quote": "phonon stats # words, sessions, speaking time, dictionary fixes",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md"
+   },
+   "runs-on-windows": {
+    "value": "partial",
+    "quote": "Windows is in beta; Linux is a preview.",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md",
+    "second_check": true
+   },
+   "runs-on-linux": {
+    "value": "partial",
+    "quote": "Windows is in beta; Linux is a preview.",
+    "source": "https://github.com/Infatoshi/phonon/blob/02535b0445feff0251a10167781179eb7d09165f/README.md",
+    "second_check": true
+   }
+  },
+  "kstonekuan/tambourine-voice": {
+   "transcribes-offline-on-device": {
+    "value": "yes",
+    "quote": "run fully locally with Whisper and Ollama",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "dictates-into-any-app": {
+    "value": "yes",
+    "quote": "Tambourine gives you a universal voice-to-text interface that works everywhere",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "choice-of-speech-models": {
+    "value": "yes",
+    "quote": "Switch STT and LLM providers without restarting",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "cloud-transcription-option": {
+    "value": "yes",
+    "quote": "Pick your STT (Cartesia, Deepgram, AssemblyAI, Speechmatics, Azure, AWS, Google, Groq, OpenAI, Nemotron)",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "uses-your-own-api-key": {
+    "value": "yes",
+    "quote": "Copy `.env.example` to `.env` and add API keys for at least one STT",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "ai-text-cleanup": {
+    "value": "yes",
+    "quote": "Tambourine uses AI to format your speech into clean text",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "on-device-text-cleanup": {
+    "value": "yes",
+    "quote": "run fully locally with Whisper and Ollama",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "custom-cleanup-prompts": {
+    "value": "yes",
+    "quote": "Modify prompts, add custom rules, build your personal dictionary",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "custom-vocabulary": {
+    "value": "yes",
+    "quote": "applying your personal dictionary for technical terms and proper nouns",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "push-to-talk": {
+    "value": "yes",
+    "quote": "Hold to record, release to stop",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "hands-free-toggle-recording": {
+    "value": "yes",
+    "quote": "Press to start, press again to stop",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "customizable-shortcuts": {
+    "value": "yes",
+    "quote": "Customize toggle and hold-to-record shortcuts",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "removes-filler-words": {
+    "value": "yes",
+    "quote": "Removes filler words, adds punctuation using configurable LLM",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "applies-spoken-self-corrections": {
+    "value": "yes",
+    "quote": "Backtrack corrections (\"scratch that\"), list formatting",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "imports-or-exports-dictionary": {
+    "value": "yes",
+    "quote": "Tambourine supports exporting and importing your configuration data",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "connects-to-own-server": {
+    "value": "yes",
+    "quote": "Set `OLLAMA_BASE_URL=http://localhost:11434` in `.env`",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "To use GPU acceleration for a locally hosted Whisper model",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "exports-your-data": {
+    "value": "yes",
+    "quote": "click the export button. Select a folder and Tambourine exports the following files",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "re-pastes-last-dictation": {
+    "value": "yes",
+    "quote": "Re-type previous dictation with `Ctrl+Alt+.`",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "quiets-other-audio": {
+    "value": "yes",
+    "quote": "Automatically mute system audio while dictating (Windows/macOS)",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "microphone-input-controls": {
+    "value": "yes",
+    "quote": "System tray integration, microphone selection, sound feedback, configure hotkeys",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "recording-indicator-or-cues": {
+    "value": "yes",
+    "quote": "**Recording Overlay** - Floating visual indicator",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "| Windows | ✅ |",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "runs-quietly-in-background": {
+    "value": "yes",
+    "quote": "System tray with show/hide toggle",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md"
+   },
+   "edits-text-by-voice": {
+    "value": "no",
+    "quote": "**Voice-Driven Text Modification** - Highlight existing text and describe how to modify it.",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md",
+    "second_check": true
+   },
+   "voice-text-snippets": {
+    "value": "no",
+    "quote": "**Voice Shortcuts** - Create custom triggers that expand to full formatted text.",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md",
+    "second_check": true
+   },
+   "runs-on-linux": {
+    "value": "partial",
+    "quote": "| Linux | ⚠️ Experimental|",
+    "source": "https://github.com/kstonekuan/tambourine-voice/blob/2fff5083f6d0ea9dc8f87c7cf6319d51b6e9defa/README.md",
+    "second_check": true
+   }
+  },
+  "chayapats/oliv": {
+   "transcribes-offline-on-device": {
+    "value": "yes",
+    "quote": "After a one-time model download, dictation works offline and your audio stays on your Mac.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "dictates-into-any-app": {
+    "value": "yes",
+    "quote": "OLIV pastes wherever your cursor is",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "On-device dictation for Apple Silicon Macs.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "choice-of-speech-models": {
+    "value": "yes",
+    "quote": "Typhoon Whisper Turbo (default, Thai + English), Pathumma, or Whisper large-v3",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "cloud-transcription-option": {
+    "value": "yes",
+    "quote": "Groq or an OLIV server, both off until you add a key and select one.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "uses-your-own-api-key": {
+    "value": "yes",
+    "quote": "both off until you add a key and select one",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "ai-text-cleanup": {
+    "value": "yes",
+    "quote": "A small on-device language model, [Gemma E2B] , turns Thai-spelled jargon back into English.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "on-device-text-cleanup": {
+    "value": "yes",
+    "quote": "By default, speech recognition and cleanup run on your Mac.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "per-app-settings": {
+    "value": "yes",
+    "quote": "Paste the raw transcript, without cleanup, in apps you choose.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "custom-vocabulary": {
+    "value": "yes",
+    "quote": "Your names, acronyms and jargon guide recognition.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "push-to-talk": {
+    "value": "yes",
+    "quote": "Hold the push-to-talk key (Right ⌥ by default).",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "customizable-shortcuts": {
+    "value": "yes",
+    "quote": "A primary and an optional secondary shortcut: presets or any key you record.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "live-transcription-preview": {
+    "value": "yes",
+    "quote": "While you hold the key, the pill shows what OLIV has heard so far.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "removes-filler-words": {
+    "value": "yes",
+    "quote": "Restores English words, removes fillers (อืม, เอ่อ, um)",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "spoken-formatting-commands": {
+    "value": "yes",
+    "quote": "Spoken commands such as \"ขึ้นบรรทัดใหม่\" or \"new paragraph\" are off by default.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "edits-text-by-voice": {
+    "value": "yes",
+    "quote": "*Command mode* rewrites the text you select from a spoken instruction.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "voice-text-snippets": {
+    "value": "yes",
+    "quote": "Add a correction to turn what you say into exact text",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "imports-or-exports-dictionary": {
+    "value": "yes",
+    "quote": "Star, search, switch entries on and off, and import or export CSV.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "translates-speech": {
+    "value": "yes",
+    "quote": "Speak Thai with your usual English mixed in, and OLIV pastes natural English.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "connects-to-own-server": {
+    "value": "yes",
+    "quote": "Groq or an OLIV server, both off until you add a key",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Typhoon Whisper Turbo runs on the GPU with [MLX]",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "no-account-required": {
+    "value": "yes",
+    "quote": "Free, open source, no account.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "No subscription, no account, no telemetry.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "excludes-sensitive-fields": {
+    "value": "yes",
+    "quote": "It skips password fields, password managers and verbatim apps",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "quiets-other-audio": {
+    "value": "yes",
+    "quote": "lower other audio while you talk",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "microphone-input-controls": {
+    "value": "yes",
+    "quote": "Pick any microphone, cancel speaker echo so music doesn't turn into text",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "recording-indicator-or-cues": {
+    "value": "yes",
+    "quote": "A small pill shows that OLIV is listening",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "runs-quietly-in-background": {
+    "value": "yes",
+    "quote": "All settings live in the menu bar",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "Signed and notarized builds, updated through Sparkle.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   },
+   "setup-or-troubleshooting-help": {
+    "value": "yes",
+    "quote": "Preview a report, edit it, then open it as a GitHub issue.",
+    "source": "https://github.com/chayapats/oliv/blob/e6cdf11717551fbe7ce782d4d7de15ed2e922773/README.md"
+   }
+  },
+  "hoomanaskari/mac-dictate-anywhere": {
+   "transcribes-offline-on-device": {
+    "value": "yes",
+    "quote": "FluidAudio and Apple Speech run on-device",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "dictates-into-any-app": {
+    "value": "yes",
+    "quote": "dictate text directly into any app using on-device speech recognition",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "A native macOS app for voice dictation anywhere.",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "choice-of-speech-models": {
+    "value": "yes",
+    "quote": "Choose by language, download size, accuracy or live preview.",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "cloud-transcription-option": {
+    "value": "yes",
+    "quote": "AssemblyAI is available as an explicit cloud option",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "uses-your-own-api-key": {
+    "value": "yes",
+    "quote": "Lets you paste an API key into the app for secure Keychain storage",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "ai-text-cleanup": {
+    "value": "yes",
+    "quote": "Post-process the final transcript with S1-mini by Superwhisper, Apple Intelligence, Ollama, or OpenRouter",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "on-device-text-cleanup": {
+    "value": "yes",
+    "quote": "run it fully on-device without a separate model server",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "custom-cleanup-prompts": {
+    "value": "yes",
+    "quote": "Supports provider-specific cleanup prompts and shared custom vocabulary",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "switchable-writing-modes": {
+    "value": "yes",
+    "quote": "apply separate styles for email, work chat, personal chat, and other apps",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "per-app-settings": {
+    "value": "yes",
+    "quote": "apply separate styles for email, work chat, personal chat, and other apps",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "reads-screen-for-context": {
+    "value": "yes",
+    "quote": "read a bounded snapshot around the cursor",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "custom-vocabulary": {
+    "value": "yes",
+    "quote": "Preserve product names, people names, and domain-specific terms during transcript cleanup",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "push-to-talk": {
+    "value": "yes",
+    "quote": "Press and hold Fn (or a custom shortcut) to dictate text",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "hands-free-toggle-recording": {
+    "value": "yes",
+    "quote": "**Hands-Free Mode** - Tap to start, tap again to stop",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "customizable-shortcuts": {
+    "value": "yes",
+    "quote": "Press and hold Fn key (or custom shortcut) to dictate from anywhere",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "live-transcription-preview": {
+    "value": "yes",
+    "quote": "**Live Preview** - See your transcription with an animated waveform.",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "removes-filler-words": {
+    "value": "yes",
+    "quote": "Automatically removes \"um\", \"uh\", and other filler words",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "supports-many-languages": {
+    "value": "yes",
+    "quote": "Parakeet v3/Ultra cover 25 European languages including Maltese",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "connects-to-own-server": {
+    "value": "yes",
+    "quote": "Connect to a local or remote Ollama server",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "with Metal acceleration on Apple Silicon and CPU inference on Intel",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "cancels-a-recording": {
+    "value": "yes",
+    "quote": "Rebind or clear the cancel shortcut in Shortcuts.",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "recording-indicator-or-cues": {
+    "value": "yes",
+    "quote": "See your transcription with an animated waveform.",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "runs-on-intel-macs": {
+    "value": "yes",
+    "quote": "it runs natively on Apple silicon (M-series) and Intel Macs",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "runs-quietly-in-background": {
+    "value": "yes",
+    "quote": "**Menu Bar App** - Runs quietly in your menu bar",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   },
+   "setup-or-troubleshooting-help": {
+    "value": "yes",
+    "quote": "Its single setup banner lets you browse permission, speech-model, and transcript-cleanup issues",
+    "source": "https://github.com/hoomanaskari/mac-dictate-anywhere/blob/fb92fd6ee1e68e79bc959533a3d4ffc9a9c8f3bb/README.md"
+   }
+  },
+  "Synapsr/Parler": {
+   "transcribes-offline-on-device": {
+    "value": "yes",
+    "quote": "Transcribe offline, for free, with a model downloaded once. Nothing leaves your machine.",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "dictates-into-any-app": {
+    "value": "yes",
+    "quote": "Hold a shortcut, speak, let go: your words are typed in any app.",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Open-source voice dictation for Mac, Windows and Linux.",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "choice-of-speech-models": {
+    "value": "yes",
+    "quote": "You can type any other model a provider serves in Settings, and switch providers at any time",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "cloud-transcription-option": {
+    "value": "yes",
+    "quote": "Parler transcribes your speech, on your computer or with a speech-to-text service",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "uses-your-own-api-key": {
+    "value": "yes",
+    "quote": "or your own API key at **Groq** (free sign-up), **OpenAI**, **Fireworks**",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "custom-vocabulary": {
+    "value": "yes",
+    "quote": "**Vocabulary hints** | Names, brands and jargon come out spelled right.",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "push-to-talk": {
+    "value": "yes",
+    "quote": "Smart (hold to talk, tap to keep listening), hold, or toggle.",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "hands-free-toggle-recording": {
+    "value": "yes",
+    "quote": "A quick tap instead of a hold keeps listening until your next press.",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "customizable-shortcuts": {
+    "value": "yes",
+    "quote": "You can change the shortcut in Settings.",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "supports-many-languages": {
+    "value": "yes",
+    "quote": "**30+ spoken languages** | Auto-detect, or pick yours",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "detects-spoken-language-automatically": {
+    "value": "yes",
+    "quote": "Parler detects the language you speak, or you can pick one of 31",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "connects-to-own-server": {
+    "value": "yes",
+    "quote": "**Your own server** | `whisper-1` | any model it serves",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "searchable-dictation-history": {
+    "value": "yes",
+    "quote": "**Searchable history** | Find any dictation and copy it again",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "no-account-required": {
+    "value": "yes",
+    "quote": "**this computer**, private and offline, with one model to download",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "No analytics, no telemetry. Your audio goes only to the service you picked",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "text-insertion-options": {
+    "value": "yes",
+    "quote": "Types into the focused window, then restores your clipboard. Prefer to paste yourself? Switch to copy-only.",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "cancels-a-recording": {
+    "value": "yes",
+    "quote": "Press Esc twice to cancel.",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "microphone-input-controls": {
+    "value": "yes",
+    "quote": "Use the system default or pick one. Sound cues can be turned off.",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "recording-indicator-or-cues": {
+    "value": "yes",
+    "quote": "A small pill at the bottom of the screen shows your voice level.",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Windows 10 and 11 | [Installer (.exe)] or [.msi]",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Linux (x64) | [.AppImage] , [.deb] or [.rpm]",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "runs-on-intel-macs": {
+    "value": "yes",
+    "quote": "macOS 11 or later (Apple Silicon and Intel)",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "runs-quietly-in-background": {
+    "value": "yes",
+    "quote": "**Menu bar and tray** | Start a dictation, copy the last transcript or open the history. Can start at login.",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "Parler then updates itself: it checks for a new version at launch and every few hours",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "scriptable-from-other-tools": {
+    "value": "yes",
+    "quote": "bind a shortcut in your desktop settings to this command",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "setup-or-troubleshooting-help": {
+    "value": "yes",
+    "quote": "**Guided setup** | Sign in to Parler Cloud, download the model or paste your key",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "interface-appearance-options": {
+    "value": "yes",
+    "quote": "**Light or dark** | Or follow your system. The interface speaks 12 languages.",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md"
+   },
+   "ai-text-cleanup": {
+    "value": "no",
+    "quote": "Parler types what you said; it doesn't rewrite it.",
+    "source": "https://github.com/Synapsr/Parler/blob/eaf8593246808168fac3f6dab1eb1d43117a1015/README.md",
+    "second_check": true
+   }
+  },
+  "JeswinJestin/AuraScribe": {
+   "transcribes-offline-on-device": {
+    "value": "yes",
+    "quote": "four speech engines run locally via sherpa-onnx",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "dictates-into-any-app": {
+    "value": "yes",
+    "quote": "clean punctuated text appears at your cursor in any app",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "choice-of-speech-models": {
+    "value": "yes",
+    "quote": "Four engines cover different language families, all via sherpa-onnx",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "push-to-talk": {
+    "value": "yes",
+    "quote": "Ctrl+Shift+Space (⌘⇧Space on macOS), push-to-talk or toggle mode.",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "hands-free-toggle-recording": {
+    "value": "yes",
+    "quote": "press **Ctrl+Shift+Space**, speak, press again — your words appear.",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "removes-filler-words": {
+    "value": "yes",
+    "quote": "strips filler words, fixes punctuation and sentence casing, all locally, on every engine.",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "supports-many-languages": {
+    "value": "yes",
+    "quote": "plus 25 European and ~40 Asian languages",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "detects-spoken-language-automatically": {
+    "value": "yes",
+    "quote": "25 European langs (auto-detect)",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "accepts-custom-model-files": {
+    "value": "yes",
+    "quote": "Drop any sherpa-onnx transducer bundle (encoder/decoder/joiner + tokens)",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "no-account-required": {
+    "value": "yes",
+    "quote": "**Free forever** — no tiers, no word caps, no account, no telemetry.",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "No telemetry, no analytics, no crash reporting.",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "recording-indicator-or-cues": {
+    "value": "yes",
+    "quote": "no persistent window; icon shows idle / listening / processing.",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "editable-meeting-transcripts": {
+    "value": "yes",
+    "quote": "**Resume a meeting** and an editable transcript + notes",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Windows remains the fully-supported, daily-driver build",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "runs-quietly-in-background": {
+    "value": "yes",
+    "quote": "The app lives in the system tray/menu bar; close the window and it keeps running.",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "setup-or-troubleshooting-help": {
+    "value": "yes",
+    "quote": "Full step-by-step for every OS",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "usage-statistics": {
+    "value": "yes",
+    "quote": "a local dictation streak, milestones, and a yearly recap, all on-device.",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "runs-on-macos": {
+    "value": "partial",
+    "quote": "**macOS (Apple Silicon) and Linux (.deb)** > are previews for dictation",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md",
+    "second_check": true
+   },
+   "cloud-transcription-option": {
+    "value": "no",
+    "quote": "No account, no subscription, no cloud.",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md",
+    "second_check": true
+   },
+   "ai-text-cleanup": {
+    "value": "no",
+    "quote": "The cleanup pass is **plain local string processing** ([`cleanup.rs`] ) — not an LLM",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md",
+    "second_check": true
+   },
+   "meeting-summaries": {
+    "value": "partial",
+    "quote": "the built-in summary is extractive key points rather than a fluent written narrative",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md",
+    "second_check": true
+   },
+   "runs-on-linux": {
+    "value": "partial",
+    "quote": "**Linux** (Debian/Ubuntu x64) | 🧪 Preview (v2.2.0)",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md",
+    "second_check": true
+   }
+  },
+  "Muhammad-Waleed381/OpenDictate": {
+   "transcribes-offline-on-device": {
+    "value": "yes",
+    "quote": "Offline speech-to-text for Windows, macOS and Linux, with no account, no cloud",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "dictates-into-any-app": {
+    "value": "yes",
+    "quote": "Press a shortcut, speak, and your words are typed into whatever app you're using.",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Offline speech-to-text for Windows, macOS and Linux",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "choice-of-speech-models": {
+    "value": "yes",
+    "quote": "Pick and download models in the **Models** tab: 27 speech models",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "ai-text-cleanup": {
+    "value": "yes",
+    "quote": "Clean up filler words (\"um\", \"ah\") and false starts, or turn rambling into bullet points",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "on-device-text-cleanup": {
+    "value": "yes",
+    "quote": "Optional cleanup of filler words and rambling",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "custom-cleanup-prompts": {
+    "value": "yes",
+    "quote": "Write your own instructions, let a mode see the text you copied",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "switchable-writing-modes": {
+    "value": "yes",
+    "quote": "**Modes.** Polish each app's dictations in its own way",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "per-app-settings": {
+    "value": "yes",
+    "quote": "**A different style per app** | Yes (Modes)",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "custom-vocabulary": {
+    "value": "yes",
+    "quote": "Add names, jargon and acronyms. Your spelling and capitalization are applied to every transcript",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "push-to-talk": {
+    "value": "yes",
+    "quote": "Press once to start and again to stop, or hold the keys while you speak.",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "hands-free-toggle-recording": {
+    "value": "yes",
+    "quote": "Say a wake phrase (\"hey dictate\" or \"computer\" by default) to start.",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "customizable-shortcuts": {
+    "value": "yes",
+    "quote": "You can change it in Settings.",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "live-transcription-preview": {
+    "value": "yes",
+    "quote": "a small floating dock shows live captions while you speak",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "removes-filler-words": {
+    "value": "yes",
+    "quote": "Optional cleanup of filler words and rambling",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "spoken-formatting-commands": {
+    "value": "yes",
+    "quote": "New line / paragraph / tab | \"new line\", \"new paragraph\", \"tab\"",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "edits-text-by-voice": {
+    "value": "yes",
+    "quote": "Select text, then say \"make this more formal\"",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "voice-text-snippets": {
+    "value": "yes",
+    "quote": "Save text you type often and insert it by voice.",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "imports-or-exports-dictionary": {
+    "value": "yes",
+    "quote": "Import and export as a text file.",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "supports-many-languages": {
+    "value": "yes",
+    "quote": "English by default, and over 1,600 languages across them.",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "detects-spoken-language-automatically": {
+    "value": "yes",
+    "quote": "Higher accuracy, detects the language. Runs on transcribe.cpp.",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "connects-to-own-server": {
+    "value": "yes",
+    "quote": "a server on your own computer (Ollama, LM Studio, llama.cpp or anything OpenAI-compatible)",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "searchable-dictation-history": {
+    "value": "yes",
+    "quote": "Every dictation with its time, length and speed. Search all of it",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "controls-saved-audio-history": {
+    "value": "yes",
+    "quote": "**Keep recordings** (optional). Saves the audio of each dictation on your computer",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "re-transcribes-saved-recordings": {
+    "value": "yes",
+    "quote": "play it back or transcribe it again with another downloaded model and compare",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "exports-your-data": {
+    "value": "yes",
+    "quote": "copy or re-insert it, and export to JSON or CSV.",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "no-account-required": {
+    "value": "yes",
+    "quote": "No account, no subscription and no telemetry.",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "No account, no subscription and no telemetry.",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "text-insertion-options": {
+    "value": "yes",
+    "quote": "Set the input target to \"Shell (Bash, Zsh)\" and editing commands use terminal-friendly keys.",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "cancels-a-recording": {
+    "value": "yes",
+    "quote": "**Cancel a dictation** with Esc, the × on the dock, the tray menu",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "quiets-other-audio": {
+    "value": "yes",
+    "quote": "Music and videos pause while you record and resume afterwards",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "microphone-input-controls": {
+    "value": "yes",
+    "quote": "On first launch a three-step setup picks your microphone",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "recording-indicator-or-cues": {
+    "value": "yes",
+    "quote": "Show the dock always, only while dictating, or never.",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Windows 10 / 11, x64",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Offline speech-to-text for Windows, macOS and Linux",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "runs-on-intel-macs": {
+    "value": "yes",
+    "quote": "Universal `.dmg` | `.AppImage`, `.deb` or `.rpm` | | Windows 10 / 11, x64 | Apple Silicon and Intel",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "runs-quietly-in-background": {
+    "value": "yes",
+    "quote": "optional sounds, start with your computer, and a tray menu.",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "OpenDictate tells you when a new version is out and can install it for you.",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "voice-commands-control-computer": {
+    "value": "yes",
+    "quote": "\"search for …\", \"google for …\", \"open website …\", \"switch to Slack\", \"open app Figma\"",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "scriptable-from-other-tools": {
+    "value": "yes",
+    "quote": "the tray menu or `opendictate --cancel`",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "Send to a chat or AI tool | \"send prompt …\", \"ask claude …\"",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "setup-or-troubleshooting-help": {
+    "value": "yes",
+    "quote": "On first launch a three-step setup picks your microphone, downloads a speech model",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "interface-appearance-options": {
+    "value": "yes",
+    "quote": "**Light, dark or system theme**, a collapsible sidebar",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "usage-statistics": {
+    "value": "yes",
+    "quote": "Words transcribed, number of dictations, day streak, best day, average speed compared with typing",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md"
+   },
+   "records-meetings": {
+    "value": "no",
+    "quote": "**Meeting recording** | No | Yes | Yes, with Pro",
+    "source": "https://github.com/Muhammad-Waleed381/OpenDictate/blob/a7eec2093372b15771c41da2093a32115cc80184/README.md",
+    "second_check": true
+   }
+  },
+  "LeoMartinDev/Plume": {
+   "transcribes-offline-on-device": {
+    "value": "yes",
+    "quote": "Transcription runs locally, nothing is sent online.",
+    "source": "https://github.com/LeoMartinDev/Plume/blob/a34839fffe0f4acf8cccfdd125d048ff5859e901/README.md"
+   },
+   "dictates-into-any-app": {
+    "value": "yes",
+    "quote": "Plume types what you said in the app you're using.",
+    "source": "https://github.com/LeoMartinDev/Plume/blob/a34839fffe0f4acf8cccfdd125d048ff5859e901/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "**macOS** (Apple Silicon): `.dmg`",
+    "source": "https://github.com/LeoMartinDev/Plume/blob/a34839fffe0f4acf8cccfdd125d048ff5859e901/README.md"
+   },
+   "choice-of-speech-models": {
+    "value": "yes",
+    "quote": "On first launch, Plume asks you to pick a speech model",
+    "source": "https://github.com/LeoMartinDev/Plume/blob/a34839fffe0f4acf8cccfdd125d048ff5859e901/README.md"
+   },
+   "push-to-talk": {
+    "value": "yes",
+    "quote": "Record while held, insert text on release",
+    "source": "https://github.com/LeoMartinDev/Plume/blob/a34839fffe0f4acf8cccfdd125d048ff5859e901/README.md"
+   },
+   "hands-free-toggle-recording": {
+    "value": "yes",
+    "quote": "Start / stop hands-free recording",
+    "source": "https://github.com/LeoMartinDev/Plume/blob/a34839fffe0f4acf8cccfdd125d048ff5859e901/README.md"
+   },
+   "customizable-shortcuts": {
+    "value": "yes",
+    "quote": "Shortcuts can be changed in **Settings → Dictation**.",
+    "source": "https://github.com/LeoMartinDev/Plume/blob/a34839fffe0f4acf8cccfdd125d048ff5859e901/README.md"
+   },
+   "detects-spoken-language-automatically": {
+    "value": "yes",
+    "quote": "The app currently supports French, English and automatic detection.",
+    "source": "https://github.com/LeoMartinDev/Plume/blob/a34839fffe0f4acf8cccfdd125d048ff5859e901/README.md"
+   },
+   "searchable-dictation-history": {
+    "value": "yes",
+    "quote": "Recent transcriptions and the last 8 recordings are kept in history",
+    "source": "https://github.com/LeoMartinDev/Plume/blob/a34839fffe0f4acf8cccfdd125d048ff5859e901/README.md"
+   },
+   "re-transcribes-saved-recordings": {
+    "value": "yes",
+    "quote": "kept in history, so you can copy or retranscribe them.",
+    "source": "https://github.com/LeoMartinDev/Plume/blob/a34839fffe0f4acf8cccfdd125d048ff5859e901/README.md"
+   },
+   "cancels-a-recording": {
+    "value": "yes",
+    "quote": "| **Esc** | Cancel |",
+    "source": "https://github.com/LeoMartinDev/Plume/blob/a34839fffe0f4acf8cccfdd125d048ff5859e901/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "**Windows** (x64): `.exe` installer",
+    "source": "https://github.com/LeoMartinDev/Plume/blob/a34839fffe0f4acf8cccfdd125d048ff5859e901/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "**Linux** (x64, Ubuntu 24.04+, X11 only): `.deb`",
+    "source": "https://github.com/LeoMartinDev/Plume/blob/a34839fffe0f4acf8cccfdd125d048ff5859e901/README.md"
+   },
+   "runs-quietly-in-background": {
+    "value": "yes",
+    "quote": "It then lives in your menu bar or system tray.",
+    "source": "https://github.com/LeoMartinDev/Plume/blob/a34839fffe0f4acf8cccfdd125d048ff5859e901/README.md"
+   }
+  },
+  "tobymarks/inlaut": {
+   "transcribes-offline-on-device": {
+    "value": "yes",
+    "quote": "**Local only.** Speech is recognised on this Mac. No account or cloud processing.",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "dictates-into-any-app": {
+    "value": "yes",
+    "quote": "the text appears in whatever text field has the cursor.",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "A local dictation app for macOS, with a native Windows beta.",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "choice-of-speech-models": {
+    "value": "yes",
+    "quote": "Apple’s on-device recogniser (`SpeechAnalyzer`) is prepared when selected",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "on-device-text-cleanup": {
+    "value": "yes",
+    "quote": "Apple's on-device language model confirms each case on this Mac.",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "custom-vocabulary": {
+    "value": "yes",
+    "quote": "**Replacements.** Fix what the recogniser keeps getting wrong",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "push-to-talk": {
+    "value": "yes",
+    "quote": "Hold a key combination, speak, let go",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "hands-free-toggle-recording": {
+    "value": "yes",
+    "quote": "Test recording, hold/toggle, 🌐, paste into a native app and a browser",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "removes-filler-words": {
+    "value": "yes",
+    "quote": "Optional: leaves out filler sounds (\"um\") and words said twice by accident.",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "voice-text-snippets": {
+    "value": "yes",
+    "quote": "**Snippets.** A spoken phrase inserts a longer stored text",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "imports-or-exports-dictionary": {
+    "value": "yes",
+    "quote": "Replacements and snippets can be exported and imported as a file.",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "as Core ML on the Neural Engine through [FluidAudio]",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "controls-saved-audio-history": {
+    "value": "yes",
+    "quote": "Dictation audio is not saved.",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "no-account-required": {
+    "value": "yes",
+    "quote": "no account, no subscription, no AI rewriting.",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "text-insertion-options": {
+    "value": "yes",
+    "quote": "Direct input leaves your clipboard untouched. If you enable clipboard insertion",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "cancels-a-recording": {
+    "value": "yes",
+    "quote": "hold/toggle, 🌐, paste into a native app and a browser, cancel, and Settings",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "transcribes-audio-files": {
+    "value": "yes",
+    "quote": "\"Transcribe File …\" turns an audio or video file into text",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "interface-appearance-options": {
+    "value": "yes",
+    "quote": "with native system typography and light/dark appearances.",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md"
+   },
+   "cloud-transcription-option": {
+    "value": "no",
+    "quote": "No account or cloud processing.",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md",
+    "second_check": true
+   },
+   "ai-text-cleanup": {
+    "value": "partial",
+    "quote": "Apple's on-device language model confirms each case on this Mac. inlaut only removes words and never rephrases.",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md",
+    "second_check": true
+   },
+   "applies-spoken-self-corrections": {
+    "value": "partial",
+    "quote": "\"Resolve self-corrections\" (beta, optional) turns \"on Monday, no, on Tuesday\"",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md",
+    "second_check": true
+   },
+   "runs-on-windows": {
+    "value": "partial",
+    "quote": "This is an **unsigned beta** for Windows 10/11",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md",
+    "second_check": true
+   },
+   "automatic-updates": {
+    "value": "partial",
+    "quote": "Sparkle checks daily for signed releases, with download and installation started by the user.",
+    "source": "https://github.com/tobymarks/inlaut/blob/966cf57955f6b0ebf423a29331f38fa1e846b49b/README.md",
+    "second_check": true
+   }
+  },
+  "soyAkil/plume": {
+   "transcribes-offline-on-device": {
+    "value": "yes",
+    "quote": "Everything happens on the Mac. The speech model runs on the Neural Engine",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "dictates-into-any-app": {
+    "value": "yes",
+    "quote": "`⌃⇧` again pastes it into the active field.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Apple Silicon · macOS 15 or later",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "choice-of-speech-models": {
+    "value": "yes",
+    "quote": "The original Parakeet TDT v3 is there too, selectable in Settings.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "ai-text-cleanup": {
+    "value": "yes",
+    "quote": "Apple's on-device language model can clean up a dictation (punctuation, false starts",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "on-device-text-cleanup": {
+    "value": "yes",
+    "quote": "Apple's on-device language model can clean up a dictation",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "custom-cleanup-prompts": {
+    "value": "yes",
+    "quote": "a local-AI clean-up with its own instructions.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "per-app-settings": {
+    "value": "yes",
+    "quote": "**A rule per app.** Each application gets its own style",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "reads-screen-for-context": {
+    "value": "yes",
+    "quote": "Plume reads what surrounds the cursor (through accessibility, where the app allows it)",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "custom-vocabulary": {
+    "value": "yes",
+    "quote": "**Vocabulary.** Replacements for names and jargon.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "push-to-talk": {
+    "value": "yes",
+    "quote": "Hold the keys instead and Plume listens for as long as you hold them",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "hands-free-toggle-recording": {
+    "value": "yes",
+    "quote": "Press `⌃⇧`, talk, press `⌃⇧` again",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "customizable-shortcuts": {
+    "value": "yes",
+    "quote": "Shortcuts are changed in Settings.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "live-transcription-preview": {
+    "value": "yes",
+    "quote": "The text appears in the notch as you talk",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "applies-spoken-self-corrections": {
+    "value": "yes",
+    "quote": "can clean up a dictation (punctuation, false starts, \"no sorry, at four\")",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "spoken-formatting-commands": {
+    "value": "yes",
+    "quote": "\"new line\", \"new paragraph\", \"bullet point\", \"scratch that\"",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "edits-text-by-voice": {
+    "value": "yes",
+    "quote": "rewrite a selection on instruction: select text anywhere, press a shortcut",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "voice-text-snippets": {
+    "value": "yes",
+    "quote": "spans several lines becomes a voice snippet: say \"my signature\", get your signature.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "supports-many-languages": {
+    "value": "yes",
+    "quote": "the model handles 25 European languages",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "The speech model runs on the Neural Engine",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "searchable-dictation-history": {
+    "value": "yes",
+    "quote": "Search it in the window or with `grep`.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "controls-saved-audio-history": {
+    "value": "yes",
+    "quote": "Audio can be kept 90, 30 or 7 days; the text stays.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "re-transcribes-saved-recordings": {
+    "value": "yes",
+    "quote": "or re-transcribe the kept audio with a newer model.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "exports-your-data": {
+    "value": "yes",
+    "quote": "export to Markdown, plain text, SRT, WebVTT or JSON",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "no-account-required": {
+    "value": "yes",
+    "quote": "There is no account, no subscription, and nothing to send anywhere.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "No telemetry, no analytics, no crash reports.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "text-insertion-options": {
+    "value": "yes",
+    "quote": "type the text instead of pasting it (for the few apps that refuse `⌘V`)",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "cancels-a-recording": {
+    "value": "yes",
+    "quote": "`esc` cancels (or any key or combination you like",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "re-pastes-last-dictation": {
+    "value": "yes",
+    "quote": "paste the last dictation again, restore the last cancelled recording",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "quiets-other-audio": {
+    "value": "yes",
+    "quote": "Muting the Mac during a dictation uses Core Audio's default-output mute",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "recording-indicator-or-cues": {
+    "value": "yes",
+    "quote": "A sound at the start and end of each recording",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "transcribes-audio-files": {
+    "value": "yes",
+    "quote": "`plume transcribe meeting.m4a`",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "records-meetings": {
+    "value": "yes",
+    "quote": "Plume records your microphone and the computer's audio",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "labels-speakers": {
+    "value": "yes",
+    "quote": "separates the voices once the recording ends, labels yours \"Me\"",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "meeting-summaries": {
+    "value": "yes",
+    "quote": "summarise a meeting into key points, decisions and actions",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "runs-quietly-in-background": {
+    "value": "yes",
+    "quote": "the app lives there and in the menu bar, showing itself only when you are talking.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "verifies the signature, and installs it for the next launch.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "scriptable-from-other-tools": {
+    "value": "yes",
+    "quote": "`plume://dictation` and friends drive the app from Shortcuts, Raycast or a Stream Deck.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "An MCP server, wired into Claude Code or Claude Desktop from Settings in one click",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "interface-appearance-options": {
+    "value": "yes",
+    "quote": "`T` light or dark",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md"
+   },
+   "cloud-transcription-option": {
+    "value": "no",
+    "quote": "No account, no subscription, no cloud.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md",
+    "second_check": true
+   },
+   "runs-on-windows": {
+    "value": "no",
+    "quote": "No Intel, no Windows. Apple Silicon and macOS 15 or later.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md",
+    "second_check": true
+   },
+   "runs-on-intel-macs": {
+    "value": "no",
+    "quote": "No Intel, no Windows. Apple Silicon and macOS 15 or later.",
+    "source": "https://github.com/soyAkil/plume/blob/855303325690ef0f0a3e46fa6d7fc876aceb74cd/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

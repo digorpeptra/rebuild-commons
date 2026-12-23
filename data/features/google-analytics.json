@@ -1,0 +1,1674 @@
+{
+ "software": "Google Analytics",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "web-traffic-dashboard",
+   "name": "Web traffic dashboard",
+   "group": "Traffic reports"
+  },
+  {
+   "id": "cookieless-tracking",
+   "name": "Cookieless tracking",
+   "group": "Privacy"
+  },
+  {
+   "id": "self-hosting",
+   "name": "Self-hosting",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "hosted-cloud-service",
+   "name": "Hosted cloud service",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "imports-past-analytics-data",
+   "name": "Imports past analytics data",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "traffic-source-reports",
+   "name": "Traffic source reports",
+   "group": "Traffic reports"
+  },
+  {
+   "id": "campaign-tracking",
+   "name": "Campaign tracking",
+   "group": "Traffic reports"
+  },
+  {
+   "id": "goal-tracking",
+   "name": "Goal tracking",
+   "group": "Behavior analysis"
+  },
+  {
+   "id": "custom-events",
+   "name": "Custom events",
+   "group": "Behavior analysis"
+  },
+  {
+   "id": "real-time-view",
+   "name": "Real-time view",
+   "group": "Traffic reports"
+  },
+  {
+   "id": "visitor-location-reports",
+   "name": "Visitor location reports",
+   "group": "Traffic reports"
+  },
+  {
+   "id": "device-reports",
+   "name": "Device reports",
+   "group": "Traffic reports"
+  },
+  {
+   "id": "google-search-console-data",
+   "name": "Google Search Console data",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "funnel-analysis",
+   "name": "Funnel analysis",
+   "group": "Behavior analysis"
+  },
+  {
+   "id": "revenue-tracking",
+   "name": "Revenue tracking",
+   "group": "Behavior analysis"
+  },
+  {
+   "id": "no-personal-data-stored",
+   "name": "No personal data stored",
+   "group": "Privacy"
+  },
+  {
+   "id": "privacy-law-compliance",
+   "name": "Privacy law compliance",
+   "group": "Privacy"
+  },
+  {
+   "id": "eu-data-hosting",
+   "name": "EU data hosting",
+   "group": "Privacy"
+  },
+  {
+   "id": "configurable-privacy-controls",
+   "name": "Configurable privacy controls",
+   "group": "Privacy"
+  },
+  {
+   "id": "lightweight-website-script",
+   "name": "Lightweight website script",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "automatic-event-capture",
+   "name": "Automatic event capture",
+   "group": "Behavior analysis"
+  },
+  {
+   "id": "on-page-interaction-tracking",
+   "name": "On-page interaction tracking",
+   "group": "Behavior analysis"
+  },
+  {
+   "id": "segment-filtering",
+   "name": "Segment filtering",
+   "group": "Behavior analysis"
+  },
+  {
+   "id": "retention-analysis",
+   "name": "Retention analysis",
+   "group": "Behavior analysis"
+  },
+  {
+   "id": "user-journey-paths",
+   "name": "User journey paths",
+   "group": "Behavior analysis"
+  },
+  {
+   "id": "individual-visitor-profiles",
+   "name": "Individual visitor profiles",
+   "group": "Behavior analysis"
+  },
+  {
+   "id": "custom-dashboards",
+   "name": "Custom dashboards",
+   "group": "Traffic reports"
+  },
+  {
+   "id": "email-reports",
+   "name": "Email reports",
+   "group": "Sharing and access"
+  },
+  {
+   "id": "alerts",
+   "name": "Alerts",
+   "group": "Sharing and access"
+  },
+  {
+   "id": "shareable-dashboards",
+   "name": "Shareable dashboards",
+   "group": "Sharing and access"
+  },
+  {
+   "id": "team-access-controls",
+   "name": "Team access controls",
+   "group": "Sharing and access"
+  },
+  {
+   "id": "multiple-websites",
+   "name": "Multiple websites",
+   "group": "Sharing and access"
+  },
+  {
+   "id": "data-export",
+   "name": "Data export",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "programmatic-data-api",
+   "name": "Programmatic data API",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "raw-data-querying",
+   "name": "Raw data querying",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "choice-of-database",
+   "name": "Choice of database",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "docker-installation",
+   "name": "Docker installation",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "server-administration-tools",
+   "name": "Server administration tools",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "events-api",
+   "name": "Events API",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "software-development-kits",
+   "name": "Software development kits",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "tracking-without-javascript",
+   "name": "Tracking without JavaScript",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "wordpress-integration",
+   "name": "WordPress integration",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "bot-filtering",
+   "name": "Bot filtering",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "session-replay",
+   "name": "Session replay",
+   "group": "Product and monitoring"
+  },
+  {
+   "id": "heatmaps",
+   "name": "Heatmaps",
+   "group": "Product and monitoring"
+  },
+  {
+   "id": "web-performance-monitoring",
+   "name": "Web performance monitoring",
+   "group": "Product and monitoring"
+  },
+  {
+   "id": "error-tracking",
+   "name": "Error tracking",
+   "group": "Product and monitoring"
+  },
+  {
+   "id": "a-b-testing",
+   "name": "A/B testing",
+   "group": "Product and monitoring"
+  },
+  {
+   "id": "feature-flags",
+   "name": "Feature flags",
+   "group": "Product and monitoring"
+  },
+  {
+   "id": "ai-data-assistant",
+   "name": "AI data assistant",
+   "group": "Product and monitoring"
+  },
+  {
+   "id": "mcp-server",
+   "name": "MCP server",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "customer-messaging-tools",
+   "name": "Customer messaging tools",
+   "group": "Product and monitoring"
+  },
+  {
+   "id": "logs-or-traces",
+   "name": "Logs or traces",
+   "group": "Product and monitoring"
+  },
+  {
+   "id": "llm-app-monitoring",
+   "name": "LLM app monitoring",
+   "group": "Product and monitoring"
+  },
+  {
+   "id": "app-store-monitoring",
+   "name": "App store monitoring",
+   "group": "Product and monitoring"
+  },
+  {
+   "id": "short-tracking-links",
+   "name": "Short tracking links",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "plugin-extensions",
+   "name": "Plugin extensions",
+   "group": "Data and integrations"
+  },
+  {
+   "id": "public-demo",
+   "name": "Public demo",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "official-support-channels",
+   "name": "Official support channels",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "accessible-interface-options",
+   "name": "Accessible interface options",
+   "group": "Sharing and access"
+  }
+ ],
+ "answers": {
+  "PostHog/posthog": {
+   "web-traffic-dashboard": {
+    "value": "yes",
+    "quote": "Monitor web traffic and user sessions with a GA-like dashboard.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "If you want to self-host PostHog, you can deploy a hobby instance in one line on Ubuntu with Docker.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "signing up for free to [PostHog Cloud] or [PostHog Cloud EU]",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "goal-tracking": {
+    "value": "yes",
+    "quote": "Test changes and measure their statistical impact on goal metrics.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "custom-events": {
+    "value": "yes",
+    "quote": "Autocapture or manually instrument event-based analytics to understand user behavior.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "revenue-tracking": {
+    "value": "yes",
+    "quote": "Track conversion, web vitals, and revenue.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "eu-data-hosting": {
+    "value": "yes",
+    "quote": "It routes to the correct data region (US or EU) when your human logs in.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "automatic-event-capture": {
+    "value": "yes",
+    "quote": "Autocapture or manually instrument event-based analytics to understand user behavior.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "retention-analysis": {
+    "value": "yes",
+    "quote": "[measuring activation] , [tracking retention] , and [capturing revenue]",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "alerts": {
+    "value": "yes",
+    "quote": "Track errors, get alerts, and resolve issues to improve your product.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "data-export": {
+    "value": "yes",
+    "quote": "batch export large amounts to your warehouse.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "programmatic-data-api": {
+    "value": "yes",
+    "quote": "Build custom API endpoints powered by your PostHog data.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "raw-data-querying": {
+    "value": "yes",
+    "quote": "Analyze your data with visualizations or SQL.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "docker-installation": {
+    "value": "yes",
+    "quote": "you can deploy a hobby instance in one line on Ubuntu with Docker.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "events-api": {
+    "value": "yes",
+    "quote": "You can also install our [JavaScript web snippet] , one of [our SDKs] , or use [our API]",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "software-development-kits": {
+    "value": "yes",
+    "quote": "We have SDKs and libraries for popular languages and frameworks",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "wordpress-integration": {
+    "value": "yes",
+    "quote": "we have docs and guides for [Go] , [.NET/C#] , [Django] , [Angular] , [WordPress]",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "session-replay": {
+    "value": "yes",
+    "quote": "Watch real user sessions from your website or mobile app to diagnose issues",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "heatmaps": {
+    "value": "yes",
+    "quote": "See where users click, scroll, and move on your site.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "web-performance-monitoring": {
+    "value": "yes",
+    "quote": "Track conversion, web vitals, and revenue.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "Track errors, get alerts, and resolve issues to improve your product.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "a-b-testing": {
+    "value": "yes",
+    "quote": "Test changes and measure their statistical impact on goal metrics.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "feature-flags": {
+    "value": "yes",
+    "quote": "Safely roll out features to select users or cohorts.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "ai-data-assistant": {
+    "value": "yes",
+    "quote": "Ask your product data anything. PostHog AI builds insights, writes SQL, and finds replays for you.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "The remote MCP server is `https://mcp.posthog.com/mcp`.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "customer-messaging-tools": {
+    "value": "yes",
+    "quote": "Run customer support with a chat widget and a unified inbox",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "logs-or-traces": {
+    "value": "yes",
+    "quote": "Ingest, search, and analyze log data alongside the rest of your product data.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "llm-app-monitoring": {
+    "value": "yes",
+    "quote": "Capture traces, generations, latency, and cost for your LLM-powered app.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md"
+   },
+   "official-support-channels": {
+    "value": "partial",
+    "quote": "We _do not_ provide customer support or offer guarantees for open source deployments.",
+    "source": "https://github.com/PostHog/posthog/blob/91bf421c3992a75773e7b2a5194978f76b57fa22/README.md",
+    "second_check": true
+   }
+  },
+  "umami-software/umami": {
+   "web-traffic-dashboard": {
+    "value": "yes",
+    "quote": "Umami is an open-source web and product analytics platform.",
+    "source": "https://github.com/umami-software/umami/blob/71b7be542490e6b7b342e4cf6873af592fbc1833/README.md"
+   },
+   "cookieless-tracking": {
+    "value": "yes",
+    "quote": "privacy-first analytics — no cookies, self-hosted or in the cloud.",
+    "source": "https://github.com/umami-software/umami/blob/71b7be542490e6b7b342e4cf6873af592fbc1833/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "no cookies, self-hosted or in the cloud.",
+    "source": "https://github.com/umami-software/umami/blob/71b7be542490e6b7b342e4cf6873af592fbc1833/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "no cookies, self-hosted or in the cloud.",
+    "source": "https://github.com/umami-software/umami/blob/71b7be542490e6b7b342e4cf6873af592fbc1833/README.md"
+   },
+   "retention-analysis": {
+    "value": "yes",
+    "quote": "Understand acquisition, behavior, conversion, and retention with privacy-first analytics",
+    "source": "https://github.com/umami-software/umami/blob/71b7be542490e6b7b342e4cf6873af592fbc1833/README.md"
+   },
+   "docker-installation": {
+    "value": "yes",
+    "quote": "Umami provides Docker images as well as a Docker compose file for easy deployment.",
+    "source": "https://github.com/umami-software/umami/blob/71b7be542490e6b7b342e4cf6873af592fbc1833/README.md"
+   }
+  },
+  "plausible/analytics": {
+   "web-traffic-dashboard": {
+    "value": "yes",
+    "quote": "All key insights are on a single page, with no training required.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "cookieless-tracking": {
+    "value": "yes",
+    "quote": "no cookies or persistent identifiers are used.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Available in managed cloud or self-hosted community edition.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "Available in managed cloud or self-hosted community edition.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "imports-past-analytics-data": {
+    "value": "yes",
+    "quote": "Import your historical Google Analytics stats and continue where you left off.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "campaign-tracking": {
+    "value": "yes",
+    "quote": "Familiar metrics, campaign tracking and Search Console integration.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "goal-tracking": {
+    "value": "yes",
+    "quote": "Track goals, conversions, revenue attribution and funnels using custom events and dimensions.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "custom-events": {
+    "value": "yes",
+    "quote": "Track goals, conversions, revenue attribution and funnels using custom events and dimensions.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "real-time-view": {
+    "value": "yes",
+    "quote": "Monitor live traffic and understand what’s happening on your site as it happens.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "google-search-console-data": {
+    "value": "yes",
+    "quote": "Integrate with Google Search Console to get accurate keyword data directly in your dashboard.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "funnel-analysis": {
+    "value": "yes",
+    "quote": "Track goals, conversions, revenue attribution and funnels using custom events and dimensions.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "revenue-tracking": {
+    "value": "yes",
+    "quote": "Track goals, conversions, revenue attribution and funnels using custom events and dimensions.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "no-personal-data-stored": {
+    "value": "yes",
+    "quote": "No personal data or IP addresses are stored",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "privacy-law-compliance": {
+    "value": "yes",
+    "quote": "Fully compliant with GDPR, CCPA and PECR.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "eu-data-hosting": {
+    "value": "yes",
+    "quote": "All visitor data is exclusively processed on EU-owned cloud infrastructure.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "lightweight-website-script": {
+    "value": "yes",
+    "quote": "Our script is [tiny] , helping your website load faster.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "automatic-event-capture": {
+    "value": "yes",
+    "quote": "Turn on codeless tracking for outbound link clicks, form completions, file downloads and 404 error pages.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "email-reports": {
+    "value": "yes",
+    "quote": "Get weekly or monthly reports via email or Slack",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "alerts": {
+    "value": "yes",
+    "quote": "including traffic spike/drop notifications.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "shareable-dashboards": {
+    "value": "yes",
+    "quote": "share dashboards publicly or with anyone using a simple link.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "team-access-controls": {
+    "value": "yes",
+    "quote": "[Invite team members] with role-based access",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "data-export": {
+    "value": "yes",
+    "quote": "export your stats using the stats API or CSV.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "programmatic-data-api": {
+    "value": "yes",
+    "quote": "export your stats using the stats API or CSV.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "raw-data-querying": {
+    "value": "yes",
+    "quote": "You can take the data directly from the ClickHouse database.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "events-api": {
+    "value": "yes",
+    "quote": "You can also send events directly to our [events API]",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "bot-filtering": {
+    "value": "yes",
+    "quote": "Our algorithm detects and excludes non-human traffic patterns.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "public-demo": {
+    "value": "yes",
+    "quote": "Live Demo |",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   },
+   "official-support-channels": {
+    "value": "yes",
+    "quote": "Real support delivered by real human beings who build and maintain Plausible.",
+    "source": "https://github.com/plausible/analytics/blob/3716c609063755236239479e92321ab0ef5f147b/README.md"
+   }
+  },
+  "matomo-org/matomo": {
+   "web-traffic-dashboard": {
+    "value": "yes",
+    "quote": "We believe in liberating Web Analytics, providing a free platform for simple and advanced analytics.",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "software program that you download and install on your own webserver.",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "you can use our Matomo Cloud service (21 day free trial)",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   },
+   "campaign-tracking": {
+    "value": "yes",
+    "quote": "E-commerce Tracking, Goal tracking, Campaign tracking,",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   },
+   "goal-tracking": {
+    "value": "yes",
+    "quote": "E-commerce Tracking, Goal tracking, Campaign tracking,",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   },
+   "real-time-view": {
+    "value": "yes",
+    "quote": "Email Reports, Custom Segment Editor, Geo Location, Real-time visits and maps",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   },
+   "visitor-location-reports": {
+    "value": "yes",
+    "quote": "Custom Segment Editor, Geo Location, Real-time visits and maps",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   },
+   "revenue-tracking": {
+    "value": "yes",
+    "quote": "Advanced Web Analytics capabilities such as E-commerce Tracking, Goal tracking",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   },
+   "configurable-privacy-controls": {
+    "value": "yes",
+    "quote": "can easily be configured to respect your visitors' privacy.",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   },
+   "segment-filtering": {
+    "value": "yes",
+    "quote": "Email Reports, Custom Segment Editor, Geo Location",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   },
+   "custom-dashboards": {
+    "value": "yes",
+    "quote": "you can fully customize your dashboard, drag and drop widgets and more.",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   },
+   "email-reports": {
+    "value": "yes",
+    "quote": "Campaign tracking, Custom Variables, Email Reports, Custom Segment Editor",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   },
+   "programmatic-data-api": {
+    "value": "yes",
+    "quote": "you can get all the statistics using the powerful Matomo Analytics API.",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   },
+   "plugin-extensions": {
+    "value": "yes",
+    "quote": "Matomo features are built inside plugins: you can add new features and remove the ones you don’t need.",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   },
+   "public-demo": {
+    "value": "yes",
+    "quote": "Check out the online demo for Matomo at [demo.matomo.cloud]",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   },
+   "official-support-channels": {
+    "value": "yes",
+    "quote": "For **Free support**, post a message in our community forums",
+    "source": "https://github.com/matomo-org/matomo/blob/d9520763eb1431ce9c62cf65edefba97747db925/README.md"
+   }
+  },
+  "rybbit-io/rybbit": {
+   "web-traffic-dashboard": {
+    "value": "yes",
+    "quote": "All key web analytics metrics including sessions, unique users, pageviews, bounce rate, session duration",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "cookieless-tracking": {
+    "value": "yes",
+    "quote": "No cookies & privacy friendly",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Deploy and manage Rybbit on your own VPS for complete control",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "**[Hosted Service] ** | The fastest way to get started",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "goal-tracking": {
+    "value": "yes",
+    "quote": "Customizable goals. retention, user journeys, and funnels dashboards",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "custom-events": {
+    "value": "yes",
+    "quote": "Custom events with JSON properties",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "real-time-view": {
+    "value": "yes",
+    "quote": "Real time dashboard",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "visitor-location-reports": {
+    "value": "yes",
+    "quote": "3 level location tracking (country -> region -> city) + advanced map visualizations",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "funnel-analysis": {
+    "value": "yes",
+    "quote": "Customizable goals. retention, user journeys, and funnels dashboards",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "segment-filtering": {
+    "value": "yes",
+    "quote": "Advanced filtering across 15+ dimensions",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "retention-analysis": {
+    "value": "yes",
+    "quote": "| **Retention Analysis** | ✅ | ✅ | ❌ | ❌ |",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "user-journey-paths": {
+    "value": "yes",
+    "quote": "| **User Journeys** | ✅ | ✅ | ❌ | ❌ |",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "individual-visitor-profiles": {
+    "value": "yes",
+    "quote": "| **User Profiles** | ✅ | ❌ | ❌ | ❌ |",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "shareable-dashboards": {
+    "value": "yes",
+    "quote": "| **Public Dashboards** | ✅ | ❌ | ✅ | ❌ |",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "team-access-controls": {
+    "value": "yes",
+    "quote": "Support for organizations and unlimited number of sites",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "multiple-websites": {
+    "value": "yes",
+    "quote": "Support for organizations and unlimited number of sites",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "session-replay": {
+    "value": "yes",
+    "quote": "| **Session Replays** | ✅ | ❌ | ❌ | ❌ |",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "| **Error Tracking** | ✅ | ❌ | ❌ | ❌ |",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   },
+   "public-demo": {
+    "value": "yes",
+    "quote": "View Live Demo - See Rybbit running on a real-life production site.",
+    "source": "https://github.com/rybbit-io/rybbit/blob/17844aae6586c70630b0f499bb3b057c8b475fa0/README.md"
+   }
+  },
+  "Openpanel-dev/openpanel": {
+   "web-traffic-dashboard": {
+    "value": "yes",
+    "quote": "Openpanel is an open-source web and product analytics platform",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "cookieless-tracking": {
+    "value": "yes",
+    "quote": "**🌍 Privacy-First**: Cookieless tracking and GDPR compliance",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "OpenPanel can be self-hosted and we have tried to make it as simple as possible.",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "real-time-view": {
+    "value": "yes",
+    "quote": "**📊 Real-time Dashboards**: Live data updates and interactive charts",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "google-search-console-data": {
+    "value": "yes",
+    "quote": "**🔌 Integrations**: Connect Google Search Console, and more to enrich your data",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "funnel-analysis": {
+    "value": "yes",
+    "quote": "**🔍 Advanced Analytics**: Funnels, cohorts, user profiles, and session history",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "revenue-tracking": {
+    "value": "yes",
+    "quote": "**💰 Revenue Tracking**: Monitor purchases, subscriptions, and LTV alongside product events",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "privacy-law-compliance": {
+    "value": "yes",
+    "quote": "Cookieless tracking and GDPR compliance",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "retention-analysis": {
+    "value": "yes",
+    "quote": "| 🔍 Funnels & cohort analysis | ✅ | ✅ | ✅* | ✅*** |",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "individual-visitor-profiles": {
+    "value": "yes",
+    "quote": "Funnels, cohorts, user profiles, and session history",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "custom-dashboards": {
+    "value": "yes",
+    "quote": "**🛠️ Custom Dashboards**: Flexible chart creation and data visualization",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "alerts": {
+    "value": "yes",
+    "quote": "**🔔 Smart Notifications**: Event and funnel-based alerts",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "programmatic-data-api": {
+    "value": "yes",
+    "quote": "**🚀 Developer-Friendly**: Comprehensive SDKs and API access",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "events-api": {
+    "value": "yes",
+    "quote": "**Fastify** - event api",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "software-development-kits": {
+    "value": "yes",
+    "quote": "📦 SDKs (Web, Swift, Kotlin, ReactNative)",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "session-replay": {
+    "value": "yes",
+    "quote": "**🎬 Session Replay**: Record and replay user sessions with privacy controls built in",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "a-b-testing": {
+    "value": "yes",
+    "quote": "**🎯 A/B Testing**: Built-in variant testing with detailed breakdowns",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "**🤖 MCP Server**: Ask Claude, Cursor, or any MCP client about your users",
+    "source": "https://github.com/Openpanel-dev/openpanel/blob/a8ac25a95beb2a8deab1e5c083ab0a081329d8df/README.md"
+   }
+  },
+  "arp242/goatcounter": {
+   "web-traffic-dashboard": {
+    "value": "yes",
+    "quote": "GoatCounter is an open source web analytics platform available as a (free)",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "cookieless-tracking": {
+    "value": "yes",
+    "quote": "Identify **unique visits** without cookies using a non-identifiable hash",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "it can be self-hosted without restrictions.",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "as hosted service on [goatcounter.com][www]",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "traffic-source-reports": {
+    "value": "yes",
+    "quote": "Keep track of **referring sites** and **campaigns**.",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "campaign-tracking": {
+    "value": "yes",
+    "quote": "Keep track of **referring sites** and **campaigns**.",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "visitor-location-reports": {
+    "value": "yes",
+    "quote": "Keeps useful statistics such as **browser** information, **location**, and",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "device-reports": {
+    "value": "yes",
+    "quote": "Keeps useful statistics such as **browser** information, **location**, and",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "privacy-law-compliance": {
+    "value": "yes",
+    "quote": "doesn’t track users with unique identifiers and doesn't need a GDPR notice.",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "configurable-privacy-controls": {
+    "value": "yes",
+    "quote": "Fine-grained **control over which data is collected**.",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "lightweight-website-script": {
+    "value": "yes",
+    "quote": "adds just ~3.5K of extra data to your site.",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "data-export": {
+    "value": "yes",
+    "quote": "you can always export all data and **cancel at any time**.",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "programmatic-data-api": {
+    "value": "yes",
+    "quote": "Use the HTTP/REST API, for example from your backend server middleware.",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "choice-of-database": {
+    "value": "yes",
+    "quote": "Both SQLite and PostgreSQL are supported.",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "docker-installation": {
+    "value": "yes",
+    "quote": "GoatCounter is available on DockerHub at [arp242/goatcounter].",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "server-administration-tools": {
+    "value": "yes",
+    "quote": "A Server management page is available at *Settings → Server management*",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "events-api": {
+    "value": "yes",
+    "quote": "Use the HTTP/REST API, for example from your backend server middleware.",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "tracking-without-javascript": {
+    "value": "yes",
+    "quote": "Also has JavaScript-free \"tracking pixel\" option",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "multiple-websites": {
+    "value": "yes",
+    "quote": "To create the first site, use the wizard on http://localhost:8080 or the CLI",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "public-demo": {
+    "value": "yes",
+    "quote": "There's a live demo at [https://stats.arp242.net]",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   },
+   "accessible-interface-options": {
+    "value": "yes",
+    "quote": "**Accessibility** is a high-priority feature, and the interface works well",
+    "source": "https://github.com/arp242/goatcounter/blob/c031008a8d28c85b36708824f23b28957e7ed262/README.md"
+   }
+  },
+  "Open-Web-Analytics/Open-Web-Analytics": {
+   "web-traffic-dashboard": {
+    "value": "yes",
+    "quote": "Open Web Analytics is an open source alternative to commercial web analytics tools.",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "This repository installs the OWA Server and Javascript tracking client",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "campaign-tracking": {
+    "value": "yes",
+    "quote": "the same way `cookie_domain` and the campaign keys are",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "goal-tracking": {
+    "value": "yes",
+    "quote": "Goal events with a count mode and a value, and funnels whose steps are events",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "custom-events": {
+    "value": "yes",
+    "quote": "form interactions, errors, e-commerce and your own custom events",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "funnel-analysis": {
+    "value": "yes",
+    "quote": "Goal events with a count mode and a value, and funnels whose steps are events",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "revenue-tracking": {
+    "value": "yes",
+    "quote": "downloads, outbound links, site search, form interactions, errors, e-commerce",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "configurable-privacy-controls": {
+    "value": "yes",
+    "quote": "A year-long identifier is longer than some sites want or can justify, so the snippet",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "automatic-event-capture": {
+    "value": "yes",
+    "quote": "Events: page views, clicks, scrolls, downloads, outbound links, site search,",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "on-page-interaction-tracking": {
+    "value": "yes",
+    "quote": "page views, clicks, scrolls, downloads, outbound links, site search,",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "team-access-controls": {
+    "value": "yes",
+    "quote": "Multi-user reporting, and an extensible framework of modules",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "multiple-websites": {
+    "value": "yes",
+    "quote": "Any number of sites on one OWA Server, with a first-party JavaScript tracker",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "programmatic-data-api": {
+    "value": "yes",
+    "quote": "A REST API for administration and data access, with application passwords",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "choice-of-database": {
+    "value": "yes",
+    "quote": "MySQL 8.0.21 or later or MariaDB 10.11 or later",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "software-development-kits": {
+    "value": "yes",
+    "quote": "To add OWA tracking to any PHP application use the [OWA PHP SDK]",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "wordpress-integration": {
+    "value": "yes",
+    "quote": "To add OWA tracking to a WordPress based website install the [OWA integration plugin]",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "bot-filtering": {
+    "value": "yes",
+    "quote": "Spam and bot scoring at ingest",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "session-replay": {
+    "value": "yes",
+    "quote": "Heatmaps and session recordings (\"domstreams\")",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "heatmaps": {
+    "value": "yes",
+    "quote": "Heatmaps and session recordings (\"domstreams\")",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "form interactions, errors, e-commerce and your own custom events",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   },
+   "plugin-extensions": {
+    "value": "yes",
+    "quote": "Multi-user reporting, and an extensible framework of modules",
+    "source": "https://github.com/Open-Web-Analytics/Open-Web-Analytics/blob/26327f41532cdd665093cb47e2b1d056449e6a82/README.md"
+   }
+  },
+  "Litlyx/litlyx": {
+   "web-traffic-dashboard": {
+    "value": "yes",
+    "quote": "Litlyx automatically tracks page visits, real time users, unique visitors and much more.",
+    "source": "https://github.com/Litlyx/litlyx/blob/3881c67b9350ce96f630d69a0e7bf1f49ac95876/README.md"
+   },
+   "cookieless-tracking": {
+    "value": "yes",
+    "quote": "It is fast, modern and completely cookie free.",
+    "source": "https://github.com/Litlyx/litlyx/blob/3881c67b9350ce96f630d69a0e7bf1f49ac95876/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Self host with Docker or use our hosted cloud.",
+    "source": "https://github.com/Litlyx/litlyx/blob/3881c67b9350ce96f630d69a0e7bf1f49ac95876/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "Self host with Docker or use our hosted cloud.",
+    "source": "https://github.com/Litlyx/litlyx/blob/3881c67b9350ce96f630d69a0e7bf1f49ac95876/README.md"
+   },
+   "custom-events": {
+    "value": "yes",
+    "quote": "You can track your own custom events with Litlyx.",
+    "source": "https://github.com/Litlyx/litlyx/blob/3881c67b9350ce96f630d69a0e7bf1f49ac95876/README.md"
+   },
+   "real-time-view": {
+    "value": "yes",
+    "quote": "Litlyx automatically tracks page visits, real time users, unique visitors",
+    "source": "https://github.com/Litlyx/litlyx/blob/3881c67b9350ce96f630d69a0e7bf1f49ac95876/README.md"
+   },
+   "automatic-event-capture": {
+    "value": "yes",
+    "quote": "Once initialized, Litlyx automatically tracks page visits",
+    "source": "https://github.com/Litlyx/litlyx/blob/3881c67b9350ce96f630d69a0e7bf1f49ac95876/README.md"
+   },
+   "docker-installation": {
+    "value": "yes",
+    "quote": "Litlyx Docker images are hosted on DockerHub.",
+    "source": "https://github.com/Litlyx/litlyx/blob/3881c67b9350ce96f630d69a0e7bf1f49ac95876/README.md"
+   },
+   "events-api": {
+    "value": "yes",
+    "quote": "Use the command below to send a test event.",
+    "source": "https://github.com/Litlyx/litlyx/blob/3881c67b9350ce96f630d69a0e7bf1f49ac95876/README.md"
+   },
+   "software-development-kits": {
+    "value": "yes",
+    "quote": "You can install Litlyx using `npm`, `pnpm` or any modern package managers",
+    "source": "https://github.com/Litlyx/litlyx/blob/3881c67b9350ce96f630d69a0e7bf1f49ac95876/README.md"
+   },
+   "official-support-channels": {
+    "value": "yes",
+    "quote": "For any support, write to help@litlyx.com. We are happy to assist you.",
+    "source": "https://github.com/Litlyx/litlyx/blob/3881c67b9350ce96f630d69a0e7bf1f49ac95876/README.md"
+   }
+  },
+  "Swetrix/swetrix": {
+   "web-traffic-dashboard": {
+    "value": "yes",
+    "quote": "alongside traffic stats you get **error tracking**, **performance monitoring**",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "cookieless-tracking": {
+    "value": "yes",
+    "quote": "Swetrix] is a cookieless, GDPR-compliant analytics platform",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Prefer to run it yourself? Swetrix Community Edition (CE) ships the same core analytics",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "We handle hosting, maintenance, backups and a worldwide CDN",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "traffic-source-reports": {
+    "value": "yes",
+    "quote": "devices, traffic sources and UTM campaigns",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "campaign-tracking": {
+    "value": "yes",
+    "quote": "devices, traffic sources and UTM campaigns",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "custom-events": {
+    "value": "yes",
+    "quote": "**Custom events & properties** — track conversions, sales or any key action",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "real-time-view": {
+    "value": "yes",
+    "quote": "a small tracking snippet and a snappy real-time dashboard",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "visitor-location-reports": {
+    "value": "yes",
+    "quote": "top pages, geolocation with map view, devices",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "device-reports": {
+    "value": "yes",
+    "quote": "geolocation with map view, devices, traffic sources",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "funnel-analysis": {
+    "value": "yes",
+    "quote": "**Funnels** — visualise drop-offs and improve conversion rates.",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "privacy-law-compliance": {
+    "value": "yes",
+    "quote": "GDPR-compliant by design, no cookies, anonymised data.",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "eu-data-hosting": {
+    "value": "yes",
+    "quote": "GDPR-compliant and hosted in the EU.",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "lightweight-website-script": {
+    "value": "yes",
+    "quote": "**Lightweight script** — a small tracking snippet",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "user-journey-paths": {
+    "value": "yes",
+    "quote": "**Sessions & user flows** — understand journeys and behaviour across your site.",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "individual-visitor-profiles": {
+    "value": "yes",
+    "quote": "| User profiles / identified users | ✅ |",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "shareable-dashboards": {
+    "value": "yes",
+    "quote": "public or password-protected dashboards",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "team-access-controls": {
+    "value": "yes",
+    "quote": "invite teammates with roles, or manage access with organisations",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "data-export": {
+    "value": "yes",
+    "quote": "export to CSV and access everything via the [developer API]",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "programmatic-data-api": {
+    "value": "yes",
+    "quote": "access everything via the [developer API]",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "docker-installation": {
+    "value": "yes",
+    "quote": "Deploy the API and UI with Docker, connect ClickHouse / Redis",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "software-development-kits": {
+    "value": "yes",
+    "quote": "[`packages/tracker-js`] , the `swetrix` npm client",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "session-replay": {
+    "value": "yes",
+    "quote": "**Session replays** *(Cloud)* — replay sessions to see exactly where visitors get stuck.",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "web-performance-monitoring": {
+    "value": "yes",
+    "quote": "real-user metrics (TTFB, DNS, TLS, render) to keep pages fast",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "capture client-side errors with details and aggregated views",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "feature-flags": {
+    "value": "yes",
+    "quote": "alerts & notifications, feature flags, A/B experiments, revenue analytics",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "public-demo": {
+    "value": "yes",
+    "quote": "See the live demo »",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   },
+   "official-support-channels": {
+    "value": "yes",
+    "quote": "Premium support from the team building Swetrix",
+    "source": "https://github.com/Swetrix/swetrix/blob/488dafa30e48d56dd4f4f47c7ea93a389bfc4473/README.md"
+   }
+  },
+  "anonrig/socketkit": {
+   "revenue-tracking": {
+    "value": "yes",
+    "quote": "Provides easy to use reports such as Monthly Recurring Revenue (MRR)",
+    "source": "https://github.com/anonrig/socketkit/blob/e64aa719e059fbd679266aae3859cc64c61610a4/README.md"
+   },
+   "app-store-monitoring": {
+    "value": "yes",
+    "quote": "Track an application's reviews across different countries.",
+    "source": "https://github.com/anonrig/socketkit/blob/e64aa719e059fbd679266aae3859cc64c61610a4/README.md"
+   },
+   "alerts": {
+    "value": "yes",
+    "quote": "Can send reviews to Discord and Slack.",
+    "source": "https://github.com/anonrig/socketkit/blob/e64aa719e059fbd679266aae3859cc64c61610a4/README.md"
+   }
+  },
+  "velixio/supermetry": {
+   "web-traffic-dashboard": {
+    "value": "yes",
+    "quote": "It counts visitors, pageviews, traffic sources, goals and conversions without cookies.",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "cookieless-tracking": {
+    "value": "yes",
+    "quote": "No cookies, no fingerprinting, no raw IP addresses stored.",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Supermetry is an open-source, self-hosted server",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "An EU-hosted Cloud is open",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "imports-past-analytics-data": {
+    "value": "yes",
+    "quote": "imports from Google Analytics 4, Plausible, Matomo, Umami, Mixpanel and Amplitude",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "traffic-source-reports": {
+    "value": "yes",
+    "quote": "Breakdowns by page, entry and exit page, source, channel, UTM parameters",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "campaign-tracking": {
+    "value": "yes",
+    "quote": "source, channel, UTM parameters, country, region, city",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "goal-tracking": {
+    "value": "yes",
+    "quote": "Custom events and properties, goals, funnels, revenue",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "custom-events": {
+    "value": "yes",
+    "quote": "Custom events and properties, goals, funnels",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "real-time-view": {
+    "value": "yes",
+    "quote": "Who is on the site right now, visitors per minute",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "visitor-location-reports": {
+    "value": "yes",
+    "quote": "UTM parameters, country, region, city, language, browser",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "device-reports": {
+    "value": "yes",
+    "quote": "language, browser, operating system and device",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "funnel-analysis": {
+    "value": "yes",
+    "quote": "goals, funnels, revenue, retention cohorts, user journeys",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "revenue-tracking": {
+    "value": "yes",
+    "quote": "Revenue over time, attributed to the sources, channels and campaigns",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "eu-data-hosting": {
+    "value": "yes",
+    "quote": "An EU-hosted Cloud is open",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "configurable-privacy-controls": {
+    "value": "yes",
+    "quote": "For the strictest setup, switch the whole server to anonymous mode.",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "lightweight-website-script": {
+    "value": "yes",
+    "quote": "A new site's script is 2.7 KB gzipped",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "automatic-event-capture": {
+    "value": "yes",
+    "quote": "with outbound-link, download, form and 404 tracking on",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "on-page-interaction-tracking": {
+    "value": "yes",
+    "quote": "with outbound-link, download, form and 404 tracking on",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "segment-filtering": {
+    "value": "yes",
+    "quote": "Filters on any dimension, and saved segments.",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "retention-analysis": {
+    "value": "yes",
+    "quote": "goals, funnels, revenue, retention cohorts",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "user-journey-paths": {
+    "value": "yes",
+    "quote": "See the paths people take from any start page, step by step",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "individual-visitor-profiles": {
+    "value": "yes",
+    "quote": "A sessions explorer, an events explorer and user profiles with `identify`",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "email-reports": {
+    "value": "yes",
+    "quote": "Slack, Discord and Telegram delivery, and scheduled email reports",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "alerts": {
+    "value": "yes",
+    "quote": "Alerts with email, webhook, Slack, Discord and Telegram delivery",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "shareable-dashboards": {
+    "value": "yes",
+    "quote": "roles, two-factor sign-in, shareable links and API keys",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "team-access-controls": {
+    "value": "yes",
+    "quote": "Organizations and projects, roles, two-factor sign-in",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "multiple-websites": {
+    "value": "yes",
+    "quote": "An instance admin console for users, organizations, sites, storage",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "data-export": {
+    "value": "yes",
+    "quote": "CSV export, and scheduled exports to S3-compatible storage",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "programmatic-data-api": {
+    "value": "yes",
+    "quote": "A REST API and an MCP endpoint",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "docker-installation": {
+    "value": "yes",
+    "quote": "An installer sets both up with Docker",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "server-administration-tools": {
+    "value": "yes",
+    "quote": "Backup and restore commands, a protected metrics endpoint and a data health page.",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "events-api": {
+    "value": "yes",
+    "quote": "or send events from your server",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "tracking-without-javascript": {
+    "value": "yes",
+    "quote": "tracking pixels and badges for places a script cannot run",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "session-replay": {
+    "value": "yes",
+    "quote": "heatmaps with click and scroll maps, and session replay",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "heatmaps": {
+    "value": "yes",
+    "quote": "heatmaps with click and scroll maps",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "web-performance-monitoring": {
+    "value": "yes",
+    "quote": "LCP, CLS, INP, FCP and TTFB from real visitors",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "errors become issues with stack traces and releases",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "an MCP endpoint for AI assistants",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "logs-or-traces": {
+    "value": "yes",
+    "quote": "Logs, metrics and traces from OpenTelemetry (OTLP).",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "short-tracking-links": {
+    "value": "yes",
+    "quote": "Short links with UTM tags, expiry, click limits and a QR code",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   },
+   "public-demo": {
+    "value": "yes",
+    "quote": "open the [live demo] : a read-only shop dashboard, no signup",
+    "source": "https://github.com/velixio/supermetry/blob/04e07ad59e1e3fea7980d268c5adabd3b590578d/README.md"
+   }
+  },
+  "daniel31x13/open-analytics": {
+   "web-traffic-dashboard": {
+    "value": "yes",
+    "quote": "Self-hosted, accurate analytics tool for your website in a clean minimalist interface.",
+    "source": "https://github.com/daniel31x13/open-analytics/blob/200808ca75f2fa68e49a8253aa418d0aea959e92/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Self-hosted, accurate analytics tool for your website",
+    "source": "https://github.com/daniel31x13/open-analytics/blob/200808ca75f2fa68e49a8253aa418d0aea959e92/README.md"
+   },
+   "traffic-source-reports": {
+    "value": "yes",
+    "quote": "Websites most users are comming from",
+    "source": "https://github.com/daniel31x13/open-analytics/blob/200808ca75f2fa68e49a8253aa418d0aea959e92/README.md"
+   },
+   "visitor-location-reports": {
+    "value": "yes",
+    "quote": "Visits by each country",
+    "source": "https://github.com/daniel31x13/open-analytics/blob/200808ca75f2fa68e49a8253aa418d0aea959e92/README.md"
+   },
+   "device-reports": {
+    "value": "yes",
+    "quote": "Most used device (Mobile/Desktop)",
+    "source": "https://github.com/daniel31x13/open-analytics/blob/200808ca75f2fa68e49a8253aa418d0aea959e92/README.md"
+   },
+   "real-time-view": {
+    "value": "yes",
+    "quote": "Current active users",
+    "source": "https://github.com/daniel31x13/open-analytics/blob/200808ca75f2fa68e49a8253aa418d0aea959e92/README.md"
+   },
+   "public-demo": {
+    "value": "yes",
+    "quote": "[Demo] (w/ fake data)",
+    "source": "https://github.com/daniel31x13/open-analytics/blob/200808ca75f2fa68e49a8253aa418d0aea959e92/README.md"
+   },
+   "cookieless-tracking": {
+    "value": "no",
+    "quote": "document.cookie = \"name=hasVisited;path=/\";",
+    "source": "https://github.com/daniel31x13/open-analytics/blob/200808ca75f2fa68e49a8253aa418d0aea959e92/README.md",
+    "second_check": true
+   },
+   "no-personal-data-stored": {
+    "value": "no",
+    "quote": "logs the following to a MongoDB database: Device Ip, User-agent",
+    "source": "https://github.com/daniel31x13/open-analytics/blob/200808ca75f2fa68e49a8253aa418d0aea959e92/README.md",
+    "second_check": true
+   }
+  },
+  "inventhq/Gobble": {
+   "cookieless-tracking": {
+    "value": "yes",
+    "quote": "Zero cookies, zero localStorage, zero fingerprinting.",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "# 2. Start tracker-core cp .env.example .env cargo run --bin tracker-core",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   },
+   "campaign-tracking": {
+    "value": "yes",
+    "quote": "**Ad attribution** — reads `ad_click_id` from the URL",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   },
+   "custom-events": {
+    "value": "yes",
+    "quote": "Users bring their own vocabulary through opaque `params`.",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   },
+   "real-time-view": {
+    "value": "yes",
+    "quote": "# 3. Start SSE gateway (for live dashboard)",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   },
+   "automatic-event-capture": {
+    "value": "yes",
+    "quote": "**Pageviews** on load and SPA navigations (pushState/replaceState/popstate)",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   },
+   "segment-filtering": {
+    "value": "yes",
+    "quote": "# Filter events by param GET /api/events?param_key=sub1&param_value=google_search",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   },
+   "programmatic-data-api": {
+    "value": "yes",
+    "quote": "The Platform API provides generic key-value query operators",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   },
+   "events-api": {
+    "value": "yes",
+    "quote": "Generate signed/encrypted tracking URLs, postback URLs, impression pixels, and batch-send events.",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   },
+   "software-development-kits": {
+    "value": "yes",
+    "quote": "## Server-Side SDK (TypeScript)",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   },
+   "tracking-without-javascript": {
+    "value": "yes",
+    "quote": "Generate signed/encrypted tracking URLs, postback URLs, impression pixels, and batch-send events.",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   },
+   "wordpress-integration": {
+    "value": "yes",
+    "quote": "Adding the browser beacon to any site (Next.js, React, Vue, WordPress, plain HTML)",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   },
+   "bot-filtering": {
+    "value": "yes",
+    "quote": "Bot detection, CMS rate limiting, custom rules.",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "mcp-server/ # MCP server (26 tools)",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   },
+   "ai-data-assistant": {
+    "value": "yes",
+    "quote": "vivgrid-tools/ # Vivgrid AI chat integration",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   },
+   "short-tracking-links": {
+    "value": "yes",
+    "quote": "Naked link registry — `tu_id` → destination mapping stored in Turso",
+    "source": "https://github.com/inventhq/Gobble/blob/71dbf04d17f276e7ce1583187f5fc93a41f72fcc/README.md"
+   }
+  }
+ }
+}

@@ -1,0 +1,1715 @@
+{
+ "software": "opencode",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "reads-opencode-configuration",
+   "name": "Reads OpenCode configuration",
+   "group": "Switching over"
+  },
+  {
+   "id": "imports-past-session-history",
+   "name": "Imports past session history",
+   "group": "Switching over"
+  },
+  {
+   "id": "many-model-providers",
+   "name": "Many model providers",
+   "group": "Models"
+  },
+  {
+   "id": "local-or-custom-models",
+   "name": "Local or custom models",
+   "group": "Models"
+  },
+  {
+   "id": "subscription-account-sign-in",
+   "name": "Subscription account sign-in",
+   "group": "Models"
+  },
+  {
+   "id": "terminal-interface",
+   "name": "Terminal interface",
+   "group": "Interface"
+  },
+  {
+   "id": "mcp-support",
+   "name": "MCP support",
+   "group": "Extensions"
+  },
+  {
+   "id": "plugin-support",
+   "name": "Plugin support",
+   "group": "Extensions"
+  },
+  {
+   "id": "agent-skills",
+   "name": "Agent skills",
+   "group": "Extensions"
+  },
+  {
+   "id": "custom-agents",
+   "name": "Custom agents",
+   "group": "Extensions"
+  },
+  {
+   "id": "custom-slash-commands",
+   "name": "Custom slash commands",
+   "group": "Extensions"
+  },
+  {
+   "id": "plan-mode",
+   "name": "Plan mode",
+   "group": "Agent tools"
+  },
+  {
+   "id": "subagents",
+   "name": "Subagents",
+   "group": "Agent tools"
+  },
+  {
+   "id": "edits-project-files",
+   "name": "Edits project files",
+   "group": "Agent tools"
+  },
+  {
+   "id": "runs-shell-commands",
+   "name": "Runs shell commands",
+   "group": "Agent tools"
+  },
+  {
+   "id": "permission-prompts",
+   "name": "Permission prompts",
+   "group": "Sessions and safety"
+  },
+  {
+   "id": "undo-file-edits",
+   "name": "Undo file edits",
+   "group": "Sessions and safety"
+  },
+  {
+   "id": "language-server-support",
+   "name": "Language server support",
+   "group": "Agent tools"
+  },
+  {
+   "id": "saved-session-history",
+   "name": "Saved session history",
+   "group": "Sessions and safety"
+  },
+  {
+   "id": "context-compaction",
+   "name": "Context compaction",
+   "group": "Sessions and safety"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Interface"
+  },
+  {
+   "id": "web-interface",
+   "name": "Web interface",
+   "group": "Interface"
+  },
+  {
+   "id": "editor-integration-through-acp",
+   "name": "Editor integration through ACP",
+   "group": "Extensions"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "runs-on-macos",
+   "name": "Runs on macOS",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "one-shot-command-runs",
+   "name": "One-shot command runs",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "http-api-server",
+   "name": "HTTP API server",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "connects-to-running-server",
+   "name": "Connects to running server",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "git-integration",
+   "name": "Git integration",
+   "group": "Agent tools"
+  },
+  {
+   "id": "diff-viewer",
+   "name": "Diff viewer",
+   "group": "Interface"
+  },
+  {
+   "id": "fork-sessions",
+   "name": "Fork sessions",
+   "group": "Sessions and safety"
+  },
+  {
+   "id": "resumes-interrupted-tasks",
+   "name": "Resumes interrupted tasks",
+   "group": "Sessions and safety"
+  },
+  {
+   "id": "session-export",
+   "name": "Session export",
+   "group": "Sessions and safety"
+  },
+  {
+   "id": "project-memory",
+   "name": "Project memory",
+   "group": "Agent tools"
+  },
+  {
+   "id": "token-cost-tracking",
+   "name": "Token cost tracking",
+   "group": "Models"
+  },
+  {
+   "id": "model-picker",
+   "name": "Model picker",
+   "group": "Models"
+  },
+  {
+   "id": "reasoning-effort-control",
+   "name": "Reasoning effort control",
+   "group": "Models"
+  },
+  {
+   "id": "stores-provider-credentials",
+   "name": "Stores provider credentials",
+   "group": "Models"
+  },
+  {
+   "id": "web-search",
+   "name": "Web search",
+   "group": "Agent tools"
+  },
+  {
+   "id": "code-search-tools",
+   "name": "Code search tools",
+   "group": "Agent tools"
+  },
+  {
+   "id": "background-tasks",
+   "name": "Background tasks",
+   "group": "Agent tools"
+  },
+  {
+   "id": "todo-lists",
+   "name": "Todo lists",
+   "group": "Agent tools"
+  },
+  {
+   "id": "agent-asks-questions",
+   "name": "Agent asks questions",
+   "group": "Agent tools"
+  },
+  {
+   "id": "auto-approve-mode-with-guardrails",
+   "name": "Auto-approve mode with guardrails",
+   "group": "Sessions and safety"
+  },
+  {
+   "id": "command-sandbox",
+   "name": "Command sandbox",
+   "group": "Sessions and safety"
+  },
+  {
+   "id": "browser-automation",
+   "name": "Browser automation",
+   "group": "Agent tools"
+  },
+  {
+   "id": "configurable-settings",
+   "name": "Configurable settings",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "self-update",
+   "name": "Self-update",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "single-binary-install",
+   "name": "Single binary install",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "keyboard-shortcuts",
+   "name": "Keyboard shortcuts",
+   "group": "Interface"
+  },
+  {
+   "id": "color-themes",
+   "name": "Color themes",
+   "group": "Interface"
+  },
+  {
+   "id": "image-or-voice-input",
+   "name": "Image or voice input",
+   "group": "Interface"
+  },
+  {
+   "id": "file-mentions",
+   "name": "File mentions",
+   "group": "Interface"
+  },
+  {
+   "id": "rich-chat-transcript",
+   "name": "Rich chat transcript",
+   "group": "Interface"
+  },
+  {
+   "id": "visual-output-previews",
+   "name": "Visual output previews",
+   "group": "Interface"
+  },
+  {
+   "id": "split-pane-workspace",
+   "name": "Split pane workspace",
+   "group": "Interface"
+  },
+  {
+   "id": "task-notifications",
+   "name": "Task notifications",
+   "group": "Interface"
+  },
+  {
+   "id": "runs-on-android",
+   "name": "Runs on Android",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "multiple-interface-languages",
+   "name": "Multiple interface languages",
+   "group": "Interface"
+  }
+ ],
+ "answers": {
+  "mistqkw/cl0udly-mobile": {
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "GitHub Copilot, a key for any provider OpenCode supports, or your own server",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "local-or-custom-models": {
+    "value": "yes",
+    "quote": "your own server: Ollama, vLLM, LM Studio or anything that speaks the OpenAI or Anthropic API",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "subscription-account-sign-in": {
+    "value": "yes",
+    "quote": "OpenCode Zen and Go, the free models, GitHub Copilot",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "through an MCP server the app gives the agent",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "agent-skills": {
+    "value": "yes",
+    "quote": "Skills are ordinary `SKILL.md` folders, so the ones from Claude or ChatGPT import as they are",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "custom-agents": {
+    "value": "yes",
+    "quote": "Helpers with their own name, role and model work in parallel as OpenCode subagents",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "Helpers with their own name, role and model work in parallel as OpenCode subagents",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "The agent writes and runs code, builds sites you can open right away",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Every command, diff and thought is one tap away, command output shows while it runs",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "permission-prompts": {
+    "value": "yes",
+    "quote": "Progress can show on the lock screen with Allow and Deny right there.",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "undo-file-edits": {
+    "value": "yes",
+    "quote": "after a task you keep or undo each edited file",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "connects-to-running-server": {
+    "value": "yes",
+    "quote": "Scan a QR code to connect to OpenCode on your computer",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "git-integration": {
+    "value": "yes",
+    "quote": "The agent can clone, commit, push and open pull requests as you",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "diff-viewer": {
+    "value": "yes",
+    "quote": "Every command, diff and thought is one tap away",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "resumes-interrupted-tasks": {
+    "value": "yes",
+    "quote": "the chat offers to continue, or the task continues by itself when the server is back",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "project-memory": {
+    "value": "yes",
+    "quote": "The agent keeps what it learns about you in markdown files, sorted by topic",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "token-cost-tracking": {
+    "value": "yes",
+    "quote": "The 5-hour, weekly and monthly limits, and what fills the context window",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "model-picker": {
+    "value": "yes",
+    "quote": "Pick a model and start a chat.",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "agent-asks-questions": {
+    "value": "yes",
+    "quote": "When the agent asks something, a card pops up with numbered answers",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "The new look is calm and paper-colored in light and dark",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "image-or-voice-input": {
+    "value": "yes",
+    "quote": "your own answer by text or voice",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "rich-chat-transcript": {
+    "value": "yes",
+    "quote": "line, bar and pie charts, math plots and SVG pictures are drawn right in the reply",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "visual-output-previews": {
+    "value": "yes",
+    "quote": "Sites the agent builds open in a live preview that reloads on every edit.",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "task-notifications": {
+    "value": "yes",
+    "quote": "Progress can show on the lock screen with Allow and Deny right there.",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "runs-on-android": {
+    "value": "yes",
+    "quote": "cl0udly runs a full OpenCode server on your Android phone.",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "English, Russian and Brazilian Portuguese.",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "Each tool can be turned off.",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   },
+   "self-update": {
+    "value": "yes",
+    "quote": "Later updates arrive inside the app.",
+    "source": "https://github.com/mistqkw/cl0udly-mobile/blob/511129022be8df51aef4860e67dfcc5724c9fbfd/README.md"
+   }
+  },
+  "ChrisFeldmeier/OpenCodeRust": {
+   "reads-opencode-configuration": {
+    "value": "yes",
+    "quote": "Configuration is merged from the following paths in priority order (searched upward): - `opencode.jsonc`",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "**Model support:** Multiple providers, agent mode switching",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "`tui` – Start interactive terminal UI",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "MCP/LSP integration, and plugin extensions",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "Plugin bridge (including TS plugins), MCP, LSP",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "Built-in read/write/edit, shell, patch, and related tools",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Built-in read/write/edit, shell, patch, and related tools",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "language-server-support": {
+    "value": "yes",
+    "quote": "`crates/opencode-lsp` – LSP support",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "saved-session-history": {
+    "value": "yes",
+    "quote": "**Sessions:** Create, continue, fork sessions; import/export",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "`web` – Start headless server and open web UI",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "editor-integration-through-acp": {
+    "value": "yes",
+    "quote": "`acp` – Start ACP server",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "one-shot-command-runs": {
+    "value": "yes",
+    "quote": "`run` – Run a single message",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "http-api-server": {
+    "value": "yes",
+    "quote": "`serve` – Start HTTP server",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "connects-to-running-server": {
+    "value": "yes",
+    "quote": "`attach` – Attach to a running server",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "fork-sessions": {
+    "value": "yes",
+    "quote": "Create, continue, fork sessions; import/export",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "session-export": {
+    "value": "yes",
+    "quote": "`export` / `import` – Export/import sessions",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "token-cost-tracking": {
+    "value": "yes",
+    "quote": "`stats` – Token/cost statistics",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "stores-provider-credentials": {
+    "value": "yes",
+    "quote": "`auth` – Credential management",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "Configuration is merged from the following paths in priority order",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "self-update": {
+    "value": "yes",
+    "quote": "`upgrade` / `uninstall` – Upgrade and uninstall",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   },
+   "git-integration": {
+    "value": "yes",
+    "quote": "`github` / `pr` – GitHub-related features",
+    "source": "https://github.com/ChrisFeldmeier/OpenCodeRust/blob/618c4b920c52af19231ce93ec5259afc2f40185a/README.md"
+   }
+  },
+  "Blankeos/crabcode": {
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "**Multiple Model Support** - Works w/ the same models.dev support.",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "local-or-custom-models": {
+    "value": "yes",
+    "quote": "Ollama Local CLI connections works out-of-the-box.",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "subscription-account-sign-in": {
+    "value": "yes",
+    "quote": "**openai** (both API key and OAuth, thank you OpenAI for supporting OSS harnesses!)",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "**Terminal UI (TUI)** - Beautiful, responsive interface built with [ratatui]",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "custom-agents": {
+    "value": "yes",
+    "quote": "agents with Shift+Tab, and custom agents.",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "custom-slash-commands": {
+    "value": "yes",
+    "quote": "`/connect`, `/models`, `/exit` + custom commands.",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "plan-mode": {
+    "value": "yes",
+    "quote": "**PLAN** - Read-only analysis and planning agent.",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "Full access implementation agent. Best for writing code, implementing features, and making changes.",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "saved-session-history": {
+    "value": "yes",
+    "quote": "**Session Management** - Create and manage multiple chat sessions",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Personal remote usage + Browser client equivalent.",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "editor-integration-through-acp": {
+    "value": "yes",
+    "quote": "Run `crabcode acp` from compatible editors.",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "brew install blankeos/tap/crabcode # Homebrew (macOS/Linux)",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "brew install blankeos/tap/crabcode # Homebrew (macOS/Linux)",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "git-integration": {
+    "value": "yes",
+    "quote": "Fetch and checkout a GitHub pull request as `pr/ `, then start Crabcode",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "model-picker": {
+    "value": "yes",
+    "quote": "Chat, switch models, agents",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "reasoning-effort-control": {
+    "value": "yes",
+    "quote": "When switching models, you can press `⇆` to change thinking efforts.",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "stores-provider-credentials": {
+    "value": "yes",
+    "quote": "Your credentials are stored in crabcode's state directory",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "self-update": {
+    "value": "yes",
+    "quote": "Detects how you installed (brew / npm / bun / cargo / install.sh) and upgrades in place",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Which-key-like shortcuts using ctrl-x (+ a lot more shortcuts than OpenCode).",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "works out of the box w/ opencode themes",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "image-or-voice-input": {
+    "value": "yes",
+    "quote": "[x] Image inputs",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "task-notifications": {
+    "value": "yes",
+    "quote": "Sounds, desktop notifications, and terminal alert signals are built in.",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "Copy on select is disabled by default.",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md"
+   },
+   "reads-opencode-configuration": {
+    "value": "partial",
+    "quote": "works out of the box w/ opencode themes, every UX, and some existing configs",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md",
+    "second_check": true
+   },
+   "plugin-support": {
+    "value": "no",
+    "quote": "No plugin ecosystem (If I think it's worth building, just make it built-in",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md",
+    "second_check": true
+   },
+   "desktop-app": {
+    "value": "no",
+    "quote": "No desktop app",
+    "source": "https://github.com/Blankeos/crabcode/blob/60c48ad240e7ea87af4f43e35f4f9b240a6b07f2/README.md",
+    "second_check": true
+   }
+  },
+  "Reliary/ocserve": {
+   "reads-opencode-configuration": {
+    "value": "yes",
+    "quote": "your existing `~/.config/opencode/opencode.json`, auth, and model cache.",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "imports-past-session-history": {
+    "value": "yes",
+    "quote": "ocserve import --source ~/.local/share/opencode/opencode.db",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "commands, shells, todos, search, files, MCP, plugins",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "v2 plugins work, in both authoring shapes (promise and Effect).",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "agent-skills": {
+    "value": "yes",
+    "quote": "`command.transform` and `skill.transform` change both the served list",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "custom-slash-commands": {
+    "value": "yes",
+    "quote": "`command.transform` and `skill.transform` change both the served list",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Windows** runs the server, the shell tool, the terminal routes",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "permission-prompts": {
+    "value": "yes",
+    "quote": "prompts and the agent loop, tools, permissions, questions",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "undo-file-edits": {
+    "value": "yes",
+    "quote": "git diff browsing (`/vcs/*`), and snapshots with real revert.",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "saved-session-history": {
+    "value": "yes",
+    "quote": "sessions and messages with cursor paging",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "ocserve serves the opencode web app itself",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "**macOS** builds and runs.",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Linux x86_64 and aarch64 (glibc) are the published artifacts",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "http-api-server": {
+    "value": "yes",
+    "quote": "It serves the same HTTP and SSE API",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "git-integration": {
+    "value": "yes",
+    "quote": "git diff browsing (`/vcs/*`), and snapshots with real revert.",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "diff-viewer": {
+    "value": "yes",
+    "quote": "git diff browsing (`/vcs/*`)",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "todo-lists": {
+    "value": "yes",
+    "quote": "commands, shells, todos, search, files, MCP",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "agent-asks-questions": {
+    "value": "yes",
+    "quote": "tools, permissions, questions,",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "`ocserve doctor --env` prints every `OCSERVE_*` variable, its default",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "Download a checksum-verified tarball (no toolchain, no build)",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md"
+   },
+   "subscription-account-sign-in": {
+    "value": "no",
+    "quote": "provider OAuth login",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md",
+    "second_check": true
+   },
+   "runs-on-windows": {
+    "value": "partial",
+    "quote": "Not yet done on Windows: path normalization beyond the handle-based containment",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md",
+    "second_check": true
+   },
+   "web-search": {
+    "value": "partial",
+    "quote": "two websearch providers behind `D-WEBSEARCH-PARTIAL` (Tavily and Exa work)",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md",
+    "second_check": true
+   },
+   "background-tasks": {
+    "value": "no",
+    "quote": "`task` background mode (the tool runs foreground)",
+    "source": "https://github.com/Reliary/ocserve/blob/22badca606ac3caefef40ea94ea05a13b52b0af5/README.md",
+    "second_check": true
+   }
+  },
+  "sphinxid/ocd": {
+   "reads-opencode-configuration": {
+    "value": "yes",
+    "quote": "it reads your `opencode.json`, `.opencode/`, `~/.config/opencode`, sessions, credentials, plugins",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "imports-past-session-history": {
+    "value": "yes",
+    "quote": "git and worktrees, Mercurial, the desktop browser attachment, `--wizard`, v1 history import",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "all chat providers and sign-in methods",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "subscription-account-sign-in": {
+    "value": "yes",
+    "quote": "API keys, OAuth, ChatGPT, GitHub Copilot (Auto tiers included), the Google AI Ultra plan",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "ocd # open the TUI in the current project",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "MCP servers (MCP skills included)",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "agent-skills": {
+    "value": "yes",
+    "quote": "agents/commands/skills, config and policies",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "custom-agents": {
+    "value": "yes",
+    "quote": "agents/commands/skills, config and policies",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "custom-slash-commands": {
+    "value": "yes",
+    "quote": "agents/commands/skills, config and policies",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "Code Mode agents and `wait`, subagent join",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "permission-prompts": {
+    "value": "yes",
+    "quote": "Sessions and history, the agent loop, permissions, built-in tools",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "saved-session-history": {
+    "value": "yes",
+    "quote": "Sessions and history, the agent loop, permissions",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "context-compaction": {
+    "value": "yes",
+    "quote": "`/goal`, session warming, background compaction",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "ocd serve # HTTP API and web UI in the foreground",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "editor-integration-through-acp": {
+    "value": "yes",
+    "quote": "the editor integration (ACP)",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "| Windows x86_64 | Download the `.zip` from [Releases] |",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "| macOS | Apple silicon |",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "| Linux x86_64 and ARM64 | glibc 2.17 or newer",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "one-shot-command-runs": {
+    "value": "yes",
+    "quote": "ocd run \"explain this repo\" -m provider/model",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "http-api-server": {
+    "value": "yes",
+    "quote": "ocd serve # HTTP API and web UI in the foreground",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "connects-to-running-server": {
+    "value": "yes",
+    "quote": "keeps running after you quit, like upstream's, so later runs connect",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "git-integration": {
+    "value": "yes",
+    "quote": "git and worktrees, Mercurial",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "stores-provider-credentials": {
+    "value": "yes",
+    "quote": "ocd auth login # sign in to a provider",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "self-update": {
+    "value": "yes",
+    "quote": "It upgrades itself from its own releases with `ocd upgrade`.",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "**One self-contained binary:** TUI, server and web UI.",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "rich-chat-transcript": {
+    "value": "yes",
+    "quote": "the full TUI (Markdown math and Mermaid diagrams included)",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "task-notifications": {
+    "value": "yes",
+    "quote": "push notifications for the mobile apps",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md"
+   },
+   "plugin-support": {
+    "value": "partial",
+    "quote": "TUI plugins, the voice endpoints",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md",
+    "second_check": true
+   },
+   "resumes-interrupted-tasks": {
+    "value": "partial",
+    "quote": "Code Mode scripts resume after a restart by replay rather than from a snapshot",
+    "source": "https://github.com/sphinxid/ocd/blob/c4366cef2693d5b3debad13e62652e3d2f451fe5/README.md",
+    "second_check": true
+   }
+  },
+  "vakandi/opencode-rust": {
+   "reads-opencode-configuration": {
+    "value": "yes",
+    "quote": "Global default: `~/.config/opencode/opencode.json[c]`.",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "**Providers** — multi-provider with routing, reasoning-effort control",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "opr # interactive TUI",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "3 servers start in ~4 s and 77 tools are exposed to agents.",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "**Extensibility** — TypeScript plugin bridge, MCP stdio + HTTP, LSP",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "custom-agents": {
+    "value": "yes",
+    "quote": "Additional agents are defined in your config.",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "plan-mode": {
+    "value": "yes",
+    "quote": "**plan** — read-only agent for analysis and code exploration",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "tools actually run and awaited subagents complete",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "`run` is verified against a real `bash` tool through the real session engine.",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "permission-prompts": {
+    "value": "yes",
+    "quote": "**Permissions** — per-path scoping; last matching rule wins",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "language-server-support": {
+    "value": "yes",
+    "quote": "Sessions, tool execution, MCP, LSP and a TypeScript plugin bridge",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "saved-session-history": {
+    "value": "yes",
+    "quote": "**Sessions** — create, continue, fork, import/export, parent/child links",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "**Interaction modes** — TUI (default), `run`, HTTP server, Web, ACP",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "editor-integration-through-acp": {
+    "value": "yes",
+    "quote": "**Interaction modes** — TUI (default), `run`, HTTP server, Web, ACP",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "### npm — Linux, macOS, Windows",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "### Homebrew — macOS and Linux",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "### npm — Linux, macOS, Windows",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "one-shot-command-runs": {
+    "value": "yes",
+    "quote": "opr run \"check this repo for risks\" # one prompt, runs to completion",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "http-api-server": {
+    "value": "yes",
+    "quote": "opr serve --port 3000 # HTTP server",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "connects-to-running-server": {
+    "value": "yes",
+    "quote": "tui attach run serve web acp models",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "fork-sessions": {
+    "value": "yes",
+    "quote": "**Sessions** — create, continue, fork, import/export",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "session-export": {
+    "value": "yes",
+    "quote": "**Sessions** — create, continue, fork, import/export",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "reasoning-effort-control": {
+    "value": "yes",
+    "quote": "multi-provider with routing, reasoning-effort control, streaming tool calls",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "background-tasks": {
+    "value": "yes",
+    "quote": "A turn that spawned a subagent, a team, or a background task",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Built-in agents are switched with `Tab`",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   },
+   "rich-chat-transcript": {
+    "value": "yes",
+    "quote": "`render_messages` builds a single `Paragraph` across the whole messages area",
+    "source": "https://github.com/vakandi/opencode-rust/blob/f42f20151f8eccefe4d2ea92f55955b7ee9e3ff1/README.md"
+   }
+  },
+  "iant4093/TruongCode": {
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "**Models** include Anthropic, OpenAI, and compatible providers, with saved favorites and reasoning presets.",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "Plan, edit, and review code with AI agents on macOS and Windows, from the desktop or your terminal.",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "Model catalog in `config`, LSP diagnostics, MCP servers",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "ask a question, review proposed changes, or hand part of a task to another agent.",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "or edit files and run commands with your permission.",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "or edit files and run commands with your permission.",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "permission-prompts": {
+    "value": "yes",
+    "quote": "edit files and run commands with your permission.",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "undo-file-edits": {
+    "value": "yes",
+    "quote": "**Review** shows diffs and lets you undo edits using local Git snapshots.",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "language-server-support": {
+    "value": "yes",
+    "quote": "Model catalog in `config`, LSP diagnostics, MCP servers",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "saved-session-history": {
+    "value": "yes",
+    "quote": "**Sessions** move between the desktop and terminal with local history, search, and forks.",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "from the desktop or your terminal.",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "AI agents on macOS and Windows",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "AI agents on macOS and Windows",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "git-integration": {
+    "value": "yes",
+    "quote": "lets you undo edits using local Git snapshots.",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "diff-viewer": {
+    "value": "yes",
+    "quote": "**Review** shows diffs and lets you undo edits",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "fork-sessions": {
+    "value": "yes",
+    "quote": "with local history, search, and forks.",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "model-picker": {
+    "value": "yes",
+    "quote": "Pick a project and model, then ask a question",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "reasoning-effort-control": {
+    "value": "yes",
+    "quote": "with saved favorites and reasoning presets.",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "background-tasks": {
+    "value": "yes",
+    "quote": "**Background jobs** let you keep working while a command runs, then inspect its output.",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "self-update": {
+    "value": "yes",
+    "quote": "**Signed updates** are available in **Settings › About** on desktop and through `/update` in the terminal.",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Command palette Keyboard shortcuts",
+    "source": "https://github.com/iant4093/TruongCode/blob/8ce72641f60570cdf8d58d498ceb6319ef7567f8/README.md"
+   }
+  },
+  "arajuuri/moco": {
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "Providers: Anthropic, OpenAI (Responses and Chat Completions), Google Gemini, Amazon Bedrock, OpenRouter and other OpenAI-compatible endpoints",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "local-or-custom-models": {
+    "value": "yes",
+    "quote": "OpenRouter and other OpenAI-compatible endpoints",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "Full-screen terminal UI (ratatui), a plain line chat (`--plain`)",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "MCP servers (stdio; Streamable HTTP and OAuth are experimental)",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "agent-skills": {
+    "value": "yes",
+    "quote": "Extensibility: `AGENTS.md`, skills, custom slash commands",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "custom-slash-commands": {
+    "value": "yes",
+    "quote": "skills, custom slash commands, `@` mentions",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "todos, questions, subagents, background commands",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "It runs shell commands and edits files on your computer.",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "moco runs shell commands and edits files on your machine.",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "permission-prompts": {
+    "value": "yes",
+    "quote": "The default permission mode asks before each action.",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "undo-file-edits": {
+    "value": "yes",
+    "quote": "resume, fork, undo/redo with a diff of the working tree",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "saved-session-history": {
+    "value": "yes",
+    "quote": "Sessions that survive crashes: resume, fork, undo/redo",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "context-compaction": {
+    "value": "yes",
+    "quote": "context compaction, prompt caching",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "runs on old Intel Macs: **macOS 10.7 (Lion) through 10.14 (Mojave)**.",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "one-shot-command-runs": {
+    "value": "yes",
+    "quote": "and one-shot mode (`moco -p \"prompt\"`)",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "diff-viewer": {
+    "value": "yes",
+    "quote": "undo/redo with a diff of the working tree",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "fork-sessions": {
+    "value": "yes",
+    "quote": "Sessions that survive crashes: resume, fork, undo/redo",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "project-memory": {
+    "value": "yes",
+    "quote": "Extensibility: `AGENTS.md`, skills, custom slash commands",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "token-cost-tracking": {
+    "value": "yes",
+    "quote": "with a [models.dev] catalog and cost tracking",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "stores-provider-credentials": {
+    "value": "yes",
+    "quote": "store the key with `moco auth openai` or `moco auth google`",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "shell, webfetch, websearch, todos",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "code-search-tools": {
+    "value": "yes",
+    "quote": "Tools: read, write, edit, patch, glob, grep, shell",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "background-tasks": {
+    "value": "yes",
+    "quote": "questions, subagents, background commands",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "todo-lists": {
+    "value": "yes",
+    "quote": "webfetch, websearch, todos, questions",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "agent-asks-questions": {
+    "value": "yes",
+    "quote": "websearch, todos, questions, subagents",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "auto-approve-mode-with-guardrails": {
+    "value": "yes",
+    "quote": "ask before acting (manual) or run with guardrails (auto)",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "command-sandbox": {
+    "value": "yes",
+    "quote": "an optional macOS Seatbelt sandbox for shell commands",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "The [usage guide] covers commands, configuration, permissions, skills and MCP.",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "It is a single Rust binary with no runtime besides the system libraries",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   },
+   "file-mentions": {
+    "value": "yes",
+    "quote": "custom slash commands, `@` mentions",
+    "source": "https://github.com/arajuuri/moco/blob/ca48f8d8851334a65b64c0ffe0b5fbee50904faa/README.md"
+   }
+  },
+  "zxcnoheme/opencode-rust": {
+   "reads-opencode-configuration": {
+    "value": "yes",
+    "quote": "импорт провайдеров, моделей и скиллов из opencode.json OpenCode.",
+    "source": "https://github.com/zxcnoheme/opencode-rust/blob/f9b9e3cede5723323257cc1523091abc336b78b9/README.md"
+   },
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "каталог из 25 готовых пресетов (OpenAI, Anthropic, Groq, OpenRouter,",
+    "source": "https://github.com/zxcnoheme/opencode-rust/blob/f9b9e3cede5723323257cc1523091abc336b78b9/README.md"
+   },
+   "local-or-custom-models": {
+    "value": "yes",
+    "quote": "локальные Ollama/LM Studio и др.",
+    "source": "https://github.com/zxcnoheme/opencode-rust/blob/f9b9e3cede5723323257cc1523091abc336b78b9/README.md"
+   },
+   "agent-skills": {
+    "value": "yes",
+    "quote": "список доступных скиллов.",
+    "source": "https://github.com/zxcnoheme/opencode-rust/blob/f9b9e3cede5723323257cc1523091abc336b78b9/README.md"
+   },
+   "plan-mode": {
+    "value": "yes",
+    "quote": "**Режимы Build / Plan**: Plan — только чтение (пишущие инструменты запрещены).",
+    "source": "https://github.com/zxcnoheme/opencode-rust/blob/f9b9e3cede5723323257cc1523091abc336b78b9/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "**Агент с инструментами (tool calling)**: `read`, `write`, `edit`, `bash`",
+    "source": "https://github.com/zxcnoheme/opencode-rust/blob/f9b9e3cede5723323257cc1523091abc336b78b9/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "инструменты агента (файлы, bash, поиск, web, скиллы)",
+    "source": "https://github.com/zxcnoheme/opencode-rust/blob/f9b9e3cede5723323257cc1523091abc336b78b9/README.md"
+   },
+   "saved-session-history": {
+    "value": "yes",
+    "quote": "**Сессии на диске**: каждая сессия — JSON в `%APPDATA%\\opencode-rust\\sessions\\`",
+    "source": "https://github.com/zxcnoheme/opencode-rust/blob/f9b9e3cede5723323257cc1523091abc336b78b9/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Десктопный ИИ-агент уровня OpenCode, полностью переписанный на чистом Rust (egui).",
+    "source": "https://github.com/zxcnoheme/opencode-rust/blob/f9b9e3cede5723323257cc1523091abc336b78b9/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": ".\\target\\release\\opencode-rust.exe",
+    "source": "https://github.com/zxcnoheme/opencode-rust/blob/f9b9e3cede5723323257cc1523091abc336b78b9/README.md"
+   },
+   "code-search-tools": {
+    "value": "yes",
+    "quote": "`bash`, `grep`, `glob`, `list`, `webfetch`, `skill`.",
+    "source": "https://github.com/zxcnoheme/opencode-rust/blob/f9b9e3cede5723323257cc1523091abc336b78b9/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "**Настройки панелей и анимаций**: отступы, минимальный размер, лимит панелей,",
+    "source": "https://github.com/zxcnoheme/opencode-rust/blob/f9b9e3cede5723323257cc1523091abc336b78b9/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "**Кастомные темы**: 8 палитр с замеренным контрастом (WCAG), HEX-акцент,",
+    "source": "https://github.com/zxcnoheme/opencode-rust/blob/f9b9e3cede5723323257cc1523091abc336b78b9/README.md"
+   },
+   "rich-chat-transcript": {
+    "value": "yes",
+    "quote": "вызовы и результаты видны в ленте чата.",
+    "source": "https://github.com/zxcnoheme/opencode-rust/blob/f9b9e3cede5723323257cc1523091abc336b78b9/README.md"
+   },
+   "split-pane-workspace": {
+    "value": "yes",
+    "quote": "**Рабочие зоны**: свободный сплит панелей кнопками в заголовке (справа/снизу),",
+    "source": "https://github.com/zxcnoheme/opencode-rust/blob/f9b9e3cede5723323257cc1523091abc336b78b9/README.md"
+   }
+  },
+  "ahsansuryana/rust-opencode": {},
+  "xiaocongyu66/opencode-rust": {
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "providers/ # 12 个 provider 实现",
+    "source": "https://github.com/xiaocongyu66/opencode-rust/blob/22a2f4249a6f01fb573d0e3701e3107581ababb4/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "rsopencode # 交互式终端聊天（默认，直接输入文字）",
+    "source": "https://github.com/xiaocongyu66/opencode-rust/blob/22a2f4249a6f01fb573d0e3701e3107581ababb4/README.md"
+   },
+   "http-api-server": {
+    "value": "yes",
+    "quote": "rsopencode serve # 启动 HTTP API 服务器",
+    "source": "https://github.com/xiaocongyu66/opencode-rust/blob/22a2f4249a6f01fb573d0e3701e3107581ababb4/README.md"
+   },
+   "connects-to-running-server": {
+    "value": "yes",
+    "quote": "rsopencode api # 向服务器发请求",
+    "source": "https://github.com/xiaocongyu66/opencode-rust/blob/22a2f4249a6f01fb573d0e3701e3107581ababb4/README.md"
+   },
+   "saved-session-history": {
+    "value": "yes",
+    "quote": "会话管理（runner/store/history/compaction 等）",
+    "source": "https://github.com/xiaocongyu66/opencode-rust/blob/22a2f4249a6f01fb573d0e3701e3107581ababb4/README.md"
+   },
+   "context-compaction": {
+    "value": "yes",
+    "quote": "会话管理（runner/store/history/compaction 等）",
+    "source": "https://github.com/xiaocongyu66/opencode-rust/blob/22a2f4249a6f01fb573d0e3701e3107581ababb4/README.md"
+   },
+   "code-search-tools": {
+    "value": "yes",
+    "quote": "集成 sonar (BM25+语义)",
+    "source": "https://github.com/xiaocongyu66/opencode-rust/blob/22a2f4249a6f01fb573d0e3701e3107581ababb4/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "theme/ # 33 个主题",
+    "source": "https://github.com/xiaocongyu66/opencode-rust/blob/22a2f4249a6f01fb573d0e3701e3107581ababb4/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "config/ # 键盘映射",
+    "source": "https://github.com/xiaocongyu66/opencode-rust/blob/22a2f4249a6f01fb573d0e3701e3107581ababb4/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "config/ # 配置管理",
+    "source": "https://github.com/xiaocongyu66/opencode-rust/blob/22a2f4249a6f01fb573d0e3701e3107581ababb4/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "LANG=zh_CN.UTF-8 # 中文界面",
+    "source": "https://github.com/xiaocongyu66/opencode-rust/blob/22a2f4249a6f01fb573d0e3701e3107581ababb4/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "**二进制**: `rsopencode` (15MB, release, statically linked)",
+    "source": "https://github.com/xiaocongyu66/opencode-rust/blob/22a2f4249a6f01fb573d0e3701e3107581ababb4/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "tar xzf rsopencode-aarch64-linux.tar.gz",
+    "source": "https://github.com/xiaocongyu66/opencode-rust/blob/22a2f4249a6f01fb573d0e3701e3107581ababb4/README.md"
+   }
+  },
+  "dzshowrav/dz-harness": {
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "Connect Anthropic, OpenAI, Google Gemini, GitHub Copilot, OpenRouter, Groq, DeepSeek",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "local-or-custom-models": {
+    "value": "yes",
+    "quote": "Add API key, Ollama, or custom provider (338)",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "combining a full interactive Bubble Tea TUI",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "Native MCP (Model Context Protocol) client over stdio/HTTP JSON-RPC 2.0",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "git worktrees, and plugin update management",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "agent-skills": {
+    "value": "yes",
+    "quote": "Browse and run `SKILL.md` instructions",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "custom-agents": {
+    "value": "yes",
+    "quote": "custom Markdown agents, custom workspace slash commands",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "custom-slash-commands": {
+    "value": "yes",
+    "quote": "**47** + dynamic custom workspace `.md` commands",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "plan-mode": {
+    "value": "yes",
+    "quote": "Cycle active agent (`build` / `plan` / `explore`)",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "SKILL.md loading, and delegated subagents",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "supporting file reads, writes, exact edits, structured patches",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "regex search, shell commands, web fetch, web search",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "language-server-support": {
+    "value": "yes",
+    "quote": "Inspect warm LSP servers & diagnostics",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "saved-session-history": {
+    "value": "yes",
+    "quote": "Browse and switch between sessions",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "context-compaction": {
+    "value": "yes",
+    "quote": "Summarize & compact session context",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "a 100% offline local web console at /",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "editor-integration-through-acp": {
+    "value": "yes",
+    "quote": "ACP (Agent Client Protocol) ndjson server",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "one-shot-command-runs": {
+    "value": "yes",
+    "quote": "CLI & Scripts (dz-harness run / api / stats)",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "http-api-server": {
+    "value": "yes",
+    "quote": "Built-in HTTP v2 server with Basic Auth",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "git-integration": {
+    "value": "yes",
+    "quote": "Create and list git worktrees",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "diff-viewer": {
+    "value": "yes",
+    "quote": "Show unified or split git diff viewer",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "fork-sessions": {
+    "value": "yes",
+    "quote": "Branch current conversation into a new fork",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "session-export": {
+    "value": "yes",
+    "quote": "Export session transcript to JSON file",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "project-memory": {
+    "value": "yes",
+    "quote": "14 persistent SQLite + BM25 memory tools",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "token-cost-tracking": {
+    "value": "yes",
+    "quote": "Inspect token usage and cost breakdown",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "model-picker": {
+    "value": "yes",
+    "quote": "Select AI provider and model",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "reasoning-effort-control": {
+    "value": "yes",
+    "quote": "Pick reasoning effort (`off`/`low`/`medium`/`high`/`xhigh`/`max`)",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "stores-provider-credentials": {
+    "value": "yes",
+    "quote": "Masked API key entry saves directly to local encrypted-permission SQLite",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "shell commands, web fetch, web search, task checklists",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "code-search-tools": {
+    "value": "yes",
+    "quote": "globbing, regex search, shell commands",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "todo-lists": {
+    "value": "yes",
+    "quote": "Show/hide pinned live step checklist tray",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "agent-asks-questions": {
+    "value": "yes",
+    "quote": "task checklists, structured questions, SKILL.md loading",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "browser-automation": {
+    "value": "yes",
+    "quote": "25 pure-Go WebSocket CDP browser automation tools",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "Configure appearance, session & behavior",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "Compiled as a single 15 MB static binary with CGO_ENABLED=0",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Remap TUI keyboard shortcuts",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "cycle through 34 crafted color palettes in real time",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "image-or-voice-input": {
+    "value": "yes",
+    "quote": "Attach local file or image to next prompt",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "file-mentions": {
+    "value": "yes",
+    "quote": "Fuzzy-search project files, agents",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "rich-chat-transcript": {
+    "value": "yes",
+    "quote": "Fold or expand inline Thinking cards",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "visual-output-previews": {
+    "value": "yes",
+    "quote": "Open zoomable image/media preview viewer",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   },
+   "runs-on-android": {
+    "value": "yes",
+    "quote": "A single 15 MB static Go binary engineered from the ground up for Android Termux",
+    "source": "https://github.com/dzshowrav/dz-harness/blob/166387da7a05e2229f694b4a84a095efacad6e5e/README.md"
+   }
+  }
+ }
+}

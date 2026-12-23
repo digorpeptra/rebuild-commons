@@ -1,0 +1,1627 @@
+{
+ "software": "Linear",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "issue-tracking",
+   "name": "Issue tracking",
+   "group": "Issue tracking"
+  },
+  {
+   "id": "imports-from-other-tools",
+   "name": "Imports from other tools",
+   "group": "Issue tracking"
+  },
+  {
+   "id": "self-hosting",
+   "name": "Self-hosting",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "hosted-cloud-version",
+   "name": "Hosted cloud version",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "cycles-or-sprints",
+   "name": "Cycles or sprints",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "github-or-gitlab-integration",
+   "name": "GitHub or GitLab integration",
+   "group": "Integrations and API"
+  },
+  {
+   "id": "keyboard-first-control",
+   "name": "Keyboard-first control",
+   "group": "Issue tracking"
+  },
+  {
+   "id": "board-view",
+   "name": "Board view",
+   "group": "Issue tracking"
+  },
+  {
+   "id": "sub-issues",
+   "name": "Sub-issues",
+   "group": "Issue tracking"
+  },
+  {
+   "id": "saved-custom-views",
+   "name": "Saved custom views",
+   "group": "Issue tracking"
+  },
+  {
+   "id": "product-roadmaps",
+   "name": "Product roadmaps",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "cross-project-initiatives",
+   "name": "Cross-project initiatives",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "triage-inbox",
+   "name": "Triage inbox",
+   "group": "Issue tracking"
+  },
+  {
+   "id": "assign-issues-to-agents",
+   "name": "Assign issues to agents",
+   "group": "AI and agents"
+  },
+  {
+   "id": "mcp-server",
+   "name": "MCP server",
+   "group": "AI and agents"
+  },
+  {
+   "id": "public-api",
+   "name": "Public API",
+   "group": "Integrations and API"
+  },
+  {
+   "id": "slack-integration",
+   "name": "Slack integration",
+   "group": "Integrations and API"
+  },
+  {
+   "id": "workflow-automations",
+   "name": "Workflow automations",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "custom-statuses-or-fields",
+   "name": "Custom statuses or fields",
+   "group": "Issue tracking"
+  },
+  {
+   "id": "issue-relations",
+   "name": "Issue relations",
+   "group": "Issue tracking"
+  },
+  {
+   "id": "notifications",
+   "name": "Notifications",
+   "group": "Docs and collaboration"
+  },
+  {
+   "id": "timeline-or-gantt-view",
+   "name": "Timeline or Gantt view",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "progress-analytics",
+   "name": "Progress analytics",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "documents-or-wiki",
+   "name": "Documents or wiki",
+   "group": "Docs and collaboration"
+  },
+  {
+   "id": "comments-or-forums",
+   "name": "Comments or forums",
+   "group": "Docs and collaboration"
+  },
+  {
+   "id": "rich-text-editor",
+   "name": "Rich text editor",
+   "group": "Docs and collaboration"
+  },
+  {
+   "id": "file-attachments",
+   "name": "File attachments",
+   "group": "Docs and collaboration"
+  },
+  {
+   "id": "issue-or-project-templates",
+   "name": "Issue or project templates",
+   "group": "Issue tracking"
+  },
+  {
+   "id": "bulk-or-quick-actions",
+   "name": "Bulk or quick actions",
+   "group": "Issue tracking"
+  },
+  {
+   "id": "live-real-time-sync",
+   "name": "Live real-time sync",
+   "group": "Docs and collaboration"
+  },
+  {
+   "id": "webhooks",
+   "name": "Webhooks",
+   "group": "Integrations and API"
+  },
+  {
+   "id": "built-in-ai-assistant",
+   "name": "Built-in AI assistant",
+   "group": "AI and agents"
+  },
+  {
+   "id": "runs-coding-agents",
+   "name": "Runs coding agents",
+   "group": "AI and agents"
+  },
+  {
+   "id": "multi-agent-workflows",
+   "name": "Multi-agent workflows",
+   "group": "AI and agents"
+  },
+  {
+   "id": "configurable-agents",
+   "name": "Configurable agents",
+   "group": "AI and agents"
+  },
+  {
+   "id": "human-approval-for-agents",
+   "name": "Human approval for agents",
+   "group": "AI and agents"
+  },
+  {
+   "id": "choice-of-ai-provider",
+   "name": "Choice of AI provider",
+   "group": "AI and agents"
+  },
+  {
+   "id": "ai-writing-help",
+   "name": "AI writing help",
+   "group": "AI and agents"
+  },
+  {
+   "id": "agent-cost-tracking",
+   "name": "Agent cost tracking",
+   "group": "AI and agents"
+  },
+  {
+   "id": "container-deployment",
+   "name": "Container deployment",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "guided-server-setup",
+   "name": "Guided server setup",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "mobile-app",
+   "name": "Mobile app",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "web-or-desktop-app",
+   "name": "Web or desktop app",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "terminal-or-command-line",
+   "name": "Terminal or command line",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "single-sign-on-or-accounts",
+   "name": "Single sign-on or accounts",
+   "group": "Security and administration"
+  },
+  {
+   "id": "roles-or-private-teams",
+   "name": "Roles or private teams",
+   "group": "Security and administration"
+  },
+  {
+   "id": "audit-or-security-safeguards",
+   "name": "Audit or security safeguards",
+   "group": "Security and administration"
+  },
+  {
+   "id": "admin-settings-panel",
+   "name": "Admin settings panel",
+   "group": "Security and administration"
+  },
+  {
+   "id": "backups",
+   "name": "Backups",
+   "group": "Security and administration"
+  },
+  {
+   "id": "multiple-interface-languages",
+   "name": "Multiple interface languages",
+   "group": "Hosting and apps"
+  },
+  {
+   "id": "public-share-links",
+   "name": "Public share links",
+   "group": "Docs and collaboration"
+  },
+  {
+   "id": "team-chat",
+   "name": "Team chat",
+   "group": "Docs and collaboration"
+  },
+  {
+   "id": "meeting-notes-or-summaries",
+   "name": "Meeting notes or summaries",
+   "group": "Docs and collaboration"
+  },
+  {
+   "id": "time-or-budget-tracking",
+   "name": "Time or budget tracking",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "sdk-for-custom-apps",
+   "name": "SDK for custom apps",
+   "group": "Integrations and API"
+  },
+  {
+   "id": "nextcloud-or-xwiki-integration",
+   "name": "Nextcloud or XWiki integration",
+   "group": "Integrations and API"
+  },
+  {
+   "id": "customer-support-desk",
+   "name": "Customer support desk",
+   "group": "Beyond project tracking"
+  },
+  {
+   "id": "built-in-crm",
+   "name": "Built-in CRM",
+   "group": "Beyond project tracking"
+  },
+  {
+   "id": "hr-management",
+   "name": "HR management",
+   "group": "Beyond project tracking"
+  },
+  {
+   "id": "codebase-insights",
+   "name": "Codebase insights",
+   "group": "Beyond project tracking"
+  }
+ ],
+ "answers": {
+  "makeplane/plane": {
+   "issue-tracking": {
+    "value": "yes",
+    "quote": "open-source project management tool to track issues, run ~sprints~ cycles",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Install and run Plane on your own servers.",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "Sign up for a free account on [Plane Cloud]",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "cycles-or-sprints": {
+    "value": "yes",
+    "quote": "Maintain your team’s momentum with Cycles.",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "sub-issues": {
+    "value": "yes",
+    "quote": "Enhance organization and tracking by adding sub-properties and referencing related issues.",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "saved-custom-views": {
+    "value": "yes",
+    "quote": "Customize your workflow by creating filters to display only the most relevant issues. Save and share these views",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "product-roadmaps": {
+    "value": "yes",
+    "quote": "run ~sprints~ cycles, and manage product roadmaps without the chaos",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "issue-relations": {
+    "value": "yes",
+    "quote": "adding sub-properties and referencing related issues.",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "progress-analytics": {
+    "value": "yes",
+    "quote": "Track progress effortlessly using burn-down charts and other insightful tools.",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "documents-or-wiki": {
+    "value": "yes",
+    "quote": "Capture and organize ideas using Plane Pages",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "rich-text-editor": {
+    "value": "yes",
+    "quote": "robust rich text editor that supports file uploads",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "robust rich text editor that supports file uploads.",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "ai-writing-help": {
+    "value": "yes",
+    "quote": "Plane Pages, complete with AI capabilities and a rich text editor.",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "| Docker | [ ] | | Kubernetes | [ ] |",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "admin-settings-panel": {
+    "value": "yes",
+    "quote": "`Instance admins` can configure instance settings with [God mode]",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   }
+  },
+  "hcengineering/platform": {
+   "issue-tracking": {
+    "value": "yes",
+    "quote": "This repository includes several applications, such as Chat, Project Management, CRM, HRM, and ATS.",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "You can continue using Huly with a self-hosted setup or another hosted option.",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "The API client provides a typed interface for all Huly operations",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "sdk-for-custom-apps": {
+    "value": "yes",
+    "quote": "can be used to build integrations and custom applications.",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "This project offers a convenient method to host Huly using `docker`",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "team-chat": {
+    "value": "yes",
+    "quote": "This repository includes several applications, such as Chat, Project Management, CRM, HRM, and ATS.",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "built-in-crm": {
+    "value": "yes",
+    "quote": "This repository includes several applications, such as Chat, Project Management, CRM, HRM, and ATS.",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "hr-management": {
+    "value": "yes",
+    "quote": "This repository includes several applications, such as Chat, Project Management, CRM, HRM, and ATS.",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "backups": {
+    "value": "yes",
+    "quote": "For backup and restoration instructions, see the [backup & restore guide]",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "single-sign-on-or-accounts": {
+    "value": "yes",
+    "quote": "click the \"Sign up with password\" link at the bottom. Enter the new user's credentials",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "disabling functionalities such as password recovery and email notifications.",
+    "source": "https://github.com/hcengineering/platform/blob/a1dd19d4f7699e8b8d9e0dbeb610c7884b6255bc/README.md"
+   }
+  },
+  "opf/openproject": {
+   "issue-tracking": {
+    "value": "yes",
+    "quote": "Manage projects, portfolios, products, tasks, bugs, agile workflows, roadmaps",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "OpenProject can be self-hosted",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "Sign up for the Enterprise version, choose between cloud or on-premises",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "cycles-or-sprints": {
+    "value": "yes",
+    "quote": "[Agile boards, Kanban, Scrum, SAFe]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "github-or-gitlab-integration": {
+    "value": "yes",
+    "quote": "[Integrations: Nextcloud, XWiki, GitHub, GitLab, and more]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "board-view": {
+    "value": "yes",
+    "quote": "[Agile boards, Kanban, Scrum, SAFe]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "product-roadmaps": {
+    "value": "yes",
+    "quote": "Manage projects, portfolios, products, tasks, bugs, agile workflows, roadmaps",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "timeline-or-gantt-view": {
+    "value": "yes",
+    "quote": "[Project planning and scheduling with Gantt charts]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "documents-or-wiki": {
+    "value": "yes",
+    "quote": "[Team collaboration, wikis, forums, news]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "comments-or-forums": {
+    "value": "yes",
+    "quote": "[Team collaboration, wikis, forums, news]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "meeting-notes-or-summaries": {
+    "value": "yes",
+    "quote": "[Meeting agendas and meeting minutes]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "time-or-budget-tracking": {
+    "value": "yes",
+    "quote": "[Time tracking, cost reporting, and budgeting]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "nextcloud-or-xwiki-integration": {
+    "value": "yes",
+    "quote": "[Integrations: Nextcloud, XWiki, GitHub, GitLab, and more]",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   },
+   "web-or-desktop-app": {
+    "value": "yes",
+    "quote": "OpenProject is a web-based open source project management software",
+    "source": "https://github.com/opf/openproject/blob/aca2b06e7fbedfbb0a90cddf79705c2b6f41aa8f/README.md"
+   }
+  },
+  "croffasia/itsaplan": {
+   "issue-tracking": {
+    "value": "yes",
+    "quote": "Use it as a regular issue tracker from day one.",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "imports-from-other-tools": {
+    "value": "yes",
+    "quote": "import from Linear, Trello, and Plane",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Self-hosted on your own server, or hosted for you in It's a Plan Cloud.",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "cycles-or-sprints": {
+    "value": "yes",
+    "quote": "Cycles that time-box the work. Unfinished issues move to the next cycle",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "github-or-gitlab-integration": {
+    "value": "yes",
+    "quote": "Pull requests from GitHub, GitLab, Gitea, Forgejo, and Bitbucket.",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "board-view": {
+    "value": "yes",
+    "quote": "Kanban, table, timeline, and calendar views",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "sub-issues": {
+    "value": "yes",
+    "quote": "Subtasks, checklists, attachments, and links between issues",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "saved-custom-views": {
+    "value": "yes",
+    "quote": "Save a view as a tab with its own filters,",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "cross-project-initiatives": {
+    "value": "yes",
+    "quote": "Initiatives that track related work across projects",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "triage-inbox": {
+    "value": "yes",
+    "quote": "Requests from outside the team",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "assign-issues-to-agents": {
+    "value": "yes",
+    "quote": "Agents as project members, with their own permissions and assigned issues",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "MCP server, so an external assistant can read and change issues through the same API",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "REST API with an OpenAPI reference and API keys",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "slack-integration": {
+    "value": "yes",
+    "quote": "Notifications by email (SMTP, Resend, or Microsoft 365), Telegram, Slack, and Discord",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "workflow-automations": {
+    "value": "yes",
+    "quote": "automatic assignment when an issue moves to a state",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "custom-statuses-or-fields": {
+    "value": "yes",
+    "quote": "Configure issues per project: custom fields, labels, states, and issue types",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "issue-relations": {
+    "value": "yes",
+    "quote": "links between issues: blocks, relates, duplicates",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "Auto-archive, a notification inbox, and role-based access control",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "timeline-or-gantt-view": {
+    "value": "yes",
+    "quote": "Kanban, table, timeline, and calendar views",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "progress-analytics": {
+    "value": "yes",
+    "quote": "Project dashboards: throughput, burnup with a projected completion date, breakdown, and pulse",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "documents-or-wiki": {
+    "value": "yes",
+    "quote": "Docs: Markdown pages in a tree, with revision history",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "comments-or-forums": {
+    "value": "yes",
+    "quote": "Comment threads with replies, and @mentions of people and agents",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "Subtasks, checklists, attachments, and links between issues",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "issue-or-project-templates": {
+    "value": "yes",
+    "quote": "Project templates: save a project as a template for your team",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "bulk-or-quick-actions": {
+    "value": "yes",
+    "quote": "Quick actions on an issue, and automatic assignment when an issue moves to a state",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "Outgoing webhooks for the events you pick, with signed payloads, retries, and a delivery log",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "built-in-ai-assistant": {
+    "value": "yes",
+    "quote": "Chat with each agent, with its own history.",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "runs-coding-agents": {
+    "value": "yes",
+    "quote": "gives each task to Claude Code, Codex, Antigravity CLI,",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "multi-agent-workflows": {
+    "value": "yes",
+    "quote": "build a workflow that passes an issue from agent to agent.",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "configurable-agents": {
+    "value": "yes",
+    "quote": "Configure the model, system prompt, tools, and",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "choice-of-ai-provider": {
+    "value": "yes",
+    "quote": "Agents run on your own model keys",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "agent-cost-tracking": {
+    "value": "yes",
+    "quote": "Tokens and cost of every run, by agent, project, and model",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "deploy on [Docker] , [Coolify] or",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "guided-server-setup": {
+    "value": "yes",
+    "quote": "It picks free ports, generates the secrets, starts the whole stack in Docker",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "web-or-desktop-app": {
+    "value": "yes",
+    "quote": "| Frontend | [Next.js] App Router, SSR |",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "single-sign-on-or-accounts": {
+    "value": "yes",
+    "quote": "SSO over OIDC and SCIM · passkeys and Google sign-in",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "roles-or-private-teams": {
+    "value": "yes",
+    "quote": "Auto-archive, a notification inbox, and role-based access control",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "audit-or-security-safeguards": {
+    "value": "yes",
+    "quote": "SSO, audit log, portal",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "admin-settings-panel": {
+    "value": "yes",
+    "quote": "Instance administration: storage limits, the mail provider, and instance-wide settings",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "backups": {
+    "value": "yes",
+    "quote": "a separate database, backed up every day.",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "15 languages | English · Українська · Русский",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "public-share-links": {
+    "value": "yes",
+    "quote": "Share a view, an issue, or a document by public link, read-only and without sign-in",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "time-or-budget-tracking": {
+    "value": "yes",
+    "quote": "Timesheet and pivot table",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "customer-support-desk": {
+    "value": "yes",
+    "quote": "Help center portal for your users",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "partial",
+    "quote": "You get a ready address such as",
+    "source": "https://github.com/croffasia/itsaplan/blob/5125ed78013ee76ac49b1ac3dcc4477914c29e97/README.md",
+    "second_check": true
+   }
+  },
+  "RedPlanetHQ/tegon": {
+   "issue-tracking": {
+    "value": "yes",
+    "quote": "The dev-first issue tracking tool. Open-source, customisable and lightweight.",
+    "source": "https://github.com/RedPlanetHQ/tegon/blob/e9d07e4db7c7c162c605853f85f176337d73054a/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "🚀 [Self-hosting]",
+    "source": "https://github.com/RedPlanetHQ/tegon/blob/e9d07e4db7c7c162c605853f85f176337d73054a/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "We offer a managed cloud version of Tegon",
+    "source": "https://github.com/RedPlanetHQ/tegon/blob/e9d07e4db7c7c162c605853f85f176337d73054a/README.md"
+   },
+   "board-view": {
+    "value": "yes",
+    "quote": "Use Kanban view to track your progress",
+    "source": "https://github.com/RedPlanetHQ/tegon/blob/e9d07e4db7c7c162c605853f85f176337d73054a/README.md"
+   },
+   "sub-issues": {
+    "value": "yes",
+    "quote": "Generating sub-issues for PR reviews as soon as a PR is opened",
+    "source": "https://github.com/RedPlanetHQ/tegon/blob/e9d07e4db7c7c162c605853f85f176337d73054a/README.md"
+   },
+   "saved-custom-views": {
+    "value": "yes",
+    "quote": "Create custom views tailored to your needs",
+    "source": "https://github.com/RedPlanetHQ/tegon/blob/e9d07e4db7c7c162c605853f85f176337d73054a/README.md"
+   },
+   "triage-inbox": {
+    "value": "yes",
+    "quote": "Manage all incoming requests at one place in Triage",
+    "source": "https://github.com/RedPlanetHQ/tegon/blob/e9d07e4db7c7c162c605853f85f176337d73054a/README.md"
+   },
+   "slack-integration": {
+    "value": "yes",
+    "quote": "Creating issues directly from Slack with the 👀 emoji",
+    "source": "https://github.com/RedPlanetHQ/tegon/blob/e9d07e4db7c7c162c605853f85f176337d73054a/README.md"
+   },
+   "workflow-automations": {
+    "value": "yes",
+    "quote": "a powerful framework designed to automate repetitive tasks in issue tracking",
+    "source": "https://github.com/RedPlanetHQ/tegon/blob/e9d07e4db7c7c162c605853f85f176337d73054a/README.md"
+   },
+   "single-sign-on-or-accounts": {
+    "value": "yes",
+    "quote": "Create an account",
+    "source": "https://github.com/RedPlanetHQ/tegon/blob/e9d07e4db7c7c162c605853f85f176337d73054a/README.md"
+   }
+  },
+  "usetuff/tuff": {
+   "issue-tracking": {
+    "value": "yes",
+    "quote": "Every project has a list and a board, with labels, due dates, sub-tasks and",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "imports-from-other-tools": {
+    "value": "yes",
+    "quote": "**Import** from Asana, Jira, Linear, Plane, ClickUp, Trello, Slack and",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Run it on your own server with no limit on people or projects,",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "[usetuff.com] is Tuff as a hosted service",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "github-or-gitlab-integration": {
+    "value": "yes",
+    "quote": "Link a repository to a project. Pull requests that name a task show on it",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "board-view": {
+    "value": "yes",
+    "quote": "Every project has a list and a board",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "sub-issues": {
+    "value": "yes",
+    "quote": "with labels, due dates, sub-tasks and",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "assign-issues-to-agents": {
+    "value": "yes",
+    "quote": "Agents connect over MCP and take tasks next to everyone else.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "The MCP server is part of the app",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "a Node.js server with the REST API",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "issue-relations": {
+    "value": "yes",
+    "quote": "Arrows show what blocks what.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "**Notifications** in the app, by email, and as push in the browser.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "timeline-or-gantt-view": {
+    "value": "yes",
+    "quote": "Tasks with a start and a due date are bars on a scale of days",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "documents-or-wiki": {
+    "value": "yes",
+    "quote": "Documents, pictures, uploads and links for each project.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "The attached files, unless you keep them in a bucket",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "live-real-time-sync": {
+    "value": "yes",
+    "quote": "live updates over websockets",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "delivers webhooks, and permanently deletes what was deleted.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "You need a Linux machine with Docker and Docker Compose 2.24 or newer",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "guided-server-setup": {
+    "value": "yes",
+    "quote": "`setup.sh` prints a setup link. Open it to set up email and create your",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "The iPhone and Android apps only connect to usetuff.com.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "web-or-desktop-app": {
+    "value": "yes",
+    "quote": "the MCP endpoint for agents, and the React web app.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "single-sign-on-or-accounts": {
+    "value": "yes",
+    "quote": "**Sign-in** by email with a second factor, or with Google, Apple or",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "roles-or-private-teams": {
+    "value": "yes",
+    "quote": "keep a draft to yourself or share it with chosen people",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "audit-or-security-safeguards": {
+    "value": "yes",
+    "quote": "Postgres row-level security holds even if a query has a bug.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "admin-settings-panel": {
+    "value": "yes",
+    "quote": "As the owner you get **Server settings**, under your picture",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "backups": {
+    "value": "yes",
+    "quote": "Before every migration the app backs the database up by itself",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "**Sixteen languages**: English, French, Brazilian Portuguese, Spanish,",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   },
+   "team-chat": {
+    "value": "yes",
+    "quote": "Each project has its channels, and you can message anyone directly.",
+    "source": "https://github.com/usetuff/tuff/blob/cf749d5f8e66ed03fc7ae8e215fedccd129d4a14/README.md"
+   }
+  },
+  "smarzban/tsk": {
+   "issue-tracking": {
+    "value": "yes",
+    "quote": "A terminal task board for you and your agents: one shared queue",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   },
+   "keyboard-first-control": {
+    "value": "yes",
+    "quote": "| `↑` / `↓` or `j` / `k` | Move between tasks |",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   },
+   "board-view": {
+    "value": "yes",
+    "quote": "A terminal task board for you and your agents",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   },
+   "triage-inbox": {
+    "value": "yes",
+    "quote": "New tasks start in the open inbox.",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   },
+   "assign-issues-to-agents": {
+    "value": "yes",
+    "quote": "Define your agents once in `config.toml`, press `@` to assign a task",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   },
+   "bulk-or-quick-actions": {
+    "value": "yes",
+    "quote": "`shift+M` marks several tasks so one action covers them all.",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   },
+   "runs-coding-agents": {
+    "value": "yes",
+    "quote": "tsk creates a Git worktree and a Herdr workspace or Rex tab for the task and launches the agent",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   },
+   "multi-agent-workflows": {
+    "value": "yes",
+    "quote": "`tsk-coordinator` lets it brief builder agents, review their pull requests",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   },
+   "configurable-agents": {
+    "value": "yes",
+    "quote": "Define your agents once in `config.toml`",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   },
+   "terminal-or-command-line": {
+    "value": "yes",
+    "quote": "a TUI for you, a CLI for them.",
+    "source": "https://github.com/smarzban/tsk/blob/f27c85aa114c6f65f7af551f9e5c189aa17033f8/README.md"
+   }
+  },
+  "helpin-ai/helpin": {
+   "issue-tracking": {
+    "value": "yes",
+    "quote": "Projects turns the bug behind a conversation into a task",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Self-host it with your own AI providers, where your data has to live",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "or use Helpin Cloud.",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "[React integration] , or [MCP integration] .",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "workflow-automations": {
+    "value": "yes",
+    "quote": "together with Docs, Projects, CRM, automation, and AI agents",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "documents-or-wiki": {
+    "value": "yes",
+    "quote": "Knowledge · Help-center guides, internal docs, and an API reference.",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "built-in-ai-assistant": {
+    "value": "yes",
+    "quote": "Ask Agent is where your team starts: ask about an account, investigate a request",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "runs-coding-agents": {
+    "value": "yes",
+    "quote": "automation, and AI agents, including coding agents.",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "multi-agent-workflows": {
+    "value": "yes",
+    "quote": "Agents answer from your docs, start a research agent when they need more",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "configurable-agents": {
+    "value": "yes",
+    "quote": "Choose the tools an agent can use and the actions that require review.",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "human-approval-for-agents": {
+    "value": "yes",
+    "quote": "Choose the tools an agent can use and the actions that require review.",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "choice-of-ai-provider": {
+    "value": "yes",
+    "quote": "Self-host it with your own AI providers",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "ai-writing-help": {
+    "value": "yes",
+    "quote": "an agent drafts the missing guide.",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "You need Linux or macOS on amd64 or arm64, Docker Engine or Docker Desktop, Compose v2",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "guided-server-setup": {
+    "value": "yes",
+    "quote": "The CLI downloads and verifies the bundle, guides configuration, and starts Helpin.",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "web-or-desktop-app": {
+    "value": "yes",
+    "quote": "**http://localhost:8085**, sign up, and create an organization and workspace.",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "single-sign-on-or-accounts": {
+    "value": "yes",
+    "quote": "sign up, and create an organization and workspace.",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "audit-or-security-safeguards": {
+    "value": "yes",
+    "quote": "The widget refuses visitor requests while the origin list is empty.",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "admin-settings-panel": {
+    "value": "yes",
+    "quote": "configure a shared connection and workspace default under **Settings → AI**.",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "meeting-notes-or-summaries": {
+    "value": "yes",
+    "quote": "Meetings records decisions and next steps.",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "sdk-for-custom-apps": {
+    "value": "yes",
+    "quote": "Start with the [JavaScript SDK]",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "customer-support-desk": {
+    "value": "yes",
+    "quote": "Helpin gives a software team support chat, a shared inbox, a help center",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   },
+   "built-in-crm": {
+    "value": "yes",
+    "quote": "CRM keeps contacts, companies, and deals next to their conversations",
+    "source": "https://github.com/helpin-ai/helpin/blob/0766e6aa8f0252cdb665402308ca37bc40f3b16a/README.md"
+   }
+  },
+  "carbogninalberto/kuayle": {
+   "issue-tracking": {
+    "value": "yes",
+    "quote": "Kuayle is an open-source issue tracker you run on your own server.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Keyboard-driven, self-hosted, and available in one public Apache 2.0 repository.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "cycles-or-sprints": {
+    "value": "yes",
+    "quote": "Sprints with burndown and velocity",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "github-or-gitlab-integration": {
+    "value": "yes",
+    "quote": "GitHub App: links branches, commits and pull requests to issues",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "keyboard-first-control": {
+    "value": "yes",
+    "quote": "Keyboard-first issues Command palette, shortcuts, multiple assignees",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "board-view": {
+    "value": "yes",
+    "quote": "List, board or Gantt view of the same issues.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "sub-issues": {
+    "value": "yes",
+    "quote": "Command palette, shortcuts, multiple assignees, sub-issues and relations.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "saved-custom-views": {
+    "value": "yes",
+    "quote": "Saved views (personal, team or workspace), favorites",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "triage-inbox": {
+    "value": "yes",
+    "quote": "teams with their own statuses and triage; private teams.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "assign-issues-to-agents": {
+    "value": "yes",
+    "quote": "Hand an issue to Claude Code, Codex, OpenCode and others",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "[MCP server] at `/mcp`: Claude Code, Claude Desktop, Cursor and Codex read and update issues",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "HTTP API with scoped personal access tokens",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "workflow-automations": {
+    "value": "yes",
+    "quote": "Automations start agents on issues matching a label or status.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "custom-statuses-or-fields": {
+    "value": "yes",
+    "quote": "teams with their own statuses and triage",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "issue-relations": {
+    "value": "yes",
+    "quote": "sub-issues, relations (blocking, duplicate, related), comments",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "a notification inbox (read state, snooze, archive)",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "timeline-or-gantt-view": {
+    "value": "yes",
+    "quote": "cross-team projects with a Gantt view.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "progress-analytics": {
+    "value": "yes",
+    "quote": "Analytics: workspace and team overviews, burn-up trends, configurable insights.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "documents-or-wiki": {
+    "value": "yes",
+    "quote": "Team and project wikis: pages in a folder tree",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "comments-or-forums": {
+    "value": "yes",
+    "quote": "relations (blocking, duplicate, related), comments, templates",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "rich-text-editor": {
+    "value": "yes",
+    "quote": "a Tiptap editor with code blocks, slash commands, mentions",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "task lists and file uploads.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "issue-or-project-templates": {
+    "value": "yes",
+    "quote": "comments, templates and a title/description version history shown as diffs.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "bulk-or-quick-actions": {
+    "value": "yes",
+    "quote": "a command palette with global search, keyboard shortcuts",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "live-real-time-sync": {
+    "value": "yes",
+    "quote": "Real-time updates and presence over WebSockets",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "Outgoing webhooks for issue and comment events: signed, stored and retried deliveries",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "built-in-ai-assistant": {
+    "value": "yes",
+    "quote": "Workspace chat backed by any OpenAI-compatible provider you configure.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "runs-coding-agents": {
+    "value": "yes",
+    "quote": "Hand an issue to Claude Code, Codex, OpenCode and others on self-hosted Dev Machines.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "multi-agent-workflows": {
+    "value": "yes",
+    "quote": "Design the steps an agent task follows: implement, test, review, CI and merge.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "configurable-agents": {
+    "value": "yes",
+    "quote": "Agent profiles with a model, instructions and skills",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "human-approval-for-agents": {
+    "value": "yes",
+    "quote": "Risky actions (delegating, merging, releases, deletions, custom tools) wait for your approval",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "choice-of-ai-provider": {
+    "value": "yes",
+    "quote": "any OpenAI-compatible provider you configure.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "ai-writing-help": {
+    "value": "yes",
+    "quote": "AI rework of a selection, and history with diffs and restore.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "Reference Docker Compose stack: Caddy, PostgreSQL, Redis, backend and frontend.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "web-or-desktop-app": {
+    "value": "yes",
+    "quote": "App at `http://localhost:5173`, API at `http://localhost:8080`.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "terminal-or-command-line": {
+    "value": "yes",
+    "quote": "holds the official `kuayle` CLI and Rust SDK",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "single-sign-on-or-accounts": {
+    "value": "yes",
+    "quote": "Workspaces with owner, admin, member and guest roles",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "roles-or-private-teams": {
+    "value": "yes",
+    "quote": "Workspaces with owner, admin, member and guest roles",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "audit-or-security-safeguards": {
+    "value": "yes",
+    "quote": "wait for your approval and are re-checked against your role when approved.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "admin-settings-panel": {
+    "value": "yes",
+    "quote": "optional one-click updater from Settings → Version",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "The app UI ships in 33 languages",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "public-share-links": {
+    "value": "yes",
+    "quote": "read-only public links for issues and views.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "sdk-for-custom-apps": {
+    "value": "yes",
+    "quote": "holds the official `kuayle` CLI and Rust SDK",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   },
+   "codebase-insights": {
+    "value": "yes",
+    "quote": "Read-only research: web search (Brave, Tavily or self-hosted SearXNG) and repository scans.",
+    "source": "https://github.com/carbogninalberto/kuayle/blob/6b146f068a19fd253349197c631da03eaf41b887/README.md"
+   }
+  },
+  "mickyarun/glideship": {
+   "issue-tracking": {
+    "value": "yes",
+    "quote": "**self-hosted Jira alternative** for the full lifecycle: intake → spec → design → development → testing → deploy",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "The open-source, self-hosted alternative to Jira & Scrum",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "github-or-gitlab-integration": {
+    "value": "yes",
+    "quote": "Detects PR merges via GitHub webhooks, advances BUD status, notifies stakeholders",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "board-view": {
+    "value": "yes",
+    "quote": "Vue 3 SPA — BUD board, Living Tree 3D dashboard, settings",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "triage-inbox": {
+    "value": "yes",
+    "quote": "post in `#feature-requests`, the Triage Agent interviews you in-thread, checks duplicates via vector search, and queues for PM approval.",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "assign-issues-to-agents": {
+    "value": "yes",
+    "quote": "with an agent driving each phase and a human gate between phases",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "Glideship also runs its own **MCP server** so any of those CLIs (or any MCP client) can drive the BUD lifecycle",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "REST endpoints, WebSocket jobs, environment variables",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "slack-integration": {
+    "value": "yes",
+    "quote": "**Slack-native intake** — post in `#feature-requests`, the Triage Agent interviews you in-thread",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "workflow-automations": {
+    "value": "yes",
+    "quote": "Detects PR merges via GitHub webhooks, advances BUD status, notifies stakeholders",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "Approvers get a Slack DM with Approve and Reject buttons",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "progress-analytics": {
+    "value": "yes",
+    "quote": "10,000 Monte Carlo simulations give P50/P70/P85 delivery dates per phase",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "documents-or-wiki": {
+    "value": "yes",
+    "quote": "A single living document (spec + tech spec + test plan + history)",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "built-in-ai-assistant": {
+    "value": "yes",
+    "quote": "twelve specialised AI agents handle the busywork (triage, specs, estimates, test plans, retrospectives)",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "runs-coding-agents": {
+    "value": "yes",
+    "quote": "inference runs through your choice of agent — [Claude Code] , [GitHub Copilot] , [OpenAI Codex]",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "human-approval-for-agents": {
+    "value": "yes",
+    "quote": "Humans review, edit, and approve at every phase",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "choice-of-ai-provider": {
+    "value": "yes",
+    "quote": "a per-org provider selector runs the agents through **Claude Code, GitHub Copilot, OpenAI Codex, or Ollama**",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "ai-writing-help": {
+    "value": "yes",
+    "quote": "Agents write the specs, tech plans, and test cases.",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "cd glideship docker compose up",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "guided-server-setup": {
+    "value": "yes",
+    "quote": "The wizard opens at **http://localhost:3000/setup** — finish there (organization, admin account, AI provider, repositories).",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "web-or-desktop-app": {
+    "value": "yes",
+    "quote": "Vue 3 SPA — BUD board, Living Tree 3D dashboard, settings",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "terminal-or-command-line": {
+    "value": "yes",
+    "quote": "the full `glideship` CLI command list",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "single-sign-on-or-accounts": {
+    "value": "yes",
+    "quote": "AES encryption at rest with key rotation, JWT auth, full audit trail.",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "roles-or-private-teams": {
+    "value": "yes",
+    "quote": "role-based access with a ceiling (nobody grants more than they hold), separate engineering and People workspaces",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "audit-or-security-safeguards": {
+    "value": "yes",
+    "quote": "AES encryption at rest with key rotation, JWT auth, full audit trail.",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "meeting-notes-or-summaries": {
+    "value": "yes",
+    "quote": "Aggregates git/PR/bug/chat activity into daily summaries with risk flags",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "hr-management": {
+    "value": "yes",
+    "quote": "HR and Sales staff get a People workspace with leave, the team calendar and their own details.",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "codebase-insights": {
+    "value": "yes",
+    "quote": "answers blast-radius queries (\"what breaks if I change this?\").",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md"
+   },
+   "cycles-or-sprints": {
+    "value": "no",
+    "quote": "agents draft, people decide. No sprints, no story points, no standups.",
+    "source": "https://github.com/mickyarun/glideship/blob/a2c19e0356e461c99806136610b36241a27c51a4/README.md",
+    "second_check": true
+   }
+  },
+  "mcpeixoto/polaris": {
+   "issue-tracking": {
+    "value": "yes",
+    "quote": "Keyboard-first, local-first issue tracking for software teams.",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Self-host it free with unlimited seats, or use our EU cloud.",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "is the hosted version, EU-only.",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "cycles-or-sprints": {
+    "value": "yes",
+    "quote": "**Cycles** — per-team cadence, auto-created windows, rollover and auto-add, capacity graph.",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "keyboard-first-control": {
+    "value": "yes",
+    "quote": "Everything is driven from one keymap registry",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "board-view": {
+    "value": "yes",
+    "quote": "Board — the same view, one keystroke away",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "sub-issues": {
+    "value": "yes",
+    "quote": "**Issues** — parent/sub-issues, relations, estimates, due dates, priorities, labels",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "saved-custom-views": {
+    "value": "yes",
+    "quote": "dependency lines, a Gantt timeline, project labels, attached saved views",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "product-roadmaps": {
+    "value": "yes",
+    "quote": "cross-team projects with milestones, health from the latest update, dependency lines, a Gantt timeline",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "cross-project-initiatives": {
+    "value": "yes",
+    "quote": "Initiatives group projects, nest up to five deep, and roll health up.",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "triage-inbox": {
+    "value": "yes",
+    "quote": "Triage as a hidden intake status: accept, duplicate, decline, snooze.",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "An MCP server, an in-app agent, OAuth apps, personal API keys and signed webhooks come in the box.",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "The public GraphQL API is the same API the product itself uses",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "workflow-automations": {
+    "value": "yes",
+    "quote": "Auto-close and auto-archive that respect parents, subs and projects.",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "issue-relations": {
+    "value": "yes",
+    "quote": "parent/sub-issues, relations, estimates, due dates, priorities, labels",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "an inbox with subscriptions, coalescing fan-out and digest email.",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "timeline-or-gantt-view": {
+    "value": "yes",
+    "quote": "dependency lines, a Gantt timeline, project labels",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "progress-analytics": {
+    "value": "yes",
+    "quote": "auto-created windows, rollover and auto-add, capacity graph.",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "documents-or-wiki": {
+    "value": "yes",
+    "quote": "team and project markdown docs, threaded comments and reactions",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "comments-or-forums": {
+    "value": "yes",
+    "quote": "threaded comments and reactions, an inbox with subscriptions",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "issue-or-project-templates": {
+    "value": "yes",
+    "quote": "templates, recurring issues.",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "live-real-time-sync": {
+    "value": "yes",
+    "quote": "**Custom delta sync** — gapless per-workspace versions, NDJSON bootstrap, resume, revoke, backpressure.",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "webhooks with HMAC-SHA256 and an SSRF pin",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "built-in-ai-assistant": {
+    "value": "yes",
+    "quote": "An MCP server, an in-app agent, OAuth apps",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "One Compose file, no published ports on any datastore",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "and a native iOS app.",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "web-or-desktop-app": {
+    "value": "yes",
+    "quote": "web, an Electron desktop shell for macOS, Windows and Linux with auto-update",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "single-sign-on-or-accounts": {
+    "value": "yes",
+    "quote": "plus SSO, SCIM, audit log and dashboards for the organisations that need them.",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "roles-or-private-teams": {
+    "value": "yes",
+    "quote": "sub-teams with inherited privacy, private teams, guests",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   },
+   "audit-or-security-safeguards": {
+    "value": "yes",
+    "quote": "plus SSO, SCIM, audit log and dashboards",
+    "source": "https://github.com/mcpeixoto/polaris/blob/f9025bf11cf00a3b78f0ed8e069f609141bf880f/README.md"
+   }
+  }
+ }
+}

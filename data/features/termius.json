@@ -1,0 +1,2357 @@
+{
+ "software": "Termius",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "ssh-client",
+   "name": "SSH client",
+   "group": "Connections"
+  },
+  {
+   "id": "sftp-file-browser",
+   "name": "SFTP file browser",
+   "group": "File transfer"
+  },
+  {
+   "id": "syncs-across-devices",
+   "name": "Syncs across devices",
+   "group": "Platforms and sync"
+  },
+  {
+   "id": "mobile-apps",
+   "name": "Mobile apps",
+   "group": "Platforms and sync"
+  },
+  {
+   "id": "desktop-apps",
+   "name": "Desktop apps",
+   "group": "Platforms and sync"
+  },
+  {
+   "id": "works-without-an-account",
+   "name": "Works without an account",
+   "group": "Platforms and sync"
+  },
+  {
+   "id": "port-forwarding",
+   "name": "Port forwarding",
+   "group": "Connections"
+  },
+  {
+   "id": "jump-hosts-or-proxies",
+   "name": "Jump hosts or proxies",
+   "group": "Connections"
+  },
+  {
+   "id": "saved-command-snippets",
+   "name": "Saved command snippets",
+   "group": "Terminal"
+  },
+  {
+   "id": "organizes-saved-hosts",
+   "name": "Organizes saved hosts",
+   "group": "Platforms and sync"
+  },
+  {
+   "id": "imports-existing-connections",
+   "name": "Imports existing connections",
+   "group": "Platforms and sync"
+  },
+  {
+   "id": "encrypted-credential-vault",
+   "name": "Encrypted credential vault",
+   "group": "Security"
+  },
+  {
+   "id": "ssh-key-management",
+   "name": "SSH key management",
+   "group": "Security"
+  },
+  {
+   "id": "hardware-keys-or-2fa",
+   "name": "Hardware keys or 2FA",
+   "group": "Security"
+  },
+  {
+   "id": "certificate-or-external-authentication",
+   "name": "Certificate or external authentication",
+   "group": "Security"
+  },
+  {
+   "id": "app-lock",
+   "name": "App lock",
+   "group": "Security"
+  },
+  {
+   "id": "host-key-verification",
+   "name": "Host key verification",
+   "group": "Security"
+  },
+  {
+   "id": "team-sharing-with-roles",
+   "name": "Team sharing with roles",
+   "group": "Security"
+  },
+  {
+   "id": "live-session-sharing",
+   "name": "Live session sharing",
+   "group": "Platforms and sync"
+  },
+  {
+   "id": "web-app-version",
+   "name": "Web app version",
+   "group": "Platforms and sync"
+  },
+  {
+   "id": "backup-or-data-export",
+   "name": "Backup or data export",
+   "group": "Platforms and sync"
+  },
+  {
+   "id": "telnet-connections",
+   "name": "Telnet connections",
+   "group": "Connections"
+  },
+  {
+   "id": "serial-connections",
+   "name": "Serial connections",
+   "group": "Connections"
+  },
+  {
+   "id": "mosh-connections",
+   "name": "Mosh connections",
+   "group": "Connections"
+  },
+  {
+   "id": "rdp-or-vnc-desktop",
+   "name": "RDP or VNC desktop",
+   "group": "Connections"
+  },
+  {
+   "id": "network-tools-built-in",
+   "name": "Network tools built in",
+   "group": "Connections"
+  },
+  {
+   "id": "local-terminal",
+   "name": "Local terminal",
+   "group": "Terminal"
+  },
+  {
+   "id": "tabbed-sessions",
+   "name": "Tabbed sessions",
+   "group": "Terminal"
+  },
+  {
+   "id": "split-panes",
+   "name": "Split panes",
+   "group": "Terminal"
+  },
+  {
+   "id": "restores-tabs-or-workspaces",
+   "name": "Restores tabs or workspaces",
+   "group": "Terminal"
+  },
+  {
+   "id": "keeps-or-reconnects-sessions",
+   "name": "Keeps or reconnects sessions",
+   "group": "Terminal"
+  },
+  {
+   "id": "runs-commands-on-many-hosts",
+   "name": "Runs commands on many hosts",
+   "group": "Terminal"
+  },
+  {
+   "id": "terminal-text-search",
+   "name": "Terminal text search",
+   "group": "Terminal"
+  },
+  {
+   "id": "searchable-command-history",
+   "name": "Searchable command history",
+   "group": "Terminal"
+  },
+  {
+   "id": "session-logging-or-recording",
+   "name": "Session logging or recording",
+   "group": "Terminal"
+  },
+  {
+   "id": "keyword-highlighting",
+   "name": "Keyword highlighting",
+   "group": "Terminal"
+  },
+  {
+   "id": "selection-or-paste-helpers",
+   "name": "Selection or paste helpers",
+   "group": "Terminal"
+  },
+  {
+   "id": "advanced-text-rendering",
+   "name": "Advanced text rendering",
+   "group": "Terminal"
+  },
+  {
+   "id": "customizable-appearance",
+   "name": "Customizable appearance",
+   "group": "Terminal"
+  },
+  {
+   "id": "shortcuts-or-command-palette",
+   "name": "Shortcuts or command palette",
+   "group": "Terminal"
+  },
+  {
+   "id": "extra-phone-input-controls",
+   "name": "Extra phone input controls",
+   "group": "Terminal"
+  },
+  {
+   "id": "window-quick-access-tools",
+   "name": "Window quick access tools",
+   "group": "Platforms and sync"
+  },
+  {
+   "id": "edits-remote-files",
+   "name": "Edits remote files",
+   "group": "File transfer"
+  },
+  {
+   "id": "advanced-transfer-controls",
+   "name": "Advanced transfer controls",
+   "group": "File transfer"
+  },
+  {
+   "id": "zmodem-transfers",
+   "name": "Zmodem transfers",
+   "group": "File transfer"
+  },
+  {
+   "id": "ftp-or-cloud-storage",
+   "name": "FTP or cloud storage",
+   "group": "File transfer"
+  },
+  {
+   "id": "server-resource-monitoring",
+   "name": "Server resource monitoring",
+   "group": "Server management"
+  },
+  {
+   "id": "alerts-or-notifications",
+   "name": "Alerts or notifications",
+   "group": "Server management"
+  },
+  {
+   "id": "docker-container-management",
+   "name": "Docker container management",
+   "group": "Server management"
+  },
+  {
+   "id": "kubernetes-or-vm-management",
+   "name": "Kubernetes or VM management",
+   "group": "Server management"
+  },
+  {
+   "id": "system-administration-tools",
+   "name": "System administration tools",
+   "group": "Server management"
+  },
+  {
+   "id": "database-client",
+   "name": "Database client",
+   "group": "Server management"
+  },
+  {
+   "id": "scripted-or-scheduled-automation",
+   "name": "Scripted or scheduled automation",
+   "group": "AI and extensions"
+  },
+  {
+   "id": "ai-assistant",
+   "name": "AI assistant",
+   "group": "AI and extensions"
+  },
+  {
+   "id": "works-with-ai-agents",
+   "name": "Works with AI agents",
+   "group": "AI and extensions"
+  },
+  {
+   "id": "ai-safety-controls",
+   "name": "AI safety controls",
+   "group": "AI and extensions"
+  },
+  {
+   "id": "plugin-system",
+   "name": "Plugin system",
+   "group": "AI and extensions"
+  },
+  {
+   "id": "multiple-interface-languages",
+   "name": "Multiple interface languages",
+   "group": "Platforms and sync"
+  },
+  {
+   "id": "in-app-updates",
+   "name": "In-app updates",
+   "group": "Platforms and sync"
+  },
+  {
+   "id": "portable-version",
+   "name": "Portable version",
+   "group": "Platforms and sync"
+  }
+ ],
+ "answers": {
+  "Eugeny/tabby": {
+   "ssh-client": {
+    "value": "yes",
+    "quote": "SSH2 client with a connection manager",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "open sftp tab for ssh connection like SecureCRT",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "syncs-across-devices": {
+    "value": "yes",
+    "quote": "sync the config to Gist or Gitee",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "SSH and serial client for Windows, macOS and Linux",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "X11 and port forwarding",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "jump-hosts-or-proxies": {
+    "value": "yes",
+    "quote": "Automatic jump host management",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "saved-command-snippets": {
+    "value": "yes",
+    "quote": "quickly send commands to one or all terminal tabs",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "organizes-saved-hosts": {
+    "value": "yes",
+    "quote": "SSH2 client with a connection manager",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "encrypted-credential-vault": {
+    "value": "yes",
+    "quote": "Integrated encrypted container for SSH secrets and configuration",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "certificate-or-external-authentication": {
+    "value": "yes",
+    "quote": "In-app web authentication popups (Built primarily for warpgate in-browser auth)",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "web-app-version": {
+    "value": "yes",
+    "quote": "SSH, SFTP and Telnet client available as a [web app]",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "telnet-connections": {
+    "value": "yes",
+    "quote": "Integrated SSH and Telnet client and connection manager",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "serial-connections": {
+    "value": "yes",
+    "quote": "Integrated serial terminal",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "local-terminal": {
+    "value": "yes",
+    "quote": "PowerShell (and PS Core), WSL, Git-Bash, Cygwin, MSYS2, Cmder and CMD support",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "tabbed-sessions": {
+    "value": "yes",
+    "quote": "Tabs on any side of the window",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "Multiple nested split panes",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "restores-tabs-or-workspaces": {
+    "value": "yes",
+    "quote": "Remembers your tabs",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "keeps-or-reconnects-sessions": {
+    "value": "yes",
+    "quote": "Automatic reconnection",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "runs-commands-on-many-hosts": {
+    "value": "yes",
+    "quote": "quickly send commands to one or all terminal tabs",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "session-logging-or-recording": {
+    "value": "yes",
+    "quote": "record terminal output into a file",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "keyword-highlighting": {
+    "value": "yes",
+    "quote": "Tabby terminal keyword highlight plugin",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "selection-or-paste-helpers": {
+    "value": "yes",
+    "quote": "Bracketed paste, multiline paste warnings",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "advanced-text-rendering": {
+    "value": "yes",
+    "quote": "Font ligatures",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "Theming and color schemes",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "shortcuts-or-command-palette": {
+    "value": "yes",
+    "quote": "Fully configurable shortcuts and multi-chord shortcuts",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "window-quick-access-tools": {
+    "value": "yes",
+    "quote": "Optional dockable window with a global spawn hotkey",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "zmodem-transfers": {
+    "value": "yes",
+    "quote": "Direct file transfer from/to SSH sessions via Zmodem",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "alerts-or-notifications": {
+    "value": "yes",
+    "quote": "Notification on process completion",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "docker-container-management": {
+    "value": "yes",
+    "quote": "connect to Docker containers",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "Model Context Protocol server integration for Tabby that seamlessly connects with AI assistants",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "Plugins and themes can be installed directly from the Settings view inside Tabby.",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "Tabby will run as a portable app on Windows",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   }
+  },
+  "Termix-SSH/Termix": {
+   "ssh-client": {
+    "value": "yes",
+    "quote": "SSH terminal sessions with tabs, split screen, history, macros",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "Browse, edit and move files over SFTP, FTP, WebDAV and SMB",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "syncs-across-devices": {
+    "value": "yes",
+    "quote": "Sync the desktop app with one or more servers",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "It runs on web, desktop and mobile.",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "It runs on web, desktop and mobile.",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "The desktop app runs on its own and can link to a Termix server",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "SSH port forwarding that reconnects on its own",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "jump-hosts-or-proxies": {
+    "value": "yes",
+    "quote": "Connect to hosts through a Warpgate SSH bastion.",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "saved-command-snippets": {
+    "value": "yes",
+    "quote": "Save the commands you run often and run them in a terminal",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "organizes-saved-hosts": {
+    "value": "yes",
+    "quote": "Save hosts in nested folders with tags and parent hosts",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "imports-existing-connections": {
+    "value": "yes",
+    "quote": "Import hosts from a JSON file or an SSH config file",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "encrypted-credential-vault": {
+    "value": "yes",
+    "quote": "Passwords, keys and other secrets are encrypted per user",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "ssh-key-management": {
+    "value": "yes",
+    "quote": "Generate SSH keys, check them and copy a public key to a host.",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "hardware-keys-or-2fa": {
+    "value": "yes",
+    "quote": "Sign in with a passkey or security key instead of a password.",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "certificate-or-external-authentication": {
+    "value": "yes",
+    "quote": "Connect to hosts with short-lived SSH certificates signed by HashiCorp Vault or OpenBao.",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "team-sharing-with-roles": {
+    "value": "yes",
+    "quote": "Share hosts, credentials and folders with users or roles at four levels",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "live-session-sharing": {
+    "value": "yes",
+    "quote": "Share live sessions by link or with another user",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "web-app-version": {
+    "value": "yes",
+    "quote": "It runs on web, desktop and mobile.",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "backup-or-data-export": {
+    "value": "yes",
+    "quote": "export them to share or back up",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "telnet-connections": {
+    "value": "yes",
+    "quote": "RDP, VNC, Apple Remote Desktop, RustDesk and Telnet sessions in your browser",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "serial-connections": {
+    "value": "yes",
+    "quote": "Open a serial console to a router, switch or other device",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "rdp-or-vnc-desktop": {
+    "value": "yes",
+    "quote": "Remote desktop (RDP, VNC and Telnet) is built in",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "network-tools-built-in": {
+    "value": "yes",
+    "quote": "Wake, shut down and track your machines from one power dashboard.",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "local-terminal": {
+    "value": "yes",
+    "quote": "a local terminal in the desktop app",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "tabbed-sessions": {
+    "value": "yes",
+    "quote": "Tabs and split screen, a command palette",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "SSH terminal sessions with tabs, split screen, history",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "restores-tabs-or-workspaces": {
+    "value": "yes",
+    "quote": "Save your open tabs and split layouts and reopen them in one click.",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "runs-commands-on-many-hosts": {
+    "value": "yes",
+    "quote": "run commands, package actions and file transfers on all of them at once",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "session-logging-or-recording": {
+    "value": "yes",
+    "quote": "Record terminal and remote desktop sessions, watch them live",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "rebindable shortcuts, themes, branding and around 30 languages",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "shortcuts-or-command-palette": {
+    "value": "yes",
+    "quote": "a command palette (double tap left shift), rebindable shortcuts",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "edits-remote-files": {
+    "value": "yes",
+    "quote": "Browse, edit and move files over SFTP, FTP, WebDAV and SMB",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "ftp-or-cloud-storage": {
+    "value": "yes",
+    "quote": "Browse and manage S3-compatible object storage buckets and files.",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "server-resource-monitoring": {
+    "value": "yes",
+    "quote": "Live CPU, memory, disk, network and GPU stats",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "alerts-or-notifications": {
+    "value": "yes",
+    "quote": "One inbox for every alert in Termix, with delivery to webhooks, ntfy, Discord and email.",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "docker-container-management": {
+    "value": "yes",
+    "quote": "Manage Docker and Podman containers on your hosts over SSH",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "kubernetes-or-vm-management": {
+    "value": "yes",
+    "quote": "Manage Kubernetes clusters from your hosts over SSH",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "system-administration-tools": {
+    "value": "yes",
+    "quote": "Manage services, timers and logs on your hosts over SSH.",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "database-client": {
+    "value": "yes",
+    "quote": "Browse and edit MySQL, MariaDB, PostgreSQL, SQL Server, SQLite, Redis and MongoDB databases",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "scripted-or-scheduled-automation": {
+    "value": "yes",
+    "quote": "Run steps on your hosts on a schedule or when something happens.",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "ai-assistant": {
+    "value": "yes",
+    "quote": "An AI assistant that reads your setup and proposes changes for you to approve.",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "ai-safety-controls": {
+    "value": "yes",
+    "quote": "proposes changes for you to approve",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "Admins can install, update or remove plugins from the Plugins tab",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "themes, branding and around 30 languages",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "Portable | EXE and MSI Installer",
+    "source": "https://github.com/Termix-SSH/Termix/blob/fe781f1f18a66eeabb2765cd769e09b69f0bd052/README.md"
+   }
+  },
+  "electerm/electerm": {
+   "ssh-client": {
+    "value": "yes",
+    "quote": "open-source terminal that supports SSH, SFTP, Telnet, serial connections",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "Works as a terminal/file manager, ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "syncs-across-devices": {
+    "value": "yes",
+    "quote": "Sync data including bookmarks to github/gitee secret gist/webdav/custom server/electerm cloud",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "(Linux, Mac, Windows, Android, HarmonyOS, iOS)",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "(Linux, Mac, Windows, Android, HarmonyOS, iOS)",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "Support ssh related features: tunnel, connection hopping.",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "jump-hosts-or-proxies": {
+    "value": "yes",
+    "quote": "Support ssh related features: tunnel, connection hopping.",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "saved-command-snippets": {
+    "value": "yes",
+    "quote": "Quick commands/triggers to do predefined tasks",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "organizes-saved-hosts": {
+    "value": "yes",
+    "quote": "Sync data including bookmarks",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "hardware-keys-or-2fa": {
+    "value": "yes",
+    "quote": "[PKCS#11 smart cards for SSH] through an SSH agent",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "certificate-or-external-authentication": {
+    "value": "yes",
+    "quote": "All kind of auth methods: publicKey, password, ssh agent, certificates, otp",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "web-app-version": {
+    "value": "yes",
+    "quote": "Web app version running in browser (including mobile device)",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "telnet-connections": {
+    "value": "yes",
+    "quote": "supports SSH, SFTP, Telnet, serial connections",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "serial-connections": {
+    "value": "yes",
+    "quote": "supports SSH, SFTP, Telnet, serial connections",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "rdp-or-vnc-desktop": {
+    "value": "yes",
+    "quote": "serial connections, RDP, VNC, Spice, and FTP",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "runs-commands-on-many-hosts": {
+    "value": "yes",
+    "quote": "Quick input/mirror input to one or all terminals.",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "Customizable UI: themes, background image, transparent window",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "window-quick-access-tools": {
+    "value": "yes",
+    "quote": "Global hotkey to toggle window visibility",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "edits-remote-files": {
+    "value": "yes",
+    "quote": "Double click to directly edit (small) remote files.",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "zmodem-transfers": {
+    "value": "yes",
+    "quote": "Support Zmodem(rz, sz), and [Trzsz] (trz/tsz).",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "ftp-or-cloud-storage": {
+    "value": "yes",
+    "quote": "serial connections, RDP, VNC, Spice, and FTP",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "scripted-or-scheduled-automation": {
+    "value": "yes",
+    "quote": "Quick commands/triggers to do predefined tasks and automattic operations",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "ai-assistant": {
+    "value": "yes",
+    "quote": "AI assistant integration (supporting multiple LLM API formats",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "MCP (Model Context Protocol) widget for AI assistants and external tools integration",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Multi-language support([electerm-locales] , contributions/fixes welcome)",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "in-app-updates": {
+    "value": "yes",
+    "quote": "You can then click the upgrade button to upgrade.",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   }
+  },
+  "lollipopkit/ServerBox": {
+   "ssh-client": {
+    "value": "yes",
+    "quote": "Connect directly over SSH, through a jump host, reusable proxy or `ProxyCommand`",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "Browse, upload, download and edit files over SFTP, SCP or the Monitor file API",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "syncs-across-devices": {
+    "value": "yes",
+    "quote": "encrypted backups and sync via iCloud or WebDAV with a password you choose",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "iOS, watchOS, Android, macOS, Linux and Windows, in 17 languages.",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "iOS, watchOS, Android, macOS, Linux and Windows, in 17 languages.",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "Docker and Podman, power actions, port forwards and snippets.",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "jump-hosts-or-proxies": {
+    "value": "yes",
+    "quote": "through a jump host, reusable proxy or `ProxyCommand`",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "saved-command-snippets": {
+    "value": "yes",
+    "quote": "Docker and Podman, power actions, port forwards and snippets.",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "organizes-saved-hosts": {
+    "value": "yes",
+    "quote": "manage tags and category filters",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "imports-existing-connections": {
+    "value": "yes",
+    "quote": "host discovery (SSH config, Tailscale, Cloudflare Tunnel, LAN), Wake-on-LAN and [bulk JSON import]",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "ssh-key-management": {
+    "value": "yes",
+    "quote": "multi-key auth and private key management (including ECDSA P-384/P-521)",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "certificate-or-external-authentication": {
+    "value": "yes",
+    "quote": "Supports [SSH host key and CA certificate verification]",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "app-lock": {
+    "value": "yes",
+    "quote": "Biometric app lock, and encrypted backups and sync",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "host-key-verification": {
+    "value": "yes",
+    "quote": "Supports [SSH host key and CA certificate verification]",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "web-app-version": {
+    "value": "yes",
+    "quote": "**Monitor web panel:** a desktop-style web UI served by the Monitor with built-in server tools",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "backup-or-data-export": {
+    "value": "yes",
+    "quote": "Biometric app lock, and encrypted backups and sync via iCloud or WebDAV",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "mosh-connections": {
+    "value": "yes",
+    "quote": "over **Mosh** with local echo prediction",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "rdp-or-vnc-desktop": {
+    "value": "yes",
+    "quote": "[RDP and VNC] , to the server itself or to a desktop it can reach.",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "network-tools-built-in": {
+    "value": "yes",
+    "quote": "host discovery (SSH config, Tailscale, Cloudflare Tunnel, LAN), Wake-on-LAN",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "local-terminal": {
+    "value": "yes",
+    "quote": "Open a shell on this device (with customizable default shell on desktop)",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "a [workspace] with split panes that can send input to several terminals at once",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "Install [themes and icon packs] from the built-in store",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "extra-phone-input-controls": {
+    "value": "yes",
+    "quote": "A full terminal with virtual keys on phones",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "window-quick-access-tools": {
+    "value": "yes",
+    "quote": "a desktop system tray (macOS, Windows, Linux) with launch at login and start minimized to tray",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "edits-remote-files": {
+    "value": "yes",
+    "quote": "Browse, upload, download and edit files over SFTP",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "server-resource-monitoring": {
+    "value": "yes",
+    "quote": "Live and historical charts for CPU, memory, swap, disks, disk I/O and network",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "alerts-or-notifications": {
+    "value": "yes",
+    "quote": "Push alerts (with custom threshold rules and notification channels)",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "docker-container-management": {
+    "value": "yes",
+    "quote": "Docker and Podman, power actions, port forwards and snippets.",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "kubernetes-or-vm-management": {
+    "value": "yes",
+    "quote": "Virtual machines and containers on libvirt and Proxmox VE (snapshots, hardware, backups, VNC and serial consoles)",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "system-administration-tools": {
+    "value": "yes",
+    "quote": "processes, systemd services, users and groups, firewall rules, storage",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "scripted-or-scheduled-automation": {
+    "value": "yes",
+    "quote": "[`serverbox://` links] to open a server, tool or snippet from Shortcuts, launchers and scripts.",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "ai-assistant": {
+    "value": "yes",
+    "quote": "A built-in [AI Agent] that works with your servers",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "a Monitor MCP endpoint with scoped API tokens so external MCP clients can reach the servers",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "ai-safety-controls": {
+    "value": "yes",
+    "quote": "with secret redaction before sending prompts to models",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "**Unified Plugin System (`.fsba`):** cross-platform WebAssembly Component Model plugins",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "iOS, watchOS, Android, macOS, Linux and Windows, in 17 languages.",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "[GitHub] (`.exe` installer & portable `.zip`)",
+    "source": "https://github.com/lollipopkit/ServerBox/blob/40dad325178507b73382fdf10c8f825f3b1a03cf/README.md"
+   }
+  },
+  "binaricat/Netcatty": {
+   "ssh-client": {
+    "value": "yes",
+    "quote": "**Netcatty** is a modern SSH client and terminal manager for macOS, Windows, and Linux",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "**Netcatty is** a powerful SFTP client with dual-pane file browser",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "SSH client and terminal manager for macOS, Windows, and Linux",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "organizes-saved-hosts": {
+    "value": "yes",
+    "quote": "**Fast search** — locate hosts and groups quickly",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "telnet-connections": {
+    "value": "yes",
+    "quote": "**Netcatty supports** SSH, local terminal, Telnet, Mosh, and Serial connections (when available)",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "serial-connections": {
+    "value": "yes",
+    "quote": "**Netcatty supports** SSH, local terminal, Telnet, Mosh, and Serial connections (when available)",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "mosh-connections": {
+    "value": "yes",
+    "quote": "**Netcatty supports** SSH, local terminal, Telnet, Mosh, and Serial connections (when available)",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "local-terminal": {
+    "value": "yes",
+    "quote": "`--open-terminal-path ` opens a local terminal in that folder.",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "tabbed-sessions": {
+    "value": "yes",
+    "quote": "**Netcatty is** a terminal workspace with split panes, tabs, and session management",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "**Split panes** — horizontal and vertical splits for multi-tasking",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "restores-tabs-or-workspaces": {
+    "value": "yes",
+    "quote": "split panes + tabs + session restore for “always-on” workflows",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "runs-commands-on-many-hosts": {
+    "value": "yes",
+    "quote": "executes commands, and handles complex multi-host operations",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "keyword-highlighting": {
+    "value": "yes",
+    "quote": "**Keyword highlighting** — customize highlight rules for terminal output",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "selection-or-paste-helpers": {
+    "value": "yes",
+    "quote": "Ctrl/Cmd+click a printed `.tar`, `.tar.gz`/`.tgz`, `.tar.bz2`/`.tbz2`, `.tar.xz` or `.zip` name to fill an extraction command",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "advanced-text-rendering": {
+    "value": "yes",
+    "quote": "**Inline images** — render Kitty graphics, SIXEL and iTerm inline images from remote programs",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "**Custom themes** — tune the app appearance to your taste",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "edits-remote-files": {
+    "value": "yes",
+    "quote": "**Edit in place** — built-in editor for quick changes",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "advanced-transfer-controls": {
+    "value": "yes",
+    "quote": "download folders or multiple items in one stream, then automatically restore their original layout locally",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "server-resource-monitoring": {
+    "value": "yes",
+    "quote": "Inspect CPU, memory, disk, network, and latency readings, with GPU details where available.",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "ai-assistant": {
+    "value": "yes",
+    "quote": "Catty Agent is the built-in AI assistant that understands your servers, executes commands",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "create a folder named `data` beside `Netcatty.exe` (zip build) or beside the portable launcher",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md"
+   },
+   "database-client": {
+    "value": "partial",
+    "quote": "the current official plugins (Netcatty Database and Netcatty Monitor) are still in an unstable stage",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md",
+    "second_check": true
+   },
+   "plugin-system": {
+    "value": "partial",
+    "quote": "The plugin system and the current official plugins (Netcatty Database and Netcatty Monitor) are still in an unstable stage.",
+    "source": "https://github.com/binaricat/Netcatty/blob/d0d5de342863b78ce067ddef3f9f5012a597ad74/README.md",
+    "second_check": true
+   }
+  },
+  "connectbot/connectbot": {
+   "ssh-client": {
+    "value": "yes",
+    "quote": "client for Android that lets you connect to remote servers over a",
+    "source": "https://github.com/connectbot/connectbot/blob/3cc2cee6b16437e9d0b49d3639c9365870dd53da/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "client for Android that lets you connect to remote servers",
+    "source": "https://github.com/connectbot/connectbot/blob/3cc2cee6b16437e9d0b49d3639c9365870dd53da/README.md"
+   }
+  },
+  "since2006/shell-rs": {
+   "ssh-client": {
+    "value": "yes",
+    "quote": "A high-performance, native, cross-platform SSH client written in Rust",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "a WinSCP-style dual-pane SFTP browser and SSH port forwarding",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "iOS&nbsp;/&nbsp;iPadOS &nbsp;&nbsp; GitHub &nbsp;·&nbsp; App&nbsp;Store",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "| macOS 11+ (Apple Silicon) | `ShellRS- -macos-aarch64.dmg` | Signed and notarized.",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "Local (`-L`), remote (`-R`) and dynamic (`-D`, SOCKS5 / SOCKS4) forwards.",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "jump-hosts-or-proxies": {
+    "value": "yes",
+    "quote": "directly, through a chain of SSH jump hosts, or through an HTTP or SOCKS5 proxy",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "saved-command-snippets": {
+    "value": "yes",
+    "quote": "snippets, shared by every host, can be sorted into categories",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "organizes-saved-hosts": {
+    "value": "yes",
+    "quote": "Groups nest to any depth; drag to rearrange, type to search.",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "ssh-key-management": {
+    "value": "yes",
+    "quote": "Keys can reference a file on disk, be pasted in, or be generated on the spot",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "host-key-verification": {
+    "value": "yes",
+    "quote": "On the first connection you're asked to confirm the host key.",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "telnet-connections": {
+    "value": "yes",
+    "quote": "Telnet hosts for switches, console servers and lab devices",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "serial-connections": {
+    "value": "yes",
+    "quote": "serial ports of this computer, for console cables and debug ports",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "local-terminal": {
+    "value": "yes",
+    "quote": "Tabbed remote and local terminals (built on `alacritty_terminal`)",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "tabbed-sessions": {
+    "value": "yes",
+    "quote": "Tabbed remote and local terminals (built on `alacritty_terminal`)",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "Drag tabs into side-by-side or stacked splits",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "keeps-or-reconnects-sessions": {
+    "value": "yes",
+    "quote": "Every rule keeps its own SSH connection and reconnects three times after a drop",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "terminal-text-search": {
+    "value": "yes",
+    "quote": "Find (smart case) and local clear; configurable font, size and line height.",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "configurable font, size and line height",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "shortcuts-or-command-palette": {
+    "value": "yes",
+    "quote": "symmetric local and remote panes with WinSCP's columns, path labels, bookmarks and shortcuts",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "edits-remote-files": {
+    "value": "yes",
+    "quote": "Built-in editor: double-click a text file to edit it, ⌘S writes it back in place",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "advanced-transfer-controls": {
+    "value": "yes",
+    "quote": "Resumable transfers: data goes to a `.filepart` first",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "zmodem-transfers": {
+    "value": "yes",
+    "quote": "ZMODEM: `rz` and `sz` upload and download files right in the terminal",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "server-resource-monitoring": {
+    "value": "yes",
+    "quote": "System monitor: system details, CPU (per core too), memory, network rates and disk use",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "docker-container-management": {
+    "value": "yes",
+    "quote": "Docker: containers grouped by compose project, with start, stop, restart, details and logs",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "kubernetes-or-vm-management": {
+    "value": "yes",
+    "quote": "Kubernetes: select a cluster from the host's kubeconfig, filter resources by namespace",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "system-administration-tools": {
+    "value": "yes",
+    "quote": "ending processes, starting, stopping and restarting systemd services",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "lets AI agents such as Claude Code or Codex run commands and transfer files",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "The interface is in English, Simplified Chinese and Japanese.",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "in-app-updates": {
+    "value": "yes",
+    "quote": "Updates download in the background and install on restart or quit.",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "Unzip into a folder you can write to and run `shellrs.exe`",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md"
+   },
+   "restores-tabs-or-workspaces": {
+    "value": "no",
+    "quote": "Keeping the Dock layout across restarts",
+    "source": "https://github.com/since2006/shell-rs/blob/dedb80e55e7c2a37d26dd42c32a552042b27f101/README.md",
+    "second_check": true
+   }
+  },
+  "vesaaa/vsterm": {
+   "ssh-client": {
+    "value": "yes",
+    "quote": "Cross-platform SSH terminal manager (native Rust)",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "shell tabs, bottom SFTP pane, sudo/elevated SFTP, and ZMODEM transfers",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "syncs-across-devices": {
+    "value": "yes",
+    "quote": "Cloud sync (sessions, commands, layouts, preferences, credentials)",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "The App Store editions (Mac, iPhone, iPad) are not available to Apple Accounts",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "Download (Windows · macOS · Linux)",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "VsTerm runs fully offline for SSH work.",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "jump-hosts-or-proxies": {
+    "value": "yes",
+    "quote": "reach a server through a saved jump host (like `ssh -J`)",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "saved-command-snippets": {
+    "value": "yes",
+    "quote": "Cloud sync (sessions, commands, layouts, preferences, credentials)",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "organizes-saved-hosts": {
+    "value": "yes",
+    "quote": "SSH hosts and groups come across (two folder levels).",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "imports-existing-connections": {
+    "value": "yes",
+    "quote": "To bring over a host list: **File → Import from Others**",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "encrypted-credential-vault": {
+    "value": "yes",
+    "quote": "Encrypted local credential vault",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "certificate-or-external-authentication": {
+    "value": "yes",
+    "quote": "log in with OpenSSH certificates",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "network-tools-built-in": {
+    "value": "yes",
+    "quote": "routes, connections, path trace, IP quality, system info, and live host metrics are built into the app",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "tabbed-sessions": {
+    "value": "yes",
+    "quote": "shell tabs, bottom SFTP pane, sudo/elevated SFTP",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "terminal-text-search": {
+    "value": "yes",
+    "quote": "search the screen and the whole scrollback with ⌘F / Ctrl+Shift+F",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "selection-or-paste-helpers": {
+    "value": "yes",
+    "quote": "It types a GUID (with or without hyphens), Unix seconds or milliseconds",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "advanced-transfer-controls": {
+    "value": "yes",
+    "quote": "reported at once; continues where it stopped after reconnecting",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "zmodem-transfers": {
+    "value": "yes",
+    "quote": "both **SFTP** and **ZMODEM (`rz` / `sz`)** transfers expose progress / queue state",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "server-resource-monitoring": {
+    "value": "yes",
+    "quote": "CPU / memory / storage graphical monitor",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "docker-container-management": {
+    "value": "yes",
+    "quote": "a Containers tab lists containers and images on the SSH host or this computer",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   },
+   "system-administration-tools": {
+    "value": "yes",
+    "quote": "a Processes tab (Linux and macOS hosts) lists processes as a sortable list",
+    "source": "https://github.com/vesaaa/vsterm/blob/9edab1fda173a16e7be38d4568e318ae22182660/README.md"
+   }
+  },
+  "VoltiusApp/voltius": {
+   "ssh-client": {
+    "value": "yes",
+    "quote": "A local-first SSH/SFTP/RDP/VNC client with E2EE sync",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "Dual-pane, Host↔Host and Host↔Local, drag & drop, resumable transfers",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "syncs-across-devices": {
+    "value": "yes",
+    "quote": "Device to device, end-to-end encrypted, over LAN or Tailscale/VPN.",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "iPhone, iOS 16+. The TestFlight beta gets each version",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "One command installs the app on Debian/Ubuntu, Fedora/RHEL and Arch",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "No account required. Everything below is free, forever.",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "Local, remote and dynamic (SOCKS), to a TCP port or a Unix socket.",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "jump-hosts-or-proxies": {
+    "value": "yes",
+    "quote": "Jump hosts, agent forwarding, SOCKS/HTTP proxies, ProxyCommand",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "saved-command-snippets": {
+    "value": "yes",
+    "quote": "reusable commands with variables and sequences",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "organizes-saved-hosts": {
+    "value": "yes",
+    "quote": "Folders &amp; tags — organize your fleet at scale",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "imports-existing-connections": {
+    "value": "yes",
+    "quote": "From Termius, MobaXterm, PuTTY/KiTTY, SecureCRT, ZOC, Remmina, `.rdp` files",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "encrypted-credential-vault": {
+    "value": "yes",
+    "quote": "Your sensitive data (private keys, passwords, and server metadata) is encrypted on your machine",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "hardware-keys-or-2fa": {
+    "value": "yes",
+    "quote": "Authenticator app and passkeys; biometric lock on desktop and Android.",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "certificate-or-external-authentication": {
+    "value": "yes",
+    "quote": "If the peer requires a JWT, Voltius asks for your administrator’s OIDC issuer",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "app-lock": {
+    "value": "yes",
+    "quote": "biometric lock on desktop and Android",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "host-key-verification": {
+    "value": "yes",
+    "quote": "Enter the SSH host key’s SHA256 fingerprint obtained from your administrator",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "team-sharing-with-roles": {
+    "value": "yes",
+    "quote": "team vaults with roles and permissions",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "live-session-sharing": {
+    "value": "yes",
+    "quote": "Pro (1 session · 1 guest) / Teams (5 · 10) / Business (20 · 50)",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "backup-or-data-export": {
+    "value": "yes",
+    "quote": "export as open JSON",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "serial-connections": {
+    "value": "yes",
+    "quote": "plus serial ports on desktop",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "rdp-or-vnc-desktop": {
+    "value": "yes",
+    "quote": "**RDP & VNC** — Native, no guacd or FreeRDP",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "local-terminal": {
+    "value": "yes",
+    "quote": "Bash, Zsh, Fish, PowerShell, WSL and more",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "tabbed-sessions": {
+    "value": "yes",
+    "quote": "tabs, splits and scrollback survive app restarts",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "Split panes — multiplex terminals, broadcast input to all",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "restores-tabs-or-workspaces": {
+    "value": "yes",
+    "quote": "tabs, splits and scrollback survive app restarts",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "keeps-or-reconnects-sessions": {
+    "value": "yes",
+    "quote": "**Persistent sessions** — tmux/screen on the host",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "runs-commands-on-many-hosts": {
+    "value": "yes",
+    "quote": "| **Snippets** | ✅ + multi-exec |",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "keyword-highlighting": {
+    "value": "yes",
+    "quote": "| **Keyword highlighting** | ✅ Editable rules |",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "Theme editor — window colors and the full terminal palette",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "shortcuts-or-command-palette": {
+    "value": "yes",
+    "quote": "Command palette — jump to any host, session, or snippet",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "extra-phone-input-controls": {
+    "value": "yes",
+    "quote": "Touch gestures and a special-keys row on phones.",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "advanced-transfer-controls": {
+    "value": "yes",
+    "quote": "drag & drop, resumable transfers, saved pairs of hosts and folders",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "ftp-or-cloud-storage": {
+    "value": "yes",
+    "quote": "**SFTP, FTP & WebDAV** — Dual-pane",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "server-resource-monitoring": {
+    "value": "yes",
+    "quote": "live CPU/memory/disk stats, a process manager",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "docker-container-management": {
+    "value": "yes",
+    "quote": "Docker and Podman containers, Kubernetes pods, Proxmox LXC",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "kubernetes-or-vm-management": {
+    "value": "yes",
+    "quote": "Docker and Podman containers, Kubernetes pods, Proxmox LXC",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "system-administration-tools": {
+    "value": "yes",
+    "quote": "live CPU/memory/disk stats, a process manager",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "database-client": {
+    "value": "yes",
+    "quote": "PostgreSQL, MySQL/MariaDB, SQL Server and SQLite, through your jump hosts.",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "scripted-or-scheduled-automation": {
+    "value": "yes",
+    "quote": "Script setup with `voltius-cli`, lock settings per machine",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "**MCP server** — 103 tools for Claude Code, Cursor or VS Code.",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "**Plugins & themes** — [Official registry] or your own repo",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "| **Languages** | 10 | English only |",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "in-app-updates": {
+    "value": "yes",
+    "quote": "Voltius updates itself in-app",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md"
+   },
+   "ai-assistant": {
+    "value": "no",
+    "quote": "| **AI assistant** | ❌ |",
+    "source": "https://github.com/VoltiusApp/voltius/blob/4584cad645fdb7ba511b64ee72f91cc7892fb662/README.md",
+    "second_check": true
+   }
+  },
+  "St0ff3l/fileterm": {
+   "ssh-client": {
+    "value": "yes",
+    "quote": "Manage SSH sessions, browse remote files, and track transfers in one workspace.",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "Browse remote directories; read, write, create, delete, rename, and change permissions.",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "It brings remote terminals, file management, transfer tasks, and connection profiles into one desktop workspace.",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "saved-command-snippets": {
+    "value": "yes",
+    "quote": "Grouped quick commands, parameter placeholders, and one-click sending.",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "organizes-saved-hosts": {
+    "value": "yes",
+    "quote": "Create, edit, delete, and group SSH profiles with JSON persistence.",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "web-app-version": {
+    "value": "yes",
+    "quote": "Run FileTerm directly as a native Web app (`fileterm-web` + React renderer, no Xvfb/noVNC)",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "telnet-connections": {
+    "value": "yes",
+    "quote": "protocols -> russh SSH/SFTP, FTP/FTPS, Telnet and Serial adapters",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "serial-connections": {
+    "value": "yes",
+    "quote": "protocols -> russh SSH/SFTP, FTP/FTPS, Telnet and Serial adapters",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "tabbed-sessions": {
+    "value": "yes",
+    "quote": "Multiple connections run side by side in tabs without interrupting each other.",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "restores-tabs-or-workspaces": {
+    "value": "yes",
+    "quote": "Parallel connections, disconnect/reconnect, persisted state, and animated tab transitions.",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "keeps-or-reconnects-sessions": {
+    "value": "yes",
+    "quote": "Parallel connections, disconnect/reconnect, persisted state, and animated tab transitions.",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "terminal-text-search": {
+    "value": "yes",
+    "quote": "Powered by xterm.js with input/output, resize, search, clipboard support, and a floating command bar.",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "Dark and light themes through tokens, CSS variables, and component skins.",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "edits-remote-files": {
+    "value": "yes",
+    "quote": "A Monaco Editor-based two-pane file tree and editor with syntax highlighting, find/replace, encoding",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "advanced-transfer-controls": {
+    "value": "yes",
+    "quote": "Centralized uploads, downloads, resume support, progress, speed, cancellation, and recursive folder transfers.",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "ftp-or-cloud-storage": {
+    "value": "yes",
+    "quote": "FTP/FTPS sessions with remote browsing, file operations, and resumable transfers.",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "server-resource-monitoring": {
+    "value": "yes",
+    "quote": "Connection status and system-resource summaries.",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "FileTerm uses Chinese for Chinese system locales and English for all other locales.",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "in-app-updates": {
+    "value": "yes",
+    "quote": "Windows, macOS, and supported Linux AppImage/DEB/RPM builds use signed in-app updates.",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "x64 and ARM64 NSIS installers and portable `.exe` files",
+    "source": "https://github.com/St0ff3l/fileterm/blob/bbe6d276266e5fe0d615e5027f5782835a20ac03/README.md"
+   }
+  },
+  "gwitko/Conduit": {
+   "ssh-client": {
+    "value": "yes",
+    "quote": "SSH terminal sessions with saved machine profiles, tag and search filters",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "SFTP browser for navigating, downloading, uploading, renaming, and deleting files.",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "Android hardware-key auth over USB or NFC; iOS hardware-key auth over NFC.",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "reaching real machines from your phone without signing into",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "saved-command-snippets": {
+    "value": "yes",
+    "quote": "Saved global and per-machine snippets from the key row",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "organizes-saved-hosts": {
+    "value": "yes",
+    "quote": "saved machine profiles, tag and search filters,",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "ssh-key-management": {
+    "value": "yes",
+    "quote": "Import private keys from a file or generate an `ed25519` key on device",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "hardware-keys-or-2fa": {
+    "value": "yes",
+    "quote": "OpenSSH FIDO security-key auth for `ed25519-sk` and `ecdsa-sk` credentials",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "certificate-or-external-authentication": {
+    "value": "yes",
+    "quote": "OpenSSH private key, password, hardware security key, and external",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "app-lock": {
+    "value": "yes",
+    "quote": "Optional device-auth app lock for protecting saved machines and credentials.",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "host-key-verification": {
+    "value": "yes",
+    "quote": "Trusted host key management with explicit fingerprint review.",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "backup-or-data-export": {
+    "value": "yes",
+    "quote": "Import and export backups for app settings, saved machines, ordering, and",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "mosh-connections": {
+    "value": "yes",
+    "quote": "Mosh sessions for roaming across Wi-Fi drops and network changes.",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "local-terminal": {
+    "value": "yes",
+    "quote": "On-device **local Arch Linux shell** (Android, arm64) with `pacman`",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "tabbed-sessions": {
+    "value": "yes",
+    "quote": "sorting by last connected, name, or date added, and tabbed workspaces.",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "keeps-or-reconnects-sessions": {
+    "value": "yes",
+    "quote": "Use Mosh so a run survives network drops, and tmux",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "Built-in terminal themes, font sizing, palette choices, and appearance controls.",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "extra-phone-input-controls": {
+    "value": "yes",
+    "quote": "Customizable on-screen key row with modifiers, arrows, function keys, key",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "alerts-or-notifications": {
+    "value": "yes",
+    "quote": "Conduit notifies you when a session in the background rings the",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "Conduit works well for steering Claude Code, Codex, and other terminal agents",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md"
+   },
+   "syncs-across-devices": {
+    "value": "no",
+    "quote": "Local-first storage: no account, no cloud sync, no subscription.",
+    "source": "https://github.com/gwitko/Conduit/blob/d53be5616f95820b11fbafeac708c5053d06da68/README.md",
+    "second_check": true
+   }
+  },
+  "macnev2013/anySCP": {
+   "ssh-client": {
+    "value": "yes",
+    "quote": "A cross-platform SSH client, SFTP file manager, and S3 desktop browser",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "Browse, upload, download, rename, move, copy, and delete remote files and directories",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "it runs natively on macOS, Windows, and Linux.",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "No cloud accounts, no subscriptions -- your credentials stay on your machine.",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "Set up local and remote SSH tunnels",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "jump-hosts-or-proxies": {
+    "value": "yes",
+    "quote": "startup commands, default shell, and proxy jump (bastion host)",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "saved-command-snippets": {
+    "value": "yes",
+    "quote": "Save frequently used shell commands with labels and descriptions",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "organizes-saved-hosts": {
+    "value": "yes",
+    "quote": "Organize connections into color-coded groups",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "imports-existing-connections": {
+    "value": "yes",
+    "quote": "Import SSH hosts from `~/.ssh/config` with one click",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "encrypted-credential-vault": {
+    "value": "yes",
+    "quote": "Credentials stored in your **OS keychain** (macOS Keychain, Windows Credential Manager, Linux libsecret/KWallet)",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "tabbed-sessions": {
+    "value": "yes",
+    "quote": "Tabbed SSH sessions with keyboard shortcuts",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "Split terminal panes (horizontal and vertical) within a single SSH session",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "terminal-text-search": {
+    "value": "yes",
+    "quote": "In-terminal search with regex support",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "advanced-text-rendering": {
+    "value": "yes",
+    "quote": "Full-featured terminal emulator powered by xterm.js with GPU-accelerated WebGL rendering",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "shortcuts-or-command-palette": {
+    "value": "yes",
+    "quote": "Tabbed SSH sessions with keyboard shortcuts",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "edits-remote-files": {
+    "value": "yes",
+    "quote": "Edit remote files in VS Code -- automatically re-uploads when you save",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "advanced-transfer-controls": {
+    "value": "yes",
+    "quote": "Concurrent file transfers with configurable parallelism",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "ftp-or-cloud-storage": {
+    "value": "yes",
+    "quote": "Connect to **Amazon S3**, **MinIO**, **Cloudflare R2**, **Backblaze B2**",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   },
+   "in-app-updates": {
+    "value": "yes",
+    "quote": "click **Check** to update in-app",
+    "source": "https://github.com/macnev2013/anySCP/blob/6f9f92f13e0b87b345b7d7d9c6184322a68f2721/README.md"
+   }
+  },
+  "Priyanshu-1622/skiff": {
+   "ssh-client": {
+    "value": "yes",
+    "quote": "It's a self-hosted SSH manager with a real in-browser terminal and an encrypted",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md"
+   },
+   "syncs-across-devices": {
+    "value": "yes",
+    "quote": "Close the tab, lose your wifi, switch devices — reopen the host",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "There's now a native desktop build — same engine, nothing to deploy.",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "SQLite, no external database, no cloud account, no telemetry.",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md"
+   },
+   "saved-command-snippets": {
+    "value": "yes",
+    "quote": "there is a **snippet** library (Run types a command into the terminal; you press Enter).",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md"
+   },
+   "encrypted-credential-vault": {
+    "value": "yes",
+    "quote": "**Encrypted credential vault.** AES-256-GCM at rest, key derived from your master password with argon2id",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md"
+   },
+   "app-lock": {
+    "value": "yes",
+    "quote": "The key lives in memory while you're unlocked and gets zeroed on lock or idle timeout.",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md"
+   },
+   "team-sharing-with-roles": {
+    "value": "yes",
+    "quote": "Admins add members, reset passwords, and disable accounts",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md"
+   },
+   "web-app-version": {
+    "value": "yes",
+    "quote": "Use it when you want the vault reachable from a browser",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md"
+   },
+   "backup-or-data-export": {
+    "value": "yes",
+    "quote": "Back up `./data/` — that's where the encrypted vault lives.",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md"
+   },
+   "keeps-or-reconnects-sessions": {
+    "value": "yes",
+    "quote": "Sessions live in the Skiff server process, so a closed tab or dropped Wi-Fi doesn't immediately end your work.",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md"
+   },
+   "searchable-command-history": {
+    "value": "yes",
+    "quote": "Search commands and captured output across hosts",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md"
+   },
+   "session-logging-or-recording": {
+    "value": "yes",
+    "quote": "Optionally record any terminal session to disk",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md"
+   },
+   "sftp-file-browser": {
+    "value": "no",
+    "quote": "It adds SFTP file transfer, port forwarding and tunnels, jump hosts",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md",
+    "second_check": true
+   },
+   "port-forwarding": {
+    "value": "no",
+    "quote": "port forwarding and tunnels, jump hosts, and a hash-chained audit log you can verify in-app, none of which the server build",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md",
+    "second_check": true
+   },
+   "jump-hosts-or-proxies": {
+    "value": "no",
+    "quote": "jump hosts, and a hash-chained audit log you can verify in-app, none of which the server build has yet.",
+    "source": "https://github.com/Priyanshu-1622/skiff/blob/d56b7611e497d738e86cf8c2637149df48556e9d/README.md",
+    "second_check": true
+   }
+  },
+  "alexandrosnt/Reach": {
+   "ssh-client": {
+    "value": "yes",
+    "quote": "A modern, cross-platform SSH client and remote management tool.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "**SFTP explorer**: drag and drop, edit in place",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "syncs-across-devices": {
+    "value": "yes",
+    "quote": "with optional encrypted cloud sync.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "the same app on Windows, macOS, Linux and Android.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "the same app on Windows, macOS, Linux and Android.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "No Electron, no subscription, no account.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "**Port forwarding**: local and SOCKS proxies from the Tunnels panel",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "jump-hosts-or-proxies": {
+    "value": "yes",
+    "quote": "ProxyJump, ProxyCommand, ControlMaster, Kerberos (GSSAPI), X11 forwarding",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "saved-command-snippets": {
+    "value": "yes",
+    "quote": "**Snippets** with Tab completion, and **Recipes**: parameterised scripts",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "imports-existing-connections": {
+    "value": "yes",
+    "quote": "**Your `~/.ssh/config`, all of it.**",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "encrypted-credential-vault": {
+    "value": "yes",
+    "quote": "**Encrypted vault** for sessions, passwords and keys (XChaCha20-Poly1305, Argon2id)",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "ssh-key-management": {
+    "value": "yes",
+    "quote": "**Encrypted vault** for sessions, passwords and keys",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "hardware-keys-or-2fa": {
+    "value": "yes",
+    "quote": "PKCS#11 and FIDO2 keys",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "certificate-or-external-authentication": {
+    "value": "yes",
+    "quote": "Kerberos (GSSAPI), X11 forwarding, PKCS#11 and FIDO2 keys",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "app-lock": {
+    "value": "yes",
+    "quote": "Auto-lock when idle or when your computer locks.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "host-key-verification": {
+    "value": "yes",
+    "quote": "**Host keys checked properly.** Trust on first use, a loud stop when a key changes",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "live-session-sharing": {
+    "value": "yes",
+    "quote": "**Session sharing**: two terminals side by side, peer to peer and end-to-end encrypted.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "backup-or-data-export": {
+    "value": "yes",
+    "quote": "**Backups** of your sessions and settings, optionally password-protected.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "serial-connections": {
+    "value": "yes",
+    "quote": "plus a **serial console** for routers and switches.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "rdp-or-vnc-desktop": {
+    "value": "yes",
+    "quote": "**Remote Desktop (RDP) and VNC** in a tab.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "local-terminal": {
+    "value": "yes",
+    "quote": "**WSL distros and local shells** next to your servers",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "tabbed-sessions": {
+    "value": "yes",
+    "quote": "**SSH** with tabs, split panes and tab groups",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "**SSH** with tabs, split panes and tab groups",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "session-logging-or-recording": {
+    "value": "yes",
+    "quote": "**Session logging** to plain text files.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "advanced-text-rendering": {
+    "value": "yes",
+    "quote": "tabs, split panes and tab groups, rendered with WebGL.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "**Themes** that colour the whole app, not just the terminal",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "shortcuts-or-command-palette": {
+    "value": "yes",
+    "quote": "**Command palette** (Ctrl+Shift+P): any session, tab, page, snippet or action",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "extra-phone-input-controls": {
+    "value": "yes",
+    "quote": "Esc, Ctrl, Alt and arrow keys above the keyboard, pinch to zoom",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "edits-remote-files": {
+    "value": "yes",
+    "quote": "drag and drop, edit in place, compress and extract on the server",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "server-resource-monitoring": {
+    "value": "yes",
+    "quote": "**Live server stats** (CPU, memory, disk, network, who's logged in)",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "docker-container-management": {
+    "value": "yes",
+    "quote": "**Containers and Kubernetes**: Docker, Podman, Compose, Kubernetes and Helm",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "kubernetes-or-vm-management": {
+    "value": "yes",
+    "quote": "**Containers and Kubernetes**: Docker, Podman, Compose, Kubernetes and Helm",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "database-client": {
+    "value": "yes",
+    "quote": "**Databases**: PostgreSQL, MySQL, MariaDB, SQL Server, SQLite and Redis.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "scripted-or-scheduled-automation": {
+    "value": "yes",
+    "quote": "**Ansible** and **OpenTofu**: run playbooks and plans with streaming output.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "ai-assistant": {
+    "value": "yes",
+    "quote": "**AI assistant** with your own API key.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "**MCP server**: hand a session to Claude Code, Cursor or any MCP client.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "ai-safety-controls": {
+    "value": "yes",
+    "quote": "Loopback only, with guards against writing blind or reading secrets.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "**Lua plugins** in a sandbox.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "**Ten languages**: English, Czech, German, Spanish, French",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "in-app-updates": {
+    "value": "yes",
+    "quote": "and updates itself once installed.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   }
+  },
+  "noverwork/noverterm": {
+   "ssh-client": {
+    "value": "yes",
+    "quote": "Around them sits a full SSH client: tabs, SFTP, port forwarding",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "Dual-pane browser: local or any host in each pane",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "For macOS, Windows, and Linux.",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "No account, no cloud sync.",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "Local SSH tunnels saved as presets",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "jump-hosts-or-proxies": {
+    "value": "yes",
+    "quote": "Reach private servers through jump hosts (like `ssh -J`), chained up to five hops",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "saved-command-snippets": {
+    "value": "yes",
+    "quote": "Save frequent commands and run them in active sessions",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "organizes-saved-hosts": {
+    "value": "yes",
+    "quote": "Organize connections into groups",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "ssh-key-management": {
+    "value": "yes",
+    "quote": "Import and manage SSH keys",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "host-key-verification": {
+    "value": "yes",
+    "quote": "Host fingerprint verification and a known hosts manager",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "backup-or-data-export": {
+    "value": "yes",
+    "quote": "backs the database up to your Downloads folder and restores it from a backup file.",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "local-terminal": {
+    "value": "yes",
+    "quote": "duplicate a session or open a local terminal instantly",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "tabbed-sessions": {
+    "value": "yes",
+    "quote": "Multiple SSH sessions in tabs",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "keeps-or-reconnects-sessions": {
+    "value": "yes",
+    "quote": "Dropped connections reconnect when you switch back to the tab",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "runs-commands-on-many-hosts": {
+    "value": "yes",
+    "quote": "`run_command_multi` to run one command on several hosts at once",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "terminal-text-search": {
+    "value": "yes",
+    "quote": "In-terminal search",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "selection-or-paste-helpers": {
+    "value": "yes",
+    "quote": "Kitty keyboard protocol, IME input, and paste handling for vim, tmux, and htop",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "shortcuts-or-command-palette": {
+    "value": "yes",
+    "quote": "Dark theme, keyboard shortcuts, context menus",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "edits-remote-files": {
+    "value": "yes",
+    "quote": "Claude Code, Cursor and others run commands, edit files and open tunnels on your hosts",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "advanced-transfer-controls": {
+    "value": "yes",
+    "quote": "Transfer progress and conflict resolution",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "ai-assistant": {
+    "value": "yes",
+    "quote": "describe what you want. The assistant turns it into a command.",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "Your AI agent works your servers through the built-in MCP server",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "ai-safety-controls": {
+    "value": "yes",
+    "quote": "Everything that touches a host or a terminal tab needs your approval",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "in-app-updates": {
+    "value": "yes",
+    "quote": "Built-in updater from GitHub Releases",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md"
+   },
+   "syncs-across-devices": {
+    "value": "no",
+    "quote": "No account, no cloud sync.",
+    "source": "https://github.com/noverwork/noverterm/blob/28ece34458e74f6af8e0d3123a1e2efe032f9ffd/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

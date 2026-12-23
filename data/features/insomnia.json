@@ -1,0 +1,1463 @@
+{
+ "software": "Insomnia",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "imports-insomnia-data",
+   "name": "Imports Insomnia data",
+   "group": "Import and export"
+  },
+  {
+   "id": "imports-postman-data",
+   "name": "Imports Postman data",
+   "group": "Import and export"
+  },
+  {
+   "id": "no-account-required",
+   "name": "No account required",
+   "group": "Storage and privacy"
+  },
+  {
+   "id": "stores-data-as-local-files",
+   "name": "Stores data as local files",
+   "group": "Storage and privacy"
+  },
+  {
+   "id": "works-offline",
+   "name": "Works offline",
+   "group": "Storage and privacy"
+  },
+  {
+   "id": "no-telemetry",
+   "name": "No telemetry",
+   "group": "Storage and privacy"
+  },
+  {
+   "id": "git-collaboration",
+   "name": "Git collaboration",
+   "group": "Team collaboration"
+  },
+  {
+   "id": "imports-openapi-specs",
+   "name": "Imports OpenAPI specs",
+   "group": "Import and export"
+  },
+  {
+   "id": "imports-curl-commands",
+   "name": "Imports cURL commands",
+   "group": "Import and export"
+  },
+  {
+   "id": "sends-http-requests",
+   "name": "Sends HTTP requests",
+   "group": "Protocols and requests"
+  },
+  {
+   "id": "graphql-support",
+   "name": "GraphQL support",
+   "group": "Protocols and requests"
+  },
+  {
+   "id": "grpc-support",
+   "name": "gRPC support",
+   "group": "Protocols and requests"
+  },
+  {
+   "id": "websocket-support",
+   "name": "WebSocket support",
+   "group": "Protocols and requests"
+  },
+  {
+   "id": "server-sent-events",
+   "name": "Server-Sent Events",
+   "group": "Protocols and requests"
+  },
+  {
+   "id": "environment-variables",
+   "name": "Environment variables",
+   "group": "Protocols and requests"
+  },
+  {
+   "id": "oauth-2-0",
+   "name": "OAuth 2.0",
+   "group": "Authentication and secrets"
+  },
+  {
+   "id": "request-authentication",
+   "name": "Request authentication",
+   "group": "Authentication and secrets"
+  },
+  {
+   "id": "desktop-apps",
+   "name": "Desktop apps",
+   "group": "Platforms and interface"
+  },
+  {
+   "id": "pre-request-scripts",
+   "name": "Pre-request scripts",
+   "group": "Testing and automation"
+  },
+  {
+   "id": "response-tests",
+   "name": "Response tests",
+   "group": "Testing and automation"
+  },
+  {
+   "id": "command-line-runner",
+   "name": "Command-line runner",
+   "group": "Testing and automation"
+  },
+  {
+   "id": "plugin-system",
+   "name": "Plugin system",
+   "group": "Platforms and interface"
+  },
+  {
+   "id": "organizes-collections-in-folders",
+   "name": "Organizes collections in folders",
+   "group": "Platforms and interface"
+  },
+  {
+   "id": "self-hosting",
+   "name": "Self-hosting",
+   "group": "Storage and privacy"
+  },
+  {
+   "id": "cloud-sync",
+   "name": "Cloud sync",
+   "group": "Team collaboration"
+  },
+  {
+   "id": "shared-team-workspaces",
+   "name": "Shared team workspaces",
+   "group": "Team collaboration"
+  },
+  {
+   "id": "exports-collections",
+   "name": "Exports collections",
+   "group": "Import and export"
+  },
+  {
+   "id": "secrets-in-os-keychain",
+   "name": "Secrets in OS keychain",
+   "group": "Authentication and secrets"
+  },
+  {
+   "id": "encrypted-secrets",
+   "name": "Encrypted secrets",
+   "group": "Authentication and secrets"
+  },
+  {
+   "id": "generates-code-snippets",
+   "name": "Generates code snippets",
+   "group": "Import and export"
+  },
+  {
+   "id": "previews-rich-responses",
+   "name": "Previews rich responses",
+   "group": "Protocols and requests"
+  },
+  {
+   "id": "request-history",
+   "name": "Request history",
+   "group": "Platforms and interface"
+  },
+  {
+   "id": "cookie-management",
+   "name": "Cookie management",
+   "group": "Protocols and requests"
+  },
+  {
+   "id": "network-connection-options",
+   "name": "Network connection options",
+   "group": "Protocols and requests"
+  },
+  {
+   "id": "flexible-request-editor",
+   "name": "Flexible request editor",
+   "group": "Protocols and requests"
+  },
+  {
+   "id": "shows-response-timing",
+   "name": "Shows response timing",
+   "group": "Protocols and requests"
+  },
+  {
+   "id": "saves-responses-to-file",
+   "name": "Saves responses to file",
+   "group": "Protocols and requests"
+  },
+  {
+   "id": "filters-responses-with-queries",
+   "name": "Filters responses with queries",
+   "group": "Protocols and requests"
+  },
+  {
+   "id": "chained-collection-runs",
+   "name": "Chained collection runs",
+   "group": "Testing and automation"
+  },
+  {
+   "id": "mock-server",
+   "name": "Mock server",
+   "group": "Testing and automation"
+  },
+  {
+   "id": "api-documentation",
+   "name": "API documentation",
+   "group": "Testing and automation"
+  },
+  {
+   "id": "advanced-auth-schemes",
+   "name": "Advanced auth schemes",
+   "group": "Authentication and secrets"
+  },
+  {
+   "id": "socket-io-support",
+   "name": "Socket.IO support",
+   "group": "Protocols and requests"
+  },
+  {
+   "id": "mcp-server",
+   "name": "MCP server",
+   "group": "Testing and automation"
+  },
+  {
+   "id": "built-in-ai-assistant",
+   "name": "Built-in AI assistant",
+   "group": "Testing and automation"
+  },
+  {
+   "id": "imports-bruno-or-opencollection",
+   "name": "Imports Bruno or OpenCollection",
+   "group": "Import and export"
+  },
+  {
+   "id": "web-app",
+   "name": "Web app",
+   "group": "Platforms and interface"
+  },
+  {
+   "id": "customizable-appearance",
+   "name": "Customizable appearance",
+   "group": "Platforms and interface"
+  },
+  {
+   "id": "keyboard-shortcuts",
+   "name": "Keyboard shortcuts",
+   "group": "Platforms and interface"
+  },
+  {
+   "id": "restores-previous-session",
+   "name": "Restores previous session",
+   "group": "Platforms and interface"
+  },
+  {
+   "id": "automatic-updates",
+   "name": "Automatic updates",
+   "group": "Platforms and interface"
+  },
+  {
+   "id": "role-based-access-control",
+   "name": "Role-based access control",
+   "group": "Team collaboration"
+  },
+  {
+   "id": "stronger-account-sign-in",
+   "name": "Stronger account sign-in",
+   "group": "Team collaboration"
+  },
+  {
+   "id": "shareable-request-links",
+   "name": "Shareable request links",
+   "group": "Team collaboration"
+  },
+  {
+   "id": "mqtt-support",
+   "name": "MQTT support",
+   "group": "Protocols and requests"
+  },
+  {
+   "id": "load-testing",
+   "name": "Load testing",
+   "group": "Testing and automation"
+  },
+  {
+   "id": "translated-interface",
+   "name": "Translated interface",
+   "group": "Platforms and interface"
+  },
+  {
+   "id": "runs-on-ipad",
+   "name": "Runs on iPad",
+   "group": "Platforms and interface"
+  },
+  {
+   "id": "fix-protocol-support",
+   "name": "FIX protocol support",
+   "group": "Protocols and requests"
+  }
+ ],
+ "answers": {
+  "hoppscotch/hoppscotch": {
+   "works-offline": {
+    "value": "yes",
+    "quote": "Instant loading with Service Workers - Offline support",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "imports-curl-commands": {
+    "value": "yes",
+    "quote": "Import `cURL`",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "sends-http-requests": {
+    "value": "yes",
+    "quote": "Send requests and get responses in real time.",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "graphql-support": {
+    "value": "yes",
+    "quote": "GraphQL is a query language for APIs and a runtime for fulfilling those queries",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "websocket-support": {
+    "value": "yes",
+    "quote": "Establish full-duplex communication channels over a single TCP connection.",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "server-sent-events": {
+    "value": "yes",
+    "quote": "Receive a stream of updates from a server over an HTTP connection",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "socket-io-support": {
+    "value": "yes",
+    "quote": "Send and Receive data with the SocketIO server.",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "mqtt-support": {
+    "value": "yes",
+    "quote": "Subscribe and Publish to topics of an MQTT Broker.",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "Environment variables allow you to store and reuse values in your requests and scripts.",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "oauth-2-0": {
+    "value": "yes",
+    "quote": "- Bearer Token - OAuth 2.0",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "request-authentication": {
+    "value": "yes",
+    "quote": "- Basic - Bearer Token - OAuth 2.0",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "Windows/Linux/macOS : [Desktop Apps]",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "pre-request-scripts": {
+    "value": "yes",
+    "quote": "Snippets of code associated with a request that is executed before the request is sent.",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "response-tests": {
+    "value": "yes",
+    "quote": "Write tests associated with a request that is executed after the request's response.",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "command-line-runner": {
+    "value": "yes",
+    "quote": "Command-line interface for Hoppscotch.",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "organizes-collections-in-folders": {
+    "value": "yes",
+    "quote": "Keep your API requests organized with collections and folders.",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Follow our [self-hosting documentation] to get started",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "cloud-sync": {
+    "value": "yes",
+    "quote": "Sign in and sync your data in real-time across all your devices.",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "shared-team-workspaces": {
+    "value": "yes",
+    "quote": "Switch between personal and team workspaces",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "exports-collections": {
+    "value": "yes",
+    "quote": "Export and import as a file or GitHub gist",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "generates-code-snippets": {
+    "value": "yes",
+    "quote": "Generate/copy request code snippets for 10+ languages and frameworks",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "previews-rich-responses": {
+    "value": "yes",
+    "quote": "View raw and preview HTML, image, JSON, and XML responses",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "request-history": {
+    "value": "yes",
+    "quote": "Request entries are synced with your cloud/local session storage.",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "network-connection-options": {
+    "value": "yes",
+    "quote": "Enable Proxy Mode from Settings to access blocked APIs.",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "flexible-request-editor": {
+    "value": "yes",
+    "quote": "Edit key-value pairs in bulk.",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "saves-responses-to-file": {
+    "value": "yes",
+    "quote": "Download the response as a file",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "Web : [hoppscotch.io]",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "Choose a theme: System preference, Light, Dark, and Black",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "**Keyboard Shortcuts:** Optimized for efficiency.",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "Role-based access control",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "stronger-account-sign-in": {
+    "value": "yes",
+    "quote": "SSO (Single Sign-On)",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "shareable-request-links": {
+    "value": "yes",
+    "quote": "Copy/share public \"Share URL\"",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "**i18n:** Experience the app in your language.",
+    "source": "https://github.com/hoppscotch/hoppscotch/blob/f690151d3f262c97305f87ddf141c6c39699b21e/README.md"
+   }
+  },
+  "usebruno/bruno": {
+   "stores-data-as-local-files": {
+    "value": "yes",
+    "quote": "Bruno stores your collections directly in a folder on your filesystem.",
+    "source": "https://github.com/usebruno/bruno/blob/7ca142dfe92392b5a18293d566c5e32ce0a6a33d/readme.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Bruno is offline-only.",
+    "source": "https://github.com/usebruno/bruno/blob/7ca142dfe92392b5a18293d566c5e32ce0a6a33d/readme.md"
+   },
+   "git-collaboration": {
+    "value": "yes",
+    "quote": "You can use Git or any version control of your choice to collaborate",
+    "source": "https://github.com/usebruno/bruno/blob/7ca142dfe92392b5a18293d566c5e32ce0a6a33d/readme.md"
+   },
+   "command-line-runner": {
+    "value": "yes",
+    "quote": "The **Bruno CLI** lets you run your API collections from the command line",
+    "source": "https://github.com/usebruno/bruno/blob/7ca142dfe92392b5a18293d566c5e32ce0a6a33d/readme.md"
+   },
+   "chained-collection-runs": {
+    "value": "yes",
+    "quote": "# Run every request in the collection bru run",
+    "source": "https://github.com/usebruno/bruno/blob/7ca142dfe92392b5a18293d566c5e32ce0a6a33d/readme.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "Bruno is available as binary download [on our website] for Mac, Windows and Linux.",
+    "source": "https://github.com/usebruno/bruno/blob/7ca142dfe92392b5a18293d566c5e32ce0a6a33d/readme.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "# Run a folder against a specific environment bru run folder --env Local",
+    "source": "https://github.com/usebruno/bruno/blob/7ca142dfe92392b5a18293d566c5e32ce0a6a33d/readme.md"
+   },
+   "organizes-collections-in-folders": {
+    "value": "yes",
+    "quote": "# Run a folder against a specific environment",
+    "source": "https://github.com/usebruno/bruno/blob/7ca142dfe92392b5a18293d566c5e32ce0a6a33d/readme.md"
+   },
+   "cloud-sync": {
+    "value": "no",
+    "quote": "There are no plans to add cloud-sync to Bruno, ever.",
+    "source": "https://github.com/usebruno/bruno/blob/7ca142dfe92392b5a18293d566c5e32ce0a6a33d/readme.md",
+    "second_check": true
+   }
+  },
+  "mountain-loop/yaak": {
+   "imports-insomnia-data": {
+    "value": "yes",
+    "quote": "Import collections from Postman, Insomnia, OpenAPI, Swagger, or Curl.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "imports-postman-data": {
+    "value": "yes",
+    "quote": "Import collections from Postman, Insomnia, OpenAPI, Swagger, or Curl.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "imports-openapi-specs": {
+    "value": "yes",
+    "quote": "Import collections from Postman, Insomnia, OpenAPI, Swagger, or Curl.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "imports-curl-commands": {
+    "value": "yes",
+    "quote": "Import collections from Postman, Insomnia, OpenAPI, Swagger, or Curl.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Yaak is an offline-first API client",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "No telemetry, no VC funding, and no cloud lock-in.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "stores-data-as-local-files": {
+    "value": "yes",
+    "quote": "Mirror workspaces to your filesystem for versioning in Git",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "git-collaboration": {
+    "value": "yes",
+    "quote": "Mirror workspaces to your filesystem for versioning in Git or syncing with Dropbox.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "sends-http-requests": {
+    "value": "yes",
+    "quote": "Send requests via REST, GraphQL, gRPC, WebSocket, or Server-Sent Events.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "graphql-support": {
+    "value": "yes",
+    "quote": "Send requests via REST, GraphQL, gRPC, WebSocket, or Server-Sent Events.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "grpc-support": {
+    "value": "yes",
+    "quote": "Send requests via REST, GraphQL, gRPC, WebSocket, or Server-Sent Events.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "websocket-support": {
+    "value": "yes",
+    "quote": "Send requests via REST, GraphQL, gRPC, WebSocket, or Server-Sent Events.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "server-sent-events": {
+    "value": "yes",
+    "quote": "Send requests via REST, GraphQL, gRPC, WebSocket, or Server-Sent Events.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "filters-responses-with-queries": {
+    "value": "yes",
+    "quote": "Filter and inspect responses with JSONPath or XPath.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "oauth-2-0": {
+    "value": "yes",
+    "quote": "Use OAuth 2.0, JWT, Basic Auth, or custom plugins for authentication.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "request-authentication": {
+    "value": "yes",
+    "quote": "Use OAuth 2.0, JWT, Basic Auth, or custom plugins for authentication.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "encrypted-secrets": {
+    "value": "yes",
+    "quote": "Secure sensitive values with encrypted secrets.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "secrets-in-os-keychain": {
+    "value": "yes",
+    "quote": "Store secrets in your OS keychain.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "organizes-collections-in-folders": {
+    "value": "yes",
+    "quote": "Group requests into workspaces and nested folders.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "Use environment variables to switch between dev, staging, and prod.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "Pick from built-in themes or build your own.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "Create plugins to extend authentication, template tags, or the UI.",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "Download Yaak for macOS, Windows, or Linux",
+    "source": "https://github.com/mountain-loop/yaak/blob/4be7e84886d7b550ffaf8a1dd061acd5932ae2d2/README.md"
+   }
+  },
+  "foss42/apidash": {
+   "imports-insomnia-data": {
+    "value": "yes",
+    "quote": "| Insomnia | ✅ |",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "imports-postman-data": {
+    "value": "yes",
+    "quote": "| Postman | ✅ |",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "imports-openapi-specs": {
+    "value": "yes",
+    "quote": "| OpenAPI | ✅ |",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "stores-data-as-local-files": {
+    "value": "yes",
+    "quote": "Data is persisted locally on the disk.",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "sends-http-requests": {
+    "value": "yes",
+    "quote": "Create different types of HTTP requests",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "graphql-support": {
+    "value": "yes",
+    "quote": "| GraphQL | ✅ |",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "websocket-support": {
+    "value": "yes",
+    "quote": "| WebSocket | ✅ |",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "server-sent-events": {
+    "value": "yes",
+    "quote": "| SSE/Streaming | ✅ |",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "API Dash is a beautiful **AI powered open-source cross-platform** API Client",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "runs-on-ipad": {
+    "value": "yes",
+    "quote": "iOS/iPad App Store",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "organizes-collections-in-folders": {
+    "value": "yes",
+    "quote": "Create collections and folders to organize your requests.",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "exports-collections": {
+    "value": "yes",
+    "quote": "Click and open the collection/folder popup menu to export it as HAR.",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "generates-code-snippets": {
+    "value": "yes",
+    "quote": "generate API integration code",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "previews-rich-responses": {
+    "value": "yes",
+    "quote": "You can directly test APIs that return images, PDF, audio & more.",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "flexible-request-editor": {
+    "value": "yes",
+    "quote": "play around with request inputs like `headers`, `query parameters` and `body`.",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "shows-response-timing": {
+    "value": "yes",
+    "quote": "Inspect the API Response (HTTP status code, error message, headers, body, time taken).",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "saves-responses-to-file": {
+    "value": "yes",
+    "quote": "Save 💾 response body of any mimetype (`image`, `text`, etc.) directly in the `Downloads` folder",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "built-in-ai-assistant": {
+    "value": "yes",
+    "quote": "Dashbot is the AI assistant available in API Dash",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "Easily switch between light mode and dark mode.",
+    "source": "https://github.com/foss42/apidash/blob/db27acab940918290235c44f8a26e55eb68c6bb0/README.md"
+   }
+  },
+  "firecamp-dev/firecamp": {
+   "sends-http-requests": {
+    "value": "yes",
+    "quote": "multi-protocol testing capabilities with Rest, GraphQL, Websocket, and SocketIO APIs.",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md"
+   },
+   "graphql-support": {
+    "value": "yes",
+    "quote": "Perform GraphQL operations with a seamless experience.",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md"
+   },
+   "websocket-support": {
+    "value": "yes",
+    "quote": "Debug bidirectional connection visually with WebSocket GUI client",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md"
+   },
+   "socket-io-support": {
+    "value": "yes",
+    "quote": "Monitor each emitter’s and listener’s events visually over a bi-directional SocketIO connection.",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "Set values in variables to reuse in the whole platform dynamically",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md"
+   },
+   "request-authentication": {
+    "value": "yes",
+    "quote": "Test and Debug your auth endpoints with a range of supported auths",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "Download Firecamp Desktop Application",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "Get quick access to the web platform",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md"
+   },
+   "pre-request-scripts": {
+    "value": "yes",
+    "quote": "Interpret the API with pre-request and tests scripts",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md"
+   },
+   "response-tests": {
+    "value": "yes",
+    "quote": "Interpret the API with pre-request and tests scripts",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md"
+   },
+   "shared-team-workspaces": {
+    "value": "yes",
+    "quote": "Collaborate with your team at a centralized shared workspace",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md"
+   },
+   "exports-collections": {
+    "value": "yes",
+    "quote": "Prepare, Share, and Export your Query Collection collaboratively with your team.",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md"
+   },
+   "self-hosting": {
+    "value": "no",
+    "quote": "Self-hosted: Host Firecamp on your own server",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md",
+    "second_check": true
+   },
+   "command-line-runner": {
+    "value": "no",
+    "quote": "CLI & CI/CD: Run API Collection Tests in the terminal or set in CI/CD pipeline",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md",
+    "second_check": true
+   },
+   "api-documentation": {
+    "value": "no",
+    "quote": "API Documentation: Publish beautiful API documentation for your team and community",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md",
+    "second_check": true
+   },
+   "built-in-ai-assistant": {
+    "value": "no",
+    "quote": "Artificial Intelligence: Cutting-edge AI-powered capabilities",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md",
+    "second_check": true
+   },
+   "network-connection-options": {
+    "value": "no",
+    "quote": "Proxy: Setup proxy while running requests from Firecamp",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md",
+    "second_check": true
+   },
+   "request-history": {
+    "value": "no",
+    "quote": "History: Seamless history tracking",
+    "source": "https://github.com/firecamp-dev/firecamp/blob/00c9eae71e3cb442da878ff6bed458c67e4a2620/README.md",
+    "second_check": true
+   }
+  },
+  "weihubeats/Miyo": {
+   "imports-postman-data": {
+    "value": "yes",
+    "quote": "**Import** — OpenAPI 3 / Swagger 2 / Postman v2.1 / cURL",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "no-account-required": {
+    "value": "yes",
+    "quote": "No account. Apache-2.0.",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "stores-data-as-local-files": {
+    "value": "yes",
+    "quote": "everything in a local SQLite file",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "A ~10 MB, offline-first API client",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "git-collaboration": {
+    "value": "yes",
+    "quote": "push project snapshots to git / S3 / DB remotes with automatic secret redaction",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "imports-openapi-specs": {
+    "value": "yes",
+    "quote": "**Import** — OpenAPI 3 / Swagger 2 / Postman v2.1 / cURL",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "imports-curl-commands": {
+    "value": "yes",
+    "quote": "cURL paste-to-import; multi-tab with per-tab drafts",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "sends-http-requests": {
+    "value": "yes",
+    "quote": "debug HTTP / WebSocket / SSE / GraphQL / gRPC",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "graphql-support": {
+    "value": "yes",
+    "quote": "GraphQL debugging view",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "grpc-support": {
+    "value": "yes",
+    "quote": "debug HTTP / WebSocket / SSE / GraphQL / gRPC",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "websocket-support": {
+    "value": "yes",
+    "quote": "Realtime debugging: WebSocket send/receive / SSE subscribe",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "server-sent-events": {
+    "value": "yes",
+    "quote": "Realtime debugging: WebSocket send/receive / SSE subscribe",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "environments with `{{variable}}` interpolation",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "oauth-2-0": {
+    "value": "yes",
+    "quote": "OAuth2 (Authorization Code / Client Credentials / Password / Implicit)",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "request-authentication": {
+    "value": "yes",
+    "quote": "API Key / Basic / Bearer / OAuth2",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "Grab the installer for your platform from [Releases]",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "response-tests": {
+    "value": "yes",
+    "quote": "write assertions and variable chains in the GUI",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "command-line-runner": {
+    "value": "yes",
+    "quote": "Headless test runner (`miyo-cli`): run API collections in CI with JUnit output",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "organizes-collections-in-folders": {
+    "value": "yes",
+    "quote": "Run one endpoint / a folder / the whole project",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "cloud-sync": {
+    "value": "yes",
+    "quote": "push project snapshots to git / S3 / DB remotes",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "exports-collections": {
+    "value": "yes",
+    "quote": "OpenAPI 3.x / Swagger 2.0 / Postman Collection v2.1 import and export",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "encrypted-secrets": {
+    "value": "yes",
+    "quote": "secrets AES-256-GCM encrypted with a key that never leaves your machine",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "generates-code-snippets": {
+    "value": "yes",
+    "quote": "Client code generation: cURL / JavaScript / Java / Go / Rust / Python / PHP",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "request-history": {
+    "value": "yes",
+    "quote": "request history supports keyword + status search, re-send or delete",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "cookie-management": {
+    "value": "yes",
+    "quote": "Cookie management (inspect/clear per domain, per-request disable)",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "shows-response-timing": {
+    "value": "yes",
+    "quote": "Pretty JSON tree / raw / response headers / status / duration / size",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "saves-responses-to-file": {
+    "value": "yes",
+    "quote": "Streaming downloads to disk",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "mock-server": {
+    "value": "yes",
+    "quote": "Local axum mock server (port auto-probing from 4010), works fully offline",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "api-documentation": {
+    "value": "yes",
+    "quote": "Markdown docs for a single endpoint or the whole project",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "built-in MCP server: save a cURL to Miyo",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "Dark / light / follow-system theme",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "shortcut help (Ctrl+/), in-app log viewer",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "auto-update supported since v0.0.3",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   },
+   "load-testing": {
+    "value": "yes",
+    "quote": "**Load testing** — concurrency, QPS, P50/P90/P99, built in",
+    "source": "https://github.com/weihubeats/Miyo/blob/d4d601eda44b9831b4377d6ffe661c9284b9162e/README.md"
+   }
+  },
+  "mhosseinab/pustman": {
+   "imports-postman-data": {
+    "value": "yes",
+    "quote": "Postman Collection v2.1 and v2.0, environments and globals; unknown fields are preserved",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "no-account-required": {
+    "value": "yes",
+    "quote": "The Postman workflow, without Electron, an account, or telemetry.",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "stores-data-as-local-files": {
+    "value": "yes",
+    "quote": "A workspace is a folder of deterministic JSON files with atomic writes",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "without Electron, an account, or telemetry.",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "git-collaboration": {
+    "value": "yes",
+    "quote": "Git panel: review changes by request name with a field-level diff, then commit, pull, push",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "imports-openapi-specs": {
+    "value": "yes",
+    "quote": "OpenAPI 3.0 and 3.1, Swagger 2.0, with a report of anything skipped",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "imports-curl-commands": {
+    "value": "yes",
+    "quote": "Paste a cURL command to import it",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "sends-http-requests": {
+    "value": "yes",
+    "quote": "HTTP with params, path variables, headers and body (raw, form, multipart, file)",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "graphql-support": {
+    "value": "yes",
+    "quote": "**GraphQL**: introspection with a cache, a foldable schema explorer, docs, a checkbox query builder",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "grpc-support": {
+    "value": "yes",
+    "quote": "**gRPC**: server reflection or `.proto` import, all four call kinds",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "websocket-support": {
+    "value": "yes",
+    "quote": "**WebSocket**, with saved messages and connection settings",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "server-sent-events": {
+    "value": "yes",
+    "quote": "**Server-sent events**, with optional reconnect using `Last-Event-ID`",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "`{{variable}}` highlighting, completion and hover; the narrowest scope wins",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "oauth-2-0": {
+    "value": "yes",
+    "quote": "OAuth 1.0 and OAuth 2.0 with PKCE",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "request-authentication": {
+    "value": "yes",
+    "quote": "Basic, Bearer, API key, Digest, AWS SigV4, JWT Bearer",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "A native, GPU-accelerated API client written in Rust.",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "secrets-in-os-keychain": {
+    "value": "yes",
+    "quote": "Shared, local and secret values; secrets live in the OS keychain",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "generates-code-snippets": {
+    "value": "yes",
+    "quote": "copy any request as cURL",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "previews-rich-responses": {
+    "value": "yes",
+    "quote": "Pretty, Raw, Hex and Preview views, with Find and save",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "request-history": {
+    "value": "yes",
+    "quote": "History, Console, command palette and quick open",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "network-connection-options": {
+    "value": "yes",
+    "quote": "Per-request TLS verification (flagged when off), proxy, client certificates, custom CA",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "flexible-request-editor": {
+    "value": "yes",
+    "quote": "HTTP with params, path variables, headers and body (raw, form, multipart, file)",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "shows-response-timing": {
+    "value": "yes",
+    "quote": "Headers, Cookies, and a Timeline with phases and the redirect chain",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "saves-responses-to-file": {
+    "value": "yes",
+    "quote": "Pretty, Raw, Hex and Preview views, with Find and save",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "advanced-auth-schemes": {
+    "value": "yes",
+    "quote": "Basic, Bearer, API key, Digest, AWS SigV4, JWT Bearer",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "socket-io-support": {
+    "value": "yes",
+    "quote": "**Socket.IO** v2, v3 and v4: emit, acks and listeners",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "Light and dark themes",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "| Send request | Ctrl + Enter |",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "restores-previous-session": {
+    "value": "yes",
+    "quote": "Tabs and drafts are restored after a restart",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md"
+   },
+   "pre-request-scripts": {
+    "value": "no",
+    "quote": "Scripts (`pm.*`) | Kept on import, shown read-only, never run",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md",
+    "second_check": true
+   },
+   "response-tests": {
+    "value": "no",
+    "quote": "Scripts (`pm.*`) | Kept on import, shown read-only, never run",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md",
+    "second_check": true
+   },
+   "chained-collection-runs": {
+    "value": "no",
+    "quote": "Runner, monitors, mocks, flows, AI | Not in v1",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md",
+    "second_check": true
+   },
+   "mock-server": {
+    "value": "no",
+    "quote": "Runner, monitors, mocks, flows, AI | Not in v1",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md",
+    "second_check": true
+   },
+   "built-in-ai-assistant": {
+    "value": "no",
+    "quote": "Runner, monitors, mocks, flows, AI | Not in v1",
+    "source": "https://github.com/mhosseinab/pustman/blob/f6203fe98743e3eafde6925d353c495d5b677333/README.md",
+    "second_check": true
+   }
+  },
+  "awake-client/awake": {
+   "imports-postman-data": {
+    "value": "yes",
+    "quote": "**Import and export** — Bruno, OpenCollection, OpenAPI and Postman.",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "no-account-required": {
+    "value": "yes",
+    "quote": "a team collaborates through git instead of a cloud account.",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "stores-data-as-local-files": {
+    "value": "yes",
+    "quote": "environments are plain YAML files in a git repository",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "git-collaboration": {
+    "value": "yes",
+    "quote": "so a team collaborates through git instead of a cloud account.",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "imports-openapi-specs": {
+    "value": "yes",
+    "quote": "**Import and export** — Bruno, OpenCollection, OpenAPI and Postman.",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "sends-http-requests": {
+    "value": "yes",
+    "quote": "**HTTP, SSE and WebSocket** — parameters, headers, basic, bearer, API key",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "websocket-support": {
+    "value": "yes",
+    "quote": "**HTTP, SSE and WebSocket** — parameters, headers",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "server-sent-events": {
+    "value": "yes",
+    "quote": "**HTTP, SSE and WebSocket** — parameters, headers",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "**Environments** — shared variables with local overrides",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "oauth-2-0": {
+    "value": "yes",
+    "quote": "basic, bearer, API key and OAuth 2 authentication",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "request-authentication": {
+    "value": "yes",
+    "quote": "basic, bearer, API key and OAuth 2 authentication",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "A git-native API client for macOS, Linux and Windows.",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "pre-request-scripts": {
+    "value": "yes",
+    "quote": "OAuth 2 authentication, bodies and request scripts.",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "**Plugins** — hooks, dynamic variables, authentication types, formats, commands and response views",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "exports-collections": {
+    "value": "yes",
+    "quote": "**Import and export** — Bruno, OpenCollection, OpenAPI and Postman.",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "secrets-in-os-keychain": {
+    "value": "yes",
+    "quote": "secret values stay in the operating system keychain and never in the repository.",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "request-history": {
+    "value": "yes",
+    "quote": "search, command palette, request history, light and dark themes.",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "flexible-request-editor": {
+    "value": "yes",
+    "quote": "parameters, headers, basic, bearer, API key and OAuth 2 authentication, bodies",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "list, send and write requests through the local [MCP server]",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "built-in-ai-assistant": {
+    "value": "yes",
+    "quote": "**Coding agents** — chat with Claude Code or OpenCode to rename requests",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "imports-bruno-or-opencollection": {
+    "value": "yes",
+    "quote": "**Import and export** — Bruno, OpenCollection, OpenAPI and Postman.",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "request history, light and dark themes.",
+    "source": "https://github.com/awake-client/awake/blob/a7d57df46b93a31304a197bfc3daae027477ef89/README.md"
+   }
+  },
+  "RobbyAJM/api-lab": {
+   "imports-insomnia-data": {
+    "value": "yes",
+    "quote": "Insomnia: yes, from v5 (`.yaml`) and v4 (JSON) exports",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "imports-postman-data": {
+    "value": "yes",
+    "quote": "**Import** in the sidebar reads Postman collections (v2.1 and v2.0), environments and globals",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "imports-openapi-specs": {
+    "value": "yes",
+    "quote": "Point a folder at an OpenAPI 3.x or Swagger 2.0 JSON spec to generate endpoints",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "imports-curl-commands": {
+    "value": "yes",
+    "quote": "Paste a cURL command to create a request.",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "sends-http-requests": {
+    "value": "yes",
+    "quote": "It sends HTTP/REST, gRPC and FIX 4.2/4.4 traffic from native Rust networking code",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "grpc-support": {
+    "value": "yes",
+    "quote": "Supports unary, server-streaming, client-streaming and bidirectional calls",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "Workspace environments with Shared values plus per-user Local values.",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "request-authentication": {
+    "value": "yes",
+    "quote": "Auth can be Bearer, Basic, a custom header (API key), or inherited",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "It runs on Windows, macOS and Linux.",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "pre-request-scripts": {
+    "value": "yes",
+    "quote": "Pre-request, Before Response and post-response JavaScript",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "response-tests": {
+    "value": "yes",
+    "quote": "You can write Postman-style `pm.*` test scripts",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "organizes-collections-in-folders": {
+    "value": "yes",
+    "quote": "Collections and folders have scripts too",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "sync workspaces in real time through a server you host yourself.",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "cloud-sync": {
+    "value": "yes",
+    "quote": "sync workspaces in real time through a server you host yourself.",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "shared-team-workspaces": {
+    "value": "yes",
+    "quote": "Shared workspaces with invitation codes",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "exports-collections": {
+    "value": "yes",
+    "quote": "save API Lab JSON (everything, for backups and git) or Postman v2.1 (HTTP requests).",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "encrypted-secrets": {
+    "value": "yes",
+    "quote": "Sensitive values are masked in the UI and encrypted at rest on the server with AES-256-GCM.",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "generates-code-snippets": {
+    "value": "yes",
+    "quote": "cURL import and export, OpenAPI parsing and spec sync",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "previews-rich-responses": {
+    "value": "yes",
+    "quote": "images are previewed, and any body can be saved to a file.",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "flexible-request-editor": {
+    "value": "yes",
+    "quote": "Path variables (`:id`), a query editor that stays in sync with the URL",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "saves-responses-to-file": {
+    "value": "yes",
+    "quote": "images are previewed, and any body can be saved to a file.",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "chained-collection-runs": {
+    "value": "yes",
+    "quote": "chain requests across protocols in a visual workflow builder",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "light and dark themes, UI zoom",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "`Ctrl+Enter` sends, `Ctrl+S` saves, `Ctrl+K` searches endpoints",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "restores-previous-session": {
+    "value": "yes",
+    "quote": "Tabs that persist across restarts, unsaved-change tracking",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "signed automatic updates from GitHub Releases.",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "stronger-account-sign-in": {
+    "value": "yes",
+    "quote": "optional TOTP two-factor authentication (with recovery codes, server-wide toggle, and per-workspace enforcement)",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "fix-protocol-support": {
+    "value": "yes",
+    "quote": "Runs an initiator session with Logon, Heartbeat, Test Request, Logout and sequence validation.",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md"
+   },
+   "no-account-required": {
+    "value": "no",
+    "quote": "set the server address (for example `http://localhost:8080`) and create an account on your server.",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md",
+    "second_check": true
+   },
+   "stores-data-as-local-files": {
+    "value": "no",
+    "quote": "Collections and environments are stored on the sync server",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md",
+    "second_check": true
+   },
+   "works-offline": {
+    "value": "partial",
+    "quote": "the app needs that server to be reachable. It can run on `localhost` on the same machine.",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md",
+    "second_check": true
+   },
+   "graphql-support": {
+    "value": "no",
+    "quote": "Not yet. API Lab focuses on HTTP/REST, gRPC and FIX.",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md",
+    "second_check": true
+   },
+   "websocket-support": {
+    "value": "no",
+    "quote": "Not yet. API Lab focuses on HTTP/REST, gRPC and FIX.",
+    "source": "https://github.com/RobbyAJM/api-lab/blob/24c5eb15251a3ff14f8ff0ef25558474b12a59fd/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

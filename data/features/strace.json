@@ -1,0 +1,762 @@
+{
+ "software": "strace",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "traces-a-command-s-system-calls",
+   "name": "Traces a command's system calls",
+   "group": "Tracing and processes"
+  },
+  {
+   "id": "attaches-to-running-processes",
+   "name": "Attaches to running processes",
+   "group": "Tracing and processes"
+  },
+  {
+   "id": "follows-forked-child-processes",
+   "name": "Follows forked child processes",
+   "group": "Tracing and processes"
+  },
+  {
+   "id": "strace-style-command-options",
+   "name": "strace-style command options",
+   "group": "Tracing and processes"
+  },
+  {
+   "id": "filters-by-call-name",
+   "name": "Filters by call name",
+   "group": "Filtering"
+  },
+  {
+   "id": "filters-by-call-category",
+   "name": "Filters by call category",
+   "group": "Filtering"
+  },
+  {
+   "id": "writes-output-to-file",
+   "name": "Writes output to file",
+   "group": "Output and reports"
+  },
+  {
+   "id": "summary-of-call-statistics",
+   "name": "Summary of call statistics",
+   "group": "Output and reports"
+  },
+  {
+   "id": "shows-time-in-calls",
+   "name": "Shows time in calls",
+   "group": "Call details"
+  },
+  {
+   "id": "adds-timestamps",
+   "name": "Adds timestamps",
+   "group": "Call details"
+  },
+  {
+   "id": "decodes-struct-arguments",
+   "name": "Decodes struct arguments",
+   "group": "Call details"
+  },
+  {
+   "id": "decodes-buffer-contents",
+   "name": "Decodes buffer contents",
+   "group": "Call details"
+  },
+  {
+   "id": "json-output",
+   "name": "JSON output",
+   "group": "Output and reports"
+  },
+  {
+   "id": "colored-output",
+   "name": "Colored output",
+   "group": "Output and reports"
+  },
+  {
+   "id": "strace-compatible-text-output",
+   "name": "strace-compatible text output",
+   "group": "Output and reports"
+  },
+  {
+   "id": "shows-only-failed-calls",
+   "name": "Shows only failed calls",
+   "group": "Filtering"
+  },
+  {
+   "id": "filters-by-expression",
+   "name": "Filters by expression",
+   "group": "Filtering"
+  },
+  {
+   "id": "excludes-chosen-calls",
+   "name": "Excludes chosen calls",
+   "group": "Filtering"
+  },
+  {
+   "id": "filters-by-regex",
+   "name": "Filters by regex",
+   "group": "Filtering"
+  },
+  {
+   "id": "shows-only-successful-calls",
+   "name": "Shows only successful calls",
+   "group": "Filtering"
+  },
+  {
+   "id": "traces-received-signals",
+   "name": "Traces received signals",
+   "group": "Tracing and processes"
+  },
+  {
+   "id": "captures-inside-linux-kernel",
+   "name": "Captures inside Linux kernel",
+   "group": "Tracing and processes"
+  },
+  {
+   "id": "traces-on-macos",
+   "name": "Traces on macOS",
+   "group": "Tracing and processes"
+  },
+  {
+   "id": "summary-without-trace-lines",
+   "name": "Summary without trace lines",
+   "group": "Output and reports"
+  },
+  {
+   "id": "summary-alongside-trace",
+   "name": "Summary alongside trace",
+   "group": "Output and reports"
+  },
+  {
+   "id": "full-untruncated-strings",
+   "name": "Full untruncated strings",
+   "group": "Call details"
+  },
+  {
+   "id": "adjustable-string-length-limit",
+   "name": "Adjustable string length limit",
+   "group": "Call details"
+  },
+  {
+   "id": "shows-execve-arguments",
+   "name": "Shows execve arguments",
+   "group": "Call details"
+  },
+  {
+   "id": "sees-inside-containers",
+   "name": "Sees inside containers",
+   "group": "System-wide analysis"
+  },
+  {
+   "id": "runs-inside-containers",
+   "name": "Runs inside containers",
+   "group": "System-wide analysis"
+  },
+  {
+   "id": "saves-replayable-trace-files",
+   "name": "Saves replayable trace files",
+   "group": "System-wide analysis"
+  },
+  {
+   "id": "offline-trace-analysis",
+   "name": "Offline trace analysis",
+   "group": "System-wide analysis"
+  },
+  {
+   "id": "interactive-terminal-interface",
+   "name": "Interactive terminal interface",
+   "group": "System-wide analysis"
+  },
+  {
+   "id": "perfetto-trace-export",
+   "name": "Perfetto trace export",
+   "group": "Output and reports"
+  },
+  {
+   "id": "usable-as-a-library",
+   "name": "Usable as a library",
+   "group": "System-wide analysis"
+  },
+  {
+   "id": "sets-environment-variables",
+   "name": "Sets environment variables",
+   "group": "Tracing and processes"
+  },
+  {
+   "id": "runs-as-another-user",
+   "name": "Runs as another user",
+   "group": "Tracing and processes"
+  },
+  {
+   "id": "works-with-macos-sip",
+   "name": "Works with macOS SIP",
+   "group": "Tracing and processes"
+  },
+  {
+   "id": "no-kernel-extensions-needed",
+   "name": "No kernel extensions needed",
+   "group": "Tracing and processes"
+  },
+  {
+   "id": "json-summary",
+   "name": "JSON summary",
+   "group": "Output and reports"
+  },
+  {
+   "id": "shows-system-call-numbers",
+   "name": "Shows system call numbers",
+   "group": "Call details"
+  },
+  {
+   "id": "ignores-unmatched-filter-errors",
+   "name": "Ignores unmatched filter errors",
+   "group": "Filtering"
+  },
+  {
+   "id": "early-stop-can-be-disabled",
+   "name": "Early stop can be disabled",
+   "group": "Tracing and processes"
+  },
+  {
+   "id": "stores-system-state",
+   "name": "Stores system state",
+   "group": "System-wide analysis"
+  },
+  {
+   "id": "customizable-interface",
+   "name": "Customizable interface",
+   "group": "System-wide analysis"
+  },
+  {
+   "id": "unstable-internal-library",
+   "name": "Unstable internal library",
+   "group": "System-wide analysis"
+  },
+  {
+   "id": "interactive-code-debugger",
+   "name": "Interactive code debugger",
+   "group": "Debugging and coverage"
+  },
+  {
+   "id": "inspects-live-process-state",
+   "name": "Inspects live process state",
+   "group": "Debugging and coverage"
+  },
+  {
+   "id": "line-coverage-reports",
+   "name": "Line coverage reports",
+   "group": "Debugging and coverage"
+  },
+  {
+   "id": "instruction-address-coverage",
+   "name": "Instruction address coverage",
+   "group": "Debugging and coverage"
+  },
+  {
+   "id": "shows-executed-disassembly",
+   "name": "Shows executed disassembly",
+   "group": "Debugging and coverage"
+  },
+  {
+   "id": "maps-addresses-to-source",
+   "name": "Maps addresses to source",
+   "group": "Debugging and coverage"
+  },
+  {
+   "id": "reads-dwarf-debug-symbols",
+   "name": "Reads DWARF debug symbols",
+   "group": "Debugging and coverage"
+  },
+  {
+   "id": "coverage-works-without-symbols",
+   "name": "Coverage works without symbols",
+   "group": "Debugging and coverage"
+  },
+  {
+   "id": "traces-cuda-driver-calls",
+   "name": "Traces CUDA driver calls",
+   "group": "CUDA tracing"
+  },
+  {
+   "id": "traces-cuda-api-calls",
+   "name": "Traces CUDA API calls",
+   "group": "CUDA tracing"
+  },
+  {
+   "id": "readable-cuda-ioctl-details",
+   "name": "Readable CUDA ioctl details",
+   "group": "CUDA tracing"
+  },
+  {
+   "id": "cuda-only-output-mode",
+   "name": "CUDA-only output mode",
+   "group": "CUDA tracing"
+  }
+ ],
+ "answers": {
+  "draios/sysdig": {
+   "traces-a-command-s-system-calls": {
+    "value": "yes",
+    "quote": "installing into the Linux kernel and capturing system calls and other OS events",
+    "source": "https://github.com/draios/sysdig/blob/e91d29b401b98bbda580f11e1ef092dc55a5fbaa/README.md"
+   },
+   "captures-inside-linux-kernel": {
+    "value": "yes",
+    "quote": "by installing into the Linux kernel and capturing system calls and other OS events",
+    "source": "https://github.com/draios/sysdig/blob/e91d29b401b98bbda580f11e1ef092dc55a5fbaa/README.md"
+   },
+   "sees-inside-containers": {
+    "value": "yes",
+    "quote": "sysdig's unique architecture allows deep inspection into containers, right out of the box",
+    "source": "https://github.com/draios/sysdig/blob/e91d29b401b98bbda580f11e1ef092dc55a5fbaa/README.md"
+   },
+   "runs-inside-containers": {
+    "value": "yes",
+    "quote": "Run Sysdig in a container:",
+    "source": "https://github.com/draios/sysdig/blob/e91d29b401b98bbda580f11e1ef092dc55a5fbaa/README.md"
+   },
+   "saves-replayable-trace-files": {
+    "value": "yes",
+    "quote": "Sysdig also makes it possible to create trace files for system activity",
+    "source": "https://github.com/draios/sysdig/blob/e91d29b401b98bbda580f11e1ef092dc55a5fbaa/README.md"
+   },
+   "offline-trace-analysis": {
+    "value": "yes",
+    "quote": "problems can be analyzed at a later time, without losing important information",
+    "source": "https://github.com/draios/sysdig/blob/e91d29b401b98bbda580f11e1ef092dc55a5fbaa/README.md"
+   },
+   "interactive-terminal-interface": {
+    "value": "yes",
+    "quote": "**Csysdig** is a simple, intuitive, and fully customizable curses UI for sysdig",
+    "source": "https://github.com/draios/sysdig/blob/e91d29b401b98bbda580f11e1ef092dc55a5fbaa/README.md"
+   },
+   "stores-system-state": {
+    "value": "yes",
+    "quote": "Rich system state is stored in the trace files",
+    "source": "https://github.com/draios/sysdig/blob/e91d29b401b98bbda580f11e1ef092dc55a5fbaa/README.md"
+   },
+   "customizable-interface": {
+    "value": "yes",
+    "quote": "simple, intuitive, and fully customizable curses UI for sysdig",
+    "source": "https://github.com/draios/sysdig/blob/e91d29b401b98bbda580f11e1ef092dc55a5fbaa/README.md"
+   }
+  },
+  "JakWai01/lurk": {
+   "traces-a-command-s-system-calls": {
+    "value": "yes",
+    "quote": "trace system calls of a process or of a command",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "attaches-to-running-processes": {
+    "value": "yes",
+    "quote": "-p, --attach Attach to a running process",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "follows-forked-child-processes": {
+    "value": "yes",
+    "quote": "Trace child processes as they are created by currently traced processes.",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "filters-by-call-name": {
+    "value": "yes",
+    "quote": "Trace specific syscall, specified by its name",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "filters-by-call-category": {
+    "value": "yes",
+    "quote": "Trace all system calls which take a file name as an argument.",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "writes-output-to-file": {
+    "value": "yes",
+    "quote": "Name of the file to print output to",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "summary-of-call-statistics": {
+    "value": "yes",
+    "quote": "Report a summary instead of the regular output",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "shows-time-in-calls": {
+    "value": "yes",
+    "quote": "Show the time spent in system calls in ms.",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "Supports JSON output for further processing via e.g. `jq`",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "colored-output": {
+    "value": "yes",
+    "quote": "Uses colorized, formatted output",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "shows-only-failed-calls": {
+    "value": "yes",
+    "quote": "Print only syscalls that returned with an error code",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "excludes-chosen-calls": {
+    "value": "yes",
+    "quote": "When negating a statement with `!`, make sure to escape it",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "filters-by-regex": {
+    "value": "yes",
+    "quote": "Trace only those system calls that match the regex.",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "shows-only-successful-calls": {
+    "value": "yes",
+    "quote": "Print only syscalls that returned without an error code",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "summary-without-trace-lines": {
+    "value": "yes",
+    "quote": "-c, --summary-only Report a summary instead of the regular output",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "summary-alongside-trace": {
+    "value": "yes",
+    "quote": "Report a summary in addition to the regular output",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "full-untruncated-strings": {
+    "value": "yes",
+    "quote": "Print unabbreviated versions of strings",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "adjustable-string-length-limit": {
+    "value": "yes",
+    "quote": "-s, --string-limit Maximum string size to print",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "shows-execve-arguments": {
+    "value": "yes",
+    "quote": "The tracer reads `execve`/`execveat` argument vectors (`argv`, `envp`) from the traced process' memory",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "usable-as-a-library": {
+    "value": "yes",
+    "quote": "Using as a Rust library",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "sets-environment-variables": {
+    "value": "yes",
+    "quote": "--env var=val adds an environment variable.",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "runs-as-another-user": {
+    "value": "yes",
+    "quote": "Run the command with uid, gid and supplementary groups of username.",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "shows-system-call-numbers": {
+    "value": "yes",
+    "quote": "Display system call numbers",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "ignores-unmatched-filter-errors": {
+    "value": "yes",
+    "quote": "allows suppression of error in case no syscalls matched the qualification provided.",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "early-stop-can-be-disabled": {
+    "value": "yes",
+    "quote": "set the environment variable `LURK_DISABLE_SIGSTOP=1` when running the traced program",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md"
+   },
+   "strace-style-command-options": {
+    "value": "partial",
+    "quote": "Supports an opinionated subset of strace flags.",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md",
+    "second_check": true
+   },
+   "filters-by-expression": {
+    "value": "partial",
+    "quote": "Unlike in `strace`, `lurk` only supports `--expr trace`.",
+    "source": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md",
+    "second_check": true
+   }
+  },
+  "Mic92/strace-macos": {
+   "traces-a-command-s-system-calls": {
+    "value": "yes",
+    "quote": "A system call tracer for macOS using the LLDB debugger API.",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md"
+   },
+   "attaches-to-running-processes": {
+    "value": "yes",
+    "quote": "Attach to running processes ✅",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md"
+   },
+   "filters-by-call-name": {
+    "value": "yes",
+    "quote": "Filter by syscall name or category",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md"
+   },
+   "filters-by-call-category": {
+    "value": "yes",
+    "quote": "Use predefined categories to trace groups of related syscalls",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md"
+   },
+   "writes-output-to-file": {
+    "value": "yes",
+    "quote": "# Output to file strace -o trace.txt /usr/local/bin/git status",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md"
+   },
+   "summary-of-call-statistics": {
+    "value": "yes",
+    "quote": "**Summary statistics** - Time/call/error counts with `-c`",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md"
+   },
+   "decodes-struct-arguments": {
+    "value": "yes",
+    "quote": "Struct decoding (stat, sockaddr, msghdr, etc.) ✅",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md"
+   },
+   "decodes-buffer-contents": {
+    "value": "yes",
+    "quote": "Argument decoding (integers, strings, pointers, buffers, iovecs) ✅",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "**Multiple output formats** - JSON Lines and strace-compatible text output",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md"
+   },
+   "colored-output": {
+    "value": "yes",
+    "quote": "**Color output** - Syntax highlighting when output is a TTY",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md"
+   },
+   "strace-compatible-text-output": {
+    "value": "yes",
+    "quote": "JSON Lines and strace-compatible text output",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md"
+   },
+   "traces-on-macos": {
+    "value": "yes",
+    "quote": "A system call tracer for macOS using the LLDB debugger API.",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md"
+   },
+   "works-with-macos-sip": {
+    "value": "yes",
+    "quote": "**Works with SIP enabled** - Unlike `dtruss`, doesn't require disabling System Integrity Protection",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md"
+   },
+   "no-kernel-extensions-needed": {
+    "value": "yes",
+    "quote": "No kernel extensions or compiled components",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md"
+   },
+   "follows-forked-child-processes": {
+    "value": "no",
+    "quote": "**Planned**: - Multi-threaded process support - Follow forks (`-f`)",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md",
+    "second_check": true
+   },
+   "strace-style-command-options": {
+    "value": "partial",
+    "quote": "strace-macos aims for compatibility with Linux strace where possible",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md",
+    "second_check": true
+   },
+   "adds-timestamps": {
+    "value": "no",
+    "quote": "Relative/absolute timestamps (`-t`, `-tt`, `-ttt`)",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md",
+    "second_check": true
+   },
+   "excludes-chosen-calls": {
+    "value": "no",
+    "quote": "| Negation (`!`) | ✅ `-e trace=!open` | ❌ Not yet |",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md",
+    "second_check": true
+   },
+   "filters-by-regex": {
+    "value": "no",
+    "quote": "| Regex filtering | ✅ `-e trace=/^open/` | ❌ Not yet |",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md",
+    "second_check": true
+   },
+   "adjustable-string-length-limit": {
+    "value": "no",
+    "quote": "String truncation control (`-s`)",
+    "source": "https://github.com/Mic92/strace-macos/blob/17f915b444104ae5088d68aa6d499f9e5e20de60/README.md",
+    "second_check": true
+   }
+  },
+  "sh1ma/iostrace": {},
+  "gs0510/rustrace": {
+   "runs-inside-containers": {
+    "value": "yes",
+    "quote": "there's a dockerfile which you can use to run this code!",
+    "source": "https://github.com/gs0510/rustrace/blob/60fe42dccf7c3a32a8d041499e2f8cd5b4cae27b/README.md"
+   }
+  },
+  "thundergolfer/rstrace": {
+   "traces-a-command-s-system-calls": {
+    "value": "yes",
+    "quote": "It allows the user to trace system calls of a process or command.",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "attaches-to-running-processes": {
+    "value": "yes",
+    "quote": "Attach to the process with the process ID pid and begin tracing.",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "follows-forked-child-processes": {
+    "value": "yes",
+    "quote": "Trace child processes as they are created by currently traced processes",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "writes-output-to-file": {
+    "value": "yes",
+    "quote": "send trace output to FILE instead of stderr",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "summary-of-call-statistics": {
+    "value": "yes",
+    "quote": "Count time, calls, and errors for each syscall and report summary",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "adds-timestamps": {
+    "value": "yes",
+    "quote": "Print absolute timestamp. -tt includes microseconds, -ttt uses UNIX timestamps",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "report summary in JSON format",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "colored-output": {
+    "value": "yes",
+    "quote": "--color Enable colored output (default)",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "summary-without-trace-lines": {
+    "value": "yes",
+    "quote": "-c, --summary-only Count time, calls, and errors for each syscall",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "summary-alongside-trace": {
+    "value": "yes",
+    "quote": "-C, --summary like -c, but also print the regular output",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "perfetto-trace-export": {
+    "value": "yes",
+    "quote": "tracing data which can be loaded into the Google [Perfetto] trace viewer.",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "json-summary": {
+    "value": "yes",
+    "quote": "-j, --summary-json Count time, calls, and errors for each syscall",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "traces-cuda-driver-calls": {
+    "value": "yes",
+    "quote": "--cuda Enable CUDA ioctl sniffing. [Requires 'cuda_sniff' feature]",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "traces-cuda-api-calls": {
+    "value": "yes",
+    "quote": "an extension to `rstrace` that allows the user to trace CUDA API calls.",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "readable-cuda-ioctl-details": {
+    "value": "yes",
+    "quote": "--verbose Output human readable information about CUDA ioctls.",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "cuda-only-output-mode": {
+    "value": "yes",
+    "quote": "--cuda-only Enable CUDA ioctl sniffing and disable all other output.",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md"
+   },
+   "traces-on-macos": {
+    "value": "no",
+    "quote": "aarch64 support is planned, but MacOS support is out-of-scope.",
+    "source": "https://github.com/thundergolfer/rstrace/blob/7e600299b39e2387a47b7a17dc7298027db960db/README.md",
+    "second_check": true
+   }
+  },
+  "yrakcaz/sys-rs": {
+   "traces-a-command-s-system-calls": {
+    "value": "yes",
+    "quote": "can be used to trace the system calls invoked by a process",
+    "source": "https://github.com/yrakcaz/sys-rs/blob/46a85516914ae90d637465fd432032e38f3c5b93/README.md"
+   },
+   "strace-style-command-options": {
+    "value": "yes",
+    "quote": "This works the same way as Linux's `strace` command",
+    "source": "https://github.com/yrakcaz/sys-rs/blob/46a85516914ae90d637465fd432032e38f3c5b93/README.md"
+   },
+   "traces-received-signals": {
+    "value": "yes",
+    "quote": "the system calls invoked by a process as well as the signals it received",
+    "source": "https://github.com/yrakcaz/sys-rs/blob/46a85516914ae90d637465fd432032e38f3c5b93/README.md"
+   },
+   "unstable-internal-library": {
+    "value": "yes",
+    "quote": "The `sys_rs` library crate is an internal implementation detail of the binaries",
+    "source": "https://github.com/yrakcaz/sys-rs/blob/46a85516914ae90d637465fd432032e38f3c5b93/README.md"
+   },
+   "interactive-code-debugger": {
+    "value": "yes",
+    "quote": "simple debugger tool that lets you set breakpoints, step through code",
+    "source": "https://github.com/yrakcaz/sys-rs/blob/46a85516914ae90d637465fd432032e38f3c5b93/README.md"
+   },
+   "inspects-live-process-state": {
+    "value": "yes",
+    "quote": "inspect the state of a process while executing a binary",
+    "source": "https://github.com/yrakcaz/sys-rs/blob/46a85516914ae90d637465fd432032e38f3c5b93/README.md"
+   },
+   "line-coverage-reports": {
+    "value": "yes",
+    "quote": "generate a .cov file per source file that maps each line of the source file to its coverage count",
+    "source": "https://github.com/yrakcaz/sys-rs/blob/46a85516914ae90d637465fd432032e38f3c5b93/README.md"
+   },
+   "instruction-address-coverage": {
+    "value": "yes",
+    "quote": "displays all the addresses covered by the instruction pointer during the execution of a binary",
+    "source": "https://github.com/yrakcaz/sys-rs/blob/46a85516914ae90d637465fd432032e38f3c5b93/README.md"
+   },
+   "shows-executed-disassembly": {
+    "value": "yes",
+    "quote": "as well as the associated disassembled instructions",
+    "source": "https://github.com/yrakcaz/sys-rs/blob/46a85516914ae90d637465fd432032e38f3c5b93/README.md"
+   },
+   "maps-addresses-to-source": {
+    "value": "yes",
+    "quote": "displays all the lines of code corresponding to the addresses covered",
+    "source": "https://github.com/yrakcaz/sys-rs/blob/46a85516914ae90d637465fd432032e38f3c5b93/README.md"
+   },
+   "reads-dwarf-debug-symbols": {
+    "value": "yes",
+    "quote": "The binary needs to be compiled with DWARF debug symbols.",
+    "source": "https://github.com/yrakcaz/sys-rs/blob/46a85516914ae90d637465fd432032e38f3c5b93/README.md"
+   },
+   "coverage-works-without-symbols": {
+    "value": "yes",
+    "quote": "If not, gcov-rs will simply behave the same as sscov-rs.",
+    "source": "https://github.com/yrakcaz/sys-rs/blob/46a85516914ae90d637465fd432032e38f3c5b93/README.md"
+   },
+   "traces-on-macos": {
+    "value": "no",
+    "quote": "**Linux x86\\_64** — ptrace support is Linux-only",
+    "source": "https://github.com/yrakcaz/sys-rs/blob/46a85516914ae90d637465fd432032e38f3c5b93/README.md",
+    "second_check": true
+   },
+   "usable-as-a-library": {
+    "value": "partial",
+    "quote": "not subject to semver guarantees** and is not designed for use as a dependency",
+    "source": "https://github.com/yrakcaz/sys-rs/blob/46a85516914ae90d637465fd432032e38f3c5b93/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

@@ -1,0 +1,1489 @@
+{
+ "software": "wkhtmltopdf",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "replaces-wkhtmltopdf-commands",
+   "name": "Replaces wkhtmltopdf commands",
+   "group": "Switching over"
+  },
+  {
+   "id": "keeps-wkhtmltopdf-page-breaks",
+   "name": "Keeps wkhtmltopdf page breaks",
+   "group": "Switching over"
+  },
+  {
+   "id": "works-with-existing-integrations",
+   "name": "Works with existing integrations",
+   "group": "Switching over"
+  },
+  {
+   "id": "explains-unsupported-options",
+   "name": "Explains unsupported options",
+   "group": "Switching over"
+  },
+  {
+   "id": "matches-wkhtmltopdf-exit-codes",
+   "name": "Matches wkhtmltopdf exit codes",
+   "group": "Switching over"
+  },
+  {
+   "id": "browser-free-rendering",
+   "name": "Browser-free rendering",
+   "group": "Rendering"
+  },
+  {
+   "id": "renders-with-browser-engine",
+   "name": "Renders with browser engine",
+   "group": "Rendering"
+  },
+  {
+   "id": "modern-css-support",
+   "name": "Modern CSS support",
+   "group": "Rendering"
+  },
+  {
+   "id": "runs-javascript",
+   "name": "Runs JavaScript",
+   "group": "Rendering"
+  },
+  {
+   "id": "waits-before-rendering",
+   "name": "Waits before rendering",
+   "group": "Rendering"
+  },
+  {
+   "id": "non-latin-text",
+   "name": "Non-Latin text",
+   "group": "Rendering"
+  },
+  {
+   "id": "custom-web-fonts",
+   "name": "Custom web fonts",
+   "group": "Rendering"
+  },
+  {
+   "id": "embeds-fonts",
+   "name": "Embeds fonts",
+   "group": "Rendering"
+  },
+  {
+   "id": "headers-or-footers",
+   "name": "Headers or footers",
+   "group": "Page layout"
+  },
+  {
+   "id": "page-numbers",
+   "name": "Page numbers",
+   "group": "Page layout"
+  },
+  {
+   "id": "table-of-contents",
+   "name": "Table of contents",
+   "group": "Page layout"
+  },
+  {
+   "id": "cover-page",
+   "name": "Cover page",
+   "group": "Page layout"
+  },
+  {
+   "id": "page-size-options",
+   "name": "Page size options",
+   "group": "Page layout"
+  },
+  {
+   "id": "page-margin-options",
+   "name": "Page margin options",
+   "group": "Page layout"
+  },
+  {
+   "id": "css-paged-media",
+   "name": "CSS paged media",
+   "group": "Page layout"
+  },
+  {
+   "id": "page-break-control",
+   "name": "Page break control",
+   "group": "Page layout"
+  },
+  {
+   "id": "repeats-table-headers",
+   "name": "Repeats table headers",
+   "group": "Page layout"
+  },
+  {
+   "id": "scaling-settings",
+   "name": "Scaling settings",
+   "group": "Page layout"
+  },
+  {
+   "id": "custom-user-stylesheet",
+   "name": "Custom user stylesheet",
+   "group": "Page layout"
+  },
+  {
+   "id": "image-output",
+   "name": "Image output",
+   "group": "Output"
+  },
+  {
+   "id": "vector-graphics-output",
+   "name": "Vector graphics output",
+   "group": "Output"
+  },
+  {
+   "id": "pdf-bookmarks",
+   "name": "PDF bookmarks",
+   "group": "Output"
+  },
+  {
+   "id": "link-handling",
+   "name": "Link handling",
+   "group": "Output"
+  },
+  {
+   "id": "fillable-form-fields",
+   "name": "Fillable form fields",
+   "group": "Output"
+  },
+  {
+   "id": "sets-document-metadata",
+   "name": "Sets document metadata",
+   "group": "Output"
+  },
+  {
+   "id": "archival-pdf-standards",
+   "name": "Archival PDF standards",
+   "group": "Output"
+  },
+  {
+   "id": "accessible-tagged-pdfs",
+   "name": "Accessible tagged PDFs",
+   "group": "Output"
+  },
+  {
+   "id": "electronic-invoice-formats",
+   "name": "Electronic invoice formats",
+   "group": "Output"
+  },
+  {
+   "id": "password-protection",
+   "name": "Password protection",
+   "group": "Output"
+  },
+  {
+   "id": "merges-multiple-documents",
+   "name": "Merges multiple documents",
+   "group": "Output"
+  },
+  {
+   "id": "grayscale-or-copy-settings",
+   "name": "Grayscale or copy settings",
+   "group": "Output"
+  },
+  {
+   "id": "deterministic-output",
+   "name": "Deterministic output",
+   "group": "Output"
+  },
+  {
+   "id": "command-line-tool",
+   "name": "Command line tool",
+   "group": "Usage and integration"
+  },
+  {
+   "id": "converts-urls-or-files",
+   "name": "Converts URLs or files",
+   "group": "Usage and integration"
+  },
+  {
+   "id": "standard-stream-support",
+   "name": "Standard stream support",
+   "group": "Usage and integration"
+  },
+  {
+   "id": "converts-markdown",
+   "name": "Converts Markdown",
+   "group": "Usage and integration"
+  },
+  {
+   "id": "loads-remote-assets",
+   "name": "Loads remote assets",
+   "group": "Usage and integration"
+  },
+  {
+   "id": "authenticated-web-requests",
+   "name": "Authenticated web requests",
+   "group": "Usage and integration"
+  },
+  {
+   "id": "http-server-mode",
+   "name": "HTTP server mode",
+   "group": "Usage and integration"
+  },
+  {
+   "id": "remote-rendering-client",
+   "name": "Remote rendering client",
+   "group": "Usage and integration"
+  },
+  {
+   "id": "usable-as-a-library",
+   "name": "Usable as a library",
+   "group": "Usage and integration"
+  },
+  {
+   "id": "rails-helpers",
+   "name": "Rails helpers",
+   "group": "Usage and integration"
+  },
+  {
+   "id": "docker-or-cloud-deployment",
+   "name": "Docker or cloud deployment",
+   "group": "Deployment"
+  },
+  {
+   "id": "single-self-contained-binary",
+   "name": "Single self-contained binary",
+   "group": "Deployment"
+  },
+  {
+   "id": "prebuilt-multi-platform-releases",
+   "name": "Prebuilt multi-platform releases",
+   "group": "Deployment"
+  },
+  {
+   "id": "runs-in-web-browsers",
+   "name": "Runs in web browsers",
+   "group": "Deployment"
+  },
+  {
+   "id": "runs-without-a-display",
+   "name": "Runs without a display",
+   "group": "Deployment"
+  },
+  {
+   "id": "works-offline",
+   "name": "Works offline",
+   "group": "Deployment"
+  },
+  {
+   "id": "faster-rendering-techniques",
+   "name": "Faster rendering techniques",
+   "group": "Deployment"
+  },
+  {
+   "id": "restricts-local-file-access",
+   "name": "Restricts local file access",
+   "group": "Safety and reliability"
+  },
+  {
+   "id": "network-access-restrictions",
+   "name": "Network access restrictions",
+   "group": "Safety and reliability"
+  },
+  {
+   "id": "rejects-invalid-certificates",
+   "name": "Rejects invalid certificates",
+   "group": "Safety and reliability"
+  },
+  {
+   "id": "sandboxed-rendering",
+   "name": "Sandboxed rendering",
+   "group": "Safety and reliability"
+  },
+  {
+   "id": "time-or-size-limits",
+   "name": "Time or size limits",
+   "group": "Safety and reliability"
+  },
+  {
+   "id": "reports-conversion-warnings",
+   "name": "Reports conversion warnings",
+   "group": "Safety and reliability"
+  }
+ ],
+ "answers": {
+  "arachnys/athenapdf": {
+   "renders-with-browser-engine": {
+    "value": "yes",
+    "quote": "Athena is comprised of an [Electron][electron] command line interface (CLI) tool",
+    "source": "https://github.com/arachnys/athenapdf/blob/bfd04f16b01bcfb596bc5c42a94714dba45cacb3/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "its [CLI][cli] component ([`athenapdf`][cli])",
+    "source": "https://github.com/arachnys/athenapdf/blob/bfd04f16b01bcfb596bc5c42a94714dba45cacb3/README.md"
+   },
+   "converts-urls-or-files": {
+    "value": "yes",
+    "quote": "athenapdf https://www.arachnys.com/the-long-road-to-achieving-true-perpetual-kyc/",
+    "source": "https://github.com/arachnys/athenapdf/blob/bfd04f16b01bcfb596bc5c42a94714dba45cacb3/README.md"
+   },
+   "standard-stream-support": {
+    "value": "yes",
+    "quote": "to work together with other programs; and to be able to handle text streams",
+    "source": "https://github.com/arachnys/athenapdf/blob/bfd04f16b01bcfb596bc5c42a94714dba45cacb3/README.md"
+   },
+   "http-server-mode": {
+    "value": "yes",
+    "quote": "allowing you to leverage Athena over HTTP.",
+    "source": "https://github.com/arachnys/athenapdf/blob/bfd04f16b01bcfb596bc5c42a94714dba45cacb3/README.md"
+   },
+   "docker-or-cloud-deployment": {
+    "value": "yes",
+    "quote": "Both components are packaged, and distributed as [Docker][docker] images.",
+    "source": "https://github.com/arachnys/athenapdf/blob/bfd04f16b01bcfb596bc5c42a94714dba45cacb3/README.md"
+   },
+   "runs-without-a-display": {
+    "value": "yes",
+    "quote": "even if you are running in an environment without a display server",
+    "source": "https://github.com/arachnys/athenapdf/blob/bfd04f16b01bcfb596bc5c42a94714dba45cacb3/README.md"
+   },
+   "replaces-wkhtmltopdf-commands": {
+    "value": "partial",
+    "quote": "drop-in replacement for [wkhtmltopdf], a popular CLI tool for HTML to PDF conversions. Because of Docker the CLI syntax",
+    "source": "https://github.com/arachnys/athenapdf/blob/bfd04f16b01bcfb596bc5c42a94714dba45cacb3/README.md",
+    "second_check": true
+   }
+  },
+  "waka/sghtmltopdf": {
+   "explains-unsupported-options": {
+    "value": "yes",
+    "quote": "Flags that will not be implemented exit 1 with the reason and an alternative instead of being silently ignored",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "browser-free-rendering": {
+    "value": "yes",
+    "quote": "sghtmltopdf turns HTML into PDF without starting a browser process.",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "non-latin-text": {
+    "value": "yes",
+    "quote": "`border-radius`, and CJK text shaped from a system font.",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "custom-web-fonts": {
+    "value": "yes",
+    "quote": "`@font-face`) stay inside the base directory",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "headers-or-footers": {
+    "value": "yes",
+    "quote": "The page header, footer and cover, as `--header-html`, `--footer-html` and `--cover`",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "page-numbers": {
+    "value": "yes",
+    "quote": "`@page { @bottom-center { content: counter(page) \" / \" counter(pages) } }`.",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "table-of-contents": {
+    "value": "yes",
+    "quote": "cover and TOC are options rather than positional arguments",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "cover-page": {
+    "value": "yes",
+    "quote": "The page header, footer and cover, as `--header-html`, `--footer-html` and `--cover`",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "page-size-options": {
+    "value": "yes",
+    "quote": "sghtmltopdf invoice.html -o invoice.pdf --page-size A4 --margin-top 20mm",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "page-margin-options": {
+    "value": "yes",
+    "quote": "sghtmltopdf invoice.html -o invoice.pdf --page-size A4 --margin-top 20mm",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "css-paged-media": {
+    "value": "yes",
+    "quote": "and `@page` are implemented directly.",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "page-break-control": {
+    "value": "yes",
+    "quote": "CSS Fragmentation (`break-before`, `break-inside`, `orphans`, `widows`)",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "repeats-table-headers": {
+    "value": "yes",
+    "quote": "repeating table headers across page breaks",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "custom-user-stylesheet": {
+    "value": "yes",
+    "quote": "User-origin CSS, as `--user-style-sheet`",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "vector-graphics-output": {
+    "value": "yes",
+    "quote": "SVG images embedded as vectors (svg2pdf)",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "The command line, an HTTP server, a Ruby gem and a [Rust crate]",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "converts-urls-or-files": {
+    "value": "yes",
+    "quote": "sghtmltopdf examples/receipt.html -o receipt.pdf",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "loads-remote-assets": {
+    "value": "yes",
+    "quote": "Remote images are still loaded only when the server was started with `--allow-remote-assets`.",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "http-server-mode": {
+    "value": "yes",
+    "quote": "sghtmltopdf server --listen 127.0.0.1:8080",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "remote-rendering-client": {
+    "value": "yes",
+    "quote": "Delegation to an HTTP server only happens when `server_url` is configured",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "usable-as-a-library": {
+    "value": "yes",
+    "quote": "The engine runs inside the same process through a native extension",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "rails-helpers": {
+    "value": "yes",
+    "quote": "Add the gem and the Railtie wires everything up.",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "docker-or-cloud-deployment": {
+    "value": "yes",
+    "quote": "docker run --rm -p 8080:8080 ghcr.io/waka/sghtmltopdf",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "single-self-contained-binary": {
+    "value": "yes",
+    "quote": "One binary, or a native extension living inside your Ruby process.",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "faster-rendering-techniques": {
+    "value": "yes",
+    "quote": "each page is written out as soon as its layout is final, so memory does not grow",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "restricts-local-file-access": {
+    "value": "yes",
+    "quote": "a `../` that would escape it is an error, so untrusted HTML cannot read arbitrary files.",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "network-access-restrictions": {
+    "value": "yes",
+    "quote": "Remote images are still loaded only when the server was started with `--allow-remote-assets`.",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "time-or-size-limits": {
+    "value": "yes",
+    "quote": "`--max-body-size` (4 MiB by default) covers the whole request",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md"
+   },
+   "replaces-wkhtmltopdf-commands": {
+    "value": "partial",
+    "quote": "most of them keep the same name and meaning as [wkhtmltopdf]",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md",
+    "second_check": true
+   },
+   "modern-css-support": {
+    "value": "partial",
+    "quote": "CSS coverage is a subset rather than everything a browser supports",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md",
+    "second_check": true
+   },
+   "runs-javascript": {
+    "value": "no",
+    "quote": "Future-goals: executing JavaScript, pixel-perfect parity with browsers, and full CSS coverage.",
+    "source": "https://github.com/waka/sghtmltopdf/blob/c8c76cbe5571feb0ef3e33549d94aed40dfcd842/README.md",
+    "second_check": true
+   }
+  },
+  "chinmay-sawant/gowkhtmltopdf": {
+   "replaces-wkhtmltopdf-commands": {
+    "value": "yes",
+    "quote": "It is a clean-room work-alike of the [wkhtmltopdf] CLI surface.",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "browser-free-rendering": {
+    "value": "yes",
+    "quote": "Native builds use **no browser process**, **no cgo**",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "custom-web-fonts": {
+    "value": "yes",
+    "quote": "Full WOFF2 `@font-face` support",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "headers-or-footers": {
+    "value": "yes",
+    "quote": "multi-page documents with headers, footers, tables of contents, and PDF outlines",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "table-of-contents": {
+    "value": "yes",
+    "quote": "| Headers, footers, TOC, PDF bookmarks | Yes |",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "cover-page": {
+    "value": "yes",
+    "quote": "(a page, `--cover`, `--header-html` or `--footer-html`)",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "page-size-options": {
+    "value": "yes",
+    "quote": "PageSize: \"A4\",",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "page-break-control": {
+    "value": "yes",
+    "quote": "| Invoices, tables, page breaks from Go | Yes |",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "repeats-table-headers": {
+    "value": "yes",
+    "quote": "Repeating ` ` rows, CSS footnotes at the foot of their call page",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "image-output": {
+    "value": "yes",
+    "quote": "gowkhtmltopdf is a no-cgo **PDF engine based on HTML templates** (and HTML->image)",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "vector-graphics-output": {
+    "value": "yes",
+    "quote": "vector list markers, accurate PDFDocEncoding metadata",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "pdf-bookmarks": {
+    "value": "yes",
+    "quote": "| Headers, footers, TOC, PDF bookmarks | Yes |",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "archival-pdf-standards": {
+    "value": "yes",
+    "quote": "| PDF/A-3a & PDF/UA-1 compliance | Opt-in via `--pdf-profile a3a-ua1`",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "accessible-tagged-pdfs": {
+    "value": "yes",
+    "quote": "| PDF/A-4 & PDF/UA-2 compliance | Opt-in via `--pdf-profile a4-ua2`",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "Two static binaries (`gowkhtmltopdf`, `gowkhtmltoimage`) and a Go library",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "converts-urls-or-files": {
+    "value": "yes",
+    "quote": "A local file you name on the command line (a page, `--cover`",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "standard-stream-support": {
+    "value": "yes",
+    "quote": "`-` reads HTML from stdin.",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "loads-remote-assets": {
+    "value": "yes",
+    "quote": "including CFF outlines, `data:` URLs, network sources",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "usable-as-a-library": {
+    "value": "yes",
+    "quote": "The supported Go API is `Document` / `ImageDocument`",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "single-self-contained-binary": {
+    "value": "yes",
+    "quote": "| Offline native static binaries; no browser process / no cgo | Yes |",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "runs-in-web-browsers": {
+    "value": "yes",
+    "quote": "An opt-in browser build runs the same pipeline through WebAssembly for inline HTML previews.",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "| Offline native static binaries; no browser process / no cgo | Yes |",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "faster-rendering-techniques": {
+    "value": "yes",
+    "quote": "lays out sections that each start on a new page in parallel",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "restricts-local-file-access": {
+    "value": "yes",
+    "quote": "Files it references (CSS, images, fonts) stay blocked unless you pass `--allow`",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md"
+   },
+   "modern-css-support": {
+    "value": "partial",
+    "quote": "No - print CSS subset (625 verified static-PDF properties); no JS",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md",
+    "second_check": true
+   },
+   "runs-javascript": {
+    "value": "no",
+    "quote": "print CSS subset (625 verified static-PDF properties); no JS",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md",
+    "second_check": true
+   },
+   "non-latin-text": {
+    "value": "partial",
+    "quote": "| CJK / complex Unicode | Partial - Type0/CID + `--font-path`",
+    "source": "https://github.com/chinmay-sawant/gowkhtmltopdf/blob/9c17c16b9531c1aeb3de7edac8a8f8093767a87b/README.md",
+    "second_check": true
+   }
+  },
+  "pdfkiln/pdfkiln": {
+   "replaces-wkhtmltopdf-commands": {
+    "value": "yes",
+    "quote": "the same command line, a current Chromium underneath.",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "keeps-wkhtmltopdf-page-breaks": {
+    "value": "yes",
+    "quote": "The compatible mode emulates what templates tuned for wkhtmltopdf rely on",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "works-with-existing-integrations": {
+    "value": "yes",
+    "quote": "Point the library at PDFKiln's `wkhtmltopdf` or `wkhtmltoimage`, never at `pdfkiln`",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "matches-wkhtmltopdf-exit-codes": {
+    "value": "yes",
+    "quote": "of wkhtmltopdf 0.12.6, its defaults, messages and exit codes.",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "renders-with-browser-engine": {
+    "value": "yes",
+    "quote": "Drop-in replacement for wkhtmltopdf, powered by Chromium.",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "modern-css-support": {
+    "value": "yes",
+    "quote": "Called as `pdfkiln`, it renders current CSS, prints Markdown",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "waits-before-rendering": {
+    "value": "yes",
+    "quote": "pdfkiln --wait-for \"#chart\" dashboard.html dashboard.pdf # once the page has added #chart",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "headers-or-footers": {
+    "value": "yes",
+    "quote": "its paper size, margins, headers and footers come from its CSS",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "css-paged-media": {
+    "value": "yes",
+    "quote": "headers and footers come from its CSS (`@page` and its margin boxes).",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "scaling-settings": {
+    "value": "yes",
+    "quote": "pdfkiln --scale 0.56 https://example.com page.pdf",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "custom-user-stylesheet": {
+    "value": "yes",
+    "quote": "`--user-style-sheet` also takes a URL",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "image-output": {
+    "value": "yes",
+    "quote": "pdfkiln page.html page.png # an image: PNG, WebP or JPEG",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "pdf-bookmarks": {
+    "value": "yes",
+    "quote": "# for screen readers, with bookmarks",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "link-handling": {
+    "value": "yes",
+    "quote": "**PDF inputs**, their pages kept as they are, links included",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "sets-document-metadata": {
+    "value": "yes",
+    "quote": "its front matter gives the title, author and language.",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "archival-pdf-standards": {
+    "value": "yes",
+    "quote": "**PDF/A** at level 2b, 2u, 3b or 3u",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "accessible-tagged-pdfs": {
+    "value": "yes",
+    "quote": "pdfkiln --tagged --outline guide.html guide.pdf # for screen readers",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "electronic-invoice-formats": {
+    "value": "yes",
+    "quote": "**Factur-X and ZUGFeRD**: the invoice's XML, from the invoicing software, attached to a PDF/A-3",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "password-protection": {
+    "value": "yes",
+    "quote": "**passwords**, in AES-256, with restrictions for whoever opens the PDF",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "merges-multiple-documents": {
+    "value": "yes",
+    "quote": "pdfkiln invoice.html terms.pdf invoice.pdf # a PDF made elsewhere, after the page",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "wkhtmltopdf page.html page.pdf # the command line of wkhtmltopdf 0.12.6, unchanged",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "converts-urls-or-files": {
+    "value": "yes",
+    "quote": "pdfkiln --scale 0.56 https://example.com page.pdf",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "standard-stream-support": {
+    "value": "yes",
+    "quote": "ghcr.io/pdfkiln/pdfkiln wkhtmltopdf - - page.pdf",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "converts-markdown": {
+    "value": "yes",
+    "quote": "pdfkiln README.md README.pdf # Markdown, as GitHub writes it",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "loads-remote-assets": {
+    "value": "yes",
+    "quote": "loads anything from the network, certificate errors ignored",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "authenticated-web-requests": {
+    "value": "yes",
+    "quote": "`--header` and `--cookie` go to the input's host only",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "docker-or-cloud-deployment": {
+    "value": "yes",
+    "quote": "the Debian package and the Docker image also bring the system libraries Chromium needs.",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "prebuilt-multi-platform-releases": {
+    "value": "yes",
+    "quote": "Linux x64 and ARM64, macOS ARM64, from the [latest release]",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "faster-rendering-techniques": {
+    "value": "yes",
+    "quote": "PDFKiln stops as soon as nothing can change the page any more.",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "restricts-local-file-access": {
+    "value": "yes",
+    "quote": "a page reads no local file but itself unless allowed",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "network-access-restrictions": {
+    "value": "yes",
+    "quote": "`--kiln-block-private-network`: no loopback, private or link-local address",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "rejects-invalid-certificates": {
+    "value": "yes",
+    "quote": "`--kiln-block-invalid-certificates`: nothing from a server whose certificate does not verify",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "sandboxed-rendering": {
+    "value": "yes",
+    "quote": "Chromium's sandbox is on; `--kiln-no-sandbox` turns it off",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   },
+   "time-or-size-limits": {
+    "value": "yes",
+    "quote": "the conversion and Chromium are stopped after 120 s by default",
+    "source": "https://github.com/pdfkiln/pdfkiln/blob/79167a92c8156e0d0b0dedb7a045c5d7fc8040d3/README.md"
+   }
+  },
+  "mohamedhagag/wk2gtkpdf": {
+   "replaces-wkhtmltopdf-commands": {
+    "value": "yes",
+    "quote": "This makes wk2gtkpdf a **drop-in replacement** for wkhtmltopdf in Odoo environments.",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   },
+   "works-with-existing-integrations": {
+    "value": "yes",
+    "quote": "**Odoo-compatible**: Drop-in replacement for wkhtmltopdf in Odoo",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   },
+   "renders-with-browser-engine": {
+    "value": "yes",
+    "quote": "**WebKitGTK-based**: Uses WebKit2 for accurate HTML and CSS rendering",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   },
+   "runs-javascript": {
+    "value": "yes",
+    "quote": "`--enable-javascript`: Enable JavaScript (disabled by default)",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   },
+   "waits-before-rendering": {
+    "value": "yes",
+    "quote": "`--javascript-delay MS`: Delay in milliseconds before rendering (default: 200)",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   },
+   "headers-or-footers": {
+    "value": "yes",
+    "quote": "`--header-html FILE`: HTML file to use as header",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   },
+   "page-size-options": {
+    "value": "yes",
+    "quote": "`--page-size SIZE`: Page size (default: A4). Options: A3, A4, A5, Letter, Legal, Tabloid",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   },
+   "page-margin-options": {
+    "value": "yes",
+    "quote": "`--margin-top MM`: Top margin in millimeters (default: 10)",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   },
+   "scaling-settings": {
+    "value": "yes",
+    "quote": "`--zoom FACTOR`: Zoom factor (default: 1.0)",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "**Command-line compatible**: Similar interface to wkhtmltopdf",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   },
+   "converts-urls-or-files": {
+    "value": "yes",
+    "quote": "`INPUT`: Input HTML file (use '-' for stdin)",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   },
+   "standard-stream-support": {
+    "value": "yes",
+    "quote": "`OUTPUT`: Output PDF file (use '-' for stdout)",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   },
+   "authenticated-web-requests": {
+    "value": "yes",
+    "quote": "`--cookie-jar FILE`: Cookie jar file for passing cookies",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   },
+   "runs-without-a-display": {
+    "value": "yes",
+    "quote": "**Headless rendering**: Runs on servers without display or GUI",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   },
+   "restricts-local-file-access": {
+    "value": "yes",
+    "quote": "`--disable-local-file-access`: Disable local file access for security",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   },
+   "time-or-size-limits": {
+    "value": "yes",
+    "quote": "`--timeout SECONDS`: Rendering timeout in seconds (default: 30)",
+    "source": "https://github.com/mohamedhagag/wk2gtkpdf/blob/78df436e4b22806f04ad78f9b4abf41c4e8c769a/README.md"
+   }
+  },
+  "bahadirdogru/bdhtml2pdf": {
+   "keeps-wkhtmltopdf-page-breaks": {
+    "value": "yes",
+    "quote": "Pass `--enable-smart-shrinking` to get the same sizes and",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "browser-free-rendering": {
+    "value": "yes",
+    "quote": "A modern successor to wkhtmltopdf. No Chromium, no WebKit, no Qt.",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "modern-css-support": {
+    "value": "yes",
+    "quote": "CSS nesting, `:has()`, `@layer`, grid, flex, multi-column, `oklch()` and `color-mix()`",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "runs-javascript": {
+    "value": "yes",
+    "quote": "bdhtml2pdf takes the HTML your application already renders and runs its",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "waits-before-rendering": {
+    "value": "yes",
+    "quote": "# wait for the page to say it is done",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "non-latin-text": {
+    "value": "yes",
+    "quote": "`@font-face` OTF and WOFF2, monospace, CJK and Arabic fallback",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "custom-web-fonts": {
+    "value": "yes",
+    "quote": "is tested in system fonts, web fonts, bold",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "embeds-fonts": {
+    "value": "yes",
+    "quote": "PDF** with real, searchable text and subset fonts.",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "headers-or-footers": {
+    "value": "yes",
+    "quote": "`@page` and margin boxes, running headers, counters",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "page-size-options": {
+    "value": "yes",
+    "quote": "A3, A4, A5, B4, B5, Letter, Legal, Ledger.",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "page-margin-options": {
+    "value": "yes",
+    "quote": "-T/-B/-L/-R, --margin-*",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "css-paged-media": {
+    "value": "yes",
+    "quote": "paginates it with print CSS, and writes a **vector",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "repeats-table-headers": {
+    "value": "yes",
+    "quote": "running headers, counters, repeated table headers, PDF/A for archiving",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "scaling-settings": {
+    "value": "yes",
+    "quote": "bdhtml2pdf --height 630 --zoom 2 \\",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "image-output": {
+    "value": "yes",
+    "quote": "It can also write **PNG or JPEG** images of the same layout",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "vector-graphics-output": {
+    "value": "yes",
+    "quote": "**HTML + JavaScript → vector PDF, in one small process.**",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "sets-document-metadata": {
+    "value": "yes",
+    "quote": "--title PDF title",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "archival-pdf-standards": {
+    "value": "yes",
+    "quote": "write a PDF/A file for archiving: 1b , 2b , 2u",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "bdhtml2pdf invoice.html invoice.pdf",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "converts-urls-or-files": {
+    "value": "yes",
+    "quote": "`INPUT` and `OUTPUT` are files, or `-` for stdin/stdout.",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "standard-stream-support": {
+    "value": "yes",
+    "quote": "`INPUT` and `OUTPUT` are files, or `-` for stdin/stdout.",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "http-server-mode": {
+    "value": "yes",
+    "quote": "bdhtml2pdf serve # http://127.0.0.1:7368",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "remote-rendering-client": {
+    "value": "yes",
+    "quote": "The packages have no native code: they run the binary, or talk to the server",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "usable-as-a-library": {
+    "value": "yes",
+    "quote": "pdf = bdhtml2pdf.convert(\" ## Merhaba \", page_size=\"A4\", pdf_a=\"2b\")",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "prebuilt-multi-platform-releases": {
+    "value": "yes",
+    "quote": "archive per platform, each a single executable with no runtime to install",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "no network, files confined to the input directory, bounded JavaScript",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "faster-rendering-techniques": {
+    "value": "yes",
+    "quote": "scripts run, timers drained on a virtual clock",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "restricts-local-file-access": {
+    "value": "yes",
+    "quote": "no network, files confined to the input directory",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "network-access-restrictions": {
+    "value": "yes",
+    "quote": "It does not leak local files or make network requests by default",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   },
+   "time-or-size-limits": {
+    "value": "yes",
+    "quote": "timer floods, memory bombs) is stopped by built-in limits.",
+    "source": "https://github.com/bahadirdogru/bdhtml2pdf/blob/af479361fdd3dc9bdf9fcb7ccbac2aa71e010a23/README.md"
+   }
+  },
+  "winnieoursbrun/wkhtmltopdf-rs": {
+   "replaces-wkhtmltopdf-commands": {
+    "value": "yes",
+    "quote": "This project keeps the exact command-line contract (all 122 options",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "works-with-existing-integrations": {
+    "value": "yes",
+    "quote": "so those apps can swap the binary without touching code",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "matches-wkhtmltopdf-exit-codes": {
+    "value": "yes",
+    "quote": "progress output, warnings, load errors and exit codes (stderr + exit code, byte for byte)",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "browser-free-rendering": {
+    "value": "yes",
+    "quote": "No Qt, no WebKit, no headless browser",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "runs-javascript": {
+    "value": "yes",
+    "quote": "scripts run in document order with a script-pausing parser",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "waits-before-rendering": {
+    "value": "yes",
+    "quote": "`--javascript-delay` and timers run on a virtual clock",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "non-latin-text": {
+    "value": "yes",
+    "quote": "isolates one feature per page (tables, pagination, fonts, forms, zoom, bidi…)",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "headers-or-footers": {
+    "value": "yes",
+    "quote": "text and HTML headers/footers with every variable",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "table-of-contents": {
+    "value": "yes",
+    "quote": "default and custom-XSL TOCs, outline and `--dump-outline`",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "cover-page": {
+    "value": "yes",
+    "quote": "cover/TOC/page objects with per-object options",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "page-size-options": {
+    "value": "yes",
+    "quote": "wkhtmltopdf --page-size A4 --header-html header.html toc input.html out.pdf",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "scaling-settings": {
+    "value": "yes",
+    "quote": "`--minimum-font-size`, `--viewport-size` (media queries), `--image-dpi`",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "vector-graphics-output": {
+    "value": "yes",
+    "quote": "canvas 2D painted as vector",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "pdf-bookmarks": {
+    "value": "yes",
+    "quote": "Outline, links, named destinations, TOC entries, header/footer text",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "link-handling": {
+    "value": "yes",
+    "quote": "named-destination links, `--page-offset`, forms",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "fillable-form-fields": {
+    "value": "yes",
+    "quote": "form fields have no appearance streams, like Qt's (`/NeedAppearances true`)",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "merges-multiple-documents": {
+    "value": "yes",
+    "quote": "cover/TOC/page objects with per-object options",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "grayscale-or-copy-settings": {
+    "value": "yes",
+    "quote": "copies/collate, grayscale",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "deterministic-output": {
+    "value": "yes",
+    "quote": "Output is byte-identical whatever the thread count",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "# CLI, same as before",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "converts-urls-or-files": {
+    "value": "yes",
+    "quote": "stdin/file/`file://`/`http(s)`/`data:` loading",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "standard-stream-support": {
+    "value": "yes",
+    "quote": "pdfkit's invocation (stdin → stdout) and file/URL inputs produce real PDFs",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "loads-remote-assets": {
+    "value": "yes",
+    "quote": "stdin/file/`file://`/`http(s)`/`data:` loading (ureq + rustls)",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "usable-as-a-library": {
+    "value": "yes",
+    "quote": "rs in-process vs one warm JVM",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "docker-or-cloud-deployment": {
+    "value": "yes",
+    "quote": "runs on a bare `alpine` or `scratch`-like image",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "single-self-contained-binary": {
+    "value": "yes",
+    "quote": "One static binary, embedded fonts",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "prebuilt-multi-platform-releases": {
+    "value": "yes",
+    "quote": "static Linux musl for x86_64 and aarch64, macOS x86_64 and arm64, Windows x86_64",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "runs-without-a-display": {
+    "value": "yes",
+    "quote": "No Qt, no WebKit, no headless browser",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "faster-rendering-techniques": {
+    "value": "yes",
+    "quote": "a conversion uses a small worker pool (style resolution, inline layout, page drawing and stream compression",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "restricts-local-file-access": {
+    "value": "yes",
+    "quote": "cookies and cookie jar, custom headers, POST, basic auth, proxies, local-file policy",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "reports-conversion-warnings": {
+    "value": "yes",
+    "quote": "progress output, warnings, load errors and exit codes",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md"
+   },
+   "keeps-wkhtmltopdf-page-breaks": {
+    "value": "partial",
+    "quote": "some tall table rows break at a different place",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md",
+    "second_check": true
+   },
+   "custom-web-fonts": {
+    "value": "partial",
+    "quote": "web fonts picked by their internal family name",
+    "source": "https://github.com/winnieoursbrun/wkhtmltopdf-rs/blob/2ea1830070649cade8a4dff251b7b9b911f3809b/README.md",
+    "second_check": true
+   }
+  },
+  "bastkor44/wkhmtl-rs": {
+   "works-with-existing-integrations": {
+    "value": "yes",
+    "quote": "Drop-in `wkhtmltopdf` replacement for Odoo",
+    "source": "https://github.com/bastkor44/wkhmtl-rs/blob/a26f81195ce9486c1b64a3f3002c7df988a1cc0c/README.md"
+   },
+   "browser-free-rendering": {
+    "value": "yes",
+    "quote": "pure Rust, no browser, no Qt",
+    "source": "https://github.com/bastkor44/wkhmtl-rs/blob/a26f81195ce9486c1b64a3f3002c7df988a1cc0c/README.md"
+   },
+   "headers-or-footers": {
+    "value": "yes",
+    "quote": "Header/footer fragments stamped onto every page as Form XObjects",
+    "source": "https://github.com/bastkor44/wkhmtl-rs/blob/a26f81195ce9486c1b64a3f3002c7df988a1cc0c/README.md"
+   },
+   "page-numbers": {
+    "value": "yes",
+    "quote": "fills in its page and total-page fields",
+    "source": "https://github.com/bastkor44/wkhmtl-rs/blob/a26f81195ce9486c1b64a3f3002c7df988a1cc0c/README.md"
+   },
+   "page-size-options": {
+    "value": "yes",
+    "quote": "`--page-size`, `--page-width/--page-height`, `--orientation`",
+    "source": "https://github.com/bastkor44/wkhmtl-rs/blob/a26f81195ce9486c1b64a3f3002c7df988a1cc0c/README.md"
+   },
+   "page-margin-options": {
+    "value": "yes",
+    "quote": "`--margin-{top,bottom,left,right}`",
+    "source": "https://github.com/bastkor44/wkhmtl-rs/blob/a26f81195ce9486c1b64a3f3002c7df988a1cc0c/README.md"
+   },
+   "pdf-bookmarks": {
+    "value": "yes",
+    "quote": "one merged PDF with per-document **top-level outline entries**",
+    "source": "https://github.com/bastkor44/wkhmtl-rs/blob/a26f81195ce9486c1b64a3f3002c7df988a1cc0c/README.md"
+   },
+   "merges-multiple-documents": {
+    "value": "yes",
+    "quote": "Multiple input HTML files → one merged PDF",
+    "source": "https://github.com/bastkor44/wkhmtl-rs/blob/a26f81195ce9486c1b64a3f3002c7df988a1cc0c/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "wkhtmltopdf --page-size A4 --margin-top 18 invoice.html out.pdf",
+    "source": "https://github.com/bastkor44/wkhmtl-rs/blob/a26f81195ce9486c1b64a3f3002c7df988a1cc0c/README.md"
+   },
+   "converts-urls-or-files": {
+    "value": "yes",
+    "quote": "wkhtmltopdf --header-html hdr.html --footer-html ftr.html body.html out.pdf",
+    "source": "https://github.com/bastkor44/wkhmtl-rs/blob/a26f81195ce9486c1b64a3f3002c7df988a1cc0c/README.md"
+   },
+   "loads-remote-assets": {
+    "value": "yes",
+    "quote": "Odoo report stylesheets are loaded from linked HTTP(S) URLs",
+    "source": "https://github.com/bastkor44/wkhmtl-rs/blob/a26f81195ce9486c1b64a3f3002c7df988a1cc0c/README.md"
+   },
+   "runs-javascript": {
+    "value": "no",
+    "quote": "`--javascript-delay` is accepted as a compatibility no-op (no JS engine).",
+    "source": "https://github.com/bastkor44/wkhmtl-rs/blob/a26f81195ce9486c1b64a3f3002c7df988a1cc0c/README.md",
+    "second_check": true
+   },
+   "waits-before-rendering": {
+    "value": "no",
+    "quote": "`--javascript-delay` is accepted as a compatibility no-op",
+    "source": "https://github.com/bastkor44/wkhmtl-rs/blob/a26f81195ce9486c1b64a3f3002c7df988a1cc0c/README.md",
+    "second_check": true
+   },
+   "scaling-settings": {
+    "value": "partial",
+    "quote": "**Zoom is a CSS hint.** If fulgur ignores `html { zoom }`",
+    "source": "https://github.com/bastkor44/wkhmtl-rs/blob/a26f81195ce9486c1b64a3f3002c7df988a1cc0c/README.md",
+    "second_check": true
+   }
+  },
+  "solecomputer/sole-htmltopdf": {
+   "explains-unsupported-options": {
+    "value": "yes",
+    "quote": "`--extended-help` states each option's disposition.",
+    "source": "https://github.com/solecomputer/sole-htmltopdf/blob/92285d8fe447620f7564ae09eb491cef4f7b0586/README.md"
+   },
+   "page-numbers": {
+    "value": "yes",
+    "quote": "shared options and continuous numbering",
+    "source": "https://github.com/solecomputer/sole-htmltopdf/blob/92285d8fe447620f7564ae09eb491cef4f7b0586/README.md"
+   },
+   "link-handling": {
+    "value": "yes",
+    "quote": "`--disable-external-links` omits clickable URI annotations while keeping the document's visible content",
+    "source": "https://github.com/solecomputer/sole-htmltopdf/blob/92285d8fe447620f7564ae09eb491cef4f7b0586/README.md"
+   },
+   "merges-multiple-documents": {
+    "value": "yes",
+    "quote": "ordinary page inputs render in order, each starting fresh pages",
+    "source": "https://github.com/solecomputer/sole-htmltopdf/blob/92285d8fe447620f7564ae09eb491cef4f7b0586/README.md"
+   },
+   "custom-user-stylesheet": {
+    "value": "yes",
+    "quote": "Use `--stylesheet` to add author CSS",
+    "source": "https://github.com/solecomputer/sole-htmltopdf/blob/92285d8fe447620f7564ae09eb491cef4f7b0586/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "sole-htmltopdf input.html output.pdf",
+    "source": "https://github.com/solecomputer/sole-htmltopdf/blob/92285d8fe447620f7564ae09eb491cef4f7b0586/README.md"
+   },
+   "converts-urls-or-files": {
+    "value": "yes",
+    "quote": "Input and output can each be a path or `-` for a pipeline.",
+    "source": "https://github.com/solecomputer/sole-htmltopdf/blob/92285d8fe447620f7564ae09eb491cef4f7b0586/README.md"
+   },
+   "standard-stream-support": {
+    "value": "yes",
+    "quote": "cat input.html | sole-htmltopdf - - > output.pdf",
+    "source": "https://github.com/solecomputer/sole-htmltopdf/blob/92285d8fe447620f7564ae09eb491cef4f7b0586/README.md"
+   },
+   "usable-as-a-library": {
+    "value": "yes",
+    "quote": "gives you the executable and the `sole_htmltopdf` Rust API",
+    "source": "https://github.com/solecomputer/sole-htmltopdf/blob/92285d8fe447620f7564ae09eb491cef4f7b0586/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Rendering is offline: it fetches no network resources",
+    "source": "https://github.com/solecomputer/sole-htmltopdf/blob/92285d8fe447620f7564ae09eb491cef4f7b0586/README.md"
+   },
+   "restricts-local-file-access": {
+    "value": "yes",
+    "quote": "Document-discovered local resources are denied by default.",
+    "source": "https://github.com/solecomputer/sole-htmltopdf/blob/92285d8fe447620f7564ae09eb491cef4f7b0586/README.md"
+   },
+   "network-access-restrictions": {
+    "value": "yes",
+    "quote": "it fetches no network resources",
+    "source": "https://github.com/solecomputer/sole-htmltopdf/blob/92285d8fe447620f7564ae09eb491cef4f7b0586/README.md"
+   },
+   "reports-conversion-warnings": {
+    "value": "yes",
+    "quote": "returns the same PDF plus structured warnings",
+    "source": "https://github.com/solecomputer/sole-htmltopdf/blob/92285d8fe447620f7564ae09eb491cef4f7b0586/README.md"
+   },
+   "runs-javascript": {
+    "value": "no",
+    "quote": "it fetches no network resources and runs no JavaScript",
+    "source": "https://github.com/solecomputer/sole-htmltopdf/blob/92285d8fe447620f7564ae09eb491cef4f7b0586/README.md",
+    "second_check": true
+   },
+   "loads-remote-assets": {
+    "value": "no",
+    "quote": "Rendering is offline: it fetches no network resources",
+    "source": "https://github.com/solecomputer/sole-htmltopdf/blob/92285d8fe447620f7564ae09eb491cef4f7b0586/README.md",
+    "second_check": true
+   }
+  },
+  "slashfan/rchtmltopdf": {
+   "replaces-wkhtmltopdf-commands": {
+    "value": "yes",
+    "quote": "A drop-in replacement for [`wkhtmltopdf`]",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "explains-unsupported-options": {
+    "value": "yes",
+    "quote": "Unimplemented ones warn on stderr and are ignored",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "renders-with-browser-engine": {
+    "value": "yes",
+    "quote": "swaps the rendering engine for a recent headless Chromium driven over the Chrome DevTools Protocol.",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "headers-or-footers": {
+    "value": "yes",
+    "quote": "stylesheets, and headers and footers you ask for — placeholders included.",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "page-numbers": {
+    "value": "yes",
+    "quote": "--footer-center 'Page [page] / [topage]' invoice.html invoice.pdf",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "cover-page": {
+    "value": "yes",
+    "quote": "Several documents and covers, merged into one PDF",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "page-size-options": {
+    "value": "yes",
+    "quote": "with the paper, margins, orientation, stylesheets",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "page-margin-options": {
+    "value": "yes",
+    "quote": "rchtmltopdf --page-size A4 --margin-top 15mm",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "custom-user-stylesheet": {
+    "value": "yes",
+    "quote": "with the paper, margins, orientation, stylesheets, and headers and footers you ask for",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "pdf-bookmarks": {
+    "value": "yes",
+    "quote": "| Metadata, outline | `crates/pdf` | Working |",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "sets-document-metadata": {
+    "value": "yes",
+    "quote": "| Metadata, outline | `crates/pdf` | Working |",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "merges-multiple-documents": {
+    "value": "yes",
+    "quote": "Several documents on one command line come out as one PDF, in that order",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "`wkhtmltopdf` interface, modern Chromium rendering.",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "converts-urls-or-files": {
+    "value": "yes",
+    "quote": "A URL, a local file or standard input goes in",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "standard-stream-support": {
+    "value": "yes",
+    "quote": "A URL, a local file or standard input goes in; a file or standard output comes out.",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "docker-or-cloud-deployment": {
+    "value": "yes",
+    "quote": "The image carries the program, a pinned `chrome-headless-shell` and fonts",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "prebuilt-multi-platform-releases": {
+    "value": "yes",
+    "quote": "**Linux and macOS.** Windows is not built and cannot be",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "sandboxed-rendering": {
+    "value": "yes",
+    "quote": "**Chromium's sandbox does not work in a default container**, and this image does not turn it off for you",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "reports-conversion-warnings": {
+    "value": "yes",
+    "quote": "Many wkhtmltopdf options are recognised and ignored with a warning rather than honoured",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md"
+   },
+   "table-of-contents": {
+    "value": "no",
+    "quote": "| Table of contents | | V3 |",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md",
+    "second_check": true
+   },
+   "single-self-contained-binary": {
+    "value": "partial",
+    "quote": "Whichever way it arrives, **it needs a browser you install yourself**",
+    "source": "https://github.com/slashfan/rchtmltopdf/blob/2fb36be093351d81071cd45a0b0df5fcdfcccdb1/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

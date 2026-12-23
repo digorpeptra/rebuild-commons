@@ -1,0 +1,1267 @@
+{
+ "software": "Burp Suite",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "intercepting-proxy",
+   "name": "Intercepting proxy",
+   "group": "Proxy and traffic"
+  },
+  {
+   "id": "intercepts-https-traffic",
+   "name": "Intercepts HTTPS traffic",
+   "group": "Proxy and traffic"
+  },
+  {
+   "id": "holds-messages-for-editing",
+   "name": "Holds messages for editing",
+   "group": "Proxy and traffic"
+  },
+  {
+   "id": "request-repeater",
+   "name": "Request repeater",
+   "group": "Manual testing"
+  },
+  {
+   "id": "automated-request-fuzzer",
+   "name": "Automated request fuzzer",
+   "group": "Manual testing"
+  },
+  {
+   "id": "active-vulnerability-scanner",
+   "name": "Active vulnerability scanner",
+   "group": "Scanning and discovery"
+  },
+  {
+   "id": "passive-vulnerability-scanner",
+   "name": "Passive vulnerability scanner",
+   "group": "Scanning and discovery"
+  },
+  {
+   "id": "traffic-history",
+   "name": "Traffic history",
+   "group": "History and scope"
+  },
+  {
+   "id": "target-scope-rules",
+   "name": "Target scope rules",
+   "group": "History and scope"
+  },
+  {
+   "id": "match-and-replace-rules",
+   "name": "Match and replace rules",
+   "group": "Manual testing"
+  },
+  {
+   "id": "runs-burp-extensions",
+   "name": "Runs Burp extensions",
+   "group": "Automation and extensions"
+  },
+  {
+   "id": "imports-other-proxies-data",
+   "name": "Imports other proxies' data",
+   "group": "Projects and reports"
+  },
+  {
+   "id": "saves-projects-to-disk",
+   "name": "Saves projects to disk",
+   "group": "Projects and reports"
+  },
+  {
+   "id": "supports-http-2",
+   "name": "Supports HTTP/2",
+   "group": "Proxy and traffic"
+  },
+  {
+   "id": "captures-websocket-traffic",
+   "name": "Captures WebSocket traffic",
+   "group": "Proxy and traffic"
+  },
+  {
+   "id": "intercepts-websocket-messages",
+   "name": "Intercepts WebSocket messages",
+   "group": "Proxy and traffic"
+  },
+  {
+   "id": "replays-websocket-messages",
+   "name": "Replays WebSocket messages",
+   "group": "Manual testing"
+  },
+  {
+   "id": "out-of-band-testing",
+   "name": "Out-of-band testing",
+   "group": "Scanning and discovery"
+  },
+  {
+   "id": "plugin-api",
+   "name": "Plugin API",
+   "group": "Automation and extensions"
+  },
+  {
+   "id": "extension-store",
+   "name": "Extension store",
+   "group": "Automation and extensions"
+  },
+  {
+   "id": "user-scripting",
+   "name": "User scripting",
+   "group": "Automation and extensions"
+  },
+  {
+   "id": "filters-history",
+   "name": "Filters history",
+   "group": "History and scope"
+  },
+  {
+   "id": "searches-history",
+   "name": "Searches history",
+   "group": "History and scope"
+  },
+  {
+   "id": "site-map",
+   "name": "Site map",
+   "group": "Scanning and discovery"
+  },
+  {
+   "id": "crawler",
+   "name": "Crawler",
+   "group": "Scanning and discovery"
+  },
+  {
+   "id": "finds-hidden-content",
+   "name": "Finds hidden content",
+   "group": "Scanning and discovery"
+  },
+  {
+   "id": "decoder-tool",
+   "name": "Decoder tool",
+   "group": "Manual testing"
+  },
+  {
+   "id": "compares-data",
+   "name": "Compares data",
+   "group": "Manual testing"
+  },
+  {
+   "id": "token-randomness-analysis",
+   "name": "Token randomness analysis",
+   "group": "Manual testing"
+  },
+  {
+   "id": "race-condition-testing",
+   "name": "Race condition testing",
+   "group": "Manual testing"
+  },
+  {
+   "id": "edits-json-web-tokens",
+   "name": "Edits JSON Web Tokens",
+   "group": "Manual testing"
+  },
+  {
+   "id": "handles-target-authentication",
+   "name": "Handles target authentication",
+   "group": "Manual testing"
+  },
+  {
+   "id": "sends-malformed-requests",
+   "name": "Sends malformed requests",
+   "group": "Manual testing"
+  },
+  {
+   "id": "own-certificate-authority",
+   "name": "Own certificate authority",
+   "group": "Proxy and traffic"
+  },
+  {
+   "id": "preconfigured-testing-browser",
+   "name": "Preconfigured testing browser",
+   "group": "Proxy and traffic"
+  },
+  {
+   "id": "upstream-proxy-support",
+   "name": "Upstream proxy support",
+   "group": "Proxy and traffic"
+  },
+  {
+   "id": "tls-pass-through",
+   "name": "TLS pass-through",
+   "group": "Proxy and traffic"
+  },
+  {
+   "id": "overrides-request-destination",
+   "name": "Overrides request destination",
+   "group": "Proxy and traffic"
+  },
+  {
+   "id": "configurable-proxy-listener",
+   "name": "Configurable proxy listener",
+   "group": "Proxy and traffic"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command-line interface",
+   "group": "Automation and extensions"
+  },
+  {
+   "id": "runs-in-ci-pipelines",
+   "name": "Runs in CI pipelines",
+   "group": "Automation and extensions"
+  },
+  {
+   "id": "rest-api",
+   "name": "REST API",
+   "group": "Automation and extensions"
+  },
+  {
+   "id": "access-for-ai-agents",
+   "name": "Access for AI agents",
+   "group": "Automation and extensions"
+  },
+  {
+   "id": "works-with-external-tools",
+   "name": "Works with external tools",
+   "group": "Automation and extensions"
+  },
+  {
+   "id": "imports-api-definitions",
+   "name": "Imports API definitions",
+   "group": "Scanning and discovery"
+  },
+  {
+   "id": "custom-detection-templates",
+   "name": "Custom detection templates",
+   "group": "Scanning and discovery"
+  },
+  {
+   "id": "targeted-scan-settings",
+   "name": "Targeted scan settings",
+   "group": "Scanning and discovery"
+  },
+  {
+   "id": "exports-reports",
+   "name": "Exports reports",
+   "group": "Projects and reports"
+  },
+  {
+   "id": "tracks-security-findings",
+   "name": "Tracks security findings",
+   "group": "Projects and reports"
+  },
+  {
+   "id": "annotates-saved-traffic",
+   "name": "Annotates saved traffic",
+   "group": "History and scope"
+  },
+  {
+   "id": "queries-traffic-with-sql",
+   "name": "Queries traffic with SQL",
+   "group": "History and scope"
+  },
+  {
+   "id": "pretty-or-hex-views",
+   "name": "Pretty or hex views",
+   "group": "History and scope"
+  },
+  {
+   "id": "desktop-graphical-app",
+   "name": "Desktop graphical app",
+   "group": "App and platform"
+  },
+  {
+   "id": "browser-based-interface",
+   "name": "Browser-based interface",
+   "group": "App and platform"
+  },
+  {
+   "id": "terminal-interface",
+   "name": "Terminal interface",
+   "group": "App and platform"
+  },
+  {
+   "id": "runs-on-all-major-systems",
+   "name": "Runs on all major systems",
+   "group": "App and platform"
+  },
+  {
+   "id": "reusable-configuration",
+   "name": "Reusable configuration",
+   "group": "App and platform"
+  },
+  {
+   "id": "works-offline",
+   "name": "Works offline",
+   "group": "App and platform"
+  },
+  {
+   "id": "free-of-telemetry",
+   "name": "Free of telemetry",
+   "group": "App and platform"
+  },
+  {
+   "id": "delivers-updates",
+   "name": "Delivers updates",
+   "group": "App and platform"
+  }
+ ],
+ "answers": {
+  "zaproxy/zaproxy": {
+   "active-vulnerability-scanner": {
+    "value": "yes",
+    "quote": "It can help you automatically find security vulnerabilities in your web applications",
+    "source": "https://github.com/zaproxy/zaproxy/blob/d41dfe9a27acf49d8852cf7d8765cf6e8fbc3eb7/README.md"
+   }
+  },
+  "heil-hydrant/zxc": {
+   "intercepting-proxy": {
+    "value": "yes",
+    "quote": "Terminal based intercepting proxy written in rust",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "intercepts-https-traffic": {
+    "value": "yes",
+    "quote": "Add CA certificate from `$HOME/.config/zxc/zxca.crt` to your trusted CA",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "holds-messages-for-editing": {
+    "value": "yes",
+    "quote": "InterForward | Forward current request/response",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "request-repeater": {
+    "value": "yes",
+    "quote": "Repeater window is used to repeat requests.",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "automated-request-fuzzer": {
+    "value": "yes",
+    "quote": "Currently, `ffuf` and `sqlmap` are available.",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "traffic-history": {
+    "value": "yes",
+    "quote": "Performs history recording. Closing it halts recording.",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "target-scope-rules": {
+    "value": "yes",
+    "quote": "-i, --include List of domains to intercept",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "saves-projects-to-disk": {
+    "value": "yes",
+    "quote": "Disk based storage.",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "supports-http-2": {
+    "value": "yes",
+    "quote": "http/1.1, http/2 and websocket support.",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "captures-websocket-traffic": {
+    "value": "yes",
+    "quote": "all websocket history ([whis] )",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "intercepts-websocket-messages": {
+    "value": "yes",
+    "quote": "--no-ws Do not intercept WebSocket connections",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "replays-websocket-messages": {
+    "value": "yes",
+    "quote": "To repeat a websocket request,",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "filters-history": {
+    "value": "yes",
+    "quote": "ApplyFilters | Apply filters",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "decoder-tool": {
+    "value": "yes",
+    "quote": "Encoding and Decoding",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "sends-malformed-requests": {
+    "value": "yes",
+    "quote": "Custom http/1.1 parser to send malformed requests.",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "own-certificate-authority": {
+    "value": "yes",
+    "quote": "Generate CA certificate using ./mkscripts/CA.cnf as CA config.",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "tls-pass-through": {
+    "value": "yes",
+    "quote": "-e, --exclude List of domains to not intercept",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "overrides-request-destination": {
+    "value": "yes",
+    "quote": "b:host | string | Host to send request to, including optional port",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "configurable-proxy-listener": {
+    "value": "yes",
+    "quote": "-l, --listen Interface to bind the proxy listener to",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "-n, --new-name Session name to create",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "works-with-external-tools": {
+    "value": "yes",
+    "quote": "Addons window is used to run additional tools.",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "Terminal based intercepting proxy written in rust with `tmux` and `vim`",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   },
+   "reusable-configuration": {
+    "value": "yes",
+    "quote": "Define a new table in `$HOME/.config/zxc/config.toml` file.",
+    "source": "https://github.com/heil-hydrant/zxc/blob/56ae7ac85ba3b5d3b5074ed1a59f253d12bb4f0b/README.md"
+   }
+  },
+  "empijei/wapty": {
+   "intercepting-proxy": {
+    "value": "yes",
+    "quote": "intercept | [Empijei] | Usable",
+    "source": "https://github.com/empijei/wapty/blob/22661afbca5b7baf0859469ebb4959206f3d14ba/README.md"
+   },
+   "own-certificate-authority": {
+    "value": "yes",
+    "quote": "Root certs are in `$HOME/.wapty`",
+    "source": "https://github.com/empijei/wapty/blob/22661afbca5b7baf0859469ebb4959206f3d14ba/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "cli | [Silverweed] , [Empijei] | Commands Work",
+    "source": "https://github.com/empijei/wapty/blob/22661afbca5b7baf0859469ebb4959206f3d14ba/README.md"
+   },
+   "browser-based-interface": {
+    "value": "yes",
+    "quote": "Then visit localhost:8081",
+    "source": "https://github.com/empijei/wapty/blob/22661afbca5b7baf0859469ebb4959206f3d14ba/README.md"
+   },
+   "request-repeater": {
+    "value": "partial",
+    "quote": "repeat | [Empijei] | Only backend implemented",
+    "source": "https://github.com/empijei/wapty/blob/22661afbca5b7baf0859469ebb4959206f3d14ba/README.md",
+    "second_check": true
+   },
+   "decoder-tool": {
+    "value": "partial",
+    "quote": "Usable, missing some codecs",
+    "source": "https://github.com/empijei/wapty/blob/22661afbca5b7baf0859469ebb4959206f3d14ba/README.md",
+    "second_check": true
+   },
+   "plugin-api": {
+    "value": "no",
+    "quote": "plug | ✗ | Not implemented yet",
+    "source": "https://github.com/empijei/wapty/blob/22661afbca5b7baf0859469ebb4959206f3d14ba/README.md",
+    "second_check": true
+   }
+  },
+  "NHTanvir/lancer": {
+   "desktop-graphical-app": {
+    "value": "no",
+    "quote": "Tauri shell planned for the GUI",
+    "source": "https://github.com/NHTanvir/lancer/blob/4230183e255bf9c731de750f6c498acd03aea56e/README.md",
+    "second_check": true
+   }
+  },
+  "r4nd0mth1ngs/brainproxy": {
+   "intercepting-proxy": {
+    "value": "yes",
+    "quote": "# Intercepting proxy (runs in the background; captures go to the same DB)",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "intercepts-https-traffic": {
+    "value": "yes",
+    "quote": "Clients that offer h2 on intercepted TLS get HTTP/2",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "holds-messages-for-editing": {
+    "value": "yes",
+    "quote": "can hold messages in Intercept for you to edit or",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "request-repeater": {
+    "value": "yes",
+    "quote": "# Send requests (Repeater). Each one is recorded in the capture DB.",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "automated-request-fuzzer": {
+    "value": "yes",
+    "quote": "Named sets of variables (`{{host}}`, `{{token}}`) for Replay, the Fuzzer and match-and-replace rules.",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "active-vulnerability-scanner": {
+    "value": "yes",
+    "quote": "Pick the sites and a depth (Quick, Standard, Thorough) and the Overview crawls, attacks, and shows the results.",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "passive-vulnerability-scanner": {
+    "value": "yes",
+    "quote": "Feed and local checks with `scope: passive` look at the traffic you record and send nothing",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "traffic-history": {
+    "value": "yes",
+    "quote": "SELECT id, status, url, title FROM history WHERE status >= 500",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "target-scope-rules": {
+    "value": "yes",
+    "quote": "brainproxy sends nothing until a scope exists, and every outbound request",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "match-and-replace-rules": {
+    "value": "yes",
+    "quote": "A JavaScript file of yours can compute a match-and-replace rule's replacement",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "saves-projects-to-disk": {
+    "value": "yes",
+    "quote": "export BRAINPROXY_PROJECT=/work/engagement.bpdb # capture DB, created on first use",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "supports-http-2": {
+    "value": "yes",
+    "quote": "Clients that offer h2 on intercepted TLS get HTTP/2",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "captures-websocket-traffic": {
+    "value": "yes",
+    "quote": "The proxy records every WebSocket connection and message",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "intercepts-websocket-messages": {
+    "value": "yes",
+    "quote": "can hold messages in Intercept for you to edit or drop",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "replays-websocket-messages": {
+    "value": "yes",
+    "quote": "Replay opens new connections with a recorded handshake to send messages again.",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "user-scripting": {
+    "value": "yes",
+    "quote": "A JavaScript file of yours can compute a match-and-replace rule's replacement",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "searches-history": {
+    "value": "yes",
+    "quote": "SELECT rowid FROM history_fts WHERE history_fts MATCH 'password'",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "filters-history": {
+    "value": "yes",
+    "quote": "SELECT id FROM history WHERE host = ?1 AND path LIKE ?2",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "site-map": {
+    "value": "yes",
+    "quote": "Proxy Site map Replay Fuzzer",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "crawler": {
+    "value": "yes",
+    "quote": "docker run --rm -v brainproxy:/work brainproxy crawl https://app.example.com/",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "race-condition-testing": {
+    "value": "yes",
+    "quote": "every outbound request (send, race, fuzz, crawl, proxy upstream, scans) must match it",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "handles-target-authentication": {
+    "value": "yes",
+    "quote": "**Platform authentication** (HTTP Basic, Digest, NTLMv2) lives in auth profiles",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "own-certificate-authority": {
+    "value": "yes",
+    "quote": "prints proxy URL, CA path, curl/env hints",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "preconfigured-testing-browser": {
+    "value": "yes",
+    "quote": "# through the proxy, own profile, CA trusted",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "upstream-proxy-support": {
+    "value": "yes",
+    "quote": "# Upstream proxy by host pattern (first match wins; no match: direct). HTTP CONNECT or SOCKS5.",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "tls-pass-through": {
+    "value": "yes",
+    "quote": "# Hosts whose TLS the proxy tunnels without decrypting",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "overrides-request-destination": {
+    "value": "yes",
+    "quote": "# Host override, like /etc/hosts",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "configurable-proxy-listener": {
+    "value": "yes",
+    "quote": "brainproxy proxy start --listen 127.0.0.1:8080",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Every feature is a non-interactive CLI command with structured JSON output",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "runs-in-ci-pipelines": {
+    "value": "yes",
+    "quote": "For headless and CI use, the `Dockerfile` builds a small non-root image of the CLI.",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "access-for-ai-agents": {
+    "value": "yes",
+    "quote": "an agent through MCP can't add one.",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "imports-api-definitions": {
+    "value": "yes",
+    "quote": "Give it an OpenAPI 3 or Swagger 2.0 file (JSON or YAML), a Postman collection",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "custom-detection-templates": {
+    "value": "yes",
+    "quote": "be a passive check that returns findings, or an active check that says what to send",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "targeted-scan-settings": {
+    "value": "yes",
+    "quote": "pick a few, and run only those.",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "exports-reports": {
+    "value": "yes",
+    "quote": "save it as HTML, PDF, Word or Markdown.",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "tracks-security-findings": {
+    "value": "yes",
+    "quote": "Compare findings with a scan: new in it, still found, or not found again (likely fixed)",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "queries-traffic-with-sql": {
+    "value": "yes",
+    "quote": "# Query captures with read-only SQL",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "desktop-graphical-app": {
+    "value": "yes",
+    "quote": "a desktop app for macOS, Linux, and Windows runs on the same engine.",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "runs-on-all-major-systems": {
+    "value": "yes",
+    "quote": "a desktop app for macOS, Linux, and Windows runs on the same engine.",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   },
+   "delivers-updates": {
+    "value": "yes",
+    "quote": "# New versions: check GitHub, save the verified binary",
+    "source": "https://github.com/r4nd0mth1ngs/brainproxy/blob/178096b1a2a9921eb3df52295abaef57655dcf73/README.md"
+   }
+  },
+  "ppmpreetham/syzygy": {
+   "own-certificate-authority": {
+    "value": "yes",
+    "quote": "Go to `%AppData%\\Roaming\\syzygy\\SyZyGy\\config\\keys\\syzygy_ca.crt`.",
+    "source": "https://github.com/ppmpreetham/syzygy/blob/7fc711e02db9460c875687032a5d2b3a4041aabf/README.md"
+   }
+  },
+  "andyintheshell/perseid": {
+   "intercepting-proxy": {
+    "value": "yes",
+    "quote": "HTTP requests and responses, HTTPS inspection with a local CA, and match/replace rules.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "intercepts-https-traffic": {
+    "value": "yes",
+    "quote": "HTTPS inspection with a local CA",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "holds-messages-for-editing": {
+    "value": "yes",
+    "quote": "Request holding (**Intercept**) is off by default.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "request-repeater": {
+    "value": "yes",
+    "quote": "Multi-tab Repeater; Intruder with Sniper, Battering ram, Pitchfork, and Cluster bomb modes.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "automated-request-fuzzer": {
+    "value": "yes",
+    "quote": "Intruder with Sniper, Battering ram, Pitchfork, and Cluster bomb modes.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "traffic-history": {
+    "value": "yes",
+    "quote": "HTTP/1.1 and HTTP/2 proxy, filtered history, Target site map",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "target-scope-rules": {
+    "value": "yes",
+    "quote": "Intruder sends > directly too, but checks each generated request when scope enforcement is on.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "match-and-replace-rules": {
+    "value": "yes",
+    "quote": "HTTPS inspection with a local CA, and match/replace rules.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "saves-projects-to-disk": {
+    "value": "yes",
+    "quote": "Save traffic and [supported workbench state] in a single `.perseid` project file.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "supports-http-2": {
+    "value": "yes",
+    "quote": "HTTP/1.1 and HTTP/2 proxy",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "captures-websocket-traffic": {
+    "value": "yes",
+    "quote": "Capture text/binary frames; intercept, edit, and replay messages on live connections.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "intercepts-websocket-messages": {
+    "value": "yes",
+    "quote": "intercept, edit, and replay messages on live connections.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "filters-history": {
+    "value": "yes",
+    "quote": "Cross-history search, regex filters, and persistent `.perseid` projects.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "searches-history": {
+    "value": "yes",
+    "quote": "Cross-history search, regex filters, and persistent `.perseid` projects.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "site-map": {
+    "value": "yes",
+    "quote": "filtered history, Target site map, Pretty/Raw/Hex views",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "decoder-tool": {
+    "value": "yes",
+    "quote": "Decoder with layered transforms and hashes",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "compares-data": {
+    "value": "yes",
+    "quote": "Comparer with word- and byte-level diffs.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "token-randomness-analysis": {
+    "value": "yes",
+    "quote": "Sequencer with manual/live sampling and randomness analysis.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "own-certificate-authority": {
+    "value": "yes",
+    "quote": "HTTPS inspection with a local CA",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "pretty-or-hex-views": {
+    "value": "yes",
+    "quote": "Target site map, Pretty/Raw/Hex views, and Copy as curl.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "desktop-graphical-app": {
+    "value": "yes",
+    "quote": "**A native desktop app.** Rust and egui on Linux, macOS, and Windows.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "runs-on-all-major-systems": {
+    "value": "yes",
+    "quote": "Rust and egui on Linux, macOS, and Windows.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md"
+   },
+   "active-vulnerability-scanner": {
+    "value": "no",
+    "quote": "No crawler, vulnerability scanner,",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md",
+    "second_check": true
+   },
+   "passive-vulnerability-scanner": {
+    "value": "no",
+    "quote": "No crawler, vulnerability scanner,",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md",
+    "second_check": true
+   },
+   "replays-websocket-messages": {
+    "value": "partial",
+    "quote": "WebSocket replay needs a live connection.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md",
+    "second_check": true
+   },
+   "out-of-band-testing": {
+    "value": "no",
+    "quote": "**Collaborator/OAST is not implemented yet.**",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md",
+    "second_check": true
+   },
+   "crawler": {
+    "value": "no",
+    "quote": "No crawler, vulnerability scanner, or bundled browser.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md",
+    "second_check": true
+   },
+   "preconfigured-testing-browser": {
+    "value": "no",
+    "quote": "No JVM or embedded browser; use your own testing browser.",
+    "source": "https://github.com/andyintheshell/perseid/blob/7957c84a4839d0d14d97486bc75e297c302092da/README.md",
+    "second_check": true
+   }
+  },
+  "S1b-Team/int3rceptor": {
+   "intercepting-proxy": {
+    "value": "yes",
+    "quote": "**Int3rceptor** is a **proprietary** HTTP/HTTPS intercepting proxy designed for security professionals.",
+    "source": "https://github.com/S1b-Team/int3rceptor/blob/ae6655d65a5d2c4af9d903534387343124c3b738/README.md"
+   },
+   "intercepts-https-traffic": {
+    "value": "yes",
+    "quote": "Full HTTP/HTTPS proxy with TLS MITM",
+    "source": "https://github.com/S1b-Team/int3rceptor/blob/ae6655d65a5d2c4af9d903534387343124c3b738/README.md"
+   },
+   "request-repeater": {
+    "value": "yes",
+    "quote": "**[Request Repeater] **: Manual request modification and replay.",
+    "source": "https://github.com/S1b-Team/int3rceptor/blob/ae6655d65a5d2c4af9d903534387343124c3b738/README.md"
+   },
+   "automated-request-fuzzer": {
+    "value": "yes",
+    "quote": "**4 Attack Types**: Sniper, Battering Ram, Pitchfork, Cluster Bomb",
+    "source": "https://github.com/S1b-Team/int3rceptor/blob/ae6655d65a5d2c4af9d903534387343124c3b738/README.md"
+   },
+   "traffic-history": {
+    "value": "yes",
+    "quote": "Real-time traffic capture and analysis",
+    "source": "https://github.com/S1b-Team/int3rceptor/blob/ae6655d65a5d2c4af9d903534387343124c3b738/README.md"
+   },
+   "target-scope-rules": {
+    "value": "yes",
+    "quote": "**[Scope Management] **: Defining targets and filtering unwanted noise.",
+    "source": "https://github.com/S1b-Team/int3rceptor/blob/ae6655d65a5d2c4af9d903534387343124c3b738/README.md"
+   },
+   "match-and-replace-rules": {
+    "value": "yes",
+    "quote": "**[Rule Engine] **: Creating deterministic policies for traffic modification.",
+    "source": "https://github.com/S1b-Team/int3rceptor/blob/ae6655d65a5d2c4af9d903534387343124c3b738/README.md"
+   },
+   "captures-websocket-traffic": {
+    "value": "yes",
+    "quote": "**Full Frame Capture**: Text, Binary, Ping, Pong, Close frames",
+    "source": "https://github.com/S1b-Team/int3rceptor/blob/ae6655d65a5d2c4af9d903534387343124c3b738/README.md"
+   },
+   "rest-api": {
+    "value": "yes",
+    "quote": "**[API Specification] **: Detailed REST API endpoints and data structures.",
+    "source": "https://github.com/S1b-Team/int3rceptor/blob/ae6655d65a5d2c4af9d903534387343124c3b738/README.md"
+   },
+   "desktop-graphical-app": {
+    "value": "yes",
+    "quote": "🚀 desktop/ # Tauri desktop wrapper",
+    "source": "https://github.com/S1b-Team/int3rceptor/blob/ae6655d65a5d2c4af9d903534387343124c3b738/README.md"
+   },
+   "browser-based-interface": {
+    "value": "yes",
+    "quote": "Beautiful Vue 3 interface with real-time updates",
+    "source": "https://github.com/S1b-Team/int3rceptor/blob/ae6655d65a5d2c4af9d903534387343124c3b738/README.md"
+   }
+  },
+  "ZeroDay-Labz/Shrike": {
+   "intercepting-proxy": {
+    "value": "yes",
+    "quote": "**Intercepting HTTPS proxy.** A real man-in-the-middle proxy with its own CA",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "intercepts-https-traffic": {
+    "value": "yes",
+    "quote": "capture and modify HTTPS traffic through a man-in-the-middle proxy",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "holds-messages-for-editing": {
+    "value": "yes",
+    "quote": "an Intercept queue with forward, drop and forward-all.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "request-repeater": {
+    "value": "yes",
+    "quote": "**Repeater.** Tabbed manual request editing with a scrollable editor and response viewer.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "automated-request-fuzzer": {
+    "value": "yes",
+    "quote": "**Intruder.** Sniper, Battering ram, Pitchfork and Cluster bomb with `§` payload positions",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "active-vulnerability-scanner": {
+    "value": "yes",
+    "quote": "An active scanner probes insertion points for reflected XSS, SQL injection, SSTI, path traversal",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "passive-vulnerability-scanner": {
+    "value": "yes",
+    "quote": "A passive scanner raises Findings from captured traffic",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "traffic-history": {
+    "value": "yes",
+    "quote": "Requests appear in Proxy history and the site map.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "target-scope-rules": {
+    "value": "yes",
+    "quote": "Scope rules are enforced in the Rust core for the proxy and for automated tools",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "match-and-replace-rules": {
+    "value": "yes",
+    "quote": "proxy and for automated tools, with match and replace",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "runs-burp-extensions": {
+    "value": "yes",
+    "quote": "Java through the published Montoya API, Python through Jython and the legacy Extender API",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "imports-other-proxies-data": {
+    "value": "yes",
+    "quote": "XML item exports from other proxy tools import straight into history.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "saves-projects-to-disk": {
+    "value": "yes",
+    "quote": "Everything persists in an on-disk SQLite project with backup and save-a-copy",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "supports-http-2": {
+    "value": "yes",
+    "quote": "per-host leaf certificates, HTTP/1.1, HTTP/2 and WebSockets.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "captures-websocket-traffic": {
+    "value": "yes",
+    "quote": "per-host leaf certificates, HTTP/1.1, HTTP/2 and WebSockets.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "out-of-band-testing": {
+    "value": "yes",
+    "quote": "Self-hosted DNS and HTTP listeners that confirm blind and out-of-band vulnerabilities",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "plugin-api": {
+    "value": "yes",
+    "quote": "A native Rust plugin API is available too.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "extension-store": {
+    "value": "yes",
+    "quote": "A built-in store mirrors the full public extension catalog from GitHub and installs with one click",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "user-scripting": {
+    "value": "yes",
+    "quote": "Extensions run in Shrike's own JVM host: Java through the published Montoya API, Python",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "filters-history": {
+    "value": "yes",
+    "quote": "Filter history with the Shrike Query Language",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "searches-history": {
+    "value": "yes",
+    "quote": "`host:example.com code>=400 method:POST`, compiled to safe parameterised SQL.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "site-map": {
+    "value": "yes",
+    "quote": "A scope-gated spider that maps a host into the site map",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "crawler": {
+    "value": "yes",
+    "quote": "**Crawler.** A scope-gated spider that maps a host into the site map",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "finds-hidden-content": {
+    "value": "yes",
+    "quote": "Brute-force unlinked paths and files (admin panels, backups, API routes, config files)",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "decoder-tool": {
+    "value": "yes",
+    "quote": "**Decoder, Comparer, Sequencer, JWT, Logger, Dashboard.** The everyday toolkit, all native.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "compares-data": {
+    "value": "yes",
+    "quote": "**Decoder, Comparer, Sequencer, JWT, Logger, Dashboard.** The everyday toolkit, all native.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "token-randomness-analysis": {
+    "value": "yes",
+    "quote": "**Decoder, Comparer, Sequencer, JWT, Logger, Dashboard.** The everyday toolkit, all native.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "race-condition-testing": {
+    "value": "yes",
+    "quote": "a native race-condition (single-packet / last-byte-sync) attack mode in Intruder.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "edits-json-web-tokens": {
+    "value": "yes",
+    "quote": "JWT tool decodes, edits and re-signs tokens (HS256/384/512 and `none`) in-app",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "own-certificate-authority": {
+    "value": "yes",
+    "quote": "A real man-in-the-middle proxy with its own CA",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "preconfigured-testing-browser": {
+    "value": "yes",
+    "quote": "Chromium (Chrome for Testing) bundled into every installer, launched pre-configured for the proxy",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "configurable-proxy-listener": {
+    "value": "yes",
+    "quote": "cargo cli -- -l 0.0.0.0:8080 -k",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "`cli/` (headless proxy `shrike`)",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "custom-detection-templates": {
+    "value": "yes",
+    "quote": "Data-driven detections you add as JSON, no Rust required.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "exports-reports": {
+    "value": "yes",
+    "quote": "export a self-contained HTML or JSON report.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "tracks-security-findings": {
+    "value": "yes",
+    "quote": "Record security issues with severity, confidence, status and linked requests",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "annotates-saved-traffic": {
+    "value": "yes",
+    "quote": "highlight and annotate history rows",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "desktop-graphical-app": {
+    "value": "yes",
+    "quote": "One desktop app, no subscription, no telemetry.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "It works offline with no system browser, no proxy switcher extension and no manual certificate import.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "free-of-telemetry": {
+    "value": "yes",
+    "quote": "One desktop app, no subscription, no telemetry.",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md"
+   },
+   "replays-websocket-messages": {
+    "value": "no",
+    "quote": "authorization testing, GraphQL tooling, a WebSocket Repeater,",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md",
+    "second_check": true
+   },
+   "handles-target-authentication": {
+    "value": "no",
+    "quote": "Session and token handling with login macros and automatic re-authentication",
+    "source": "https://github.com/ZeroDay-Labz/Shrike/blob/c0251b6a4712efdc7805d6aad4af922b1c078e30/README.md",
+    "second_check": true
+   }
+  },
+  "FournesoLLC/BurpFree": {
+   "intercepting-proxy": {
+    "value": "yes",
+    "quote": "Starts the intercepting proxy on `127.0.0.1:8080`.",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "intercepts-https-traffic": {
+    "value": "yes",
+    "quote": "Proxy with TLS MITM, HTTP",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "request-repeater": {
+    "value": "yes",
+    "quote": "Repeater, Intruder (all 4 attack modes)",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "automated-request-fuzzer": {
+    "value": "yes",
+    "quote": "Repeater, Intruder (all 4 attack modes)",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "active-vulnerability-scanner": {
+    "value": "yes",
+    "quote": "Passive + active scanner incl. OOB callbacks",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "passive-vulnerability-scanner": {
+    "value": "yes",
+    "quote": "Passive + active scanner incl. OOB callbacks",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "traffic-history": {
+    "value": "yes",
+    "quote": "SQLite index: transactions, findings, organizer,",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "target-scope-rules": {
+    "value": "yes",
+    "quote": "config.json # proxy listeners, scope, upstream, limits",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "match-and-replace-rules": {
+    "value": "yes",
+    "quote": "HTTP/1.1 proxy, HTTPS MITM, interception, match/replace",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "saves-projects-to-disk": {
+    "value": "yes",
+    "quote": "Creates a project at `%LOCALAPPDATA%\\BurpFree\\default-project`",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "captures-websocket-traffic": {
+    "value": "yes",
+    "quote": "WebSocket inspection, Match/Replace with scripting",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "out-of-band-testing": {
+    "value": "yes",
+    "quote": "Collaborator-style HTTP+DNS listener,",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "plugin-api": {
+    "value": "yes",
+    "quote": "Extension SDK, permission model, loader.",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "user-scripting": {
+    "value": "yes",
+    "quote": "a sandboxed Rhai scripting engine.",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "site-map": {
+    "value": "yes",
+    "quote": "Site map, scope, cookie jar, decoder, comparer, sequencer",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "decoder-tool": {
+    "value": "yes",
+    "quote": "URL/Base64/Hex/HTML/JWT codecs,",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "compares-data": {
+    "value": "yes",
+    "quote": "Site map, scope, cookie jar, decoder, comparer, sequencer",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "token-randomness-analysis": {
+    "value": "yes",
+    "quote": "Sequencer-style token analysis",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "handles-target-authentication": {
+    "value": "yes",
+    "quote": "session jar, decoder/comparer/sequencer.",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "own-certificate-authority": {
+    "value": "yes",
+    "quote": "Root CA + per-host leaf cert factory.",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "upstream-proxy-support": {
+    "value": "yes",
+    "quote": "direct/HTTP/SOCKS5 upstream, WS frame parser.",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "configurable-proxy-listener": {
+    "value": "yes",
+    "quote": "burpfree proxy --project .\\MyAssessment --listen 127.0.0.1:8080",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Headless CLI `burpfree`.",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "runs-in-ci-pipelines": {
+    "value": "yes",
+    "quote": "so it can gate CI pipelines directly.",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "imports-api-definitions": {
+    "value": "yes",
+    "quote": "API-definition importers (OpenAPI 3, Postman v2.1)",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "exports-reports": {
+    "value": "yes",
+    "quote": "HTML / JSON / SARIF reports + CI threshold command",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "tracks-security-findings": {
+    "value": "yes",
+    "quote": "SQLite index (history, findings, organizer,",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "desktop-graphical-app": {
+    "value": "yes",
+    "quote": "An open, independent **desktop web-security testing application**",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "reusable-configuration": {
+    "value": "yes",
+    "quote": "config.json # proxy listeners, scope, upstream, limits",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md"
+   },
+   "supports-http-2": {
+    "value": "no",
+    "quote": "HTTP/2 proxy, embedded Chromium, enterprise/RBAC, agentic AI** — 🔲",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md",
+    "second_check": true
+   },
+   "preconfigured-testing-browser": {
+    "value": "partial",
+    "quote": "HTTPS still needs the project's CA — export it from",
+    "source": "https://github.com/FournesoLLC/BurpFree/blob/9e1cd44e45310ac0114a8b0df93f21e3ce074b90/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

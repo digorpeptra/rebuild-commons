@@ -1,0 +1,1943 @@
+{
+ "software": "Windows Task Manager",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "ends-processes",
+   "name": "Ends processes",
+   "group": "Process control"
+  },
+  {
+   "id": "ends-process-trees",
+   "name": "Ends process trees",
+   "group": "Process control"
+  },
+  {
+   "id": "multi-process-actions",
+   "name": "Multi-process actions",
+   "group": "Process control"
+  },
+  {
+   "id": "kill-safeguards",
+   "name": "Kill safeguards",
+   "group": "Process control"
+  },
+  {
+   "id": "suspends-processes",
+   "name": "Suspends processes",
+   "group": "Process control"
+  },
+  {
+   "id": "sets-process-priority",
+   "name": "Sets process priority",
+   "group": "Process control"
+  },
+  {
+   "id": "sets-cpu-affinity",
+   "name": "Sets CPU affinity",
+   "group": "Process control"
+  },
+  {
+   "id": "saved-process-rules",
+   "name": "Saved process rules",
+   "group": "Process control"
+  },
+  {
+   "id": "efficiency-mode",
+   "name": "Efficiency mode",
+   "group": "Process control"
+  },
+  {
+   "id": "process-tree-view",
+   "name": "Process tree view",
+   "group": "Process list"
+  },
+  {
+   "id": "process-search",
+   "name": "Process search",
+   "group": "Process list"
+  },
+  {
+   "id": "process-sorting",
+   "name": "Process sorting",
+   "group": "Process list"
+  },
+  {
+   "id": "customizable-columns",
+   "name": "Customizable columns",
+   "group": "Process list"
+  },
+  {
+   "id": "per-process-resource-usage",
+   "name": "Per-process resource usage",
+   "group": "Process list"
+  },
+  {
+   "id": "per-process-gpu-usage",
+   "name": "Per-process GPU usage",
+   "group": "Process list"
+  },
+  {
+   "id": "per-process-network-usage",
+   "name": "Per-process network usage",
+   "group": "Process list"
+  },
+  {
+   "id": "deep-process-inspection",
+   "name": "Deep process inspection",
+   "group": "Process list"
+  },
+  {
+   "id": "flags-suspicious-processes",
+   "name": "Flags suspicious processes",
+   "group": "Process list"
+  },
+  {
+   "id": "finds-file-locks",
+   "name": "Finds file locks",
+   "group": "Network and files"
+  },
+  {
+   "id": "finds-port-owners",
+   "name": "Finds port owners",
+   "group": "Network and files"
+  },
+  {
+   "id": "network-connection-list",
+   "name": "Network connection list",
+   "group": "Network and files"
+  },
+  {
+   "id": "disk-space-analyzer",
+   "name": "Disk space analyzer",
+   "group": "Network and files"
+  },
+  {
+   "id": "per-core-cpu-graphs",
+   "name": "Per-core CPU graphs",
+   "group": "Performance monitoring"
+  },
+  {
+   "id": "live-usage-graphs",
+   "name": "Live usage graphs",
+   "group": "Performance monitoring"
+  },
+  {
+   "id": "past-usage-history",
+   "name": "Past usage history",
+   "group": "Performance monitoring"
+  },
+  {
+   "id": "detailed-memory-statistics",
+   "name": "Detailed memory statistics",
+   "group": "Performance monitoring"
+  },
+  {
+   "id": "disk-activity-monitoring",
+   "name": "Disk activity monitoring",
+   "group": "Performance monitoring"
+  },
+  {
+   "id": "disk-health-readings",
+   "name": "Disk health readings",
+   "group": "Performance monitoring"
+  },
+  {
+   "id": "network-adapter-monitoring",
+   "name": "Network adapter monitoring",
+   "group": "Performance monitoring"
+  },
+  {
+   "id": "gpu-monitoring",
+   "name": "GPU monitoring",
+   "group": "Performance monitoring"
+  },
+  {
+   "id": "temperature-sensors",
+   "name": "Temperature sensors",
+   "group": "Performance monitoring"
+  },
+  {
+   "id": "battery-levels",
+   "name": "Battery levels",
+   "group": "Performance monitoring"
+  },
+  {
+   "id": "hardware-information",
+   "name": "Hardware information",
+   "group": "Performance monitoring"
+  },
+  {
+   "id": "fan-or-power-controls",
+   "name": "Fan or power controls",
+   "group": "System tools"
+  },
+  {
+   "id": "manages-services",
+   "name": "Manages services",
+   "group": "System tools"
+  },
+  {
+   "id": "manages-startup-items",
+   "name": "Manages startup items",
+   "group": "System tools"
+  },
+  {
+   "id": "lists-installed-programs",
+   "name": "Lists installed programs",
+   "group": "System tools"
+  },
+  {
+   "id": "runs-new-tasks",
+   "name": "Runs new tasks",
+   "group": "System tools"
+  },
+  {
+   "id": "administrator-elevation-options",
+   "name": "Administrator elevation options",
+   "group": "System tools"
+  },
+  {
+   "id": "container-monitoring",
+   "name": "Container monitoring",
+   "group": "System tools"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command line interface",
+   "group": "Setup and platforms"
+  },
+  {
+   "id": "terminal-interface",
+   "name": "Terminal interface",
+   "group": "Setup and platforms"
+  },
+  {
+   "id": "external-tool-integrations",
+   "name": "External tool integrations",
+   "group": "Setup and platforms"
+  },
+  {
+   "id": "portable-version",
+   "name": "Portable version",
+   "group": "Setup and platforms"
+  },
+  {
+   "id": "managed-app-updates",
+   "name": "Managed app updates",
+   "group": "Setup and platforms"
+  },
+  {
+   "id": "no-telemetry",
+   "name": "No telemetry",
+   "group": "Setup and platforms"
+  },
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Setup and platforms"
+  },
+  {
+   "id": "supports-arm64",
+   "name": "Supports ARM64",
+   "group": "Setup and platforms"
+  },
+  {
+   "id": "supports-older-windows",
+   "name": "Supports older Windows",
+   "group": "Setup and platforms"
+  },
+  {
+   "id": "replaces-task-manager",
+   "name": "Replaces Task Manager",
+   "group": "Interface"
+  },
+  {
+   "id": "task-manager-style-layout",
+   "name": "Task Manager style layout",
+   "group": "Interface"
+  },
+  {
+   "id": "tray-icon",
+   "name": "Tray icon",
+   "group": "Interface"
+  },
+  {
+   "id": "always-on-top",
+   "name": "Always on top",
+   "group": "Interface"
+  },
+  {
+   "id": "compact-view",
+   "name": "Compact view",
+   "group": "Interface"
+  },
+  {
+   "id": "theme-choices",
+   "name": "Theme choices",
+   "group": "Interface"
+  },
+  {
+   "id": "multiple-languages",
+   "name": "Multiple languages",
+   "group": "Interface"
+  },
+  {
+   "id": "keyboard-shortcuts",
+   "name": "Keyboard shortcuts",
+   "group": "Interface"
+  },
+  {
+   "id": "refresh-controls",
+   "name": "Refresh controls",
+   "group": "Interface"
+  },
+  {
+   "id": "saved-settings",
+   "name": "Saved settings",
+   "group": "Interface"
+  },
+  {
+   "id": "graphical-rendering-options",
+   "name": "Graphical rendering options",
+   "group": "Interface"
+  }
+ ],
+ "answers": {
+  "Ray-lea/Argus": {
+   "ends-processes": {
+    "value": "yes",
+    "quote": "支持搜索、排序与结束进程树；可多选批量结束",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "ends-process-trees": {
+    "value": "yes",
+    "quote": "支持搜索、排序与结束进程树",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "multi-process-actions": {
+    "value": "yes",
+    "quote": "可多选批量结束或调整优先级与 CPU 核心",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "kill-safeguards": {
+    "value": "yes",
+    "quote": "Shift + Delete 跳过确认",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "sets-process-priority": {
+    "value": "yes",
+    "quote": "可多选批量结束或调整优先级与 CPU 核心",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "sets-cpu-affinity": {
+    "value": "yes",
+    "quote": "可多选批量结束或调整优先级与 CPU 核心",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "saved-process-rules": {
+    "value": "yes",
+    "quote": "设置优先级、开启效率模式，或添加规则在每次启动时应用",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "efficiency-mode": {
+    "value": "yes",
+    "quote": "设置优先级、开启效率模式",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "process-tree-view": {
+    "value": "yes",
+    "quote": "按应用、进程树、列表或分布查看",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "process-search": {
+    "value": "yes",
+    "quote": "支持搜索、排序与结束进程树",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "process-sorting": {
+    "value": "yes",
+    "quote": "支持搜索、排序与结束进程树",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "per-process-resource-usage": {
+    "value": "yes",
+    "quote": "默认保留 30 天，可回看任一时刻最忙的进程",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "deep-process-inspection": {
+    "value": "yes",
+    "quote": "支持进程检查（句柄、模块、线程）",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "flags-suspicious-processes": {
+    "value": "yes",
+    "quote": "并在名称旁标出 32 位、未签名、未响应与疑似资源泄漏的程序",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "finds-file-locks": {
+    "value": "yes",
+    "quote": "将文件或文件夹拖入窗口，列出占用它的进程",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "finds-port-owners": {
+    "value": "yes",
+    "quote": "按端口查找连接及所属进程，可直接断开",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "network-connection-list": {
+    "value": "yes",
+    "quote": "按端口查找连接及所属进程，可直接断开",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "per-core-cpu-graphs": {
+    "value": "yes",
+    "quote": "性能 ：CPU 每核心、频率、温度与功耗",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "live-usage-graphs": {
+    "value": "yes",
+    "quote": "图表曲线随屏幕刷新率连续流动",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "past-usage-history": {
+    "value": "yes",
+    "quote": "默认保留 30 天，可回看任一时刻最忙的进程",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "detailed-memory-statistics": {
+    "value": "yes",
+    "quote": "以及内存、磁盘（SMART）与显卡详情",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "disk-health-readings": {
+    "value": "yes",
+    "quote": "CPU 温度（需开启内核传感器）与功耗、磁盘健康与 SMART 属性",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "network-adapter-monitoring": {
+    "value": "yes",
+    "quote": "CPU 每核心、频率、温度与功耗，网络速率",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "gpu-monitoring": {
+    "value": "yes",
+    "quote": "以及内存、磁盘（SMART）与显卡详情",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "temperature-sensors": {
+    "value": "yes",
+    "quote": "CPU 温度（需开启内核传感器）与功耗",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "manages-services": {
+    "value": "yes",
+    "quote": "启停、删除服务，修改启动类型",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "manages-startup-items": {
+    "value": "yes",
+    "quote": "启用、禁用或删除启动项",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "runs-new-tasks": {
+    "value": "yes",
+    "quote": "可运行新任务、重新启动资源管理器",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "administrator-elevation-options": {
+    "value": "yes",
+    "quote": "运行新任务时可选择五种运行身份",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "external-tool-integrations": {
+    "value": "yes",
+    "quote": "本机的 AI 客户端可通过 MCP 只读查询进程、性能、历史记录、服务与启动项",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "安装版与免安装版的区别、下载校验与更新方法",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "managed-app-updates": {
+    "value": "yes",
+    "quote": "应用内更新 稳定版与测试版通道，后台下载，可查看更新说明",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "不含使用遥测与自动崩溃上报",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "supports-arm64": {
+    "value": "yes",
+    "quote": "支持 x64 与 ARM64 架构",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "replaces-task-manager": {
+    "value": "yes",
+    "quote": "可 替换系统任务管理器 并响应 Ctrl + Shift + Esc",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "tray-icon": {
+    "value": "yes",
+    "quote": "托盘图标实时显示 CPU 占用",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "Mica 材质，跟随系统强调色与深浅主题",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "支持 14 种界面语言",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Ctrl + Alt + Esc 随时显示或隐藏窗口",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "refresh-controls": {
+    "value": "yes",
+    "quote": "临时暂停刷新 | 按住 Ctrl ，松开后恢复",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   },
+   "saved-settings": {
+    "value": "yes",
+    "quote": "设置、历史记录和诊断日志保存在本机",
+    "source": "https://github.com/Ray-lea/Argus/blob/96e4fb65a419dd0ecd2be22035bba2c7ff62efea/README.md"
+   }
+  },
+  "winsiderss/systeminformer": {
+   "per-process-resource-usage": {
+    "value": "yes",
+    "quote": "Graphs and statistics allow you quickly to track down resource hogs",
+    "source": "https://github.com/winsiderss/systeminformer/blob/165802f83583b1378a5c6e0bc370a8ef8415504d/README.md"
+   },
+   "deep-process-inspection": {
+    "value": "yes",
+    "quote": "View detailed stack traces with kernel-mode, WOW64 and .NET support.",
+    "source": "https://github.com/winsiderss/systeminformer/blob/165802f83583b1378a5c6e0bc370a8ef8415504d/README.md"
+   },
+   "flags-suspicious-processes": {
+    "value": "yes",
+    "quote": "helps you monitor system resources, debug software and detect malware.",
+    "source": "https://github.com/winsiderss/systeminformer/blob/165802f83583b1378a5c6e0bc370a8ef8415504d/README.md"
+   },
+   "finds-file-locks": {
+    "value": "yes",
+    "quote": "Discover which processes are using that file.",
+    "source": "https://github.com/winsiderss/systeminformer/blob/165802f83583b1378a5c6e0bc370a8ef8415504d/README.md"
+   },
+   "network-connection-list": {
+    "value": "yes",
+    "quote": "See what programs have active network connections, and close them",
+    "source": "https://github.com/winsiderss/systeminformer/blob/165802f83583b1378a5c6e0bc370a8ef8415504d/README.md"
+   },
+   "live-usage-graphs": {
+    "value": "yes",
+    "quote": "Graphs and statistics allow you quickly to track down resource hogs",
+    "source": "https://github.com/winsiderss/systeminformer/blob/165802f83583b1378a5c6e0bc370a8ef8415504d/README.md"
+   },
+   "disk-activity-monitoring": {
+    "value": "yes",
+    "quote": "Get real-time information on disk access.",
+    "source": "https://github.com/winsiderss/systeminformer/blob/165802f83583b1378a5c6e0bc370a8ef8415504d/README.md"
+   },
+   "manages-services": {
+    "value": "yes",
+    "quote": "Go beyond services.msc: create, edit and control services.",
+    "source": "https://github.com/winsiderss/systeminformer/blob/165802f83583b1378a5c6e0bc370a8ef8415504d/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "Small, portable and no installation required.",
+    "source": "https://github.com/winsiderss/systeminformer/blob/165802f83583b1378a5c6e0bc370a8ef8415504d/README.md"
+   },
+   "saved-settings": {
+    "value": "yes",
+    "quote": "you may want to save System Informer's settings there as well.",
+    "source": "https://github.com/winsiderss/systeminformer/blob/165802f83583b1378a5c6e0bc370a8ef8415504d/README.md"
+   }
+  },
+  "Abdenasser/neohtop": {
+   "process-tree-view": {
+    "value": "yes",
+    "quote": "Switch to **Tree** and expand its process family.",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "process-search": {
+    "value": "yes",
+    "quote": "Search names, commands and PIDs.",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "process-sorting": {
+    "value": "yes",
+    "quote": "Sort the table, filter by usage, pin it, or open its inspector.",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "customizable-columns": {
+    "value": "yes",
+    "quote": "**View** controls columns, and the bottom bar controls page size.",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "per-process-resource-usage": {
+    "value": "yes",
+    "quote": "Expand process families, see their combined CPU and RAM",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "finds-port-owners": {
+    "value": "yes",
+    "quote": "**Find what owns a port.** Type `:3000` or `port:443`.",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "live-usage-graphs": {
+    "value": "yes",
+    "quote": "Inspect the CPU, memory, GPU or network chart with the pointer or keyboard.",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "detailed-memory-statistics": {
+    "value": "yes",
+    "quote": "CPU cores, memory breakdowns, graphics adapters, mounted volumes",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "network-adapter-monitoring": {
+    "value": "yes",
+    "quote": "Open **Network**, search interfaces, or include inactive ones.",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "gpu-monitoring": {
+    "value": "yes",
+    "quote": "GPU utilization, memory and driver-reported diagnostics sit alongside CPU, RAM",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "hardware-information": {
+    "value": "yes",
+    "quote": "graphics adapters, mounted volumes, system identity and network interfaces.",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "the separate Go/Charm companion with process trees, CPU sparklines, memory bars",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "A modern, open-source system monitor for macOS, Linux and Windows.",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "supports-arm64": {
+    "value": "yes",
+    "quote": "**Linux · ARM64** | [deb] · [rpm] · [AppImage]",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "tray-icon": {
+    "value": "yes",
+    "quote": "Also available through the system tray on supported desktops.",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "compact-view": {
+    "value": "yes",
+    "quote": "A compact companion shows live resources and your busiest processes.",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "All **24 themes**, rebuilt around consistent shadcn-svelte controls",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "**⌘F / Ctrl+F:** focus process search.",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "refresh-controls": {
+    "value": "yes",
+    "quote": "Open **Settings → General** and choose a refresh interval.",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "saved-settings": {
+    "value": "yes",
+    "quote": "Preferences save automatically and migrate from existing local settings.",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md"
+   },
+   "no-telemetry": {
+    "value": "no",
+    "quote": "send a basic launch count and app version without a persistent identifier",
+    "source": "https://github.com/Abdenasser/neohtop/blob/dab34f5ccd2b1bf3df5d27be60d54301d9953bd2/README.md",
+    "second_check": true
+   }
+  },
+  "aristocratos/btop4win": {
+   "ends-processes": {
+    "value": "yes",
+    "quote": "Terminate processes.",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "manages-services": {
+    "value": "yes",
+    "quote": "Start/stop/pause/continue services",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "process-tree-view": {
+    "value": "yes",
+    "quote": "Tree view of processes.",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "process-search": {
+    "value": "yes",
+    "quote": "Ability to filter processes/services.",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "process-sorting": {
+    "value": "yes",
+    "quote": "Easy switching between sorting options.",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "per-process-resource-usage": {
+    "value": "yes",
+    "quote": "shows usage and stats for processor, memory, disks, network, processes and services",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "live-usage-graphs": {
+    "value": "yes",
+    "quote": "Auto scaling graph for network usage.",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "disk-activity-monitoring": {
+    "value": "yes",
+    "quote": "Shows IO activity and speeds for disks",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "network-adapter-monitoring": {
+    "value": "yes",
+    "quote": "Auto scaling graph for network usage.",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "gpu-monitoring": {
+    "value": "yes",
+    "quote": "Has full GPU monitoring, etc. using Libre Hardware Monitor",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "temperature-sensors": {
+    "value": "yes",
+    "quote": "#* Show cpu temperature.",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "battery-levels": {
+    "value": "yes",
+    "quote": "Battery meter",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "For best experience, a terminal with support for:",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "Extract the btop4win folder anywhere and run btop4win.exe.",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "Btop4win++ uses the same theme files as btop++, bpytop and bashtop",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Fast and responsive UI with UP, DOWN keys process selection.",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "refresh-controls": {
+    "value": "yes",
+    "quote": "#* Update time in milliseconds, recommended 2000 ms or above",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "saved-settings": {
+    "value": "yes",
+    "quote": "Config and log files stored in same folder as btop4win.exe",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   },
+   "graphical-rendering-options": {
+    "value": "yes",
+    "quote": "Selectable symbols for the graphs",
+    "source": "https://github.com/aristocratos/btop4win/blob/4b4bda273988e7eec41727a41f2cbc907d14eb0e/README.md"
+   }
+  },
+  "RustWTM/RustWTM": {
+   "saved-process-rules": {
+    "value": "yes",
+    "quote": "CPU and memory budgets, and rules",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "sets-cpu-affinity": {
+    "value": "yes",
+    "quote": "[Core placement] and [app power plans]",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "process-tree-view": {
+    "value": "yes",
+    "quote": "Processes List, tree or grouped by app.",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "process-search": {
+    "value": "yes",
+    "quote": "Search by name, PID, path or command line",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "deep-process-inspection": {
+    "value": "yes",
+    "quote": "then inspect threads, handles, modules and wait chains.",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "finds-file-locks": {
+    "value": "yes",
+    "quote": "Drop a file or folder on the window to list the programs that hold it.",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "finds-port-owners": {
+    "value": "yes",
+    "quote": "Find the program behind a port, see who can reach it",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "network-connection-list": {
+    "value": "yes",
+    "quote": "Lists them by program; closes IPv4 TCP connections",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "disk-space-analyzer": {
+    "value": "yes",
+    "quote": "[Startup, services, installed apps] , disk usage and cleanup",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "per-core-cpu-graphs": {
+    "value": "yes",
+    "quote": "Performance CPU by core, memory, GPU engines",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "live-usage-graphs": {
+    "value": "yes",
+    "quote": "each disk and network adapter, on one shared timeline.",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "past-usage-history": {
+    "value": "yes",
+    "quote": "The RustWTM service keeps up to 7 days.",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "disk-activity-monitoring": {
+    "value": "yes",
+    "quote": "GPU engines, each disk and network adapter, on one shared timeline.",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "disk-health-readings": {
+    "value": "yes",
+    "quote": "SMART and NVMe health, where the disk reports it",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "network-adapter-monitoring": {
+    "value": "yes",
+    "quote": "each disk and network adapter, on one shared timeline.",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "gpu-monitoring": {
+    "value": "yes",
+    "quote": "Performance CPU by core, memory, GPU engines",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "temperature-sensors": {
+    "value": "yes",
+    "quote": "[Temperatures, fans and fan curves] on supported hardware",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "fan-or-power-controls": {
+    "value": "yes",
+    "quote": "[Temperatures, fans and fan curves] on supported hardware",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "manages-services": {
+    "value": "yes",
+    "quote": "[Startup, services, installed apps] , disk usage and cleanup",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "manages-startup-items": {
+    "value": "yes",
+    "quote": "[Startup, services, installed apps] , disk usage and cleanup",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "lists-installed-programs": {
+    "value": "yes",
+    "quote": "[Startup, services, installed apps] , disk usage and cleanup",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "container-monitoring": {
+    "value": "yes",
+    "quote": "[Docker containers] with alerts",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "CLI and local stdio MCP server (`wtm.exe`)",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "external-tool-integrations": {
+    "value": "yes",
+    "quote": "[Command line, MCP server for AI clients] and [Telegram reports]",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "**ZIP**: extract it and open `rustwtm.exe`. Nothing is installed.",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "No ads and no usage telemetry.",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "replaces-task-manager": {
+    "value": "yes",
+    "quote": "administrator choose RustWTM as the Windows Task Manager entry point.",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "tray-icon": {
+    "value": "yes",
+    "quote": "Desktop monitor and number icons in the tray",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "[27 languages]",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "[Ctrl+Shift+Esc] can open RustWTM",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   },
+   "saved-settings": {
+    "value": "yes",
+    "quote": "The service reads `%ProgramData%\\RustWTM\\config.toml`.",
+    "source": "https://github.com/RustWTM/RustWTM/blob/57ee02d291e16eeaf3e5e53f8c9c9c8447cf1e0f/README.md"
+   }
+  },
+  "SlyFabi/WSysMon": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "A windows task manager clone for Linux.",
+    "source": "https://github.com/SlyFabi/WSysMon/blob/7a07f3b5a8f8d6954d52d054f2de109a220cc866/README.md"
+   },
+   "task-manager-style-layout": {
+    "value": "yes",
+    "quote": "A windows task manager clone for Linux.",
+    "source": "https://github.com/SlyFabi/WSysMon/blob/7a07f3b5a8f8d6954d52d054f2de109a220cc866/README.md"
+   },
+   "gpu-monitoring": {
+    "value": "partial",
+    "quote": "Only NVIDIA GPUs using the proprietary driver are detected",
+    "source": "https://github.com/SlyFabi/WSysMon/blob/7a07f3b5a8f8d6954d52d054f2de109a220cc866/README.md",
+    "second_check": true
+   }
+  },
+  "imengyu/PCMgr": {
+   "ends-processes": {
+    "value": "yes",
+    "quote": "Process view and terminate, suspend, resuseme process.",
+    "source": "https://github.com/imengyu/PCMgr/blob/0d0918a26644706417b80f4ca82f9472d4c9728e/README.md"
+   },
+   "suspends-processes": {
+    "value": "yes",
+    "quote": "Process view and terminate, suspend, resuseme process.",
+    "source": "https://github.com/imengyu/PCMgr/blob/0d0918a26644706417b80f4ca82f9472d4c9728e/README.md"
+   },
+   "deep-process-inspection": {
+    "value": "yes",
+    "quote": "View threads, modules, handles, windows of process.",
+    "source": "https://github.com/imengyu/PCMgr/blob/0d0918a26644706417b80f4ca82f9472d4c9728e/README.md"
+   },
+   "live-usage-graphs": {
+    "value": "yes",
+    "quote": "Performance chart like windows task manager.",
+    "source": "https://github.com/imengyu/PCMgr/blob/0d0918a26644706417b80f4ca82f9472d4c9728e/README.md"
+   },
+   "manages-services": {
+    "value": "yes",
+    "quote": "Manage system services.",
+    "source": "https://github.com/imengyu/PCMgr/blob/0d0918a26644706417b80f4ca82f9472d4c9728e/README.md"
+   },
+   "task-manager-style-layout": {
+    "value": "yes",
+    "quote": "Very similar to the windows task manager.",
+    "source": "https://github.com/imengyu/PCMgr/blob/0d0918a26644706417b80f4ca82f9472d4c9728e/README.md"
+   },
+   "supports-older-windows": {
+    "value": "yes",
+    "quote": "At least in Windows7 and installed .Net Framework 4.0",
+    "source": "https://github.com/imengyu/PCMgr/blob/0d0918a26644706417b80f4ca82f9472d4c9728e/README.md"
+   },
+   "managed-app-updates": {
+    "value": "no",
+    "quote": "The author server has expired. The update function is useless.",
+    "source": "https://github.com/imengyu/PCMgr/blob/0d0918a26644706417b80f4ca82f9472d4c9728e/README.md",
+    "second_check": true
+   }
+  },
+  "Laster-dev/KTaskManager": {
+   "process-search": {
+    "value": "yes",
+    "quote": "Focus the global search bar",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "process-sorting": {
+    "value": "yes",
+    "quote": "Freeze list sorting while clicking",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "per-process-resource-usage": {
+    "value": "yes",
+    "quote": "dedicated live tab tracking real-time CPU/Memory/GPU charts, ETW File I/O",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "per-process-gpu-usage": {
+    "value": "yes",
+    "quote": "dedicated live tab tracking real-time CPU/Memory/GPU charts",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "per-process-network-usage": {
+    "value": "yes",
+    "quote": "ETW File I/O, Network & DNS activity, threads, and loaded modules.",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "deep-process-inspection": {
+    "value": "yes",
+    "quote": "Network & DNS activity, threads, and loaded modules.",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "finds-file-locks": {
+    "value": "yes",
+    "quote": "Drag & drop any locked file to instantly identify which process holds the handle",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "network-connection-list": {
+    "value": "yes",
+    "quote": "App History, Startup, Users, Details, Services, Connections, Settings & MCP",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "per-core-cpu-graphs": {
+    "value": "yes",
+    "quote": "Overall & per-logical-processor graphs, kernel times",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "live-usage-graphs": {
+    "value": "yes",
+    "quote": "Overall & per-logical-processor graphs, kernel times",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "past-usage-history": {
+    "value": "yes",
+    "quote": "CPU, memory, disk, network, GPU/NPU, and App History numbers match Windows Task Manager.",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "detailed-memory-statistics": {
+    "value": "yes",
+    "quote": "Live composition bar (in-use, modified, standby, free) + Standby List memory purge.",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "disk-activity-monitoring": {
+    "value": "yes",
+    "quote": "NVMe/SSD/HDD active time, read/write throughput, response time",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "disk-health-readings": {
+    "value": "yes",
+    "quote": "read/write throughput, response time, and SMART temperature.",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "network-adapter-monitoring": {
+    "value": "yes",
+    "quote": "Active physical & virtual adapters (Wi-Fi SSID & signal strength, Ethernet, VMware, etc.)",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "gpu-monitoring": {
+    "value": "yes",
+    "quote": "Native D3DKMT multi-engine monitoring (3D, Copy, Video Decode/Encode, Compute)",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "temperature-sensors": {
+    "value": "yes",
+    "quote": "read/write throughput, response time, and SMART temperature.",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "battery-levels": {
+    "value": "yes",
+    "quote": "Classic & BLE device list with live **battery percentage**",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "hardware-information": {
+    "value": "yes",
+    "quote": "kernel times, P-Core / E-Core topology, and EMI package power.",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "fan-or-power-controls": {
+    "value": "yes",
+    "quote": "one-click **Windows Power Plan switching** from both the Battery menu and System Tray.",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "runs-new-tasks": {
+    "value": "yes",
+    "quote": "**5-Level Run New Task**: Synced with Windows `Win + R` MRU history",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "administrator-elevation-options": {
+    "value": "yes",
+    "quote": "supporting Low, Standard, Administrator, `SYSTEM`, and `TrustedInstaller` privilege levels.",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "The same `KTaskManager.exe` supports `--summary --json`, `--performance`",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "external-tool-integrations": {
+    "value": "yes",
+    "quote": "local stdio **Model Context Protocol (MCP)** server so AI assistants can diagnose system bottlenecks",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "Drop the single portable `.exe` anywhere and run it immediately",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "does not collect, store, or upload any personal data or telemetry.",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "replaces-task-manager": {
+    "value": "yes",
+    "quote": "enable **Replace System Task Manager** in Settings to seamlessly take over",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "tray-icon": {
+    "value": "yes",
+    "quote": "from both the Battery menu and System Tray.",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "supporting **Mica**, **Mica Alt**, **Acrylic**, dark/light themes",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "dark/light themes, 8 built-in UI languages",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "| `F5` | Refresh all data immediately |",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "refresh-controls": {
+    "value": "yes",
+    "quote": "| `Space` | Pause / resume live updates |",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "graphical-rendering-options": {
+    "value": "yes",
+    "quote": "and zero-GPU software fallback for Windows Server / RDP.",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md"
+   },
+   "supports-arm64": {
+    "value": "no",
+    "quote": "**Windows Server 2016** and later (64-bit x64 only).",
+    "source": "https://github.com/Laster-dev/KTaskManager/blob/488814f4ad80f7176f1bd57b6ab01edc9a8798c1/README.md",
+    "second_check": true
+   }
+  },
+  "0FL01/win10-task-manager-on-linux": {
+   "process-search": {
+    "value": "yes",
+    "quote": "Optional search in Processes and Services: press Ctrl+F",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "customizable-columns": {
+    "value": "yes",
+    "quote": "the header menu also exposes total, dedicated and shared GPU memory.",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "per-process-resource-usage": {
+    "value": "yes",
+    "quote": "See a breakdown of resource usage by app and process",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "per-process-gpu-usage": {
+    "value": "yes",
+    "quote": "Processes includes GPU and GPU engine by default",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "per-core-cpu-graphs": {
+    "value": "yes",
+    "quote": "Monitor overall or per-thread CPU usage",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "live-usage-graphs": {
+    "value": "yes",
+    "quote": "Use hardware accelerated rendering for all the graphs",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "detailed-memory-statistics": {
+    "value": "yes",
+    "quote": "See a breakdown how the memory is being used by the system",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "disk-activity-monitoring": {
+    "value": "yes",
+    "quote": "Monitor Disk utilization and transfer rates",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "disk-health-readings": {
+    "value": "yes",
+    "quote": "EDAC memory counters and SSD remaining endurance",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "network-adapter-monitoring": {
+    "value": "yes",
+    "quote": "Monitor network utilization and transfer speeds",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "gpu-monitoring": {
+    "value": "yes",
+    "quote": "Monitor overall GPU usage, video encoder and decoder usage, memory usage and power consumption",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "battery-levels": {
+    "value": "yes",
+    "quote": "Performance's Batteries page combines UPower with readable batteries",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "hardware-information": {
+    "value": "yes",
+    "quote": "Performance → System groups software, motherboard, BIOS and hardware information",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "On native KDE Plasma 6 Wayland (source builds, native packages and AppImage)",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "the interface is written with egui and talks to Wayland/X11 directly.",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "replaces-task-manager": {
+    "value": "yes",
+    "quote": "On native KDE, Options → Keyboard Shortcuts configures Ctrl+Shift+Esc",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "task-manager-style-layout": {
+    "value": "yes",
+    "quote": "Familiar interface in the style of the Windows 10 Task Manager",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "compact-view": {
+    "value": "yes",
+    "quote": "compact \"Fewer details\" view for simple monitoring",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "Light, Dark and System themes in View → Theme",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "`msgfmt`, compiles translations",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "press Ctrl+F or choose View → Search, then Esc to",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "refresh-controls": {
+    "value": "yes",
+    "quote": "Three short startup follow-ups then restore the configured refresh interval.",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "saved-settings": {
+    "value": "yes",
+    "quote": "Settings live in `~/.config/taskmanager/config.toml`",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "graphical-rendering-options": {
+    "value": "yes",
+    "quote": "`--renderer wgpu|glow` — select the renderer; glow (OpenGL) is the default",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md"
+   },
+   "per-process-network-usage": {
+    "value": "partial",
+    "quote": "Per-process network usage counts TCP traffic of your own processes only",
+    "source": "https://github.com/0FL01/win10-task-manager-on-linux/blob/7a70b4a434d7431cdc3643ecff978b22debbbad6/README.md",
+    "second_check": true
+   }
+  },
+  "Vital-Utilities/Vital-Utilities": {
+   "ends-processes": {
+    "value": "yes",
+    "quote": "Find processes to kill faster with search",
+    "source": "https://github.com/Vital-Utilities/Vital-Utilities/blob/875e2501ce8df8583d477cec238efca40eeff363/README.md"
+   },
+   "sets-process-priority": {
+    "value": "yes",
+    "quote": "Process affinity/priority profiles",
+    "source": "https://github.com/Vital-Utilities/Vital-Utilities/blob/875e2501ce8df8583d477cec238efca40eeff363/README.md"
+   },
+   "sets-cpu-affinity": {
+    "value": "yes",
+    "quote": "Simply set audiodg to one core and all your miseries are gone!",
+    "source": "https://github.com/Vital-Utilities/Vital-Utilities/blob/875e2501ce8df8583d477cec238efca40eeff363/README.md"
+   },
+   "saved-process-rules": {
+    "value": "yes",
+    "quote": "The Profile applyer at it's current state is a watch and apply service.",
+    "source": "https://github.com/Vital-Utilities/Vital-Utilities/blob/875e2501ce8df8583d477cec238efca40eeff363/README.md"
+   },
+   "process-search": {
+    "value": "yes",
+    "quote": "Find processes to kill faster with search 🗡️ (search by pid, name, title)",
+    "source": "https://github.com/Vital-Utilities/Vital-Utilities/blob/875e2501ce8df8583d477cec238efca40eeff363/README.md"
+   },
+   "live-usage-graphs": {
+    "value": "yes",
+    "quote": "Beautiful Graphs 📈📊",
+    "source": "https://github.com/Vital-Utilities/Vital-Utilities/blob/875e2501ce8df8583d477cec238efca40eeff363/README.md"
+   },
+   "past-usage-history": {
+    "value": "yes",
+    "quote": "Persisted performance data",
+    "source": "https://github.com/Vital-Utilities/Vital-Utilities/blob/875e2501ce8df8583d477cec238efca40eeff363/README.md"
+   },
+   "administrator-elevation-options": {
+    "value": "yes",
+    "quote": "Admin privileges for VitalService.exe is not required but recommended.",
+    "source": "https://github.com/Vital-Utilities/Vital-Utilities/blob/875e2501ce8df8583d477cec238efca40eeff363/README.md"
+   },
+   "always-on-top": {
+    "value": "yes",
+    "quote": "Always On Top ensures Vital Utilities app is always above other apps",
+    "source": "https://github.com/Vital-Utilities/Vital-Utilities/blob/875e2501ce8df8583d477cec238efca40eeff363/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "Dark theme so your retina is safe.",
+    "source": "https://github.com/Vital-Utilities/Vital-Utilities/blob/875e2501ce8df8583d477cec238efca40eeff363/README.md"
+   },
+   "per-process-gpu-usage": {
+    "value": "no",
+    "quote": "Display process GPU usage in Processes Page.",
+    "source": "https://github.com/Vital-Utilities/Vital-Utilities/blob/875e2501ce8df8583d477cec238efca40eeff363/README.md",
+    "second_check": true
+   },
+   "runs-on-linux": {
+    "value": "no",
+    "quote": "Linux (Not currently supported, slowly moving towards this)",
+    "source": "https://github.com/Vital-Utilities/Vital-Utilities/blob/875e2501ce8df8583d477cec238efca40eeff363/README.md",
+    "second_check": true
+   }
+  },
+  "mihaimoga/IntelliTask": {
+   "ends-processes": {
+    "value": "yes",
+    "quote": "**Kill process**: Ends the selected process after you confirm it",
+    "source": "https://github.com/mihaimoga/IntelliTask/blob/74192e7ace1fc18d46f473a76c4d2e0bd9dd608d/README.md"
+   },
+   "ends-process-trees": {
+    "value": "yes",
+    "quote": "**Kill process tree** ends the process together with all the processes it started",
+    "source": "https://github.com/mihaimoga/IntelliTask/blob/74192e7ace1fc18d46f473a76c4d2e0bd9dd608d/README.md"
+   },
+   "kill-safeguards": {
+    "value": "yes",
+    "quote": "A critical process is never ended, and nothing is ended before you answer _Yes_.",
+    "source": "https://github.com/mihaimoga/IntelliTask/blob/74192e7ace1fc18d46f473a76c4d2e0bd9dd608d/README.md"
+   },
+   "process-search": {
+    "value": "yes",
+    "quote": "The box above the list shows only the processes in which every word",
+    "source": "https://github.com/mihaimoga/IntelliTask/blob/74192e7ace1fc18d46f473a76c4d2e0bd9dd608d/README.md"
+   },
+   "process-sorting": {
+    "value": "yes",
+    "quote": "a click on a column title sorts the list by that column",
+    "source": "https://github.com/mihaimoga/IntelliTask/blob/74192e7ace1fc18d46f473a76c4d2e0bd9dd608d/README.md"
+   },
+   "customizable-columns": {
+    "value": "yes",
+    "quote": "Right-click a column title to choose the columns",
+    "source": "https://github.com/mihaimoga/IntelliTask/blob/74192e7ace1fc18d46f473a76c4d2e0bd9dd608d/README.md"
+   },
+   "per-process-resource-usage": {
+    "value": "yes",
+    "quote": "**CPU Usage**, **Working Set**, **Private Bytes**, **Threads**, **Handles**",
+    "source": "https://github.com/mihaimoga/IntelliTask/blob/74192e7ace1fc18d46f473a76c4d2e0bd9dd608d/README.md"
+   },
+   "lists-installed-programs": {
+    "value": "yes",
+    "quote": "**Installed Programs**: Shows computer installed programs (64-bit, 32-bit and current user)",
+    "source": "https://github.com/mihaimoga/IntelliTask/blob/74192e7ace1fc18d46f473a76c4d2e0bd9dd608d/README.md"
+   },
+   "hardware-information": {
+    "value": "yes",
+    "quote": "**Device Manager**: Shows local computer devices, with a search box",
+    "source": "https://github.com/mihaimoga/IntelliTask/blob/74192e7ace1fc18d46f473a76c4d2e0bd9dd608d/README.md"
+   },
+   "administrator-elevation-options": {
+    "value": "yes",
+    "quote": "it offers to restart itself as administrator",
+    "source": "https://github.com/mihaimoga/IntelliTask/blob/74192e7ace1fc18d46f473a76c4d2e0bd9dd608d/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "allow you to run a portable or mini-portable (also called “minimalist”)",
+    "source": "https://github.com/mihaimoga/IntelliTask/blob/74192e7ace1fc18d46f473a76c4d2e0bd9dd608d/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "The `Delete` key is **Kill process**, and a double click shows the properties.",
+    "source": "https://github.com/mihaimoga/IntelliTask/blob/74192e7ace1fc18d46f473a76c4d2e0bd9dd608d/README.md"
+   },
+   "saved-settings": {
+    "value": "yes",
+    "quote": "The chosen columns and their widths are saved",
+    "source": "https://github.com/mihaimoga/IntelliTask/blob/74192e7ace1fc18d46f473a76c4d2e0bd9dd608d/README.md"
+   },
+   "sets-process-priority": {
+    "value": "no",
+    "quote": "Changing the priority of a process is still open.",
+    "source": "https://github.com/mihaimoga/IntelliTask/blob/74192e7ace1fc18d46f473a76c4d2e0bd9dd608d/README.md",
+    "second_check": true
+   },
+   "refresh-controls": {
+    "value": "no",
+    "quote": "Changing and pausing the refresh interval is still open.",
+    "source": "https://github.com/mihaimoga/IntelliTask/blob/74192e7ace1fc18d46f473a76c4d2e0bd9dd608d/README.md",
+    "second_check": true
+   }
+  },
+  "aufkrawall/taskman": {
+   "ends-processes": {
+    "value": "yes",
+    "quote": "End the selected processes (asks for confirmation; Processes/Details)",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "multi-process-actions": {
+    "value": "yes",
+    "quote": "Multi-select, search across name, publisher, PID, user",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "kill-safeguards": {
+    "value": "yes",
+    "quote": "keyboard navigation, and PID-reuse-safe destructive actions",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "sets-process-priority": {
+    "value": "yes",
+    "quote": "full-memory dumps, priority, affinity, efficiency mode",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "sets-cpu-affinity": {
+    "value": "yes",
+    "quote": "full-memory dumps, priority, affinity, efficiency mode",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "efficiency-mode": {
+    "value": "yes",
+    "quote": "affinity, efficiency mode, and UAC virtualization",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "process-tree-view": {
+    "value": "yes",
+    "quote": "plus a literal PPID tree on Details",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "process-search": {
+    "value": "yes",
+    "quote": "search across name, publisher, PID, user, image path and command line",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "process-sorting": {
+    "value": "yes",
+    "quote": "Run the row action / commit the search / sort the focused column",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "customizable-columns": {
+    "value": "yes",
+    "quote": "typed column catalog with persisted visibility/order/width",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "per-process-resource-usage": {
+    "value": "yes",
+    "quote": "with CPU, memory, GPU, network, disk I/O and disk active time sampled live",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "per-process-gpu-usage": {
+    "value": "yes",
+    "quote": "with CPU, memory, GPU, network, disk I/O and disk active time",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "per-process-network-usage": {
+    "value": "yes",
+    "quote": "per-process network comes from a real-time ETW session",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "deep-process-inspection": {
+    "value": "yes",
+    "quote": "a module inspector with guarded unload, full-memory dumps",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "per-core-cpu-graphs": {
+    "value": "yes",
+    "quote": "overall and per-logical-processor CPU graphs",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "live-usage-graphs": {
+    "value": "yes",
+    "quote": "overall and per-logical-processor CPU graphs with a cursor-anchored readout",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "disk-activity-monitoring": {
+    "value": "yes",
+    "quote": "alongside memory, per-disk, per-adapter network and per-engine GPU views",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "network-adapter-monitoring": {
+    "value": "yes",
+    "quote": "network (per-adapter with IPv4/IPv6/SSID/signal metadata)",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "gpu-monitoring": {
+    "value": "yes",
+    "quote": "and GPU with per-engine graphs",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "runs-new-tasks": {
+    "value": "yes",
+    "quote": "| Ctrl + N | Run new task |",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "administrator-elevation-options": {
+    "value": "yes",
+    "quote": "optional protected Windows service for privileged operations",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "**Portable archive:** extract `taskman-v -windows- .zip`",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "replaces-task-manager": {
+    "value": "yes",
+    "quote": "optional Task Manager replacement (IFEO)",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "task-manager-style-layout": {
+    "value": "yes",
+    "quote": "A faithful, native-feeling Windows Task Manager reimplementation in Rust",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "tray-icon": {
+    "value": "yes",
+    "quote": "Tray with close-to-tray and autostart",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "always-on-top": {
+    "value": "yes",
+    "quote": "so **Always on top**, **window position** (remembering/restoring it)",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "and light/dark themes",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "German/English localization",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "The full, localized list is always one keystroke away",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "refresh-controls": {
+    "value": "yes",
+    "quote": "Refresh data (also refreshes tab-local caches while paused)",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "saved-settings": {
+    "value": "yes",
+    "quote": "repository keep the short name `taskman`, so updates and settings carry over",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "graphical-rendering-options": {
+    "value": "yes",
+    "quote": "Pin one compiled renderer backend",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md"
+   },
+   "runs-on-linux": {
+    "value": "partial",
+    "quote": "Linux/macOS platform backends exist in the tree but are secondary",
+    "source": "https://github.com/aufkrawall/taskman/blob/2c1667a3efaa9111b49d22eb0a6786bfc31ab6a4/README.md",
+    "second_check": true
+   }
+  },
+  "neozeed/nt31taskman": {
+   "ends-processes": {
+    "value": "yes",
+    "quote": "End Process forcibly terminates the selected process.",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "kill-safeguards": {
+    "value": "yes",
+    "quote": "Asks for confirmation, showing the name and PID, with **No** selected by default.",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "sets-process-priority": {
+    "value": "yes",
+    "quote": "**Process → Set Priority** (also on right-click)",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "process-sorting": {
+    "value": "yes",
+    "quote": "Click a column heading to sort. Click it again to reverse the order.",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "customizable-columns": {
+    "value": "yes",
+    "quote": "optional columns under **View → Process Columns**",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "per-process-resource-usage": {
+    "value": "yes",
+    "quote": "Sampled CPU percentage, normalized across the machine's processors",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "per-core-cpu-graphs": {
+    "value": "yes",
+    "quote": "**One history graph per processor**, selected automatically on multiprocessor machines.",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "live-usage-graphs": {
+    "value": "yes",
+    "quote": "Scrolling **CPU usage history** on a black grid.",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "detailed-memory-statistics": {
+    "value": "yes",
+    "quote": "Physical memory, commit charge, and paged/nonpaged kernel pool figures.",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "runs-new-tasks": {
+    "value": "yes",
+    "quote": "**File → Run…:** enter an executable and its arguments.",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "Approximately 50 KB of executable. No installer.",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "supports-older-windows": {
+    "value": "yes",
+    "quote": "native x86 performance monitor and process manager for Windows NT 3.1 and 3.5.",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "replaces-task-manager": {
+    "value": "yes",
+    "quote": "makes Program Manager start NTPERF3X hidden at logon instead of its Task List",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "task-manager-style-layout": {
+    "value": "yes",
+    "quote": "It brings an NT 4-inspired Processes and Performance interface to the older system",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "always-on-top": {
+    "value": "yes",
+    "quote": "Pause, manual refresh, and always-on-top.",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Click Processes / Performance, or press **Ctrl+Tab**",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   },
+   "refresh-controls": {
+    "value": "yes",
+    "quote": "A **180-sample history**, with 0.5, 1, or 2-second updates.",
+    "source": "https://github.com/neozeed/nt31taskman/blob/3911917e66e0a0709815e9c78813b607f8878c8d/README.md"
+   }
+  },
+  "sabaoongfx/Open-Task-Manager": {
+   "ends-processes": {
+    "value": "yes",
+    "quote": "Ending a task calls a second command, `kill_process`, with a PID.",
+    "source": "https://github.com/sabaoongfx/Open-Task-Manager/blob/d30ddb8d8ea14019da498fc6edf30f36fbe9f53d/README.md"
+   },
+   "per-process-resource-usage": {
+    "value": "yes",
+    "quote": "how much CPU, memory and disk each one uses",
+    "source": "https://github.com/sabaoongfx/Open-Task-Manager/blob/d30ddb8d8ea14019da498fc6edf30f36fbe9f53d/README.md"
+   },
+   "disk-space-analyzer": {
+    "value": "yes",
+    "quote": "Disk usage tab: folder tree, extension list, cushion treemap",
+    "source": "https://github.com/sabaoongfx/Open-Task-Manager/blob/d30ddb8d8ea14019da498fc6edf30f36fbe9f53d/README.md"
+   },
+   "live-usage-graphs": {
+    "value": "yes",
+    "quote": "a live rolling history of system-wide CPU, memory, disk and network activity.",
+    "source": "https://github.com/sabaoongfx/Open-Task-Manager/blob/d30ddb8d8ea14019da498fc6edf30f36fbe9f53d/README.md"
+   },
+   "disk-activity-monitoring": {
+    "value": "yes",
+    "quote": "Computes per-process disk I/O rate and system-wide network throughput",
+    "source": "https://github.com/sabaoongfx/Open-Task-Manager/blob/d30ddb8d8ea14019da498fc6edf30f36fbe9f53d/README.md"
+   },
+   "network-adapter-monitoring": {
+    "value": "yes",
+    "quote": "per-process disk I/O rate and system-wide network throughput",
+    "source": "https://github.com/sabaoongfx/Open-Task-Manager/blob/d30ddb8d8ea14019da498fc6edf30f36fbe9f53d/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "the same eight tabs in a terminal UI, for SSH sessions, servers",
+    "source": "https://github.com/sabaoongfx/Open-Task-Manager/blob/d30ddb8d8ea14019da498fc6edf30f36fbe9f53d/README.md"
+   },
+   "managed-app-updates": {
+    "value": "yes",
+    "quote": "so Linux users get the update through their package manager.",
+    "source": "https://github.com/sabaoongfx/Open-Task-Manager/blob/d30ddb8d8ea14019da498fc6edf30f36fbe9f53d/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "No telemetry, no background service.",
+    "source": "https://github.com/sabaoongfx/Open-Task-Manager/blob/d30ddb8d8ea14019da498fc6edf30f36fbe9f53d/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "rebuilt with Tauri and Rust instead of Electron, for Linux, Windows and macOS.",
+    "source": "https://github.com/sabaoongfx/Open-Task-Manager/blob/d30ddb8d8ea14019da498fc6edf30f36fbe9f53d/README.md"
+   },
+   "task-manager-style-layout": {
+    "value": "yes",
+    "quote": "the Windows&nbsp;11 Task Manager layout",
+    "source": "https://github.com/sabaoongfx/Open-Task-Manager/blob/d30ddb8d8ea14019da498fc6edf30f36fbe9f53d/README.md"
+   }
+  },
+  "Angina830/rustmgr": {
+   "ends-processes": {
+    "value": "yes",
+    "quote": "End task, end process tree, suspend / resume, priority, CPU affinity",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "ends-process-trees": {
+    "value": "yes",
+    "quote": "End task, end process tree, suspend / resume",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "kill-safeguards": {
+    "value": "yes",
+    "quote": "per-connection sibling `rustmgr.exe` verification, critical system process protection",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "suspends-processes": {
+    "value": "yes",
+    "quote": "end process tree, suspend / resume, priority",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "sets-process-priority": {
+    "value": "yes",
+    "quote": "suspend / resume, priority, CPU affinity",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "sets-cpu-affinity": {
+    "value": "yes",
+    "quote": "priority, CPU affinity, Efficiency Mode (EcoQoS)",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "efficiency-mode": {
+    "value": "yes",
+    "quote": "CPU affinity, Efficiency Mode (EcoQoS)",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "process-tree-view": {
+    "value": "yes",
+    "quote": "Grouped (Apps / Background / Windows), flat and PPID-tree views",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "process-search": {
+    "value": "yes",
+    "quote": "fuzzy search (name, PID, description)",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "process-sorting": {
+    "value": "yes",
+    "quote": "resizable columns; sorting; fuzzy search",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "per-process-resource-usage": {
+    "value": "yes",
+    "quote": "per-process CPU / memory / disk / GPU",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "per-process-gpu-usage": {
+    "value": "yes",
+    "quote": "per-process CPU / memory / disk / GPU",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "deep-process-inspection": {
+    "value": "yes",
+    "quote": "6-tab side drawer (`Overview`, `Threads`, `Modules`, `Network`, `Handles`, `Memory`)",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "flags-suspicious-processes": {
+    "value": "yes",
+    "quote": "`RWX` and unbacked executable highlighting",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "finds-file-locks": {
+    "value": "yes",
+    "quote": "**\"Who locks this file?\"** (`Ctrl+Shift+L`, Restart Manager + handle scan)",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "finds-port-owners": {
+    "value": "yes",
+    "quote": "plus `:PORT` / `port:PORT` socket lookup",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "network-connection-list": {
+    "value": "yes",
+    "quote": "IPv4/IPv6 TCP & UDP sockets",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "per-core-cpu-graphs": {
+    "value": "yes",
+    "quote": "live 60-second charts for CPU (overall and per core)",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "live-usage-graphs": {
+    "value": "yes",
+    "quote": "live 60-second charts for CPU (overall and per core), memory",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "past-usage-history": {
+    "value": "yes",
+    "quote": "**App history, Startup apps, Users, Details, Services** tabs",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "detailed-memory-statistics": {
+    "value": "yes",
+    "quote": "`telemetry_memory` (RAM, commit, pools)",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "disk-activity-monitoring": {
+    "value": "yes",
+    "quote": "memory, every physical disk, every network adapter and multi-GPU adapters",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "network-adapter-monitoring": {
+    "value": "yes",
+    "quote": "every physical disk, every network adapter",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "gpu-monitoring": {
+    "value": "yes",
+    "quote": "multi-GPU adapters (DXGI + PDH 3D / copy / video / compute engines, dedicated and shared VRAM)",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "manages-services": {
+    "value": "yes",
+    "quote": "with start / stop / restart for services",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "manages-startup-items": {
+    "value": "yes",
+    "quote": "enable / disable for startup entries",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "runs-new-tasks": {
+    "value": "yes",
+    "quote": "Run new task, always on top, compact \"Fewer details\" mode",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "administrator-elevation-options": {
+    "value": "yes",
+    "quote": "one-click **UAC elevation button / Admin badge**",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "**Portable ZIP**: [Download `rustmgr-v1.3.0-windows-x64.zip`] — Extract anywhere and run `rustmgr.exe`",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "managed-app-updates": {
+    "value": "yes",
+    "quote": "scoop bucket add angina830 https://github.com/Angina830/scoop-bucket",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "**MIT, zero telemetry**",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "replaces-task-manager": {
+    "value": "yes",
+    "quote": "Optional, cleanly reversible `taskmgr.exe` (`Ctrl+Shift+Esc` / `Ctrl+Alt+Del`) replacement",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "task-manager-style-layout": {
+    "value": "yes",
+    "quote": "**App history, Startup apps, Users, Details, Services** tabs",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "always-on-top": {
+    "value": "yes",
+    "quote": "Run new task, always on top",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "compact-view": {
+    "value": "yes",
+    "quote": "compact \"Fewer details\" mode",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "**Themes**: Strict UI and Task Manager+, each in Dark and Light.",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "**Languages**: English and Russian.",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "**\"Who locks this file?\"** (`Ctrl+Shift+L`, Restart Manager + handle scan)",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   },
+   "refresh-controls": {
+    "value": "yes",
+    "quote": "plus an **Eco 1 FPS charts** mode in **Settings -> Telemetry**",
+    "source": "https://github.com/Angina830/rustmgr/blob/dc2e85e0fdc146355b7acd350718163113222312/README.md"
+   }
+  }
+ }
+}

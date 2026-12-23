@@ -9,12 +9,12 @@ join a project before starting another. Decisions and their dates: [MEMORY.md](M
   `dist/catalog.json`, each project counted once).
 - Facts are refreshed and the site is deployed every day by `.github/workflows/site.yml`.
 - The home page filters by category, main language (Rust included) and last update.
-- Ten pages compare the features that the projects announce, with their words and sources.
+- 137 pages compare the features that the projects announce, with their words and sources.
 - New projects are found by `scripts/scan.py`, run weekly by the owner.
 
 ## Left
 
-- Extend the feature tables to the pages with 10 projects or more (owner, 2026-12-23), and show them to the owner before publishing.
+- Decide when to refresh the feature tables (`scripts/features.py`, about $0.60 a page): a project added later is shown as not read.
 - Check by hand the 12 Claude Code projects that `scan.py write` reports.
 - Finish the 113 name searches that GitHub's limit stopped; the weekly run does them. Projects for products the model does not
   know yet (Grok Bot, OpenAI Skydive) wait.

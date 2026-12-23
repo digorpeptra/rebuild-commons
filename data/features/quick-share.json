@@ -1,0 +1,1808 @@
+{
+ "software": "Quick Share",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "works-with-android-quick-share",
+   "name": "Works with Android Quick Share",
+   "group": "Compatibility"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Compatibility"
+  },
+  {
+   "id": "runs-on-macos",
+   "name": "Runs on macOS",
+   "group": "Compatibility"
+  },
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Compatibility"
+  },
+  {
+   "id": "works-with-iphone",
+   "name": "Works with iPhone",
+   "group": "Compatibility"
+  },
+  {
+   "id": "works-with-windows-quick-share",
+   "name": "Works with Windows Quick Share",
+   "group": "Compatibility"
+  },
+  {
+   "id": "works-with-airdrop",
+   "name": "Works with AirDrop",
+   "group": "Compatibility"
+  },
+  {
+   "id": "no-phone-app-needed",
+   "name": "No phone app needed",
+   "group": "Compatibility"
+  },
+  {
+   "id": "transfers-through-a-browser",
+   "name": "Transfers through a browser",
+   "group": "Compatibility"
+  },
+  {
+   "id": "no-account-needed",
+   "name": "No account needed",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "no-cloud-server-needed",
+   "name": "No cloud server needed",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "encrypted-transfers",
+   "name": "Encrypted transfers",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "approval-before-receiving",
+   "name": "Approval before receiving",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "pin-code-check",
+   "name": "PIN code check",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "finds-devices-on-network",
+   "name": "Finds devices on network",
+   "group": "Connections"
+  },
+  {
+   "id": "works-over-local-network",
+   "name": "Works over local network",
+   "group": "Connections"
+  },
+  {
+   "id": "works-without-internet",
+   "name": "Works without internet",
+   "group": "Connections"
+  },
+  {
+   "id": "works-without-shared-network",
+   "name": "Works without shared network",
+   "group": "Connections"
+  },
+  {
+   "id": "sends-over-the-internet",
+   "name": "Sends over the internet",
+   "group": "Connections"
+  },
+  {
+   "id": "finds-devices-by-bluetooth",
+   "name": "Finds devices by Bluetooth",
+   "group": "Connections"
+  },
+  {
+   "id": "transfers-over-bluetooth",
+   "name": "Transfers over Bluetooth",
+   "group": "Connections"
+  },
+  {
+   "id": "qr-code-connection",
+   "name": "QR code connection",
+   "group": "Connections"
+  },
+  {
+   "id": "visibility-controls",
+   "name": "Visibility controls",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "remembers-trusted-devices",
+   "name": "Remembers trusted devices",
+   "group": "Connections"
+  },
+  {
+   "id": "auto-accepts-incoming-files",
+   "name": "Auto-accepts incoming files",
+   "group": "Sending and receiving"
+  },
+  {
+   "id": "sends-multiple-files",
+   "name": "Sends multiple files",
+   "group": "Sending and receiving"
+  },
+  {
+   "id": "sends-whole-folders",
+   "name": "Sends whole folders",
+   "group": "Sending and receiving"
+  },
+  {
+   "id": "sends-text-or-links",
+   "name": "Sends text or links",
+   "group": "Sending and receiving"
+  },
+  {
+   "id": "shares-clipboard-contents",
+   "name": "Shares clipboard contents",
+   "group": "Sending and receiving"
+  },
+  {
+   "id": "shares-wi-fi-passwords",
+   "name": "Shares Wi-Fi passwords",
+   "group": "Sending and receiving"
+  },
+  {
+   "id": "right-click-send",
+   "name": "Right-click send",
+   "group": "System integration"
+  },
+  {
+   "id": "share-menu-sending",
+   "name": "Share menu sending",
+   "group": "System integration"
+  },
+  {
+   "id": "drag-and-drop",
+   "name": "Drag and drop",
+   "group": "System integration"
+  },
+  {
+   "id": "runs-in-the-background",
+   "name": "Runs in the background",
+   "group": "System integration"
+  },
+  {
+   "id": "incoming-transfer-notifications",
+   "name": "Incoming transfer notifications",
+   "group": "System integration"
+  },
+  {
+   "id": "shows-transfer-progress",
+   "name": "Shows transfer progress",
+   "group": "Sending and receiving"
+  },
+  {
+   "id": "handles-interrupted-transfers",
+   "name": "Handles interrupted transfers",
+   "group": "Sending and receiving"
+  },
+  {
+   "id": "chooses-download-folder",
+   "name": "Chooses download folder",
+   "group": "Sending and receiving"
+  },
+  {
+   "id": "keeps-transfer-history",
+   "name": "Keeps transfer history",
+   "group": "Sending and receiving"
+  },
+  {
+   "id": "keeps-device-awake",
+   "name": "Keeps device awake",
+   "group": "System integration"
+  },
+  {
+   "id": "custom-device-name",
+   "name": "Custom device name",
+   "group": "Connections"
+  },
+  {
+   "id": "manual-network-settings",
+   "name": "Manual network settings",
+   "group": "Connections"
+  },
+  {
+   "id": "signs-in-with-google",
+   "name": "Signs in with Google",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "private-own-device-sharing",
+   "name": "Private own-device sharing",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "blocks-unsafe-file-paths",
+   "name": "Blocks unsafe file paths",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "handles-phone-photo-formats",
+   "name": "Handles phone photo formats",
+   "group": "Sending and receiving"
+  },
+  {
+   "id": "browses-phone-files",
+   "name": "Browses phone files",
+   "group": "Sending and receiving"
+  },
+  {
+   "id": "previews-received-media",
+   "name": "Previews received media",
+   "group": "Sending and receiving"
+  },
+  {
+   "id": "translated-interface",
+   "name": "Translated interface",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "dark-theme-interface",
+   "name": "Dark theme interface",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "portable-version",
+   "name": "Portable version",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "package-manager-installs",
+   "name": "Package manager installs",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "app-update-options",
+   "name": "App update options",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "installable-web-app",
+   "name": "Installable web app",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "self-hostable-server",
+   "name": "Self-hostable server",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "command-line-or-api",
+   "name": "Command line or API",
+   "group": "System integration"
+  },
+  {
+   "id": "troubleshooting-tools",
+   "name": "Troubleshooting tools",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "free-cloud-storage",
+   "name": "Free cloud storage",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "offers-ai-tools",
+   "name": "Offers AI tools",
+   "group": "Interface and setup"
+  }
+ ],
+ "answers": {
+  "localsend/localsend": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "| Windows | 10 | The last version to support Windows 7 is v1.15.4. |",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "| macOS | 11 Big Sur | Use OpenCore Legacy Patcher 2.0.2",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "On macOS and Linux, install the CLI with [Homebrew]",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "works-with-iphone": {
+    "value": "yes",
+    "quote": "| iOS | 13.0 | The last version to support iOS 12 is v1.17.0.",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "no-cloud-server-needed": {
+    "value": "yes",
+    "quote": "LocalSend doesn't require an internet connection or third-party servers",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "encrypted-transfers": {
+    "value": "yes",
+    "quote": "All data is sent securely over HTTPS",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "finds-devices-on-network": {
+    "value": "yes",
+    "quote": "The command opens the discovered-device list; select the destination interactively",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "works-over-local-network": {
+    "value": "yes",
+    "quote": "share files and messages with nearby devices over your local network",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "works-without-internet": {
+    "value": "yes",
+    "quote": "over your local network without needing an internet connection",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "sends-multiple-files": {
+    "value": "yes",
+    "quote": "Use the `send` command with one or more files, directories, or a mixture of both",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "sends-whole-folders": {
+    "value": "yes",
+    "quote": "Directories are collected recursively. Their selected root names and nested paths are preserved on the receiver.",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "sends-text-or-links": {
+    "value": "yes",
+    "quote": "securely share files and messages with nearby devices",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "share-menu-sending": {
+    "value": "yes",
+    "quote": "Sharing from other apps requires iOS 14 or later.",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "runs-in-the-background": {
+    "value": "yes",
+    "quote": "To start the app hidden (only in tray), use the `--hidden` flag",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "custom-device-name": {
+    "value": "yes",
+    "quote": "To select the destination without an interactive device list, pass its exact alias",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "manual-network-settings": {
+    "value": "yes",
+    "quote": "Use manual sending to enter the receiver's IP address directly.",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "You can help translate LocalSend into other languages",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "Create a file named `settings.json` located in the same directory as the executable.",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "package-manager-installs": {
+    "value": "yes",
+    "quote": "It is recommended to download the app either from an app store or from a package manager",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "command-line-or-api": {
+    "value": "yes",
+    "quote": "The LocalSend CLI is a terminal client built on LocalSend Protocol v2.",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   },
+   "troubleshooting-tools": {
+    "value": "yes",
+    "quote": "if you are having trouble sending or receiving files, you may need to configure your firewall",
+    "source": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/README.md"
+   }
+  },
+  "SnapDrop/snapdrop": {
+   "transfers-through-a-browser": {
+    "value": "yes",
+    "quote": "local file sharing in your browser.",
+    "source": "https://github.com/SnapDrop/snapdrop/blob/b8b78cc22a672fd7c442f5a4866a8d9b0c05362e/README.md"
+   },
+   "works-over-local-network": {
+    "value": "yes",
+    "quote": "sharing files between devices in the same network",
+    "source": "https://github.com/SnapDrop/snapdrop/blob/b8b78cc22a672fd7c442f5a4866a8d9b0c05362e/README.md"
+   },
+   "no-account-needed": {
+    "value": "yes",
+    "quote": "anonymous up- & downloads",
+    "source": "https://github.com/SnapDrop/snapdrop/blob/b8b78cc22a672fd7c442f5a4866a8d9b0c05362e/README.md"
+   },
+   "encrypted-transfers": {
+    "value": "yes",
+    "quote": "end-to-end encryption",
+    "source": "https://github.com/SnapDrop/snapdrop/blob/b8b78cc22a672fd7c442f5a4866a8d9b0c05362e/README.md"
+   },
+   "installable-web-app": {
+    "value": "yes",
+    "quote": "[Progressive Web App]",
+    "source": "https://github.com/SnapDrop/snapdrop/blob/b8b78cc22a672fd7c442f5a4866a8d9b0c05362e/README.md"
+   },
+   "self-hostable-server": {
+    "value": "yes",
+    "quote": "You can [host your own instance with Docker]",
+    "source": "https://github.com/SnapDrop/snapdrop/blob/b8b78cc22a672fd7c442f5a4866a8d9b0c05362e/README.md"
+   },
+   "free-cloud-storage": {
+    "value": "yes",
+    "quote": "up to 40GB storage for free users",
+    "source": "https://github.com/SnapDrop/snapdrop/blob/b8b78cc22a672fd7c442f5a4866a8d9b0c05362e/README.md"
+   },
+   "offers-ai-tools": {
+    "value": "yes",
+    "quote": "integrated AI tools for signed-up users",
+    "source": "https://github.com/SnapDrop/snapdrop/blob/b8b78cc22a672fd7c442f5a4866a8d9b0c05362e/README.md"
+   }
+  },
+  "schlagmichdoch/PairDrop": {
+   "works-with-iphone": {
+    "value": "yes",
+    "quote": "Share photos in original quality with friends using Android and iOS?",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Share private files peer-to-peer between Linux systems?",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "[Send files directly from the context menu on Windows]",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "no-phone-app-needed": {
+    "value": "yes",
+    "quote": "Works on all devices with a modern web-browser.",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "transfers-through-a-browser": {
+    "value": "yes",
+    "quote": "Local file sharing in your web browser .",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "approval-before-receiving": {
+    "value": "yes",
+    "quote": "Files are transferred after a request is accepted.",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "finds-devices-on-network": {
+    "value": "yes",
+    "quote": "Devices from the local network, in the same public room, or previously paired are shown.",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "works-over-local-network": {
+    "value": "yes",
+    "quote": "File sharing on your local network that works on all platforms.",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "works-without-shared-network": {
+    "value": "yes",
+    "quote": "Paired devices always find each other via shared secrets independently of their local network.",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "sends-over-the-internet": {
+    "value": "yes",
+    "quote": "Transfer files over the Internet between paired devices or by entering temporary public rooms.",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "qr-code-connection": {
+    "value": "yes",
+    "quote": "Pair devices via a 6-digit code or a QR-Code.",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "remembers-trusted-devices": {
+    "value": "yes",
+    "quote": "Pairing is persistent. You find your devices even after reopening PairDrop.",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "sends-multiple-files": {
+    "value": "yes",
+    "quote": "Multiple files are transferred at once with an overall progress indicator.",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "sends-text-or-links": {
+    "value": "yes",
+    "quote": "Send images, documents or text via peer-to-peer connection",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "right-click-send": {
+    "value": "yes",
+    "quote": "[Send files directly from the context menu on Windows]",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "share-menu-sending": {
+    "value": "yes",
+    "quote": "[Send directly from the \"Share\" menu on Android]",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "shows-transfer-progress": {
+    "value": "yes",
+    "quote": "Multiple files are transferred at once with an overall progress indicator.",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "keeps-device-awake": {
+    "value": "yes",
+    "quote": "[Prevent devices from sleeping on file transfer]",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "custom-device-name": {
+    "value": "yes",
+    "quote": "Change your display name to easily differentiate your devices.",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "handles-phone-photo-formats": {
+    "value": "yes",
+    "quote": "[heic2any] HEIC/HEIF to PNG/GIF/JPEG",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "previews-received-media": {
+    "value": "yes",
+    "quote": "[Video and audio preview]",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "Translate PairDrop on [Hosted Weblate]",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "dark-theme-interface": {
+    "value": "yes",
+    "quote": "Switch theme back to auto/system after dark or light mode is on",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "installable-web-app": {
+    "value": "yes",
+    "quote": "[Progressive web app (PWA)] unified functionality",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "self-hostable-server": {
+    "value": "yes",
+    "quote": "[Host your own instance with Docker or Node.js]",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   },
+   "command-line-or-api": {
+    "value": "yes",
+    "quote": "[Send directly via the command-line interface]",
+    "source": "https://github.com/schlagmichdoch/PairDrop/blob/bd8ccc29718d07d9c80a218e52cab30a1b135160/README.md"
+   }
+  },
+  "grishka/NearDrop": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "partial implementation of [Google's Nearby Share] /Quick Share for macOS.",
+    "source": "https://github.com/grishka/NearDrop/blob/add655c6c5a40b9ba03c0329b598f2817185f5a9/README.md"
+   },
+   "works-over-local-network": {
+    "value": "yes",
+    "quote": "Your Android device and your Mac need to be on the same network for this app to work.",
+    "source": "https://github.com/grishka/NearDrop/blob/add655c6c5a40b9ba03c0329b598f2817185f5a9/README.md"
+   },
+   "qr-code-connection": {
+    "value": "yes",
+    "quote": "you scan the QR code generated by NearDrop to make everything happen automatically.",
+    "source": "https://github.com/grishka/NearDrop/blob/add655c6c5a40b9ba03c0329b598f2817185f5a9/README.md"
+   },
+   "pin-code-check": {
+    "value": "yes",
+    "quote": "the Android device displays a PIN code",
+    "source": "https://github.com/grishka/NearDrop/blob/add655c6c5a40b9ba03c0329b598f2817185f5a9/README.md"
+   },
+   "share-menu-sending": {
+    "value": "yes",
+    "quote": "Right-click a file in Finder, select Share, then select NearDrop.",
+    "source": "https://github.com/grishka/NearDrop/blob/add655c6c5a40b9ba03c0329b598f2817185f5a9/README.md"
+   },
+   "right-click-send": {
+    "value": "yes",
+    "quote": "Right-click a file in Finder, select Share, then select NearDrop.",
+    "source": "https://github.com/grishka/NearDrop/blob/add655c6c5a40b9ba03c0329b598f2817185f5a9/README.md"
+   },
+   "sends-text-or-links": {
+    "value": "yes",
+    "quote": "#### How do I send links? From the menu bar: File -> Share -> NearDrop.",
+    "source": "https://github.com/grishka/NearDrop/blob/add655c6c5a40b9ba03c0329b598f2817185f5a9/README.md"
+   },
+   "runs-in-the-background": {
+    "value": "yes",
+    "quote": "The app lives in your menu bar and saves files to your downloads folder.",
+    "source": "https://github.com/grishka/NearDrop/blob/add655c6c5a40b9ba03c0329b598f2817185f5a9/README.md"
+   },
+   "incoming-transfer-notifications": {
+    "value": "yes",
+    "quote": "The notification may also sometimes (rarely) end up in the notification center without being shown as a popup first",
+    "source": "https://github.com/grishka/NearDrop/blob/add655c6c5a40b9ba03c0329b598f2817185f5a9/README.md"
+   },
+   "package-manager-installs": {
+    "value": "yes",
+    "quote": "brew install grishka/grishka/neardrop",
+    "source": "https://github.com/grishka/NearDrop/blob/add655c6c5a40b9ba03c0329b598f2817185f5a9/README.md"
+   },
+   "works-with-android-quick-share": {
+    "value": "partial",
+    "quote": "**NearDrop** is a partial implementation of [Google's Nearby Share] /Quick Share for macOS.",
+    "source": "https://github.com/grishka/NearDrop/blob/add655c6c5a40b9ba03c0329b598f2817185f5a9/README.md",
+    "second_check": true
+   },
+   "works-without-shared-network": {
+    "value": "no",
+    "quote": "**Wi-Fi LAN only**. Your Android device and your Mac need to be on the same network",
+    "source": "https://github.com/grishka/NearDrop/blob/add655c6c5a40b9ba03c0329b598f2817185f5a9/README.md",
+    "second_check": true
+   },
+   "sends-over-the-internet": {
+    "value": "no",
+    "quote": "**Wi-Fi LAN only**. Your Android device and your Mac need to be on the same network",
+    "source": "https://github.com/grishka/NearDrop/blob/add655c6c5a40b9ba03c0329b598f2817185f5a9/README.md",
+    "second_check": true
+   },
+   "transfers-over-bluetooth": {
+    "value": "no",
+    "quote": "Bluetooth needs further reverse engineering.",
+    "source": "https://github.com/grishka/NearDrop/blob/add655c6c5a40b9ba03c0329b598f2817185f5a9/README.md",
+    "second_check": true
+   },
+   "visibility-controls": {
+    "value": "no",
+    "quote": "**Visible to everyone on your network at all times** while the app is running.",
+    "source": "https://github.com/grishka/NearDrop/blob/add655c6c5a40b9ba03c0329b598f2817185f5a9/README.md",
+    "second_check": true
+   }
+  },
+  "Martichou/rquickshare": {
+   "works-with-android-quick-share": {
+    "value": "yes",
+    "quote": "NearbyShare/QuickShare for Linux and MacOS",
+    "source": "https://github.com/Martichou/rquickshare/blob/378d8ae969941bee4bf60ad34ac9cf8bb7005eb7/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "NearbyShare/QuickShare for Linux and MacOS",
+    "source": "https://github.com/Martichou/rquickshare/blob/378d8ae969941bee4bf60ad34ac9cf8bb7005eb7/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "NearbyShare/QuickShare for Linux and MacOS",
+    "source": "https://github.com/Martichou/rquickshare/blob/378d8ae969941bee4bf60ad34ac9cf8bb7005eb7/README.md"
+   },
+   "works-over-local-network": {
+    "value": "yes",
+    "quote": "Your devices need to be on the same network for this app to work.",
+    "source": "https://github.com/Martichou/rquickshare/blob/378d8ae969941bee4bf60ad34ac9cf8bb7005eb7/README.md"
+   },
+   "finds-devices-on-network": {
+    "value": "yes",
+    "quote": "mDNS communication should be allowed on the network",
+    "source": "https://github.com/Martichou/rquickshare/blob/378d8ae969941bee4bf60ad34ac9cf8bb7005eb7/README.md"
+   },
+   "finds-devices-by-bluetooth": {
+    "value": "yes",
+    "quote": "broadcast a bluetooth advertisement so that Android will then make its mDNS available.",
+    "source": "https://github.com/Martichou/rquickshare/blob/378d8ae969941bee4bf60ad34ac9cf8bb7005eb7/README.md"
+   },
+   "runs-in-the-background": {
+    "value": "yes",
+    "quote": "the app won't stop and instead is still running and accessible via the system tray icon.",
+    "source": "https://github.com/Martichou/rquickshare/blob/378d8ae969941bee4bf60ad34ac9cf8bb7005eb7/README.md"
+   },
+   "manual-network-settings": {
+    "value": "yes",
+    "quote": "you may want to configure a static port to allow it in your firewall.",
+    "source": "https://github.com/Martichou/rquickshare/blob/378d8ae969941bee4bf60ad34ac9cf8bb7005eb7/README.md"
+   },
+   "package-manager-installs": {
+    "value": "yes",
+    "quote": "For Arch Linux, you can install it from the AUR by using an AUR helper like yay",
+    "source": "https://github.com/Martichou/rquickshare/blob/378d8ae969941bee4bf60ad34ac9cf8bb7005eb7/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "There's no installation needed, you simply have to give it the executable permission",
+    "source": "https://github.com/Martichou/rquickshare/blob/378d8ae969941bee4bf60ad34ac9cf8bb7005eb7/README.md"
+   },
+   "works-without-shared-network": {
+    "value": "no",
+    "quote": "**Wi-Fi LAN only**. Your devices need to be on the same network for this app to work.",
+    "source": "https://github.com/Martichou/rquickshare/blob/378d8ae969941bee4bf60ad34ac9cf8bb7005eb7/README.md",
+    "second_check": true
+   },
+   "sends-over-the-internet": {
+    "value": "no",
+    "quote": "**Wi-Fi LAN only**. Your devices need to be on the same network for this app to work.",
+    "source": "https://github.com/Martichou/rquickshare/blob/378d8ae969941bee4bf60ad34ac9cf8bb7005eb7/README.md",
+    "second_check": true
+   }
+  },
+  "nozwock/packet": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Nightly Flatpak builds are available from [here][nightly-build].",
+    "source": "https://github.com/nozwock/packet/blob/1e9fc400020b6fcdbae6ed586872a8d17b6fde26/README.md"
+   },
+   "works-over-local-network": {
+    "value": "yes",
+    "quote": "the devices to be connected to a Wi-Fi network with mDNS.",
+    "source": "https://github.com/nozwock/packet/blob/1e9fc400020b6fcdbae6ed586872a8d17b6fde26/README.md"
+   },
+   "finds-devices-on-network": {
+    "value": "yes",
+    "quote": "the devices to be connected to a Wi-Fi network with mDNS.",
+    "source": "https://github.com/nozwock/packet/blob/1e9fc400020b6fcdbae6ed586872a8d17b6fde26/README.md"
+   },
+   "sends-multiple-files": {
+    "value": "yes",
+    "quote": "lets you send and receive files wirelessly from Android devices",
+    "source": "https://github.com/nozwock/packet/blob/1e9fc400020b6fcdbae6ed586872a8d17b6fde26/README.md"
+   },
+   "manual-network-settings": {
+    "value": "yes",
+    "quote": "Enable *Static Port* in Preferences and allow it through the firewall.",
+    "source": "https://github.com/nozwock/packet/blob/1e9fc400020b6fcdbae6ed586872a8d17b6fde26/README.md"
+   },
+   "chooses-download-folder": {
+    "value": "yes",
+    "quote": "To set a permanent downloads folder, grant access in advance using Flatseal",
+    "source": "https://github.com/nozwock/packet/blob/1e9fc400020b6fcdbae6ed586872a8d17b6fde26/README.md"
+   },
+   "custom-device-name": {
+    "value": "yes",
+    "quote": "currently providing read-only configured device name and read/write device visibility",
+    "source": "https://github.com/nozwock/packet/blob/1e9fc400020b6fcdbae6ed586872a8d17b6fde26/README.md"
+   },
+   "visibility-controls": {
+    "value": "yes",
+    "quote": "read-only configured device name and read/write device visibility",
+    "source": "https://github.com/nozwock/packet/blob/1e9fc400020b6fcdbae6ed586872a8d17b6fde26/README.md"
+   },
+   "command-line-or-api": {
+    "value": "yes",
+    "quote": "Packet exposes a session D-Bus interface for external integrations",
+    "source": "https://github.com/nozwock/packet/blob/1e9fc400020b6fcdbae6ed586872a8d17b6fde26/README.md"
+   },
+   "package-manager-installs": {
+    "value": "yes",
+    "quote": "Third-party packages are also available on the [AUR] and [nixpkgs].",
+    "source": "https://github.com/nozwock/packet/blob/1e9fc400020b6fcdbae6ed586872a8d17b6fde26/README.md"
+   },
+   "right-click-send": {
+    "value": "yes",
+    "quote": "if you're sending files (via the Nautilus plugin)",
+    "source": "https://github.com/nozwock/packet/blob/1e9fc400020b6fcdbae6ed586872a8d17b6fde26/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "you can still contribute translations locally",
+    "source": "https://github.com/nozwock/packet/blob/1e9fc400020b6fcdbae6ed586872a8d17b6fde26/README.md"
+   },
+   "works-with-android-quick-share": {
+    "value": "partial",
+    "quote": "A partial implementation of Google's Quick Share protocol that lets you send and receive files wirelessly",
+    "source": "https://github.com/nozwock/packet/blob/1e9fc400020b6fcdbae6ed586872a8d17b6fde26/README.md",
+    "second_check": true
+   },
+   "works-without-shared-network": {
+    "value": "no",
+    "quote": "only the Wi-Fi LAN medium is implemented",
+    "source": "https://github.com/nozwock/packet/blob/1e9fc400020b6fcdbae6ed586872a8d17b6fde26/README.md",
+    "second_check": true
+   }
+  },
+  "abdulmominsakib/quickshare-plus": {
+   "works-with-android-quick-share": {
+    "value": "yes",
+    "quote": "brings fast, seamless wireless **Google Quick Share** (over local Wi-Fi)",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Native, minimalist Quick Share &amp; Android USB file transfer for macOS.",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "encrypted-transfers": {
+    "value": "yes",
+    "quote": "send and receive unlimited files, nested folders, links, and clipboard text with end-to-end encryption",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "pin-code-check": {
+    "value": "yes",
+    "quote": "UKEY2 P-256 ECDH key exchange with 4-digit PIN verification by default",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "finds-devices-on-network": {
+    "value": "yes",
+    "quote": "allow **Local Network** access when prompted so mDNS discovery and LAN transfers can operate",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "works-over-local-network": {
+    "value": "yes",
+    "quote": "wireless **Google Quick Share** (over local Wi-Fi)",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "qr-code-connection": {
+    "value": "yes",
+    "quote": "QR code pairing to connect directly over Wi-Fi without relying on Bluetooth discovery.",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "visibility-controls": {
+    "value": "yes",
+    "quote": "Menu Bar Popover — Quick visibility controls &amp; QR pairing",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "remembers-trusted-devices": {
+    "value": "yes",
+    "quote": "opt-in cryptographic Trusted Device pinning for instant future transfers",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "sends-multiple-files": {
+    "value": "yes",
+    "quote": "Drag and drop any number of files or deeply nested directories",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "sends-whole-folders": {
+    "value": "yes",
+    "quote": "deeply nested directories while preserving folder hierarchy",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "sends-text-or-links": {
+    "value": "yes",
+    "quote": "Send and receive `http`/`https` links and clipboard text directly",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "shares-clipboard-contents": {
+    "value": "yes",
+    "quote": "a global `⌥⌘C` Send Clipboard shortcut",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "share-menu-sending": {
+    "value": "yes",
+    "quote": "To build the app together with its Share Extension for a specific processor",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "drag-and-drop": {
+    "value": "yes",
+    "quote": "Drag and drop any number of files or deeply nested directories",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "runs-in-the-background": {
+    "value": "yes",
+    "quote": "Lives quietly in your macOS menu bar with live transfer progress",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "shows-transfer-progress": {
+    "value": "yes",
+    "quote": "Live Transfer — Real-time throughput &amp; menu bar progress",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "handles-interrupted-transfers": {
+    "value": "yes",
+    "quote": "A send that fails stays in Activity with a **Retry** button",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "chooses-download-folder": {
+    "value": "yes",
+    "quote": "give each trusted device its own folder",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "keeps-transfer-history": {
+    "value": "yes",
+    "quote": "persistent settings/history/trusted-device stores",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "blocks-unsafe-file-paths": {
+    "value": "yes",
+    "quote": "preserving folder hierarchy, with built-in path-traversal protection",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "browses-phone-files": {
+    "value": "yes",
+    "quote": "Built-in ADB file browser (pull, push, create folder, delete, live storage meter)",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "dark-theme-interface": {
+    "value": "yes",
+    "quote": "expands into a full workspace with Light, Dark, and System themes",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "app-update-options": {
+    "value": "yes",
+    "quote": "An **Update** button appears when a new version is released",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   },
+   "troubleshooting-tools": {
+    "value": "yes",
+    "quote": "Built-in live diagnostics for local network interfaces, TCP listener status, mDNS service discovery",
+    "source": "https://github.com/abdulmominsakib/quickshare-plus/blob/9c479fe02b2619af4d329223acf4c9179a936af5/README.md"
+   }
+  },
+  "PuroDelphi/omarchy-quickshare": {
+   "works-with-android-quick-share": {
+    "value": "yes",
+    "quote": "Send photos, videos and files between your Android phone and Omarchy",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "**Android Quick Share, right in your Omarchy desktop.**",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "no-phone-app-needed": {
+    "value": "yes",
+    "quote": "No companion Android app is required.",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "approval-before-receiving": {
+    "value": "yes",
+    "quote": "compare the code, approve incoming files, follow progress and cancel explicitly",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "pin-code-check": {
+    "value": "yes",
+    "quote": "Accept the request on the PC only if the code matches.",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "works-over-local-network": {
+    "value": "yes",
+    "quote": "Use a local network for file sharing",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "works-without-shared-network": {
+    "value": "yes",
+    "quote": "or Bluetooth when a shared network is unavailable",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "transfers-over-bluetooth": {
+    "value": "yes",
+    "quote": "Use a local network for file sharing or Bluetooth when a shared network is unavailable.",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "qr-code-connection": {
+    "value": "yes",
+    "quote": "select files and choose **Show QR**. Scan it with Android Quick Share",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "visibility-controls": {
+    "value": "yes",
+    "quote": "In the PC's Quick Share panel, select **Receive for 120 s**.",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "sends-multiple-files": {
+    "value": "yes",
+    "quote": "**One file or a whole selection:** send from the panel",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "right-click-send": {
+    "value": "yes",
+    "quote": "with an optional Nautilus **Send via Quick Share** menu",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "runs-in-the-background": {
+    "value": "yes",
+    "quote": "Closing it does not stop an active transfer",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "incoming-transfer-notifications": {
+    "value": "yes",
+    "quote": "a theme-integrated bar widget, transfer panel and incoming notifications",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "shows-transfer-progress": {
+    "value": "yes",
+    "quote": "approve incoming files, follow progress and cancel explicitly",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "chooses-download-folder": {
+    "value": "yes",
+    "quote": "Received files go to your configured download folder. Change it with **Settings → Choose folder…**.",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "**English or Español:** choose your language in the panel.",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "package-manager-installs": {
+    "value": "yes",
+    "quote": "omarchy plugin add https://github.com/PuroDelphi/omarchy-quickshare.git --enable",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "app-update-options": {
+    "value": "yes",
+    "quote": "omarchy plugin update macondo.quickshare",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   },
+   "command-line-or-api": {
+    "value": "yes",
+    "quote": "[Architecture and CLI]",
+    "source": "https://github.com/PuroDelphi/omarchy-quickshare/blob/40af9a9dc0f174bcbed51c73b1b5e6af972156d7/README.md"
+   }
+  },
+  "HiRo-by-ANAN/HiRodrop": {
+   "works-with-android-quick-share": {
+    "value": "yes",
+    "quote": "transferring files to and from Android Quick Share and Google's official Quick Share for Windows",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "HiRodrop is an open-source macOS/Windows app",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "HiRodrop is an open-source macOS/Windows app",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "works-with-windows-quick-share": {
+    "value": "yes",
+    "quote": "to and from Android Quick Share and Google's official Quick Share for Windows",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "no-phone-app-needed": {
+    "value": "yes",
+    "quote": "手機端不必另外安裝 App",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "transfers-through-a-browser": {
+    "value": "yes",
+    "quote": "手機掃描 QR code，即可透過瀏覽器傳輸，不需要另外安裝 App",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "no-cloud-server-needed": {
+    "value": "yes",
+    "quote": "傳輸內容也不會經過 HiRodrop 的雲端伺服器",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "encrypted-transfers": {
+    "value": "yes",
+    "quote": "使用 Quick Share 相容協定的驗證與加密流程保護傳輸連線。",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "approval-before-receiving": {
+    "value": "yes",
+    "quote": "接受傳送要求後，檔案才會開始寫入。",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "pin-code-check": {
+    "value": "yes",
+    "quote": "核對兩台裝置顯示的四位數 PIN。",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "finds-devices-on-network": {
+    "value": "yes",
+    "quote": "探索區域網路上可見的官方 Quick Share 裝置。",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "works-over-local-network": {
+    "value": "yes",
+    "quote": "透過電腦現有的乙太網路或 Wi-Fi 在同一區域網路內傳輸",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "qr-code-connection": {
+    "value": "yes",
+    "quote": "以 QR code 和 Android 裝置建立傳送工作階段。",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "sends-multiple-files": {
+    "value": "yes",
+    "quote": "支援多檔案與資料夾傳輸。",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "sends-whole-folders": {
+    "value": "yes",
+    "quote": "支援多檔案與資料夾傳輸。",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "right-click-send": {
+    "value": "yes",
+    "quote": "**按住 Control 點按 → 服務 → 使用 HiRodrop 傳送**",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "share-menu-sending": {
+    "value": "yes",
+    "quote": "支援 Finder「服務」與 macOS「分享延伸功能」快速入口",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "drag-and-drop": {
+    "value": "yes",
+    "quote": "支援檔案拖入與多資料夾解析",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "chooses-download-folder": {
+    "value": "yes",
+    "quote": "檔案預設儲存於 `~/Downloads/HiRodrop`，可在設定中更改位置。",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "custom-device-name": {
+    "value": "yes",
+    "quote": "依需求在設定中調整對外顯示名稱與下載位置。",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "blocks-unsafe-file-paths": {
+    "value": "yes",
+    "quote": "寫入前會清理檔名與資料夾路徑。",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "提供繁體中文、日文與英文介面。",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "提供 MSI 安裝檔及免安裝 ZIP。",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md"
+   },
+   "auto-accepts-incoming-files": {
+    "value": "no",
+    "quote": "目前未啟用信任裝置自動接受或跨工作階段續傳。",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md",
+    "second_check": true
+   },
+   "handles-interrupted-transfers": {
+    "value": "partial",
+    "quote": "未完成的傳輸使用暫存 `.part` 檔案，失敗時會清除。",
+    "source": "https://github.com/HiRo-by-ANAN/HiRodrop/blob/1728538ba69f25627fe2f10dc4cca85d0bbba3dc/README.md",
+    "second_check": true
+   }
+  },
+  "zarakiz/QuickShare-WinUI3-Rust": {
+   "works-with-android-quick-share": {
+    "value": "yes",
+    "quote": "相容 Android 原生快速分享協定",
+    "source": "https://github.com/zarakiz/QuickShare-WinUI3-Rust/blob/b00a29b3dcac2e3a6c3fee805cbdd45eed2011fe/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Windows 10 / 11 (x64)",
+    "source": "https://github.com/zarakiz/QuickShare-WinUI3-Rust/blob/b00a29b3dcac2e3a6c3fee805cbdd45eed2011fe/README.md"
+   },
+   "no-account-needed": {
+    "value": "yes",
+    "quote": "**免 Google 帳號登入**：啟動即可使用",
+    "source": "https://github.com/zarakiz/QuickShare-WinUI3-Rust/blob/b00a29b3dcac2e3a6c3fee805cbdd45eed2011fe/README.md"
+   },
+   "encrypted-transfers": {
+    "value": "yes",
+    "quote": "D2D `SecureMessage`（AES-256-CBC + HMAC-SHA256）加密傳輸",
+    "source": "https://github.com/zarakiz/QuickShare-WinUI3-Rust/blob/b00a29b3dcac2e3a6c3fee805cbdd45eed2011fe/README.md"
+   },
+   "finds-devices-on-network": {
+    "value": "yes",
+    "quote": "mDNS（`_FC9F5ED42C8A._tcp.local.`）探索與廣播",
+    "source": "https://github.com/zarakiz/QuickShare-WinUI3-Rust/blob/b00a29b3dcac2e3a6c3fee805cbdd45eed2011fe/README.md"
+   },
+   "works-over-local-network": {
+    "value": "yes",
+    "quote": "手機與電腦需處於**同一個區域網路（Wi-Fi）**",
+    "source": "https://github.com/zarakiz/QuickShare-WinUI3-Rust/blob/b00a29b3dcac2e3a6c3fee805cbdd45eed2011fe/README.md"
+   },
+   "finds-devices-by-bluetooth": {
+    "value": "yes",
+    "quote": "Windows BLE `0xFEF3`（Nearby Fast Initiation）廣播",
+    "source": "https://github.com/zarakiz/QuickShare-WinUI3-Rust/blob/b00a29b3dcac2e3a6c3fee805cbdd45eed2011fe/README.md"
+   },
+   "visibility-controls": {
+    "value": "yes",
+    "quote": "**10 分鐘所有人**：暫時開放所有人 10 分鐘（顯示即時倒數）",
+    "source": "https://github.com/zarakiz/QuickShare-WinUI3-Rust/blob/b00a29b3dcac2e3a6c3fee805cbdd45eed2011fe/README.md"
+   },
+   "remembers-trusted-devices": {
+    "value": "yes",
+    "quote": "**已配對過的裝置**：僅接受曾配對信任的裝置",
+    "source": "https://github.com/zarakiz/QuickShare-WinUI3-Rust/blob/b00a29b3dcac2e3a6c3fee805cbdd45eed2011fe/README.md"
+   },
+   "auto-accepts-incoming-files": {
+    "value": "yes",
+    "quote": "並自動接收不需重複點擊確認",
+    "source": "https://github.com/zarakiz/QuickShare-WinUI3-Rust/blob/b00a29b3dcac2e3a6c3fee805cbdd45eed2011fe/README.md"
+   },
+   "shows-transfer-progress": {
+    "value": "yes",
+    "quote": "傳輸過程中即時顯示 `MB/s` 與預估剩餘時間（ETA）",
+    "source": "https://github.com/zarakiz/QuickShare-WinUI3-Rust/blob/b00a29b3dcac2e3a6c3fee805cbdd45eed2011fe/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "產生可攜式發行包",
+    "source": "https://github.com/zarakiz/QuickShare-WinUI3-Rust/blob/b00a29b3dcac2e3a6c3fee805cbdd45eed2011fe/README.md"
+   },
+   "troubleshooting-tools": {
+    "value": "yes",
+    "quote": "若需開啟底層封包除錯日誌，可直接於程式右上角「**設定 → 偵錯模式**」切換開關",
+    "source": "https://github.com/zarakiz/QuickShare-WinUI3-Rust/blob/b00a29b3dcac2e3a6c3fee805cbdd45eed2011fe/README.md"
+   }
+  },
+  "Cybertveu/Material-Share": {
+   "works-with-android-quick-share": {
+    "value": "yes",
+    "quote": "Cross-platform Google Quick Share / Nearby Sharing desktop client for Windows, macOS, and Linux",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "desktop client for Windows, macOS, and Linux",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "desktop client for Windows, macOS, and Linux",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "desktop client for Windows, macOS, and Linux",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "encrypted-transfers": {
+    "value": "yes",
+    "quote": "End-to-end encrypted transfers using UKEY2",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "finds-devices-on-network": {
+    "value": "yes",
+    "quote": "Local discovery and advertising over mDNS",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "works-over-local-network": {
+    "value": "yes",
+    "quote": "Transports: Wi-Fi LAN TCP, Bluetooth Classic RFCOMM",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "works-without-shared-network": {
+    "value": "yes",
+    "quote": "router-free Direct Wi-Fi hotspot mode",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "finds-devices-by-bluetooth": {
+    "value": "yes",
+    "quote": "BLE (`0xFEF3` / `0xFE2C` Fast Initiation on Windows, Linux BlueZ, and macOS CoreBluetooth)",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "transfers-over-bluetooth": {
+    "value": "yes",
+    "quote": "Transports: Wi-Fi LAN TCP, Bluetooth Classic RFCOMM",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "qr-code-connection": {
+    "value": "yes",
+    "quote": "QR code pairing (`https://near.by/qrcode?key=...`) with cryptographic verification",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "visibility-controls": {
+    "value": "yes",
+    "quote": "for device publishing, shared credentials, and \"Your devices\" / contacts visibility",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "sends-multiple-files": {
+    "value": "yes",
+    "quote": "Sending and receiving files, nested folders, text/URLs, and Wi-Fi credentials",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "sends-whole-folders": {
+    "value": "yes",
+    "quote": "Sending and receiving files, nested folders, text/URLs",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "sends-text-or-links": {
+    "value": "yes",
+    "quote": "Sending and receiving files, nested folders, text/URLs",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "shares-wi-fi-passwords": {
+    "value": "yes",
+    "quote": "nested folders, text/URLs, and Wi-Fi credentials",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "right-click-send": {
+    "value": "yes",
+    "quote": "file-manager context menus (Windows Explorer, KDE Dolphin, GNOME Nautilus, macOS Finder Quick Action)",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "drag-and-drop": {
+    "value": "yes",
+    "quote": "Flutter desktop application with FFI bindings (`lib/core/nearby_ffi.dart`), drag-and-drop",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "shows-transfer-progress": {
+    "value": "yes",
+    "quote": "taskbar progress, wake lock during transfers",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "chooses-download-folder": {
+    "value": "yes",
+    "quote": "per-device download folders",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "keeps-transfer-history": {
+    "value": "yes",
+    "quote": "history search/filters/resend",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "keeps-device-awake": {
+    "value": "yes",
+    "quote": "wake lock during transfers",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "signs-in-with-google": {
+    "value": "yes",
+    "quote": "Google account sign-in via OAuth 2.0 PKCE",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "previews-received-media": {
+    "value": "yes",
+    "quote": "image preview & clipboard copy",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "UI languages: System, English, and Russian.",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "or `MaterialShare-Portable-Windows-x64.zip`",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "package-manager-installs": {
+    "value": "yes",
+    "quote": "Enable the module in your NixOS configuration",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   },
+   "app-update-options": {
+    "value": "yes",
+    "quote": "and signed in-app updates",
+    "source": "https://github.com/Cybertveu/Material-Share/blob/9678cf8f52928dd2ff4c2b972d07ba17fb1205be/README.md"
+   }
+  },
+  "SergioRibera/sendling": {
+   "works-with-android-quick-share": {
+    "value": "yes",
+    "quote": "Send files, folders and links to and from Android phones nearby",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Quick Share compatible file sharing for Windows, Linux and macOS.",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "no-account-needed": {
+    "value": "yes",
+    "quote": "no cable, no cloud, no account",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "no-cloud-server-needed": {
+    "value": "yes",
+    "quote": "no cable, no cloud, no account",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "encrypted-transfers": {
+    "value": "yes",
+    "quote": "UKEY2 key agreement, AES-256-CBC +",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "approval-before-receiving": {
+    "value": "yes",
+    "quote": "a request shows up as a notification with its PIN and Accept / Decline",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "pin-code-check": {
+    "value": "yes",
+    "quote": "with the same 4-digit PIN on both screens",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "finds-devices-on-network": {
+    "value": "yes",
+    "quote": "**Discovery** over the local network (mDNS)",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "works-over-local-network": {
+    "value": "yes",
+    "quote": "on the same network or over Bluetooth with none",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "works-without-shared-network": {
+    "value": "yes",
+    "quote": "**No shared network needed**: when the phone is not on the computer's",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "finds-devices-by-bluetooth": {
+    "value": "yes",
+    "quote": "over **Bluetooth LE**: Sendling announces itself the way Quick Share does",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "transfers-over-bluetooth": {
+    "value": "yes",
+    "quote": "small shares stay on Bluetooth",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "sends-multiple-files": {
+    "value": "yes",
+    "quote": "| Several files at once | ✅ | ✅ |",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "sends-whole-folders": {
+    "value": "yes",
+    "quote": "Send files, folders and links to and from Android phones nearby",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "sends-text-or-links": {
+    "value": "yes",
+    "quote": "| Texts and links | ✅ | ✅ |",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "shares-wi-fi-passwords": {
+    "value": "yes",
+    "quote": "| Wi-Fi networks (name and password) | ✅ | ✅ |",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "runs-in-the-background": {
+    "value": "yes",
+    "quote": "The desktop app lives in the tray (it keeps receiving with the window closed",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "incoming-transfer-notifications": {
+    "value": "yes",
+    "quote": "a request shows up as a notification with its PIN",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "chooses-download-folder": {
+    "value": "yes",
+    "quote": "sendling-cli --name \"My laptop\" receive --out ~/Downloads",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "custom-device-name": {
+    "value": "yes",
+    "quote": "sendling-cli --name \"My laptop\" receive --out ~/Downloads",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "manual-network-settings": {
+    "value": "yes",
+    "quote": "Use `receive --port 42000` to pin it.",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "`-portable.exe` / `.zip` to run without installing",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "package-manager-installs": {
+    "value": "yes",
+    "quote": "**Nix**: `nix run github:SergioRibera/sendling#sendling`",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "command-line-or-api": {
+    "value": "yes",
+    "quote": "or build the development CLI:",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "troubleshooting-tools": {
+    "value": "yes",
+    "quote": "Add `RUST_LOG=sendling=debug` to see every protocol step.",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md"
+   },
+   "runs-on-windows": {
+    "value": "partial",
+    "quote": "| Transfers (Wi-Fi LAN) | ✅ tested | builds, untested | builds, untested |",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md",
+    "second_check": true
+   },
+   "runs-on-macos": {
+    "value": "partial",
+    "quote": "| Transfers (Wi-Fi LAN) | ✅ tested | builds, untested | builds, untested |",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md",
+    "second_check": true
+   },
+   "works-with-windows-quick-share": {
+    "value": "partial",
+    "quote": "Quick Share for Windows can send to Sendling (tested; the other way is",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md",
+    "second_check": true
+   },
+   "visibility-controls": {
+    "value": "no",
+    "quote": "**Only \"Everyone\" visibility, by design.**",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md",
+    "second_check": true
+   },
+   "signs-in-with-google": {
+    "value": "no",
+    "quote": "Sendling does not sign in to Google",
+    "source": "https://github.com/SergioRibera/sendling/blob/a1e629e6fa3827e9bd186f3fba4c35273c85bbe4/README.md",
+    "second_check": true
+   }
+  },
+  "YatogamiRaito/HekaDrop": {
+   "works-with-android-quick-share": {
+    "value": "yes",
+    "quote": "Android'deki stock Quick Share ile çalışır.",
+    "source": "https://github.com/YatogamiRaito/HekaDrop/blob/41566b0917dfa172c1e47985fafc218885938f98/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Android'den Mac/Linux/Windows'a dosya gönder.",
+    "source": "https://github.com/YatogamiRaito/HekaDrop/blob/41566b0917dfa172c1e47985fafc218885938f98/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "| macOS (Intel + Apple Silicon) | ✅ |",
+    "source": "https://github.com/YatogamiRaito/HekaDrop/blob/41566b0917dfa172c1e47985fafc218885938f98/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "| Linux (GTK3) | ✅ |",
+    "source": "https://github.com/YatogamiRaito/HekaDrop/blob/41566b0917dfa172c1e47985fafc218885938f98/README.md"
+   },
+   "no-phone-app-needed": {
+    "value": "yes",
+    "quote": "Telefona uygulama kurma, bulut yok, hesap yok.",
+    "source": "https://github.com/YatogamiRaito/HekaDrop/blob/41566b0917dfa172c1e47985fafc218885938f98/README.md"
+   },
+   "no-account-needed": {
+    "value": "yes",
+    "quote": "Telefona uygulama kurma, bulut yok, hesap yok.",
+    "source": "https://github.com/YatogamiRaito/HekaDrop/blob/41566b0917dfa172c1e47985fafc218885938f98/README.md"
+   },
+   "no-cloud-server-needed": {
+    "value": "yes",
+    "quote": "Telefona uygulama kurma, bulut yok, hesap yok.",
+    "source": "https://github.com/YatogamiRaito/HekaDrop/blob/41566b0917dfa172c1e47985fafc218885938f98/README.md"
+   },
+   "approval-before-receiving": {
+    "value": "yes",
+    "quote": "4 haneli PIN'i karşılaştır → **Kabul et**.",
+    "source": "https://github.com/YatogamiRaito/HekaDrop/blob/41566b0917dfa172c1e47985fafc218885938f98/README.md"
+   },
+   "pin-code-check": {
+    "value": "yes",
+    "quote": "4 haneli PIN'i karşılaştır → **Kabul et**.",
+    "source": "https://github.com/YatogamiRaito/HekaDrop/blob/41566b0917dfa172c1e47985fafc218885938f98/README.md"
+   },
+   "drag-and-drop": {
+    "value": "yes",
+    "quote": "Dosya göndermek için pencereye sürükle",
+    "source": "https://github.com/YatogamiRaito/HekaDrop/blob/41566b0917dfa172c1e47985fafc218885938f98/README.md"
+   },
+   "package-manager-installs": {
+    "value": "yes",
+    "quote": "brew install --cask yatogamiraito/tap/hekadrop",
+    "source": "https://github.com/YatogamiRaito/HekaDrop/blob/41566b0917dfa172c1e47985fafc218885938f98/README.md"
+   }
+  },
+  "RecodeLiner/Nearlane": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "На NixOS/Linux конфигурация сохраняется в",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md"
+   },
+   "approval-before-receiving": {
+    "value": "yes",
+    "quote": "Каждое новое публичное подключение нужно разрешать заново.",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md"
+   },
+   "pin-code-check": {
+    "value": "yes",
+    "quote": "Сравните четыре цифры на экранах, при несовпадении отмените.",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md"
+   },
+   "finds-devices-on-network": {
+    "value": "yes",
+    "quote": "Поиск своих устройств по Wi-Fi LAN реализован.",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md"
+   },
+   "works-over-local-network": {
+    "value": "yes",
+    "quote": "Файлы передаются по Wi-Fi LAN.",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md"
+   },
+   "finds-devices-by-bluetooth": {
+    "value": "yes",
+    "quote": "Bluetooth используется для подсказок обнаружения",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md"
+   },
+   "visibility-controls": {
+    "value": "yes",
+    "quote": "ПК виден как `Nearlane` до первого подключения или до 10 минут.",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md"
+   },
+   "runs-in-the-background": {
+    "value": "yes",
+    "quote": "Фоновая работа не зависит от таймеров отрисовки или видимости окна.",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md"
+   },
+   "incoming-transfer-notifications": {
+    "value": "yes",
+    "quote": "запуском входа, Bluetooth и обработкой решений из уведомлений.",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "поддерживает русский и английский языки.",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md"
+   },
+   "dark-theme-interface": {
+    "value": "yes",
+    "quote": "Используются компоненты Slint Material со светлой и тёмной палитрами.",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md"
+   },
+   "package-manager-installs": {
+    "value": "yes",
+    "quote": "При установке через flake пакет содержит приложение и локальный импортёр",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md"
+   },
+   "troubleshooting-tools": {
+    "value": "yes",
+    "quote": "В разделе **Настройки → Показать диагностику** появятся",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md"
+   },
+   "works-with-android-quick-share": {
+    "value": "partial",
+    "quote": "Публичный режим экспериментальный: проверен между локальными клиентами, совместимость с Android ещё требует проверки.",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md",
+    "second_check": true
+   },
+   "no-account-needed": {
+    "value": "partial",
+    "quote": "## Обмен без аккаунта Оба устройства должны находиться в одной сети Wi-Fi. Публичный режим экспериментальный:",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md",
+    "second_check": true
+   },
+   "works-without-shared-network": {
+    "value": "no",
+    "quote": "Оба устройства должны находиться в одной сети Wi-Fi.",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md",
+    "second_check": true
+   },
+   "transfers-over-bluetooth": {
+    "value": "no",
+    "quote": "сама подсказка без Wi-Fi-адреса не позволяет отправить файл.",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md",
+    "second_check": true
+   },
+   "sends-multiple-files": {
+    "value": "no",
+    "quote": "За одну передачу поддерживается один обычный файл",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md",
+    "second_check": true
+   },
+   "sends-whole-folders": {
+    "value": "no",
+    "quote": "до 64 ГиБ, без папок и возобновления.",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md",
+    "second_check": true
+   },
+   "handles-interrupted-transfers": {
+    "value": "no",
+    "quote": "до 64 ГиБ, без папок и возобновления.",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md",
+    "second_check": true
+   },
+   "signs-in-with-google": {
+    "value": "partial",
+    "quote": "В интерфейсе появилась кнопка **Войти через Google** в разделе «Настройки → Google-аккаунт». Это локальный эксперимент",
+    "source": "https://github.com/RecodeLiner/Nearlane/blob/1cf694f693d89792adae754943db50076e5301d1/README.md",
+    "second_check": true
+   }
+  },
+  "Zyylon/QuickShare-Desktop": {
+   "works-with-android-quick-share": {
+    "value": "yes",
+    "quote": "brings native Android Quick Share and Apple AirDrop interoperability",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "to **Ubuntu (Linux)** and **Windows** desktops",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "to **Ubuntu (Linux)** and **Windows** desktops",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "encrypted-transfers": {
+    "value": "yes",
+    "quote": "Peer discovery, encrypted key exchange, and chunked file, folder, text",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "finds-devices-on-network": {
+    "value": "yes",
+    "quote": "Core protocol, cryptography, mDNS discovery, AirDrop, configuration, and OAuth.",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "works-without-shared-network": {
+    "value": "yes",
+    "quote": "alongside Ethernet-to-Wi-Fi SoftAP hotspot sharing.",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "finds-devices-by-bluetooth": {
+    "value": "yes",
+    "quote": "Bluetooth LE/Classic discovery and channels",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "transfers-over-bluetooth": {
+    "value": "yes",
+    "quote": "Bluetooth LE/Classic discovery and channels",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "sends-whole-folders": {
+    "value": "yes",
+    "quote": "# Send files, folders, or text from the CLI",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "sends-multiple-files": {
+    "value": "yes",
+    "quote": "# Send files, folders, or text from the CLI",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "sends-text-or-links": {
+    "value": "yes",
+    "quote": "# Send files, folders, or text from the CLI",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "shares-wi-fi-passwords": {
+    "value": "yes",
+    "quote": "chunked file, folder, text, and Wi-Fi credential transfers.",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "right-click-send": {
+    "value": "yes",
+    "quote": "Desktop UI, tray menus, file manager actions, and OAuth",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "drag-and-drop": {
+    "value": "yes",
+    "quote": "system tray, drag-and-drop, history, and file manager integration.",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "runs-in-the-background": {
+    "value": "yes",
+    "quote": "# Start the background daemon and system tray",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "keeps-transfer-history": {
+    "value": "yes",
+    "quote": "system tray, drag-and-drop, history, and file manager integration.",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "handles-phone-photo-formats": {
+    "value": "yes",
+    "quote": "supporting Apple binary plists, CPIO archives, and Motion Photos.",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "dark-theme-interface": {
+    "value": "yes",
+    "quote": "Native Material 3 dark interface",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "command-line-or-api": {
+    "value": "yes",
+    "quote": "# Send files, folders, or text from the CLI",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "troubleshooting-tools": {
+    "value": "yes",
+    "quote": "Built-in `doctor` readiness check",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md"
+   },
+   "works-with-airdrop": {
+    "value": "partial",
+    "quote": "Planned / Pending live test (loopback verified)",
+    "source": "https://github.com/Zyylon/QuickShare-Desktop/blob/3fb6011b8ee66ef22d547306820877d659ba3d73/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

@@ -1,0 +1,2333 @@
+{
+ "software": "OpenClaw",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "imports-existing-setup-or-data",
+   "name": "Imports existing setup or data",
+   "group": "Setup and running"
+  },
+  {
+   "id": "many-messaging-apps",
+   "name": "Many messaging apps",
+   "group": "Chat and access"
+  },
+  {
+   "id": "telegram-support",
+   "name": "Telegram support",
+   "group": "Chat and access"
+  },
+  {
+   "id": "guided-setup",
+   "name": "Guided setup",
+   "group": "Setup and running"
+  },
+  {
+   "id": "many-model-providers",
+   "name": "Many model providers",
+   "group": "Models"
+  },
+  {
+   "id": "local-models",
+   "name": "Local models",
+   "group": "Models"
+  },
+  {
+   "id": "works-without-api-key",
+   "name": "Works without API key",
+   "group": "Models"
+  },
+  {
+   "id": "self-hosted",
+   "name": "Self-hosted",
+   "group": "Setup and running"
+  },
+  {
+   "id": "persistent-memory",
+   "name": "Persistent memory",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "scheduled-tasks",
+   "name": "Scheduled tasks",
+   "group": "Agents and automation"
+  },
+  {
+   "id": "skill-system",
+   "name": "Skill system",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "web-dashboard",
+   "name": "Web dashboard",
+   "group": "Chat and access"
+  },
+  {
+   "id": "terminal-chat",
+   "name": "Terminal chat",
+   "group": "Chat and access"
+  },
+  {
+   "id": "sandboxed-execution",
+   "name": "Sandboxed execution",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "approval-for-risky-actions",
+   "name": "Approval for risky actions",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "permission-policies",
+   "name": "Permission policies",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "restricts-who-can-message",
+   "name": "Restricts who can message",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "protected-sign-in",
+   "name": "Protected sign-in",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "encrypted-data-storage",
+   "name": "Encrypted data storage",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "built-in-security-protections",
+   "name": "Built-in security protections",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "works-without-telemetry",
+   "name": "Works without telemetry",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "runs-shell-commands",
+   "name": "Runs shell commands",
+   "group": "Tools and integrations"
+  },
+  {
+   "id": "file-access",
+   "name": "File access",
+   "group": "Tools and integrations"
+  },
+  {
+   "id": "browser-control",
+   "name": "Browser control",
+   "group": "Tools and integrations"
+  },
+  {
+   "id": "web-search",
+   "name": "Web search",
+   "group": "Tools and integrations"
+  },
+  {
+   "id": "mcp-support",
+   "name": "MCP support",
+   "group": "Tools and integrations"
+  },
+  {
+   "id": "plugin-system",
+   "name": "Plugin system",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "docker-or-cloud-deployment",
+   "name": "Docker or cloud deployment",
+   "group": "Setup and running"
+  },
+  {
+   "id": "runs-as-background-service",
+   "name": "Runs as background service",
+   "group": "Setup and running"
+  },
+  {
+   "id": "cross-platform-support",
+   "name": "Cross-platform support",
+   "group": "Setup and running"
+  },
+  {
+   "id": "single-binary-install",
+   "name": "Single binary install",
+   "group": "Setup and running"
+  },
+  {
+   "id": "text-file-configuration",
+   "name": "Text file configuration",
+   "group": "Setup and running"
+  },
+  {
+   "id": "custom-model-endpoints",
+   "name": "Custom model endpoints",
+   "group": "Models"
+  },
+  {
+   "id": "model-provider-failover",
+   "name": "Model provider failover",
+   "group": "Models"
+  },
+  {
+   "id": "adjustable-model-settings",
+   "name": "Adjustable model settings",
+   "group": "Models"
+  },
+  {
+   "id": "works-with-coding-agents",
+   "name": "Works with coding agents",
+   "group": "Models"
+  },
+  {
+   "id": "mobile-access",
+   "name": "Mobile access",
+   "group": "Chat and access"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Chat and access"
+  },
+  {
+   "id": "voice-support",
+   "name": "Voice support",
+   "group": "Chat and access"
+  },
+  {
+   "id": "accepts-attachments",
+   "name": "Accepts attachments",
+   "group": "Chat and access"
+  },
+  {
+   "id": "email-support",
+   "name": "Email support",
+   "group": "Tools and integrations"
+  },
+  {
+   "id": "calendar-access",
+   "name": "Calendar access",
+   "group": "Tools and integrations"
+  },
+  {
+   "id": "group-chat-support",
+   "name": "Group chat support",
+   "group": "Chat and access"
+  },
+  {
+   "id": "multiple-languages",
+   "name": "Multiple languages",
+   "group": "Chat and access"
+  },
+  {
+   "id": "sends-notifications",
+   "name": "Sends notifications",
+   "group": "Chat and access"
+  },
+  {
+   "id": "subagents",
+   "name": "Subagents",
+   "group": "Agents and automation"
+  },
+  {
+   "id": "multiple-agents",
+   "name": "Multiple agents",
+   "group": "Agents and automation"
+  },
+  {
+   "id": "custom-agents",
+   "name": "Custom agents",
+   "group": "Agents and automation"
+  },
+  {
+   "id": "editable-personality",
+   "name": "Editable personality",
+   "group": "Agents and automation"
+  },
+  {
+   "id": "background-task-control",
+   "name": "Background task control",
+   "group": "Agents and automation"
+  },
+  {
+   "id": "task-progress-tracking",
+   "name": "Task progress tracking",
+   "group": "Agents and automation"
+  },
+  {
+   "id": "long-conversation-compaction",
+   "name": "Long conversation compaction",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "semantic-memory-search",
+   "name": "Semantic memory search",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "saved-sessions",
+   "name": "Saved sessions",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "http-api",
+   "name": "HTTP API",
+   "group": "Tools and integrations"
+  },
+  {
+   "id": "webhook-triggers",
+   "name": "Webhook triggers",
+   "group": "Agents and automation"
+  },
+  {
+   "id": "activity-logs",
+   "name": "Activity logs",
+   "group": "Setup and running"
+  },
+  {
+   "id": "github-integration",
+   "name": "GitHub integration",
+   "group": "Tools and integrations"
+  },
+  {
+   "id": "document-generation-or-preview",
+   "name": "Document generation or preview",
+   "group": "Tools and integrations"
+  },
+  {
+   "id": "controls-devices",
+   "name": "Controls devices",
+   "group": "Tools and integrations"
+  },
+  {
+   "id": "specialised-built-in-tools",
+   "name": "Specialised built-in tools",
+   "group": "Tools and integrations"
+  }
+ ],
+ "answers": {
+  "zeroclaw-labs/zeroclaw": {
+   "many-messaging-apps": {
+    "value": "yes",
+    "quote": "reaches the world through 30+ channels (Discord, Telegram, Matrix, email, voice, webhooks, your own CLI)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "telegram-support": {
+    "value": "yes",
+    "quote": "Inbound messages from Discord, Telegram, Matrix, email, webhooks, CLI",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "guided-setup": {
+    "value": "yes",
+    "quote": "zeroclaw quickstart # one-shot setup: pick a provider, write a working config",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "It talks to LLM providers (Anthropic, OpenAI, Ollama, and ~20 others)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "Configure Anthropic, OpenAI, local Ollama, or any OpenAI-compatible endpoint.",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Everything runs on your machine, with your keys, in your workspace.",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "a web dashboard for chat, memory browsing, config editing, cron management",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "event-triggered [Standard Operating Procedures] (MQTT / webhook / cron / peripheral)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "with a web dashboard for chat, memory browsing, config editing, cron management, and tool inspection.",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "OS-level sandboxes (Landlock / Bubblewrap / Seatbelt / Docker)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "approval-for-risky-actions": {
+    "value": "yes",
+    "quote": "medium-risk ops require approval, high-risk blocked.",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "permission-policies": {
+    "value": "yes",
+    "quote": "Workspace boundaries, command policy, OS-level sandboxes",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "built-in-security-protections": {
+    "value": "yes",
+    "quote": "and cryptographic [tool receipts] on every action.",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "acts through tools (shell, browser, HTTP, hardware, custom MCP servers)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "browser-control": {
+    "value": "yes",
+    "quote": "acts through tools (shell, browser, HTTP, hardware, custom MCP servers)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "acts through tools (shell, browser, HTTP, hardware, custom MCP servers)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "docker-or-cloud-deployment": {
+    "value": "yes",
+    "quote": "Platform-specific notes: [Linux] · [macOS] · [Windows] · [FreeBSD] · [NixOS] · [Docker]",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "runs-as-background-service": {
+    "value": "yes",
+    "quote": "zeroclaw service install # register as systemd/launchctl/Windows Service",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "Platform-specific notes: [Linux] · [macOS] · [Windows] · [FreeBSD]",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "a single Rust binary you configure and run.",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "text-file-configuration": {
+    "value": "yes",
+    "quote": "One TOML file at `~/.zeroclaw/config.toml`.",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "local Ollama, or any OpenAI-compatible endpoint.",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "model-provider-failover": {
+    "value": "yes",
+    "quote": "[Fallback chains and routing] keep the agent running when a provider flakes.",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "works-with-coding-agents": {
+    "value": "yes",
+    "quote": "IDE / editor integration via [Agent Client Protocol]",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "voice-support": {
+    "value": "yes",
+    "quote": "30+ channels (Discord, Telegram, Matrix, email, voice, webhooks, your own CLI)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "email-support": {
+    "value": "yes",
+    "quote": "Inbound messages from Discord, Telegram, Matrix, email, webhooks, CLI",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "HTTP / WebSocket gateway for clients",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "webhook-triggers": {
+    "value": "yes",
+    "quote": "event-triggered [Standard Operating Procedures] (MQTT / webhook / cron / peripheral)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "controls-devices": {
+    "value": "yes",
+    "quote": "GPIO / I2C / SPI / USB on Raspberry Pi, STM32, Arduino, and ESP32",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   }
+  },
+  "nanocoai/nanoclaw": {
+   "imports-existing-setup-or-data": {
+    "value": "yes",
+    "quote": "`migrate-v2.sh` finds your v1 install (sibling directory, or `NANOCLAW_V1_PATH=/path/to/nanoclaw`), migrates state into the v2 checkout",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "many-messaging-apps": {
+    "value": "yes",
+    "quote": "WhatsApp, WhatsApp Cloud API, Telegram, Discord, Slack, Microsoft Teams, Mattermost, Signal, iMessage, Matrix",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "telegram-support": {
+    "value": "yes",
+    "quote": "WhatsApp, WhatsApp Cloud API, Telegram, Discord, Slack",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "guided-setup": {
+    "value": "yes",
+    "quote": "`nanoclaw.sh` walks you from a fresh machine to a named agent you can message.",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "`/add-opencode` for OpenRouter, Google, DeepSeek, local OpenAI-compatible servers and more via OpenCode",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "local OpenAI-compatible servers and more via OpenCode",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "NanoClaw, a self-hosted assistant that runs agents in containers",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "its own memory, its own containers (one per session)",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "one-off or recurring jobs executed by the agent",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "skill-system": {
+    "value": "yes",
+    "quote": "You run `/add-telegram`, `/add-opencode`, etc. and the skill copies exactly the module(s) you need",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "Trunk ships the registry and infrastructure plus a terminal channel",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "agents are sandboxed in Docker containers (macOS/Linux/WSL2)",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "permission-policies": {
+    "value": "yes",
+    "quote": "a credential gateway that injects credentials at request time and can enforce per-agent policies",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "built-in-security-protections": {
+    "value": "yes",
+    "quote": "agents never hold the raw API keys kept in the gateway.",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "works-without-telemetry": {
+    "value": "yes",
+    "quote": "`NANOCLAW_NO_DIAGNOSTICS=1` turns those off.",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Bash access is safe because commands run inside the container, not on your host.",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "file-access": {
+    "value": "yes",
+    "quote": "they can only see what's explicitly mounted.",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "**Web access** — search and fetch content from the web",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "stamp a ready-to-run agent (instructions + MCP tools + skills, no secrets)",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "docker-or-cloud-deployment": {
+    "value": "yes",
+    "quote": "Agents run in their own Linux containers with filesystem isolation",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "agents are sandboxed in Docker containers (macOS/Linux/WSL2)",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "works-with-coding-agents": {
+    "value": "yes",
+    "quote": "Setup's runtime picker also offers Codex, Cursor and OpenCode",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "email-support": {
+    "value": "yes",
+    "quote": "Emacs, and email via Resend.",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "group-chat-support": {
+    "value": "yes",
+    "quote": "Message it directly, or @mention its bot in a group chat",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "multiple-agents": {
+    "value": "yes",
+    "quote": "each agent group has its own instructions file",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "custom-agents": {
+    "value": "yes",
+    "quote": "stamp a ready-to-run agent (instructions + MCP tools + skills, no secrets) from a reusable bundle",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "editable-personality": {
+    "value": "yes",
+    "quote": "each agent group has its own instructions file (`CLAUDE.md`, or `AGENTS.md` for Codex and Cursor)",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "copies group folders + session data + active scheduled tasks",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   },
+   "github-integration": {
+    "value": "yes",
+    "quote": "installs the GitHub adapter if you select GitHub",
+    "source": "https://github.com/nanocoai/nanoclaw/blob/e501c28f824f071f2cf17a58c754f029fd597085/README.md"
+   }
+  },
+  "moltis-org/moltis": {
+   "imports-existing-setup-or-data": {
+    "value": "yes",
+    "quote": "Preview Codex, Claude Code, Hermes, OpenClaw and JSONL chats, import all or selected conversations",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "many-messaging-apps": {
+    "value": "yes",
+    "quote": "Telegram, Signal, Microsoft Teams, Discord, Slack with native live tool cards, Nostr DMs",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "telegram-support": {
+    "value": "yes",
+    "quote": "scheduling, Telegram, Signal, Discord, browser automation, MCP servers",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "guided-setup": {
+    "value": "yes",
+    "quote": "Opens onboarding in your browser with the setup code pre-filled",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "Multi-provider LLM support (OpenAI Codex, GitHub Copilot, Local)",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "Multi-provider LLM support (OpenAI Codex, GitHub Copilot, Local)",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Runs on a Mac Mini, a Raspberry Pi, or any server you own.",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "Per-agent memory workspaces, embeddings-powered long-term memory",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "**Operations** — Cron scheduling, durable local CalDAV",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "skill-system": {
+    "value": "yes",
+    "quote": "MCP servers (stdio + HTTP/SSE), skill system, 15 lifecycle hook events",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Web UI with command-palette agent prompts and Markdown copy/export",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "Every command runs in a sandboxed container, never on your host.",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "approval-for-risky-actions": {
+    "value": "yes",
+    "quote": "session-scoped execution approvals",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "permission-policies": {
+    "value": "yes",
+    "quote": "`BeforeToolCall` hooks can inspect/block any tool invocation",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "protected-sign-in": {
+    "value": "yes",
+    "quote": "password + passkey (WebAuthn), rate-limited, per-IP throttle",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "encrypted-data-storage": {
+    "value": "yes",
+    "quote": "Encryption-at-rest vault (XChaCha20-Poly1305 + Argon2id)",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "built-in-security-protections": {
+    "value": "yes",
+    "quote": "DNS-resolved, blocks loopback/private/link-local",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Every command runs in a sandboxed container",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "file-access": {
+    "value": "yes",
+    "quote": "Authenticated nested file management in Settings, with an agent-advertised host path",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "browser-control": {
+    "value": "yes",
+    "quote": "Telegram, Signal, Discord, browser automation, MCP servers",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "`moltis-wasm-web-fetch`, `moltis-wasm-web-search`",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "MCP servers (stdio + HTTP/SSE)",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "`moltis-mcp`, `moltis-mcp-agent-bridge`, `moltis-skills`, `moltis-plugins`",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "docker-or-cloud-deployment": {
+    "value": "yes",
+    "quote": "cloud deploy (Fly.io, DigitalOcean)",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "runs-as-background-service": {
+    "value": "yes",
+    "quote": "All-in-One with persistent local `moltis` background service",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "# One-liner install script (macOS / Linux)",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "One Rust binary, no Node.js, no npm, no runtime.",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "adjustable-model-settings": {
+    "value": "yes",
+    "quote": "Configurable default thinking effort for model-less and new main sessions",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "works-with-coding-agents": {
+    "value": "yes",
+    "quote": "drives external ACP agents (`codex-acp`, `claude-agent-acp`, Copilot, Gemini",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "mobile-access": {
+    "value": "yes",
+    "quote": "mobile PWA with push notifications",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "**Desktop App** — Native [Moonframe] client",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "voice-support": {
+    "value": "yes",
+    "quote": "voice I/O (8 TTS + 7 STT providers)",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "accepts-attachments": {
+    "value": "yes",
+    "quote": "streaming chat, file attachments",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "email-support": {
+    "value": "yes",
+    "quote": "Gmail, Himalaya email",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "calendar-access": {
+    "value": "yes",
+    "quote": "Cron scheduling, durable local CalDAV",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "group-chat-support": {
+    "value": "yes",
+    "quote": "Nostr DMs + NIP-29 group chat",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "sends-notifications": {
+    "value": "yes",
+    "quote": "mobile PWA with push notifications",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "agent loop with sub-agent delegation",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "long-conversation-compaction": {
+    "value": "yes",
+    "quote": "session persistence with auto-compaction",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "semantic-memory-search": {
+    "value": "yes",
+    "quote": "hybrid vector + full-text search",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "session persistence with auto-compaction, cross-session recall",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "`moltis-gateway` | 37.4K | HTTP/WS server, RPC, auth, startup wiring",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "webhook-triggers": {
+    "value": "yes",
+    "quote": "`moltis-web`, `moltis-graphql`, `moltis-webhooks`",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   },
+   "activity-logs": {
+    "value": "yes",
+    "quote": "agent instrumentation (Langfuse for LLM traces, OTLP for Grafana/Datadog)",
+    "source": "https://github.com/moltis-org/moltis/blob/75bd9c2a56cfa5d59bf748df308a70bd7b250e1f/README.md"
+   }
+  },
+  "SimonSchubert/Kai": {
+   "imports-existing-setup-or-data": {
+    "value": "yes",
+    "quote": "Settings export/import** — Backup and restore all settings as a JSON file",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "30 LLM providers with automatic failover",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "Run AI models locally on Android using LiteRT, no internet needed",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "works-without-api-key": {
+    "value": "yes",
+    "quote": "Free tier (no API key needed)",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "Kai remembers important details across conversations and uses them automatically",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "A background self-check runs every 30 minutes.",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "encrypted-data-storage": {
+    "value": "yes",
+    "quote": "Conversations stored locally with encryption",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Web search, notifications, calendar events, shell commands, and more",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "Web search, notifications, calendar events, shell commands, and more",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "Connect to remote tool servers via the Model Context Protocol",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "runs on **Android, iOS, Windows, Mac, Linux, and Web**",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "OpenAI-Compatible API · LiteRT On-Device (Android)",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "model-provider-failover": {
+    "value": "yes",
+    "quote": "30 LLM providers with automatic failover",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "mobile-access": {
+    "value": "yes",
+    "quote": "runs on **Android, iOS, Windows, Mac, Linux, and Web**",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "| macOS | DMG | [GitHub Releases] |",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "accepts-attachments": {
+    "value": "yes",
+    "quote": "Attach images to any conversation",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "email-support": {
+    "value": "yes",
+    "quote": "It reviews memories, pending tasks, and emails.",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "calendar-access": {
+    "value": "yes",
+    "quote": "Web search, notifications, calendar events, shell commands, and more",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "Afrikaans, Albanian, Amharic, Arabic, Belarusian, Bengali, Bulgarian, Chinese (Simplified)",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "sends-notifications": {
+    "value": "yes",
+    "quote": "If something needs attention, it notifies the user.",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "editable-personality": {
+    "value": "yes",
+    "quote": "Define the AI's personality and behavior with an editable system prompt",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "specialised-built-in-tools": {
+    "value": "yes",
+    "quote": "Kai can automatically play [Splinterlands] Wild Ranked battles.",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   }
+  },
+  "poco-ai/poco-claw": {
+   "many-messaging-apps": {
+    "value": "yes",
+    "quote": "embedded backend messaging via DingTalk, Feishu, and Telegram",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "telegram-support": {
+    "value": "yes",
+    "quote": "embedded backend messaging via DingTalk, Feishu, and Telegram",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "guided-setup": {
+    "value": "yes",
+    "quote": "Run the interactive setup script to automatically generate configuration and start services",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "**Self-hosting**: one-click Docker deployment with a full runtime environment",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "the agent remembers your preferences, project context, and past interactions",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "**Background execution & scheduled triggers**",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "skill-system": {
+    "value": "yes",
+    "quote": "**MCP & Skills** - easy to import and infinitely extensible",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Visit: `http://localhost:3000` after startup completes.",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "All tasks run in an isolated container.",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Feel free to install dependencies, modify files, and execute commands",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "file-access": {
+    "value": "yes",
+    "quote": "mount host directories into the sandbox so the agent can work with your real project files",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "browser-control": {
+    "value": "yes",
+    "quote": "**Browser** - Built-in browser for autonomous web research",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "**MCP & Skills** - easy to import and infinitely extensible",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "docker-or-cloud-deployment": {
+    "value": "yes",
+    "quote": "one-click Docker deployment with a full runtime environment",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "mobile-access": {
+    "value": "yes",
+    "quote": "**Mobile support**: control your agent anytime, anywhere",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "accepts-attachments": {
+    "value": "yes",
+    "quote": "**File uploads**: accept and work with multiple file formats",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "group-chat-support": {
+    "value": "yes",
+    "quote": "Work in long-lived servers with channels, DMs, and reply threads.",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "**Multilingual** support",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "sends-notifications": {
+    "value": "yes",
+    "quote": "with push notifications and event subscriptions",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "reuse model, capability, tool, and sub-agent settings across projects and sessions",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "multiple-agents": {
+    "value": "yes",
+    "quote": "publish outputs into shared files for people and other agents to reuse.",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "custom-agents": {
+    "value": "yes",
+    "quote": "DIY your cloud coworker — skills, MCP, sub-agents, and… system prompts & custom visual identity!",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "editable-personality": {
+    "value": "yes",
+    "quote": "sub-agents, and… system prompts & custom visual identity!",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "background-task-control": {
+    "value": "yes",
+    "quote": "Supports Plan Mode, conversation queueing, conversation termination",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "task-progress-tracking": {
+    "value": "yes",
+    "quote": "turn messages into trackable tasks, inspect execution progress in the drawer",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "activity-logs": {
+    "value": "yes",
+    "quote": "**Playback view**: replay command I/O, browser sessions, and Skills/MCP tool calls",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "github-integration": {
+    "value": "yes",
+    "quote": "**GitHub repo integration** for code search and editing",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   },
+   "document-generation-or-preview": {
+    "value": "yes",
+    "quote": "**Artifacts view**: render and preview many formats (HTML, PDF, Markdown, images, videos",
+    "source": "https://github.com/poco-ai/poco-claw/blob/f4055e64f66e547a687206bac6e1891a97409448/README.md"
+   }
+  },
+  "princezuda/safestclaw": {
+   "imports-existing-setup-or-data": {
+    "value": "yes",
+    "quote": "**ICS Files** — Import and parse .ics calendar files",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "telegram-support": {
+    "value": "yes",
+    "quote": "**Telegram** — Full bot integration",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "guided-setup": {
+    "value": "yes",
+    "quote": "You can setup the system at anytime and make modifications by running python -m safestclaw setup.",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "Auto-detects Anthropic, OpenAI, Google, Groq",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "`setup ai local` auto-installs Ollama, downloads a model, configures SafestClaw",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "works-without-api-key": {
+    "value": "yes",
+    "quote": "**No API keys required** — Core features work completely offline",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "**Self-hosted by default** — Your data stays local",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "**Cron jobs** — Scheduled task automation",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "**Single-page chat** at `http://127.0.0.1:8771/` — no CDNs, no JS framework",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "**CLI** — Interactive command line with Rich formatting",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "**Shell commands** — Sandboxed command execution",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "built-in-security-protections": {
+    "value": "yes",
+    "quote": "`WebChannel` refuses non-127.0.0.1 binds at construction",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "**Shell commands** — Sandboxed command execution",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "file-access": {
+    "value": "yes",
+    "quote": "**File operations** — Search, list, read files",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "**Every action as an MCP tool**",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "| Plugin system | ✅ | ✅ (5,700+ skills) |",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "**Yes** (Linux, macOS, Windows)",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "text-file-configuration": {
+    "value": "yes",
+    "quote": "then enable in the setup wizard or `config.yaml`",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "model-provider-failover": {
+    "value": "yes",
+    "quote": "auto-falls-through to the next configured one (cloud first, local last)",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "voice-support": {
+    "value": "yes",
+    "quote": "**Speech-to-Text** — Whisper STT runs locally, no cloud transcription",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "email-support": {
+    "value": "yes",
+    "quote": "**IMAP Support** — Read emails from Gmail, Outlook, Yahoo",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "calendar-access": {
+    "value": "yes",
+    "quote": "**CalDAV** — Sync from Nextcloud, Radicale, iCloud, Fastmail, Google",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "sends-notifications": {
+    "value": "yes",
+    "quote": "**Desktop notifications** — Cross-platform (macOS, Windows, Linux)",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "**JSON API** — `/api/health`, `/api/actions`, `/api/help`, `/api/message`, `/api/history`",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "webhook-triggers": {
+    "value": "yes",
+    "quote": "**Webhooks** — Inbound and outbound support",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "document-generation-or-preview": {
+    "value": "yes",
+    "quote": "renders the exact HTML that would be uploaded and saves a copy locally",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "controls-devices": {
+    "value": "yes",
+    "quote": "**Bluetooth device control** — Discover and manage Bluetooth devices",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "specialised-built-in-tools": {
+    "value": "yes",
+    "quote": "**arXiv** — Search academic papers across CS, math, physics, biology, and more",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md"
+   },
+   "many-messaging-apps": {
+    "value": "partial",
+    "quote": "**Discord** — Coming soon",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md",
+    "second_check": true
+   },
+   "browser-control": {
+    "value": "no",
+    "quote": "| Browser automation | ❌ | ✅ |",
+    "source": "https://github.com/princezuda/safestclaw/blob/51619b86080e37cdd1556fc409cc618c752b21a1/README.md",
+    "second_check": true
+   }
+  },
+  "aspasskiy/GoGogot": {
+   "telegram-support": {
+    "value": "yes",
+    "quote": "**Terminal** | built in (Go) | stdin and stdout are a TTY",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "Anthropic, OpenAI, or any OpenRouter model",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "open-source AI agent that lives on your server",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "**Memory** — persistent markdown notes the agent manages itself",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "**Scheduling** — cron-based self-scheduling, persisted across restarts",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "skill-system": {
+    "value": "yes",
+    "quote": "**Skills** — reusable procedural knowledge the agent reads and writes",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "chat in the terminal out of the box",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "restricts-who-can-message": {
+    "value": "yes",
+    "quote": "the core, not the channel code, checks that every message comes from you and drops the rest",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "works-without-telemetry": {
+    "value": "yes",
+    "quote": "no cloud account, no telemetry, no phoning home",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "It runs shell commands, edits files, browses the web",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "file-access": {
+    "value": "yes",
+    "quote": "bash, read/write/edit files, regex file search, system info",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "Brave search, fetch pages, HTTP requests, file downloads",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "**Any interface is a plugin**",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "docker-or-cloud-deployment": {
+    "value": "yes",
+    "quote": "deploys with one `docker run` command",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "runs-as-background-service": {
+    "value": "yes",
+    "quote": "docker run -d --restart unless-stopped",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "**Single binary, ~15 MB, ~10 MB RAM**",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "text-file-configuration": {
+    "value": "yes",
+    "quote": "just edit the JSON to add or update models",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "accepts-attachments": {
+    "value": "yes",
+    "quote": "`/attach [message]` sends a file, optionally with a message",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "sends-notifications": {
+    "value": "yes",
+    "quote": "owner notifications go to every running channel",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "editable-personality": {
+    "value": "yes",
+    "quote": "**Identity** — persistent `soul.md` / `user.md`, auto-evolving",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "task-progress-tracking": {
+    "value": "yes",
+    "quote": "**Task planning** — session-scoped checklist for multi-step work",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "long-conversation-compaction": {
+    "value": "yes",
+    "quote": "**Compaction** — automatic context compression near token limits",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "semantic-memory-search": {
+    "value": "yes",
+    "quote": "**Recall** — semantic search across past conversations",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "activity-logs": {
+    "value": "yes",
+    "quote": "compact info-level iteration logs; full request/response dumps at trace level",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md"
+   },
+   "many-messaging-apps": {
+    "value": "partial",
+    "quote": "Telegram ships as a [channel plugin] , and Discord, Slack, email or anything else connects the same way",
+    "source": "https://github.com/aspasskiy/GoGogot/blob/e509ef7d09151b80ce56876c8848d7b1b85f12fc/README.md",
+    "second_check": true
+   }
+  },
+  "bensenescu/downy": {
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "use any model on OpenRouter or Workers AI",
+    "source": "https://github.com/bensenescu/downy/blob/1b8ce88b50f71a857547c01b8bc5db5163aed577/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Runs in your Cloudflare account or locally.",
+    "source": "https://github.com/bensenescu/downy/blob/1b8ce88b50f71a857547c01b8bc5db5163aed577/README.md"
+   },
+   "skill-system": {
+    "value": "yes",
+    "quote": "Each agent has its own personality, skills, tools, and workspace.",
+    "source": "https://github.com/bensenescu/downy/blob/1b8ce88b50f71a857547c01b8bc5db5163aed577/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Manage workspaces, tools, and background tasks directly in the app",
+    "source": "https://github.com/bensenescu/downy/blob/1b8ce88b50f71a857547c01b8bc5db5163aed577/README.md"
+   },
+   "protected-sign-in": {
+    "value": "yes",
+    "quote": "it gates all traffic to the service unless you've authenticated",
+    "source": "https://github.com/bensenescu/downy/blob/1b8ce88b50f71a857547c01b8bc5db5163aed577/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "**[Exa] API key** — free $10 credit, effectively unlimited for personal use. Required for search.",
+    "source": "https://github.com/bensenescu/downy/blob/1b8ce88b50f71a857547c01b8bc5db5163aed577/README.md"
+   },
+   "docker-or-cloud-deployment": {
+    "value": "yes",
+    "quote": "[Alchemy] makes it simpler to deploy to Cloudflare.",
+    "source": "https://github.com/bensenescu/downy/blob/1b8ce88b50f71a857547c01b8bc5db5163aed577/README.md"
+   },
+   "text-file-configuration": {
+    "value": "yes",
+    "quote": "cp .env.example .env # then fill in EXA_API_KEY and ALCHEMY_PASSWORD",
+    "source": "https://github.com/bensenescu/downy/blob/1b8ce88b50f71a857547c01b8bc5db5163aed577/README.md"
+   },
+   "mobile-access": {
+    "value": "yes",
+    "quote": "Build a team of agents and work with them from any device.",
+    "source": "https://github.com/bensenescu/downy/blob/1b8ce88b50f71a857547c01b8bc5db5163aed577/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "each agent and subagent is its own Durable Object",
+    "source": "https://github.com/bensenescu/downy/blob/1b8ce88b50f71a857547c01b8bc5db5163aed577/README.md"
+   },
+   "multiple-agents": {
+    "value": "yes",
+    "quote": "Best UX for working with multiple agents.",
+    "source": "https://github.com/bensenescu/downy/blob/1b8ce88b50f71a857547c01b8bc5db5163aed577/README.md"
+   },
+   "background-task-control": {
+    "value": "yes",
+    "quote": "Manage workspaces, tools, and background tasks directly in the app",
+    "source": "https://github.com/bensenescu/downy/blob/1b8ce88b50f71a857547c01b8bc5db5163aed577/README.md"
+   }
+  },
+  "The-Swarm-Corporation/ClawSwarm": {
+   "many-messaging-apps": {
+    "value": "yes",
+    "quote": "responds to users on Telegram, Discord, and WhatsApp through a centralized **Messaging Gateway**",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "telegram-support": {
+    "value": "yes",
+    "quote": "**Multi-channel messaging** | One API for Telegram, Discord, and WhatsApp.",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "guided-setup": {
+    "value": "yes",
+    "quote": "run the interactive wizard to generate `claw_config.yaml`",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "ClawSwarm supports local models via **vLLM** (GPU) or **HuggingFace Transformers** (CPU/GPU)",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "24/7 operation under systemd or managed runtimes",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "Conversation history is persisted in a markdown file",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "skill-system": {
+    "value": "yes",
+    "quote": "Backwards compatible with all Swarms skills",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "`run_claude_developer` (Read, Write, Edit, Bash, Grep, Glob, etc.).",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "file-access": {
+    "value": "yes",
+    "quote": "`run_claude_developer` (Read, Write, Edit, Bash, Grep, Glob, etc.).",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "**ClawSwarm-Search** (web/semantic search via Exa)",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "docker-or-cloud-deployment": {
+    "value": "yes",
+    "quote": "[Railway] is the easiest way to deploy ClawSwarm.",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "runs-as-background-service": {
+    "value": "yes",
+    "quote": "long-running agent loop, Dockerfile, and 24/7 operation under systemd",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "text-file-configuration": {
+    "value": "yes",
+    "quote": "run the interactive wizard to generate `claw_config.yaml`",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "works-with-coding-agents": {
+    "value": "yes",
+    "quote": "**ClawSwarm-Developer** (implementation and debugging via Claude Code)",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "a director agent plans and delegates to specialist workers",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "multiple-agents": {
+    "value": "yes",
+    "quote": "a multi-agent personal productivity operating system powered by hundreds of agents",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "custom-agents": {
+    "value": "yes",
+    "quote": "Add workers with any tools, model, and role",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "semantic-memory-search": {
+    "value": "yes",
+    "quote": "the memory is embedded and RAG is used to retrieve only the most relevant chunks",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "clawswarm run --api # + public REST API on the configured port",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "specialised-built-in-tools": {
+    "value": "yes",
+    "quote": "launch tokens and claim fees on Swarms World/Solana",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md"
+   },
+   "voice-support": {
+    "value": "no",
+    "quote": "**Voice / Canvas / Nodes** | Not included",
+    "source": "https://github.com/The-Swarm-Corporation/ClawSwarm/blob/96792d253da945681492255718dd68aec66f1b08/README.md",
+    "second_check": true
+   }
+  },
+  "akitaonrails/FrankClaw": {
+   "many-messaging-apps": {
+    "value": "yes",
+    "quote": "7 messaging channels: Web, Telegram, Discord, Slack, Signal, WhatsApp, Email (IMAP/SMTP)",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "telegram-support": {
+    "value": "yes",
+    "quote": "Messaging channel adapters (Web, Telegram, Discord, Slack, Signal, WhatsApp, Email)",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "guided-setup": {
+    "value": "yes",
+    "quote": "interactive setup wizard, doctor diagnostics, security audit with severity ratings",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "OpenAI, Anthropic, Ollama, GitHub Copilot, Google Gemini, OpenRouter, Groq, Together, DeepSeek",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "For local-only setup with Ollama:",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "`docker compose up -d` starts the gateway, headless Chromium, and Cloudflare tunnel in one command",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "Memory/RAG: SQLite FTS5 + vector search with embedding providers, file sync",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "Cron, event triggers (message pattern, system events), manual invocation with guardrails",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "skill-system": {
+    "value": "yes",
+    "quote": "Full agent runtime: context compaction, subagent orchestration, command system, skills, hooks",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Rich 8-tab web console: dark mode, tool approval UI, usage analytics, agent management",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "Interactive REPL (`frankclaw chat`) with streaming, slash commands, and tab completion",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "[ai-jail] integration (bubblewrap + landlock) for OS-level command isolation",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "approval-for-risky-actions": {
+    "value": "yes",
+    "quote": "per-tool approval overrides and inline approval UI",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "permission-policies": {
+    "value": "yes",
+    "quote": "configurable security policy (deny-all, allowlist, or allow-all)",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "protected-sign-in": {
+    "value": "yes",
+    "quote": "Auth is required — set a token in `frankclaw.toml`.",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "encrypted-data-storage": {
+    "value": "yes",
+    "quote": "SQLite-backed with ChaCha20-Poly1305 encryption at rest",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "built-in-security-protections": {
+    "value": "yes",
+    "quote": "12 regex patterns scan all LLM and tool output for accidentally exposed API keys",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Shell command execution with timeout, output truncation, and configurable security policy",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "browser-control": {
+    "value": "yes",
+    "quote": "FrankClaw can now drive a real Chromium instance over the DevTools protocol",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "Model Context Protocol client (stdio + HTTP transports) connects any MCP server",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "Manifest-based plugin discovery, enable/disable lifecycle, CLI management",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "docker-or-cloud-deployment": {
+    "value": "yes",
+    "quote": "`docker compose up -d` starts three services: the FrankClaw gateway, headless Chromium",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "runs-as-background-service": {
+    "value": "yes",
+    "quote": "process management (start/stop daemon), status, remote exposure checks, onboarding, and systemd unit generation",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "text-file-configuration": {
+    "value": "yes",
+    "quote": "This creates `~/.local/share/frankclaw/frankclaw.toml` with secure defaults",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "base_url = \"http://127.0.0.1:11434\"",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "model-provider-failover": {
+    "value": "yes",
+    "quote": "model-aware failover routing, circuit breaker, and retry with exponential backoff",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "adjustable-model-settings": {
+    "value": "yes",
+    "quote": "extended reasoning with configurable thinking budget",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "accepts-attachments": {
+    "value": "yes",
+    "quote": "tool approval cards, image paste, usage analytics with CSV export",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "email-support": {
+    "value": "yes",
+    "quote": "7 messaging channels: Web, Telegram, Discord, Slack, Signal, WhatsApp, Email (IMAP/SMTP)",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "9 locales (en, pt-BR, pt-PT, es, fr, de, it, ja, ko) via `FRANKCLAW_LANG`",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "Agent runtime, prompt templates, subagent orchestration, context compaction",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "multiple-agents": {
+    "value": "yes",
+    "quote": "Connect, Chat, Canvas, System, Usage, Agents, Cron, Logs",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "task-progress-tracking": {
+    "value": "yes",
+    "quote": "Full lifecycle tracking (Pending→InProgress→Completed→Accepted) with stuck detection",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "long-conversation-compaction": {
+    "value": "yes",
+    "quote": "Full agent runtime: context compaction, subagent orchestration",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "semantic-memory-search": {
+    "value": "yes",
+    "quote": "SQLite FTS5 full-text search + cosine vector similarity with hybrid scoring",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "SQLite session store with optional encrypted transcripts",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "OpenAI-compatible API (`/v1/chat/completions`, `/v1/models`) for drop-in client support",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "webhook-triggers": {
+    "value": "yes",
+    "quote": "JSON path extraction from nested payloads, message templates, per-mapping concurrency limits",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "activity-logs": {
+    "value": "yes",
+    "quote": "Connect, Chat, Canvas, System, Usage, Agents, Cron, Logs",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   },
+   "document-generation-or-preview": {
+    "value": "yes",
+    "quote": "Canvas host with revision conflict detection, SVG/HTML/Markdown rendering in web console",
+    "source": "https://github.com/akitaonrails/FrankClaw/blob/d9812e9a3800bf8a54a100a3ec98be211e18efc4/README.md"
+   }
+  },
+  "shareAI-lab/BashClaw": {
+   "many-messaging-apps": {
+    "value": "yes",
+    "quote": "Add always-on messaging through Telegram, Discord, Slack, or Feishu.",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "telegram-support": {
+    "value": "yes",
+    "quote": "| Telegram | Stable | Bot API long-poll |",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "guided-setup": {
+    "value": "yes",
+    "quote": "If no API key is configured, a first-run setup overlay guides you through it.",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "It supports 18 providers and 25+ pre-configured models",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "# Local Ollama (no API key needed)",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "works-without-api-key": {
+    "value": "yes",
+    "quote": "Reuses your Claude subscription -- no API keys, no per-token cost.",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "BashClaw-specific tools (memory, cron, spawn, agent_message) are bridged",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "BashClaw-specific tools (memory, cron, spawn, agent_message) are bridged",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "# or set via web dashboard",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "bashclaw agent -i # interactive REPL",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "permission-policies": {
+    "value": "yes",
+    "quote": "Security layer (rate limiting, tool policies, RBAC)",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "restricts-who-can-message": {
+    "value": "yes",
+    "quote": "| ui/style.css | | pairing codes |",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "built-in-security-protections": {
+    "value": "yes",
+    "quote": "| http_handler | | SSRF filter |",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "| `shell` | Bash | native |",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "file-access": {
+    "value": "yes",
+    "quote": "| `write_file` | Write | native |",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "| `web_search` | WebSearch | native |",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "| http_handler | | SSRF filter | | plugin.sh |",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "runs-as-background-service": {
+    "value": "yes",
+    "quote": "| (plugins) | | session.sh | | daemon.sh |",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "| macOS / Linux | `localhost:18789` | Full browser experience |",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "text-file-configuration": {
+    "value": "yes",
+    "quote": "All configuration is in `lib/models.json` -- adding a provider is a JSON entry",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "Every provider supports base URL override via environment variable.",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "adjustable-model-settings": {
+    "value": "yes",
+    "quote": "Override model (e.g. `\"opus\"`, `\"sonnet\"`, `\"haiku\"`).",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "works-with-coding-agents": {
+    "value": "yes",
+    "quote": "The **claude** engine delegates execution to [Claude Code CLI]",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "mobile-access": {
+    "value": "yes",
+    "quote": "| Android Termux | `localhost:18789` in phone browser | Responsive touch UI |",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "multiple-agents": {
+    "value": "yes",
+    "quote": "Different agents can use different engines:",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "custom-agents": {
+    "value": "yes",
+    "quote": "Each agent can use a different engine.",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "editable-personality": {
+    "value": "yes",
+    "quote": "Workspace loading (SOUL.md, MEMORY.md, BOOT.md, IDENTITY.md)",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "long-conversation-compaction": {
+    "value": "yes",
+    "quote": "Handles context overflow with automatic compaction, model fallback, and session reset",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "Session persistence (JSONL)",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "| REST API (9) |",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   },
+   "activity-logs": {
+    "value": "yes",
+    "quote": "| ui/app.js | | tool policies | | autoreply.sh | | REST API (9) | | RBAC + audit |",
+    "source": "https://github.com/shareAI-lab/BashClaw/blob/4c23b05ff9f572aed59ee8c8de6b582023f0e8f6/README.md"
+   }
+  },
+  "openxjarvis/openclaw-python": {
+   "many-messaging-apps": {
+    "value": "yes",
+    "quote": "A self-hosted AI gateway that connects your messaging channels to LLMs:",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "telegram-support": {
+    "value": "yes",
+    "quote": "| **Telegram** | ✅ Production ready | Fully tested and operational |",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "guided-setup": {
+    "value": "yes",
+    "quote": "Run the interactive setup wizard:",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "LLM Provider Support (25+ Providers)",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "| **Ollama (local models)** | ✅ Production ready | Tested locally |",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "a self-hosted personal AI assistant gateway.",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "**Cron scheduler** — Autonomous scheduled tasks with flexible timing",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "skill-system": {
+    "value": "yes",
+    "quote": "| Skill system | ✅ Production |",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "**Web UI** — Chat, session management, config at `http://localhost:18789`",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "**Sub-agents** — Spawn, registry, thread binding, Docker sandbox",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "approval-for-risky-actions": {
+    "value": "yes",
+    "quote": "\"security\": \"full\", \"ask\": \"on-miss\"",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "permission-policies": {
+    "value": "yes",
+    "quote": "**Permission presets** — Quick security level switching (Relaxed/Trusted/Standard/Strict)",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "restricts-who-can-message": {
+    "value": "yes",
+    "quote": "New users must request access and be approved via CLI",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Controls whether the agent can execute shell commands.",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "file-access": {
+    "value": "yes",
+    "quote": "File read/write operations are always available regardless of this setting.",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "text-file-configuration": {
+    "value": "yes",
+    "quote": "Edit `~/.openclaw/openclaw.json` for advanced settings:",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "**Custom Providers:** Any OpenAI/Anthropic-compatible endpoint",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "accepts-attachments": {
+    "value": "yes",
+    "quote": "| Image / File / Voice message | ✅ |",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "calendar-access": {
+    "value": "yes",
+    "quote": "| `calendar:calendar.event:write` | Creating calendar events |",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "group-chat-support": {
+    "value": "yes",
+    "quote": "| Mention / group chat | ✅ |",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "| Sub-agents (spawn, registry) | ✅ Production |",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "background-task-control": {
+    "value": "yes",
+    "quote": "**Queue control** — `/stop` to abort, `/queue` to change behavior",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "task-progress-tracking": {
+    "value": "yes",
+    "quote": "**Streaming progress** — DMs show reasoning steps; groups show live preview bubble",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "long-conversation-compaction": {
+    "value": "yes",
+    "quote": "| Context compaction | ✅ Production |",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "| Session management | ✅ Production |",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   },
+   "specialised-built-in-tools": {
+    "value": "yes",
+    "quote": "reactions, pairing, multi-account, Bitable, Wiki, Doc tools",
+    "source": "https://github.com/openxjarvis/openclaw-python/blob/a6ce3e607a03127ed3ee04d61cedf0452eba0eb6/README.md"
+   }
+  },
+  "pinpox/opencrow": {
+   "many-messaging-apps": {
+    "value": "yes",
+    "quote": "OpenCrow supports multiple messaging backends:",
+    "source": "https://github.com/pinpox/opencrow/blob/d360c0cbd5e8cf6f73db6134226122e36aa9e388/README.md"
+   },
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "auto-compaction, and multi-provider LLM",
+    "source": "https://github.com/pinpox/opencrow/blob/d360c0cbd5e8cf6f73db6134226122e36aa9e388/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Step-by-step NixOS deployment with Matrix",
+    "source": "https://github.com/pinpox/opencrow/blob/d360c0cbd5e8cf6f73db6134226122e36aa9e388/README.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "session data persists across restarts.",
+    "source": "https://github.com/pinpox/opencrow/blob/d360c0cbd5e8cf6f73db6134226122e36aa9e388/README.md"
+   },
+   "long-conversation-compaction": {
+    "value": "yes",
+    "quote": "built-in tools, session persistence, auto-compaction",
+    "source": "https://github.com/pinpox/opencrow/blob/d360c0cbd5e8cf6f73db6134226122e36aa9e388/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "Periodic checks, one-shot reminders, trigger pipes",
+    "source": "https://github.com/pinpox/opencrow/blob/d360c0cbd5e8cf6f73db6134226122e36aa9e388/README.md"
+   },
+   "skill-system": {
+    "value": "yes",
+    "quote": "Teaching the agent new capabilities via markdown instructions",
+    "source": "https://github.com/pinpox/opencrow/blob/d360c0cbd5e8cf6f73db6134226122e36aa9e388/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "TypeScript lifecycle hooks and custom tools",
+    "source": "https://github.com/pinpox/opencrow/blob/d360c0cbd5e8cf6f73db6134226122e36aa9e388/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Don't run it on a machine where you'd mind the > LLM running arbitrary commands.",
+    "source": "https://github.com/pinpox/opencrow/blob/d360c0cbd5e8cf6f73db6134226122e36aa9e388/README.md"
+   },
+   "docker-or-cloud-deployment": {
+    "value": "yes",
+    "quote": "**Use a NixOS container, VM, or similar isolation.** The included > NixOS module does exactly that.",
+    "source": "https://github.com/pinpox/opencrow/blob/d360c0cbd5e8cf6f73db6134226122e36aa9e388/README.md"
+   },
+   "permission-policies": {
+    "value": "no",
+    "quote": "There is no whitelisting, permission system, or tool filtering.",
+    "source": "https://github.com/pinpox/opencrow/blob/d360c0cbd5e8cf6f73db6134226122e36aa9e388/README.md",
+    "second_check": true
+   }
+  },
+  "IPADS-SAI/MobiClaw": {
+   "web-search": {
+    "value": "yes",
+    "quote": "联网搜索默认采用 Brave Search：先检索候选来源链接与摘要，再按需抓取网页正文。",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "document-generation-or-preview": {
+    "value": "yes",
+    "quote": "能够支持网页搜索，文档生成，论文查找，定时任务",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "# 周期任务，基于cron表达式",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "skill-system": {
+    "value": "yes",
+    "quote": "发现方式：扫描 `mobiclaw/skills/*/SKILL.md`",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "controls-devices": {
+    "value": "yes",
+    "quote": "可以和 [MobiAgent] 对接，获取更强的手机控制与交互能力",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "multiple-agents": {
+    "value": "yes",
+    "quote": "Router Agent：根据任务语义选择目标 Agent",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "Planner Agent：复合任务自动拆分为阶段子任务（串并行混合）",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "custom-agents": {
+    "value": "yes",
+    "quote": "当前支持通过配置文件自动注册自定义 Agent",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "guided-setup": {
+    "value": "yes",
+    "quote": "交互式完成选项配置（如选择模型，接入飞书，配置可选项等）",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "**`--interactive`**：交互模式，终端多轮对话",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "使用Web UI 访问控制台，进行对话和配置系统设置。",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "protected-sign-in": {
+    "value": "yes",
+    "quote": "`MOBICLAW_GATEWAY_API_KEY`：网关鉴权（Bearer token）",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "mobile-access": {
+    "value": "yes",
+    "quote": "MobiClaw提供了一个安卓客户端，可以快速连接 MobiClaw Gateway Server",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "`mobiclaw/tools/`（mobi / web / shell / file / papers / office / etc.）",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "file-access": {
+    "value": "yes",
+    "quote": "`mobiclaw/tools/`（mobi / web / shell / file / papers / office / etc.）",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "export OPENROUTER_BASE_URL='https://openrouter.ai/api/v1'",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "adjustable-model-settings": {
+    "value": "yes",
+    "quote": "`temperature`：该 Agent 温度参数",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "text-file-configuration": {
+    "value": "yes",
+    "quote": "配置文件路径：`mobiclaw/configs/custom_agent.json`",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   },
+   "specialised-built-in-tools": {
+    "value": "yes",
+    "quote": "\"arxiv_search\", \"download_file\", \"extract_pdf_text\"",
+    "source": "https://github.com/IPADS-SAI/MobiClaw/blob/76bbf87812954f3eec2f7e5186414d2c46250e50/README.md"
+   }
+  },
+  "robertohluna/jido_claw": {
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "Interactive terminal agent with 30 tools, swarm orchestration, live display",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "LiveView UI — dashboard, forge terminal, workflows, agents, projects, settings, GTD",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Tauri + Burrito packaging — native binary with embedded Phoenix server",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "Forge runs code in isolated sprite containers",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "approval-for-risky-actions": {
+    "value": "yes",
+    "quote": "approval gates — human-in-the-loop for critical operations",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "encrypted-data-storage": {
+    "value": "yes",
+    "quote": "AES-256-GCM encryption at rest",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "built-in-security-protections": {
+    "value": "yes",
+    "quote": "multi-layer secret redaction (logs, prompts, UI, PubSub)",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "protected-sign-in": {
+    "value": "yes",
+    "quote": "API endpoints are protected via Bearer token or `x-api-key` header",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "telegram-support": {
+    "value": "yes",
+    "quote": "WebSocket RPC, Discord, Telegram",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "guided-setup": {
+    "value": "yes",
+    "quote": "it drops you into a setup wizard on first launch",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "many-model-providers": {
+    "value": "yes",
+    "quote": "Ollama (local + cloud), Anthropic, OpenAI, Google, Groq, xAI, OpenRouter — 8 providers, 35+ models",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "Ollama (local + cloud)",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "JidoClaw runs anywhere Elixir runs: your laptop, a single VPS",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "File ops, git, shell, code search, memory, solution caching",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "Schedule recurring tasks via agent tools or CLI",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "skill-system": {
+    "value": "yes",
+    "quote": "Skills with `depends_on` annotations execute in parallel phases",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "jido_shell-backed sessions preserve working directory and env vars across commands",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "file-access": {
+    "value": "yes",
+    "quote": "File ops, git, shell, code search",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "REST API (OpenAI-compatible)",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "webhook-triggers": {
+    "value": "yes",
+    "quote": "Configure your GitHub App to send `issues` and `issue_comment` events to `/webhooks/github`.",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "github-integration": {
+    "value": "yes",
+    "quote": "Hierarchical agent pipeline processes issues end-to-end — triage, research, patch, PR",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "The LLM decides when to spawn child agents",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "multiple-agents": {
+    "value": "yes",
+    "quote": "Lightweight processes, fault tolerance, hot code reload — no Kubernetes required for multi-agent workloads",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "custom-agents": {
+    "value": "yes",
+    "quote": "Custom agents, skills, channel adapters, tool approval workflows — all defined in YAML",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "text-file-configuration": {
+    "value": "yes",
+    "quote": "tool approval workflows — all defined in YAML",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "task-progress-tracking": {
+    "value": "yes",
+    "quote": "Real-time agent tree with per-agent stats, tool tracking, token counts",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "activity-logs": {
+    "value": "yes",
+    "quote": "Sandbox session audit trail",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "works-with-coding-agents": {
+    "value": "yes",
+    "quote": "Claude CLI with `--output-format stream-json`",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "background-task-control": {
+    "value": "yes",
+    "quote": "`spawn_agent`, `list_agents`, `send_to_agent`, `kill_agent` are first-class tools",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   },
+   "specialised-built-in-tools": {
+    "value": "yes",
+    "quote": "Getting Things Done task management — inbox capture, context/energy tracking",
+    "source": "https://github.com/robertohluna/jido_claw/blob/fa23f43d99114ea659a1ce05a54f630a11e4419c/README.md"
+   }
+  }
+ }
+}

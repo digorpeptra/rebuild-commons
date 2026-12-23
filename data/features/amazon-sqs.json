@@ -1,0 +1,1061 @@
+{
+ "software": "Amazon SQS",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "sqs-compatible-api",
+   "name": "SQS-compatible API",
+   "group": "SQS compatibility"
+  },
+  {
+   "id": "works-with-aws-sdks",
+   "name": "Works with AWS SDKs",
+   "group": "SQS compatibility"
+  },
+  {
+   "id": "all-sqs-api-actions",
+   "name": "All SQS API actions",
+   "group": "SQS compatibility"
+  },
+  {
+   "id": "visibility-timeouts",
+   "name": "Visibility timeouts",
+   "group": "Queue features"
+  },
+  {
+   "id": "dead-letter-queues",
+   "name": "Dead-letter queues",
+   "group": "Queue features"
+  },
+  {
+   "id": "ordered-or-fifo-queues",
+   "name": "Ordered or FIFO queues",
+   "group": "Queue features"
+  },
+  {
+   "id": "message-deduplication",
+   "name": "Message deduplication",
+   "group": "Queue features"
+  },
+  {
+   "id": "delayed-or-scheduled-messages",
+   "name": "Delayed or scheduled messages",
+   "group": "Queue features"
+  },
+  {
+   "id": "long-polling",
+   "name": "Long polling",
+   "group": "Queue features"
+  },
+  {
+   "id": "message-batching",
+   "name": "Message batching",
+   "group": "Queue features"
+  },
+  {
+   "id": "durable-message-storage",
+   "name": "Durable message storage",
+   "group": "Reliability and scale"
+  },
+  {
+   "id": "high-availability-clustering",
+   "name": "High availability clustering",
+   "group": "Reliability and scale"
+  },
+  {
+   "id": "built-for-large-scale",
+   "name": "Built for large scale",
+   "group": "Reliability and scale"
+  },
+  {
+   "id": "self-hosted",
+   "name": "Self-hosted",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "hosted-service-option",
+   "name": "Hosted service option",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "postgresql-or-sql-storage",
+   "name": "PostgreSQL or SQL storage",
+   "group": "Reliability and scale"
+  },
+  {
+   "id": "sqlite-storage",
+   "name": "SQLite storage",
+   "group": "Reliability and scale"
+  },
+  {
+   "id": "in-memory-mode",
+   "name": "In-memory mode",
+   "group": "Reliability and scale"
+  },
+  {
+   "id": "geo-replication",
+   "name": "Geo-replication",
+   "group": "Reliability and scale"
+  },
+  {
+   "id": "publish-subscribe-messaging",
+   "name": "Publish-subscribe messaging",
+   "group": "Messaging and protocols"
+  },
+  {
+   "id": "general-purpose-message-broker",
+   "name": "General-purpose message broker",
+   "group": "Messaging and protocols"
+  },
+  {
+   "id": "persistent-log-streams",
+   "name": "Persistent log streams",
+   "group": "Messaging and protocols"
+  },
+  {
+   "id": "client-libraries",
+   "name": "Client libraries",
+   "group": "Messaging and protocols"
+  },
+  {
+   "id": "works-with-celery",
+   "name": "Works with Celery",
+   "group": "SQS compatibility"
+  },
+  {
+   "id": "local-cloud-testing-substitute",
+   "name": "Local cloud testing substitute",
+   "group": "SQS compatibility"
+  },
+  {
+   "id": "message-retention-settings",
+   "name": "Message retention settings",
+   "group": "Queue features"
+  },
+  {
+   "id": "adjustable-message-limits",
+   "name": "Adjustable message limits",
+   "group": "Queue features"
+  },
+  {
+   "id": "automatic-queue-creation",
+   "name": "Automatic queue creation",
+   "group": "Queue features"
+  },
+  {
+   "id": "queue-tags",
+   "name": "Queue tags",
+   "group": "Queue features"
+  },
+  {
+   "id": "accepts-any-data-format",
+   "name": "Accepts any data format",
+   "group": "Queue features"
+  },
+  {
+   "id": "authentication",
+   "name": "Authentication",
+   "group": "Security and tenancy"
+  },
+  {
+   "id": "encrypted-connections",
+   "name": "Encrypted connections",
+   "group": "Security and tenancy"
+  },
+  {
+   "id": "access-authorization",
+   "name": "Access authorization",
+   "group": "Security and tenancy"
+  },
+  {
+   "id": "multi-tenant-isolation",
+   "name": "Multi-tenant isolation",
+   "group": "Security and tenancy"
+  },
+  {
+   "id": "rate-limits-or-quotas",
+   "name": "Rate limits or quotas",
+   "group": "Security and tenancy"
+  },
+  {
+   "id": "web-management-interface",
+   "name": "Web management interface",
+   "group": "Operations and management"
+  },
+  {
+   "id": "admin-api",
+   "name": "Admin API",
+   "group": "Operations and management"
+  },
+  {
+   "id": "command-line-tools",
+   "name": "Command-line tools",
+   "group": "Operations and management"
+  },
+  {
+   "id": "metrics-monitoring",
+   "name": "Metrics monitoring",
+   "group": "Operations and management"
+  },
+  {
+   "id": "logging-or-tracing",
+   "name": "Logging or tracing",
+   "group": "Operations and management"
+  },
+  {
+   "id": "docker-support",
+   "name": "Docker support",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "kubernetes-deployment-tooling",
+   "name": "Kubernetes deployment tooling",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "single-binary",
+   "name": "Single binary",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "runs-without-external-services",
+   "name": "Runs without external services",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "quick-start-without-configuration",
+   "name": "Quick start without configuration",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "configurable-server-settings",
+   "name": "Configurable server settings",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "embeddable-as-a-library",
+   "name": "Embeddable as a library",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "runs-on-many-platforms",
+   "name": "Runs on many platforms",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "amqp-support",
+   "name": "AMQP support",
+   "group": "Messaging and protocols"
+  },
+  {
+   "id": "mqtt-support",
+   "name": "MQTT support",
+   "group": "Messaging and protocols"
+  },
+  {
+   "id": "stomp-support",
+   "name": "STOMP support",
+   "group": "Messaging and protocols"
+  },
+  {
+   "id": "http-or-websocket-protocols",
+   "name": "HTTP or WebSocket protocols",
+   "group": "Messaging and protocols"
+  },
+  {
+   "id": "jms-support",
+   "name": "JMS support",
+   "group": "Messaging and protocols"
+  },
+  {
+   "id": "documented-wire-protocol",
+   "name": "Documented wire protocol",
+   "group": "Messaging and protocols"
+  },
+  {
+   "id": "connectors-to-other-systems",
+   "name": "Connectors to other systems",
+   "group": "Messaging and protocols"
+  },
+  {
+   "id": "commercial-support",
+   "name": "Commercial support",
+   "group": "Operations and management"
+  }
+ ],
+ "answers": {
+  "nsqio/nsq": {
+   "built-for-large-scale": {
+    "value": "yes",
+    "quote": "designed to operate at scale, handling billions of messages per day",
+    "source": "https://github.com/nsqio/nsq/blob/85cf10c09c6c3c86160d6f0eb156f62d0efc1648/README.md"
+   },
+   "high-availability-clustering": {
+    "value": "yes",
+    "quote": "without single points of failure, enabling fault tolerance and high availability",
+    "source": "https://github.com/nsqio/nsq/blob/85cf10c09c6c3c86160d6f0eb156f62d0efc1648/README.md"
+   },
+   "accepts-any-data-format": {
+    "value": "yes",
+    "quote": "it is agnostic to data format (messages can be JSON, MsgPack, Protocol Buffers, or anything else)",
+    "source": "https://github.com/nsqio/nsq/blob/85cf10c09c6c3c86160d6f0eb156f62d0efc1648/README.md"
+   },
+   "client-libraries": {
+    "value": "yes",
+    "quote": "Official Go and Python libraries are available out of the box",
+    "source": "https://github.com/nsqio/nsq/blob/85cf10c09c6c3c86160d6f0eb156f62d0efc1648/README.md"
+   },
+   "documented-wire-protocol": {
+    "value": "yes",
+    "quote": "if you're interested in building your own, there's a [protocol spec][protocol]",
+    "source": "https://github.com/nsqio/nsq/blob/85cf10c09c6c3c86160d6f0eb156f62d0efc1648/README.md"
+   },
+   "runs-without-external-services": {
+    "value": "yes",
+    "quote": "compiled binaries have no runtime dependencies",
+    "source": "https://github.com/nsqio/nsq/blob/85cf10c09c6c3c86160d6f0eb156f62d0efc1648/README.md"
+   },
+   "runs-on-many-platforms": {
+    "value": "yes",
+    "quote": "We publish [binary releases][installing] for Linux, Darwin, FreeBSD and Windows",
+    "source": "https://github.com/nsqio/nsq/blob/85cf10c09c6c3c86160d6f0eb156f62d0efc1648/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "as well as an official [Docker image][docker_deployment]",
+    "source": "https://github.com/nsqio/nsq/blob/85cf10c09c6c3c86160d6f0eb156f62d0efc1648/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "all parameters are specified on the command line",
+    "source": "https://github.com/nsqio/nsq/blob/85cf10c09c6c3c86160d6f0eb156f62d0efc1648/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "**NSQ** is easy to configure and deploy",
+    "source": "https://github.com/nsqio/nsq/blob/85cf10c09c6c3c86160d6f0eb156f62d0efc1648/README.md"
+   }
+  },
+  "nats-io/nats-server": {
+   "client-libraries": {
+    "value": "yes",
+    "quote": "NATS has over [40 client language implementations]",
+    "source": "https://github.com/nats-io/nats-server/blob/164418744058e704ded16bd015c6804e6c06b5c0/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "its server can run on-premise, in the cloud, at the edge",
+    "source": "https://github.com/nats-io/nats-server/blob/164418744058e704ded16bd015c6804e6c06b5c0/README.md"
+   },
+   "runs-on-many-platforms": {
+    "value": "yes",
+    "quote": "its server can run on-premise, in the cloud, at the edge, and even on a Raspberry Pi",
+    "source": "https://github.com/nats-io/nats-server/blob/164418744058e704ded16bd015c6804e6c06b5c0/README.md"
+   }
+  },
+  "apache/pulsar": {
+   "publish-subscribe-messaging": {
+    "value": "yes",
+    "quote": "Pulsar is a distributed pub-sub messaging platform",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "built-for-large-scale": {
+    "value": "yes",
+    "quote": "Horizontally scalable (Millions of independent topics and millions of messages published per second)",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "ordered-or-fifo-queues": {
+    "value": "yes",
+    "quote": "Strong ordering and consistency guarantees",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "durable-message-storage": {
+    "value": "yes",
+    "quote": "Low latency durable storage",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "multi-tenant-isolation": {
+    "value": "yes",
+    "quote": "Designed for being deployed as a hosted service: - Multi-tenant",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "authentication": {
+    "value": "yes",
+    "quote": "- Multi-tenant - Authentication - Authorization",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "access-authorization": {
+    "value": "yes",
+    "quote": "- Authentication - Authorization - Quotas",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "rate-limits-or-quotas": {
+    "value": "yes",
+    "quote": "- Authorization - Quotas - Support mixing very different workloads",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "admin-api": {
+    "value": "yes",
+    "quote": "REST API for provisioning, admin and stats",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "http-or-websocket-protocols": {
+    "value": "yes",
+    "quote": "REST API for provisioning, admin and stats",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "geo-replication": {
+    "value": "yes",
+    "quote": "- Geo replication",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "message-batching": {
+    "value": "yes",
+    "quote": "Transparent batching of messages",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "client-libraries": {
+    "value": "yes",
+    "quote": "[.NET/C# Client] - [C++ Client] - [Go Client]",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "connectors-to-other-systems": {
+    "value": "yes",
+    "quote": "components in the Pulsar ecosystem, including connectors, adapters, and other language clients",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "kubernetes-deployment-tooling": {
+    "value": "yes",
+    "quote": "### Helm Chart - [Pulsar Helm Chart]",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "Pulsar Docker images come with the most recent Java version",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "web-management-interface": {
+    "value": "yes",
+    "quote": "### Dashboard & Management Tools - [Dekaf UI] - [Pulsar Manager]",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   },
+   "command-line-tools": {
+    "value": "yes",
+    "quote": "bin/pulsar standalone # run a standalone service",
+    "source": "https://github.com/apache/pulsar/blob/a09dedcd042c8db89f91d96013a712d48f6d6e06/README.md"
+   }
+  },
+  "rabbitmq/rabbitmq-server": {
+   "general-purpose-message-broker": {
+    "value": "yes",
+    "quote": "multi-protocol messaging and streaming broker",
+    "source": "https://github.com/rabbitmq/rabbitmq-server/blob/1c38be929adbe7bd4245191014006dd878217cbd/README.md"
+   },
+   "amqp-support": {
+    "value": "yes",
+    "quote": "* AMQP 1.0 * AMQP 0-9-1",
+    "source": "https://github.com/rabbitmq/rabbitmq-server/blob/1c38be929adbe7bd4245191014006dd878217cbd/README.md"
+   },
+   "mqtt-support": {
+    "value": "yes",
+    "quote": "* MQTT 3.1, 3.1.1, and 5.0",
+    "source": "https://github.com/rabbitmq/rabbitmq-server/blob/1c38be929adbe7bd4245191014006dd878217cbd/README.md"
+   },
+   "stomp-support": {
+    "value": "yes",
+    "quote": "* STOMP 1.0 through 1.2",
+    "source": "https://github.com/rabbitmq/rabbitmq-server/blob/1c38be929adbe7bd4245191014006dd878217cbd/README.md"
+   },
+   "http-or-websocket-protocols": {
+    "value": "yes",
+    "quote": "* [MQTT over WebSocket] * [STOMP over WebSocket]",
+    "source": "https://github.com/rabbitmq/rabbitmq-server/blob/1c38be929adbe7bd4245191014006dd878217cbd/README.md"
+   },
+   "persistent-log-streams": {
+    "value": "yes",
+    "quote": "[Streams] : a persistent and replicated append-only log with non-destructive consumer semantics",
+    "source": "https://github.com/rabbitmq/rabbitmq-server/blob/1c38be929adbe7bd4245191014006dd878217cbd/README.md"
+   },
+   "durable-message-storage": {
+    "value": "yes",
+    "quote": "[Quorum queues] : a replicated, data safety- and consistency-oriented queue type",
+    "source": "https://github.com/rabbitmq/rabbitmq-server/blob/1c38be929adbe7bd4245191014006dd878217cbd/README.md"
+   },
+   "high-availability-clustering": {
+    "value": "yes",
+    "quote": "[Quorum queues] : a replicated, data safety- and consistency-oriented queue type",
+    "source": "https://github.com/rabbitmq/rabbitmq-server/blob/1c38be929adbe7bd4245191014006dd878217cbd/README.md"
+   },
+   "kubernetes-deployment-tooling": {
+    "value": "yes",
+    "quote": "[Kubernetes Cluster Operator]",
+    "source": "https://github.com/rabbitmq/rabbitmq-server/blob/1c38be929adbe7bd4245191014006dd878217cbd/README.md"
+   },
+   "command-line-tools": {
+    "value": "yes",
+    "quote": "[CLI tools guide]",
+    "source": "https://github.com/rabbitmq/rabbitmq-server/blob/1c38be929adbe7bd4245191014006dd878217cbd/README.md"
+   },
+   "metrics-monitoring": {
+    "value": "yes",
+    "quote": "[Monitoring] and [Prometheus/Grafana]",
+    "source": "https://github.com/rabbitmq/rabbitmq-server/blob/1c38be929adbe7bd4245191014006dd878217cbd/README.md"
+   },
+   "client-libraries": {
+    "value": "yes",
+    "quote": "[Client libraries and tools]",
+    "source": "https://github.com/rabbitmq/rabbitmq-server/blob/1c38be929adbe7bd4245191014006dd878217cbd/README.md"
+   },
+   "commercial-support": {
+    "value": "yes",
+    "quote": "[Commercial support] from [Broadcom] for open source RabbitMQ",
+    "source": "https://github.com/rabbitmq/rabbitmq-server/blob/1c38be929adbe7bd4245191014006dd878217cbd/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "[Configuration guide]",
+    "source": "https://github.com/rabbitmq/rabbitmq-server/blob/1c38be929adbe7bd4245191014006dd878217cbd/README.md"
+   },
+   "runs-on-many-platforms": {
+    "value": "yes",
+    "quote": "[Installation guides] for various platforms",
+    "source": "https://github.com/rabbitmq/rabbitmq-server/blob/1c38be929adbe7bd4245191014006dd878217cbd/README.md"
+   }
+  },
+  "beanstalkd/beanstalkd": {
+   "documented-wire-protocol": {
+    "value": "yes",
+    "quote": "See [doc/protocol.txt] for details of the network protocol.",
+    "source": "https://github.com/beanstalkd/beanstalkd/blob/25085c5f090031fd7110613a77fd6f816681d801/README.md"
+   },
+   "runs-on-many-platforms": {
+    "value": "yes",
+    "quote": "Requires Linux (2.6.17 or later), Mac OS X, FreeBSD, or Illumos.",
+    "source": "https://github.com/beanstalkd/beanstalkd/blob/25085c5f090031fd7110613a77fd6f816681d801/README.md"
+   },
+   "quick-start-without-configuration": {
+    "value": "yes",
+    "quote": "## Quick Start $ make $ ./beanstalkd",
+    "source": "https://github.com/beanstalkd/beanstalkd/blob/25085c5f090031fd7110613a77fd6f816681d801/README.md"
+   }
+  },
+  "softwaremill/elasticmq": {
+   "sqs-compatible-api": {
+    "value": "yes",
+    "quote": "[Amazon SQS] -compatible interface",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "works-with-aws-sdks": {
+    "value": "yes",
+    "quote": "To use [Amazon Java SDK] as an interface to an ElasticMQ server you just need",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "visibility-timeouts": {
+    "value": "yes",
+    "quote": "it is blocked for a specified amount of time (the visibility timeout)",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "dead-letter-queues": {
+    "value": "yes",
+    "quote": "dead-letters-queue { name = \"queue1-dead-letters\"",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "ordered-or-fifo-queues": {
+    "value": "yes",
+    "quote": "To create FIFO queue set value of `fifo` config parameter to `true`.",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "message-deduplication": {
+    "value": "yes",
+    "quote": "content-based-deduplication = true",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "delayed-or-scheduled-messages": {
+    "value": "yes",
+    "quote": "queues and messages can be configured to always deliver messages with a delay",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "long-polling": {
+    "value": "yes",
+    "quote": "receive-message-wait = 0 seconds",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "message-batching": {
+    "value": "yes",
+    "quote": "validates requests like SQS: queue name length, batch size, message attributes",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "durable-message-storage": {
+    "value": "yes",
+    "quote": "Queues and their messages can be persisted to SQL database in runtime.",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "runs stand-alone, via [Docker] or embedded",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "postgresql-or-sql-storage": {
+    "value": "yes",
+    "quote": "Queues and their messages can be persisted to SQL database in runtime.",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "in-memory-mode": {
+    "value": "yes",
+    "quote": "in-memory message queue system",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "local-cloud-testing-substitute": {
+    "value": "yes",
+    "quote": "it is a great SQS alternative both for testing purposes",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "message-retention-settings": {
+    "value": "yes",
+    "quote": "`message-retention-period` and `maximum-message-size` default to the values described",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "adjustable-message-limits": {
+    "value": "yes",
+    "quote": "Messages never expire and have no size limit, unless the queue sets",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "automatic-queue-creation": {
+    "value": "yes",
+    "quote": "ElasticMQ can automatically create a queue the first time any request targets it",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "queue-tags": {
+    "value": "yes",
+    "quote": "tags { tag1 = \"tagged1\" tag2 = \"tagged2\" }",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "web-management-interface": {
+    "value": "yes",
+    "quote": "Web UI for monitoring and managing queues",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "logging-or-tracing": {
+    "value": "yes",
+    "quote": "ElasticMQ uses [Slf4j] for logging.",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "The easiest way to run ElasticMQ locally is with Docker Compose.",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "ElasticMQ uses [Typesafe Config] for configuration.",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "embeddable-as-a-library": {
+    "value": "yes",
+    "quote": "ElasticMQ is easily embeddable",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "http-or-websocket-protocols": {
+    "value": "yes",
+    "quote": "an [SQS] -compatible REST (query) interface",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md"
+   },
+   "all-sqs-api-actions": {
+    "value": "partial",
+    "quote": "ElasticMQ implements a subset of the [SQS] query (REST) interface",
+    "source": "https://github.com/softwaremill/elasticmq/blob/e7d4d661a4188bc31b2fe2319a5710e037963278/README.md",
+    "second_check": true
+   }
+  },
+  "apache/activemq": {
+   "general-purpose-message-broker": {
+    "value": "yes",
+    "quote": "Apache ActiveMQ is a high performance Message Broker",
+    "source": "https://github.com/apache/activemq/blob/e29c44eecda3250103b99fafb74c280937444049/README.md"
+   },
+   "jms-support": {
+    "value": "yes",
+    "quote": "Jakarta Messaging 3.1.0, JMS 2.0 and JMS 1.1.",
+    "source": "https://github.com/apache/activemq/blob/e29c44eecda3250103b99fafb74c280937444049/README.md"
+   },
+   "amqp-support": {
+    "value": "yes",
+    "quote": "ActiveMQ supports several API and protocols: - Jakarta Messaging 3.1.0, JMS 2.0 and JMS 1.1. - AMQP",
+    "source": "https://github.com/apache/activemq/blob/e29c44eecda3250103b99fafb74c280937444049/README.md"
+   },
+   "mqtt-support": {
+    "value": "yes",
+    "quote": "- AMQP - MQTT - HTTP/WS",
+    "source": "https://github.com/apache/activemq/blob/e29c44eecda3250103b99fafb74c280937444049/README.md"
+   },
+   "stomp-support": {
+    "value": "yes",
+    "quote": "- HTTP/WS - STOMP",
+    "source": "https://github.com/apache/activemq/blob/e29c44eecda3250103b99fafb74c280937444049/README.md"
+   },
+   "http-or-websocket-protocols": {
+    "value": "yes",
+    "quote": "- MQTT - HTTP/WS - STOMP",
+    "source": "https://github.com/apache/activemq/blob/e29c44eecda3250103b99fafb74c280937444049/README.md"
+   },
+   "delayed-or-scheduled-messages": {
+    "value": "yes",
+    "quote": "ActiveMQ also provides advanced features like: - network of brokers - scheduling",
+    "source": "https://github.com/apache/activemq/blob/e29c44eecda3250103b99fafb74c280937444049/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "Docker images are also available on Docker Hub",
+    "source": "https://github.com/apache/activemq/blob/e29c44eecda3250103b99fafb74c280937444049/README.md"
+   },
+   "encrypted-connections": {
+    "value": "yes",
+    "quote": "ActiveMQ supports the use of SSL TCP connections",
+    "source": "https://github.com/apache/activemq/blob/e29c44eecda3250103b99fafb74c280937444049/README.md"
+   },
+   "command-line-tools": {
+    "value": "yes",
+    "quote": "you can start ActiveMQ with `./bin/activemq console` (foreground) or `./bin/activemq start`",
+    "source": "https://github.com/apache/activemq/blob/e29c44eecda3250103b99fafb74c280937444049/README.md"
+   }
+  },
+  "poundifdef/smoothmq": {
+   "sqs-compatible-api": {
+    "value": "yes",
+    "quote": "SmoothMQ is a drop-in replacement for SQS",
+    "source": "https://github.com/poundifdef/smoothmq/blob/a6094b12b2f13f3a0f6349ac12cccc2f4715a47b/README.md"
+   },
+   "works-with-aws-sdks": {
+    "value": "yes",
+    "quote": "This works with any SQS client in any language.",
+    "source": "https://github.com/poundifdef/smoothmq/blob/a6094b12b2f13f3a0f6349ac12cccc2f4715a47b/README.md"
+   },
+   "web-management-interface": {
+    "value": "yes",
+    "quote": "The UI lets you manage queues and search individual messages.",
+    "source": "https://github.com/poundifdef/smoothmq/blob/a6094b12b2f13f3a0f6349ac12cccc2f4715a47b/README.md"
+   },
+   "logging-or-tracing": {
+    "value": "yes",
+    "quote": "It has a functional UI, observability, tracing, message scheduling, and rate-limiting.",
+    "source": "https://github.com/poundifdef/smoothmq/blob/a6094b12b2f13f3a0f6349ac12cccc2f4715a47b/README.md"
+   },
+   "delayed-or-scheduled-messages": {
+    "value": "yes",
+    "quote": "observability, tracing, message scheduling, and rate-limiting.",
+    "source": "https://github.com/poundifdef/smoothmq/blob/a6094b12b2f13f3a0f6349ac12cccc2f4715a47b/README.md"
+   },
+   "rate-limits-or-quotas": {
+    "value": "yes",
+    "quote": "observability, tracing, message scheduling, and rate-limiting.",
+    "source": "https://github.com/poundifdef/smoothmq/blob/a6094b12b2f13f3a0f6349ac12cccc2f4715a47b/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "SmoothMQ lets you run a private SQS instance on any cloud.",
+    "source": "https://github.com/poundifdef/smoothmq/blob/a6094b12b2f13f3a0f6349ac12cccc2f4715a47b/README.md"
+   },
+   "single-binary": {
+    "value": "yes",
+    "quote": "SmoothMQ deploys as a single go binary",
+    "source": "https://github.com/poundifdef/smoothmq/blob/a6094b12b2f13f3a0f6349ac12cccc2f4715a47b/README.md"
+   },
+   "works-with-celery": {
+    "value": "yes",
+    "quote": "Celery works seamlessly:",
+    "source": "https://github.com/poundifdef/smoothmq/blob/a6094b12b2f13f3a0f6349ac12cccc2f4715a47b/README.md"
+   }
+  },
+  "fortress-build/nervemq": {
+   "sqs-compatible-api": {
+    "value": "yes",
+    "quote": "A lightweight, SQLite-backed message queue with AWS SQS-compatible API, written in Rust.",
+    "source": "https://github.com/fortress-build/nervemq/blob/0757266a6d6e10acb44e04fa271cb1a627a97d84/README.md"
+   },
+   "works-with-aws-sdks": {
+    "value": "yes",
+    "quote": "NerveMQ's queue APIs are compatible with SQS, so you can you any SQS client.",
+    "source": "https://github.com/fortress-build/nervemq/blob/0757266a6d6e10acb44e04fa271cb1a627a97d84/README.md"
+   },
+   "sqlite-storage": {
+    "value": "yes",
+    "quote": "NerveMQ uses SQLite as its storage engine",
+    "source": "https://github.com/fortress-build/nervemq/blob/0757266a6d6e10acb44e04fa271cb1a627a97d84/README.md"
+   },
+   "durable-message-storage": {
+    "value": "yes",
+    "quote": "SQLite provides robust data persistence",
+    "source": "https://github.com/fortress-build/nervemq/blob/0757266a6d6e10acb44e04fa271cb1a627a97d84/README.md"
+   },
+   "multi-tenant-isolation": {
+    "value": "yes",
+    "quote": "**Multi-tenant** - Namespace isolation with built-in authentication",
+    "source": "https://github.com/fortress-build/nervemq/blob/0757266a6d6e10acb44e04fa271cb1a627a97d84/README.md"
+   },
+   "authentication": {
+    "value": "yes",
+    "quote": "Namespace isolation with built-in authentication",
+    "source": "https://github.com/fortress-build/nervemq/blob/0757266a6d6e10acb44e04fa271cb1a627a97d84/README.md"
+   },
+   "web-management-interface": {
+    "value": "yes",
+    "quote": "Admin Interface - Manage queues and tenants via UI or API",
+    "source": "https://github.com/fortress-build/nervemq/blob/0757266a6d6e10acb44e04fa271cb1a627a97d84/README.md"
+   },
+   "admin-api": {
+    "value": "yes",
+    "quote": "NerveMQ exposes an admin API that is used by the UI",
+    "source": "https://github.com/fortress-build/nervemq/blob/0757266a6d6e10acb44e04fa271cb1a627a97d84/README.md"
+   },
+   "single-binary": {
+    "value": "yes",
+    "quote": "**Simple Deployment**: Single binary, no external dependencies",
+    "source": "https://github.com/fortress-build/nervemq/blob/0757266a6d6e10acb44e04fa271cb1a627a97d84/README.md"
+   },
+   "runs-without-external-services": {
+    "value": "yes",
+    "quote": "Single binary, no external dependencies",
+    "source": "https://github.com/fortress-build/nervemq/blob/0757266a6d6e10acb44e04fa271cb1a627a97d84/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "**Cost Effective**: Self-hosted alternative to cloud services",
+    "source": "https://github.com/fortress-build/nervemq/blob/0757266a6d6e10acb44e04fa271cb1a627a97d84/README.md"
+   },
+   "embeddable-as-a-library": {
+    "value": "yes",
+    "quote": "including `nervemq` as a library and providing the custom",
+    "source": "https://github.com/fortress-build/nervemq/blob/0757266a6d6e10acb44e04fa271cb1a627a97d84/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "The server expects a few configuration parameters to be available via",
+    "source": "https://github.com/fortress-build/nervemq/blob/0757266a6d6e10acb44e04fa271cb1a627a97d84/README.md"
+   },
+   "hosted-service-option": {
+    "value": "no",
+    "quote": "We may make a hosted version available in the future",
+    "source": "https://github.com/fortress-build/nervemq/blob/0757266a6d6e10acb44e04fa271cb1a627a97d84/README.md",
+    "second_check": true
+   },
+   "command-line-tools": {
+    "value": "no",
+    "quote": "The server doesn't have any subcommands or CLI interface.",
+    "source": "https://github.com/fortress-build/nervemq/blob/0757266a6d6e10acb44e04fa271cb1a627a97d84/README.md",
+    "second_check": true
+   }
+  },
+  "erans/lclq": {
+   "sqs-compatible-api": {
+    "value": "yes",
+    "quote": "Lightning-fast local replacement for AWS SQS and GCP Pub/Sub.",
+    "source": "https://github.com/erans/lclq/blob/b91777b199ba112cb453fcd339dfa4c52a52f248/README.md"
+   },
+   "works-with-aws-sdks": {
+    "value": "yes",
+    "quote": "All official AWS and GCP SDKs. **Tested:** Python, JavaScript, Go, Rust.",
+    "source": "https://github.com/erans/lclq/blob/b91777b199ba112cb453fcd339dfa4c52a52f248/README.md"
+   },
+   "local-cloud-testing-substitute": {
+    "value": "yes",
+    "quote": "lclq is designed for **local development and CI/CD testing**.",
+    "source": "https://github.com/erans/lclq/blob/b91777b199ba112cb453fcd339dfa4c52a52f248/README.md"
+   },
+   "sqlite-storage": {
+    "value": "yes",
+    "quote": "**SQLite:** Fully persistent with ACID guarantees.",
+    "source": "https://github.com/erans/lclq/blob/b91777b199ba112cb453fcd339dfa4c52a52f248/README.md"
+   },
+   "durable-message-storage": {
+    "value": "yes",
+    "quote": "**SQLite:** Fully persistent with ACID guarantees.",
+    "source": "https://github.com/erans/lclq/blob/b91777b199ba112cb453fcd339dfa4c52a52f248/README.md"
+   },
+   "in-memory-mode": {
+    "value": "yes",
+    "quote": "**In-memory (default):** Data lost on restart. Perfect for tests.",
+    "source": "https://github.com/erans/lclq/blob/b91777b199ba112cb453fcd339dfa4c52a52f248/README.md"
+   },
+   "publish-subscribe-messaging": {
+    "value": "yes",
+    "quote": "| GCP Pub/Sub Core | ✅ Complete | 53/53 passing |",
+    "source": "https://github.com/erans/lclq/blob/b91777b199ba112cb453fcd339dfa4c52a52f248/README.md"
+   },
+   "admin-api": {
+    "value": "yes",
+    "quote": "| CLI & Admin API | ✅ Complete | Full coverage |",
+    "source": "https://github.com/erans/lclq/blob/b91777b199ba112cb453fcd339dfa4c52a52f248/README.md"
+   },
+   "command-line-tools": {
+    "value": "yes",
+    "quote": "| CLI & Admin API | ✅ Complete | Full coverage |",
+    "source": "https://github.com/erans/lclq/blob/b91777b199ba112cb453fcd339dfa4c52a52f248/README.md"
+   },
+   "quick-start-without-configuration": {
+    "value": "yes",
+    "quote": "Zero configuration. Zero cloud dependencies. 100% SDK compatible.",
+    "source": "https://github.com/erans/lclq/blob/b91777b199ba112cb453fcd339dfa4c52a52f248/README.md"
+   },
+   "runs-without-external-services": {
+    "value": "yes",
+    "quote": "Zero configuration. Zero cloud dependencies.",
+    "source": "https://github.com/erans/lclq/blob/b91777b199ba112cb453fcd339dfa4c52a52f248/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Lightning-fast local replacement for AWS SQS and GCP Pub/Sub.",
+    "source": "https://github.com/erans/lclq/blob/b91777b199ba112cb453fcd339dfa4c52a52f248/README.md"
+   },
+   "authentication": {
+    "value": "no",
+    "quote": "lclq doesn't verify signatures or require real accounts.",
+    "source": "https://github.com/erans/lclq/blob/b91777b199ba112cb453fcd339dfa4c52a52f248/README.md",
+    "second_check": true
+   }
+  },
+  "hexploits/qd": {
+   "sqs-compatible-api": {
+    "value": "yes",
+    "quote": "a highly-available, **AWS SQS-compatible** message queue written",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "works-with-aws-sdks": {
+    "value": "yes",
+    "quote": "Point any AWS SDK, the AWS CLI, or an",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "all-sqs-api-actions": {
+    "value": "yes",
+    "quote": "the full set of 23 SQS actions, AWS error codes",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "visibility-timeouts": {
+    "value": "yes",
+    "quote": "standard and FIFO queues, visibility timeouts, delays, long polling",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "dead-letter-queues": {
+    "value": "yes",
+    "quote": "dead-letter queues with redrive policies and redrive-allow policies",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "ordered-or-fifo-queues": {
+    "value": "yes",
+    "quote": "standard and FIFO queues, visibility timeouts",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "message-deduplication": {
+    "value": "yes",
+    "quote": "deduplication, message groups, retention, tags, purge, batch APIs.",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "delayed-or-scheduled-messages": {
+    "value": "yes",
+    "quote": "visibility timeouts, delays, long polling",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "long-polling": {
+    "value": "yes",
+    "quote": "visibility timeouts, delays, long polling",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "message-batching": {
+    "value": "yes",
+    "quote": "retention, tags, purge, batch APIs.",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "durable-message-storage": {
+    "value": "yes",
+    "quote": "every message is committed to Postgres before it is acknowledged",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "high-availability-clustering": {
+    "value": "yes",
+    "quote": "server replicas are stateless and coordinate only through Postgres",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "built-for-large-scale": {
+    "value": "yes",
+    "quote": "adds durable > storage and horizontal HA",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Or run the binary directly against any Postgres 14+",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "postgresql-or-sql-storage": {
+    "value": "yes",
+    "quote": "with messages durably stored in **PostgreSQL**.",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "message-retention-settings": {
+    "value": "yes",
+    "quote": "deduplication, message groups, retention, tags, purge, batch APIs.",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "queue-tags": {
+    "value": "yes",
+    "quote": "deduplication, message groups, retention, tags, purge, batch APIs.",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "authentication": {
+    "value": "yes",
+    "quote": "every request must carry a valid AWS Signature V4",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "multi-tenant-isolation": {
+    "value": "yes",
+    "quote": "each account gets its own queue namespace.",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "metrics-monitoring": {
+    "value": "yes",
+    "quote": "Prometheus metrics at `:9325/metrics`",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "logging-or-tracing": {
+    "value": "yes",
+    "quote": "JSON logs, Prometheus metrics, graceful drain.",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "docker compose up -d # postgres + qd on :9324 (API)",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "kubernetes-deployment-tooling": {
+    "value": "yes",
+    "quote": "**Kubernetes-native** - distroless image, Helm chart",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "single-binary": {
+    "value": "yes",
+    "quote": "One binary, selected by subcommand.",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "Every option is a flag or an `QD_*` environment variable",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "http-or-websocket-protocols": {
+    "value": "yes",
+    "quote": "both wire protocols (AWS JSON 1.0 used by current SDKs, and the legacy",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md"
+   },
+   "access-authorization": {
+    "value": "partial",
+    "quote": "IAM policies are not evaluated; `AddPermission`/`RemovePermission`/`Policy` are stored and",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md",
+    "second_check": true
+   },
+   "runs-without-external-services": {
+    "value": "no",
+    "quote": "| `QD_DATABASE_URL` | - (required) | Postgres connection string |",
+    "source": "https://github.com/hexploits/qd/blob/ab9de18b343d61141652d007abfc094e67b495e7/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

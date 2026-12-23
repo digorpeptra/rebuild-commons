@@ -1,0 +1,1742 @@
+{
+ "software": "GitKraken",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "graphical-desktop-app",
+   "name": "Graphical desktop app",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "works-without-an-account",
+   "name": "Works without an account",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "runs-on-macos",
+   "name": "Runs on macOS",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "visual-commit-graph",
+   "name": "Visual commit graph",
+   "group": "History and diffs"
+  },
+  {
+   "id": "interactive-rebase",
+   "name": "Interactive rebase",
+   "group": "Commits and rewriting"
+  },
+  {
+   "id": "merge-conflict-editor",
+   "name": "Merge conflict editor",
+   "group": "Branches and remotes"
+  },
+  {
+   "id": "undo-actions",
+   "name": "Undo actions",
+   "group": "Commits and rewriting"
+  },
+  {
+   "id": "line-staging",
+   "name": "Line staging",
+   "group": "Commits and rewriting"
+  },
+  {
+   "id": "hunk-staging",
+   "name": "Hunk staging",
+   "group": "Commits and rewriting"
+  },
+  {
+   "id": "creates-commits",
+   "name": "Creates commits",
+   "group": "Commits and rewriting"
+  },
+  {
+   "id": "manages-branches",
+   "name": "Manages branches",
+   "group": "Branches and remotes"
+  },
+  {
+   "id": "merges-branches",
+   "name": "Merges branches",
+   "group": "Branches and remotes"
+  },
+  {
+   "id": "pushes-to-remotes",
+   "name": "Pushes to remotes",
+   "group": "Branches and remotes"
+  },
+  {
+   "id": "creates-pull-requests",
+   "name": "Creates pull requests",
+   "group": "Hosting and AI"
+  },
+  {
+   "id": "tracks-pull-requests",
+   "name": "Tracks pull requests",
+   "group": "Hosting and AI"
+  },
+  {
+   "id": "works-with-github",
+   "name": "Works with GitHub",
+   "group": "Hosting and AI"
+  },
+  {
+   "id": "supports-other-hosting-services",
+   "name": "Supports other hosting services",
+   "group": "Hosting and AI"
+  },
+  {
+   "id": "multiple-hosting-accounts",
+   "name": "Multiple hosting accounts",
+   "group": "Hosting and AI"
+  },
+  {
+   "id": "edits-older-commits",
+   "name": "Edits older commits",
+   "group": "Commits and rewriting"
+  },
+  {
+   "id": "squashes-commits",
+   "name": "Squashes commits",
+   "group": "Commits and rewriting"
+  },
+  {
+   "id": "cherry-picks-commits",
+   "name": "Cherry-picks commits",
+   "group": "Commits and rewriting"
+  },
+  {
+   "id": "reverts-commits",
+   "name": "Reverts commits",
+   "group": "Commits and rewriting"
+  },
+  {
+   "id": "manages-stashes",
+   "name": "Manages stashes",
+   "group": "Commits and rewriting"
+  },
+  {
+   "id": "discards-changes",
+   "name": "Discards changes",
+   "group": "Commits and rewriting"
+  },
+  {
+   "id": "file-history",
+   "name": "File history",
+   "group": "History and diffs"
+  },
+  {
+   "id": "searches-history",
+   "name": "Searches history",
+   "group": "History and diffs"
+  },
+  {
+   "id": "compares-any-commits",
+   "name": "Compares any commits",
+   "group": "History and diffs"
+  },
+  {
+   "id": "side-by-side-diffs",
+   "name": "Side-by-side diffs",
+   "group": "History and diffs"
+  },
+  {
+   "id": "image-diffs",
+   "name": "Image diffs",
+   "group": "History and diffs"
+  },
+  {
+   "id": "external-diff-tools",
+   "name": "External diff tools",
+   "group": "History and diffs"
+  },
+  {
+   "id": "manages-worktrees",
+   "name": "Manages worktrees",
+   "group": "Branches and remotes"
+  },
+  {
+   "id": "supports-submodules",
+   "name": "Supports submodules",
+   "group": "Branches and remotes"
+  },
+  {
+   "id": "supports-git-lfs",
+   "name": "Supports Git LFS",
+   "group": "Branches and remotes"
+  },
+  {
+   "id": "signs-commits",
+   "name": "Signs commits",
+   "group": "Commits and rewriting"
+  },
+  {
+   "id": "uses-system-git-setup",
+   "name": "Uses system Git setup",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "multiple-repository-tabs",
+   "name": "Multiple repository tabs",
+   "group": "Interface"
+  },
+  {
+   "id": "separate-identity-profiles",
+   "name": "Separate identity profiles",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "clones-repositories",
+   "name": "Clones repositories",
+   "group": "Branches and remotes"
+  },
+  {
+   "id": "custom-themes",
+   "name": "Custom themes",
+   "group": "Interface"
+  },
+  {
+   "id": "keyboard-shortcuts",
+   "name": "Keyboard shortcuts",
+   "group": "Interface"
+  },
+  {
+   "id": "translated-interface",
+   "name": "Translated interface",
+   "group": "Interface"
+  },
+  {
+   "id": "ai-commit-messages",
+   "name": "AI commit messages",
+   "group": "Hosting and AI"
+  },
+  {
+   "id": "own-ai-provider",
+   "name": "Own AI provider",
+   "group": "Hosting and AI"
+  },
+  {
+   "id": "supports-coding-agents",
+   "name": "Supports coding agents",
+   "group": "Hosting and AI"
+  },
+  {
+   "id": "terminal-user-interface",
+   "name": "Terminal user interface",
+   "group": "Interface"
+  },
+  {
+   "id": "command-line-use",
+   "name": "Command-line use",
+   "group": "Interface"
+  },
+  {
+   "id": "embedded-terminal",
+   "name": "Embedded terminal",
+   "group": "Interface"
+  },
+  {
+   "id": "editor-integration",
+   "name": "Editor integration",
+   "group": "Interface"
+  },
+  {
+   "id": "browser-based-interface",
+   "name": "Browser-based interface",
+   "group": "Interface"
+  },
+  {
+   "id": "git-flow-support",
+   "name": "Git Flow support",
+   "group": "Branches and remotes"
+  },
+  {
+   "id": "stacked-branches",
+   "name": "Stacked branches",
+   "group": "Branches and remotes"
+  },
+  {
+   "id": "git-bisect",
+   "name": "Git bisect",
+   "group": "History and diffs"
+  },
+  {
+   "id": "issue-tracker-integration",
+   "name": "Issue tracker integration",
+   "group": "Hosting and AI"
+  },
+  {
+   "id": "creates-patch-files",
+   "name": "Creates patch files",
+   "group": "Commits and rewriting"
+  },
+  {
+   "id": "custom-commands",
+   "name": "Custom commands",
+   "group": "Interface"
+  },
+  {
+   "id": "auto-refreshes-on-changes",
+   "name": "Auto-refreshes on changes",
+   "group": "Interface"
+  },
+  {
+   "id": "portable-version",
+   "name": "Portable version",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "automatic-updates",
+   "name": "Automatic updates",
+   "group": "Platforms and setup"
+  }
+ ],
+ "answers": {
+  "jesseduffield/lazygit": {
+   "terminal-user-interface": {
+    "value": "yes",
+    "quote": "A simple terminal UI for git commands",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "You can also download binary releases for Windows, macOS (12+), Linux and FreeBSD",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "You can also download binary releases for Windows, macOS (12+), Linux and FreeBSD",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "You can also download binary releases for Windows, macOS (12+), Linux and FreeBSD",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "visual-commit-graph": {
+    "value": "yes",
+    "quote": "When viewing the commit graph in an enlarged window",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "interactive-rebase": {
+    "value": "yes",
+    "quote": "Press `i` to start an interactive rebase.",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "undo-actions": {
+    "value": "yes",
+    "quote": "You can undo the last action by pressing `z` and redo with `shift+z`.",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "line-staging": {
+    "value": "yes",
+    "quote": "press `a` for line-by-line selection and `v` to select a range of lines",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "hunk-staging": {
+    "value": "yes",
+    "quote": "The selection covers a whole hunk to begin with, so ` ` stages that hunk",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "creates-commits": {
+    "value": "yes",
+    "quote": "Press `c` to commit without leaving the diff.",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "manages-branches": {
+    "value": "yes",
+    "quote": "emulates the built-in branch checkout action",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "pushes-to-remotes": {
+    "value": "yes",
+    "quote": "Then we push our changes with `shift+p`.",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "tracks-pull-requests": {
+    "value": "yes",
+    "quote": "lazygit can show which of your branches have an associated GitHub pull request",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "works-with-github": {
+    "value": "yes",
+    "quote": "There is no configuration needed to enable this for github.com",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "edits-older-commits": {
+    "value": "yes",
+    "quote": "Pressing `shift+a` on any commit will amend that commit with the currently staged changes",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "squashes-commits": {
+    "value": "yes",
+    "quote": "Then squash (`s`), fixup (`f`), drop (`d`), edit (`e`)",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "cherry-picks-commits": {
+    "value": "yes",
+    "quote": "press `shift+v` to paste (cherry-pick) it",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "manages-stashes": {
+    "value": "yes",
+    "quote": "Sometimes you get asked to stash your changes when switching branches",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "discards-changes": {
+    "value": "yes",
+    "quote": "press `shift+d` to bring up the reset options menu and then select the 'nuke' option",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "compares-any-commits": {
+    "value": "yes",
+    "quote": "mark that commit so that any other commit you select will be diffed against it",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "manages-worktrees": {
+    "value": "yes",
+    "quote": "Press `w` in the branches view to create a worktree from the selected branch",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Press `b` in the commits view to mark a commit as good/bad",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "git-bisect": {
+    "value": "yes",
+    "quote": "mark a commit as good/bad in order to begin a git bisect",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "custom-commands": {
+    "value": "yes",
+    "quote": "Lazygit has a very flexible [custom command system]",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "git-flow-support": {
+    "value": "yes",
+    "quote": "- [Git flow support]",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "This allows lazygit to keep itself up to date with minimum effort.",
+    "source": "https://github.com/jesseduffield/lazygit/blob/cd7033881ce9bd7e6892216aac212ca6885f1158/README.md"
+   }
+  },
+  "desktop/desktop": {
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "[GitHub Desktop] is an open-source [Electron] -based",
+    "source": "https://github.com/desktop/desktop/blob/c946f77afcd5a98804cf5ec18c713b106da5f3f7/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Download the official installer for your operating system:",
+    "source": "https://github.com/desktop/desktop/blob/c946f77afcd5a98804cf5ec18c713b106da5f3f7/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "macOS users can install using the [Homebrew] package manager",
+    "source": "https://github.com/desktop/desktop/blob/c946f77afcd5a98804cf5ec18c713b106da5f3f7/README.md"
+   },
+   "works-with-github": {
+    "value": "yes",
+    "quote": "-based GitHub app.",
+    "source": "https://github.com/desktop/desktop/blob/c946f77afcd5a98804cf5ec18c713b106da5f3f7/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "the auto update functionality will attempt to download the latest version",
+    "source": "https://github.com/desktop/desktop/blob/c946f77afcd5a98804cf5ec18c713b106da5f3f7/README.md"
+   }
+  },
+  "gitbutlerapp/gitbutler": {
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "Our beautiful GUI",
+    "source": "https://github.com/gitbutlerapp/gitbutler/blob/fdb1728f2fdbaddbeee69330cd5ea63f3ecca431/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "squash commits by dragging and dropping or simple CLI commands",
+    "source": "https://github.com/gitbutlerapp/gitbutler/blob/fdb1728f2fdbaddbeee69330cd5ea63f3ecca431/README.md"
+   },
+   "stacked-branches": {
+    "value": "yes",
+    "quote": "Effortlessly create branches stacked on other branches.",
+    "source": "https://github.com/gitbutlerapp/gitbutler/blob/fdb1728f2fdbaddbeee69330cd5ea63f3ecca431/README.md"
+   },
+   "undo-actions": {
+    "value": "yes",
+    "quote": "Logs all operations and changes and allows you to easily undo or revert any operation.",
+    "source": "https://github.com/gitbutlerapp/gitbutler/blob/fdb1728f2fdbaddbeee69330cd5ea63f3ecca431/README.md"
+   },
+   "edits-older-commits": {
+    "value": "yes",
+    "quote": "Amend or edit any commit easily with automatic restacking.",
+    "source": "https://github.com/gitbutlerapp/gitbutler/blob/fdb1728f2fdbaddbeee69330cd5ea63f3ecca431/README.md"
+   },
+   "squashes-commits": {
+    "value": "yes",
+    "quote": "Uncommit, reword, amend, move, split and squash commits",
+    "source": "https://github.com/gitbutlerapp/gitbutler/blob/fdb1728f2fdbaddbeee69330cd5ea63f3ecca431/README.md"
+   },
+   "manages-branches": {
+    "value": "yes",
+    "quote": "Organize work on multiple branches simultaneously, rather than constantly switching branches.",
+    "source": "https://github.com/gitbutlerapp/gitbutler/blob/fdb1728f2fdbaddbeee69330cd5ea63f3ecca431/README.md"
+   },
+   "creates-pull-requests": {
+    "value": "yes",
+    "quote": "to easily open and update Pull Requests",
+    "source": "https://github.com/gitbutlerapp/gitbutler/blob/fdb1728f2fdbaddbeee69330cd5ea63f3ecca431/README.md"
+   },
+   "works-with-github": {
+    "value": "yes",
+    "quote": "Authenticate to GitHub, GitLab, or Bitbucket",
+    "source": "https://github.com/gitbutlerapp/gitbutler/blob/fdb1728f2fdbaddbeee69330cd5ea63f3ecca431/README.md"
+   },
+   "supports-other-hosting-services": {
+    "value": "yes",
+    "quote": "Authenticate to GitHub, GitLab, or Bitbucket",
+    "source": "https://github.com/gitbutlerapp/gitbutler/blob/fdb1728f2fdbaddbeee69330cd5ea63f3ecca431/README.md"
+   },
+   "ai-commit-messages": {
+    "value": "yes",
+    "quote": "Use built-in AI handlers to help create commit messages, branch names, PR descriptions",
+    "source": "https://github.com/gitbutlerapp/gitbutler/blob/fdb1728f2fdbaddbeee69330cd5ea63f3ecca431/README.md"
+   },
+   "supports-coding-agents": {
+    "value": "yes",
+    "quote": "Easily install hooks or skills for all modern agent systems",
+    "source": "https://github.com/gitbutlerapp/gitbutler/blob/fdb1728f2fdbaddbeee69330cd5ea63f3ecca431/README.md"
+   },
+   "creates-commits": {
+    "value": "yes",
+    "quote": "Use built-in AI handlers to help create commit messages",
+    "source": "https://github.com/gitbutlerapp/gitbutler/blob/fdb1728f2fdbaddbeee69330cd5ea63f3ecca431/README.md"
+   }
+  },
+  "FredrikNoren/ungit": {
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "Prebuilt [electron] packages are available [here] (git is still required).",
+    "source": "https://github.com/FredrikNoren/ungit/blob/b1df1a168b9208766342070ebd42782036dfd18d/README.md"
+   },
+   "browser-based-interface": {
+    "value": "yes",
+    "quote": "Web-based, meaning you can run it on your cloud/pure shell machine and use the ui from your browser",
+    "source": "https://github.com/FredrikNoren/ungit/blob/b1df1a168b9208766342070ebd42782036dfd18d/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Runs on any platform that node.js & git supports.",
+    "source": "https://github.com/FredrikNoren/ungit/blob/b1df1a168b9208766342070ebd42782036dfd18d/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Runs on any platform that node.js & git supports.",
+    "source": "https://github.com/FredrikNoren/ungit/blob/b1df1a168b9208766342070ebd42782036dfd18d/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Runs on any platform that node.js & git supports.",
+    "source": "https://github.com/FredrikNoren/ungit/blob/b1df1a168b9208766342070ebd42782036dfd18d/README.md"
+   },
+   "works-with-github": {
+    "value": "yes",
+    "quote": "Works well with GitHub.",
+    "source": "https://github.com/FredrikNoren/ungit/blob/b1df1a168b9208766342070ebd42782036dfd18d/README.md"
+   },
+   "supports-other-hosting-services": {
+    "value": "yes",
+    "quote": "[Gerrit] integration through plugin",
+    "source": "https://github.com/FredrikNoren/ungit/blob/b1df1a168b9208766342070ebd42782036dfd18d/README.md"
+   },
+   "signs-commits": {
+    "value": "yes",
+    "quote": "Within Ungit these features can be enabled via doing either one of the below two actions.",
+    "source": "https://github.com/FredrikNoren/ungit/blob/b1df1a168b9208766342070ebd42782036dfd18d/README.md"
+   },
+   "external-diff-tools": {
+    "value": "yes",
+    "quote": "If you have your own merge tool that you would like to use, such as Kaleidoscope or p4merge",
+    "source": "https://github.com/FredrikNoren/ungit/blob/b1df1a168b9208766342070ebd42782036dfd18d/README.md"
+   },
+   "auto-refreshes-on-changes": {
+    "value": "yes",
+    "quote": "automatically refresh contents on git operations or changes on files",
+    "source": "https://github.com/FredrikNoren/ungit/blob/b1df1a168b9208766342070ebd42782036dfd18d/README.md"
+   },
+   "editor-integration": {
+    "value": "yes",
+    "quote": "[vscode-ungit] for [Visual Studio Code] by [@Hirse]",
+    "source": "https://github.com/FredrikNoren/ungit/blob/b1df1a168b9208766342070ebd42782036dfd18d/README.md"
+   },
+   "creates-commits": {
+    "value": "yes",
+    "quote": "when using Ungit to commit with gpg.",
+    "source": "https://github.com/FredrikNoren/ungit/blob/b1df1a168b9208766342070ebd42782036dfd18d/README.md"
+   },
+   "uses-system-git-setup": {
+    "value": "yes",
+    "quote": "`git config --global commit.gpgsign true` (or without `--global` at the repo)",
+    "source": "https://github.com/FredrikNoren/ungit/blob/b1df1a168b9208766342070ebd42782036dfd18d/README.md"
+   },
+   "issue-tracker-integration": {
+    "value": "yes",
+    "quote": "change default port and enable bugtracking",
+    "source": "https://github.com/FredrikNoren/ungit/blob/b1df1a168b9208766342070ebd42782036dfd18d/README.md"
+   }
+  },
+  "gitextensions/gitextensions": {
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "Git Extensions is a standalone Windows UI tool for managing git repositories.",
+    "source": "https://github.com/gitextensions/gitextensions/blob/86a89ca280f0330876f81d72026f2fb146e0a1a4/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Git Extensions is a standalone Windows UI tool",
+    "source": "https://github.com/gitextensions/gitextensions/blob/86a89ca280f0330876f81d72026f2fb146e0a1a4/README.md"
+   },
+   "editor-integration": {
+    "value": "yes",
+    "quote": "It also integrates with Windows Explorer and Microsoft Visual Studio.",
+    "source": "https://github.com/gitextensions/gitextensions/blob/86a89ca280f0330876f81d72026f2fb146e0a1a4/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "If you want to **update a portable version**, you should delete all the files",
+    "source": "https://github.com/gitextensions/gitextensions/blob/86a89ca280f0330876f81d72026f2fb146e0a1a4/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "User defined themes in folder _Themes_",
+    "source": "https://github.com/gitextensions/gitextensions/blob/86a89ca280f0330876f81d72026f2fb146e0a1a4/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "We thank [Transifex] for helping us with translations",
+    "source": "https://github.com/gitextensions/gitextensions/blob/86a89ca280f0330876f81d72026f2fb146e0a1a4/README.md"
+   },
+   "runs-on-macos": {
+    "value": "no",
+    "quote": "Windows only",
+    "source": "https://github.com/gitextensions/gitextensions/blob/86a89ca280f0330876f81d72026f2fb146e0a1a4/README.md",
+    "second_check": true
+   },
+   "runs-on-linux": {
+    "value": "no",
+    "quote": "Windows only",
+    "source": "https://github.com/gitextensions/gitextensions/blob/86a89ca280f0330876f81d72026f2fb146e0a1a4/README.md",
+    "second_check": true
+   }
+  },
+  "sourcegit-org/sourcegit": {
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "SourceGit - Opensource Git GUI client.",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Supports Windows/macOS/Linux",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Supports Windows/macOS/Linux",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Supports Windows/macOS/Linux",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "visual-commit-graph": {
+    "value": "yes",
+    "quote": "Visual commit graph",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "interactive-rebase": {
+    "value": "yes",
+    "quote": "Interactive rebase",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "manages-branches": {
+    "value": "yes",
+    "quote": "* Branches * Remotes * Tags",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "merges-branches": {
+    "value": "yes",
+    "quote": "Merge/Rebase/Reset/Revert/Cherry-pick...",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "pushes-to-remotes": {
+    "value": "yes",
+    "quote": "Clone/Fetch/Pull/Push...",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "clones-repositories": {
+    "value": "yes",
+    "quote": "Clone/Fetch/Pull/Push...",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "creates-pull-requests": {
+    "value": "yes",
+    "quote": "Create PR on GitHub/GitLab/Gitea/Gitee/Bitbucket/Azure DevOps...",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "works-with-github": {
+    "value": "yes",
+    "quote": "Create PR on GitHub/GitLab/Gitea/Gitee/Bitbucket/Azure DevOps...",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "supports-other-hosting-services": {
+    "value": "yes",
+    "quote": "Create PR on GitHub/GitLab/Gitea/Gitee/Bitbucket/Azure DevOps...",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "edits-older-commits": {
+    "value": "yes",
+    "quote": "Amend/Reword/Squash",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "squashes-commits": {
+    "value": "yes",
+    "quote": "Amend/Reword/Squash",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "cherry-picks-commits": {
+    "value": "yes",
+    "quote": "Merge/Rebase/Reset/Revert/Cherry-pick...",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "reverts-commits": {
+    "value": "yes",
+    "quote": "Merge/Rebase/Reset/Revert/Cherry-pick...",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "manages-stashes": {
+    "value": "yes",
+    "quote": "* Stashes * Submodules * Worktrees",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "file-history": {
+    "value": "yes",
+    "quote": "File histories",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "searches-history": {
+    "value": "yes",
+    "quote": "Search commits",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "side-by-side-diffs": {
+    "value": "yes",
+    "quote": "Image Diff - Side-By-Side/Swipe/Blend/Difference",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "image-diffs": {
+    "value": "yes",
+    "quote": "Image Diff - Side-By-Side/Swipe/Blend/Difference",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "manages-worktrees": {
+    "value": "yes",
+    "quote": "* Submodules * Worktrees * Archive",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "supports-submodules": {
+    "value": "yes",
+    "quote": "* Stashes * Submodules * Worktrees",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "supports-git-lfs": {
+    "value": "yes",
+    "quote": "Git LFS",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "uses-system-git-setup": {
+    "value": "yes",
+    "quote": "To use this tool, you need to install Git(>=2.25.1) first.",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "Customize theme",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "Català/Deutsch/Ελληνικά/English/Español/Français",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "ai-commit-messages": {
+    "value": "yes",
+    "quote": "Using AI to generate commit message",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "own-ai-provider": {
+    "value": "yes",
+    "quote": "supports using OpenAI or other AI service that has an OpenAI compatible HTTP API",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "Users can also launch `SourceGit` from commandline.",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "editor-integration": {
+    "value": "yes",
+    "quote": "This app supports open repository in external tools listed in the table below.",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "git-flow-support": {
+    "value": "yes",
+    "quote": "* GitFlow",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "git-bisect": {
+    "value": "yes",
+    "quote": "* Bisect",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "issue-tracker-integration": {
+    "value": "yes",
+    "quote": "Issue Link",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "creates-patch-files": {
+    "value": "yes",
+    "quote": "Save as patch/apply",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "custom-commands": {
+    "value": "yes",
+    "quote": "Custom Action",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "to force this app to store data (user settings, downloaded avatars and crash logs) into it (Portable-Mode).",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   },
+   "creates-commits": {
+    "value": "yes",
+    "quote": "Built-in conventional commit message helper.",
+    "source": "https://github.com/sourcegit-org/sourcegit/blob/50d7101d461be04c6871f8fbe9a2ed53c7633689/README.md"
+   }
+  },
+  "JetpackDuba/Gitnuro": {
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "A FOSS Git client based on (Jetbrains) Compose and JGit.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Windows: - [Installable & portable version]",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Using hombrew: `brew install jetpackduba/apps/gitnuro`",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Linux: - Available as Flatpak [here]",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "visual-commit-graph": {
+    "value": "yes",
+    "quote": "View stashes in the log tree.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "interactive-rebase": {
+    "value": "yes",
+    "quote": "Rebase interactive.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "line-staging": {
+    "value": "yes",
+    "quote": "Stage/Unstage specific lines.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "hunk-staging": {
+    "value": "yes",
+    "quote": "Stage & unstage of hunks.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "creates-commits": {
+    "value": "yes",
+    "quote": "- Commit. - Reset commits.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "manages-branches": {
+    "value": "yes",
+    "quote": "Create and delete branches locally.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "merges-branches": {
+    "value": "yes",
+    "quote": "- Merge. - Rebase.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "pushes-to-remotes": {
+    "value": "yes",
+    "quote": "- Pull and push.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "reverts-commits": {
+    "value": "yes",
+    "quote": "- Revert commits.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "manages-stashes": {
+    "value": "yes",
+    "quote": "Stash and pop stash.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "discards-changes": {
+    "value": "yes",
+    "quote": "Checkout files (revert changes of uncommitted files).",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "file-history": {
+    "value": "yes",
+    "quote": "View file history.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "searches-history": {
+    "value": "yes",
+    "quote": "Search by commit message/author/commit id.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "side-by-side-diffs": {
+    "value": "yes",
+    "quote": "Side by side diff in text files.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "image-diffs": {
+    "value": "yes",
+    "quote": "View changes/diff in images (side to side comparison).",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "supports-submodules": {
+    "value": "yes",
+    "quote": "Submodules support.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "uses-system-git-setup": {
+    "value": "yes",
+    "quote": "Yes, it should work out of the box. If it's not, try specifying the full path",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "clones-repositories": {
+    "value": "yes",
+    "quote": "- Clone. - Commit.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "Gitnuro includes the option to set custom themes in a JSON format.",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "JAR file can be executed as a portable version (Requires JRE 17).",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md"
+   },
+   "creates-patch-files": {
+    "value": "no",
+    "quote": "Features planned - Create/Apply patches",
+    "source": "https://github.com/JetpackDuba/Gitnuro/blob/483c205f9af26f8288743ae2cc724a31f206bd72/README.md",
+    "second_check": true
+   }
+  },
+  "git-cola/git-cola": {
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "Git Cola is a powerful Git GUI with a slick and intuitive user interface.",
+    "source": "https://github.com/git-cola/git-cola/blob/ead016a87f3df9037ce9744b652ec182d0b7c9e0/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Once these are installed you can run Git Cola from the Start menu.",
+    "source": "https://github.com/git-cola/git-cola/blob/ead016a87f3df9037ce9744b652ec182d0b7c9e0/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "An easy way to install Git Cola is to use [Homebrew]",
+    "source": "https://github.com/git-cola/git-cola/blob/ead016a87f3df9037ce9744b652ec182d0b7c9e0/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Linux is it! Your distro has probably already packaged `git-cola`.",
+    "source": "https://github.com/git-cola/git-cola/blob/ead016a87f3df9037ce9744b652ec182d0b7c9e0/README.md"
+   },
+   "visual-commit-graph": {
+    "value": "yes",
+    "quote": "[Git DAG documentation]",
+    "source": "https://github.com/git-cola/git-cola/blob/ead016a87f3df9037ce9744b652ec182d0b7c9e0/README.md"
+   },
+   "interactive-rebase": {
+    "value": "yes",
+    "quote": "Git Cola ships with an interactive rebase editor called `git-cola-sequence-editor`.",
+    "source": "https://github.com/git-cola/git-cola/blob/ead016a87f3df9037ce9744b652ec182d0b7c9e0/README.md"
+   },
+   "manages-branches": {
+    "value": "yes",
+    "quote": "branch create a branch",
+    "source": "https://github.com/git-cola/git-cola/blob/ead016a87f3df9037ce9744b652ec182d0b7c9e0/README.md"
+   },
+   "merges-branches": {
+    "value": "yes",
+    "quote": "merge merge branches",
+    "source": "https://github.com/git-cola/git-cola/blob/ead016a87f3df9037ce9744b652ec182d0b7c9e0/README.md"
+   },
+   "pushes-to-remotes": {
+    "value": "yes",
+    "quote": "push push remote branches",
+    "source": "https://github.com/git-cola/git-cola/blob/ead016a87f3df9037ce9744b652ec182d0b7c9e0/README.md"
+   },
+   "manages-stashes": {
+    "value": "yes",
+    "quote": "stash stash and unstash changes",
+    "source": "https://github.com/git-cola/git-cola/blob/ead016a87f3df9037ce9744b652ec182d0b7c9e0/README.md"
+   },
+   "searches-history": {
+    "value": "yes",
+    "quote": "search search commits",
+    "source": "https://github.com/git-cola/git-cola/blob/ead016a87f3df9037ce9744b652ec182d0b7c9e0/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "[Keyboard shortcuts]",
+    "source": "https://github.com/git-cola/git-cola/blob/ead016a87f3df9037ce9744b652ec182d0b7c9e0/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "Auto-format `cola/i18n/*.po` files before committing when updating translations",
+    "source": "https://github.com/git-cola/git-cola/blob/ead016a87f3df9037ce9744b652ec182d0b7c9e0/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "The `git-cola` command exposes various sub-commands",
+    "source": "https://github.com/git-cola/git-cola/blob/ead016a87f3df9037ce9744b652ec182d0b7c9e0/README.md"
+   }
+  },
+  "Murmele/Gittyup": {
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "Gittyup is a graphical Git client designed to help you understand and manage",
+    "source": "https://github.com/Murmele/Gittyup/blob/06f13db73dc78a6b72670a5b7966d4272e2da5a7/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "32 / 64 binary for Windows, macOS",
+    "source": "https://github.com/Murmele/Gittyup/blob/06f13db73dc78a6b72670a5b7966d4272e2da5a7/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Install the `gittyup` cask from [Homebrew]",
+    "source": "https://github.com/Murmele/Gittyup/blob/06f13db73dc78a6b72670a5b7966d4272e2da5a7/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "available either as pre-built flatpak for Linux",
+    "source": "https://github.com/Murmele/Gittyup/blob/06f13db73dc78a6b72670a5b7966d4272e2da5a7/README.md"
+   }
+  },
+  "Auto-Explore/GitComet": {
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "Fastest Open Source Git GUI",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "No account or cloud upload required; works with private repositories",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Available for Linux, Windows, and macOS on x86-64 and ARM64.",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Available for Linux, Windows, and macOS on x86-64 and ARM64.",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Available for Linux, Windows, and macOS on x86-64 and ARM64.",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "interactive-rebase": {
+    "value": "yes",
+    "quote": "Interactive rebase, cherry-pick, blame, stashes, and submodules",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "merge-conflict-editor": {
+    "value": "yes",
+    "quote": "2-way and 3-way merge tools",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "line-staging": {
+    "value": "yes",
+    "quote": "Inline and side-by-side diffs, line-level staging",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "creates-commits": {
+    "value": "yes",
+    "quote": "Git remotes, [branch-scoped Pull] , push, staging, commits",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "manages-branches": {
+    "value": "yes",
+    "quote": "Worktrees, branching, and full history",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "pushes-to-remotes": {
+    "value": "yes",
+    "quote": "[Fast-forward a branch without switching to it] or [push a branch or part of one]",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "tracks-pull-requests": {
+    "value": "yes",
+    "quote": "Pull request review, comments, approval, and merging on GitHub, GitLab, Azure DevOps",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "works-with-github": {
+    "value": "yes",
+    "quote": "Pull request review, comments, approval, and merging on GitHub",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "supports-other-hosting-services": {
+    "value": "yes",
+    "quote": "on GitHub, GitLab, Azure DevOps, Bitbucket, Gitea, and Forgejo",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "multiple-hosting-accounts": {
+    "value": "yes",
+    "quote": "Cloud and self-hosted forge connections, with several accounts at once",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "cherry-picks-commits": {
+    "value": "yes",
+    "quote": "Interactive rebase, cherry-pick, blame, stashes, and submodules",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "manages-stashes": {
+    "value": "yes",
+    "quote": "Interactive rebase, cherry-pick, blame, stashes, and submodules",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "side-by-side-diffs": {
+    "value": "yes",
+    "quote": "Inline and side-by-side diffs, line-level staging",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "image-diffs": {
+    "value": "yes",
+    "quote": "[Image diffs] with side-by-side, swipe and transparency views",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "external-diff-tools": {
+    "value": "yes",
+    "quote": "Inline and side-by-side diffs, line-level staging, and [Difftastic]",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "manages-worktrees": {
+    "value": "yes",
+    "quote": "Worktrees, branching, and full history",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "supports-submodules": {
+    "value": "yes",
+    "quote": "Interactive rebase, cherry-pick, blame, stashes, and submodules",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "supports-git-lfs": {
+    "value": "yes",
+    "quote": "Git LFS: file status, content downloads, locks and tracking",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "uses-system-git-setup": {
+    "value": "yes",
+    "quote": "GitComet requires a local Git installation of `2.53` or newer.",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "multiple-repository-tabs": {
+    "value": "yes",
+    "quote": "Pull and push marks on every repository tab, selected or not",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "separate-identity-profiles": {
+    "value": "yes",
+    "quote": "Projects and per-project Git identity",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "Built-in editor, embedded terminal, and custom themes",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "ai-commit-messages": {
+    "value": "yes",
+    "quote": "Optional AI for commit messages, explanations, change notes, and pull request descriptions",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "own-ai-provider": {
+    "value": "yes",
+    "quote": "using your own provider or a local model",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "supports-coding-agents": {
+    "value": "yes",
+    "quote": "Coding agent sessions in History: Claude Code, Codex, OpenCode, and Copilot CLI",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "GitComet can be used as a standalone diff and merge tool invoked by `git difftool`",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "embedded-terminal": {
+    "value": "yes",
+    "quote": "Built-in editor, embedded terminal, and custom themes",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "git-flow-support": {
+    "value": "yes",
+    "quote": "Git Flow: set up, start, finish, update and integrate branches, with Undo",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "auto-refreshes-on-changes": {
+    "value": "yes",
+    "quote": "Configurable automatic background fetch across open workspaces",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "Download the latest Windows installer or portable binary from [GitHub Releases]",
+    "source": "https://github.com/Auto-Explore/GitComet/blob/d2a1083b8f18776d680729db63ddfe644f7f467d/README.md"
+   }
+  },
+  "ftuyama/git-light": {
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "A fast, free, open-source desktop Git client",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "No account, no sign-in, no telemetry. Fully offline.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Download for macOS · Windows · Linux",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Download for macOS · Windows · Linux",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Download for macOS · Windows · Linux",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "visual-commit-graph": {
+    "value": "yes",
+    "quote": "Commit graph with branch, stash and worktree lanes",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "interactive-rebase": {
+    "value": "yes",
+    "quote": "Interactive rebase, cherry-pick, bisect, blame, file history, image diffs.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "merge-conflict-editor": {
+    "value": "yes",
+    "quote": "Undo/redo, hunk staging, a three-way merge conflict workspace",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "undo-actions": {
+    "value": "yes",
+    "quote": "Undo/redo, hunk staging, a three-way merge conflict workspace",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "hunk-staging": {
+    "value": "yes",
+    "quote": "Undo/redo, hunk staging, a three-way merge conflict workspace",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "creates-commits": {
+    "value": "yes",
+    "quote": "history, staging, diffs, commits, branches, merges, rebases and stashes are all local",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "manages-branches": {
+    "value": "yes",
+    "quote": "a branch sidebar you can organize",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "merges-branches": {
+    "value": "yes",
+    "quote": "Fetch, pull, push, stash, merge from ⌘K.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "pushes-to-remotes": {
+    "value": "yes",
+    "quote": "Fetch, pull, push, stash, merge from ⌘K.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "cherry-picks-commits": {
+    "value": "yes",
+    "quote": "Interactive rebase, cherry-pick, bisect, blame, file history, image diffs.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "manages-stashes": {
+    "value": "yes",
+    "quote": "Fetch, pull, push, stash, merge from ⌘K.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "discards-changes": {
+    "value": "yes",
+    "quote": "Hunk, inline or split views — stage and discard per hunk.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "file-history": {
+    "value": "yes",
+    "quote": "Line-by-line authorship, commit context and file history.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "searches-history": {
+    "value": "yes",
+    "quote": "Find commits, files and branches instantly.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "side-by-side-diffs": {
+    "value": "yes",
+    "quote": "Hunk, inline or split views — stage and discard per hunk.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "image-diffs": {
+    "value": "yes",
+    "quote": "Interactive rebase, cherry-pick, bisect, blame, file history, image diffs.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "uses-system-git-setup": {
+    "value": "yes",
+    "quote": "It runs real Git on your local repos — so your config, hooks, SSH keys",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "multiple-repository-tabs": {
+    "value": "yes",
+    "quote": "⌘K command palette, custom shortcuts, multi-repo tabs.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "clones-repositories": {
+    "value": "yes",
+    "quote": "Open any folder with `.git`, or clone/init.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "38 languages, custom themes, Basic/Advanced modes.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "⌘K command palette, custom shortcuts, multi-repo tabs.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "38 languages, custom themes, Basic/Advanced modes.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   },
+   "git-bisect": {
+    "value": "yes",
+    "quote": "Interactive rebase, cherry-pick, bisect, blame, file history, image diffs.",
+    "source": "https://github.com/ftuyama/git-light/blob/45c7ee28fc301654d730a8d78d40baabc40d0c6e/README.md"
+   }
+  },
+  "ryolay/nebula": {
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "A fast, good-looking Git client for **macOS, Windows and Linux**: commit graph",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "No subscription, no sign-up, no telemetry.",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "A fast, good-looking Git client for **macOS, Windows and Linux**",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "A fast, good-looking Git client for **macOS, Windows and Linux**",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "A fast, good-looking Git client for **macOS, Windows and Linux**",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "visual-commit-graph": {
+    "value": "yes",
+    "quote": "Commit graph with colored lanes, merge curves and author avatars",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "interactive-rebase": {
+    "value": "yes",
+    "quote": "**Interactive rebase**: pick, reword, squash and drop; drag to reorder",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "merge-conflict-editor": {
+    "value": "yes",
+    "quote": "pick *mine*, *theirs* or *both* per block",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "undo-actions": {
+    "value": "yes",
+    "quote": "**Undo and redo** (`⌘Z` / `⇧⌘Z`, or `Ctrl+Z` / `Ctrl+Shift+Z`) for commits, merges",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "line-staging": {
+    "value": "yes",
+    "quote": "Stage, unstage and discard changes by file, **by hunk or by line**",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "hunk-staging": {
+    "value": "yes",
+    "quote": "Stage, unstage and discard changes by file, **by hunk or by line**",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "creates-commits": {
+    "value": "yes",
+    "quote": "**by hunk or by line**; commit and amend",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "manages-branches": {
+    "value": "yes",
+    "quote": "Branches: create, check out (double-click), merge, rebase, rename, delete",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "merges-branches": {
+    "value": "yes",
+    "quote": "Branches: create, check out (double-click), merge, rebase, rename, delete",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "pushes-to-remotes": {
+    "value": "yes",
+    "quote": "Fetch, pull (fast-forward, merge or rebase) and push (with force-with-lease)",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "creates-pull-requests": {
+    "value": "yes",
+    "quote": "Pick the exact base and compare branches, with a live preview of the commits",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "tracks-pull-requests": {
+    "value": "yes",
+    "quote": "PR list, details, checkout and merge. GitLab merge requests work too.",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "works-with-github": {
+    "value": "yes",
+    "quote": "Multiple GitHub accounts (including Enterprise) through `gh`",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "supports-other-hosting-services": {
+    "value": "yes",
+    "quote": "PR list, details, checkout and merge. GitLab merge requests work too.",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "multiple-hosting-accounts": {
+    "value": "yes",
+    "quote": "**Multiple GitHub and GitLab accounts, done right.** Choose the account per repository.",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "edits-older-commits": {
+    "value": "yes",
+    "quote": "**Interactive rebase**: pick, reword, squash and drop; drag to reorder",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "squashes-commits": {
+    "value": "yes",
+    "quote": "**Interactive rebase**: pick, reword, squash and drop",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "cherry-picks-commits": {
+    "value": "yes",
+    "quote": "Commits: cherry-pick, revert, reset (soft, mixed or hard), branch or tag here",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "reverts-commits": {
+    "value": "yes",
+    "quote": "Commits: cherry-pick, revert, reset (soft, mixed or hard), branch or tag here",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "manages-stashes": {
+    "value": "yes",
+    "quote": "Stashes: stash, apply, pop, drop",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "discards-changes": {
+    "value": "yes",
+    "quote": "Stage, unstage and discard changes by file",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "file-history": {
+    "value": "yes",
+    "quote": "File history (follows renames), blame, and comparison of any two commits or branches",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "searches-history": {
+    "value": "yes",
+    "quote": "Search by message, author or SHA",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "compares-any-commits": {
+    "value": "yes",
+    "quote": "blame, and comparison of any two commits or branches",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "manages-worktrees": {
+    "value": "yes",
+    "quote": "Remotes, worktrees (each opens in its own tab), submodules and Git LFS",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "supports-submodules": {
+    "value": "yes",
+    "quote": "Remotes, worktrees (each opens in its own tab), submodules and Git LFS",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "supports-git-lfs": {
+    "value": "yes",
+    "quote": "Remotes, worktrees (each opens in its own tab), submodules and Git LFS",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "uses-system-git-setup": {
+    "value": "yes",
+    "quote": "It calls the `git` and `gh` binaries you already have",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "multiple-repository-tabs": {
+    "value": "yes",
+    "quote": "One tab per repository; the **+** button opens a recent repository",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "separate-identity-profiles": {
+    "value": "yes",
+    "quote": "Set identities per repository, per folder or globally.",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "clones-repositories": {
+    "value": "yes",
+    "quote": "opens a recent repository, clones from your accounts or a URL",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "pick *mine*, *theirs* or *both* per block (keys `1` `2` `3`)",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "embedded-terminal": {
+    "value": "yes",
+    "quote": "**Integrated terminal** (`Ctrl+\\``): your real shell",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "issue-tracker-integration": {
+    "value": "yes",
+    "quote": "**Issues**: list, read (Markdown), comment, assign, close or reopen, create",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "`Nebula- -win-x64.exe` (installer) or `.zip` (portable)",
+    "source": "https://github.com/ryolay/nebula/blob/d9856cfbc80fec7b1b0f62e94aaa09a46c7c1c24/README.md"
+   }
+  },
+  "catninth/gitcat": {
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "GitCat by Cat Ninth** is a desktop Git client for reviewing changes",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "A GitCat account is not required for local repository work.",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "| Windows 10/11 x64 | `_x64-setup.exe` installer | Primary target.",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Linux x86_64 is built, tested, and packaged as AppImage, `.deb`, and `.rpm`",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "visual-commit-graph": {
+    "value": "yes",
+    "quote": "Compact, column-aligned commit DAG with colored lanes",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "merge-conflict-editor": {
+    "value": "yes",
+    "quote": "an operation-aware Base/Ours/Theirs/result editor",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "creates-commits": {
+    "value": "yes",
+    "quote": "stage the files you want, enter a commit summary, and commit.",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "manages-branches": {
+    "value": "yes",
+    "quote": "a right-click branch menu for pull, push, branch creation, rename, safe deletion",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "merges-branches": {
+    "value": "yes",
+    "quote": "explicit pull modes: merge, fast-forward only, or rebase.",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "pushes-to-remotes": {
+    "value": "yes",
+    "quote": "Use **Pull** and **Push** to sync with a configured remote.",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "works-with-github": {
+    "value": "yes",
+    "quote": "Connected GitHub.com and GitHub Enterprise accounts support hosted repository browsing, cloning, and creation.",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "cherry-picks-commits": {
+    "value": "yes",
+    "quote": "Commit context menu: detached checkout, branch/tag creation, cherry-pick, revert",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "reverts-commits": {
+    "value": "yes",
+    "quote": "branch/tag creation, cherry-pick, revert, a reset submenu",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "manages-stashes": {
+    "value": "yes",
+    "quote": "Right-click a stash in the graph to apply, pop, or delete that entry.",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "discards-changes": {
+    "value": "yes",
+    "quote": "amend, sign-off, and discard-all.",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "searches-history": {
+    "value": "yes",
+    "quote": "`Ctrl+F` search across commit subjects and full description/body text",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "side-by-side-diffs": {
+    "value": "yes",
+    "quote": "Inspect syntax-highlighted hunk, inline, or split diffs",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "signs-commits": {
+    "value": "yes",
+    "quote": "including your configuration, credential helpers, SSH agent, hooks, filters, and commit signing.",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "uses-system-git-setup": {
+    "value": "yes",
+    "quote": "It uses your system Git, including your configuration, credential helpers, SSH agent",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "multiple-repository-tabs": {
+    "value": "yes",
+    "quote": "Open repositories in tabs, switch with `Ctrl+Tab`",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "clones-repositories": {
+    "value": "yes",
+    "quote": "Choose **Clone** for a remote URL or **Create** for a new repository.",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "All registered shortcuts, including network, branch, stash, diff, conflict, and operation commands, can be changed",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "creates-patch-files": {
+    "value": "yes",
+    "quote": "stash a single file, copy the path, and save a patch.",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "auto-refreshes-on-changes": {
+    "value": "yes",
+    "quote": "commits, checkouts, and editor saves made outside GitCat appear without a manual refresh.",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md"
+   },
+   "runs-on-macos": {
+    "value": "no",
+    "quote": "macOS is neither packaged nor verified.",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md",
+    "second_check": true
+   },
+   "ai-commit-messages": {
+    "value": "no",
+    "quote": "No built-in AI features.",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md",
+    "second_check": true
+   },
+   "own-ai-provider": {
+    "value": "no",
+    "quote": "No built-in AI features.",
+    "source": "https://github.com/catninth/gitcat/blob/5f4ee4f29fcf6450bdbeb169f7ec3805138f752f/README.md",
+    "second_check": true
+   }
+  },
+  "shaal/open-kraken": {
+   "graphical-desktop-app": {
+    "value": "yes",
+    "quote": "Desktop git client with an interactive commit graph.",
+    "source": "https://github.com/shaal/open-kraken/blob/b29015fa260a52994f08612c06d37a402818e3a3/README.md"
+   },
+   "visual-commit-graph": {
+    "value": "yes",
+    "quote": "The app opens a repository and draws its commit graph: lanes, merges, branch and tag labels",
+    "source": "https://github.com/shaal/open-kraken/blob/b29015fa260a52994f08612c06d37a402818e3a3/README.md"
+   }
+  }
+ }
+}

@@ -1,0 +1,1473 @@
+{
+ "software": "Datadog",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "all-signals-in-one-place",
+   "name": "All signals in one place",
+   "group": "Data collection"
+  },
+  {
+   "id": "opentelemetry-ingestion",
+   "name": "OpenTelemetry ingestion",
+   "group": "Data collection"
+  },
+  {
+   "id": "log-management",
+   "name": "Log management",
+   "group": "Logs, metrics and traces"
+  },
+  {
+   "id": "metrics-monitoring",
+   "name": "Metrics monitoring",
+   "group": "Logs, metrics and traces"
+  },
+  {
+   "id": "distributed-tracing",
+   "name": "Distributed tracing",
+   "group": "Logs, metrics and traces"
+  },
+  {
+   "id": "application-performance-monitoring",
+   "name": "Application performance monitoring",
+   "group": "Monitoring coverage"
+  },
+  {
+   "id": "kubernetes-monitoring",
+   "name": "Kubernetes monitoring",
+   "group": "Monitoring coverage"
+  },
+  {
+   "id": "host-monitoring",
+   "name": "Host monitoring",
+   "group": "Monitoring coverage"
+  },
+  {
+   "id": "alert-rules",
+   "name": "Alert rules",
+   "group": "Alerting and incidents"
+  },
+  {
+   "id": "alert-notification-channels",
+   "name": "Alert notification channels",
+   "group": "Alerting and incidents"
+  },
+  {
+   "id": "custom-dashboards",
+   "name": "Custom dashboards",
+   "group": "Dashboards and queries"
+  },
+  {
+   "id": "cloud-service-integrations",
+   "name": "Cloud service integrations",
+   "group": "Data collection"
+  },
+  {
+   "id": "self-hosting",
+   "name": "Self-hosting",
+   "group": "Hosting and storage"
+  },
+  {
+   "id": "hosted-cloud-service",
+   "name": "Hosted cloud service",
+   "group": "Hosting and storage"
+  },
+  {
+   "id": "cross-signal-correlation",
+   "name": "Cross-signal correlation",
+   "group": "Analysis and AI"
+  },
+  {
+   "id": "real-user-monitoring",
+   "name": "Real user monitoring",
+   "group": "Monitoring coverage"
+  },
+  {
+   "id": "uptime-checks",
+   "name": "Uptime checks",
+   "group": "Monitoring coverage"
+  },
+  {
+   "id": "synthetic-monitoring",
+   "name": "Synthetic monitoring",
+   "group": "Monitoring coverage"
+  },
+  {
+   "id": "database-monitoring",
+   "name": "Database monitoring",
+   "group": "Monitoring coverage"
+  },
+  {
+   "id": "error-tracking",
+   "name": "Error tracking",
+   "group": "Monitoring coverage"
+  },
+  {
+   "id": "service-dependency-map",
+   "name": "Service dependency map",
+   "group": "Analysis and AI"
+  },
+  {
+   "id": "anomaly-detection",
+   "name": "Anomaly detection",
+   "group": "Analysis and AI"
+  },
+  {
+   "id": "root-cause-analysis",
+   "name": "Root cause analysis",
+   "group": "Analysis and AI"
+  },
+  {
+   "id": "ai-assistant-for-investigations",
+   "name": "AI assistant for investigations",
+   "group": "Analysis and AI"
+  },
+  {
+   "id": "mcp-server",
+   "name": "MCP server",
+   "group": "Analysis and AI"
+  },
+  {
+   "id": "prometheus-compatibility",
+   "name": "Prometheus compatibility",
+   "group": "Data collection"
+  },
+  {
+   "id": "instrumentation-sdks",
+   "name": "Instrumentation SDKs",
+   "group": "Data collection"
+  },
+  {
+   "id": "log-processing-pipelines",
+   "name": "Log processing pipelines",
+   "group": "Data collection"
+  },
+  {
+   "id": "live-tail",
+   "name": "Live tail",
+   "group": "Logs, metrics and traces"
+  },
+  {
+   "id": "sql-queries",
+   "name": "SQL queries",
+   "group": "Dashboards and queries"
+  },
+  {
+   "id": "query-builder-without-code",
+   "name": "Query builder without code",
+   "group": "Dashboards and queries"
+  },
+  {
+   "id": "prebuilt-dashboards",
+   "name": "Prebuilt dashboards",
+   "group": "Dashboards and queries"
+  },
+  {
+   "id": "data-retention-controls",
+   "name": "Data retention controls",
+   "group": "Hosting and storage"
+  },
+  {
+   "id": "ingestion-limits",
+   "name": "Ingestion limits",
+   "group": "Data collection"
+  },
+  {
+   "id": "llm-observability",
+   "name": "LLM observability",
+   "group": "Monitoring coverage"
+  },
+  {
+   "id": "network-device-monitoring",
+   "name": "Network device monitoring",
+   "group": "Monitoring coverage"
+  },
+  {
+   "id": "continuous-profiling",
+   "name": "Continuous profiling",
+   "group": "Monitoring coverage"
+  },
+  {
+   "id": "session-replay",
+   "name": "Session replay",
+   "group": "Monitoring coverage"
+  },
+  {
+   "id": "incident-management",
+   "name": "Incident management",
+   "group": "Alerting and incidents"
+  },
+  {
+   "id": "on-call-scheduling",
+   "name": "On-call scheduling",
+   "group": "Alerting and incidents"
+  },
+  {
+   "id": "alert-noise-suppression",
+   "name": "Alert noise suppression",
+   "group": "Alerting and incidents"
+  },
+  {
+   "id": "service-level-objectives",
+   "name": "Service level objectives",
+   "group": "Alerting and incidents"
+  },
+  {
+   "id": "status-pages",
+   "name": "Status pages",
+   "group": "Alerting and incidents"
+  },
+  {
+   "id": "http-api",
+   "name": "HTTP API",
+   "group": "Dashboards and queries"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command-line interface",
+   "group": "Dashboards and queries"
+  },
+  {
+   "id": "configuration-as-code",
+   "name": "Configuration as code",
+   "group": "Dashboards and queries"
+  },
+  {
+   "id": "data-export",
+   "name": "Data export",
+   "group": "Data collection"
+  },
+  {
+   "id": "container-deployment",
+   "name": "Container deployment",
+   "group": "Hosting and storage"
+  },
+  {
+   "id": "choice-of-data-location",
+   "name": "Choice of data location",
+   "group": "Hosting and storage"
+  },
+  {
+   "id": "object-storage-support",
+   "name": "Object storage support",
+   "group": "Hosting and storage"
+  },
+  {
+   "id": "specialized-storage-engine",
+   "name": "Specialized storage engine",
+   "group": "Hosting and storage"
+  },
+  {
+   "id": "horizontal-scaling",
+   "name": "Horizontal scaling",
+   "group": "Hosting and storage"
+  },
+  {
+   "id": "durable-data-ingestion",
+   "name": "Durable data ingestion",
+   "group": "Hosting and storage"
+  },
+  {
+   "id": "role-based-access-control",
+   "name": "Role-based access control",
+   "group": "Security and access"
+  },
+  {
+   "id": "single-sign-on",
+   "name": "Single sign-on",
+   "group": "Security and access"
+  },
+  {
+   "id": "multi-tenancy",
+   "name": "Multi-tenancy",
+   "group": "Security and access"
+  },
+  {
+   "id": "audit-logs",
+   "name": "Audit logs",
+   "group": "Security and access"
+  },
+  {
+   "id": "sensitive-data-redaction",
+   "name": "Sensitive data redaction",
+   "group": "Security and access"
+  },
+  {
+   "id": "security-compliance-safeguards",
+   "name": "Security compliance safeguards",
+   "group": "Security and access"
+  },
+  {
+   "id": "threat-detection",
+   "name": "Threat detection",
+   "group": "Security and access"
+  }
+ ],
+ "answers": {
+  "netdata/netdata": {
+   "all-signals-in-one-place": {
+    "value": "yes",
+    "quote": "Netdata Parents and Netdata Cloud combine them into one view, without centralizing the data.",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "opentelemetry-ingestion": {
+    "value": "yes",
+    "quote": "**OpenTelemetry (OTLP)** Metrics, logs and traces over gRPC and HTTP",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "log-management": {
+    "value": "yes",
+    "quote": "Collect logs from any source through OpenTelemetry and syslog, search every field",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "metrics-monitoring": {
+    "value": "yes",
+    "quote": "Netdata Agents collect, store and analyze data where it is generated, per second",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "distributed-tracing": {
+    "value": "yes",
+    "quote": "Find any trace by ID, filter traces by any attribute",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "application-performance-monitoring": {
+    "value": "yes",
+    "quote": "application performance monitoring (OpenTelemetry traces, service maps, RED)",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "kubernetes-monitoring": {
+    "value": "yes",
+    "quote": "Systems, containers, Kubernetes, virtualization and hardware through 2,000+ integrations, per second",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "host-monitoring": {
+    "value": "yes",
+    "quote": "**System Resources** CPU, Memory and system shared resources",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "alert-rules": {
+    "value": "yes",
+    "quote": "1,100+ stock alerts, your own alerts as code, from the UI or generated by AI",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "alert-notification-channels": {
+    "value": "yes",
+    "quote": "30+ notification integrations",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "cloud-service-integrations": {
+    "value": "yes",
+    "quote": "31 AWS services through CloudWatch, 38 Azure services through Azure Monitor, and Google Cloud",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "The engine is open source, speaks open standards and runs on your infrastructure.",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "SaaS or Enterprise On-Prem • Free community tier",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "cross-signal-correlation": {
+    "value": "yes",
+    "quote": "service maps and browser sessions linked to backend traces",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "real-user-monitoring": {
+    "value": "yes",
+    "quote": "Real user monitoring with Core Web Vitals and JavaScript errors",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "uptime-checks": {
+    "value": "yes",
+    "quote": "Playwright journeys, Lighthouse audits, uptime",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "synthetic-monitoring": {
+    "value": "yes",
+    "quote": "digital experience (real user monitoring, synthetic monitoring)",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "database-monitoring": {
+    "value": "yes",
+    "quote": "50+ databases and managed services, with live top-query views on 12 engines",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "service-dependency-map": {
+    "value": "yes",
+    "quote": "with service maps and browser sessions linked to backend traces",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "anomaly-detection": {
+    "value": "yes",
+    "quote": "machine learning anomaly detection on every metric",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "root-cause-analysis": {
+    "value": "yes",
+    "quote": "full-stack observability platform with automated, evidence-first root cause analysis",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "ai-assistant-for-investigations": {
+    "value": "yes",
+    "quote": "AI investigations that return cause, impact and timeline, an autonomous AI SRE",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "MCP server built in",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "prometheus-compatibility": {
+    "value": "yes",
+    "quote": "Export metrics to Prometheus, InfluxDB, OpenTSDB, Graphite, and others.",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "query-builder-without-code": {
+    "value": "yes",
+    "quote": "No query language and nothing to administer",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "prebuilt-dashboards": {
+    "value": "yes",
+    "quote": "dashboards build themselves and every chart is correct",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "data-retention-controls": {
+    "value": "yes",
+    "quote": "with retention and offload to your own S3 storage",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "network-device-monitoring": {
+    "value": "yes",
+    "quote": "Zero-configuration SNMP with 1,750+ device profiles",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "Access metrics via an API for dashboards or third-party tools.",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "configuration-as-code": {
+    "value": "yes",
+    "quote": "Automatic first, then as code, from the dashboard, or both.",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "data-export": {
+    "value": "yes",
+    "quote": "Export metrics to Prometheus, InfluxDB, OpenTSDB, Graphite, and others.",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "[Docker Guide] * [Kubernetes Setup]",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "choice-of-data-location": {
+    "value": "yes",
+    "quote": "Data stays close to where it is created, in independent hubs you place where they make sense.",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "object-storage-support": {
+    "value": "yes",
+    "quote": "with retention and offload to your own S3 storage",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "specialized-storage-engine": {
+    "value": "yes",
+    "quote": "Save metrics to a high-efficiency, tiered time-series database.",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "horizontal-scaling": {
+    "value": "yes",
+    "quote": "capacity grows by adding hubs",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "durable-data-ingestion": {
+    "value": "yes",
+    "quote": "Logs are acknowledged only once safely on disk and are searchable as they arrive",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "RBAC, SSO, SCIM",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "RBAC, SSO, SCIM",
+    "source": "https://github.com/netdata/netdata/blob/4fd6e89ae469c6ac721ad07116479f9b21a7e20d/README.md"
+   }
+  },
+  "SigNoz/signoz": {
+   "all-signals-in-one-place": {
+    "value": "yes",
+    "quote": "with logs, metrics, traces, alerts, and dashboards in one place",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "opentelemetry-ingestion": {
+    "value": "yes",
+    "quote": "Instrument applications and infrastructure with OpenTelemetry, Prometheus, language SDKs, and integrations.",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "log-management": {
+    "value": "yes",
+    "quote": "Ingest, search, aggregate, and correlate logs with traces and metrics",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "metrics-monitoring": {
+    "value": "yes",
+    "quote": "Build dashboards for application, infrastructure, and custom metrics",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "distributed-tracing": {
+    "value": "yes",
+    "quote": "Follow requests across services with flamegraphs, waterfalls, span events, filters, and trace analytics.",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "application-performance-monitoring": {
+    "value": "yes",
+    "quote": "Monitor service latency, error rate, throughput, Apdex, top endpoints, database calls, and external calls.",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "kubernetes-monitoring": {
+    "value": "yes",
+    "quote": "Monitor Kubernetes clusters, pods, nodes, workloads",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "host-monitoring": {
+    "value": "yes",
+    "quote": "host-level CPU, memory, disk, network, logs, and traces",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "alert-rules": {
+    "value": "yes",
+    "quote": "investigate incidents, tune alerts, and build dashboards with production context",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "custom-dashboards": {
+    "value": "yes",
+    "quote": "Build dashboards for application, infrastructure, and custom metrics using Query Builder, PromQL, or ClickHouse SQL.",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "cloud-service-integrations": {
+    "value": "yes",
+    "quote": "integrations**] for OpenTelemetry, Prometheus, Kubernetes, cloud providers",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Free open-source SigNoz that runs in your own infrastructure.",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "Fully managed SigNoz with a 30-day free trial",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "cross-signal-correlation": {
+    "value": "yes",
+    "quote": "Move from service charts to traces, logs, infra metrics, and exceptions without switching tools.",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "connecting logs, metrics, traces, alerts, dashboards, exceptions, and agent-native workflows",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "ai-assistant-for-investigations": {
+    "value": "yes",
+    "quote": "use Noz inside SigNoz to investigate incidents, tune alerts, and build dashboards",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "Use the SigNoz MCP server to bring telemetry into coding agents",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "prometheus-compatibility": {
+    "value": "yes",
+    "quote": "using Query Builder, PromQL, or ClickHouse SQL",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "sql-queries": {
+    "value": "yes",
+    "quote": "using Query Builder, PromQL, or ClickHouse SQL",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "query-builder-without-code": {
+    "value": "yes",
+    "quote": "correlate logs with traces and metrics using a visual query builder",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "data-retention-controls": {
+    "value": "yes",
+    "quote": "RBAC, ingestion controls, custom retention, support, BYOC, and self-hosting",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "ingestion-limits": {
+    "value": "yes",
+    "quote": "compliance, support, custom retention, RBAC, ingestion controls, data residency",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "llm-observability": {
+    "value": "yes",
+    "quote": "Trace LLM apps, RAG pipelines, prompts, tool calls, tokens, latency, and costs",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "Deploy with Docker, Kubernetes, or Linux",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "choice-of-data-location": {
+    "value": "yes",
+    "quote": "data residency, and region selection",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "specialized-storage-engine": {
+    "value": "yes",
+    "quote": "**Single columnar database** Built for high-cardinality, high-volume observability workloads.",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "RBAC, ingestion controls, custom retention",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   },
+   "security-compliance-safeguards": {
+    "value": "yes",
+    "quote": "SOC 2 Type II and HIPAA compliance",
+    "source": "https://github.com/SigNoz/signoz/blob/24c99d5dae6ea22d53b8b6e9d45cb8ddf7885825/README.md"
+   }
+  },
+  "apache/skywalking": {
+   "all-signals-in-one-place": {
+    "value": "yes",
+    "quote": "Metrics, Traces, and Logs from mature ecosystems are supported",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "opentelemetry-ingestion": {
+    "value": "yes",
+    "quote": "Metrics, Traces, and Logs from mature ecosystems are supported, e.g. Zipkin, OpenTelemetry, Prometheus",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "log-management": {
+    "value": "yes",
+    "quote": "Support log formatting, extract metrics, various sampling policies through script pipeline",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "metrics-monitoring": {
+    "value": "yes",
+    "quote": "SkyWalking native meter format and widely known metrics format (OpenTelemetry, Telegraf, Zabbix, e.g.) are processed",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "distributed-tracing": {
+    "value": "yes",
+    "quote": "End-to-end distributed tracing.",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "application-performance-monitoring": {
+    "value": "yes",
+    "quote": "an APM (Application Performance Monitoring) system",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "kubernetes-monitoring": {
+    "value": "yes",
+    "quote": "powered by eBPF to monitor Kubernetes deployments",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "alert-rules": {
+    "value": "yes",
+    "quote": "Support service-centric, deployment-centric, API-centric alarm rule setting.",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "alert-notification-channels": {
+    "value": "yes",
+    "quote": "Support forwarding alarms and all telemetry data to 3rd party.",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "service-dependency-map": {
+    "value": "yes",
+    "quote": "Service topology analysis, service-centric observability and APIs dashboards.",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "anomaly-detection": {
+    "value": "yes",
+    "quote": "automatically calculating metric baselines for intelligent alerting, improving anomaly detection",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "prometheus-compatibility": {
+    "value": "yes",
+    "quote": "from mature ecosystems are supported, e.g. Zipkin, OpenTelemetry, Prometheus",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "instrumentation-sdks": {
+    "value": "yes",
+    "quote": "Java, .Net Core, PHP, NodeJS, Golang, Lua, Rust, C++, Client JavaScript and Python agents",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "log-processing-pipelines": {
+    "value": "yes",
+    "quote": "Support log formatting, extract metrics, various sampling policies through script pipeline",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "continuous-profiling": {
+    "value": "yes",
+    "quote": "Rover agent works as a monitor and profiler powered by eBPF",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "data-export": {
+    "value": "yes",
+    "quote": "Support forwarding alarms and all telemetry data to 3rd party.",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "deploys it with Docker or Kubernetes",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "specialized-storage-engine": {
+    "value": "yes",
+    "quote": "BanyanDB, an observability database, created in 2022, aims to ingest, analyze and store telemetry/observability data.",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   },
+   "horizontal-scaling": {
+    "value": "yes",
+    "quote": "100+ billion telemetry data could be collected and analyzed from one SkyWalking cluster.",
+    "source": "https://github.com/apache/skywalking/blob/0ac9e4964a09036567b0f98e6b625a26fec49d6f/README.md"
+   }
+  },
+  "openobserve/openobserve": {
+   "all-signals-in-one-place": {
+    "value": "yes",
+    "quote": "Logs, metrics, traces, RUM, dashboards, alerts, and incidents in one tool",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "opentelemetry-ingestion": {
+    "value": "yes",
+    "quote": "| OpenTelemetry | Native OTLP | Supported |",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "log-management": {
+    "value": "yes",
+    "quote": "Centralized log management with full-text search, SQL queries, quick filters",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "metrics-monitoring": {
+    "value": "yes",
+    "quote": "Explore metrics from your infrastructure and applications, then query them with SQL or PromQL.",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "distributed-tracing": {
+    "value": "yes",
+    "quote": "tracing helps you follow requests across services and pinpoint performance bottlenecks",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "alert-rules": {
+    "value": "yes",
+    "quote": "Define thresholds, scheduled or real-time alerts, and notification channels",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "alert-notification-channels": {
+    "value": "yes",
+    "quote": "Define thresholds, scheduled or real-time alerts, and notification channels",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "custom-dashboards": {
+    "value": "yes",
+    "quote": "Build custom dashboards from any signal with 19+ built-in chart types",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "| Deployment | Self-hosted or Cloud | SaaS only |",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "Get started in minutes without managing infrastructure. The free tier includes up to 50 GB/day",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "real-user-monitoring": {
+    "value": "yes",
+    "quote": "Real User Monitoring with Core Web Vitals, error tracking, performance analytics, and full session replay",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "Real User Monitoring with Core Web Vitals, error tracking, performance analytics",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "service-dependency-map": {
+    "value": "yes",
+    "quote": "Visualize service-to-service dependencies and request flow across your system",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "anomaly-detection": {
+    "value": "yes",
+    "quote": "with alert history and anomaly detection to catch issues early",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "ai-assistant-for-investigations": {
+    "value": "yes",
+    "quote": "walks you through logs, traces, metrics, and incidents — turning natural-language questions into queries",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "prometheus-compatibility": {
+    "value": "yes",
+    "quote": "Query logs and traces with SQL, metrics with SQL or PromQL",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "log-processing-pipelines": {
+    "value": "yes",
+    "quote": "Enrich, redact, reduce, or normalize data at ingest time with a visual editor.",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "sql-queries": {
+    "value": "yes",
+    "quote": "Query logs and traces with SQL, metrics with SQL or PromQL",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "query-builder-without-code": {
+    "value": "yes",
+    "quote": "full-text search, SQL queries, quick filters, and a visual query builder",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "data-retention-controls": {
+    "value": "yes",
+    "quote": "once ingested, it cannot be modified or deleted (only entire retention periods can be dropped)",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "llm-observability": {
+    "value": "yes",
+    "quote": "Monitor your GenAI and LLM applications: track cost, tokens, latency percentiles, and error rates",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "session-replay": {
+    "value": "yes",
+    "quote": "performance analytics, and full session replay",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "incident-management": {
+    "value": "yes",
+    "quote": "Correlate related alerts into incidents and track them through their lifecycle",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "docker run -d \\ --name openobserve",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "object-storage-support": {
+    "value": "yes",
+    "quote": "**S3-native design** — inexpensive object storage with intelligent caching",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "specialized-storage-engine": {
+    "value": "yes",
+    "quote": "Parquet columnar storage** — efficient compression and fast analytical queries",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "horizontal-scaling": {
+    "value": "yes",
+    "quote": "**High Availability mode** scales to petabytes for the most demanding workloads",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "**Role-Based Access Control (RBAC)** — granular permissions *(Enterprise)*",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "**Single Sign-On (SSO)** — OIDC, OAuth, SAML, LDAP/AD integration *(Enterprise)*",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "multi-tenancy": {
+    "value": "yes",
+    "quote": "**Native multi-tenancy** — organizations and streams as first-class concepts with complete data isolation",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "audit-logs": {
+    "value": "yes",
+    "quote": "**Audit trails** — comprehensive immutable audit logs with configurable retention",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "sensitive-data-redaction": {
+    "value": "yes",
+    "quote": "automatically redact sensitive data at ingestion and query time",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   },
+   "security-compliance-safeguards": {
+    "value": "yes",
+    "quote": "**Data encryption** at rest and in transit",
+    "source": "https://github.com/openobserve/openobserve/blob/6ef3842bb5700da9aa9f1be1df3f1f2975ae95af/README.md"
+   }
+  },
+  "ClickHouse/ClickStack": {
+   "all-signals-in-one-place": {
+    "value": "yes",
+    "quote": "Correlate/search logs, metrics, session replays and traces all in one place",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "opentelemetry-ingestion": {
+    "value": "yes",
+    "quote": "OpenTelemetry supported out of the box",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "log-management": {
+    "value": "yes",
+    "quote": "making it easy to search & visualize logs and traces",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "metrics-monitoring": {
+    "value": "yes",
+    "quote": "Correlate/search logs, metrics, session replays and traces all in one place",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "distributed-tracing": {
+    "value": "yes",
+    "quote": "search, live tail, and trace waterfalls",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "application-performance-monitoring": {
+    "value": "yes",
+    "quote": "Monitor health and performance from HTTP requests to DB queries (APM)",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "alert-rules": {
+    "value": "yes",
+    "quote": "Set up alerts in just a few clicks",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "custom-dashboards": {
+    "value": "yes",
+    "quote": "Dashboard high cardinality events without a complex query language",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "looking for production deployment instructions, you can view the different deployment options",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "You can also deploy ClickStack with ClickHouse Cloud",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "cross-signal-correlation": {
+    "value": "yes",
+    "quote": "Correlate/search logs, metrics, session replays and traces all in one place",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "instrumentation-sdks": {
+    "value": "yes",
+    "quote": "We provide a set of SDKs and integration options to make it easier",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "live-tail": {
+    "value": "yes",
+    "quote": "Live tail logs and traces to always get the freshest events",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "sql-queries": {
+    "value": "yes",
+    "quote": "Agent-friendly: raw SQL queries, NDJSON output",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "session-replay": {
+    "value": "yes",
+    "quote": "Correlate/search logs, metrics, session replays and traces all in one place",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "provides an interactive TUI and CLI (`hdx`) for working with your ClickStack data",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "The all-in-one image bundles ClickHouse, the ClickStack UI, the OpenTelemetry Collector and MongoDB.",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   },
+   "specialized-storage-engine": {
+    "value": "yes",
+    "quote": "search & visualize logs and traces on top of any ClickHouse cluster",
+    "source": "https://github.com/ClickHouse/ClickStack/blob/0a6d5c844bc94d9d938f61492c5787068bc54b89/README.md"
+   }
+  },
+  "zabbix/zabbix": {
+   "metrics-monitoring": {
+    "value": "yes",
+    "quote": "Use an agent or agent-less approach for metric acquisition from any source",
+    "source": "https://github.com/zabbix/zabbix/blob/0f1bb6c73fee63c79e8af564c01d0d1e27155a33/README.md"
+   },
+   "kubernetes-monitoring": {
+    "value": "yes",
+    "quote": "container platforms like Docker, Kubernetes, cloud infrastructures, databases",
+    "source": "https://github.com/zabbix/zabbix/blob/0f1bb6c73fee63c79e8af564c01d0d1e27155a33/README.md"
+   },
+   "host-monitoring": {
+    "value": "yes",
+    "quote": "monitor the performance and availability of network devices, servers, services",
+    "source": "https://github.com/zabbix/zabbix/blob/0f1bb6c73fee63c79e8af564c01d0d1e27155a33/README.md"
+   },
+   "alert-rules": {
+    "value": "yes",
+    "quote": "Receive an alert when an issue is triggered",
+    "source": "https://github.com/zabbix/zabbix/blob/0f1bb6c73fee63c79e8af564c01d0d1e27155a33/README.md"
+   },
+   "alert-notification-channels": {
+    "value": "yes",
+    "quote": "Use multiple messaging channels (including Slack, JIRA, Microsoft Teams, email or text messages)",
+    "source": "https://github.com/zabbix/zabbix/blob/0f1bb6c73fee63c79e8af564c01d0d1e27155a33/README.md"
+   },
+   "cloud-service-integrations": {
+    "value": "yes",
+    "quote": "metric acquisition from any source – devices, sensors, operating systems, virtualization platforms, container platforms like Docker, Kubernetes, cloud infrastructures",
+    "source": "https://github.com/zabbix/zabbix/blob/0f1bb6c73fee63c79e8af564c01d0d1e27155a33/README.md"
+   },
+   "uptime-checks": {
+    "value": "yes",
+    "quote": "databases, webpages, Java ecosystems, application servers, API endpoints",
+    "source": "https://github.com/zabbix/zabbix/blob/0f1bb6c73fee63c79e8af564c01d0d1e27155a33/README.md"
+   },
+   "database-monitoring": {
+    "value": "yes",
+    "quote": "cloud infrastructures, databases, webpages, Java ecosystems",
+    "source": "https://github.com/zabbix/zabbix/blob/0f1bb6c73fee63c79e8af564c01d0d1e27155a33/README.md"
+   },
+   "root-cause-analysis": {
+    "value": "yes",
+    "quote": "correlates both existing and incoming problems and performs root cause analyses",
+    "source": "https://github.com/zabbix/zabbix/blob/0f1bb6c73fee63c79e8af564c01d0d1e27155a33/README.md"
+   },
+   "network-device-monitoring": {
+    "value": "yes",
+    "quote": "designed to monitor the performance and availability of network devices",
+    "source": "https://github.com/zabbix/zabbix/blob/0f1bb6c73fee63c79e8af564c01d0d1e27155a33/README.md"
+   },
+   "service-level-objectives": {
+    "value": "yes",
+    "quote": "reporting, auditing, security, service SLA calculations",
+    "source": "https://github.com/zabbix/zabbix/blob/0f1bb6c73fee63c79e8af564c01d0d1e27155a33/README.md"
+   },
+   "data-export": {
+    "value": "yes",
+    "quote": "the ability to stream metrics and events over HTTP",
+    "source": "https://github.com/zabbix/zabbix/blob/0f1bb6c73fee63c79e8af564c01d0d1e27155a33/README.md"
+   },
+   "multi-tenancy": {
+    "value": "yes",
+    "quote": "**Multitenancy and distributed monitoring:** Enjoy the convenience of one monitoring solution",
+    "source": "https://github.com/zabbix/zabbix/blob/0f1bb6c73fee63c79e8af564c01d0d1e27155a33/README.md"
+   },
+   "audit-logs": {
+    "value": "yes",
+    "quote": "reporting, auditing, security, service SLA calculations",
+    "source": "https://github.com/zabbix/zabbix/blob/0f1bb6c73fee63c79e8af564c01d0d1e27155a33/README.md"
+   }
+  },
+  "logtide-dev/logtide": {
+   "all-signals-in-one-place": {
+    "value": "yes",
+    "quote": "It provides a unified view of **Logs, Traces, and Metrics** with built-in security detection.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "opentelemetry-ingestion": {
+    "value": "yes",
+    "quote": "**Native OTLP support** over HTTP and gRPC (Logs, Traces, Metrics)",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "log-management": {
+    "value": "yes",
+    "quote": "unified **Logs, Traces & Metrics** with a built-in **SIEM**",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "metrics-monitoring": {
+    "value": "yes",
+    "quote": "a multi-query explorer with formulas and group by, a metric catalog, and **metric alerts**",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "distributed-tracing": {
+    "value": "yes",
+    "quote": "Ready-to-use SDKs with auto-instrumentation and distributed tracing.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "application-performance-monitoring": {
+    "value": "yes",
+    "quote": "Automated P50/P95/P99 latency, error rates, and throughput charts.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "host-monitoring": {
+    "value": "yes",
+    "quote": "Every host and service that sends OTLP metrics gets a status and its own page",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "alert-rules": {
+    "value": "yes",
+    "quote": "and **metric alerts** on any query.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "alert-notification-channels": {
+    "value": "yes",
+    "quote": "**Telegram, Pushover, ntfy and Jira Service Management** notifications.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "custom-dashboards": {
+    "value": "yes",
+    "quote": "Drag-and-drop panels with 14 types (time series, top-N, log table, geo map",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "### Option A: Self-Hosted (Docker) - Recommended",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "We host it for you. Perfect for testing.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "cross-signal-correlation": {
+    "value": "yes",
+    "quote": "Trace logs across services using `trace_id`, `session_id`, or custom correlation keys.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "real-user-monitoring": {
+    "value": "yes",
+    "quote": "Automatic collection of **Web Vitals** (LCP, INP, CLS), user session tracking",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "uptime-checks": {
+    "value": "yes",
+    "quote": "HTTP, TCP, heartbeat and domain expiry monitors with configurable thresholds",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "**Issues from errors** in GitHub, Linear and Jira",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "A Model Context Protocol endpoint (`/mcp`) so agents like Claude Code and Cursor can search logs",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "instrumentation-sdks": {
+    "value": "yes",
+    "quote": "Ready-to-use SDKs with auto-instrumentation and distributed tracing.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "log-processing-pipelines": {
+    "value": "yes",
+    "quote": "Fields extracted before a log is stored, with 6 built-in parsers",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "live-tail": {
+    "value": "yes",
+    "quote": "PostgreSQL-based alternatives for job queues and live tail streaming.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "llm-observability": {
+    "value": "yes",
+    "quote": "the **cost of AI conversations**",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "incident-management": {
+    "value": "yes",
+    "quote": "Sigma rules engine, detectors, MITRE ATT&CK coverage, an optional risk score, and incidents you can work on as cases.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "status-pages": {
+    "value": "yes",
+    "quote": "public Uptime-Kuma-style status pages per project.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "| **HTTP API** | ✅ Ready | [API Reference] |",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "configuration-as-code": {
+    "value": "yes",
+    "quote": "rules from your own git repository",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "data-export": {
+    "value": "yes",
+    "quote": "and **GeoIP** enrichment from any IP field. YAML import/export.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "Uses pre-built images from Docker Hub.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "choice-of-data-location": {
+    "value": "yes",
+    "quote": "Keep data on your own infrastructure.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "audit-logs": {
+    "value": "yes",
+    "quote": "Track all user and system actions for SOC2/GDPR compliance.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "sensitive-data-redaction": {
+    "value": "yes",
+    "quote": "Mask, redact or hash sensitive data (emails, credit cards, IPs) before it is stored",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "security-compliance-safeguards": {
+    "value": "yes",
+    "quote": "**GDPR Ready:** Keep data on your own infrastructure. Built-in **PII Masking** and **Audit Logs**.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   },
+   "threat-detection": {
+    "value": "yes",
+    "quote": "Native **Sigma Rules** engine for real-time threat detection and incident management.",
+    "source": "https://github.com/logtide-dev/logtide/blob/a862b9ce98cff464787c71efd9bccedb33f944e9/README.md"
+   }
+  },
+  "openwit-oss/openwit": {
+   "all-signals-in-one-place": {
+    "value": "yes",
+    "quote": "designed to ingest, store, and query telemetry data (traces, logs, metrics) at scale.",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "opentelemetry-ingestion": {
+    "value": "yes",
+    "quote": "Native OTLP traces, metrics, and logs services",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "**Docker & Docker Compose** (for containerized deployment)",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "sql-queries": {
+    "value": "yes",
+    "quote": "**SQL Query Engine**: Apache DataFusion 48.0",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "data-retention-controls": {
+    "value": "yes",
+    "quote": "**Retention Management**: Data lifecycle management",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "ingestion-limits": {
+    "value": "yes",
+    "quote": "**Resource Limits**: Configurable per-tenant limits",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "REST API for OTLP data ingestion",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "./target/release/openwit-cli control --node-id control-1",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "# Start all services (includes PostgreSQL) docker-compose up -d",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "object-storage-support": {
+    "value": "yes",
+    "quote": "**AWS S3**: S3-compatible (MinIO, LocalStack supported)",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "specialized-storage-engine": {
+    "value": "yes",
+    "quote": "**Columnar Storage**: Apache Parquet with ZSTD compression",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "horizontal-scaling": {
+    "value": "yes",
+    "quote": "**Horizontal Scaling**: Each node type scales independently",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "durable-data-ingestion": {
+    "value": "yes",
+    "quote": "**WAL-Based**: No data loss even on crashes",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "multi-tenancy": {
+    "value": "yes",
+    "quote": "**Client Isolation**: Separate storage paths per client",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   },
+   "choice-of-data-location": {
+    "value": "yes",
+    "quote": "**Local**: File-based storage (default)",
+    "source": "https://github.com/openwit-oss/openwit/blob/c725cc26daae779b3ed681c086a0c492b9c8f24f/README.md"
+   }
+  },
+  "Hi1talib1World/llm-guard-observability": {
+   "llm-observability": {
+    "value": "yes",
+    "quote": "observability stack built to inspect, secure, and monitor large language model interactions at scale",
+    "source": "https://github.com/Hi1talib1World/llm-guard-observability/blob/8e307aed3fbd6660f05695dd20520e8de6a0cfb0/README.md"
+   },
+   "threat-detection": {
+    "value": "yes",
+    "quote": "across Prompt Injection (`LLM01`), Sensitive Information Disclosure (`LLM02`), Delimiter Exploitation (`LLM06`), System Prompt Leakage",
+    "source": "https://github.com/Hi1talib1World/llm-guard-observability/blob/8e307aed3fbd6660f05695dd20520e8de6a0cfb0/README.md"
+   }
+  },
+  "penpalabs/rampart": {
+   "all-signals-in-one-place": {
+    "value": "yes",
+    "quote": "Uptime + status pages, **error tracking, distributed traces, logs, and RUM** — one binary, no SaaS.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "opentelemetry-ingestion": {
+    "value": "yes",
+    "quote": "Span ingest, a proper call-tree **waterfall**",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "log-management": {
+    "value": "yes",
+    "quote": "Severity + service filtering, full-text body search (`tsvector`), **live tail**",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "metrics-monitoring": {
+    "value": "yes",
+    "quote": "Prometheus-text metric ingest + threshold alerts on any series.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "distributed-tracing": {
+    "value": "yes",
+    "quote": "Span ingest, a proper call-tree **waterfall** (self-time, collapse, sticky ruler)",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "application-performance-monitoring": {
+    "value": "yes",
+    "quote": "a per-operation **APM rollup** with a p95-latency trend.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "alert-rules": {
+    "value": "yes",
+    "quote": "Threshold rules over the tiers — error-rate, trace p95 latency, trace error-rate, log volume",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "alert-notification-channels": {
+    "value": "yes",
+    "quote": "### 🔔 129 Notification Channels",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Self-hosted uptime monitoring **and** observability you can actually trust.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "cross-signal-correlation": {
+    "value": "yes",
+    "quote": "a trace links to the logs emitted under its `trace_id`, an error issue jumps to its trace",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "real-user-monitoring": {
+    "value": "yes",
+    "quote": "Browser snippet → Core Web Vitals (p75 LCP/INP/CLS), per-page **drill-down**",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "uptime-checks": {
+    "value": "yes",
+    "quote": "Self-hosted uptime monitoring",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "synthetic-monitoring": {
+    "value": "yes",
+    "quote": "Multi-step synthetics",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "DSN-keyed event ingest, group-by-fingerprint into issues, new/regressed alerts, stack traces",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "service-dependency-map": {
+    "value": "yes",
+    "quote": "a service **dependency map** (p95 + error edges, click→traces)",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "live-tail": {
+    "value": "yes",
+    "quote": "full-text body search (`tsvector`), **live tail**",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "data-retention-controls": {
+    "value": "yes",
+    "quote": "Hourly prune loop for heartbeats + audit log. Windows configurable in the admin UI.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "continuous-profiling": {
+    "value": "yes",
+    "quote": "Continuous profiling → an interactive **flamegraph**",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "incident-management": {
+    "value": "yes",
+    "quote": "Public, no-login pages at `/#/s/:slug`. Worst-status-wins rollup, 90-day uptime per component, incidents with running updates",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "on-call-scheduling": {
+    "value": "yes",
+    "quote": "Rotating channel schedules feeding ladder steps.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "alert-noise-suppression": {
+    "value": "yes",
+    "quote": "A down parent silences dependents so one root cause doesn't trigger a paging storm.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "service-level-objectives": {
+    "value": "yes",
+    "quote": "Named objectives over monitor uptime or a metric ratio; rolling error budget",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "status-pages": {
+    "value": "yes",
+    "quote": "Public, no-login pages at `/#/s/:slug`.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "API keys (`rmp_…`), multi-user RBAC",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "docker compose up -d",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "Organizations with per-org RBAC, an org switcher",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "**SSO via OIDC** (Google/Okta/Keycloak/Authentik…)",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "multi-tenancy": {
+    "value": "yes",
+    "quote": "Organizations with per-org RBAC, an org switcher, and OIDC→org mapping.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "audit-logs": {
+    "value": "yes",
+    "quote": "a **tamper-evident audit log** (HMAC hash chain)",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   }
+  }
+ }
+}

@@ -1,0 +1,1573 @@
+{
+ "software": "MSI Center",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Platform and trust"
+  },
+  {
+   "id": "performance-profile-switching",
+   "name": "Performance profile switching",
+   "group": "Performance and cooling"
+  },
+  {
+   "id": "custom-fan-curves",
+   "name": "Custom fan curves",
+   "group": "Performance and cooling"
+  },
+  {
+   "id": "battery-charge-limit",
+   "name": "Battery charge limit",
+   "group": "Battery and power"
+  },
+  {
+   "id": "manual-fan-speed-control",
+   "name": "Manual fan speed control",
+   "group": "Performance and cooling"
+  },
+  {
+   "id": "maximum-fan-boost",
+   "name": "Maximum fan boost",
+   "group": "Performance and cooling"
+  },
+  {
+   "id": "fan-mode-selection",
+   "name": "Fan mode selection",
+   "group": "Performance and cooling"
+  },
+  {
+   "id": "temperature-readings",
+   "name": "Temperature readings",
+   "group": "Monitoring"
+  },
+  {
+   "id": "fan-speed-readings",
+   "name": "Fan speed readings",
+   "group": "Monitoring"
+  },
+  {
+   "id": "keyboard-backlight-control",
+   "name": "Keyboard backlight control",
+   "group": "Lighting and devices"
+  },
+  {
+   "id": "keyboard-rgb-lighting",
+   "name": "Keyboard RGB lighting",
+   "group": "Lighting and devices"
+  },
+  {
+   "id": "profile-switching-on-power-change",
+   "name": "Profile switching on power change",
+   "group": "Battery and power"
+  },
+  {
+   "id": "restores-settings-after-reboot",
+   "name": "Restores settings after reboot",
+   "group": "Automation and shortcuts"
+  },
+  {
+   "id": "starts-at-login",
+   "name": "Starts at login",
+   "group": "Automation and shortcuts"
+  },
+  {
+   "id": "runs-without-background-services",
+   "name": "Runs without background services",
+   "group": "Platform and trust"
+  },
+  {
+   "id": "works-without-msi-center",
+   "name": "Works without MSI Center",
+   "group": "Platform and trust"
+  },
+  {
+   "id": "coexists-with-msi-center",
+   "name": "Coexists with MSI Center",
+   "group": "Platform and trust"
+  },
+  {
+   "id": "disables-msi-background-services",
+   "name": "Disables MSI background services",
+   "group": "Platform and trust"
+  },
+  {
+   "id": "works-without-extra-drivers",
+   "name": "Works without extra drivers",
+   "group": "Platform and trust"
+  },
+  {
+   "id": "uses-msi-ec-linux-driver",
+   "name": "Uses msi-ec Linux driver",
+   "group": "Platform and trust"
+  },
+  {
+   "id": "works-without-root-access",
+   "name": "Works without root access",
+   "group": "Platform and trust"
+  },
+  {
+   "id": "hardware-write-safeguards",
+   "name": "Hardware write safeguards",
+   "group": "Platform and trust"
+  },
+  {
+   "id": "adapts-to-supported-hardware",
+   "name": "Adapts to supported hardware",
+   "group": "Platform and trust"
+  },
+  {
+   "id": "works-fully-offline",
+   "name": "Works fully offline",
+   "group": "Platform and trust"
+  },
+  {
+   "id": "signed-releases",
+   "name": "Signed releases",
+   "group": "Platform and trust"
+  },
+  {
+   "id": "update-checks",
+   "name": "Update checks",
+   "group": "Platform and trust"
+  },
+  {
+   "id": "portable-version",
+   "name": "Portable version",
+   "group": "Platform and trust"
+  },
+  {
+   "id": "graphical-interface",
+   "name": "Graphical interface",
+   "group": "Interface"
+  },
+  {
+   "id": "system-tray-app",
+   "name": "System tray app",
+   "group": "Interface"
+  },
+  {
+   "id": "live-readings-in-tray",
+   "name": "Live readings in tray",
+   "group": "Monitoring"
+  },
+  {
+   "id": "command-line-control",
+   "name": "Command line control",
+   "group": "Automation and shortcuts"
+  },
+  {
+   "id": "global-hotkeys",
+   "name": "Global hotkeys",
+   "group": "Automation and shortcuts"
+  },
+  {
+   "id": "one-click-setting-profiles",
+   "name": "One-click setting profiles",
+   "group": "Automation and shortcuts"
+  },
+  {
+   "id": "scheduled-automation-rules",
+   "name": "Scheduled automation rules",
+   "group": "Automation and shortcuts"
+  },
+  {
+   "id": "reset-to-default-settings",
+   "name": "Reset to default settings",
+   "group": "Automation and shortcuts"
+  },
+  {
+   "id": "processor-usage-readings",
+   "name": "Processor usage readings",
+   "group": "Monitoring"
+  },
+  {
+   "id": "memory-or-disk-readings",
+   "name": "Memory or disk readings",
+   "group": "Monitoring"
+  },
+  {
+   "id": "network-speed-readings",
+   "name": "Network speed readings",
+   "group": "Monitoring"
+  },
+  {
+   "id": "history-charts",
+   "name": "History charts",
+   "group": "Monitoring"
+  },
+  {
+   "id": "power-draw-in-watts",
+   "name": "Power draw in watts",
+   "group": "Monitoring"
+  },
+  {
+   "id": "battery-health-display",
+   "name": "Battery health display",
+   "group": "Battery and power"
+  },
+  {
+   "id": "monitoring-dashboard",
+   "name": "Monitoring dashboard",
+   "group": "Monitoring"
+  },
+  {
+   "id": "temperature-or-profile-overlays",
+   "name": "Temperature or profile overlays",
+   "group": "Interface"
+  },
+  {
+   "id": "fn-key-features",
+   "name": "Fn key features",
+   "group": "Lighting and devices"
+  },
+  {
+   "id": "webcam-toggle",
+   "name": "Webcam toggle",
+   "group": "Lighting and devices"
+  },
+  {
+   "id": "touchpad-control",
+   "name": "Touchpad control",
+   "group": "Lighting and devices"
+  },
+  {
+   "id": "usb-power-share-setting",
+   "name": "USB Power Share setting",
+   "group": "Battery and power"
+  },
+  {
+   "id": "display-refresh-rate-control",
+   "name": "Display refresh rate control",
+   "group": "Battery and power"
+  },
+  {
+   "id": "windows-power-plan-control",
+   "name": "Windows power plan control",
+   "group": "Battery and power"
+  },
+  {
+   "id": "cpu-boost-or-power-limits",
+   "name": "CPU boost or power limits",
+   "group": "Performance and cooling"
+  },
+  {
+   "id": "gpu-mode-switching",
+   "name": "GPU mode switching",
+   "group": "Performance and cooling"
+  },
+  {
+   "id": "automatic-efficiency-tuning",
+   "name": "Automatic efficiency tuning",
+   "group": "Performance and cooling"
+  },
+  {
+   "id": "built-in-hardware-tests",
+   "name": "Built-in hardware tests",
+   "group": "Performance and cooling"
+  },
+  {
+   "id": "lighting-effects-or-profiles",
+   "name": "Lighting effects or profiles",
+   "group": "Lighting and devices"
+  },
+  {
+   "id": "rgb-for-other-components",
+   "name": "RGB for other components",
+   "group": "Lighting and devices"
+  },
+  {
+   "id": "headset-controls",
+   "name": "Headset controls",
+   "group": "Lighting and devices"
+  },
+  {
+   "id": "system-cleanup-tools",
+   "name": "System cleanup tools",
+   "group": "Performance and cooling"
+  },
+  {
+   "id": "demo-mode-without-hardware",
+   "name": "Demo mode without hardware",
+   "group": "Interface"
+  },
+  {
+   "id": "theme-choices",
+   "name": "Theme choices",
+   "group": "Interface"
+  },
+  {
+   "id": "multiple-interface-languages",
+   "name": "Multiple interface languages",
+   "group": "Interface"
+  }
+ ],
+ "answers": {
+  "MControlSuite/MControlCenter": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "MControlCenter is a Free and Open Source GNU/Linux application",
+    "source": "https://github.com/MControlSuite/MControlCenter/blob/ef3df29ca6d4716296ed6ff22e71a38372744416/README.md"
+   },
+   "performance-profile-switching": {
+    "value": "yes",
+    "quote": "Switch between modes (Since version 0.2):",
+    "source": "https://github.com/MControlSuite/MControlCenter/blob/ef3df29ca6d4716296ed6ff22e71a38372744416/README.md"
+   },
+   "custom-fan-curves": {
+    "value": "yes",
+    "quote": "Advanced Fan Speed Control (Since version 0.4)",
+    "source": "https://github.com/MControlSuite/MControlCenter/blob/ef3df29ca6d4716296ed6ff22e71a38372744416/README.md"
+   },
+   "battery-charge-limit": {
+    "value": "yes",
+    "quote": "Change the maximum battery level limit",
+    "source": "https://github.com/MControlSuite/MControlCenter/blob/ef3df29ca6d4716296ed6ff22e71a38372744416/README.md"
+   },
+   "temperature-readings": {
+    "value": "yes",
+    "quote": "CPU and GPU temperature display",
+    "source": "https://github.com/MControlSuite/MControlCenter/blob/ef3df29ca6d4716296ed6ff22e71a38372744416/README.md"
+   },
+   "fan-speed-readings": {
+    "value": "yes",
+    "quote": "Fan speed display",
+    "source": "https://github.com/MControlSuite/MControlCenter/blob/ef3df29ca6d4716296ed6ff22e71a38372744416/README.md"
+   },
+   "keyboard-backlight-control": {
+    "value": "yes",
+    "quote": "Change other settings such as keyboard backlight mode, USB Power Share, etc.",
+    "source": "https://github.com/MControlSuite/MControlCenter/blob/ef3df29ca6d4716296ed6ff22e71a38372744416/README.md"
+   },
+   "profile-switching-on-power-change": {
+    "value": "yes",
+    "quote": "Automatic mode switching (charger status/system power profile)",
+    "source": "https://github.com/MControlSuite/MControlCenter/blob/ef3df29ca6d4716296ed6ff22e71a38372744416/README.md"
+   },
+   "restores-settings-after-reboot": {
+    "value": "yes",
+    "quote": "To restore settings after a reboot, add MControlCenter to startup",
+    "source": "https://github.com/MControlSuite/MControlCenter/blob/ef3df29ca6d4716296ed6ff22e71a38372744416/README.md"
+   },
+   "starts-at-login": {
+    "value": "yes",
+    "quote": "To restore settings after a reboot, add MControlCenter to startup",
+    "source": "https://github.com/MControlSuite/MControlCenter/blob/ef3df29ca6d4716296ed6ff22e71a38372744416/README.md"
+   },
+   "uses-msi-ec-linux-driver": {
+    "value": "yes",
+    "quote": "the app uses the msi-ec driver that comes with the linux kernel",
+    "source": "https://github.com/MControlSuite/MControlCenter/blob/ef3df29ca6d4716296ed6ff22e71a38372744416/README.md"
+   },
+   "system-tray-app": {
+    "value": "yes",
+    "quote": "check if there is a system tray icon and close it",
+    "source": "https://github.com/MControlSuite/MControlCenter/blob/ef3df29ca6d4716296ed6ff22e71a38372744416/README.md"
+   },
+   "usb-power-share-setting": {
+    "value": "yes",
+    "quote": "Change other settings such as keyboard backlight mode, USB Power Share, etc.",
+    "source": "https://github.com/MControlSuite/MControlCenter/blob/ef3df29ca6d4716296ed6ff22e71a38372744416/README.md"
+   },
+   "keyboard-rgb-lighting": {
+    "value": "no",
+    "quote": "RGB keyboards are wired over USB, thats why openRGB is needed.",
+    "source": "https://github.com/MControlSuite/MControlCenter/blob/ef3df29ca6d4716296ed6ff22e71a38372744416/README.md",
+    "second_check": true
+   },
+   "works-without-extra-drivers": {
+    "value": "partial",
+    "quote": "To get temperature and fan curve support, you'll need to install `ec_sys`",
+    "source": "https://github.com/MControlSuite/MControlCenter/blob/ef3df29ca6d4716296ed6ff22e71a38372744416/README.md",
+    "second_check": true
+   }
+  },
+  "Sparronator9999/YAMDCC": {},
+  "wygodad/ghostdeck": {
+   "performance-profile-switching": {
+    "value": "yes",
+    "quote": "to switch MSI laptop power profiles - **Silent / Balanced / Extreme / Super Battery**",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "custom-fan-curves": {
+    "value": "yes",
+    "quote": "the **fan curve with its live operating point and the last minutes as a trail**",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "battery-charge-limit": {
+    "value": "yes",
+    "quote": "refresh rate + screen brightness + HDR + overlay + charge limit + keyboard backlight",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "maximum-fan-boost": {
+    "value": "yes",
+    "quote": "**middle-click** for Fan Boost",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "temperature-readings": {
+    "value": "yes",
+    "quote": "show CPU, GPU and/or SSD temperature as their own icons",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "fan-speed-readings": {
+    "value": "yes",
+    "quote": "CPU and GPU temperature rings, fan rings with RPM",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "keyboard-backlight-control": {
+    "value": "yes",
+    "quote": "**Keyboard-backlight level** (off / low / mid / high) on supported models",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "profile-switching-on-power-change": {
+    "value": "yes",
+    "quote": "or auto-switch on AC/battery",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "coexists-with-msi-center": {
+    "value": "yes",
+    "quote": "[running GhostDeck next to MSI Center]",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "works-without-extra-drivers": {
+    "value": "yes",
+    "quote": "**no kernel driver, no disabling of Windows security**",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "hardware-write-safeguards": {
+    "value": "yes",
+    "quote": "the rest are experimental (opt-in)",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "adapts-to-supported-hardware": {
+    "value": "yes",
+    "quote": "**168 MSI models recognised** - **68 models confirmed on real hardware**",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "signed-releases": {
+    "value": "yes",
+    "quote": "**Every release is digitally signed** - Windows shows the verified publisher",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "update-checks": {
+    "value": "yes",
+    "quote": "Dashboard / Scenarios / Status / Fan curve / Models / Report / Updates",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "a **tabbed main window**",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "system-tray-app": {
+    "value": "yes",
+    "quote": "A lightweight, **independent** Windows **tray app**",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "live-readings-in-tray": {
+    "value": "yes",
+    "quote": "show CPU, GPU and/or SSD temperature as their own icons next to the profile ghost",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "command-line-control": {
+    "value": "yes",
+    "quote": "the tray scroll wheel or the CLI (`--scene \"Name\"`)",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "global-hotkeys": {
+    "value": "yes",
+    "quote": "Global, **rebindable** hotkeys (default `Ctrl+Alt+F1–F4`, `Ctrl+Alt+P` = cycle)",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "one-click-setting-profiles": {
+    "value": "yes",
+    "quote": "**Scenes** - one-click macros that set any mix of",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "scheduled-automation-rules": {
+    "value": "yes",
+    "quote": "rules (weekdays + a time window, overnight ranges fine) apply a scene",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "reset-to-default-settings": {
+    "value": "yes",
+    "quote": "**Restore Windows settings** puts back everything the app changed",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "processor-usage-readings": {
+    "value": "yes",
+    "quote": "fan rings with RPM, CPU usage, clock and **power in watts**",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "memory-or-disk-readings": {
+    "value": "yes",
+    "quote": "quick toggles with the Scenarios icons, memory and disks",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "history-charts": {
+    "value": "yes",
+    "quote": "**history charts** of temperatures, fan target and fan speed over the last 5 to 60 minutes",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "power-draw-in-watts": {
+    "value": "yes",
+    "quote": "**power in watts** (as a number, a dial, or a trail",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "monitoring-dashboard": {
+    "value": "yes",
+    "quote": "**Dashboard** - your own screen built from widgets on a grid",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "temperature-or-profile-overlays": {
+    "value": "yes",
+    "quote": "with an on-screen overlay showing the active profile",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "webcam-toggle": {
+    "value": "yes",
+    "quote": "keyboard backlight + webcam + microphone + Windows-key lock",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "touchpad-control": {
+    "value": "yes",
+    "quote": "Windows-key lock + touchpad + Fan Boost",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "display-refresh-rate-control": {
+    "value": "yes",
+    "quote": "**profile + fan-curve preset + CPU turbo boost + refresh rate + screen brightness",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "windows-power-plan-control": {
+    "value": "yes",
+    "quote": "edits the normally hidden *Processor performance boost mode* of the active power plan",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "cpu-boost-or-power-limits": {
+    "value": "yes",
+    "quote": "**Windows power: CPU turbo boost + power mode**",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "built-in-hardware-tests": {
+    "value": "yes",
+    "quote": "the Power test measures Apex as its own step so you can check yours",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "with a **light / dark theme**",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md"
+   },
+   "keyboard-rgb-lighting": {
+    "value": "no",
+    "quote": "single-colour and zone keyboards - brightness only, never colours",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md",
+    "second_check": true
+   },
+   "works-without-msi-center": {
+    "value": "partial",
+    "quote": "MSI Center must be installed **once** to deploy the MSI WMI schema Windows needs",
+    "source": "https://github.com/wygodad/ghostdeck/blob/aa0949a36bc500b00a9cf316e29df7aa6003ca28/README.md",
+    "second_check": true
+   }
+  },
+  "theAbdoSabbagh/Nyx": {
+   "temperature-readings": {
+    "value": "yes",
+    "quote": "- [x] CPU temperature",
+    "source": "https://github.com/theAbdoSabbagh/Nyx/blob/bf6b68c27964f10dd422540109d4ed523aaa9f53/README.md"
+   },
+   "processor-usage-readings": {
+    "value": "yes",
+    "quote": "- [x] CPU usage",
+    "source": "https://github.com/theAbdoSabbagh/Nyx/blob/bf6b68c27964f10dd422540109d4ed523aaa9f53/README.md"
+   },
+   "memory-or-disk-readings": {
+    "value": "yes",
+    "quote": "- [x] Memory usage percentage",
+    "source": "https://github.com/theAbdoSabbagh/Nyx/blob/bf6b68c27964f10dd422540109d4ed523aaa9f53/README.md"
+   },
+   "network-speed-readings": {
+    "value": "yes",
+    "quote": "- [x] Wifi (download and upload) speed",
+    "source": "https://github.com/theAbdoSabbagh/Nyx/blob/bf6b68c27964f10dd422540109d4ed523aaa9f53/README.md"
+   },
+   "fan-speed-readings": {
+    "value": "no",
+    "quote": "- [ ] Fans information and controlling",
+    "source": "https://github.com/theAbdoSabbagh/Nyx/blob/bf6b68c27964f10dd422540109d4ed523aaa9f53/README.md",
+    "second_check": true
+   },
+   "manual-fan-speed-control": {
+    "value": "no",
+    "quote": "- [ ] Fans information and controlling",
+    "source": "https://github.com/theAbdoSabbagh/Nyx/blob/bf6b68c27964f10dd422540109d4ed523aaa9f53/README.md",
+    "second_check": true
+   },
+   "keyboard-rgb-lighting": {
+    "value": "no",
+    "quote": "- [ ] RGB control",
+    "source": "https://github.com/theAbdoSabbagh/Nyx/blob/bf6b68c27964f10dd422540109d4ed523aaa9f53/README.md",
+    "second_check": true
+   }
+  },
+  "claynfnubq-hue/msilite": {
+   "performance-profile-switching": {
+    "value": "yes",
+    "quote": "Extreme Performance / Balanced / Silent / Super Battery (verified live on WMI 2.8 hardware).",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "custom-fan-curves": {
+    "value": "yes",
+    "quote": "interactive 6-point CPU & GPU fan curve editor using your laptop's real BIOS temperature breakpoints",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "battery-charge-limit": {
+    "value": "yes",
+    "quote": "60% / 80% / 100% presets + custom 50–100% slider stored directly inside the EC",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "maximum-fan-boost": {
+    "value": "yes",
+    "quote": "1-click **Cooler Boost (`EC 0x98`)**",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "fan-mode-selection": {
+    "value": "yes",
+    "quote": "Auto mode, interactive 6-point CPU & GPU fan curve editor",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "temperature-readings": {
+    "value": "yes",
+    "quote": "CPU & GPU temperatures, Fan 1 / Fan 2 RPM, battery %",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "fan-speed-readings": {
+    "value": "yes",
+    "quote": "CPU & GPU temperatures, Fan 1 / Fan 2 RPM",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "keyboard-backlight-control": {
+    "value": "yes",
+    "quote": "Off / Low / Med / High backlight",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "profile-switching-on-power-change": {
+    "value": "yes",
+    "quote": "Automatically switch display refresh rate (e.g., `165Hz ↔ 60Hz`) and EC performance mode when plugging or unplugging AC power.",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "starts-at-login": {
+    "value": "yes",
+    "quote": "One-click `HighestAvailable` logon task (`--minimized`) so MsiLite boots silently into the system tray",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "works-without-msi-center": {
+    "value": "yes",
+    "quote": "keys even after MSI Center is completely uninstalled.",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "disables-msi-background-services": {
+    "value": "yes",
+    "quote": "Detects running MSI Center / NBFoundation background services and stops/disables them in 1 click",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "works-without-extra-drivers": {
+    "value": "yes",
+    "quote": "A 100% driver-free, ultra-lightweight open-source control center for MSI laptops",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "hardware-write-safeguards": {
+    "value": "yes",
+    "quote": "Hardware controls are bounds-checked and verified on read-back",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "adapts-to-supported-hardware": {
+    "value": "yes",
+    "quote": "**Auto via BIOS `Get_Fan` / `Get_Temperature`**",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "works-fully-offline": {
+    "value": "yes",
+    "quote": "**Zero (100% offline)**",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "**Portable (recommended to test first)**: Download `msilite.exe` (3.49 MB) and run it anywhere.",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "visible both in the tray card and by hovering the tray icon.",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "system-tray-app": {
+    "value": "yes",
+    "quote": "boots silently into the system tray",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "live-readings-in-tray": {
+    "value": "yes",
+    "quote": "visible both in the tray card and by hovering the tray icon.",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "power-draw-in-watts": {
+    "value": "yes",
+    "quote": "live charge/discharge wattage",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "battery-health-display": {
+    "value": "yes",
+    "quote": "battery %, battery health %, live charge/discharge wattage",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "fn-key-features": {
+    "value": "yes",
+    "quote": "event watcher handles Cooler Boost (`0x04`) and Scenario/Mode (`0x1D` / `0x79`) keys",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "webcam-toggle": {
+    "value": "yes",
+    "quote": "Webcam power (`EC 0x2E`)",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "display-refresh-rate-control": {
+    "value": "yes",
+    "quote": "Automatically switch display refresh rate (e.g., `165Hz ↔ 60Hz`)",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "**Multi-Language UI**: English, 繁體中文, 简体中文.",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md"
+   },
+   "works-without-root-access": {
+    "value": "no",
+    "quote": "Windows requires Administrator privileges to call `root\\WMI -> MSI_ACPI`",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md",
+    "second_check": true
+   },
+   "signed-releases": {
+    "value": "no",
+    "quote": "Directly funds **Windows Code Signing / a signed Microsoft Store edition** (eliminating SmartScreen warnings)",
+    "source": "https://github.com/claynfnubq-hue/msilite/blob/5fa0b1bd4b0c30c4486b6e22c127b6a2088a7a05/README.md",
+    "second_check": true
+   }
+  },
+  "jeremylanes/msi-rgb": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Native Linux RGB keyboard controller for MSI Katana 15 HX laptops.",
+    "source": "https://github.com/jeremylanes/msi-rgb/blob/db78b96b5d6bedf7307df048ef46cf3ab1e61704/README.md"
+   },
+   "keyboard-rgb-lighting": {
+    "value": "yes",
+    "quote": "control the 4-zone RGB keyboard backlighting",
+    "source": "https://github.com/jeremylanes/msi-rgb/blob/db78b96b5d6bedf7307df048ef46cf3ab1e61704/README.md"
+   },
+   "restores-settings-after-reboot": {
+    "value": "yes",
+    "quote": "Lighting persists across reboots, shutdowns, and powers on at the BIOS/UEFI level without any software running.",
+    "source": "https://github.com/jeremylanes/msi-rgb/blob/db78b96b5d6bedf7307df048ef46cf3ab1e61704/README.md"
+   },
+   "works-without-root-access": {
+    "value": "yes",
+    "quote": "To interact with `/dev/hidraw*` without `sudo`, install the udev rule",
+    "source": "https://github.com/jeremylanes/msi-rgb/blob/db78b96b5d6bedf7307df048ef46cf3ab1e61704/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "Includes a modern GTK4 GUI with interactive chiclet key visualizer",
+    "source": "https://github.com/jeremylanes/msi-rgb/blob/db78b96b5d6bedf7307df048ef46cf3ab1e61704/README.md"
+   },
+   "command-line-control": {
+    "value": "yes",
+    "quote": "alongside a robust CLI designed for terminal users and window manager keybinds.",
+    "source": "https://github.com/jeremylanes/msi-rgb/blob/db78b96b5d6bedf7307df048ef46cf3ab1e61704/README.md"
+   },
+   "demo-mode-without-hardware": {
+    "value": "yes",
+    "quote": "Run in offline simulation mode without physical hardware",
+    "source": "https://github.com/jeremylanes/msi-rgb/blob/db78b96b5d6bedf7307df048ef46cf3ab1e61704/README.md"
+   },
+   "lighting-effects-or-profiles": {
+    "value": "yes",
+    "quote": "List all built-in and user profiles",
+    "source": "https://github.com/jeremylanes/msi-rgb/blob/db78b96b5d6bedf7307df048ef46cf3ab1e61704/README.md"
+   },
+   "runs-without-background-services": {
+    "value": "partial",
+    "quote": "detaches background daemon for dynamic cycles",
+    "source": "https://github.com/jeremylanes/msi-rgb/blob/db78b96b5d6bedf7307df048ef46cf3ab1e61704/README.md",
+    "second_check": true
+   }
+  },
+  "Codings-Biggest-Fan/kestrel": {
+   "performance-profile-switching": {
+    "value": "yes",
+    "quote": "control center for MSI laptops: scenarios, fans, battery, keyboard",
+    "source": "https://github.com/Codings-Biggest-Fan/kestrel/blob/3e710891f0795d15ccf68167b3774926f4e2da4d/README.md"
+   },
+   "custom-fan-curves": {
+    "value": "yes",
+    "quote": "**Settings and automation** | **Fan curve editor**",
+    "source": "https://github.com/Codings-Biggest-Fan/kestrel/blob/3e710891f0795d15ccf68167b3774926f4e2da4d/README.md"
+   },
+   "maximum-fan-boost": {
+    "value": "yes",
+    "quote": "Tray icon: scenario menu, Cooler Boost, opens the window.",
+    "source": "https://github.com/Codings-Biggest-Fan/kestrel/blob/3e710891f0795d15ccf68167b3774926f4e2da4d/README.md"
+   },
+   "temperature-readings": {
+    "value": "yes",
+    "quote": "Windows service, LocalSystem",
+    "source": "https://github.com/Codings-Biggest-Fan/kestrel/blob/3e710891f0795d15ccf68167b3774926f4e2da4d/README.md"
+   },
+   "starts-at-login": {
+    "value": "yes",
+    "quote": "| `kestrel-tray` | Tray icon: scenario menu, Cooler Boost, opens the window. Plain Win32. | Per user, at login |",
+    "source": "https://github.com/Codings-Biggest-Fan/kestrel/blob/3e710891f0795d15ccf68167b3774926f4e2da4d/README.md"
+   },
+   "hardware-write-safeguards": {
+    "value": "yes",
+    "quote": "the value is read back and rolled back if it did not stick.",
+    "source": "https://github.com/Codings-Biggest-Fan/kestrel/blob/3e710891f0795d15ccf68167b3774926f4e2da4d/README.md"
+   },
+   "adapts-to-supported-hardware": {
+    "value": "yes",
+    "quote": "The firmware ID picks the register map. Unknown firmware is read-only.",
+    "source": "https://github.com/Codings-Biggest-Fan/kestrel/blob/3e710891f0795d15ccf68167b3774926f4e2da4d/README.md"
+   },
+   "signed-releases": {
+    "value": "yes",
+    "quote": "The release workflow signs `manifest.json` with the `KESTREL_SIGNING_KEY` secret",
+    "source": "https://github.com/Codings-Biggest-Fan/kestrel/blob/3e710891f0795d15ccf68167b3774926f4e2da4d/README.md"
+   },
+   "update-checks": {
+    "value": "yes",
+    "quote": "Signed GitHub Releases updates (Ed25519 manifest + SHA-256).",
+    "source": "https://github.com/Codings-Biggest-Fan/kestrel/blob/3e710891f0795d15ccf68167b3774926f4e2da4d/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "| `kestrel-ui` | Main window. Exits fully when closed. | On demand |",
+    "source": "https://github.com/Codings-Biggest-Fan/kestrel/blob/3e710891f0795d15ccf68167b3774926f4e2da4d/README.md"
+   },
+   "system-tray-app": {
+    "value": "yes",
+    "quote": "Tray icon: scenario menu, Cooler Boost, opens the window.",
+    "source": "https://github.com/Codings-Biggest-Fan/kestrel/blob/3e710891f0795d15ccf68167b3774926f4e2da4d/README.md"
+   },
+   "cpu-boost-or-power-limits": {
+    "value": "yes",
+    "quote": "CPU power limits use the [PawnIO] driver",
+    "source": "https://github.com/Codings-Biggest-Fan/kestrel/blob/3e710891f0795d15ccf68167b3774926f4e2da4d/README.md"
+   },
+   "demo-mode-without-hardware": {
+    "value": "yes",
+    "quote": "Development without MSI hardware: `kestrel-svc --mock 15MMIMS1.103`, then run `kestrel-ui`.",
+    "source": "https://github.com/Codings-Biggest-Fan/kestrel/blob/3e710891f0795d15ccf68167b3774926f4e2da4d/README.md"
+   },
+   "monitoring-dashboard": {
+    "value": "yes",
+    "quote": "| Dashboard | Scenarios and profiles |",
+    "source": "https://github.com/Codings-Biggest-Fan/kestrel/blob/3e710891f0795d15ccf68167b3774926f4e2da4d/README.md"
+   }
+  },
+  "riclenatin/open-msi-control": {
+   "performance-profile-switching": {
+    "value": "yes",
+    "quote": "**Scenarios** — Extreme Performance, Balanced, Silent, Super Battery",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "custom-fan-curves": {
+    "value": "yes",
+    "quote": "drag the six editable points per fan (CPU and GPU), apply or revert",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "battery-charge-limit": {
+    "value": "yes",
+    "quote": "**Battery charge limit** — slider (40–100 %) and the Battery Master presets (100/80/60 %).",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "maximum-fan-boost": {
+    "value": "yes",
+    "quote": "Auto mode and Cooler Boost.",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "fan-mode-selection": {
+    "value": "yes",
+    "quote": "scenarios, fan mode, Cooler Boost and charge presets",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "temperature-readings": {
+    "value": "yes",
+    "quote": "**Live telemetry** — CPU/GPU temperature gauges",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "fan-speed-readings": {
+    "value": "yes",
+    "quote": "fan RPM and EC target duty",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "keyboard-backlight-control": {
+    "value": "yes",
+    "quote": "**System** — keyboard backlight, touchpad, webcam kill switch",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "profile-switching-on-power-change": {
+    "value": "yes",
+    "quote": "optionally a separate profile on battery and on AC.",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "restores-settings-after-reboot": {
+    "value": "yes",
+    "quote": "the app re-applies your scenario, fan curves, Cooler Boost and charge limit after boot, wake and power changes",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "starts-at-login": {
+    "value": "yes",
+    "quote": "a Task Scheduler logon task starts the app elevated in the tray",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "runs-without-background-services": {
+    "value": "yes",
+    "quote": "Native Rust, GPU-rendered UI ([gpui] ), no background services.",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "works-without-msi-center": {
+    "value": "yes",
+    "quote": "A small, fast replacement for the cooling, performance and battery parts of **MSI Center**",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "coexists-with-msi-center": {
+    "value": "yes",
+    "quote": "MSI Center can stay installed.",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "hardware-write-safeguards": {
+    "value": "yes",
+    "quote": "the app only touches registers verified on real hardware or listed by msi-ec for your EC firmware",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "adapts-to-supported-hardware": {
+    "value": "yes",
+    "quote": "the EC firmware version picks one of its 21 register layouts (373 firmware versions), and controls the model lacks are hidden.",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "update-checks": {
+    "value": "yes",
+    "quote": "Daily update check against GitHub Releases (can be turned off).",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "`open-msi-control- -portable.zip` — unzip anywhere and run `open-msi-control.exe`.",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "Native Rust, GPU-rendered UI",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "system-tray-app": {
+    "value": "yes",
+    "quote": "**Tray** — close to tray; left click opens a flyout with temperatures",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "live-readings-in-tray": {
+    "value": "yes",
+    "quote": "the icon tooltip shows CPU/GPU temperatures.",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "one-click-setting-profiles": {
+    "value": "yes",
+    "quote": "right click opens quick actions",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "history-charts": {
+    "value": "yes",
+    "quote": "temperature timeline over 5 min, 1 h or 24 h",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "monitoring-dashboard": {
+    "value": "yes",
+    "quote": "**Live telemetry** — CPU/GPU temperature gauges, temperature timeline",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "fn-key-features": {
+    "value": "yes",
+    "quote": "Win/Fn swap, USB power share, Fn Lock state.",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "webcam-toggle": {
+    "value": "yes",
+    "quote": "webcam kill switch",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "touchpad-control": {
+    "value": "yes",
+    "quote": "**System** — keyboard backlight, touchpad, webcam kill switch",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "usb-power-share-setting": {
+    "value": "yes",
+    "quote": "Win/Fn swap, USB power share",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Russian and English UI (follows the Windows display language, switchable in the App card)",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md"
+   },
+   "works-without-root-access": {
+    "value": "no",
+    "quote": "Requires Windows 10/11 x64 and Administrator rights",
+    "source": "https://github.com/riclenatin/open-msi-control/blob/218cf4276b8e812cc4c5db23144685935fa08c86/README.md",
+    "second_check": true
+   }
+  },
+  "Armengedon/claw-control": {
+   "coexists-with-msi-center": {
+    "value": "yes",
+    "quote": "The controller firmware is **never** touched: that stays with MSI Center M.",
+    "source": "https://github.com/Armengedon/claw-control/blob/c3f68d95e5c6f779937de64929af2c8113beb3bb/README.md"
+   },
+   "battery-charge-limit": {
+    "value": "no",
+    "quote": "Replace MSI Center M (battery limit, then remove from startup) | Planned",
+    "source": "https://github.com/Armengedon/claw-control/blob/c3f68d95e5c6f779937de64929af2c8113beb3bb/README.md",
+    "second_check": true
+   },
+   "update-checks": {
+    "value": "no",
+    "quote": "Update notices (MSI support API) | Planned",
+    "source": "https://github.com/Armengedon/claw-control/blob/c3f68d95e5c6f779937de64929af2c8113beb3bb/README.md",
+    "second_check": true
+   },
+   "disables-msi-background-services": {
+    "value": "no",
+    "quote": "Replace MSI Center M (battery limit, then remove from startup) | Planned",
+    "source": "https://github.com/Armengedon/claw-control/blob/c3f68d95e5c6f779937de64929af2c8113beb3bb/README.md",
+    "second_check": true
+   },
+   "signed-releases": {
+    "value": "partial",
+    "quote": "The `.exe` files are not code-signed yet, so Windows SmartScreen may warn on first run. Each build carries a GitHub build attestation",
+    "source": "https://github.com/Armengedon/claw-control/blob/c3f68d95e5c6f779937de64929af2c8113beb3bb/README.md",
+    "second_check": true
+   },
+   "graphical-interface": {
+    "value": "partial",
+    "quote": "In progress (mode switch works; tray app in test)",
+    "source": "https://github.com/Armengedon/claw-control/blob/c3f68d95e5c6f779937de64929af2c8113beb3bb/README.md",
+    "second_check": true
+   },
+   "system-tray-app": {
+    "value": "partial",
+    "quote": "mode switch works; tray app in test",
+    "source": "https://github.com/Armengedon/claw-control/blob/c3f68d95e5c6f779937de64929af2c8113beb3bb/README.md",
+    "second_check": true
+   }
+  },
+  "Lynx-1ST/msi-center-rust": {
+   "custom-fan-curves": {
+    "value": "yes",
+    "quote": "`Customize` (`Smart` 4-point curve + hysteresis / `Manual %`)",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "manual-fan-speed-control": {
+    "value": "yes",
+    "quote": "`Smart` 4-point curve + hysteresis / `Manual %`",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "maximum-fan-boost": {
+    "value": "yes",
+    "quote": "**Graphics Fan Tool** (`Zero Frozr` + `Cooler Boost`)",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "fan-mode-selection": {
+    "value": "yes",
+    "quote": "**FROZR AI Cooling** (`Performance` / `Silent` / `Customize`)",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "temperature-readings": {
+    "value": "yes",
+    "quote": "AMD Ryzen CPU frequency/temp/usage, NVIDIA GPU clocks/temp/usage/fan RPM",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "fan-speed-readings": {
+    "value": "yes",
+    "quote": "NVIDIA GPU clocks/temp/usage/fan RPM, 8 motherboard fan channels",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "works-without-msi-center": {
+    "value": "yes",
+    "quote": "rewrite of MSI Center for Windows x64, built without MSI's proprietary `NTIOLib_X64.sys` kernel driver",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "hardware-write-safeguards": {
+    "value": "yes",
+    "quote": "control with BIOS fail-safe restoration on exit",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "or extract the **Portable `.zip`**",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "React 19 + Tailwind v4 + Tauri v2 UI",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "system-tray-app": {
+    "value": "yes",
+    "quote": "destroys its WebView when closed to the system tray",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "command-line-control": {
+    "value": "yes",
+    "quote": "`crates/msi-cli`: CLI diagnostics and control tool",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "one-click-setting-profiles": {
+    "value": "yes",
+    "quote": "**Cooling Wizard**: 5 profiles (Rename/Import/Export/Reset/Apply)",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "reset-to-default-settings": {
+    "value": "yes",
+    "quote": "5 profiles (Rename/Import/Export/Reset/Apply)",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "processor-usage-readings": {
+    "value": "yes",
+    "quote": "AMD Ryzen CPU frequency/temp/usage",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "memory-or-disk-readings": {
+    "value": "yes",
+    "quote": "**System Diagnosis**: Disk & Memory usage",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "monitoring-dashboard": {
+    "value": "yes",
+    "quote": "**Hardware Monitoring**: AMD Ryzen CPU frequency/temp/usage, NVIDIA GPU clocks/temp/usage/fan RPM",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "lighting-effects-or-profiles": {
+    "value": "yes",
+    "quote": "3 profiles, Sync All",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "rgb-for-other-components": {
+    "value": "yes",
+    "quote": "Motherboard (`0DB0:0076` USB HID), GPU (`NV5000` I2C), and DDR5 DRAM",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "system-cleanup-tools": {
+    "value": "yes",
+    "quote": "Disk & Memory usage with `Clean Up Disk` / `Free Up Memory`",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md"
+   },
+   "runs-without-background-services": {
+    "value": "no",
+    "quote": "Elevated background service for 1 Hz SmartFan / FROZR AI / Cooler Boost control",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md",
+    "second_check": true
+   },
+   "works-without-extra-drivers": {
+    "value": "no",
+    "quote": "Install [PawnIO] (required for Super I/O, AMD CPU temp/MSR, and DDR5 SMBus access).",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md",
+    "second_check": true
+   },
+   "works-without-root-access": {
+    "value": "no",
+    "quote": "Run `msi-service.exe` in an **Administrator** terminal",
+    "source": "https://github.com/Lynx-1ST/msi-center-rust/blob/f02f33fef9f1f3a94434dd657fd597e4d6499e01/README.md",
+    "second_check": true
+   }
+  },
+  "tanmaypanda-14/msi-center-rust": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "A native Linux app that does what MSI Center does on Windows",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "performance-profile-switching": {
+    "value": "yes",
+    "quote": "shift=eco|comfort|sport, fan=auto|silent|advanced",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "battery-charge-limit": {
+    "value": "yes",
+    "quote": "msi-center --set cooler=on # battery=60..100, kbd=N",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "manual-fan-speed-control": {
+    "value": "yes",
+    "quote": "msi-center --set fanlevel=70 # pin the fan to 70% (needs msi-fan-helper)",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "maximum-fan-boost": {
+    "value": "yes",
+    "quote": "msi-center --set cooler=on",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "fan-mode-selection": {
+    "value": "yes",
+    "quote": "fan=auto|silent|advanced",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "fan-speed-readings": {
+    "value": "yes",
+    "quote": "RPM comes from the tick counter at `0xCC/0xCD`, `480000 / ticks`",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "keyboard-backlight-control": {
+    "value": "yes",
+    "quote": "Keyboard backlight and webcam block are exposed by `msi-ec` / `msiacpi`.",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "runs-without-background-services": {
+    "value": "yes",
+    "quote": "as one small Rust binary instead of a .NET/WPF app, three services and a webview",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "works-without-msi-center": {
+    "value": "yes",
+    "quote": "No Windows support and no Windows code is reused",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "uses-msi-ec-linux-driver": {
+    "value": "yes",
+    "quote": "the hardware is driven through the in-tree `msi-ec` kernel driver",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "hardware-write-safeguards": {
+    "value": "yes",
+    "quote": "setuid root, and able to accept a fan speed and nothing else",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "update-checks": {
+    "value": "yes",
+    "quote": "msi-center --update # check, ask, install",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "**Any distro** — a single binary in a tarball",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "crates/app window: Slint views + the Rust bridge",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "command-line-control": {
+    "value": "yes",
+    "quote": "msi-center --set fan=silent",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "history-charts": {
+    "value": "yes",
+    "quote": "src/history.rs trend ring buffer and chart path",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "monitoring-dashboard": {
+    "value": "yes",
+    "quote": "ui/pages/ dashboard, cooling, battery, system",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "fn-key-features": {
+    "value": "yes",
+    "quote": "msi-center --set fnswap=on # swap Fn/Win",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "webcam-toggle": {
+    "value": "yes",
+    "quote": "msi-center --set webcam=on # EC-level camera block",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "demo-mode-without-hardware": {
+    "value": "yes",
+    "quote": "If the driver is missing the app falls back to a mock backend",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "The window follows the active Omarchy theme.",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md"
+   },
+   "works-without-extra-drivers": {
+    "value": "no",
+    "quote": "the machine also needs the **`msi-ec` kernel driver**",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md",
+    "second_check": true
+   },
+   "works-without-root-access": {
+    "value": "partial",
+    "quote": "`/usr/bin/msi-fan-helper` — setuid root, and able to accept a fan speed",
+    "source": "https://github.com/tanmaypanda-14/msi-center-rust/blob/9f236bf95b801c1f7a24a29be5d6db3fca3e4c47/README.md",
+    "second_check": true
+   }
+  },
+  "Blazorde/msi-center-linux": {
+   "performance-profile-switching": {
+    "value": "no",
+    "quote": "| ⚡ Profils | 🔋 Éco · ⚖️ Balanced · 🎮 Gaming, sans redémarrage",
+    "source": "https://github.com/Blazorde/msi-center-linux/blob/dff1d32c83ff873dd9642166dd353ea9981db68c/README.md",
+    "second_check": true
+   },
+   "custom-fan-curves": {
+    "value": "no",
+    "quote": "Courbe exponentielle CPU/GPU écrite dans l'EC, garde-fous thermiques, Cooler Boost",
+    "source": "https://github.com/Blazorde/msi-center-linux/blob/dff1d32c83ff873dd9642166dd353ea9981db68c/README.md",
+    "second_check": true
+   },
+   "battery-charge-limit": {
+    "value": "no",
+    "quote": "| 🔋 Batterie | Limite de charge pour la longévité |",
+    "source": "https://github.com/Blazorde/msi-center-linux/blob/dff1d32c83ff873dd9642166dd353ea9981db68c/README.md",
+    "second_check": true
+   },
+   "maximum-fan-boost": {
+    "value": "no",
+    "quote": "garde-fous thermiques, Cooler Boost",
+    "source": "https://github.com/Blazorde/msi-center-linux/blob/dff1d32c83ff873dd9642166dd353ea9981db68c/README.md",
+    "second_check": true
+   },
+   "temperature-readings": {
+    "value": "no",
+    "quote": "CPU / GPU / iGPU / RAM / NPU en %, températures, RPM",
+    "source": "https://github.com/Blazorde/msi-center-linux/blob/dff1d32c83ff873dd9642166dd353ea9981db68c/README.md",
+    "second_check": true
+   },
+   "fan-speed-readings": {
+    "value": "no",
+    "quote": "en %, températures, RPM — chaque valeur activable",
+    "source": "https://github.com/Blazorde/msi-center-linux/blob/dff1d32c83ff873dd9642166dd353ea9981db68c/README.md",
+    "second_check": true
+   },
+   "profile-switching-on-power-change": {
+    "value": "no",
+    "quote": "sans redémarrage, bascule auto secteur/batterie",
+    "source": "https://github.com/Blazorde/msi-center-linux/blob/dff1d32c83ff873dd9642166dd353ea9981db68c/README.md",
+    "second_check": true
+   },
+   "hardware-write-safeguards": {
+    "value": "no",
+    "quote": "Courbe exponentielle CPU/GPU écrite dans l'EC, garde-fous thermiques",
+    "source": "https://github.com/Blazorde/msi-center-linux/blob/dff1d32c83ff873dd9642166dd353ea9981db68c/README.md",
+    "second_check": true
+   },
+   "processor-usage-readings": {
+    "value": "no",
+    "quote": "| 📊 Top bar | CPU / GPU / iGPU / RAM / NPU en %",
+    "source": "https://github.com/Blazorde/msi-center-linux/blob/dff1d32c83ff873dd9642166dd353ea9981db68c/README.md",
+    "second_check": true
+   },
+   "memory-or-disk-readings": {
+    "value": "no",
+    "quote": "CPU / GPU / iGPU / RAM / NPU en %",
+    "source": "https://github.com/Blazorde/msi-center-linux/blob/dff1d32c83ff873dd9642166dd353ea9981db68c/README.md",
+    "second_check": true
+   },
+   "gpu-mode-switching": {
+    "value": "no",
+    "quote": "Extinction de la RTX 4070 à chaud (Éco), mise en veille auto (RTD3) en Balanced",
+    "source": "https://github.com/Blazorde/msi-center-linux/blob/dff1d32c83ff873dd9642166dd353ea9981db68c/README.md",
+    "second_check": true
+   }
+  },
+  "kefke99/msi-center-linux": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Een kleine, snelle app voor MSI-laptops op Linux",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "performance-profile-switching": {
+    "value": "yes",
+    "quote": "**Shift mode:** Eco is zuinig en stil, Comfort is gebalanceerd, Turbo geeft alle kracht.",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "battery-charge-limit": {
+    "value": "yes",
+    "quote": "**Laadlimiet:** stop met laden bij 60, 80 of 100 %, of kies zelf met het schuifje.",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "maximum-fan-boost": {
+    "value": "yes",
+    "quote": "**Cooler Boost:** alle fans op maximum.",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "fan-mode-selection": {
+    "value": "yes",
+    "quote": "**Fan mode:** Auto, Silent (stiller maar warmer) of Advanced",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "temperature-readings": {
+    "value": "yes",
+    "quote": "Je ziet de CPU (gebruik per kern, kloksnelheid, temperatuur, vermogen), GPU, geheugen, fans",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "fan-speed-readings": {
+    "value": "yes",
+    "quote": "GPU, geheugen, fans, batterij, schijven en netwerk, met grafiekjes van de laatste minuut",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "keyboard-backlight-control": {
+    "value": "yes",
+    "quote": "**Toetsenbordverlichting:** helderheid in stappen.",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "restores-settings-after-reboot": {
+    "value": "yes",
+    "quote": "**Instellingen terugzetten bij opstarten:** zet je laatste keuzes terug na een herstart.",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "starts-at-login": {
+    "value": "yes",
+    "quote": "**Starten met het systeem:** opent het venster na het inloggen.",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "uses-msi-ec-linux-driver": {
+    "value": "yes",
+    "quote": "alle laptopinstellingen gaan via de `msi-ec`-driver en de kernel",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "hardware-write-safeguards": {
+    "value": "yes",
+    "quote": "De app schrijft nooit zelf naar de EC-chip.",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "adapts-to-supported-hardware": {
+    "value": "yes",
+    "quote": "Wat je laptop niet kan, verbergt de app",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "prestaties, fans, batterij, sensoren en je koptelefoon in één rustig venster",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "command-line-control": {
+    "value": "yes",
+    "quote": "Uit de terminal werkt het ook: `msi-center --cycle-shift` of `msi-center --shift turbo`.",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "global-hotkeys": {
+    "value": "yes",
+    "quote": "**Meta+Alt+M** wisselt naar de volgende shift mode (Eco → Comfort → Turbo)",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "one-click-setting-profiles": {
+    "value": "yes",
+    "quote": "**Profielen:** Gamen, Werk en Stil zetten met één klik meerdere dingen tegelijk goed.",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "reset-to-default-settings": {
+    "value": "yes",
+    "quote": "**Alles terugzetten naar fabriek** kan altijd, met één knop.",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "processor-usage-readings": {
+    "value": "yes",
+    "quote": "Je ziet de CPU (gebruik per kern, kloksnelheid, temperatuur, vermogen)",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "memory-or-disk-readings": {
+    "value": "yes",
+    "quote": "GPU, geheugen, fans, batterij, schijven en netwerk",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "network-speed-readings": {
+    "value": "yes",
+    "quote": "batterij, schijven en netwerk, met grafiekjes van de laatste minuut",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "history-charts": {
+    "value": "yes",
+    "quote": "met grafiekjes van de laatste minuut",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "power-draw-in-watts": {
+    "value": "yes",
+    "quote": "gebruik per kern, kloksnelheid, temperatuur, vermogen",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "battery-health-display": {
+    "value": "yes",
+    "quote": "**Gezondheid:** hoeveel er nog in je batterij past vergeleken met nieuw.",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "monitoring-dashboard": {
+    "value": "yes",
+    "quote": "### Overzicht De foto hierboven. Je ziet de CPU",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "fn-key-features": {
+    "value": "yes",
+    "quote": "**Fn- en Windows-toets wisselen.**",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "webcam-toggle": {
+    "value": "yes",
+    "quote": "**Webcam:** staat hij uit, dan ziet geen enkele app hem meer.",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "cpu-boost-or-power-limits": {
+    "value": "yes",
+    "quote": "Verlaagt het vermogen stap voor stap. Onder volle last mag dat hoogstens 8 % snelheid kosten",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "gpu-mode-switching": {
+    "value": "yes",
+    "quote": "**GPU-modus:** laat zien via welke videokaart je scherm loopt. Wisselen kan ook",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "lighting-effects-or-profiles": {
+    "value": "yes",
+    "quote": "**Verlichting:** vaste kleur, ademen, spectrum, golf of uit, met helderheid.",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "rgb-for-other-components": {
+    "value": "yes",
+    "quote": "zet je EQ en verlichting goed en klik bij Instellingen op \"Bewaar huidige\"",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "headset-controls": {
+    "value": "yes",
+    "quote": "**Equalizer:** 10 banden van 31 Hz tot 16 kHz (±12 dB), zes vaste presets",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "**Accentkleur** en **taal** van de app.",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Nederlands en Engels. De app volgt je systeem",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md"
+   },
+   "works-without-root-access": {
+    "value": "partial",
+    "quote": "geeft groep `msi` schrijfrecht op alleen de msi-ec-instellingen, de laadlimiet en de toetsenbordverlichting",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md",
+    "second_check": true
+   },
+   "automatic-efficiency-tuning": {
+    "value": "partial",
+    "quote": "Auto Tune is nieuw en zit nog niet in het pakket van versie 0.3.",
+    "source": "https://github.com/kefke99/msi-center-linux/blob/e13c5df35947a610fe5752925fddea2156c188aa/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

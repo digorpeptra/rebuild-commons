@@ -1,0 +1,1316 @@
+{
+ "software": "Pastebin",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "shares-text-snippets",
+   "name": "Shares text snippets",
+   "group": "Writing and viewing"
+  },
+  {
+   "id": "password-protection",
+   "name": "Password protection",
+   "group": "Privacy and access"
+  },
+  {
+   "id": "end-to-end-encryption",
+   "name": "End-to-end encryption",
+   "group": "Privacy and access"
+  },
+  {
+   "id": "private-pastes",
+   "name": "Private pastes",
+   "group": "Privacy and access"
+  },
+  {
+   "id": "paste-expiration",
+   "name": "Paste expiration",
+   "group": "Paste control"
+  },
+  {
+   "id": "burn-after-reading",
+   "name": "Burn after reading",
+   "group": "Paste control"
+  },
+  {
+   "id": "syntax-highlighting",
+   "name": "Syntax highlighting",
+   "group": "Writing and viewing"
+  },
+  {
+   "id": "works-without-account",
+   "name": "Works without account",
+   "group": "Privacy and access"
+  },
+  {
+   "id": "no-tracking",
+   "name": "No tracking",
+   "group": "Privacy and access"
+  },
+  {
+   "id": "public-hosted-instance",
+   "name": "Public hosted instance",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "self-hostable",
+   "name": "Self-hostable",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "user-accounts",
+   "name": "User accounts",
+   "group": "Privacy and access"
+  },
+  {
+   "id": "paste-editing",
+   "name": "Paste editing",
+   "group": "Paste control"
+  },
+  {
+   "id": "paste-deletion",
+   "name": "Paste deletion",
+   "group": "Paste control"
+  },
+  {
+   "id": "lists-your-pastes",
+   "name": "Lists your pastes",
+   "group": "Paste control"
+  },
+  {
+   "id": "search",
+   "name": "Search",
+   "group": "Sharing and community"
+  },
+  {
+   "id": "raw-text-view",
+   "name": "Raw text view",
+   "group": "Writing and viewing"
+  },
+  {
+   "id": "markdown-support",
+   "name": "Markdown support",
+   "group": "Writing and viewing"
+  },
+  {
+   "id": "file-uploads",
+   "name": "File uploads",
+   "group": "Files and images"
+  },
+  {
+   "id": "http-api",
+   "name": "HTTP API",
+   "group": "Tools and integrations"
+  },
+  {
+   "id": "command-line-uploads",
+   "name": "Command line uploads",
+   "group": "Tools and integrations"
+  },
+  {
+   "id": "web-interface",
+   "name": "Web interface",
+   "group": "Writing and viewing"
+  },
+  {
+   "id": "mobile-friendly",
+   "name": "Mobile friendly",
+   "group": "Writing and viewing"
+  },
+  {
+   "id": "dark-mode",
+   "name": "Dark mode",
+   "group": "Writing and viewing"
+  },
+  {
+   "id": "translated-interface",
+   "name": "Translated interface",
+   "group": "Writing and viewing"
+  },
+  {
+   "id": "paste-titles",
+   "name": "Paste titles",
+   "group": "Writing and viewing"
+  },
+  {
+   "id": "copying-or-viewing-shortcuts",
+   "name": "Copying or viewing shortcuts",
+   "group": "Writing and viewing"
+  },
+  {
+   "id": "revision-history",
+   "name": "Revision history",
+   "group": "Paste control"
+  },
+  {
+   "id": "server-side-encrypted-storage",
+   "name": "Server-side encrypted storage",
+   "group": "Privacy and access"
+  },
+  {
+   "id": "external-account-login",
+   "name": "External account login",
+   "group": "Privacy and access"
+  },
+  {
+   "id": "restricts-who-can-access",
+   "name": "Restricts who can access",
+   "group": "Privacy and access"
+  },
+  {
+   "id": "spam-protection",
+   "name": "Spam protection",
+   "group": "Privacy and access"
+  },
+  {
+   "id": "qr-codes",
+   "name": "QR codes",
+   "group": "Sharing and community"
+  },
+  {
+   "id": "comments-on-pastes",
+   "name": "Comments on pastes",
+   "group": "Sharing and community"
+  },
+  {
+   "id": "embeds-in-websites",
+   "name": "Embeds in websites",
+   "group": "Sharing and community"
+  },
+  {
+   "id": "public-paste-browsing",
+   "name": "Public paste browsing",
+   "group": "Sharing and community"
+  },
+  {
+   "id": "likes-or-voting",
+   "name": "Likes or voting",
+   "group": "Sharing and community"
+  },
+  {
+   "id": "messaging-or-notifications",
+   "name": "Messaging or notifications",
+   "group": "Sharing and community"
+  },
+  {
+   "id": "git-access",
+   "name": "Git access",
+   "group": "Tools and integrations"
+  },
+  {
+   "id": "custom-or-readable-links",
+   "name": "Custom or readable links",
+   "group": "Sharing and community"
+  },
+  {
+   "id": "url-shortening",
+   "name": "URL shortening",
+   "group": "Sharing and community"
+  },
+  {
+   "id": "media-previews",
+   "name": "Media previews",
+   "group": "Files and images"
+  },
+  {
+   "id": "file-downloads",
+   "name": "File downloads",
+   "group": "Files and images"
+  },
+  {
+   "id": "image-hosting",
+   "name": "Image hosting",
+   "group": "Files and images"
+  },
+  {
+   "id": "image-tools",
+   "name": "Image tools",
+   "group": "Files and images"
+  },
+  {
+   "id": "uploads-from-remote-url",
+   "name": "Uploads from remote URL",
+   "group": "Files and images"
+  },
+  {
+   "id": "upload-file-checks",
+   "name": "Upload file checks",
+   "group": "Files and images"
+  },
+  {
+   "id": "editor-plugins-or-third-party-clients",
+   "name": "Editor plugins or third-party clients",
+   "group": "Tools and integrations"
+  },
+  {
+   "id": "custom-appearance",
+   "name": "Custom appearance",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "container-deployment",
+   "name": "Container deployment",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "standalone-install-packages",
+   "name": "Standalone install packages",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "simple-embedded-storage",
+   "name": "Simple embedded storage",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "object-storage-support",
+   "name": "Object storage support",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "compressed-storage",
+   "name": "Compressed storage",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "configurable-size-limits",
+   "name": "Configurable size limits",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "configurable-server-settings",
+   "name": "Configurable server settings",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "flexible-network-setup",
+   "name": "Flexible network setup",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "admin-command-line-tool",
+   "name": "Admin command line tool",
+   "group": "Hosting and setup"
+  }
+ ],
+ "answers": {
+  "PrivateBin/PrivateBin": {
+   "shares-text-snippets": {
+    "value": "yes",
+    "quote": "Pastebin-like system to store text documents, code samples, etc.",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "password-protection": {
+    "value": "yes",
+    "quote": "Possibility to set a password which is required to read the paste.",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "end-to-end-encryption": {
+    "value": "yes",
+    "quote": "Data is encrypted and decrypted in the browser using 256bit AES",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "paste-expiration": {
+    "value": "yes",
+    "quote": "Expiration times, including a \"forever\" and \"burn after reading\" option",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "burn-after-reading": {
+    "value": "yes",
+    "quote": "Expiration times, including a \"forever\" and \"burn after reading\" option",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "syntax-highlighting": {
+    "value": "yes",
+    "quote": "Syntax highlighting for source code using prettify.js, including 4 prettify",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "As a server administrator you don't have to worry if your users post content",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "paste-deletion": {
+    "value": "yes",
+    "quote": "If requested or enforced, you can delete any paste from your system.",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "markdown-support": {
+    "value": "yes",
+    "quote": "Markdown format support for HTML formatted pastes, including preview function",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "file-uploads": {
+    "value": "yes",
+    "quote": "File upload support, image, media and PDF preview (disabled by default, size",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Data is encrypted and decrypted in the browser",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "dark-mode": {
+    "value": "yes",
+    "quote": "there is the bootstrap5 template with a light and dark mode",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "Translation system and automatic browser language detection",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "qr-codes": {
+    "value": "yes",
+    "quote": "QR code for paste URLs, to easily transfer them over to mobile devices",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "comments-on-pastes": {
+    "value": "yes",
+    "quote": "Discussions, anonymous or with nicknames and IP based identicons or vizhashes",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "media-previews": {
+    "value": "yes",
+    "quote": "File upload support, image, media and PDF preview",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "custom-appearance": {
+    "value": "yes",
+    "quote": "it is easy to adapt it to your own websites layout or create your own.",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "configurable-size-limits": {
+    "value": "yes",
+    "quote": "image, media and PDF preview (disabled by default, size limit adjustable)",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "Some features are optional and can be enabled or disabled in the [configuration file]",
+    "source": "https://github.com/PrivateBin/PrivateBin/blob/4c8c0e03054d236fec3c9aea92c5980bbc70e25b/README.md"
+   }
+  },
+  "szabodanika/microbin": {
+   "shares-text-snippets": {
+    "value": "yes",
+    "quote": "A text that you want to paste from one machine to another, e.g. some code",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "end-to-end-encryption": {
+    "value": "yes",
+    "quote": "Server-side and client-side E2E encryption",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "private-pastes": {
+    "value": "yes",
+    "quote": "Private and public, editable and uneditable, automatically and never expiring uploads",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "paste-expiration": {
+    "value": "yes",
+    "quote": "automatically and never expiring uploads",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "self-contained and self-hosted paste bin web application",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "paste-editing": {
+    "value": "yes",
+    "quote": "Private and public, editable and uneditable",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "raw-text-view": {
+    "value": "yes",
+    "quote": "Raw text serving (e.g. `server.com/raw/pig-dog-cat`)",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "file-uploads": {
+    "value": "yes",
+    "quote": "File uploads (e.g. `server.com/file/pig-dog-cat`)",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "self-hosted paste bin web application",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "dark-mode": {
+    "value": "yes",
+    "quote": "Automatic dark mode and custom styling support",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "server-side-encrypted-storage": {
+    "value": "yes",
+    "quote": "Server-side and client-side E2E encryption",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "qr-codes": {
+    "value": "yes",
+    "quote": "QR code support",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "custom-or-readable-links": {
+    "value": "yes",
+    "quote": "Animal names instead of random numbers for upload identifiers (64 animals)",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "url-shortening": {
+    "value": "yes",
+    "quote": "URL shortening and redirection",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "file-downloads": {
+    "value": "yes",
+    "quote": "To send large files to other people",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "custom-appearance": {
+    "value": "yes",
+    "quote": "custom styling support with very little CSS and only vanilla JS",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "Run our quick docker setup script",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "standalone-install-packages": {
+    "value": "yes",
+    "quote": "Entirely self-contained executable, MicroBin is a single file!",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "simple-embedded-storage": {
+    "value": "yes",
+    "quote": "SQLite and JSON database support",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "MicroBin is a super tiny, feature-rich, configurable, self-contained",
+    "source": "https://github.com/szabodanika/microbin/blob/5268924116f87139dc83459893457d8f02ad1149/README.md"
+   }
+  },
+  "thomiceli/opengist": {
+   "shares-text-snippets": {
+    "value": "yes",
+    "quote": "Opengist is a **self-hosted** Pastebin **powered by Git**.",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "private-pastes": {
+    "value": "yes",
+    "quote": "Create public, unlisted or private snippets",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "syntax-highlighting": {
+    "value": "yes",
+    "quote": "Syntax highlighting ; markdown & CSV support",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "open-source and could be self-hosted",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "OAuth2 login with GitHub, GitLab, Gitea, and OpenID Connect",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "paste-editing": {
+    "value": "yes",
+    "quote": "read and/or modified using standard Git commands, or with the web interface",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "search": {
+    "value": "yes",
+    "quote": "Search code in snippets; browse users snippets, likes and forks",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "raw-text-view": {
+    "value": "yes",
+    "quote": "Download raw files or as a ZIP archive",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "markdown-support": {
+    "value": "yes",
+    "quote": "Syntax highlighting ; markdown & CSV support",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "read and/or modified using standard Git commands, or with the web interface",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "revision-history": {
+    "value": "yes",
+    "quote": "Revisions history",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "external-account-login": {
+    "value": "yes",
+    "quote": "OAuth2 login with GitHub, GitLab, Gitea, and OpenID Connect",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "restricts-who-can-access": {
+    "value": "yes",
+    "quote": "Restrict or unrestrict snippets visibility to anonymous users",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "embeds-in-websites": {
+    "value": "yes",
+    "quote": "Embed snippets in other websites",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "public-paste-browsing": {
+    "value": "yes",
+    "quote": "Search code in snippets; browse users snippets, likes and forks",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "likes-or-voting": {
+    "value": "yes",
+    "quote": "Like / Fork snippets",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "git-access": {
+    "value": "yes",
+    "quote": "Clone / Pull / Push snippets **via Git** over HTTP or SSH",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "file-downloads": {
+    "value": "yes",
+    "quote": "Download raw files or as a ZIP archive",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "Docker support / Helm Chart",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "standalone-install-packages": {
+    "value": "yes",
+    "quote": "Download the archive for your system from the release page",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "./opengist # with or without `--config config.yml`",
+    "source": "https://github.com/thomiceli/opengist/blob/69192cc0c1a96692ccbbb13fe02f248b4a38dc3f/README.md"
+   }
+  },
+  "orhun/rustypaste": {
+   "shares-text-snippets": {
+    "value": "yes",
+    "quote": "**Rustypaste** is a minimal file upload/pastebin service.",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "password-protection": {
+    "value": "yes",
+    "quote": "supports password-protected files",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "paste-expiration": {
+    "value": "yes",
+    "quote": "auto-expiration of files (optional)",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "burn-after-reading": {
+    "value": "yes",
+    "quote": "supports one shot links/URLs (can only be viewed once)",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "- Self-hosted - _centralization is bad!_",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "paste-deletion": {
+    "value": "yes",
+    "quote": "Set `delete_tokens` array in [config.toml] to activate the [`DELETE`] endpoint",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "lists-your-pastes": {
+    "value": "yes",
+    "quote": "to be able to retrieve a JSON formatted list of files in your uploads directory",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "raw-text-view": {
+    "value": "yes",
+    "quote": "text-like types as `text/plain; charset=utf-8` to avoid script execution",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "file-uploads": {
+    "value": "yes",
+    "quote": "File upload & URL shortening & upload from URL",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "$ curl -F \"file=@awesome.txt\" https://paste.site.com",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "command-line-uploads": {
+    "value": "yes",
+    "quote": "The standalone command line tool (`rpaste`) is available [here]",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "restricts-who-can-access": {
+    "value": "yes",
+    "quote": "supports basic HTTP authentication",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "custom-or-readable-links": {
+    "value": "yes",
+    "quote": "pet name (e.g. `capital-mosquito.txt`)",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "url-shortening": {
+    "value": "yes",
+    "quote": "File upload & URL shortening & upload from URL",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "file-downloads": {
+    "value": "yes",
+    "quote": "supports forcing to download via `?download=true`",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "uploads-from-remote-url": {
+    "value": "yes",
+    "quote": "$ curl -F \"remote=https://example.com/file.png\"",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "upload-file-checks": {
+    "value": "yes",
+    "quote": "`[paste].mime_blacklist` blocks uploads of specific MIME types.",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "editor-plugins-or-third-party-clients": {
+    "value": "yes",
+    "quote": "[dbohdan/ferripaste] - Alternative rustypaste CLI client",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "custom-appearance": {
+    "value": "yes",
+    "quote": "custom landing page",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "Following command can be used to run a container which is built from the [Dockerfile]",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "standalone-install-packages": {
+    "value": "yes",
+    "quote": "See the available binaries on the [releases] page.",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "simple-embedded-storage": {
+    "value": "yes",
+    "quote": "- No database - filesystem is used",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "See [config.toml] for configuration options.",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   },
+   "flexible-network-setup": {
+    "value": "yes",
+    "quote": "the server can also be bound to a Unix domain socket by setting `[server].socket`",
+    "source": "https://github.com/orhun/rustypaste/blob/6a5c8540f2efc92758f9085457ea7a45659dc252/README.md"
+   }
+  },
+  "matze/wastebin": {
+   "shares-text-snippets": {
+    "value": "yes",
+    "quote": "A minimal pastebin with a design shamelessly copied from",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "password-protection": {
+    "value": "yes",
+    "quote": "encrypts entries using ChaCha20Poly1305 and argon2 hashed passwords",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "paste-expiration": {
+    "value": "yes",
+    "quote": "allows deletion after expiration, after reading or by anonymous owners",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "burn-after-reading": {
+    "value": "yes",
+    "quote": "allows deletion after expiration, after reading or by anonymous owners",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "syntax-highlighting": {
+    "value": "yes",
+    "quote": "syntax highlighting for > 170 languages with",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "works-without-account": {
+    "value": "yes",
+    "quote": "Due to lack of authentication and further DoS mitigations",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "comes as a single binary with low memory footprint",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "paste-deletion": {
+    "value": "yes",
+    "quote": "To delete a paste, make a DELETE request on the `/:id` route",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "raw-text-view": {
+    "value": "yes",
+    "quote": "r to view the raw paste,",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "markdown-support": {
+    "value": "yes",
+    "quote": "renders Markdown pastes to HTML, including GitHub-flavored tables",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "POST a new paste to the `/` endpoint with the following JSON payload",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "command-line-uploads": {
+    "value": "yes",
+    "quote": "To paste from stdin use the following function in your `.bashrc`",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "### Browser interface When viewing a paste, you can use",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "dark-mode": {
+    "value": "yes",
+    "quote": "comes with [nine color themes] in light and dark mode",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "translated into Chinese and German",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "paste-titles": {
+    "value": "yes",
+    "quote": "Pastes with their own title use that title instead.",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "copying-or-viewing-shortcuts": {
+    "value": "yes",
+    "quote": "c to copy the content to the clipboard,",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "server-side-encrypted-storage": {
+    "value": "yes",
+    "quote": "encrypts entries using ChaCha20Poly1305 and argon2 hashed passwords",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "qr-codes": {
+    "value": "yes",
+    "quote": "shows QR code to browse a paste's URL on mobile devices",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "editor-plugins-or-third-party-clients": {
+    "value": "yes",
+    "quote": "Use the [wastebin.nvim] plugin and paste",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "custom-appearance": {
+    "value": "yes",
+    "quote": "Theme colors, one of `ayu`, `base16ocean`, `catppuccin`",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "Alternatively, you can run a pre-built Docker image",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "standalone-install-packages": {
+    "value": "yes",
+    "quote": "You can download pre-built, statically compiled [Linux and MacOS binaries]",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "simple-embedded-storage": {
+    "value": "yes",
+    "quote": "* [axum] and [sqlite3] backend",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "compressed-storage": {
+    "value": "yes",
+    "quote": "compresses pastes using [zstd]",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "configurable-size-limits": {
+    "value": "yes",
+    "quote": "`WASTEBIN_MAX_BODY_SIZE` | Number of bytes to accept for POST requests.",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "The following environment variables can be set to configure the server",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "flexible-network-setup": {
+    "value": "yes",
+    "quote": "`WASTEBIN_UNIX_SOCKET_PATH` | Path to a Unix socket to accept connections from.",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "admin-command-line-tool": {
+    "value": "yes",
+    "quote": "`wastebin-ctl` is a command line tool to interact directly with the wastebin database.",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md"
+   },
+   "public-hosted-instance": {
+    "value": "partial",
+    "quote": "DEMO (resets every day)",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md",
+    "second_check": true
+   },
+   "user-accounts": {
+    "value": "no",
+    "quote": "### Non-features * user authentication and admin functionality",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md",
+    "second_check": true
+   },
+   "file-uploads": {
+    "value": "no",
+    "quote": "* arbitrary file uploads",
+    "source": "https://github.com/matze/wastebin/blob/c0ec9687ba41e8806654f34841e9a739f0264ced/README.md",
+    "second_check": true
+   }
+  },
+  "w4/bin": {
+   "shares-text-snippets": {
+    "value": "yes",
+    "quote": "just an application to quickly send snippets of text to people",
+    "source": "https://github.com/w4/bin/blob/024871cbebf2c901b66d29e9978d23fad7fb3624/README.md"
+   },
+   "syntax-highlighting": {
+    "value": "yes",
+    "quote": "there's code highlighting",
+    "source": "https://github.com/w4/bin/blob/024871cbebf2c901b66d29e9978d23fad7fb3624/README.md"
+   },
+   "public-hosted-instance": {
+    "value": "yes",
+    "quote": "$ curl -X PUT --data 'hello world' https://bin.gy",
+    "source": "https://github.com/w4/bin/blob/024871cbebf2c901b66d29e9978d23fad7fb3624/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Download the latest version from the [releases] page, extract it and run the `./bin` executable.",
+    "source": "https://github.com/w4/bin/blob/024871cbebf2c901b66d29e9978d23fad7fb3624/README.md"
+   },
+   "raw-text-view": {
+    "value": "yes",
+    "quote": "you can ⌘+A without going to the 'plain' page",
+    "source": "https://github.com/w4/bin/blob/024871cbebf2c901b66d29e9978d23fad7fb3624/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "$ curl -X PUT --data 'hello world' https://bin.gy",
+    "source": "https://github.com/w4/bin/blob/024871cbebf2c901b66d29e9978d23fad7fb3624/README.md"
+   },
+   "command-line-uploads": {
+    "value": "yes",
+    "quote": "is there curl support?",
+    "source": "https://github.com/w4/bin/blob/024871cbebf2c901b66d29e9978d23fad7fb3624/README.md"
+   },
+   "standalone-install-packages": {
+    "value": "yes",
+    "quote": "Download the latest version from the [releases] page, extract it and run",
+    "source": "https://github.com/w4/bin/blob/024871cbebf2c901b66d29e9978d23fad7fb3624/README.md"
+   },
+   "configurable-size-limits": {
+    "value": "yes",
+    "quote": "--max-paste-size maximum paste size in bytes (default. 32kB)",
+    "source": "https://github.com/w4/bin/blob/024871cbebf2c901b66d29e9978d23fad7fb3624/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "--buffer-size maximum amount of pastes to store before rotating",
+    "source": "https://github.com/w4/bin/blob/024871cbebf2c901b66d29e9978d23fad7fb3624/README.md"
+   },
+   "paste-expiration": {
+    "value": "no",
+    "quote": "no commenting functionality, no self-destructing or time bomb messages",
+    "source": "https://github.com/w4/bin/blob/024871cbebf2c901b66d29e9978d23fad7fb3624/README.md",
+    "second_check": true
+   },
+   "burn-after-reading": {
+    "value": "no",
+    "quote": "no self-destructing or time bomb messages",
+    "source": "https://github.com/w4/bin/blob/024871cbebf2c901b66d29e9978d23fad7fb3624/README.md",
+    "second_check": true
+   },
+   "comments-on-pastes": {
+    "value": "no",
+    "quote": "No database requirement, no commenting functionality",
+    "source": "https://github.com/w4/bin/blob/024871cbebf2c901b66d29e9978d23fad7fb3624/README.md",
+    "second_check": true
+   }
+  },
+  "IncognitoBin/IncognitoBin": {
+   "shares-text-snippets": {
+    "value": "yes",
+    "quote": "**IncognitoBin** is a modern, fast, and scalable pastebin alternative",
+    "source": "https://github.com/IncognitoBin/IncognitoBin/blob/c610fc22a9fcdc3c3bba98036b94e1db7cb2f7a3/README.md"
+   },
+   "end-to-end-encryption": {
+    "value": "yes",
+    "quote": "Data is encrypted client-side using AES-256, a robust encryption standard",
+    "source": "https://github.com/IncognitoBin/IncognitoBin/blob/c610fc22a9fcdc3c3bba98036b94e1db7cb2f7a3/README.md"
+   },
+   "paste-expiration": {
+    "value": "yes",
+    "quote": "Set custom expiration times for your pastes, after which they are permanently deleted",
+    "source": "https://github.com/IncognitoBin/IncognitoBin/blob/c610fc22a9fcdc3c3bba98036b94e1db7cb2f7a3/README.md"
+   },
+   "syntax-highlighting": {
+    "value": "yes",
+    "quote": "IncognitoBin supports syntax highlighting for most programming languages",
+    "source": "https://github.com/IncognitoBin/IncognitoBin/blob/c610fc22a9fcdc3c3bba98036b94e1db7cb2f7a3/README.md"
+   },
+   "no-tracking": {
+    "value": "yes",
+    "quote": "We don't use any analytics or tracking tools that could compromise privacy.",
+    "source": "https://github.com/IncognitoBin/IncognitoBin/blob/c610fc22a9fcdc3c3bba98036b94e1db7cb2f7a3/README.md"
+   },
+   "public-hosted-instance": {
+    "value": "yes",
+    "quote": "To experience IncognitoBin without a local installation, visit [IncognitoBin.com]",
+    "source": "https://github.com/IncognitoBin/IncognitoBin/blob/c610fc22a9fcdc3c3bba98036b94e1db7cb2f7a3/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Open your browser and navigate to `http://localhost:8008`",
+    "source": "https://github.com/IncognitoBin/IncognitoBin/blob/c610fc22a9fcdc3c3bba98036b94e1db7cb2f7a3/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "Users are assigned a unique account number upon sign-up, which they use for logging in",
+    "source": "https://github.com/IncognitoBin/IncognitoBin/blob/c610fc22a9fcdc3c3bba98036b94e1db7cb2f7a3/README.md"
+   },
+   "lists-your-pastes": {
+    "value": "yes",
+    "quote": "Search through your own pastes without compromising privacy.",
+    "source": "https://github.com/IncognitoBin/IncognitoBin/blob/c610fc22a9fcdc3c3bba98036b94e1db7cb2f7a3/README.md"
+   },
+   "search": {
+    "value": "yes",
+    "quote": "**Private Search**: Search through your own pastes without compromising privacy.",
+    "source": "https://github.com/IncognitoBin/IncognitoBin/blob/c610fc22a9fcdc3c3bba98036b94e1db7cb2f7a3/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Built with a **Rust** backend, **React** frontend",
+    "source": "https://github.com/IncognitoBin/IncognitoBin/blob/c610fc22a9fcdc3c3bba98036b94e1db7cb2f7a3/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "docker compose up -d",
+    "source": "https://github.com/IncognitoBin/IncognitoBin/blob/c610fc22a9fcdc3c3bba98036b94e1db7cb2f7a3/README.md"
+   }
+  },
+  "merlinfuchs/vaultbin": {
+   "shares-text-snippets": {
+    "value": "yes",
+    "quote": "Vaultbin is a blazingly fast and secure alternative to Pastebin and Hastebin.",
+    "source": "https://github.com/merlinfuchs/vaultbin/blob/6badfc3bfc1b3d793b121a7e2aa3cb49c4a25ed1/README.md"
+   },
+   "paste-expiration": {
+    "value": "yes",
+    "quote": "paste_ttl = 2592000 # (30 seconds) seconds after a paste will be deleted",
+    "source": "https://github.com/merlinfuchs/vaultbin/blob/6badfc3bfc1b3d793b121a7e2aa3cb49c4a25ed1/README.md"
+   },
+   "public-hosted-instance": {
+    "value": "yes",
+    "quote": "## Public Instances",
+    "source": "https://github.com/merlinfuchs/vaultbin/blob/6badfc3bfc1b3d793b121a7e2aa3cb49c4a25ed1/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "The binary includes everything you need to host an instance.",
+    "source": "https://github.com/merlinfuchs/vaultbin/blob/6badfc3bfc1b3d793b121a7e2aa3cb49c4a25ed1/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "| `/api/pastes` | `POST` | Create a paste |",
+    "source": "https://github.com/merlinfuchs/vaultbin/blob/6badfc3bfc1b3d793b121a7e2aa3cb49c4a25ed1/README.md"
+   },
+   "server-side-encrypted-storage": {
+    "value": "yes",
+    "quote": "For each paste Vaultbin generates a random 128 bit AES key and encrypts the paste with it.",
+    "source": "https://github.com/merlinfuchs/vaultbin/blob/6badfc3bfc1b3d793b121a7e2aa3cb49c4a25ed1/README.md"
+   },
+   "spam-protection": {
+    "value": "yes",
+    "quote": "burst_size = 5 # number of request before subsequent request are block",
+    "source": "https://github.com/merlinfuchs/vaultbin/blob/6badfc3bfc1b3d793b121a7e2aa3cb49c4a25ed1/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "docker run -p 8080:8080 -v vaultbin-data:/data vaultbin",
+    "source": "https://github.com/merlinfuchs/vaultbin/blob/6badfc3bfc1b3d793b121a7e2aa3cb49c4a25ed1/README.md"
+   },
+   "standalone-install-packages": {
+    "value": "yes",
+    "quote": "You can find prebuilt binaries for the most common operating systems",
+    "source": "https://github.com/merlinfuchs/vaultbin/blob/6badfc3bfc1b3d793b121a7e2aa3cb49c4a25ed1/README.md"
+   },
+   "simple-embedded-storage": {
+    "value": "yes",
+    "quote": "Vaultbin compiles to a single binary and doesn't depend on an external database.",
+    "source": "https://github.com/merlinfuchs/vaultbin/blob/6badfc3bfc1b3d793b121a7e2aa3cb49c4a25ed1/README.md"
+   },
+   "configurable-size-limits": {
+    "value": "yes",
+    "quote": "paste_max_size = 69420 # max size of pastes in bytes",
+    "source": "https://github.com/merlinfuchs/vaultbin/blob/6badfc3bfc1b3d793b121a7e2aa3cb49c4a25ed1/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "Vaultbin will look for a `vaultbin.toml` file in the directory where you start it.",
+    "source": "https://github.com/merlinfuchs/vaultbin/blob/6badfc3bfc1b3d793b121a7e2aa3cb49c4a25ed1/README.md"
+   },
+   "flexible-network-setup": {
+    "value": "yes",
+    "quote": "reverse_proxy = false # if the backend is deployed behind a revers proxy",
+    "source": "https://github.com/merlinfuchs/vaultbin/blob/6badfc3bfc1b3d793b121a7e2aa3cb49c4a25ed1/README.md"
+   }
+  },
+  "lukabudik/dustebin": {
+   "shares-text-snippets": {
+    "value": "yes",
+    "quote": "Share code snippets and images with syntax highlighting, privacy options, and self-destructing content",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "password-protection": {
+    "value": "yes",
+    "quote": "Pastes can be protected with passwords.",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "paste-expiration": {
+    "value": "yes",
+    "quote": "Set pastes to expire after 1 hour, 1 day, 7 days, or 30 days",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "burn-after-reading": {
+    "value": "yes",
+    "quote": "Creates pastes that are deleted from the database after being viewed once",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "syntax-highlighting": {
+    "value": "yes",
+    "quote": "Automatic language detection for multiple programming languages",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "works-without-account": {
+    "value": "yes",
+    "quote": "**🔄 No Registration**: Create and share pastes without an account",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "public-hosted-instance": {
+    "value": "yes",
+    "quote": "## 🔗 Live Service [Try Dustebin now]",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "For production deployment:",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "raw-text-view": {
+    "value": "yes",
+    "quote": "`GET /api/pastes/[id]/raw` - Get raw paste content",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "`POST /api/pastes` - Create a new paste",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "**Frontend**: Next.js 15, React 19, TypeScript, Tailwind CSS, Shadcn UI",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "mobile-friendly": {
+    "value": "yes",
+    "quote": "**📱 Responsive Design**: Works seamlessly on desktop and mobile devices",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "dark-mode": {
+    "value": "yes",
+    "quote": "**🌙 Dark Mode**: Automatic theme based on system preferences",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "paste-titles": {
+    "value": "yes",
+    "quote": "Automatic title and description generation using Google's Gemini API",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "spam-protection": {
+    "value": "yes",
+    "quote": "Maximum of 20 paste creations per hour per IP address",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "media-previews": {
+    "value": "yes",
+    "quote": "View camera, photo, and location metadata from images",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "file-downloads": {
+    "value": "yes",
+    "quote": "`GET /api/pastes/[id]/download` - Download an image in a specific format",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "image-hosting": {
+    "value": "yes",
+    "quote": "Dustebin allows users to share images with the same privacy and expiration features as text pastes",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "image-tools": {
+    "value": "yes",
+    "quote": "Convert images between formats (JPEG, PNG, WebP, etc.)",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "docker run -p 3000:3000 --env-file .env dustebin",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "object-storage-support": {
+    "value": "yes",
+    "quote": "**Storage**: Cloudflare R2 (S3-compatible) for image storage",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   },
+   "compressed-storage": {
+    "value": "yes",
+    "quote": "**🗜️ Content Compression**: Efficient storage with Brotli compression",
+    "source": "https://github.com/lukabudik/dustebin/blob/1e748d7702cfd95e874b39d78911d271ca5c2d89/README.md"
+   }
+  },
+  "ilovemysillybanana/pastie": {
+   "shares-text-snippets": {
+    "value": "yes",
+    "quote": "To be a fully functional ruby on rails free alternative to pastebin.com.",
+    "source": "https://github.com/ilovemysillybanana/pastie/blob/04819945efd586c2602d1aa1bb74d979a1fb0e63/README.md"
+   },
+   "private-pastes": {
+    "value": "yes",
+    "quote": "* Private posts",
+    "source": "https://github.com/ilovemysillybanana/pastie/blob/04819945efd586c2602d1aa1bb74d979a1fb0e63/README.md"
+   },
+   "syntax-highlighting": {
+    "value": "yes",
+    "quote": "* Syntax highlighting",
+    "source": "https://github.com/ilovemysillybanana/pastie/blob/04819945efd586c2602d1aa1bb74d979a1fb0e63/README.md"
+   },
+   "public-hosted-instance": {
+    "value": "yes",
+    "quote": "https://rpastie.xyz or https://pastie.herokuapp.com/ to view this app running.",
+    "source": "https://github.com/ilovemysillybanana/pastie/blob/04819945efd586c2602d1aa1bb74d979a1fb0e63/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "if anyone wants to fork or deploy and requires assistance feel free",
+    "source": "https://github.com/ilovemysillybanana/pastie/blob/04819945efd586c2602d1aa1bb74d979a1fb0e63/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "* Create accounts",
+    "source": "https://github.com/ilovemysillybanana/pastie/blob/04819945efd586c2602d1aa1bb74d979a1fb0e63/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "A nicer UI/UX",
+    "source": "https://github.com/ilovemysillybanana/pastie/blob/04819945efd586c2602d1aa1bb74d979a1fb0e63/README.md"
+   },
+   "mobile-friendly": {
+    "value": "yes",
+    "quote": "* Mobile Friendly Site",
+    "source": "https://github.com/ilovemysillybanana/pastie/blob/04819945efd586c2602d1aa1bb74d979a1fb0e63/README.md"
+   },
+   "external-account-login": {
+    "value": "yes",
+    "quote": "Social Media Integration(Facebook, Google, Github login)",
+    "source": "https://github.com/ilovemysillybanana/pastie/blob/04819945efd586c2602d1aa1bb74d979a1fb0e63/README.md"
+   },
+   "spam-protection": {
+    "value": "yes",
+    "quote": "* ReCaptcha Integration",
+    "source": "https://github.com/ilovemysillybanana/pastie/blob/04819945efd586c2602d1aa1bb74d979a1fb0e63/README.md"
+   },
+   "comments-on-pastes": {
+    "value": "yes",
+    "quote": "* Commenting System",
+    "source": "https://github.com/ilovemysillybanana/pastie/blob/04819945efd586c2602d1aa1bb74d979a1fb0e63/README.md"
+   },
+   "likes-or-voting": {
+    "value": "yes",
+    "quote": "* Post Voting",
+    "source": "https://github.com/ilovemysillybanana/pastie/blob/04819945efd586c2602d1aa1bb74d979a1fb0e63/README.md"
+   },
+   "messaging-or-notifications": {
+    "value": "yes",
+    "quote": "* Private Messaging System",
+    "source": "https://github.com/ilovemysillybanana/pastie/blob/04819945efd586c2602d1aa1bb74d979a1fb0e63/README.md"
+   }
+  },
+  "jaemk/upaste-server": {
+   "shares-text-snippets": {
+    "value": "yes",
+    "quote": "Simple standalone pastebin",
+    "source": "https://github.com/jaemk/upaste-server/blob/90b5f7f97bf738d937781cc21ef6d71fbdf9559c/README.md"
+   },
+   "paste-expiration": {
+    "value": "yes",
+    "quote": "ttl=\"ttl_seconds=$UPASTE_TTL_SECONDS\"",
+    "source": "https://github.com/jaemk/upaste-server/blob/90b5f7f97bf738d937781cc21ef6d71fbdf9559c/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Simple standalone pastebin",
+    "source": "https://github.com/jaemk/upaste-server/blob/90b5f7f97bf738d937781cc21ef6d71fbdf9559c/README.md"
+   },
+   "raw-text-view": {
+    "value": "yes",
+    "quote": "export UPASTE_READROOT_RAW=https://doma.in/raw",
+    "source": "https://github.com/jaemk/upaste-server/blob/90b5f7f97bf738d937781cc21ef6d71fbdf9559c/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "curl $UPASTE_PASTEROOT?$ttl -s --data-binary $infile",
+    "source": "https://github.com/jaemk/upaste-server/blob/90b5f7f97bf738d937781cc21ef6d71fbdf9559c/README.md"
+   },
+   "command-line-uploads": {
+    "value": "yes",
+    "quote": "copy from stdin or a file",
+    "source": "https://github.com/jaemk/upaste-server/blob/90b5f7f97bf738d937781cc21ef6d71fbdf9559c/README.md"
+   },
+   "server-side-encrypted-storage": {
+    "value": "yes",
+    "quote": "Content is de/encrypted server-side using the key",
+    "source": "https://github.com/jaemk/upaste-server/blob/90b5f7f97bf738d937781cc21ef6d71fbdf9559c/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "Build a docker image: `./docker.sh build`",
+    "source": "https://github.com/jaemk/upaste-server/blob/90b5f7f97bf738d937781cc21ef6d71fbdf9559c/README.md"
+   },
+   "admin-command-line-tool": {
+    "value": "yes",
+    "quote": "`cargo run -- admin database migrate`",
+    "source": "https://github.com/jaemk/upaste-server/blob/90b5f7f97bf738d937781cc21ef6d71fbdf9559c/README.md"
+   }
+  }
+ }
+}

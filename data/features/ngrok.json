@@ -1,0 +1,1668 @@
+{
+ "software": "ngrok",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "public-web-address",
+   "name": "Public web address",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "tcp-tunnels",
+   "name": "TCP tunnels",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "udp-tunnels",
+   "name": "UDP tunnels",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "self-hosted-server",
+   "name": "Self-hosted server",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "hosted-service",
+   "name": "Hosted service",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "custom-domains",
+   "name": "Custom domains",
+   "group": "Domains and HTTPS"
+  },
+  {
+   "id": "choose-your-subdomain",
+   "name": "Choose your subdomain",
+   "group": "Domains and HTTPS"
+  },
+  {
+   "id": "automatic-https",
+   "name": "Automatic HTTPS",
+   "group": "Domains and HTTPS"
+  },
+  {
+   "id": "works-behind-nat",
+   "name": "Works behind NAT",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "works-without-signup",
+   "name": "Works without signup",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "request-inspector",
+   "name": "Request inspector",
+   "group": "Management and tools"
+  },
+  {
+   "id": "client-authentication",
+   "name": "Client authentication",
+   "group": "Access and security"
+  },
+  {
+   "id": "password-protected-web-access",
+   "name": "Password-protected web access",
+   "group": "Access and security"
+  },
+  {
+   "id": "single-sign-on",
+   "name": "Single sign-on",
+   "group": "Access and security"
+  },
+  {
+   "id": "private-tunnels",
+   "name": "Private tunnels",
+   "group": "Private networking"
+  },
+  {
+   "id": "ssh-access",
+   "name": "SSH access",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "chosen-public-ports",
+   "name": "Chosen public ports",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "forwards-to-other-hosts",
+   "name": "Forwards to other hosts",
+   "group": "Private networking"
+  },
+  {
+   "id": "websocket-traffic",
+   "name": "WebSocket traffic",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "local-https-targets",
+   "name": "Local HTTPS targets",
+   "group": "Domains and HTTPS"
+  },
+  {
+   "id": "host-header-rewriting",
+   "name": "Host header rewriting",
+   "group": "Domains and HTTPS"
+  },
+  {
+   "id": "custom-request-routing",
+   "name": "Custom request routing",
+   "group": "Domains and HTTPS"
+  },
+  {
+   "id": "own-tls-certificates",
+   "name": "Own TLS certificates",
+   "group": "Domains and HTTPS"
+  },
+  {
+   "id": "encrypted-tunnel-traffic",
+   "name": "Encrypted tunnel traffic",
+   "group": "Access and security"
+  },
+  {
+   "id": "command-line-client",
+   "name": "Command-line client",
+   "group": "Management and tools"
+  },
+  {
+   "id": "graphical-client-app",
+   "name": "Graphical client app",
+   "group": "Management and tools"
+  },
+  {
+   "id": "web-dashboard",
+   "name": "Web dashboard",
+   "group": "Management and tools"
+  },
+  {
+   "id": "docker-support",
+   "name": "Docker support",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "single-binary-install",
+   "name": "Single-binary install",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "cross-platform-support",
+   "name": "Cross-platform support",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "configuration-files",
+   "name": "Configuration files",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "environment-variable-settings",
+   "name": "Environment variable settings",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "changes-without-restart",
+   "name": "Changes without restart",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "choice-of-tunnel-server",
+   "name": "Choice of tunnel server",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "runs-as-background-service",
+   "name": "Runs as background service",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "automatic-reconnection",
+   "name": "Automatic reconnection",
+   "group": "Traffic and reliability"
+  },
+  {
+   "id": "multiple-tunnels-at-once",
+   "name": "Multiple tunnels at once",
+   "group": "Traffic and reliability"
+  },
+  {
+   "id": "load-balancing",
+   "name": "Load balancing",
+   "group": "Traffic and reliability"
+  },
+  {
+   "id": "health-checks",
+   "name": "Health checks",
+   "group": "Traffic and reliability"
+  },
+  {
+   "id": "redundant-servers-or-connectors",
+   "name": "Redundant servers or connectors",
+   "group": "Traffic and reliability"
+  },
+  {
+   "id": "quic-or-kcp-transport",
+   "name": "QUIC or KCP transport",
+   "group": "Traffic and reliability"
+  },
+  {
+   "id": "firewall-evading-transports",
+   "name": "Firewall-evading transports",
+   "group": "Traffic and reliability"
+  },
+  {
+   "id": "connects-through-outbound-proxy",
+   "name": "Connects through outbound proxy",
+   "group": "Traffic and reliability"
+  },
+  {
+   "id": "passes-visitor-ip-address",
+   "name": "Passes visitor IP address",
+   "group": "Traffic and reliability"
+  },
+  {
+   "id": "bandwidth-or-tcp-tuning",
+   "name": "Bandwidth or TCP tuning",
+   "group": "Traffic and reliability"
+  },
+  {
+   "id": "role-based-access-rules",
+   "name": "Role-based access rules",
+   "group": "Access and security"
+  },
+  {
+   "id": "location-based-blocking",
+   "name": "Location-based blocking",
+   "group": "Access and security"
+  },
+  {
+   "id": "port-restrictions",
+   "name": "Port restrictions",
+   "group": "Access and security"
+  },
+  {
+   "id": "access-logs",
+   "name": "Access logs",
+   "group": "Management and tools"
+  },
+  {
+   "id": "usage-metrics",
+   "name": "Usage metrics",
+   "group": "Management and tools"
+  },
+  {
+   "id": "programmatic-api",
+   "name": "Programmatic API",
+   "group": "Management and tools"
+  },
+  {
+   "id": "developer-libraries",
+   "name": "Developer libraries",
+   "group": "Management and tools"
+  },
+  {
+   "id": "plugins-or-custom-functions",
+   "name": "Plugins or custom functions",
+   "group": "Management and tools"
+  },
+  {
+   "id": "ai-tool-integration",
+   "name": "AI tool integration",
+   "group": "Management and tools"
+  },
+  {
+   "id": "peer-to-peer-connections",
+   "name": "Peer-to-peer connections",
+   "group": "Private networking"
+  },
+  {
+   "id": "private-mesh-or-vpn",
+   "name": "Private mesh or VPN",
+   "group": "Private networking"
+  },
+  {
+   "id": "browser-remote-sessions",
+   "name": "Browser remote sessions",
+   "group": "Private networking"
+  },
+  {
+   "id": "file-sharing",
+   "name": "File sharing",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "dns-content-filtering",
+   "name": "DNS content filtering",
+   "group": "Access and security"
+  }
+ ],
+ "answers": {
+  "fatedier/frp": {
+   "public-web-address": {
+    "value": "yes",
+    "quote": "allows you to expose a local server located behind a NAT or firewall to the Internet",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "tcp-tunnels": {
+    "value": "yes",
+    "quote": "It currently supports **TCP** and **UDP**, as well as **HTTP** and **HTTPS** protocols",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "udp-tunnels": {
+    "value": "yes",
+    "quote": "It currently supports **TCP** and **UDP**, as well as **HTTP** and **HTTPS** protocols",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Deploy frps on a machine with a public IP and modify the frps.toml file.",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "custom-domains": {
+    "value": "yes",
+    "quote": "we can use frp to expose an HTTP(S) service.",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "choose-your-subdomain": {
+    "value": "yes",
+    "quote": "* [Custom Subdomain Names]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "works-behind-nat": {
+    "value": "yes",
+    "quote": "expose a local server located behind a NAT or firewall to the Internet",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "client-authentication": {
+    "value": "yes",
+    "quote": "* [Authenticating the Client] * [Token Authentication] * [OIDC Authentication]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "password-protected-web-access": {
+    "value": "yes",
+    "quote": "* [Require HTTP Basic Auth (Password) for Web Services]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "private-tunnels": {
+    "value": "yes",
+    "quote": "STCP (Secret TCP) mode requires a preshared key to be used for access to the service",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "ssh-access": {
+    "value": "yes",
+    "quote": "Access your computer in a LAN network via SSH",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "chosen-public-ports": {
+    "value": "yes",
+    "quote": "`remotePort` (exposed on the server) are used for traffic going in and out",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "forwards-to-other-hosts": {
+    "value": "yes",
+    "quote": "Forward DNS query requests to the Google Public DNS server `8.8.8.8:53`",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "local-https-targets": {
+    "value": "yes",
+    "quote": "point the `localAddr` to a HTTPS endpoint.",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "host-header-rewriting": {
+    "value": "yes",
+    "quote": "* [Rewriting the HTTP Host Header]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "custom-request-routing": {
+    "value": "yes",
+    "quote": "* [URL Routing]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "own-tls-certificates": {
+    "value": "yes",
+    "quote": "crtPath = \"./server.crt\" keyPath = \"./server.key\"",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "encrypted-tunnel-traffic": {
+    "value": "yes",
+    "quote": "* [Encryption and Compression] * [TLS]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "`./frpc -c ./frpc.toml`",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "* [Server Dashboard] * [Client Admin UI]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "download the latest program for your operating system and architecture",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "* [Configuration Files]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "environment-variable-settings": {
+    "value": "yes",
+    "quote": "* [Using Environment Variables]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "changes-without-restart": {
+    "value": "yes",
+    "quote": "* [Hot-Reloading frpc configuration]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "choice-of-tunnel-server": {
+    "value": "yes",
+    "quote": "set the `serverAddr` field to the public IP address of your frps server",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "multiple-tunnels-at-once": {
+    "value": "yes",
+    "quote": "This example implements multiple SSH services exposed through the same port",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "load-balancing": {
+    "value": "yes",
+    "quote": "* [Load balancing]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "health-checks": {
+    "value": "yes",
+    "quote": "* [Service Health Check]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "quic-or-kcp-transport": {
+    "value": "yes",
+    "quote": "* [Support KCP Protocol] * [Support QUIC Protocol]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "connects-through-outbound-proxy": {
+    "value": "yes",
+    "quote": "* [Connecting to frps via PROXY]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "passes-visitor-ip-address": {
+    "value": "yes",
+    "quote": "* [Get Real IP] * [HTTP X-Forwarded-For] * [Proxy Protocol]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "bandwidth-or-tcp-tuning": {
+    "value": "yes",
+    "quote": "* [Bandwidth Limit]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "port-restrictions": {
+    "value": "yes",
+    "quote": "* [Only allowing certain ports on the server]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "usage-metrics": {
+    "value": "yes",
+    "quote": "* [Monitor] * [Prometheus]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "plugins-or-custom-functions": {
+    "value": "yes",
+    "quote": "* [Client Plugins] * [Server Manage Plugins]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "peer-to-peer-connections": {
+    "value": "yes",
+    "quote": "**xtcp** is designed to transmit large amounts of data directly between clients.",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "private-mesh-or-vpn": {
+    "value": "yes",
+    "quote": "* [Virtual Network (VirtualNet)]",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   },
+   "file-sharing": {
+    "value": "yes",
+    "quote": "Expose a simple HTTP file server to access files stored in the LAN",
+    "source": "https://github.com/fatedier/frp/blob/6c534988bfb131eeda1657b66bf2d520a8abbfea/README.md"
+   }
+  },
+  "fosrl/pangolin": {
+   "public-web-address": {
+    "value": "yes",
+    "quote": "put web apps, terminals, and remote desktops on your own domain with automatic HTTPS",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "It's open source, and you can self-host it or use our cloud.",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "hosted-service": {
+    "value": "yes",
+    "quote": "**Pangolin Cloud** - Fully managed service with no infrastructure required.",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "custom-domains": {
+    "value": "yes",
+    "quote": "put web apps, terminals, and remote desktops on your own domain",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "automatic-https": {
+    "value": "yes",
+    "quote": "on your own domain with automatic HTTPS",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "works-behind-nat": {
+    "value": "yes",
+    "quote": "available for authorized access without public IPs or open ports.",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "client-authentication": {
+    "value": "yes",
+    "quote": "Keyless access by authenticating users with the Pangolin desktop client",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "Single sign-on across all resources",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "private-tunnels": {
+    "value": "yes",
+    "quote": "Private HTTPS resources only accessible on the private network",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "ssh-access": {
+    "value": "yes",
+    "quote": "In-browser SSH terminal with privileged access management (PAM)",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "forwards-to-other-hosts": {
+    "value": "yes",
+    "quote": "Pangolin's site connectors provide gateways into networks so you can access any networked resources.",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "Easily deploy a site as a binary or container on any platform.",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "graphical-client-app": {
+    "value": "yes",
+    "quote": "Desktop and mobile clients for macOS, Windows, Linux, iOS, and Android",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Give users a landing page to quickly find and open the resources they can access.",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "Easily deploy a site as a binary or container on any platform.",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "Easily deploy a site as a binary or container on any platform.",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "Desktop and mobile clients for macOS, Windows, Linux, iOS, and Android",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "load-balancing": {
+    "value": "yes",
+    "quote": "Pangolin handles routing, load balancing, health checking, and automatic SSL certificates",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "health-checks": {
+    "value": "yes",
+    "quote": "Pangolin handles routing, load balancing, health checking, and automatic SSL certificates",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "redundant-servers-or-connectors": {
+    "value": "yes",
+    "quote": "Add redundancy by routing traffic through multiple connectors in your network.",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "role-based-access-rules": {
+    "value": "yes",
+    "quote": "set up role-based access control (RBAC)",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "location-based-blocking": {
+    "value": "yes",
+    "quote": "PIN codes, passcodes, email OTP, geoblocking, allow-lists, and more",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "access-logs": {
+    "value": "yes",
+    "quote": "every access is logged with who, what, and when.",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "usage-metrics": {
+    "value": "yes",
+    "quote": "Budgets, session history, and usage analytics sit in front of every call.",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "ai-tool-integration": {
+    "value": "yes",
+    "quote": "Integrate AI clients and coding agents (Claude Code, Codex, OpenCode, etc)",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "peer-to-peer-connections": {
+    "value": "yes",
+    "quote": "Peer-to-peer with intelligent NAT traversal",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "private-mesh-or-vpn": {
+    "value": "yes",
+    "quote": "install the client to connect like a VPN",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "browser-remote-sessions": {
+    "value": "yes",
+    "quote": "connect to VNC, RDP, and SSH entirely in the browser",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "dns-content-filtering": {
+    "value": "yes",
+    "quote": "that resolver filters lookups before any connection is attempted.",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "firewall-evading-transports": {
+    "value": "yes",
+    "quote": "Intelligent NAT traversal enables connections even through restrictive firewalls",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   },
+   "encrypted-tunnel-traffic": {
+    "value": "yes",
+    "quote": "in one open platform built on WireGuard®.",
+    "source": "https://github.com/fosrl/pangolin/blob/54a1d493c852d355ebbe4260e314d14e0407a281/README.md"
+   }
+  },
+  "localtunnel/localtunnel": {
+   "public-web-address": {
+    "value": "yes",
+    "quote": "localtunnel exposes your localhost to the world for easy testing and sharing!",
+    "source": "https://github.com/localtunnel/localtunnel/blob/decafd5c0fce195e7901b159d22e3e4a447958c7/README.md"
+   },
+   "choose-your-subdomain": {
+    "value": "yes",
+    "quote": "`--subdomain` request a named subdomain on the localtunnel server",
+    "source": "https://github.com/localtunnel/localtunnel/blob/decafd5c0fce195e7901b159d22e3e4a447958c7/README.md"
+   },
+   "forwards-to-other-hosts": {
+    "value": "yes",
+    "quote": "`--local-host` proxy to a hostname other than localhost",
+    "source": "https://github.com/localtunnel/localtunnel/blob/decafd5c0fce195e7901b159d22e3e4a447958c7/README.md"
+   },
+   "local-https-targets": {
+    "value": "yes",
+    "quote": "`local_https` (boolean) Enable tunneling to local HTTPS server.",
+    "source": "https://github.com/localtunnel/localtunnel/blob/decafd5c0fce195e7901b159d22e3e4a447958c7/README.md"
+   },
+   "host-header-rewriting": {
+    "value": "yes",
+    "quote": "This will also cause the `Host` header to be re-written to this value",
+    "source": "https://github.com/localtunnel/localtunnel/blob/decafd5c0fce195e7901b159d22e3e4a447958c7/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "just use the `lt` command to start the tunnel.",
+    "source": "https://github.com/localtunnel/localtunnel/blob/decafd5c0fce195e7901b159d22e3e4a447958c7/README.md"
+   },
+   "environment-variable-settings": {
+    "value": "yes",
+    "quote": "You may also specify arguments via env variables.",
+    "source": "https://github.com/localtunnel/localtunnel/blob/decafd5c0fce195e7901b159d22e3e4a447958c7/README.md"
+   },
+   "choice-of-tunnel-server": {
+    "value": "yes",
+    "quote": "`host` (string) URL for the upstream proxy server. Defaults to `https://localtunnel.me`.",
+    "source": "https://github.com/localtunnel/localtunnel/blob/decafd5c0fce195e7901b159d22e3e4a447958c7/README.md"
+   },
+   "automatic-reconnection": {
+    "value": "yes",
+    "quote": "`lt` is smart enough to detect this and reconnect once it is back.",
+    "source": "https://github.com/localtunnel/localtunnel/blob/decafd5c0fce195e7901b159d22e3e4a447958c7/README.md"
+   },
+   "programmatic-api": {
+    "value": "yes",
+    "quote": "The localtunnel client is also usable through an API",
+    "source": "https://github.com/localtunnel/localtunnel/blob/decafd5c0fce195e7901b159d22e3e4a447958c7/README.md"
+   },
+   "developer-libraries": {
+    "value": "yes",
+    "quote": "const localtunnel = require(\"localtunnel\");",
+    "source": "https://github.com/localtunnel/localtunnel/blob/decafd5c0fce195e7901b159d22e3e4a447958c7/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "See [localtunnel/server] for details on the server that powers localtunnel.",
+    "source": "https://github.com/localtunnel/localtunnel/blob/decafd5c0fce195e7901b159d22e3e4a447958c7/README.md"
+   }
+  },
+  "jpillora/chisel": {
+   "tcp-tunnels": {
+    "value": "yes",
+    "quote": "Chisel is a fast TCP/UDP tunnel, transported over HTTP, secured via SSH.",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "udp-tunnels": {
+    "value": "yes",
+    "quote": "Chisel is a fast TCP/UDP tunnel, transported over HTTP",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "You can run your own demo server in minutes",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "automatic-https": {
+    "value": "yes",
+    "quote": "Enables TLS and automatically acquires a TLS key and certificate using LetsEncrypt.",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "works-behind-nat": {
+    "value": "yes",
+    "quote": "Reverse port forwarding (Connections go through the server and out the client)",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "client-authentication": {
+    "value": "yes",
+    "quote": "authenticated client connections with a users config file",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "ssh-access": {
+    "value": "yes",
+    "quote": "Client connections over stdio which supports `ssh -o ProxyCommand` providing SSH over HTTP",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "chosen-public-ports": {
+    "value": "yes",
+    "quote": "does reverse port forwarding, sharing : from the client to the server's",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "forwards-to-other-hosts": {
+    "value": "yes",
+    "quote": "192.168.0.5:3000:google.com:80",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "own-tls-certificates": {
+    "value": "yes",
+    "quote": "Enables TLS and provides optional path to a PEM-encoded TLS private key.",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "encrypted-tunnel-traffic": {
+    "value": "yes",
+    "quote": "Encryption is always enabled.",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "chisel client [options] [remote] [remote] ...",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "Images are multi-arch and published to both Docker Hub",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "Single executable including both client and server.",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "Windows 10 / Server 2016, macOS 12, Linux kernel 3.2, FreeBSD 12.2.",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "An optional path to a users.json file.",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "environment-variable-settings": {
+    "value": "yes",
+    "quote": "defaults to the environment variable PORT and falls back to port 8080",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "changes-without-restart": {
+    "value": "yes",
+    "quote": "file will be automatically reloaded on change.",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "choice-of-tunnel-server": {
+    "value": "yes",
+    "quote": "is the URL to the chisel server.",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "automatic-reconnection": {
+    "value": "yes",
+    "quote": "Client auto-reconnects with [exponential backoff]",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "multiple-tunnels-at-once": {
+    "value": "yes",
+    "quote": "Clients can create multiple tunnel endpoints over one TCP connection",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "firewall-evading-transports": {
+    "value": "yes",
+    "quote": "Chisel is mainly useful for passing through firewalls",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "connects-through-outbound-proxy": {
+    "value": "yes",
+    "quote": "Clients can optionally pass through SOCKS or HTTP CONNECT proxies",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "role-based-access-rules": {
+    "value": "yes",
+    "quote": "each of the remote addresses will be compared against the list of address regular expressions for a match.",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   },
+   "port-restrictions": {
+    "value": "yes",
+    "quote": "Anchor your patterns, e.g. \"^10\\.0\\.0\\.1:80$\".",
+    "source": "https://github.com/jpillora/chisel/blob/4122ed214b54d35464f6a3c4827af13bba6b54ee/README.md"
+   }
+  },
+  "rathole-org/rathole": {
+   "public-web-address": {
+    "value": "yes",
+    "quote": "can help to expose the service on the device behind the NAT to the Internet",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "tcp-tunnels": {
+    "value": "yes",
+    "quote": "The protocol that needs forwarding. Possible values: [\"tcp\", \"udp\"].",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "udp-tunnels": {
+    "value": "yes",
+    "quote": "Possible values: [\"tcp\", \"udp\"]. Default: \"tcp\"",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "The server and clients are responsible for their own configs.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "works-behind-nat": {
+    "value": "yes",
+    "quote": "A secure, stable and high-performance reverse proxy for NAT traversal",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "client-authentication": {
+    "value": "yes",
+    "quote": "Token that is used to authenticate the client for the service.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "ssh-access": {
+    "value": "yes",
+    "quote": "want to expose its ssh service to the Internet",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "chosen-public-ports": {
+    "value": "yes",
+    "quote": "`5202` specifies the port that exposes `my_nas_ssh` to the Internet",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "own-tls-certificates": {
+    "value": "yes",
+    "quote": "pkcs12 file of server's certificate and private key",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "encrypted-tunnel-traffic": {
+    "value": "yes",
+    "quote": "With the optional Noise Protocol, encryption can be configured at ease.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "run `rathole --client config.toml` to explicitly tell `rathole` the running mode",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "A [Docker image] is also available.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "[The binary can be] **as small as ~500KiB**",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "according to the content of the configuration file",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "changes-without-restart": {
+    "value": "yes",
+    "quote": "Services can be added or removed dynamically by hot-reloading the configuration file.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "choice-of-tunnel-server": {
+    "value": "yes",
+    "quote": "remote_addr = \"myserver.com:2333\" # The address of the server.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "runs-as-background-service": {
+    "value": "yes",
+    "quote": "To run `rathole` run as a background service on Linux",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "automatic-reconnection": {
+    "value": "yes",
+    "quote": "The interval between retry to connect to the server.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "multiple-tunnels-at-once": {
+    "value": "yes",
+    "quote": "[client.services.service2] # Multiple services can be defined",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "firewall-evading-transports": {
+    "value": "yes",
+    "quote": "[client.transport.websocket] # Necessary if `type` is \"websocket\"",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "connects-through-outbound-proxy": {
+    "value": "yes",
+    "quote": "The proxy used to connect to the server. `http` and `socks5` is supported.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "bandwidth-or-tcp-tuning": {
+    "value": "yes",
+    "quote": "If the bandwidth is more important, TCP_NODELAY can be opted out",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "programmatic-api": {
+    "value": "no",
+    "quote": "HTTP API is WIP.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md",
+    "second_check": true
+   }
+  },
+  "ekzhang/bore": {
+   "public-web-address": {
+    "value": "yes",
+    "quote": "This will expose your local port at `localhost:8000` to the public internet",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md"
+   },
+   "tcp-tunnels": {
+    "value": "yes",
+    "quote": "A modern, simple TCP tunnel in Rust that exposes local ports",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "if you want to self-host `bore` on your own network",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md"
+   },
+   "hosted-service": {
+    "value": "yes",
+    "quote": "there is a public instance of the `bore` server running at `bore.pub`",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md"
+   },
+   "works-behind-nat": {
+    "value": "yes",
+    "quote": "bypassing standard NAT connection firewalls",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md"
+   },
+   "client-authentication": {
+    "value": "yes",
+    "quote": "you can optionally require a _secret_ to prevent the server from being used by others",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md"
+   },
+   "chosen-public-ports": {
+    "value": "yes",
+    "quote": "pass in a `--port` option to pick a specific port on the remote",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md"
+   },
+   "forwards-to-other-hosts": {
+    "value": "yes",
+    "quote": "allows you to expose a different host on your local area network",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "detailed usage for the `bore` CLI command.",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "We also publish versioned Docker images for each release.",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "just run a single binary for the client and server.",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "These are available on the [releases page] for macOS, Windows, and Linux.",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md"
+   },
+   "environment-variable-settings": {
+    "value": "yes",
+    "quote": "`bore` will also attempt to read from the `BORE_SECRET` environment variable.",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md"
+   },
+   "choice-of-tunnel-server": {
+    "value": "yes",
+    "quote": "`--to` option, which specifies the address of the remote server.",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md"
+   },
+   "port-restrictions": {
+    "value": "yes",
+    "quote": "--min-port Minimum accepted TCP port number",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md"
+   },
+   "udp-tunnels": {
+    "value": "no",
+    "quote": "That's all it does: no more, and no less.",
+    "source": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md",
+    "second_check": true
+   }
+  },
+  "openziti/zrok": {
+   "public-web-address": {
+    "value": "yes",
+    "quote": "Instantly make local web apps accessible over the internet",
+    "source": "https://github.com/openziti/zrok/blob/0cd93b9d08b233deffc04f32deeba57bb3edd440/README.md"
+   },
+   "tcp-tunnels": {
+    "value": "yes",
+    "quote": "Share TCP/UDP services securely with other zrok users",
+    "source": "https://github.com/openziti/zrok/blob/0cd93b9d08b233deffc04f32deeba57bb3edd440/README.md"
+   },
+   "udp-tunnels": {
+    "value": "yes",
+    "quote": "Share TCP/UDP services securely with other zrok users",
+    "source": "https://github.com/openziti/zrok/blob/0cd93b9d08b233deffc04f32deeba57bb3edd440/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Self-Hostable**: Run your own zrok service instance",
+    "source": "https://github.com/openziti/zrok/blob/0cd93b9d08b233deffc04f32deeba57bb3edd440/README.md"
+   },
+   "hosted-service": {
+    "value": "yes",
+    "quote": "use the free [zrok.io service]",
+    "source": "https://github.com/openziti/zrok/blob/0cd93b9d08b233deffc04f32deeba57bb3edd440/README.md"
+   },
+   "works-behind-nat": {
+    "value": "yes",
+    "quote": "Works from behind firewalls and NAT",
+    "source": "https://github.com/openziti/zrok/blob/0cd93b9d08b233deffc04f32deeba57bb3edd440/README.md"
+   },
+   "private-tunnels": {
+    "value": "yes",
+    "quote": "Share TCP/UDP services securely with other zrok users—no public internet exposure.",
+    "source": "https://github.com/openziti/zrok/blob/0cd93b9d08b233deffc04f32deeba57bb3edd440/README.md"
+   },
+   "encrypted-tunnel-traffic": {
+    "value": "yes",
+    "quote": "All traffic is encrypted, even from zrok servers",
+    "source": "https://github.com/openziti/zrok/blob/0cd93b9d08b233deffc04f32deeba57bb3edd440/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "zrok share public localhost:8080",
+    "source": "https://github.com/openziti/zrok/blob/0cd93b9d08b233deffc04f32deeba57bb3edd440/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "Single binary contains everything you need",
+    "source": "https://github.com/openziti/zrok/blob/0cd93b9d08b233deffc04f32deeba57bb3edd440/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "Windows, macOS, Linux, and Raspberry Pi",
+    "source": "https://github.com/openziti/zrok/blob/0cd93b9d08b233deffc04f32deeba57bb3edd440/README.md"
+   },
+   "developer-libraries": {
+    "value": "yes",
+    "quote": "Embed zrok sharing into your applications with our Go SDK",
+    "source": "https://github.com/openziti/zrok/blob/0cd93b9d08b233deffc04f32deeba57bb3edd440/README.md"
+   },
+   "peer-to-peer-connections": {
+    "value": "yes",
+    "quote": "Direct connections between users when possible",
+    "source": "https://github.com/openziti/zrok/blob/0cd93b9d08b233deffc04f32deeba57bb3edd440/README.md"
+   },
+   "file-sharing": {
+    "value": "yes",
+    "quote": "Turn any folder into a shareable network drive",
+    "source": "https://github.com/openziti/zrok/blob/0cd93b9d08b233deffc04f32deeba57bb3edd440/README.md"
+   }
+  },
+  "antoniomika/sish": {
+   "public-web-address": {
+    "value": "yes",
+    "quote": "This creates a public URL for your local app running on port `8080`.",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "tcp-tunnels": {
+    "value": "yes",
+    "quote": "Expose a TCP service to a fixed or random external port",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Designed for production-grade self-hosting",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "hosted-service": {
+    "value": "yes",
+    "quote": "### 1) Try the managed service",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "choose-your-subdomain": {
+    "value": "yes",
+    "quote": "Your app at `localhost:8080` becomes available at `https://myapp.tuns.sh`.",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "client-authentication": {
+    "value": "yes",
+    "quote": "Key and password authentication with dynamic key reloading",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "private-tunnels": {
+    "value": "yes",
+    "quote": "Create private TCP aliases that are only reachable through authenticated SSH",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "ssh-access": {
+    "value": "yes",
+    "quote": "`localhost:22` is available at `tuns.sh:2222`",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "chosen-public-ports": {
+    "value": "yes",
+    "quote": "Expose a TCP service to a fixed or random external port",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "websocket-traffic": {
+    "value": "yes",
+    "quote": "HTTP(S), WS(S), TCP forwarding, and multiplexing",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "custom-request-routing": {
+    "value": "yes",
+    "quote": "Route TLS traffic by SNI to multiple backends without terminating TLS",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "own-tls-certificates": {
+    "value": "yes",
+    "quote": "--https-certificate-directory=/ssl",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "encrypted-tunnel-traffic": {
+    "value": "yes",
+    "quote": "Open source SSH tunneling for HTTP(S), WS(S), TCP, aliases, and SNI.",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "Users connect with commands they already know",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "Docker and binary releases",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "changes-without-restart": {
+    "value": "yes",
+    "quote": "Key and password authentication with dynamic key reloading",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "choice-of-tunnel-server": {
+    "value": "yes",
+    "quote": "ssh -p 2222 -R 80:localhost:8080 example.com",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "load-balancing": {
+    "value": "yes",
+    "quote": "Optional load balancing modes for HTTP/TCP/SNI aliases",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   },
+   "request-inspector": {
+    "value": "yes",
+    "quote": "Service console support for inspecting forwarded requests",
+    "source": "https://github.com/antoniomika/sish/blob/79134c22eb2cf2fe09514221790d9ea91455443a/README.md"
+   }
+  },
+  "andydunstall/piko": {
+   "tcp-tunnels": {
+    "value": "yes",
+    "quote": "Piko supports proxying TCP traffic",
+    "source": "https://github.com/andydunstall/piko/blob/558223199257e23cdce533cf21477446228caebe/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Piko is built to be simple to host on Kubernetes.",
+    "source": "https://github.com/andydunstall/piko/blob/558223199257e23cdce533cf21477446228caebe/README.md"
+   },
+   "works-behind-nat": {
+    "value": "yes",
+    "quote": "your services may run anywhere without requiring a public route",
+    "source": "https://github.com/andydunstall/piko/blob/558223199257e23cdce533cf21477446228caebe/README.md"
+   },
+   "client-authentication": {
+    "value": "yes",
+    "quote": "Piko forward can also authenticate with the server and forward connections via TLS.",
+    "source": "https://github.com/andydunstall/piko/blob/558223199257e23cdce533cf21477446228caebe/README.md"
+   },
+   "custom-request-routing": {
+    "value": "yes",
+    "quote": "Incoming HTTP(S) requests identify the target endpoint to connect to using either the `Host` header or `x-piko-endpoint` header.",
+    "source": "https://github.com/andydunstall/piko/blob/558223199257e23cdce533cf21477446228caebe/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "$ piko agent http my-endpoint 3000",
+    "source": "https://github.com/andydunstall/piko/blob/558223199257e23cdce533cf21477446228caebe/README.md"
+   },
+   "automatic-reconnection": {
+    "value": "yes",
+    "quote": "the upstream listener will reconnect to another node",
+    "source": "https://github.com/andydunstall/piko/blob/558223199257e23cdce533cf21477446228caebe/README.md"
+   },
+   "load-balancing": {
+    "value": "yes",
+    "quote": "requests are load balanced among the available upstreams.",
+    "source": "https://github.com/andydunstall/piko/blob/558223199257e23cdce533cf21477446228caebe/README.md"
+   },
+   "redundant-servers-or-connectors": {
+    "value": "yes",
+    "quote": "running as a cluster of nodes for fault tolerance, horizontal scaling and zero-downtime deployments",
+    "source": "https://github.com/andydunstall/piko/blob/558223199257e23cdce533cf21477446228caebe/README.md"
+   },
+   "access-logs": {
+    "value": "yes",
+    "quote": "Piko also has a Prometheus endpoint, access logging, and status API",
+    "source": "https://github.com/andydunstall/piko/blob/558223199257e23cdce533cf21477446228caebe/README.md"
+   },
+   "usage-metrics": {
+    "value": "yes",
+    "quote": "Piko also has a Prometheus endpoint, access logging, and status API",
+    "source": "https://github.com/andydunstall/piko/blob/558223199257e23cdce533cf21477446228caebe/README.md"
+   },
+   "programmatic-api": {
+    "value": "yes",
+    "quote": "access logging, and status API so you can monitor your deployment",
+    "source": "https://github.com/andydunstall/piko/blob/558223199257e23cdce533cf21477446228caebe/README.md"
+   },
+   "developer-libraries": {
+    "value": "yes",
+    "quote": "You can also use the [Go SDK] to listen directly from your application",
+    "source": "https://github.com/andydunstall/piko/blob/558223199257e23cdce533cf21477446228caebe/README.md"
+   }
+  },
+  "VaalaCat/frp-panel": {
+   "public-web-address": {
+    "value": "yes",
+    "quote": "Publish an internal website or TCP/UDP service over a tunnel.",
+    "source": "https://github.com/VaalaCat/frp-panel/blob/0faaaca4f46d94e900f3038943a48bb273f5a896/README.md"
+   },
+   "tcp-tunnels": {
+    "value": "yes",
+    "quote": "Publish an internal website or TCP/UDP service over a tunnel.",
+    "source": "https://github.com/VaalaCat/frp-panel/blob/0faaaca4f46d94e900f3038943a48bb273f5a896/README.md"
+   },
+   "udp-tunnels": {
+    "value": "yes",
+    "quote": "Publish an internal website or TCP/UDP service over a tunnel.",
+    "source": "https://github.com/VaalaCat/frp-panel/blob/0faaaca4f46d94e900f3038943a48bb273f5a896/README.md"
+   },
+   "works-behind-nat": {
+    "value": "yes",
+    "quote": "Manage NAT traversal with frp, WireGuard mesh networking",
+    "source": "https://github.com/VaalaCat/frp-panel/blob/0faaaca4f46d94e900f3038943a48bb273f5a896/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Configure and monitor tunnels in the console.",
+    "source": "https://github.com/VaalaCat/frp-panel/blob/0faaaca4f46d94e900f3038943a48bb273f5a896/README.md"
+   },
+   "programmatic-api": {
+    "value": "yes",
+    "quote": "It serves the web console and HTTP API on port `9881` by default",
+    "source": "https://github.com/VaalaCat/frp-panel/blob/0faaaca4f46d94e900f3038943a48bb273f5a896/README.md"
+   },
+   "private-mesh-or-vpn": {
+    "value": "yes",
+    "quote": "Connect devices on different networks over an encrypted mesh",
+    "source": "https://github.com/VaalaCat/frp-panel/blob/0faaaca4f46d94e900f3038943a48bb273f5a896/README.md"
+   },
+   "encrypted-tunnel-traffic": {
+    "value": "yes",
+    "quote": "over an encrypted mesh with optional multi-hop relays and subnet routes",
+    "source": "https://github.com/VaalaCat/frp-panel/blob/0faaaca4f46d94e900f3038943a48bb273f5a896/README.md"
+   },
+   "plugins-or-custom-functions": {
+    "value": "yes",
+    "quote": "Run JavaScript functions on selected nodes and publish them as services",
+    "source": "https://github.com/VaalaCat/frp-panel/blob/0faaaca4f46d94e900f3038943a48bb273f5a896/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "Run `frp-panel agent` on each managed device",
+    "source": "https://github.com/VaalaCat/frp-panel/blob/0faaaca4f46d94e900f3038943a48bb273f5a896/README.md"
+   }
+  },
+  "tuanngocptn/nport": {
+   "public-web-address": {
+    "value": "yes",
+    "quote": "A public HTTPS URL for your local port, served from Cloudflare's network.",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "hosted-service": {
+    "value": "yes",
+    "quote": "A public HTTPS URL for your local port, served from Cloudflare's network.",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Deploy the backend to your own Cloudflare account and domain.",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "choose-your-subdomain": {
+    "value": "yes",
+    "quote": "Pick `myapp.nport.link`, or get a random one.",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "automatic-https": {
+    "value": "yes",
+    "quote": "**HTTPS by default.** TLS ends at Cloudflare's edge.",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "works-without-signup": {
+    "value": "yes",
+    "quote": "**No signup.** No account, no API key, no dashboard.",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "request-inspector": {
+    "value": "yes",
+    "quote": "The app shows each request and response as it arrives.",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "websocket-traffic": {
+    "value": "yes",
+    "quote": "WebSocket and Server-Sent Events work.",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "forwards-to-other-hosts": {
+    "value": "yes",
+    "quote": "forward to another machine on your network",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "There is a CLI too.",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "graphical-client-app": {
+    "value": "yes",
+    "quote": "The desktop app is the easiest way to use NPort.",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "Written in Rust. Nothing to download at runtime, no `cloudflared` to install.",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "**macOS, Windows and Linux**, on Apple silicon, Intel and ARM.",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "Read **`~/.nport/config.toml`**",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/docs/FEATURES.md"
+   },
+   "choice-of-tunnel-server": {
+    "value": "yes",
+    "quote": "Automatic node choice with a manual pin — CLI `--node`",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/docs/FEATURES.md"
+   },
+   "automatic-reconnection": {
+    "value": "yes",
+    "quote": "Reconnect on network change / laptop wake without dropping the subdomain — **built in 2b**",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/docs/FEATURES.md"
+   },
+   "multiple-tunnels-at-once": {
+    "value": "yes",
+    "quote": "**Three tunnels at once.** Your app, a webhook receiver and a preview, side by side.",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "quic-or-kcp-transport": {
+    "value": "yes",
+    "quote": "tunnel lifecycle and the connector protocol | Rust, quinn, Cap'n Proto",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "programmatic-api": {
+    "value": "yes",
+    "quote": "the API contract and error codes",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "ai-tool-integration": {
+    "value": "yes",
+    "quote": "`nport --mcp` lets Claude, Cursor or any MCP client open a tunnel for you.",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md"
+   },
+   "password-protected-web-access": {
+    "value": "no",
+    "quote": "Basic auth option (username/password at the edge) — **deferred**",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/docs/FEATURES.md",
+    "second_check": true
+   },
+   "web-dashboard": {
+    "value": "no",
+    "quote": "No account, no API key, no dashboard.",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/README.md",
+    "second_check": true
+   },
+   "redundant-servers-or-connectors": {
+    "value": "no",
+    "quote": "- [ ] Failover when the chosen node dies mid-session",
+    "source": "https://github.com/tuanngocptn/nport/blob/c6326a77bbb9c4f438c928416ef05b54da362b5d/docs/FEATURES.md",
+    "second_check": true
+   }
+  },
+  "vitobotta/docker-tunnel": {
+   "public-web-address": {
+    "value": "yes",
+    "quote": "It exposes a web app running locally on a development machine to the Internet",
+    "source": "https://github.com/vitobotta/docker-tunnel/blob/73fc84952923ff6a0a380af6c17b6db188d16b0a/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "This is a Docker-based, self hosted alternative to [Ngrok]",
+    "source": "https://github.com/vitobotta/docker-tunnel/blob/73fc84952923ff6a0a380af6c17b6db188d16b0a/README.md"
+   },
+   "encrypted-tunnel-traffic": {
+    "value": "yes",
+    "quote": "using a secure SSH reverse tunnel to a server",
+    "source": "https://github.com/vitobotta/docker-tunnel/blob/73fc84952923ff6a0a380af6c17b6db188d16b0a/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "This is a Docker-based, self hosted alternative to [Ngrok]",
+    "source": "https://github.com/vitobotta/docker-tunnel/blob/73fc84952923ff6a0a380af6c17b6db188d16b0a/README.md"
+   },
+   "chosen-public-ports": {
+    "value": "yes",
+    "quote": "a mapping between a port exposed to the Internet (let's call it port A)",
+    "source": "https://github.com/vitobotta/docker-tunnel/blob/73fc84952923ff6a0a380af6c17b6db188d16b0a/README.md"
+   },
+   "forwards-to-other-hosts": {
+    "value": "yes",
+    "quote": "can be configured if requests should be forwarded to a specific IP",
+    "source": "https://github.com/vitobotta/docker-tunnel/blob/73fc84952923ff6a0a380af6c17b6db188d16b0a/README.md"
+   },
+   "environment-variable-settings": {
+    "value": "yes",
+    "quote": "Each value in the `PORTS` environment variable is a mapping",
+    "source": "https://github.com/vitobotta/docker-tunnel/blob/73fc84952923ff6a0a380af6c17b6db188d16b0a/README.md"
+   },
+   "multiple-tunnels-at-once": {
+    "value": "yes",
+    "quote": "expose your app, two containers are required. Firstly, on a server exposed",
+    "source": "https://github.com/vitobotta/docker-tunnel/blob/73fc84952923ff6a0a380af6c17b6db188d16b0a/README.md"
+   },
+   "local-https-targets": {
+    "value": "yes",
+    "quote": "the app is also listening to the ports 80 and 443 on your dev machine",
+    "source": "https://github.com/vitobotta/docker-tunnel/blob/73fc84952923ff6a0a380af6c17b6db188d16b0a/README.md"
+   }
+  },
+  "bonaysoft/rslocal": {
+   "public-web-address": {
+    "value": "yes",
+    "quote": "Rslocal is like ngrok built in Rust, it builds a tunnel to localhost.",
+    "source": "https://github.com/bonaysoft/rslocal/blob/23480332a022e5fa39d22a35b45ccd0b17202399/README.md"
+   },
+   "tcp-tunnels": {
+    "value": "yes",
+    "quote": "- [x] support tcp",
+    "source": "https://github.com/bonaysoft/rslocal/blob/23480332a022e5fa39d22a35b45ccd0b17202399/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Server program that receives external requests and forwards them to `rslocal`",
+    "source": "https://github.com/bonaysoft/rslocal/blob/23480332a022e5fa39d22a35b45ccd0b17202399/README.md"
+   },
+   "hosted-service": {
+    "value": "yes",
+    "quote": "### Cloud-service Visit [localtest.rs]",
+    "source": "https://github.com/bonaysoft/rslocal/blob/23480332a022e5fa39d22a35b45ccd0b17202399/README.md"
+   },
+   "custom-domains": {
+    "value": "yes",
+    "quote": "default_domain = \"example.com\"",
+    "source": "https://github.com/bonaysoft/rslocal/blob/23480332a022e5fa39d22a35b45ccd0b17202399/README.md"
+   },
+   "choose-your-subdomain": {
+    "value": "yes",
+    "quote": "rslocal http 8000 --subdomain test",
+    "source": "https://github.com/bonaysoft/rslocal/blob/23480332a022e5fa39d22a35b45ccd0b17202399/README.md"
+   },
+   "client-authentication": {
+    "value": "yes",
+    "quote": "- [x] support token login",
+    "source": "https://github.com/bonaysoft/rslocal/blob/23480332a022e5fa39d22a35b45ccd0b17202399/README.md"
+   },
+   "port-restrictions": {
+    "value": "yes",
+    "quote": "allow_ports = \"18000-19000\"",
+    "source": "https://github.com/bonaysoft/rslocal/blob/23480332a022e5fa39d22a35b45ccd0b17202399/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "A client program that runs locally to receive server requests and forward them",
+    "source": "https://github.com/bonaysoft/rslocal/blob/23480332a022e5fa39d22a35b45ccd0b17202399/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "docker run -it -p 8422:8422 -p 8423:8423 -v /etc/rslocal:/etc/rslocal saltbo/rslocald",
+    "source": "https://github.com/bonaysoft/rslocal/blob/23480332a022e5fa39d22a35b45ccd0b17202399/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "The `rslocald.toml` file is required for `rslocald`.",
+    "source": "https://github.com/bonaysoft/rslocal/blob/23480332a022e5fa39d22a35b45ccd0b17202399/README.md"
+   },
+   "udp-tunnels": {
+    "value": "no",
+    "quote": "- [ ] support udp",
+    "source": "https://github.com/bonaysoft/rslocal/blob/23480332a022e5fa39d22a35b45ccd0b17202399/README.md",
+    "second_check": true
+   },
+   "single-sign-on": {
+    "value": "no",
+    "quote": "- [ ] support oidc login",
+    "source": "https://github.com/bonaysoft/rslocal/blob/23480332a022e5fa39d22a35b45ccd0b17202399/README.md",
+    "second_check": true
+   },
+   "automatic-reconnection": {
+    "value": "no",
+    "quote": "- [ ] disconnection reconnect",
+    "source": "https://github.com/bonaysoft/rslocal/blob/23480332a022e5fa39d22a35b45ccd0b17202399/README.md",
+    "second_check": true
+   },
+   "access-logs": {
+    "value": "no",
+    "quote": "- [ ] access log for client",
+    "source": "https://github.com/bonaysoft/rslocal/blob/23480332a022e5fa39d22a35b45ccd0b17202399/README.md",
+    "second_check": true
+   }
+  },
+  "AkinoKaede/asport": {
+   "udp-tunnels": {
+    "value": "yes",
+    "quote": "ASPORT uses QUIC's unidirectional stream and unreliable datagram to forward UDP packets",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Binary. A simple ASPORT server implementation as a reference.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "quic-or-kcp-transport": {
+    "value": "yes",
+    "quote": "A quick and secure reverse tunnel based on QUIC.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "encrypted-tunnel-traffic": {
+    "value": "yes",
+    "quote": "ASPORT uses QUIC as its transport layer, which uses TLS 1.3 for encryption.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "firewall-evading-transports": {
+    "value": "yes",
+    "quote": "You can bypass some DPI and probing by setting some options in configuration.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "passes-visitor-ip-address": {
+    "value": "yes",
+    "quote": "[PROXY protocol] support in Client.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "bandwidth-or-tcp-tuning": {
+    "value": "yes",
+    "quote": "User-space congestion control. You can use BBR on any platform",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "command-line-client": {
+    "value": "yes",
+    "quote": "Shared utilities (config parsing, CLI helpers, Noise/TLS helpers) reused by the client and server.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "by setting some options in configuration.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "developer-libraries": {
+    "value": "yes",
+    "quote": "Library. A wrapper around [quinn] to provide functions of ASPORT.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "web-dashboard": {
+    "value": "no",
+    "quote": "- [ ] Web console for `asport-server`.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md",
+    "second_check": true
+   }
+  },
+  "deco-cx/warp": {
+   "public-web-address": {
+    "value": "yes",
+    "quote": "allows your locally running HTTP(s) servers to have a public URL",
+    "source": "https://github.com/deco-cx/warp/blob/fa89eb0ae07249fe8130284e441dcf30f4bccbbb/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "serving as an easy-to-self-host alternative to services like `ngrok`.",
+    "source": "https://github.com/deco-cx/warp/blob/fa89eb0ae07249fe8130284e441dcf30f4bccbbb/README.md"
+   },
+   "custom-domains": {
+    "value": "yes",
+    "quote": "`domain`: The domain name that will be used to access your localhost service.",
+    "source": "https://github.com/deco-cx/warp/blob/fa89eb0ae07249fe8130284e441dcf30f4bccbbb/README.md"
+   },
+   "works-behind-nat": {
+    "value": "yes",
+    "quote": "connect a given HTTP endpoint running on a local or non-public network.",
+    "source": "https://github.com/deco-cx/warp/blob/fa89eb0ae07249fe8130284e441dcf30f4bccbbb/README.md"
+   },
+   "client-authentication": {
+    "value": "yes",
+    "quote": "`apiKeys`: An array of API keys used for client authentication.",
+    "source": "https://github.com/deco-cx/warp/blob/fa89eb0ae07249fe8130284e441dcf30f4bccbbb/README.md"
+   },
+   "developer-libraries": {
+    "value": "yes",
+    "quote": "import the `connect` function from the Warp package and call it with the appropriate configuration.",
+    "source": "https://github.com/deco-cx/warp/blob/fa89eb0ae07249fe8130284e441dcf30f4bccbbb/README.md"
+   }
+  }
+ }
+}

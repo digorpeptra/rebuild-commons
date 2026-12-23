@@ -1,0 +1,1765 @@
+{
+ "software": "Zendesk",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "email-support",
+   "name": "Email support",
+   "group": "Channels"
+  },
+  {
+   "id": "shared-team-inbox",
+   "name": "Shared team inbox",
+   "group": "Inbox and tickets"
+  },
+  {
+   "id": "website-live-chat",
+   "name": "Website live chat",
+   "group": "Channels"
+  },
+  {
+   "id": "help-center",
+   "name": "Help center",
+   "group": "Self-service and customers"
+  },
+  {
+   "id": "workflow-automation",
+   "name": "Workflow automation",
+   "group": "Automation"
+  },
+  {
+   "id": "saved-replies",
+   "name": "Saved replies",
+   "group": "Inbox and tickets"
+  },
+  {
+   "id": "automatic-ticket-assignment",
+   "name": "Automatic ticket assignment",
+   "group": "Automation"
+  },
+  {
+   "id": "sla-tracking",
+   "name": "SLA tracking",
+   "group": "Automation"
+  },
+  {
+   "id": "import-from-other-helpdesks",
+   "name": "Import from other helpdesks",
+   "group": "Hosting and integrations"
+  },
+  {
+   "id": "support-reports",
+   "name": "Support reports",
+   "group": "Admin and reporting"
+  },
+  {
+   "id": "ai-answers-customers",
+   "name": "AI answers customers",
+   "group": "AI"
+  },
+  {
+   "id": "ai-handoff-to-humans",
+   "name": "AI handoff to humans",
+   "group": "AI"
+  },
+  {
+   "id": "ai-agent-assist",
+   "name": "AI agent assist",
+   "group": "AI"
+  },
+  {
+   "id": "customer-portal",
+   "name": "Customer portal",
+   "group": "Self-service and customers"
+  },
+  {
+   "id": "all-channel-inbox",
+   "name": "All-channel inbox",
+   "group": "Channels"
+  },
+  {
+   "id": "messaging-app-channels",
+   "name": "Messaging app channels",
+   "group": "Channels"
+  },
+  {
+   "id": "social-media-channels",
+   "name": "Social media channels",
+   "group": "Channels"
+  },
+  {
+   "id": "phone-support",
+   "name": "Phone support",
+   "group": "Channels"
+  },
+  {
+   "id": "web-contact-forms",
+   "name": "Web contact forms",
+   "group": "Channels"
+  },
+  {
+   "id": "self-hosting",
+   "name": "Self-hosting",
+   "group": "Hosting and integrations"
+  },
+  {
+   "id": "vendor-cloud-hosting",
+   "name": "Vendor cloud hosting",
+   "group": "Hosting and integrations"
+  },
+  {
+   "id": "satisfaction-surveys",
+   "name": "Satisfaction surveys",
+   "group": "Self-service and customers"
+  },
+  {
+   "id": "internal-team-notes",
+   "name": "Internal team notes",
+   "group": "Inbox and tickets"
+  },
+  {
+   "id": "ticket-tags",
+   "name": "Ticket tags",
+   "group": "Inbox and tickets"
+  },
+  {
+   "id": "custom-data-fields",
+   "name": "Custom data fields",
+   "group": "Inbox and tickets"
+  },
+  {
+   "id": "custom-views",
+   "name": "Custom views",
+   "group": "Inbox and tickets"
+  },
+  {
+   "id": "ticket-search",
+   "name": "Ticket search",
+   "group": "Inbox and tickets"
+  },
+  {
+   "id": "ticket-merging",
+   "name": "Ticket merging",
+   "group": "Inbox and tickets"
+  },
+  {
+   "id": "agent-collision-detection",
+   "name": "Agent collision detection",
+   "group": "Inbox and tickets"
+  },
+  {
+   "id": "ticket-status-controls",
+   "name": "Ticket status controls",
+   "group": "Inbox and tickets"
+  },
+  {
+   "id": "customer-profiles",
+   "name": "Customer profiles",
+   "group": "Self-service and customers"
+  },
+  {
+   "id": "business-hours-replies",
+   "name": "Business hours replies",
+   "group": "Automation"
+  },
+  {
+   "id": "agent-teams",
+   "name": "Agent teams",
+   "group": "Admin and reporting"
+  },
+  {
+   "id": "role-permissions",
+   "name": "Role permissions",
+   "group": "Admin and reporting"
+  },
+  {
+   "id": "single-sign-on",
+   "name": "Single sign-on",
+   "group": "Admin and reporting"
+  },
+  {
+   "id": "audit-log",
+   "name": "Audit log",
+   "group": "Admin and reporting"
+  },
+  {
+   "id": "developer-api",
+   "name": "Developer API",
+   "group": "Hosting and integrations"
+  },
+  {
+   "id": "third-party-integrations",
+   "name": "Third-party integrations",
+   "group": "Hosting and integrations"
+  },
+  {
+   "id": "online-store-integrations",
+   "name": "Online store integrations",
+   "group": "Hosting and integrations"
+  },
+  {
+   "id": "issue-tracker-integrations",
+   "name": "Issue tracker integrations",
+   "group": "Hosting and integrations"
+  },
+  {
+   "id": "mobile-app",
+   "name": "Mobile app",
+   "group": "Hosting and integrations"
+  },
+  {
+   "id": "multilingual-support",
+   "name": "Multilingual support",
+   "group": "Self-service and customers"
+  },
+  {
+   "id": "message-translation",
+   "name": "Message translation",
+   "group": "AI"
+  },
+  {
+   "id": "agent-notifications",
+   "name": "Agent notifications",
+   "group": "Inbox and tickets"
+  },
+  {
+   "id": "unlimited-agents",
+   "name": "Unlimited agents",
+   "group": "Admin and reporting"
+  },
+  {
+   "id": "custom-branding",
+   "name": "Custom branding",
+   "group": "Self-service and customers"
+  },
+  {
+   "id": "proactive-campaigns",
+   "name": "Proactive campaigns",
+   "group": "Channels"
+  },
+  {
+   "id": "chatbot-flow-builder",
+   "name": "Chatbot flow builder",
+   "group": "Automation"
+  },
+  {
+   "id": "ai-knowledge-ingestion",
+   "name": "AI knowledge ingestion",
+   "group": "AI"
+  },
+  {
+   "id": "ai-takes-actions",
+   "name": "AI takes actions",
+   "group": "AI"
+  },
+  {
+   "id": "own-ai-key",
+   "name": "Own AI key",
+   "group": "AI"
+  },
+  {
+   "id": "mcp-support",
+   "name": "MCP support",
+   "group": "AI"
+  },
+  {
+   "id": "docker-deployment",
+   "name": "Docker deployment",
+   "group": "Hosting and integrations"
+  },
+  {
+   "id": "other-install-options",
+   "name": "Other install options",
+   "group": "Hosting and integrations"
+  },
+  {
+   "id": "security-safeguards",
+   "name": "Security safeguards",
+   "group": "Admin and reporting"
+  },
+  {
+   "id": "keyboard-friendly-interface",
+   "name": "Keyboard-friendly interface",
+   "group": "Inbox and tickets"
+  },
+  {
+   "id": "file-attachments",
+   "name": "File attachments",
+   "group": "Inbox and tickets"
+  },
+  {
+   "id": "feedback-voting-boards",
+   "name": "Feedback voting boards",
+   "group": "Self-service and customers"
+  },
+  {
+   "id": "embeddable-sdks",
+   "name": "Embeddable SDKs",
+   "group": "Hosting and integrations"
+  }
+ ],
+ "answers": {
+  "chatwoot/chatwoot": {
+   "email-support": {
+    "value": "yes",
+    "quote": "It supports live chat on your website, email, Facebook, Instagram, Twitter, WhatsApp",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "shared-team-inbox": {
+    "value": "yes",
+    "quote": "Chatwoot centralizes all customer conversations into one powerful inbox",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "website-live-chat": {
+    "value": "yes",
+    "quote": "It supports live chat on your website",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "help-center": {
+    "value": "yes",
+    "quote": "Publish help articles, FAQs, and guides through the built-in Help Center Portal.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "workflow-automation": {
+    "value": "yes",
+    "quote": "Teams and Automation tools for scaling support workflows.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "saved-replies": {
+    "value": "yes",
+    "quote": "Canned Responses to reply faster to frequently asked questions.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "automatic-ticket-assignment": {
+    "value": "yes",
+    "quote": "Auto-Assignment to route conversations based on agent availability.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "support-reports": {
+    "value": "yes",
+    "quote": "Conversation, Agent, Inbox, Label, and Team Reports for operational visibility.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "ai-answers-customers": {
+    "value": "yes",
+    "quote": "Captain helps automate responses, handle common queries, and reduce agent workload",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "all-channel-inbox": {
+    "value": "yes",
+    "quote": "Chatwoot centralizes all customer conversations into one powerful inbox, no matter where your customers reach out from.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "messaging-app-channels": {
+    "value": "yes",
+    "quote": "Facebook, Instagram, Twitter, WhatsApp, Telegram, Line, SMS etc.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "social-media-channels": {
+    "value": "yes",
+    "quote": "email, Facebook, Instagram, Twitter, WhatsApp, Telegram",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "web-contact-forms": {
+    "value": "yes",
+    "quote": "Pre-Chat Forms to collect user information before starting conversations.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "open-source, and self-hosted customer support platform",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "satisfaction-surveys": {
+    "value": "yes",
+    "quote": "CSAT Reports to measure customer satisfaction.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "internal-team-notes": {
+    "value": "yes",
+    "quote": "Private Notes and @mentions for internal team discussions.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "ticket-tags": {
+    "value": "yes",
+    "quote": "Labels to organize and categorize conversations.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "custom-data-fields": {
+    "value": "yes",
+    "quote": "Custom Attributes for storing additional customer data.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "custom-views": {
+    "value": "yes",
+    "quote": "Custom Views and Filters for better inbox organization.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "customer-profiles": {
+    "value": "yes",
+    "quote": "Contact Management with profiles and interaction history.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "business-hours-replies": {
+    "value": "yes",
+    "quote": "Business Hours and Auto-Responders to manage response expectations.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "agent-teams": {
+    "value": "yes",
+    "quote": "Teams and Automation tools for scaling support workflows.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "Slack Integration to manage conversations directly from Slack.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "online-store-integrations": {
+    "value": "yes",
+    "quote": "Shopify Integration to view and manage customer orders right within Chatwoot.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "issue-tracker-integrations": {
+    "value": "yes",
+    "quote": "Create and manage Linear tickets within Chatwoot.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "translation process for Chatwoot web and mobile app is managed",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "multilingual-support": {
+    "value": "yes",
+    "quote": "Multi-lingual Support to serve customers in multiple languages.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "message-translation": {
+    "value": "yes",
+    "quote": "Use Google Translate to translate messages from your customers in realtime.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "proactive-campaigns": {
+    "value": "yes",
+    "quote": "Campaigns to proactively engage customers.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "chatbot-flow-builder": {
+    "value": "yes",
+    "quote": "Dialogflow Integration for chatbot automation.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "other-install-options": {
+    "value": "yes",
+    "quote": "Chatwoot now supports 1-Click deployment to DigitalOcean as a kubernetes app.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   },
+   "keyboard-friendly-interface": {
+    "value": "yes",
+    "quote": "Keyboard Shortcuts and a Command Bar for quick navigation.",
+    "source": "https://github.com/chatwoot/chatwoot/blob/be0edf5b330654f1ecbd9354f9a307a9e223398d/README.md"
+   }
+  },
+  "uvdesk/community-skeleton": {
+   "email-support": {
+    "value": "yes",
+    "quote": "Convert and get all your emails to support tickets on UVDesk",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "help-center": {
+    "value": "yes",
+    "quote": "A powerful knowledge base and FAQ system—organize content by articles, categories, and folders.",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "workflow-automation": {
+    "value": "yes",
+    "quote": "Adds support for workflows and prepared responses to automate any specific operations",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "saved-replies": {
+    "value": "yes",
+    "quote": "Saved Replies – Quickly respond to frequent questions.",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "customer-portal": {
+    "value": "yes",
+    "quote": "support center portal to enable users to easily interact with the support staff",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "configure your helpdesk installation using either of the following ways",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "internal-team-notes": {
+    "value": "yes",
+    "quote": "Notes for agents.",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "ticket-tags": {
+    "value": "yes",
+    "quote": "Ticket types, Multiple Tags.",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "ticket-search": {
+    "value": "yes",
+    "quote": "Filter tickets by status, ID, agent, customer, and more.",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "agent-teams": {
+    "value": "yes",
+    "quote": "Unlimited agents, groups, teams, customers, tickets, and more.",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "role-permissions": {
+    "value": "yes",
+    "quote": "Agent Privileges",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "[API Bundle][16] and [Documentation][25]",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "Introduces support for third-party package integration and development",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "multilingual-support": {
+    "value": "yes",
+    "quote": "[Translation Support (Multilingual)][32]",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "agent-notifications": {
+    "value": "yes",
+    "quote": "Email Notification.",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "unlimited-agents": {
+    "value": "yes",
+    "quote": "Unlimited agents, groups, teams, customers, tickets, and more.",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "custom-branding": {
+    "value": "yes",
+    "quote": "Custom branding.",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "Get started with Uvdesk now by using docker persistent container",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "other-install-options": {
+    "value": "yes",
+    "quote": "using our pre-configured Amazon Machine Image (AMI), available directly from the AWS Marketplace",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "security-safeguards": {
+    "value": "yes",
+    "quote": "reCAPTCHA option.",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "Supports multiple attachments.",
+    "source": "https://github.com/uvdesk/community-skeleton/blob/df893adaf7bd478af66f1d335af2dca8e26e7a31/README.md"
+   }
+  },
+  "zammad/zammad": {
+   "email-support": {
+    "value": "yes",
+    "quote": "streamline customer communication across channels like email, chat, telephone and social media.",
+    "source": "https://github.com/zammad/zammad/blob/f40876f289cea8fbab198e76ed56da8e196b898d/README.md"
+   },
+   "social-media-channels": {
+    "value": "yes",
+    "quote": "across channels like email, chat, telephone and social media.",
+    "source": "https://github.com/zammad/zammad/blob/f40876f289cea8fbab198e76ed56da8e196b898d/README.md"
+   },
+   "phone-support": {
+    "value": "yes",
+    "quote": "across channels like email, chat, telephone and social media.",
+    "source": "https://github.com/zammad/zammad/blob/f40876f289cea8fbab198e76ed56da8e196b898d/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Every DEB/RPM package and Docker image of Zammad",
+    "source": "https://github.com/zammad/zammad/blob/f40876f289cea8fbab198e76ed56da8e196b898d/README.md"
+   },
+   "vendor-cloud-hosting": {
+    "value": "yes",
+    "quote": "The easiest and often most cost-effective way to operate Zammad is [our cloud service]",
+    "source": "https://github.com/zammad/zammad/blob/f40876f289cea8fbab198e76ed56da8e196b898d/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "[REST API]",
+    "source": "https://github.com/zammad/zammad/blob/f40876f289cea8fbab198e76ed56da8e196b898d/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "Every DEB/RPM package and Docker image of Zammad",
+    "source": "https://github.com/zammad/zammad/blob/f40876f289cea8fbab198e76ed56da8e196b898d/README.md"
+   },
+   "other-install-options": {
+    "value": "yes",
+    "quote": "Helm chart for Kubernetes",
+    "source": "https://github.com/zammad/zammad/blob/f40876f289cea8fbab198e76ed56da8e196b898d/README.md"
+   },
+   "security-safeguards": {
+    "value": "yes",
+    "quote": "comes with a software bill of materials (SBOM)",
+    "source": "https://github.com/zammad/zammad/blob/f40876f289cea8fbab198e76ed56da8e196b898d/README.md"
+   }
+  },
+  "abhinavxd/libredesk": {
+   "email-support": {
+    "value": "yes",
+    "quote": "customer support software for email, live chat, and WhatsApp",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "shared-team-inbox": {
+    "value": "yes",
+    "quote": "Handle email, live chat, and WhatsApp conversations in one place.",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "website-live-chat": {
+    "value": "yes",
+    "quote": "Add a real-time chat widget to your website.",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "help-center": {
+    "value": "yes",
+    "quote": "Publish a searchable, multilingual knowledge base.",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "workflow-automation": {
+    "value": "yes",
+    "quote": "Tag, assign, and route conversations using rules you define.",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "saved-replies": {
+    "value": "yes",
+    "quote": "Send saved replies and apply conversation actions in one step.",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "automatic-ticket-assignment": {
+    "value": "yes",
+    "quote": "Distribute incoming conversations by agent capacity or your own criteria.",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "sla-tracking": {
+    "value": "yes",
+    "quote": "Set response targets and get notified about conversations at risk of breaching them.",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "support-reports": {
+    "value": "yes",
+    "quote": "track response times, resolution rates, and agent activity",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "ai-answers-customers": {
+    "value": "yes",
+    "quote": "Answer live chat questions using your knowledge base",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "ai-handoff-to-humans": {
+    "value": "yes",
+    "quote": "hand conversations to an agent when needed",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "ai-agent-assist": {
+    "value": "yes",
+    "quote": "Draft replies, summarize conversations, and find answers without leaving the inbox.",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "messaging-app-channels": {
+    "value": "yes",
+    "quote": "Connect a number through the Meta Cloud API.",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Open source, self-hosted customer support software",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "satisfaction-surveys": {
+    "value": "yes",
+    "quote": "Collect customer ratings and track response times",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "ticket-tags": {
+    "value": "yes",
+    "quote": "Use teams, tags, custom statuses, custom attributes, snoozing, and search.",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "custom-data-fields": {
+    "value": "yes",
+    "quote": "Use teams, tags, custom statuses, custom attributes, snoozing, and search.",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "ticket-search": {
+    "value": "yes",
+    "quote": "custom statuses, custom attributes, snoozing, and search",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "ticket-status-controls": {
+    "value": "yes",
+    "quote": "tags, custom statuses, custom attributes, snoozing",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "agent-teams": {
+    "value": "yes",
+    "quote": "Use teams, tags, custom statuses",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "role-permissions": {
+    "value": "yes",
+    "quote": "Create roles with per-action permissions",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "sign in through Google, Microsoft, or another OIDC provider",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "audit-log": {
+    "value": "yes",
+    "quote": "Review actions performed by agents and admins.",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "**API and webhooks:** Connect LibreDesk to other systems and workflows.",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "multilingual-support": {
+    "value": "yes",
+    "quote": "Publish a searchable, multilingual knowledge base.",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "agent-notifications": {
+    "value": "yes",
+    "quote": "get notified about conversations at risk of breaching them",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "ai-knowledge-ingestion": {
+    "value": "yes",
+    "quote": "Answer live chat questions using your knowledge base",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "The latest image is available on DockerHub",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   },
+   "other-install-options": {
+    "value": "yes",
+    "quote": "Download the [latest release] and extract the libredesk binary.",
+    "source": "https://github.com/abhinavxd/libredesk/blob/598ab3b48740d1227e2534abbff0852350b45f7b/README.md"
+   }
+  },
+  "freescout-help-desk/freescout": {
+   "email-support": {
+    "value": "yes",
+    "quote": "Seamless email integration (via SMTP, IMAP, POP3, etc).",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "shared-team-inbox": {
+    "value": "yes",
+    "quote": "free open source help desk and shared inbox",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "website-live-chat": {
+    "value": "yes",
+    "quote": "Telegram, Facebook, Slack, Live Chat and more",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "import-from-other-helpdesks": {
+    "value": "yes",
+    "quote": "[Migrate to FreeScout] (from any help desk)",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "ai-agent-assist": {
+    "value": "yes",
+    "quote": "Drafting replies with AI:",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "all-channel-inbox": {
+    "value": "yes",
+    "quote": "FreeScout centralizes in one place all customer conversations received by email",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "messaging-app-channels": {
+    "value": "yes",
+    "quote": "received by email, [WhatsApp] , Telegram, Facebook",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "social-media-channels": {
+    "value": "yes",
+    "quote": "[WhatsApp] , Telegram, Facebook, Slack, Live Chat",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "phone-support": {
+    "value": "yes",
+    "quote": "* Phone conversations.",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Free Self-Hosted Zendesk & Help Scout Alternative",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "internal-team-notes": {
+    "value": "yes",
+    "quote": "* Internal notes.",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "ticket-merging": {
+    "value": "yes",
+    "quote": "Forwarding / Merging / Moving conversations.",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "agent-collision-detection": {
+    "value": "yes",
+    "quote": "Collision detection – notice is shown when two agents open the same conversation.",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "ticket-search": {
+    "value": "yes",
+    "quote": "* Powerful search.",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "## Tools & Integrations * [API]",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "* [Zapier] * [Make] (Integromat)",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "Mobile apps support the same functionality and modules as the web version",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "multilingual-support": {
+    "value": "yes",
+    "quote": "Multilingual (translated into 33 languages).",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "agent-notifications": {
+    "value": "yes",
+    "quote": "Flexible notifications for user agents.",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "unlimited-agents": {
+    "value": "yes",
+    "quote": "Unlimited support agents, tickets, mailboxes, etc.",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "* [MCP-ready] .",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "* [Docker Image]",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "other-install-options": {
+    "value": "yes",
+    "quote": "* [Ubuntu] — Bash script",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   },
+   "security-safeguards": {
+    "value": "yes",
+    "quote": "* [Secure] by design.",
+    "source": "https://github.com/freescout-help-desk/freescout/blob/30dddf7de90a037b56297c5190c243c8e58ef512/README.md"
+   }
+  },
+  "osTicket/osTicket": {
+   "email-support": {
+    "value": "yes",
+    "quote": "integrates inquiries created via email, phone and web-based forms",
+    "source": "https://github.com/osTicket/osTicket/blob/c0cb19a46003b4891ee56e54bb01b0ae83a2938d/README.md"
+   },
+   "shared-team-inbox": {
+    "value": "yes",
+    "quote": "Manage, organize and archive all your support requests and responses in one place",
+    "source": "https://github.com/osTicket/osTicket/blob/c0cb19a46003b4891ee56e54bb01b0ae83a2938d/README.md"
+   },
+   "phone-support": {
+    "value": "yes",
+    "quote": "Users create tickets via your website, email, or phone",
+    "source": "https://github.com/osTicket/osTicket/blob/c0cb19a46003b4891ee56e54bb01b0ae83a2938d/README.md"
+   },
+   "web-contact-forms": {
+    "value": "yes",
+    "quote": "inquiries created via email, phone and web-based forms",
+    "source": "https://github.com/osTicket/osTicket/blob/c0cb19a46003b4891ee56e54bb01b0ae83a2938d/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "HTTP server running Microsoft® IIS or Apache",
+    "source": "https://github.com/osTicket/osTicket/blob/c0cb19a46003b4891ee56e54bb01b0ae83a2938d/README.md"
+   },
+   "multilingual-support": {
+    "value": "yes",
+    "quote": "The interface for osTicket is now completely translatable. Language packs",
+    "source": "https://github.com/osTicket/osTicket/blob/c0cb19a46003b4891ee56e54bb01b0ae83a2938d/README.md"
+   },
+   "other-install-options": {
+    "value": "yes",
+    "quote": "The easiest way to install the software and track updates is to clone the public repository.",
+    "source": "https://github.com/osTicket/osTicket/blob/c0cb19a46003b4891ee56e54bb01b0ae83a2938d/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "strongly consider a backup of your attachment files, database",
+    "source": "https://github.com/osTicket/osTicket/blob/c0cb19a46003b4891ee56e54bb01b0ae83a2938d/README.md"
+   }
+  },
+  "frappe/helpdesk": {
+   "help-center": {
+    "value": "yes",
+    "quote": "**Knowledge Base**: Learn how to create and manage help articles to empower users and reduce tickets.",
+    "source": "https://github.com/frappe/helpdesk/blob/79b7b3066d195f7aecc2f11f6b1aab71e8b7ddea/README.md"
+   },
+   "workflow-automation": {
+    "value": "yes",
+    "quote": "offers an easy setup, clean user interface, and automation tools to resolve customer queries efficiently.",
+    "source": "https://github.com/frappe/helpdesk/blob/79b7b3066d195f7aecc2f11f6b1aab71e8b7ddea/README.md"
+   },
+   "saved-replies": {
+    "value": "yes",
+    "quote": "**Saved Replies**: Pre-written replies for common queries to ensure quick and consistent communication.",
+    "source": "https://github.com/frappe/helpdesk/blob/79b7b3066d195f7aecc2f11f6b1aab71e8b7ddea/README.md"
+   },
+   "automatic-ticket-assignment": {
+    "value": "yes",
+    "quote": "**Assignment Rules**: Custom auto-assignment of tickets based on priority, issue type, or workload.",
+    "source": "https://github.com/frappe/helpdesk/blob/79b7b3066d195f7aecc2f11f6b1aab71e8b7ddea/README.md"
+   },
+   "sla-tracking": {
+    "value": "yes",
+    "quote": "Discover how you can set and track SLAs for better response times.",
+    "source": "https://github.com/frappe/helpdesk/blob/79b7b3066d195f7aecc2f11f6b1aab71e8b7ddea/README.md"
+   },
+   "support-reports": {
+    "value": "yes",
+    "quote": "See each ticket's timeline, response times and conversation summary in Analytics.",
+    "source": "https://github.com/frappe/helpdesk/blob/79b7b3066d195f7aecc2f11f6b1aab71e8b7ddea/README.md"
+   },
+   "customer-portal": {
+    "value": "yes",
+    "quote": "Customers follow their tickets and reply from the customer portal.",
+    "source": "https://github.com/frappe/helpdesk/blob/79b7b3066d195f7aecc2f11f6b1aab71e8b7ddea/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Follow these steps to set up Frappe Helpdesk in production:",
+    "source": "https://github.com/frappe/helpdesk/blob/79b7b3066d195f7aecc2f11f6b1aab71e8b7ddea/README.md"
+   },
+   "vendor-cloud-hosting": {
+    "value": "yes",
+    "quote": "You can try [Frappe Cloud] , a simple, user-friendly and sophisticated [open-source] platform to host Frappe applications",
+    "source": "https://github.com/frappe/helpdesk/blob/79b7b3066d195f7aecc2f11f6b1aab71e8b7ddea/README.md"
+   },
+   "ticket-search": {
+    "value": "yes",
+    "quote": "With advanced search, your customers will be recommended relevant articles regarding their issue.",
+    "source": "https://github.com/frappe/helpdesk/blob/79b7b3066d195f7aecc2f11f6b1aab71e8b7ddea/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "You need Docker, docker-compose and git setup on your machine.",
+    "source": "https://github.com/frappe/helpdesk/blob/79b7b3066d195f7aecc2f11f6b1aab71e8b7ddea/README.md"
+   },
+   "other-install-options": {
+    "value": "yes",
+    "quote": "**Step 1**: Download the easy install script",
+    "source": "https://github.com/frappe/helpdesk/blob/79b7b3066d195f7aecc2f11f6b1aab71e8b7ddea/README.md"
+   }
+  },
+  "Bytedesk/bytedesk": {
+   "help-center": {
+    "value": "yes",
+    "quote": "- Internal Docs - HelpCenter - FAQ",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "workflow-automation": {
+    "value": "yes",
+    "quote": "### [workflow] - form - process - ticket process",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "automatic-ticket-assignment": {
+    "value": "yes",
+    "quote": "multiple routing strategies, and detailed assessment indicators",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "sla-tracking": {
+    "value": "yes",
+    "quote": "Ticket SLA management",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "support-reports": {
+    "value": "yes",
+    "quote": "Ticket statistics and reports",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "ai-answers-customers": {
+    "value": "yes",
+    "quote": "Chat with Knowledge base(RAG)",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "all-channel-inbox": {
+    "value": "yes",
+    "quote": "AI powered Omnichannel customer service With Team IM",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "messaging-app-channels": {
+    "value": "yes",
+    "quote": "channels/ # Channel integrations (douyin, shop, social, wechat)",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "social-media-channels": {
+    "value": "yes",
+    "quote": "channels/ # Channel integrations (douyin, shop, social, wechat)",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "phone-support": {
+    "value": "yes",
+    "quote": "Professional call platform based on FreeSwitch",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "# Please replace 127.0.0.1 with your server IP",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "satisfaction-surveys": {
+    "value": "yes",
+    "quote": "### [Voice Of Customer] - feedback - survey",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "agent-teams": {
+    "value": "yes",
+    "quote": "Multi-level organizational structure",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "role-permissions": {
+    "value": "yes",
+    "quote": "- Role management - Permission management",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "Provides complete RESTful API interfaces and SDK toolKits",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "Supports seamless integration with third-party systems for data interoperability",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "online-store-integrations": {
+    "value": "yes",
+    "quote": "|[Woocommerce] |woocommerce| | |",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "## Open Source Client - [bytedesk-cli] - [desktop] - [QT client] - [mobile]",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "ai-takes-actions": {
+    "value": "yes",
+    "quote": "- Function calling - Mcp",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "- Function calling - Mcp",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "### Option 1: Docker Compose Only (Quick Verification)",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "other-install-options": {
+    "value": "yes",
+    "quote": "- [Baota Deploy] - [Source Code]",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   },
+   "embeddable-sdks": {
+    "value": "yes",
+    "quote": "Multi-language SDK support to simplify development and integration processes",
+    "source": "https://github.com/Bytedesk/bytedesk/blob/a415cd6e55221e792b5cbaba93136db7256021aa/README.md"
+   }
+  },
+  "QuackbackIO/quackback": {
+   "email-support": {
+    "value": "yes",
+    "quote": "Live chat, email and tickets in one shared inbox",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "shared-team-inbox": {
+    "value": "yes",
+    "quote": "Live chat, email and tickets in one shared inbox",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "website-live-chat": {
+    "value": "yes",
+    "quote": "Live chat, tickets, a help center and a status page",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "help-center": {
+    "value": "yes",
+    "quote": "A searchable knowledge base on your own domain and inside the widget.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "workflow-automation": {
+    "value": "yes",
+    "quote": "with assignment, macros, SLAs and workflows.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "saved-replies": {
+    "value": "yes",
+    "quote": "with assignment, macros, SLAs and workflows.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "sla-tracking": {
+    "value": "yes",
+    "quote": "with assignment, macros, SLAs and workflows.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "ai-answers-customers": {
+    "value": "yes",
+    "quote": "Answers customers from your help center and hands over to a person when it should.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "ai-handoff-to-humans": {
+    "value": "yes",
+    "quote": "Answers customers from your help center and hands over to a person when it should.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "ai-agent-assist": {
+    "value": "yes",
+    "quote": "Copilot drafts replies for your team.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Self-host with every feature, including single sign-on and the audit log",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "vendor-cloud-hosting": {
+    "value": "yes",
+    "quote": "We host, back up and update it, and one flat price per workspace",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "role-permissions": {
+    "value": "yes",
+    "quote": "Your own OIDC provider, custom roles and an audit log.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "Your own OIDC provider, custom roles and an audit log.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "audit-log": {
+    "value": "yes",
+    "quote": "Your own OIDC provider, custom roles and an audit log.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "A REST API with an OpenAPI spec, and signed webhooks.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "**[25 integrations] **, from Linear and Jira to Slack, HubSpot and Zapier.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "issue-tracker-integrations": {
+    "value": "yes",
+    "quote": "Send requests to Linear, Jira or GitHub, and their status keeps up as the issue moves.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "multilingual-support": {
+    "value": "yes",
+    "quote": "Your own domain and branding, in 23 languages.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "unlimited-agents": {
+    "value": "yes",
+    "quote": "Every feature, unlimited seats, no license key.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "custom-branding": {
+    "value": "yes",
+    "quote": "**Your brand, their language.** Your own domain and branding",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "ai-knowledge-ingestion": {
+    "value": "yes",
+    "quote": "Answers customers from your help center",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "own-ai-key": {
+    "value": "yes",
+    "quote": "You run the servers and bring your own email and AI providers.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "Every instance serves an MCP server at `/api/mcp`",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "use Docker Compose, which starts Quackback, PostgreSQL and file storage on one host",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "feedback-voting-boards": {
+    "value": "yes",
+    "quote": "Customers post ideas, vote and comment.",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   },
+   "embeddable-sdks": {
+    "value": "yes",
+    "quote": "The [web SDK] is MIT-licensed, with SDKs for [iOS] and [Android] .",
+    "source": "https://github.com/QuackbackIO/quackback/blob/f19e75c675b98e56873c8657fcf006e9a5c5a36b/README.md"
+   }
+  },
+  "christianalares/seventy-seven": {
+   "developer-api": {
+    "value": "yes",
+    "quote": "Use the endpoint for your users to create a support ticket",
+    "source": "https://github.com/christianalares/seventy-seven/blob/943563958c456f57ae35579b400eacf02cc02231/README.md"
+   }
+  },
+  "Docker-Hunterpedia/Helpdock": {
+   "email-support": {
+    "value": "yes",
+    "quote": "A mailbox fetched over IMAP or an inbound-parse webhook; replies go out over the brand's SMTP sender",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "website-live-chat": {
+    "value": "yes",
+    "quote": "A script on the brand's site, live over WebSocket",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "help-center": {
+    "value": "yes",
+    "quote": "A knowledge base per brand, public or internal-only, served on the brand's own domain",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "workflow-automation": {
+    "value": "yes",
+    "quote": "Workflow rules and time-based rules with a test run and an execution log",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "saved-replies": {
+    "value": "yes",
+    "quote": "macros and canned responses with placeholders",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "automatic-ticket-assignment": {
+    "value": "yes",
+    "quote": "all file into the same tickets, with the same statuses, SLAs, rules and assignment.",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "sla-tracking": {
+    "value": "yes",
+    "quote": "SLA policies whose first-response and resolution clocks pause in the statuses you mark as paused.",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "import-from-other-helpdesks": {
+    "value": "yes",
+    "quote": "Importers for Zendesk, Freshdesk and Zoho Desk, and a manual CSV mapper for everything else",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "support-reports": {
+    "value": "yes",
+    "quote": "Reports on ticket volume, first response and resolution times, SLA compliance, backlog, CSAT, agent workload",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "ai-answers-customers": {
+    "value": "yes",
+    "quote": "The assistant answers only from the brand's knowledge base, cites its sources",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "ai-handoff-to-humans": {
+    "value": "yes",
+    "quote": "hands the conversation to a person when the knowledge base does not answer.",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "ai-agent-assist": {
+    "value": "yes",
+    "quote": "Agent assist (suggested replies, summaries, translation), AI triage in workflow rules",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "customer-portal": {
+    "value": "yes",
+    "quote": "a customer portal where customers sign in to read, answer and open tickets",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "all-channel-inbox": {
+    "value": "yes",
+    "quote": "Email, Telegram, WhatsApp, Messenger, Instagram, the chat widget, a web form and the REST API all file into the same tickets",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "messaging-app-channels": {
+    "value": "yes",
+    "quote": "The brand's WhatsApp number, Facebook Page or Instagram professional account, through Meta's Graph API",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "social-media-channels": {
+    "value": "yes",
+    "quote": "Facebook Page or Instagram professional account, through Meta's Graph API",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "web-contact-forms": {
+    "value": "yes",
+    "quote": "A hosted contact page on the help center domain",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Your data, your server.** One Docker Compose stack on a Linux host",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "satisfaction-surveys": {
+    "value": "yes",
+    "quote": "A CSAT survey when a ticket is closed.",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "internal-team-notes": {
+    "value": "yes",
+    "quote": "participants and CC, internal notes, merge, unmerge and split",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "ticket-tags": {
+    "value": "yes",
+    "quote": "Saved views, tags, custom values",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "custom-data-fields": {
+    "value": "yes",
+    "quote": "Saved views, tags, custom values, participants and CC",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "custom-views": {
+    "value": "yes",
+    "quote": "Saved views, tags, custom values",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "ticket-merging": {
+    "value": "yes",
+    "quote": "internal notes, merge, unmerge and split, linked tickets",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "agent-collision-detection": {
+    "value": "yes",
+    "quote": "a collision indicator when two agents open or reply to the same ticket.",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "ticket-status-controls": {
+    "value": "yes",
+    "quote": "SLA policies whose first-response and resolution clocks pause in the statuses you mark as paused.",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "agent-teams": {
+    "value": "yes",
+    "quote": "Departments and teams, with department scope enforced in the database.",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "role-permissions": {
+    "value": "yes",
+    "quote": "Departments and teams, with department scope enforced in the database.",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "Staff single sign-on over SAML 2.0 and OpenID Connect",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "audit-log": {
+    "value": "yes",
+    "quote": "Notifications in the app, by email and by browser push, and an install-wide audit log.",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "A public REST API with scoped API keys",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "uploaded PDF and DOCX files, crawled websites, Notion and Google Drive",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "multilingual-support": {
+    "value": "yes",
+    "quote": "The admin app, help center, widget and emails ship in English and Arabic",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "message-translation": {
+    "value": "yes",
+    "quote": "Agent assist (suggested replies, summaries, translation)",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "agent-notifications": {
+    "value": "yes",
+    "quote": "Notifications in the app, by email and by browser push",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "custom-branding": {
+    "value": "yes",
+    "quote": "Each brand has its own inboxes, channels, help center on its own domain, widget theme",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "ai-knowledge-ingestion": {
+    "value": "yes",
+    "quote": "help center articles, uploaded PDF and DOCX files, crawled websites, Notion and Google Drive",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "own-ai-key": {
+    "value": "yes",
+    "quote": "Any provider pi-ai supports, by API key or subscription, or any OpenAI-compatible server",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "One Docker Compose stack on a Linux host with 2 vCPU and 4 GB of memory",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "other-install-options": {
+    "value": "yes",
+    "quote": "DigitalOcean opens the manual import guide because its",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "security-safeguards": {
+    "value": "yes",
+    "quote": "Secrets are encrypted with AES-256-GCM under a master key that is not stored in the database.",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "keyboard-friendly-interface": {
+    "value": "yes",
+    "quote": "1.1 and 1.2 added a keyboard-first inbox, bulk edit, snooze",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "A private bucket for attachments and article images",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "embeddable-sdks": {
+    "value": "yes",
+    "quote": "A script on the brand's site, live over WebSocket, with optional signed identity",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md"
+   },
+   "ai-takes-actions": {
+    "value": "no",
+    "quote": "The model has no tools: it reads knowledge and writes text.",
+    "source": "https://github.com/Docker-Hunterpedia/Helpdock/blob/6302989c32e1892dc0d807c914856ceec8d5f676/README.md",
+    "second_check": true
+   }
+  },
+  "PersonaliAI/chatty": {
+   "email-support": {
+    "value": "yes",
+    "quote": "Resend email routing converting incoming emails to tickets",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "shared-team-inbox": {
+    "value": "yes",
+    "quote": "Unified helpdesk, live visitor presence, SLA breach timers",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "website-live-chat": {
+    "value": "yes",
+    "quote": "Real-time visitor threads, SLA breach warnings & 1-click human takeover",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "workflow-automation": {
+    "value": "yes",
+    "quote": "Drag-and-drop interactive canvas (`@xyflow/react`) featuring declarative time-of-day condition branches",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "sla-tracking": {
+    "value": "yes",
+    "quote": "Real-time visitor threads, SLA breach warnings & 1-click human takeover",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "support-reports": {
+    "value": "yes",
+    "quote": "Deflection analytics, resolution speed, and token heatmaps",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "ai-answers-customers": {
+    "value": "yes",
+    "quote": "Answers customer questions, captures leads, and books meetings on website, WhatsApp & Slack.",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "ai-handoff-to-humans": {
+    "value": "yes",
+    "quote": "enabling human agents to pause bot automation with one click and chat directly",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "all-channel-inbox": {
+    "value": "yes",
+    "quote": "Messages from every platform normalize into an internal event pipeline",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "messaging-app-channels": {
+    "value": "yes",
+    "quote": "native messaging across WhatsApp Cloud API, Facebook Messenger, Instagram Direct",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "social-media-channels": {
+    "value": "yes",
+    "quote": "Facebook Messenger, Instagram Direct, TikTok Business Messaging",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Chatty is an open-source, self-hostable **Zendesk and Intercom alternative**",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "vendor-cloud-hosting": {
+    "value": "yes",
+    "quote": "use [Chatty Cloud] - our own hosted version of this exact repo",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "satisfaction-surveys": {
+    "value": "yes",
+    "quote": "Post-chat customer ratings, sentiment analysis & friction tags",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "customer-profiles": {
+    "value": "yes",
+    "quote": "Automated lead extraction, GeoIP country/city telemetry, CSV export",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "role-permissions": {
+    "value": "yes",
+    "quote": "requires authenticated users with `settings` permission.",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "audit-log": {
+    "value": "yes",
+    "quote": "Immutable append-only audit trail logging IP and actor email",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "Scoped API keys (`chatty_sk_...`) & multi-language SDK snippets",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "Schedules real meetings (Google Meet, Microsoft Teams, Zoom)",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "online-store-integrations": {
+    "value": "yes",
+    "quote": "Direct WooCommerce store sync (order status lookup, live inventory, cart links)",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "agent-notifications": {
+    "value": "yes",
+    "quote": "Incident alert policies dispatching via Slack, Email, and SMS",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "custom-branding": {
+    "value": "yes",
+    "quote": "6-part styling palette, brand logo, WCAG contrast pass/fail",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "proactive-campaigns": {
+    "value": "yes",
+    "quote": "Behavioral triggers (exit-intent, time-on-page, scroll-depth) with timezone-aware cadence planning.",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "chatbot-flow-builder": {
+    "value": "yes",
+    "quote": "Drag-and-drop conversation canvas with AI Flow Copilot",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "ai-knowledge-ingestion": {
+    "value": "yes",
+    "quote": "PDF, DOCX, CSV, TXT ingestion, web crawling, and multimodal image context.",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "ai-takes-actions": {
+    "value": "yes",
+    "quote": "Schedules real meetings (Google Meet, Microsoft Teams, Zoom), qualifies leads, and checks calendars.",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "own-ai-key": {
+    "value": "yes",
+    "quote": "**Bring your own (BYOK)**: Gemini, OpenAI, Claude, OpenRouter, or local models",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "**Official 81-tool FastMCP server included** (OAuth 2.0 PKCE & API Keys)",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "`docker compose up`, point to Supabase, and launch in 60 seconds.",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "other-install-options": {
+    "value": "yes",
+    "quote": "The same deployment contract works on a VPS, Railway, Render, or another Docker host",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "security-safeguards": {
+    "value": "yes",
+    "quote": "encrypted at rest with authenticated **AES-256-GCM**",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "Text, Attachments, Quick Replies (Max 13), Postbacks",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   },
+   "embeddable-sdks": {
+    "value": "yes",
+    "quote": "native embed support across Web, React, iOS, Android, Flutter, and React Native.",
+    "source": "https://github.com/PersonaliAI/chatty/blob/3a7b4abe9dcb95fbef8d660464edfd928c8f0ed6/README.md"
+   }
+  },
+  "blackmouse572/ecbot": {
+   "shared-team-inbox": {
+    "value": "yes",
+    "quote": "Operators reply from the same inbox.",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "website-live-chat": {
+    "value": "yes",
+    "quote": "| Website widget | Shipped |",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "workflow-automation": {
+    "value": "yes",
+    "quote": "rule-based follow-up messages, workspaces with roles and invitations",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "ai-answers-customers": {
+    "value": "yes",
+    "quote": "**The open-source AI sales agent for shops that sell in chat.**",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "ai-handoff-to-humans": {
+    "value": "yes",
+    "quote": "The agent hands off when the customer asks for a person, when its confidence drops below your threshold",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "all-channel-inbox": {
+    "value": "yes",
+    "quote": "Ecbot keeps one profile per person across multiple channels, so the agent and your staff pick up where the last chat stopped.",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "messaging-app-channels": {
+    "value": "yes",
+    "quote": "| WhatsApp Business | Shipped |",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "social-media-channels": {
+    "value": "yes",
+    "quote": "| Facebook Messenger | Shipped |",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "It runs on your own server.",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "vendor-cloud-hosting": {
+    "value": "yes",
+    "quote": "Self-hosted Ecbot has every feature Ecbot Cloud has.",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "internal-team-notes": {
+    "value": "yes",
+    "quote": "The agent then sees the whole history, tags and notes.",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "ticket-tags": {
+    "value": "yes",
+    "quote": "when it tags the customer with a label you mark as urgent",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "customer-profiles": {
+    "value": "yes",
+    "quote": "Ecbot keeps one profile per person, with each Messenger, Zalo or Telegram identity attached to it.",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "role-permissions": {
+    "value": "yes",
+    "quote": "workspaces with roles and invitations",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "audit-log": {
+    "value": "yes",
+    "quote": "API keys, an activity log, and token streaming to the channel.",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "| REST API channel | Shipped |",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "Point Ecbot at your REST endpoints, any MCP server, or a tool from the Composio marketplace.",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "ai-knowledge-ingestion": {
+    "value": "yes",
+    "quote": "Upload files and pages. Ecbot stores embeddings in Postgres with pgvector",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "ai-takes-actions": {
+    "value": "yes",
+    "quote": "The agent looks up products, creates orders and books appointments inside the chat",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "own-ai-key": {
+    "value": "yes",
+    "quote": "You supply two things: an LLM key",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "Point Ecbot at your REST endpoints, any MCP server",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "`docker compose --profile full up -d --build` starts everything behind Caddy with HTTPS",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   },
+   "security-safeguards": {
+    "value": "yes",
+    "quote": "Also included: input and output guardrails",
+    "source": "https://github.com/blackmouse572/ecbot/blob/8ef3d834a53f8cb9f2aaf659f094374703a248c5/README.md"
+   }
+  }
+ }
+}

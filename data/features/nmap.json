@@ -1,0 +1,1907 @@
+{
+ "software": "Nmap",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "nmap-style-command-flags",
+   "name": "Nmap-style command flags",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "syn-scan",
+   "name": "SYN scan",
+   "group": "Scan techniques"
+  },
+  {
+   "id": "udp-scan",
+   "name": "UDP scan",
+   "group": "Scan techniques"
+  },
+  {
+   "id": "service-version-detection",
+   "name": "Service version detection",
+   "group": "Detection"
+  },
+  {
+   "id": "operating-system-detection",
+   "name": "Operating system detection",
+   "group": "Detection"
+  },
+  {
+   "id": "scripting-engine",
+   "name": "Scripting engine",
+   "group": "Detection"
+  },
+  {
+   "id": "scans-without-root",
+   "name": "Scans without root",
+   "group": "Scan techniques"
+  },
+  {
+   "id": "host-discovery",
+   "name": "Host discovery",
+   "group": "Scan techniques"
+  },
+  {
+   "id": "flexible-target-syntax",
+   "name": "Flexible target syntax",
+   "group": "Targets and ports"
+  },
+  {
+   "id": "custom-port-selection",
+   "name": "Custom port selection",
+   "group": "Targets and ports"
+  },
+  {
+   "id": "top-ports-preset",
+   "name": "Top ports preset",
+   "group": "Targets and ports"
+  },
+  {
+   "id": "nmap-output-formats",
+   "name": "Nmap output formats",
+   "group": "Output and reporting"
+  },
+  {
+   "id": "xml-output",
+   "name": "XML output",
+   "group": "Output and reporting"
+  },
+  {
+   "id": "banner-grabbing",
+   "name": "Banner grabbing",
+   "group": "Detection"
+  },
+  {
+   "id": "cve-vulnerability-matching",
+   "name": "CVE vulnerability matching",
+   "group": "Detection"
+  },
+  {
+   "id": "stealth-flag-scans",
+   "name": "Stealth flag scans",
+   "group": "Scan techniques"
+  },
+  {
+   "id": "ipv6-scanning",
+   "name": "IPv6 scanning",
+   "group": "Targets and ports"
+  },
+  {
+   "id": "reads-targets-from-files",
+   "name": "Reads targets from files",
+   "group": "Targets and ports"
+  },
+  {
+   "id": "target-exclusions",
+   "name": "Target exclusions",
+   "group": "Targets and ports"
+  },
+  {
+   "id": "timing-templates",
+   "name": "Timing templates",
+   "group": "Speed and stealth"
+  },
+  {
+   "id": "rate-limiting",
+   "name": "Rate limiting",
+   "group": "Speed and stealth"
+  },
+  {
+   "id": "firewall-evasion-techniques",
+   "name": "Firewall evasion techniques",
+   "group": "Speed and stealth"
+  },
+  {
+   "id": "json-output",
+   "name": "JSON output",
+   "group": "Output and reporting"
+  },
+  {
+   "id": "internet-scale-scanning",
+   "name": "Internet-scale scanning",
+   "group": "Speed and stealth"
+  },
+  {
+   "id": "runs-on-multiple-platforms",
+   "name": "Runs on multiple platforms",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "self-contained-program",
+   "name": "Self-contained program",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "port-state-details",
+   "name": "Port state details",
+   "group": "Output and reporting"
+  },
+  {
+   "id": "parallel-scanning",
+   "name": "Parallel scanning",
+   "group": "Speed and stealth"
+  },
+  {
+   "id": "probe-timeout-controls",
+   "name": "Probe timeout controls",
+   "group": "Speed and stealth"
+  },
+  {
+   "id": "ack-firewall-mapping",
+   "name": "ACK firewall mapping",
+   "group": "Scan techniques"
+  },
+  {
+   "id": "indirect-relay-scans",
+   "name": "Indirect relay scans",
+   "group": "Scan techniques"
+  },
+  {
+   "id": "skippable-host-discovery",
+   "name": "Skippable host discovery",
+   "group": "Scan techniques"
+  },
+  {
+   "id": "tls-certificate-inspection",
+   "name": "TLS certificate inspection",
+   "group": "Detection"
+  },
+  {
+   "id": "http-service-probing",
+   "name": "HTTP service probing",
+   "group": "Detection"
+  },
+  {
+   "id": "configurable-service-probes",
+   "name": "Configurable service probes",
+   "group": "Detection"
+  },
+  {
+   "id": "port-service-names",
+   "name": "Port service names",
+   "group": "Detection"
+  },
+  {
+   "id": "built-in-vulnerability-checks",
+   "name": "Built-in vulnerability checks",
+   "group": "Detection"
+  },
+  {
+   "id": "offline-vulnerability-database",
+   "name": "Offline vulnerability database",
+   "group": "Detection"
+  },
+  {
+   "id": "source-address-control",
+   "name": "Source address control",
+   "group": "Speed and stealth"
+  },
+  {
+   "id": "custom-packet-tools",
+   "name": "Custom packet tools",
+   "group": "Speed and stealth"
+  },
+  {
+   "id": "randomized-scan-order",
+   "name": "Randomized scan order",
+   "group": "Speed and stealth"
+  },
+  {
+   "id": "plain-text-output",
+   "name": "Plain text output",
+   "group": "Output and reporting"
+  },
+  {
+   "id": "extra-report-formats",
+   "name": "Extra report formats",
+   "group": "Output and reporting"
+  },
+  {
+   "id": "multiple-outputs-at-once",
+   "name": "Multiple outputs at once",
+   "group": "Output and reporting"
+  },
+  {
+   "id": "compact-output-formats",
+   "name": "Compact output formats",
+   "group": "Output and reporting"
+  },
+  {
+   "id": "scan-comparison",
+   "name": "Scan comparison",
+   "group": "Output and reporting"
+  },
+  {
+   "id": "resumes-interrupted-scans",
+   "name": "Resumes interrupted scans",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "graphical-interface",
+   "name": "Graphical interface",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "interactive-terminal-interface",
+   "name": "Interactive terminal interface",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "browser-or-http-access",
+   "name": "Browser or HTTP access",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "result-organizing-tools",
+   "name": "Result organizing tools",
+   "group": "Output and reporting"
+  },
+  {
+   "id": "saved-scan-settings",
+   "name": "Saved scan settings",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "passive-reconnaissance-workflow",
+   "name": "Passive reconnaissance workflow",
+   "group": "Scan techniques"
+  },
+  {
+   "id": "detailed-run-diagnostics",
+   "name": "Detailed run diagnostics",
+   "group": "Output and reporting"
+  },
+  {
+   "id": "dns-lookup-features",
+   "name": "DNS lookup features",
+   "group": "Detection"
+  },
+  {
+   "id": "traceroute-mapping",
+   "name": "Traceroute mapping",
+   "group": "Detection"
+  },
+  {
+   "id": "credential-features",
+   "name": "Credential features",
+   "group": "Detection"
+  },
+  {
+   "id": "scan-safety-safeguards",
+   "name": "Scan safety safeguards",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "scheduled-scans",
+   "name": "Scheduled scans",
+   "group": "Interface and setup"
+  }
+ ],
+ "answers": {
+  "robertdavidgraham/masscan": {
+   "nmap-style-command-flags": {
+    "value": "yes",
+    "quote": "Its usage (parameters, output) is similar to `nmap`, the most famous port scanner.",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "syn-scan": {
+    "value": "yes",
+    "quote": "`-sS`: this does SYN scan only (currently, will change in the future)",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "custom-port-selection": {
+    "value": "yes",
+    "quote": "scans port 80 and the range 8000 to 8100, or 102 ports total",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "nmap-output-formats": {
+    "value": "yes",
+    "quote": "This is an implementation of the Nmap -oG",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "xml-output": {
+    "value": "yes",
+    "quote": "This saves the results in an XML file",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "banner-grabbing": {
+    "value": "yes",
+    "quote": "complete the TCP connection and interaction with the application at that",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "ipv6-scanning": {
+    "value": "yes",
+    "quote": "scan the `10.x.x.x` subnet, and `2603:3001:2d00:da00::x` subnets",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "target-exclusions": {
+    "value": "yes",
+    "quote": "To blacklist or exclude ranges,",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "rate-limiting": {
+    "value": "yes",
+    "quote": "By default, the rate is set to 100 packets/second.",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "json: This saves the results in JSON format.",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "internet-scale-scanning": {
+    "value": "yes",
+    "quote": "This is an Internet-scale port scanner. It can scan the entire Internet",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "runs-on-multiple-platforms": {
+    "value": "yes",
+    "quote": "the code runs well on many other systems (Windows, macOS, etc.)",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "This is an *asynchronous* design.",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "skippable-host-discovery": {
+    "value": "yes",
+    "quote": "`-Pn`: doesn't ping hosts first, which is fundamental to the async operation",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "http-service-probing": {
+    "value": "yes",
+    "quote": "Masscan supports banner checking on the following protocols: * FTP * HTTP",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "built-in-vulnerability-checks": {
+    "value": "yes",
+    "quote": "such as the `--heartbleed` check,",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "randomized-scan-order": {
+    "value": "yes",
+    "quote": "`--randomize-hosts`: scan completely randomized, always, you can't change this",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "plain-text-output": {
+    "value": "yes",
+    "quote": "This is a simple list with one host and port pair",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "compact-output-formats": {
+    "value": "yes",
+    "quote": "This is the masscan builtin format. It produces much smaller files",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "saved-scan-settings": {
+    "value": "yes",
+    "quote": "Instead of putting everything on the command-line, it can be stored in a file instead.",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md"
+   },
+   "flexible-target-syntax": {
+    "value": "partial",
+    "quote": "target hosts are IP addresses or simple ranges, not DNS names",
+    "source": "https://github.com/robertdavidgraham/masscan/blob/8e6b3b0c07a81e8ea61d557c06134a21a6881614/README.md",
+    "second_check": true
+   }
+  },
+  "s0md3v/Smap": {
+   "nmap-style-command-flags": {
+    "value": "yes",
+    "quote": "It takes the same command line arguments as Nmap and produces the same output",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md"
+   },
+   "service-version-detection": {
+    "value": "yes",
+    "quote": "Service and version fingerprinting",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md"
+   },
+   "scans-without-root": {
+    "value": "yes",
+    "quote": "Makes no contact to the targets in passive mode",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md"
+   },
+   "flexible-target-syntax": {
+    "value": "yes",
+    "quote": "178.23.56.0/8 // CIDR 1.1.1.1-20 // IPv4 range",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md"
+   },
+   "custom-port-selection": {
+    "value": "yes",
+    "quote": "If you want to display results for certain ports, use the `-p` option.",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md"
+   },
+   "nmap-output-formats": {
+    "value": "yes",
+    "quote": "Supports nmap's output formats",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md"
+   },
+   "xml-output": {
+    "value": "yes",
+    "quote": "oX // nmap's xml format",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md"
+   },
+   "cve-vulnerability-matching": {
+    "value": "yes",
+    "quote": "Vulnerability detection",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md"
+   },
+   "reads-targets-from-files": {
+    "value": "yes",
+    "quote": "You can also use a list of targets, separated by newlines.",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "oJ // json",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "Smap defaults to `3` workers to avoid hitting Shodan too aggressively.",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md"
+   },
+   "plain-text-output": {
+    "value": "yes",
+    "quote": "oP // IP:PORT pairs separated by newlines",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md"
+   },
+   "extra-report-formats": {
+    "value": "yes",
+    "quote": "oS // custom smap format",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md"
+   },
+   "multiple-outputs-at-once": {
+    "value": "yes",
+    "quote": "oA // output in all 3 formats above at once",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md"
+   },
+   "passive-reconnaissance-workflow": {
+    "value": "yes",
+    "quote": "Smap is a passive port scanner built with shodan.io's free API.",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md"
+   },
+   "ipv6-scanning": {
+    "value": "no",
+    "quote": "not being able to scan IPv6 addresses",
+    "source": "https://github.com/s0md3v/Smap/blob/498a34d46421c9735a56a99b1d6d0098a2e40d7c/README.md",
+    "second_check": true
+   }
+  },
+  "greatwallisme/rustnmap": {
+   "nmap-style-command-flags": {
+    "value": "yes",
+    "quote": "sudo rustnmap -sS 192.168.1.1 # TCP SYN (stealth)",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "syn-scan": {
+    "value": "yes",
+    "quote": "**12 Scan Types**: SYN, Connect, UDP, FIN, NULL, XMAS, ACK",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "udp-scan": {
+    "value": "yes",
+    "quote": "sudo rustnmap -sU 192.168.1.1 # UDP",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "service-version-detection": {
+    "value": "yes",
+    "quote": "**Service & OS Detection**: 6000+ service probes, 5000+ OS signatures",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "operating-system-detection": {
+    "value": "yes",
+    "quote": "# OS detection sudo rustnmap -O 192.168.1.1",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "scripting-engine": {
+    "value": "yes",
+    "quote": "**NSE Scripting**: Full Lua 5.4 engine with Nmap library compatibility",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "scans-without-root": {
+    "value": "yes",
+    "quote": "rustnmap -sT 192.168.1.1 # TCP Connect (no root)",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "host-discovery": {
+    "value": "yes",
+    "quote": "ARP host discovery, batch accuracy, ICMP ping",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "flexible-target-syntax": {
+    "value": "yes",
+    "quote": "# Single IP, CIDR, range, hostname",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "custom-port-selection": {
+    "value": "yes",
+    "quote": "sudo rustnmap -p 22,80,443 192.168.1.1",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "nmap-output-formats": {
+    "value": "yes",
+    "quote": "**5 Output Formats**: Normal, XML, JSON, Grepable, Script Kiddie",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "xml-output": {
+    "value": "yes",
+    "quote": "sudo rustnmap -oX results.xml 192.168.1.1 # XML",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "stealth-flag-scans": {
+    "value": "yes",
+    "quote": "SYN, Connect, UDP, FIN, NULL, XMAS, ACK, Maimon, Window",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "reads-targets-from-files": {
+    "value": "yes",
+    "quote": "# From file rustnmap -iL targets.txt",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "timing-templates": {
+    "value": "yes",
+    "quote": "timing templates T0-T5",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "firewall-evasion-techniques": {
+    "value": "yes",
+    "quote": "**Advanced Evasion**: Fragmentation, decoys, spoofing, timing control",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "sudo rustnmap -oJ results.json 192.168.1.1 # JSON",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "Multi-target parallelism, cwnd scaling, T0-T5 timing",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "ack-firewall-mapping": {
+    "value": "yes",
+    "quote": "sudo rustnmap -sA 192.168.1.1 # ACK (firewall mapping)",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "indirect-relay-scans": {
+    "value": "yes",
+    "quote": "Window, IP Protocol, Idle, FTP Bounce",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "source-address-control": {
+    "value": "yes",
+    "quote": "Fragmentation, decoys, spoofing, timing control",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "plain-text-output": {
+    "value": "yes",
+    "quote": "sudo rustnmap -oN results.nmap 192.168.1.1 # Normal",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "multiple-outputs-at-once": {
+    "value": "yes",
+    "quote": "sudo rustnmap -oA results 192.168.1.1 # All formats",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   },
+   "saved-scan-settings": {
+    "value": "yes",
+    "quote": "[Configuration File] - Config file format",
+    "source": "https://github.com/greatwallisme/rustnmap/blob/852ca1cc8e24ce5dd7d2cc19f9fab600981e00fb/README.md"
+   }
+  },
+  "tekshteint/Pmap": {
+   "scans-without-root": {
+    "value": "yes",
+    "quote": "designed for network port scanning without requiring elevated privileges",
+    "source": "https://github.com/tekshteint/Pmap/blob/bb054b7dd4ceecc6e32c58d294e4a6a7a7c013ef/README.md"
+   },
+   "host-discovery": {
+    "value": "yes",
+    "quote": "Scan a range of IPs to see what is or isn't alive",
+    "source": "https://github.com/tekshteint/Pmap/blob/bb054b7dd4ceecc6e32c58d294e4a6a7a7c013ef/README.md"
+   },
+   "flexible-target-syntax": {
+    "value": "yes",
+    "quote": "Scan one or multiple IP addresses (comma-separated).",
+    "source": "https://github.com/tekshteint/Pmap/blob/bb054b7dd4ceecc6e32c58d294e4a6a7a7c013ef/README.md"
+   },
+   "custom-port-selection": {
+    "value": "yes",
+    "quote": "Define specific ports or ranges to scan using various command-line flags.",
+    "source": "https://github.com/tekshteint/Pmap/blob/bb054b7dd4ceecc6e32c58d294e4a6a7a7c013ef/README.md"
+   },
+   "top-ports-preset": {
+    "value": "yes",
+    "quote": "Options for scanning the top 1000 most common ports",
+    "source": "https://github.com/tekshteint/Pmap/blob/bb054b7dd4ceecc6e32c58d294e4a6a7a7c013ef/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "Utilizes multithreading to perform scans efficiently.",
+    "source": "https://github.com/tekshteint/Pmap/blob/bb054b7dd4ceecc6e32c58d294e4a6a7a7c013ef/README.md"
+   },
+   "port-state-details": {
+    "value": "yes",
+    "quote": "Option to display each port's open or closed status.",
+    "source": "https://github.com/tekshteint/Pmap/blob/bb054b7dd4ceecc6e32c58d294e4a6a7a7c013ef/README.md"
+   },
+   "plain-text-output": {
+    "value": "yes",
+    "quote": "Verbose output of each port’s status; redirects output to a text file",
+    "source": "https://github.com/tekshteint/Pmap/blob/bb054b7dd4ceecc6e32c58d294e4a6a7a7c013ef/README.md"
+   },
+   "self-contained-program": {
+    "value": "yes",
+    "quote": "The script operates independently, without the need for additional tools or modules.",
+    "source": "https://github.com/tekshteint/Pmap/blob/bb054b7dd4ceecc6e32c58d294e4a6a7a7c013ef/README.md"
+   }
+  },
+  "KrigsWork/rnmap": {
+   "nmap-style-command-flags": {
+    "value": "yes",
+    "quote": "rnmap повторяет CLI и формат вывода nmap для реализованных функций",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "syn-scan": {
+    "value": "yes",
+    "quote": "| TCP SYN | `-sS` | Raw-пакеты (`AF_INET/SOCK_RAW` + `IP_HDRINCL`)",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "udp-scan": {
+    "value": "yes",
+    "quote": "| UDP | `-sU` | Пустые и протокольные пробы (DNS, NTP, SNMP, SSDP и др.)",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "scans-without-root": {
+    "value": "yes",
+    "quote": "Асинхронный `tokio`-скан без привилегий. Режим по умолчанию для обычного пользователя.",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "flexible-target-syntax": {
+    "value": "yes",
+    "quote": "IPv4-адреса, CIDR, диапазоны (`192.168.1.1-10`, `192.168.1.1-192.168.1.50`), сокращения",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "custom-port-selection": {
+    "value": "yes",
+    "quote": "Порты: списки, диапазоны, `-p-`, `-F`, `--top-ports N`, имена сервисов",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "top-ports-preset": {
+    "value": "yes",
+    "quote": "Порты: списки, диапазоны, `-p-`, `-F`, `--top-ports N`",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "nmap-output-formats": {
+    "value": "yes",
+    "quote": "Вывод: normal, XML (` `), grepable (`-oN`, `-oX`, `-oG`, `-oA`)",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "banner-grabbing": {
+    "value": "yes",
+    "quote": "SSH, FTP, SMTP, MySQL, Redis, Memcached, PostgreSQL и generic-баннеры.",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "stealth-flag-scans": {
+    "value": "yes",
+    "quote": "| TCP FIN | `-sF` | Скрытый скан с флагом FIN",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "reads-targets-from-files": {
+    "value": "yes",
+    "quote": "Списки целей `-iL FILE` (`-` читает stdin)",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "target-exclusions": {
+    "value": "yes",
+    "quote": "список исключений `--excludefile FILE`; комментарии `#` поддерживаются",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "self-contained-program": {
+    "value": "yes",
+    "quote": "Без интерпретатора, внешних скриптов и зависимостей времени выполнения.",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "port-state-details": {
+    "value": "yes",
+    "quote": "`--open`, `--reason`, `-v`, `-vv`, `--randomize-hosts`, `-n`.",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "Асинхронный I/O на `tokio`, конкурентные connect-пробы",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "probe-timeout-controls": {
+    "value": "yes",
+    "quote": "`--scan-delay`, `--connect-timeout`, `--host-timeout`, `--max-retries`, `--max-concurrency`.",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "ack-firewall-mapping": {
+    "value": "yes",
+    "quote": "| TCP ACK | `-sA` | Картирование правил файрвола: `unfiltered` / `filtered`.",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "skippable-host-discovery": {
+    "value": "yes",
+    "quote": "sudo rnmap -sS -Pn -p- --min-rate 5000 10.0.0.5",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "tls-certificate-inspection": {
+    "value": "yes",
+    "quote": "Реальное TLS-рукопожатие: `ssl-cert` с Subject/CN, SAN и сроком действия",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "http-service-probing": {
+    "value": "yes",
+    "quote": "HTTP-пробы `GET /`, `OPTIONS /` и запрос несуществующего пути.",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "port-service-names": {
+    "value": "yes",
+    "quote": "Имена сервисов, top-ports и имена портов из `/usr/share/nmap/nmap-services`",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "randomized-scan-order": {
+    "value": "yes",
+    "quote": "`--open`, `--reason`, `-v`, `-vv`, `--randomize-hosts`, `-n`.",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "plain-text-output": {
+    "value": "yes",
+    "quote": "Привычный normal/XML/grepable вывод, который можно парсить теми же инструментами",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "multiple-outputs-at-once": {
+    "value": "yes",
+    "quote": "# Определение сервисов и версий + все форматы вывода",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "compact-output-formats": {
+    "value": "yes",
+    "quote": "Вывод: normal, XML (` `), grepable (`-oN`, `-oX`, `-oG`, `-oA`)",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "detailed-run-diagnostics": {
+    "value": "yes",
+    "quote": "`--open`, `--reason`, `-v`, `-vv`, `--randomize-hosts`, `-n`.",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "dns-lookup-features": {
+    "value": "yes",
+    "quote": "DNS-имена резолвятся конкурентно.",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md"
+   },
+   "service-version-detection": {
+    "value": "partial",
+    "quote": "| Определение сервисов (`-sV`) | ✅ | 🟡 HTTP/HTTPS + fingerprint-strings",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/FEATURES.md",
+    "second_check": true
+   },
+   "operating-system-detection": {
+    "value": "no",
+    "quote": "| Определение ОС (`-O`) | ✅ | ❌ |",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/FEATURES.md",
+    "second_check": true
+   },
+   "scripting-engine": {
+    "value": "no",
+    "quote": "| NSE/Lua-скрипты | ✅ | ❌ |",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/FEATURES.md",
+    "second_check": true
+   },
+   "host-discovery": {
+    "value": "partial",
+    "quote": "| Обнаружение хостов (`-sn`) | ✅ | 🟡 ARP для локальных Ethernet-подсетей",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/FEATURES.md",
+    "second_check": true
+   },
+   "xml-output": {
+    "value": "partial",
+    "quote": "✅ (подмножество схемы XML; протоколы и ` ` для комбинированных сканов)",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/FEATURES.md",
+    "second_check": true
+   },
+   "timing-templates": {
+    "value": "partial",
+    "quote": "🟡 профили таймингов и rate limiter для raw SYN/FIN/NULL/Xmas/ACK",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/FEATURES.md",
+    "second_check": true
+   },
+   "rate-limiting": {
+    "value": "partial",
+    "quote": "🟡 профили таймингов и rate limiter для raw SYN/FIN/NULL/Xmas/ACK; для connect/UDP темп задают `--scan-delay`",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/FEATURES.md",
+    "second_check": true
+   },
+   "firewall-evasion-techniques": {
+    "value": "no",
+    "quote": "| Обход файрволов/IDS (decoys, fragmentation, spoofing, `--data*`, `--ttl`) | ✅ | ❌ |",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/FEATURES.md",
+    "second_check": true
+   },
+   "indirect-relay-scans": {
+    "value": "no",
+    "quote": "| Maimon/Idle/Window и др. (`-sM`, `-sI`, `-sW`, ...) | ✅ | ❌ |",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/FEATURES.md",
+    "second_check": true
+   },
+   "configurable-service-probes": {
+    "value": "partial",
+    "quote": "Полный движок всех TCP/UDP-проб nmap пока не реализован. Файл по умолчанию",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/README.md",
+    "second_check": true
+   },
+   "resumes-interrupted-scans": {
+    "value": "no",
+    "quote": "| Прокси, stylesheet, интерактивный режим, `--resume` | ✅ | ❌ |",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/FEATURES.md",
+    "second_check": true
+   },
+   "interactive-terminal-interface": {
+    "value": "no",
+    "quote": "| Прокси, stylesheet, интерактивный режим, `--resume` | ✅ | ❌ |",
+    "source": "https://github.com/KrigsWork/rnmap/blob/f5235a045e2cedcdd138828bad307fefd22589fc4864be280c109f11786f13d1/FEATURES.md",
+    "second_check": true
+   }
+  },
+  "zerom0/rmap": {
+   "flexible-target-syntax": {
+    "value": "yes",
+    "quote": "hosts: CIDR notation, like `192.168.1.1/24`",
+    "source": "https://github.com/zerom0/rmap/blob/3cf0e988a9769a71fd5819af558272715f9f4bd8/README.md"
+   },
+   "custom-port-selection": {
+    "value": "yes",
+    "quote": "ports: Comma separated values, like `80,443`",
+    "source": "https://github.com/zerom0/rmap/blob/3cf0e988a9769a71fd5819af558272715f9f4bd8/README.md"
+   },
+   "probe-timeout-controls": {
+    "value": "yes",
+    "quote": "timeout-ms: Timeout if a port is closed and silent",
+    "source": "https://github.com/zerom0/rmap/blob/3cf0e988a9769a71fd5819af558272715f9f4bd8/README.md"
+   }
+  },
+  "Krainium/rnmap": {
+   "nmap-style-command-flags": {
+    "value": "yes",
+    "quote": "Same flags as Nmap. If you know Nmap you already know `rnmap`.",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "syn-scan": {
+    "value": "yes",
+    "quote": "TCP SYN scan. Raw packets. Falls back to connect when you lack `CAP_NET_RAW`.",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "service-version-detection": {
+    "value": "yes",
+    "quote": "Service detection. Banner grabbing. Regex matching. Knows SSH, HTTP, FTP, SMTP",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "scans-without-root": {
+    "value": "yes",
+    "quote": "TCP connect scan. Works without root.",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "host-discovery": {
+    "value": "yes",
+    "quote": "Host discovery. ICMP echo. TCP ping.",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "flexible-target-syntax": {
+    "value": "yes",
+    "quote": "Single IP. Hostname. CIDR. Dashed range. File list.",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "custom-port-selection": {
+    "value": "yes",
+    "quote": "Port spec. `22,80` or `1-1024` or `-`",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "top-ports-preset": {
+    "value": "yes",
+    "quote": "Top-ports list baked in. `--top-ports 100` works out of the box.",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "xml-output": {
+    "value": "yes",
+    "quote": "XML parses with the same DTD as Nmap for the bits that overlap.",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "banner-grabbing": {
+    "value": "yes",
+    "quote": "Service detection. Banner grabbing. Regex matching.",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "reads-targets-from-files": {
+    "value": "yes",
+    "quote": "| `-iL ` | Read targets from file |",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "timing-templates": {
+    "value": "yes",
+    "quote": "Timing templates `-T0` through `-T5`. Same meaning as Nmap.",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "JSON output round-trips through any parser.",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "self-contained-program": {
+    "value": "yes",
+    "quote": "Single 2.8 MB static binary. No `libpcap`. No runtime deps.",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "a `tokio` semaphore that bounds in-flight probes per host",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "skippable-host-discovery": {
+    "value": "yes",
+    "quote": "| `-Pn` | Skip host discovery |",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "plain-text-output": {
+    "value": "yes",
+    "quote": "| `-oN ` | Normal output |",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "multiple-outputs-at-once": {
+    "value": "yes",
+    "quote": "Write all three at once with `-oA`.",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "detailed-run-diagnostics": {
+    "value": "yes",
+    "quote": "| `-v` | Verbose |",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "dns-lookup-features": {
+    "value": "yes",
+    "quote": "| `-n` | Skip reverse DNS |",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md"
+   },
+   "udp-scan": {
+    "value": "no",
+    "quote": "Things real Nmap does that `rnmap` does not. - UDP scan",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md",
+    "second_check": true
+   },
+   "operating-system-detection": {
+    "value": "no",
+    "quote": "- OS fingerprinting",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md",
+    "second_check": true
+   },
+   "scripting-engine": {
+    "value": "no",
+    "quote": "- NSE script engine",
+    "source": "https://github.com/Krainium/rnmap/blob/526712bf757d5bbcadf7f0f22c9d2c589f0fe61d/README.md",
+    "second_check": true
+   }
+  },
+  "HuangYanQwQ/nmap-min-rust": {
+   "nmap-style-command-flags": {
+    "value": "yes",
+    "quote": "原版 Nmap 命令可直接运行",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "syn-scan": {
+    "value": "yes",
+    "quote": "`ghost`（半开 SYN）、`handshake`、`ack`、`fin`、`null`、`xmas`、`maimon`",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "udp-scan": {
+    "value": "yes",
+    "quote": "原始 UDP + ICMP quoted 关联；无权限时 connected UDP 回退",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "service-version-detection": {
+    "value": "yes",
+    "quote": "协议快速路径 + 并行 `nmap-service-probes` 引擎；`--service` / `--service-deep`",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "scans-without-root": {
+    "value": "yes",
+    "quote": "`--mode handshake` 与 connected UDP 不需要 root。",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "host-discovery": {
+    "value": "yes",
+    "quote": "`hybrid`（ARP + ICMP/TCP 竞速）、`arp`、`icmp`、`tcp`、`handshake`、`none`",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "flexible-target-syntax": {
+    "value": "yes",
+    "quote": "目标支持 IPv4/IPv6、CIDR、区间、主机名、`-iL` 文件与排除规则。",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "custom-port-selection": {
+    "value": "yes",
+    "quote": "`-p-` / `-p80,443` / `-F` / `--top-ports N`",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "top-ports-preset": {
+    "value": "yes",
+    "quote": "全端口、指定端口、top 端口",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "banner-grabbing": {
+    "value": "yes",
+    "quote": "TLS 证书/ALPN、Banner、OS 栈启发式、设备类别与 MAC OUI",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "stealth-flag-scans": {
+    "value": "yes",
+    "quote": "`-sS` / `-sT` / `-sA` / `-sF` / `-sN` / `-sX` / `-sM`",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "reads-targets-from-files": {
+    "value": "yes",
+    "quote": "`-iL FILE` / `--excludefile FILE` / `-oN FILE`",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "target-exclusions": {
+    "value": "yes",
+    "quote": "目标文件、排除文件、文本报告",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "timing-templates": {
+    "value": "yes",
+    "quote": "`-T0` … `-T5` / `--min-rate` / `--max-rate`",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "rate-limiting": {
+    "value": "yes",
+    "quote": "`--min-rate` / `--max-rate` / `--max-retries` / `--host-timeout`",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "firewall-evasion-techniques": {
+    "value": "yes",
+    "quote": "抖动、限速、乱序、分片、载荷填充、诱饵、TTL/源端口控制",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "机器可读输出请用 `--format json` 或 `ndjson`。",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "未知端口进入并行探针引擎，按 probable-port/intensity 调度",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "probe-timeout-controls": {
+    "value": "yes",
+    "quote": "`--service-probes-parallel N` / `--service-probe-timeout-ms MS`",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "ack-firewall-mapping": {
+    "value": "yes",
+    "quote": "`ghost`（半开 SYN）、`handshake`、`ack`、`fin`",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "skippable-host-discovery": {
+    "value": "yes",
+    "quote": "跳过发现 / 仅发现 / ICMP、ARP、TCP 发现",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "tls-certificate-inspection": {
+    "value": "yes",
+    "quote": "TLS 证书/ALPN、Banner、OS 栈启发式",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "configurable-service-probes": {
+    "value": "yes",
+    "quote": "使用外部 `nmap-service-probes`",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "source-address-control": {
+    "value": "yes",
+    "quote": "诱饵、TTL/源端口控制",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "randomized-scan-order": {
+    "value": "yes",
+    "quote": "抖动、限速、乱序、分片",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "plain-text-output": {
+    "value": "yes",
+    "quote": "目标文件、排除文件、文本报告",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md"
+   },
+   "operating-system-detection": {
+    "value": "partial",
+    "quote": "OS 指纹是启发式评分，覆盖面小于 Nmap OS 数据库",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md",
+    "second_check": true
+   },
+   "scripting-engine": {
+    "value": "no",
+    "quote": "本工具不包含 NSE、漏洞利用、口令爆破、认证尝试或 DNS 枚举。",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md",
+    "second_check": true
+   },
+   "nmap-output-formats": {
+    "value": "partial",
+    "quote": "明确不支持并会报错：`-sC`/`--script*`、`--traceroute`、`-oX`/`-oG`/`-oA`。",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md",
+    "second_check": true
+   },
+   "xml-output": {
+    "value": "no",
+    "quote": "明确不支持并会报错：`-sC`/`--script*`、`--traceroute`、`-oX`/`-oG`/`-oA`。",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md",
+    "second_check": true
+   },
+   "ipv6-scanning": {
+    "value": "partial",
+    "quote": "原始 IPv6 扫描未实现",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md",
+    "second_check": true
+   },
+   "traceroute-mapping": {
+    "value": "no",
+    "quote": "明确不支持并会报错：`-sC`/`--script*`、`--traceroute`",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md",
+    "second_check": true
+   },
+   "credential-features": {
+    "value": "no",
+    "quote": "本工具不包含 NSE、漏洞利用、口令爆破、认证尝试或 DNS 枚举。",
+    "source": "https://github.com/HuangYanQwQ/nmap-min-rust/blob/15e9371752aaeafae0a625d20057644995a8e7a461345b4d2111c9d12dd1e74d/README.md",
+    "second_check": true
+   }
+  },
+  "benes83-fra/rustlite-scan": {
+   "flexible-target-syntax": {
+    "value": "yes",
+    "quote": "Port scanning for one or multiple targets (CLI-driven).",
+    "source": "https://github.com/benes83-fra/rustlite-scan/blob/e31eeaf8ff21d5c3fe4f602be6d3064277530477/README.md"
+   },
+   "custom-port-selection": {
+    "value": "yes",
+    "quote": "cargo run --release -- --target 192.168.1.1 --ports 1-1024",
+    "source": "https://github.com/benes83-fra/rustlite-scan/blob/e31eeaf8ff21d5c3fe4f602be6d3064277530477/README.md"
+   },
+   "reads-targets-from-files": {
+    "value": "yes",
+    "quote": "cargo run --release -- --targets targets.txt --ports 22,80,443",
+    "source": "https://github.com/benes83-fra/rustlite-scan/blob/e31eeaf8ff21d5c3fe4f602be6d3064277530477/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "JSON — structured, machine-readable results suitable for further processing.",
+    "source": "https://github.com/benes83-fra/rustlite-scan/blob/e31eeaf8ff21d5c3fe4f602be6d3064277530477/README.md"
+   },
+   "runs-on-multiple-platforms": {
+    "value": "yes",
+    "quote": "Portable: builds with Cargo and runs on any platform supported by Rust.",
+    "source": "https://github.com/benes83-fra/rustlite-scan/blob/e31eeaf8ff21d5c3fe4f602be6d3064277530477/README.md"
+   },
+   "http-service-probing": {
+    "value": "yes",
+    "quote": "exensible set of probes to discover different services in the network",
+    "source": "https://github.com/benes83-fra/rustlite-scan/blob/e31eeaf8ff21d5c3fe4f602be6d3064277530477/README.md"
+   },
+   "extra-report-formats": {
+    "value": "yes",
+    "quote": "CSV — quick tabular export for spreadsheets and simple reporting.",
+    "source": "https://github.com/benes83-fra/rustlite-scan/blob/e31eeaf8ff21d5c3fe4f602be6d3064277530477/README.md"
+   },
+   "credential-features": {
+    "value": "yes",
+    "quote": "probe_mode=aggressive (must be set to enable credential probing)",
+    "source": "https://github.com/benes83-fra/rustlite-scan/blob/e31eeaf8ff21d5c3fe4f602be6d3064277530477/README.md"
+   }
+  },
+  "Hroberts1/rmap": {
+   "syn-scan": {
+    "value": "yes",
+    "quote": "TCP connect, SYN and UDP scans, ICMP/ARP host discovery",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "udp-scan": {
+    "value": "yes",
+    "quote": "TCP connect, SYN and UDP scans, ICMP/ARP host discovery",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "service-version-detection": {
+    "value": "yes",
+    "quote": "Identify the software and version behind each open port",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "scans-without-root": {
+    "value": "yes",
+    "quote": "TCP connect (no privileges), TCP SYN, UDP",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "host-discovery": {
+    "value": "yes",
+    "quote": "Probe hosts first and skip the ones that don't answer",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "flexible-target-syntax": {
+    "value": "yes",
+    "quote": "`192.168.1.0/24`, `10.0.0.1-50`, `10.0.0.5-10.0.0.40`, `10.1-2.0.1-254`, `router.lan`, `::1`",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "custom-port-selection": {
+    "value": "yes",
+    "quote": "`22,80,443`, `1-1024`, `common` (about 100 frequently used ports), `all`",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "top-ports-preset": {
+    "value": "yes",
+    "quote": "`common` (about 100 frequently used ports)",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "cve-vulnerability-matching": {
+    "value": "yes",
+    "quote": "Flag potential CVEs for identified services",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "ipv6-scanning": {
+    "value": "yes",
+    "quote": "The raw backend covers IPv4 and IPv6 (Linux 4.5 or later for IPv6).",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "target-exclusions": {
+    "value": "yes",
+    "quote": "Addresses never to probe, same syntax as Targets",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "timing-templates": {
+    "value": "yes",
+    "quote": "T0 paranoid … T3 normal … T5 insane",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "rate-limiting": {
+    "value": "yes",
+    "quote": "Probes per second, or empty for unlimited",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "[serde] /serde_json for the JSON report format",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "runs-on-multiple-platforms": {
+    "value": "yes",
+    "quote": "on Windows and macOS, rmap still runs the scan and prints a warning",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "port-state-details": {
+    "value": "yes",
+    "quote": "`open?` in the port table means `open|filtered` (no reply; may be open)",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "skippable-host-discovery": {
+    "value": "yes",
+    "quote": "| Discovery | Probe hosts first and skip the ones that don't answer |",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "configurable-service-probes": {
+    "value": "yes",
+    "quote": "[Adding a probe or match rule]",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "offline-vulnerability-database": {
+    "value": "yes",
+    "quote": "rmap matches services against a local CVE database file, `vulns.db`.",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "scan-comparison": {
+    "value": "yes",
+    "quote": "| `c` | Compare with a saved scan |",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "interactive-terminal-interface": {
+    "value": "yes",
+    "quote": "A network scanner written from scratch in Rust, driven by an interactive terminal UI.",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "result-organizing-tools": {
+    "value": "yes",
+    "quote": "| `/` | Filter the host list (below) |",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "saved-scan-settings": {
+    "value": "yes",
+    "quote": "save the current form (everything except Targets) as a named profile",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "detailed-run-diagnostics": {
+    "value": "yes",
+    "quote": "| `L` | Full-screen scrollable log |",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "dns-lookup-features": {
+    "value": "yes",
+    "quote": "[Host names]",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   },
+   "scan-safety-safeguards": {
+    "value": "yes",
+    "quote": "rmap asks for confirmation before it touches public addresses.",
+    "source": "https://github.com/Hroberts1/rmap/blob/7f405526d0f689905313ab7925920d8d8949cbd3/README.md"
+   }
+  },
+  "MeghP89/Synapse": {
+   "syn-scan": {
+    "value": "yes",
+    "quote": "**SYN scan** — raw TCP SYN, never completes the handshake",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "udp-scan": {
+    "value": "yes",
+    "quote": "**UDP scan** — async UDP probe with ICMP port-unreachable detection",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "scans-without-root": {
+    "value": "yes",
+    "quote": "`connect`, `udp`, `--probe`, and `--diff` work without root",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "host-discovery": {
+    "value": "yes",
+    "quote": "**ICMP host discovery** — ping sweep before scanning, skips dead hosts",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "flexible-target-syntax": {
+    "value": "yes",
+    "quote": "single IP, CIDR, octet ranges (e.g. `10.0.0.1-50`), or hostnames",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "custom-port-selection": {
+    "value": "yes",
+    "quote": "Comma-separated or range (e.g. `80,443` or `1-1024`)",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "top-ports-preset": {
+    "value": "yes",
+    "quote": "Top 20 common ports",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "banner-grabbing": {
+    "value": "yes",
+    "quote": "**HTTP banner grab** (`--probe`) — inline `GET /` on open ports",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "stealth-flag-scans": {
+    "value": "yes",
+    "quote": "**FIN / NULL / XMAS scans** — RFC-compliant evasion techniques",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "firewall-evasion-techniques": {
+    "value": "yes",
+    "quote": "FIN scan for stateless firewall evasion",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "runs-on-multiple-platforms": {
+    "value": "yes",
+    "quote": "Downloads a pre-built binary for your platform (Linux/macOS × x86_64/aarch64).",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "port-state-details": {
+    "value": "yes",
+    "quote": "report `open|filtered` vs `closed`",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "parallel-scanning": {
+    "value": "yes",
+    "quote": "full TCP connect, async with configurable concurrency",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "probe-timeout-controls": {
+    "value": "yes",
+    "quote": "Timeout per port in milliseconds",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "ack-firewall-mapping": {
+    "value": "yes",
+    "quote": "**ACK scan** — maps firewall rules rather than port state",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "tls-certificate-inspection": {
+    "value": "yes",
+    "quote": "extracts cert CN, SAN, issuer, expiry, and TLS version",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "http-service-probing": {
+    "value": "yes",
+    "quote": "extracts status code, `Server` header, and page",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "port-service-names": {
+    "value": "yes",
+    "quote": "**Service lookup** — maps ports to service names from `nmap-services`",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "plain-text-output": {
+    "value": "yes",
+    "quote": "Save text report to `results/`",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "scan-comparison": {
+    "value": "yes",
+    "quote": "compares current scan against the last saved result for the same target",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "dns-lookup-features": {
+    "value": "yes",
+    "quote": "**PTR DNS resolution** — reverse-resolves IPs to hostnames",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   },
+   "scan-safety-safeguards": {
+    "value": "yes",
+    "quote": "The following public DNS servers are always excluded from scans",
+    "source": "https://github.com/MeghP89/Synapse/blob/78decfdde30d992f5aea4261734ae30fe638de37/README.md"
+   }
+  },
+  "Sal1699/RustyMap": {
+   "nmap-style-command-flags": {
+    "value": "yes",
+    "quote": "rustymap --sS --sV -O --oH report.html --cve-db cves.json 10.0.0.0/24",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "syn-scan": {
+    "value": "yes",
+    "quote": "TCP connect (`--sT`), SYN (`--sS` + driver-less emulation fallback)",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "udp-scan": {
+    "value": "yes",
+    "quote": "ACK (`--sA`), UDP (`--sU`), Idle/Zombie (`--sI`)",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "service-version-detection": {
+    "value": "yes",
+    "quote": "**Service/version detection**: `--sV` with banner grab, active probes, and real TLS handshake",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "operating-system-detection": {
+    "value": "yes",
+    "quote": "`-O` based on TTL + port/banner heuristics",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "scripting-engine": {
+    "value": "yes",
+    "quote": "**Rhai scripting**: 117 built-in NSE-equivalent scripts baked into the binary",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "scans-without-root": {
+    "value": "yes",
+    "quote": "# TCP connect scan (no privileges)",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "host-discovery": {
+    "value": "yes",
+    "quote": "**Host discovery**: ARP, ICMP echo (`--PE`), skip-discovery (`--Pn`), ping-only (`--sn`)",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "top-ports-preset": {
+    "value": "yes",
+    "quote": "`--exclude-file`, `--top-ports N`, `--randomize-hosts`",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "nmap-output-formats": {
+    "value": "yes",
+    "quote": "normal, grepable (`--oG`), JSON, HTML, Markdown, nmap-compatible XML (`--oX`)",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "xml-output": {
+    "value": "yes",
+    "quote": "nmap-compatible XML (`--oX`)",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "banner-grabbing": {
+    "value": "yes",
+    "quote": "`--sV` with banner grab, active probes",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "cve-vulnerability-matching": {
+    "value": "yes",
+    "quote": "**CVE correlation**: built-in 25-entry CVE regex DB baked into the binary",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "stealth-flag-scans": {
+    "value": "yes",
+    "quote": "FIN (`--sF`), NULL (`--sN`), Xmas (`--sX`)",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "ipv6-scanning": {
+    "value": "yes",
+    "quote": "**IPv6**: connect-scan, service probe, and TLS probe all work over v6.",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "reads-targets-from-files": {
+    "value": "yes",
+    "quote": "**Target controls**: `--iL FILE`, `--exclude`",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "target-exclusions": {
+    "value": "yes",
+    "quote": "`--iL FILE`, `--exclude`, `--exclude-file`",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "timing-templates": {
+    "value": "yes",
+    "quote": "**Timing**: `-T0..T5` presets, `--max-rate PPS`",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "rate-limiting": {
+    "value": "yes",
+    "quote": "`--max-rate PPS`, `--scan-delay`, `--adaptive` rate limiter",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "firewall-evasion-techniques": {
+    "value": "yes",
+    "quote": "fragmentation (with overlap), decoys (`-D`, `--decoy-random N`, `--decoy-preping`)",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "normal, grepable (`--oG`), JSON, HTML, Markdown",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "runs-on-multiple-platforms": {
+    "value": "yes",
+    "quote": "| Windows | x86_64 (MSVC) | [rustymap-windows-x86_64.zip] | | Linux | x86_64 (glibc) |",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "port-state-details": {
+    "value": "yes",
+    "quote": "`--reason` annotates each state with why",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "probe-timeout-controls": {
+    "value": "yes",
+    "quote": "`--host-timeout`",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "ack-firewall-mapping": {
+    "value": "yes",
+    "quote": "Xmas (`--sX`), ACK (`--sA`)",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "indirect-relay-scans": {
+    "value": "yes",
+    "quote": "# Idle (zombie) scan rustymap --sI 192.168.1.250:80 10.0.0.5",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "skippable-host-discovery": {
+    "value": "yes",
+    "quote": "skip-discovery (`--Pn`)",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "tls-certificate-inspection": {
+    "value": "yes",
+    "quote": "real TLS handshake (cert subject/issuer/SANs/expiry/key-bits",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "built-in-vulnerability-checks": {
+    "value": "yes",
+    "quote": "service exposure, no-auth checks, web misconfig, cleartext protocols",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "offline-vulnerability-database": {
+    "value": "yes",
+    "quote": "built-in 25-entry CVE regex DB baked into the binary",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "source-address-control": {
+    "value": "yes",
+    "quote": "decoys (`-D`, `--decoy-random N`, `--decoy-preping`)",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "custom-packet-tools": {
+    "value": "yes",
+    "quote": "custom TCP flags, stack profile emulation",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "randomized-scan-order": {
+    "value": "yes",
+    "quote": "`--top-ports N`, `--randomize-hosts`",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "plain-text-output": {
+    "value": "yes",
+    "quote": "**Output formats**: normal, grepable (`--oG`)",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "extra-report-formats": {
+    "value": "yes",
+    "quote": "JSON, HTML, Markdown, nmap-compatible XML (`--oX`), custom Tera templates",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "multiple-outputs-at-once": {
+    "value": "yes",
+    "quote": "`-oA PREFIX` writes all six at once",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "compact-output-formats": {
+    "value": "yes",
+    "quote": "normal, grepable (`--oG`)",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "scan-comparison": {
+    "value": "yes",
+    "quote": "SQLite history, `--diff` against previous scan",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "resumes-interrupted-scans": {
+    "value": "yes",
+    "quote": "`--resume ` picks up an interrupted scan from the DB",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "interactive-terminal-interface": {
+    "value": "yes",
+    "quote": "`--tui` opens a two-pane ratatui UI for walking through scan results",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "browser-or-http-access": {
+    "value": "yes",
+    "quote": "`rustymap --serve` launches a local dashboard with scan history search",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "result-organizing-tools": {
+    "value": "yes",
+    "quote": "**Tags**: label hosts and ports for categorization",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "detailed-run-diagnostics": {
+    "value": "yes",
+    "quote": "**Audit log**: JSONL log of every action with timestamps",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "dns-lookup-features": {
+    "value": "yes",
+    "quote": "enumeration with wildcard detection (`--dns-enum`), reverse sweep (`--dns-reverse`)",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "traceroute-mapping": {
+    "value": "yes",
+    "quote": "`--traceroute` wraps system tracert/traceroute; `--topology FILE` renders all paths",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "credential-features": {
+    "value": "yes",
+    "quote": "**Credentials vault**: encrypted storage for pentest credentials",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "scan-safety-safeguards": {
+    "value": "yes",
+    "quote": "`--host-timeout`, `--confirm-large` safety rail",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   },
+   "scheduled-scans": {
+    "value": "yes",
+    "quote": "**Scheduling**: `--every 1h` for recurring scans",
+    "source": "https://github.com/Sal1699/RustyMap/blob/2c6572babab93d1f79dcd5a967bd9e1e98630d5c/README.md"
+   }
+  },
+  "NHTanvir/lancer-nmap": {
+   "nmap-style-command-flags": {
+    "value": "yes",
+    "quote": "accepts nmap-style flags verbatim",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "service-version-detection": {
+    "value": "yes",
+    "quote": "`-sV` service/version detection (full probe DB) | ✅ working",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "scans-without-root": {
+    "value": "yes",
+    "quote": "`-sT` TCP connect scan | ✅ working (default unprivileged path)",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "host-discovery": {
+    "value": "yes",
+    "quote": "Host discovery: `-Pn` / `-sn` / TCP-connect ping | ✅ working",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "flexible-target-syntax": {
+    "value": "yes",
+    "quote": "Target spec (IP / CIDR / octet-range / `-iL` / `-iR` / `--exclude`) | ✅ working",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "custom-port-selection": {
+    "value": "yes",
+    "quote": "`--top-ports` / `-F` / `-p` (incl. `T:`/`U:`/`S:` tags) | ✅ working",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "top-ports-preset": {
+    "value": "yes",
+    "quote": "`--top-ports` / `-F` / `-p` (incl. `T:`/`U:`/`S:` tags) | ✅ working",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "nmap-output-formats": {
+    "value": "yes",
+    "quote": "Output: Normal / XML (nmap.dtd) / Grepable / SK / JSON / SARIF / CSV | ✅ working",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "xml-output": {
+    "value": "yes",
+    "quote": "Output: Normal / XML (nmap.dtd) / Grepable",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "reads-targets-from-files": {
+    "value": "yes",
+    "quote": "Target spec (IP / CIDR / octet-range / `-iL` / `-iR` / `--exclude`) | ✅ working",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "target-exclusions": {
+    "value": "yes",
+    "quote": "`-iL` / `-iR` / `--exclude`) | ✅ working",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "timing-templates": {
+    "value": "yes",
+    "quote": "lancer-nmap --cli -sV -Pn --top-ports 1000 -T4 --open -oA recon scanme.nmap.org",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "Grepable / SK / JSON / SARIF / CSV | ✅ working",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "runs-on-multiple-platforms": {
+    "value": "yes",
+    "quote": "`build.bat` (Windows) / `./build-linux.sh` (Linux/macOS)",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "self-contained-program": {
+    "value": "yes",
+    "quote": "All are embedded via `include_str!` / `include_dir!` (no external files needed)",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "port-state-details": {
+    "value": "yes",
+    "quote": "`-oA` / `-oN` / `-oX` / `-oG` / `-oS` / `--open` / `--reason` | ✅ working",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "skippable-host-discovery": {
+    "value": "yes",
+    "quote": "Host discovery: `-Pn` / `-sn` / TCP-connect ping | ✅ working",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "configurable-service-probes": {
+    "value": "yes",
+    "quote": "and overridable with `--datadir `",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "port-service-names": {
+    "value": "yes",
+    "quote": "8 387 TCP / 19 022 UDP frequency-ranked (`--top-ports`)",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "custom-packet-tools": {
+    "value": "yes",
+    "quote": "tools/nping/ packet crafter (`lancer-nping`)",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "plain-text-output": {
+    "value": "yes",
+    "quote": "Output: Normal / XML (nmap.dtd) / Grepable",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "extra-report-formats": {
+    "value": "yes",
+    "quote": "Grepable / SK / JSON / SARIF / CSV | ✅ working",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "multiple-outputs-at-once": {
+    "value": "yes",
+    "quote": "`-oA` / `-oN` / `-oX` / `-oG` / `-oS` / `--open` / `--reason` | ✅ working",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "compact-output-formats": {
+    "value": "yes",
+    "quote": "XML (nmap.dtd) / Grepable / SK / JSON / SARIF / CSV",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "scan-comparison": {
+    "value": "yes",
+    "quote": "tools/ndiff/ scan-diff comparator (`lancer-ndiff`)",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "`lancer-nmap` ships as a **native GUI application** by default",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "browser-or-http-access": {
+    "value": "yes",
+    "quote": "Each Lancer clone exposes a control-plane HTTP server",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "detailed-run-diagnostics": {
+    "value": "yes",
+    "quote": "`-oA` / `-oN` / `-oX` / `-oG` / `-oS` / `--open` / `--reason` | ✅ working",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md"
+   },
+   "syn-scan": {
+    "value": "no",
+    "quote": "raw scans | ⏳ fall back to connect until the pnet/pcap raw TX+RX path lands",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md",
+    "second_check": true
+   },
+   "udp-scan": {
+    "value": "no",
+    "quote": "`-sS/-sU/-sN/-sF/-sX/-sA/-sW/-sM` raw scans | ⏳ fall back to connect",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md",
+    "second_check": true
+   },
+   "operating-system-detection": {
+    "value": "partial",
+    "quote": "✅ working (TTL-class features; full 16-probe stack is roadmap)",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md",
+    "second_check": true
+   },
+   "scripting-engine": {
+    "value": "partial",
+    "quote": "socket-based scripts run, heavy-`nselib` fidelity ongoing",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md",
+    "second_check": true
+   },
+   "stealth-flag-scans": {
+    "value": "no",
+    "quote": "`-sS/-sU/-sN/-sF/-sX/-sA/-sW/-sM` raw scans | ⏳ fall back to connect",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md",
+    "second_check": true
+   },
+   "firewall-evasion-techniques": {
+    "value": "no",
+    "quote": "Evasion (`-D`/`-f`/`--mtu`/`--spoof-mac`/`--badsum`/`--ttl`) | ⏳ parsed; applied once raw TX lands",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md",
+    "second_check": true
+   },
+   "ack-firewall-mapping": {
+    "value": "no",
+    "quote": "`-sS/-sU/-sN/-sF/-sX/-sA/-sW/-sM` raw scans | ⏳ fall back to connect",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md",
+    "second_check": true
+   },
+   "indirect-relay-scans": {
+    "value": "no",
+    "quote": "`-sI` idle, `-sO` IP-proto, `-sY/-sZ` SCTP, `-b` FTP-bounce | ⏳ roadmap",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md",
+    "second_check": true
+   },
+   "source-address-control": {
+    "value": "no",
+    "quote": "Evasion (`-D`/`-f`/`--mtu`/`--spoof-mac`/`--badsum`/`--ttl`) | ⏳ parsed; applied once raw TX lands",
+    "source": "https://github.com/NHTanvir/lancer-nmap/blob/90594ae5bed08e62a9f86c24442e8dfc6b2ce056/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

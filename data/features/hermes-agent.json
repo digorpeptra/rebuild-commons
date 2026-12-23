@@ -1,0 +1,1670 @@
+{
+ "software": "Hermes Agent",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "reuses-existing-agent-data",
+   "name": "Reuses existing agent data",
+   "group": "Setup"
+  },
+  {
+   "id": "persistent-memory",
+   "name": "Persistent memory",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "reusable-skills",
+   "name": "Reusable skills",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "creates-its-own-skills",
+   "name": "Creates its own skills",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "messaging-app-gateway",
+   "name": "Messaging app gateway",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "scheduled-tasks",
+   "name": "Scheduled tasks",
+   "group": "Automation"
+  },
+  {
+   "id": "multiple-model-providers",
+   "name": "Multiple model providers",
+   "group": "Models"
+  },
+  {
+   "id": "terminal-chat",
+   "name": "Terminal chat",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "telegram-bot",
+   "name": "Telegram bot",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "mcp-servers",
+   "name": "MCP servers",
+   "group": "Tools and extensions"
+  },
+  {
+   "id": "installs-alongside-hermes-agent",
+   "name": "Installs alongside Hermes Agent",
+   "group": "Setup"
+  },
+  {
+   "id": "searches-past-conversations",
+   "name": "Searches past conversations",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "runs-shell-commands",
+   "name": "Runs shell commands",
+   "group": "Tools and extensions"
+  },
+  {
+   "id": "reads-local-files",
+   "name": "Reads local files",
+   "group": "Tools and extensions"
+  },
+  {
+   "id": "web-search-or-fetch",
+   "name": "Web search or fetch",
+   "group": "Tools and extensions"
+  },
+  {
+   "id": "subagents",
+   "name": "Subagents",
+   "group": "Tools and extensions"
+  },
+  {
+   "id": "approval-prompts",
+   "name": "Approval prompts",
+   "group": "Safety"
+  },
+  {
+   "id": "installs-on-your-computer",
+   "name": "Installs on your computer",
+   "group": "Setup"
+  },
+  {
+   "id": "guided-setup",
+   "name": "Guided setup",
+   "group": "Setup"
+  },
+  {
+   "id": "local-models",
+   "name": "Local models",
+   "group": "Models"
+  },
+  {
+   "id": "custom-model-endpoints",
+   "name": "Custom model endpoints",
+   "group": "Models"
+  },
+  {
+   "id": "subscription-sign-in",
+   "name": "Subscription sign-in",
+   "group": "Models"
+  },
+  {
+   "id": "provider-fallback",
+   "name": "Provider fallback",
+   "group": "Models"
+  },
+  {
+   "id": "switches-models-in-chat",
+   "name": "Switches models in chat",
+   "group": "Models"
+  },
+  {
+   "id": "saves-chat-sessions",
+   "name": "Saves chat sessions",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "context-compression",
+   "name": "Context compression",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "runs-in-background",
+   "name": "Runs in background",
+   "group": "Automation"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "web-interface",
+   "name": "Web interface",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "discord-bot",
+   "name": "Discord bot",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "whatsapp-chat",
+   "name": "WhatsApp chat",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "email-or-sms-access",
+   "name": "Email or SMS access",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "matrix-or-chinese-chat-apps",
+   "name": "Matrix or Chinese chat apps",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "voice-features",
+   "name": "Voice features",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "docker-support",
+   "name": "Docker support",
+   "group": "Setup"
+  },
+  {
+   "id": "runs-on-raspberry-pi",
+   "name": "Runs on Raspberry Pi",
+   "group": "Setup"
+  },
+  {
+   "id": "browser-or-computer-control",
+   "name": "Browser or computer control",
+   "group": "Tools and extensions"
+  },
+  {
+   "id": "image-or-video-tools",
+   "name": "Image or video tools",
+   "group": "Tools and extensions"
+  },
+  {
+   "id": "plugins-or-hooks",
+   "name": "Plugins or hooks",
+   "group": "Tools and extensions"
+  },
+  {
+   "id": "webhook-triggers",
+   "name": "Webhook triggers",
+   "group": "Automation"
+  },
+  {
+   "id": "api-for-other-programs",
+   "name": "API for other programs",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "editor-integration",
+   "name": "Editor integration",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "one-shot-queries",
+   "name": "One-shot queries",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "slash-commands",
+   "name": "Slash commands",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "streams-replies",
+   "name": "Streams replies",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "interrupts-running-replies",
+   "name": "Interrupts running replies",
+   "group": "Chat and interfaces"
+  },
+  {
+   "id": "undo-or-rewind",
+   "name": "Undo or rewind",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "external-memory-backends",
+   "name": "External memory backends",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "multiple-profiles",
+   "name": "Multiple profiles",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "reviews-or-curates-skills",
+   "name": "Reviews or curates skills",
+   "group": "Memory and skills"
+  },
+  {
+   "id": "command-safety-policy",
+   "name": "Command safety policy",
+   "group": "Safety"
+  },
+  {
+   "id": "os-level-sandboxing",
+   "name": "OS-level sandboxing",
+   "group": "Safety"
+  },
+  {
+   "id": "chat-user-allowlist",
+   "name": "Chat user allowlist",
+   "group": "Safety"
+  },
+  {
+   "id": "redacts-sensitive-data",
+   "name": "Redacts sensitive data",
+   "group": "Safety"
+  },
+  {
+   "id": "can-skip-approvals",
+   "name": "Can skip approvals",
+   "group": "Safety"
+  },
+  {
+   "id": "configuration-files",
+   "name": "Configuration files",
+   "group": "Setup"
+  },
+  {
+   "id": "diagnostic-tools",
+   "name": "Diagnostic tools",
+   "group": "Setup"
+  },
+  {
+   "id": "managed-release-updates",
+   "name": "Managed release updates",
+   "group": "Setup"
+  },
+  {
+   "id": "signed-tool-action-receipts",
+   "name": "Signed tool action receipts",
+   "group": "Safety"
+  },
+  {
+   "id": "controls-hardware-boards",
+   "name": "Controls hardware boards",
+   "group": "Tools and extensions"
+  }
+ ],
+ "answers": {
+  "zeroclaw-labs/zeroclaw": {
+   "reuses-existing-agent-data": {
+    "value": "yes",
+    "quote": "--import ~/.codex/auth.json # if already signed in with Codex CLI",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "web dashboard for chat, memory browsing, config editing",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "messaging-app-gateway": {
+    "value": "yes",
+    "quote": "reaches the world through 30+ channels (Discord, Telegram, Matrix, email, voice, webhooks, your own CLI)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "event-triggered [Standard Operating Procedures] (MQTT / webhook / cron / peripheral)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "multiple-model-providers": {
+    "value": "yes",
+    "quote": "It talks to LLM providers (Anthropic, OpenAI, Ollama, and ~20 others)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "zeroclaw agent -a # interactive chat",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "telegram-bot": {
+    "value": "yes",
+    "quote": "Inbound messages from Discord, Telegram, Matrix, email, webhooks, CLI",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "mcp-servers": {
+    "value": "yes",
+    "quote": "acts through tools (shell, browser, HTTP, hardware, custom MCP servers)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "acts through tools (shell, browser, HTTP, hardware, custom MCP servers)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "web-search-or-fetch": {
+    "value": "yes",
+    "quote": "acts through tools (shell, browser, HTTP, hardware, custom MCP servers)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "approval-prompts": {
+    "value": "yes",
+    "quote": "medium-risk ops require approval, high-risk blocked",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "installs-on-your-computer": {
+    "value": "yes",
+    "quote": "Everything runs on your machine, with your keys, in your workspace.",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "guided-setup": {
+    "value": "yes",
+    "quote": "zeroclaw quickstart # one-shot setup: pick a provider, write a working config",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "Configure Anthropic, OpenAI, local Ollama, or any OpenAI-compatible endpoint.",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "local Ollama, or any OpenAI-compatible endpoint",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "subscription-sign-in": {
+    "value": "yes",
+    "quote": "For standard OpenAI Codex subscription auth, Quickstart can write the provider",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "provider-fallback": {
+    "value": "yes",
+    "quote": "[Fallback chains and routing] keep the agent running when a provider flakes.",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "runs-in-background": {
+    "value": "yes",
+    "quote": "zeroclaw service start # run it always-on in the background",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "with a web dashboard for chat, memory browsing, config editing",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "discord-bot": {
+    "value": "yes",
+    "quote": "Inbound messages from Discord, Telegram, Matrix, email, webhooks, CLI",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "email-or-sms-access": {
+    "value": "yes",
+    "quote": "Inbound messages from Discord, Telegram, Matrix, email, webhooks, CLI",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "matrix-or-chinese-chat-apps": {
+    "value": "yes",
+    "quote": "Inbound messages from Discord, Telegram, Matrix, email, webhooks, CLI",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "voice-features": {
+    "value": "yes",
+    "quote": "30+ channels (Discord, Telegram, Matrix, email, voice, webhooks, your own CLI)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "OS-level sandboxes (Landlock / Bubblewrap / Seatbelt / Docker)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "runs-on-raspberry-pi": {
+    "value": "yes",
+    "quote": "GPIO / I2C / SPI / USB on Raspberry Pi, STM32, Arduino, and ESP32",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "browser-or-computer-control": {
+    "value": "yes",
+    "quote": "acts through tools (shell, browser, HTTP, hardware, custom MCP servers)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "webhook-triggers": {
+    "value": "yes",
+    "quote": "event-triggered [Standard Operating Procedures] (MQTT / webhook / cron / peripheral)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "api-for-other-programs": {
+    "value": "yes",
+    "quote": "HTTP / WebSocket gateway for clients",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "editor-integration": {
+    "value": "yes",
+    "quote": "IDE / editor integration via [Agent Client Protocol]",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "streams-replies": {
+    "value": "yes",
+    "quote": "provider streaming failed, falling back to non-streaming chat",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "command-safety-policy": {
+    "value": "yes",
+    "quote": "Workspace boundaries, command policy, OS-level sandboxes",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "os-level-sandboxing": {
+    "value": "yes",
+    "quote": "OS-level sandboxes (Landlock / Bubblewrap / Seatbelt / Docker)",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "can-skip-approvals": {
+    "value": "yes",
+    "quote": "skip the safety gates with [YOLO mode] for dev boxes",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "One TOML file at `~/.zeroclaw/config.toml`.",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "signed-tool-action-receipts": {
+    "value": "yes",
+    "quote": "cryptographic [tool receipts] on every action",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   },
+   "controls-hardware-boards": {
+    "value": "yes",
+    "quote": "GPIO / I2C / SPI / USB on Raspberry Pi, STM32, Arduino, and ESP32",
+    "source": "https://github.com/zeroclaw-labs/zeroclaw/blob/30df41a2c86eef98b5262882c6bf5ab141b59de9/README.md"
+   }
+  },
+  "yungSNAT/reformed-agent": {
+   "reuses-existing-agent-data": {
+    "value": "yes",
+    "quote": "To keep using your existing profile, set `HERMES_HOME` to its directory",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   },
+   "messaging-app-gateway": {
+    "value": "yes",
+    "quote": "that you run from the command line or through chat platforms",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   },
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "that you run from the command line or through chat platforms",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   },
+   "mcp-servers": {
+    "value": "yes",
+    "quote": "such as FFmpeg for video or `npx` for some MCP servers",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "`sh`, `bash` and `git` for the agent's terminal and Git tools",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   },
+   "installs-on-your-computer": {
+    "value": "yes",
+    "quote": "It installs as Rust binaries and needs no Python or Node.js runtime.",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   },
+   "guided-setup": {
+    "value": "yes",
+    "quote": "\"$HOME/.local/bin/reformed\" setup",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   },
+   "saves-chat-sessions": {
+    "value": "yes",
+    "quote": "`reformed sessions prune` can delete snapshots newer than the age you specify",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   },
+   "runs-in-background": {
+    "value": "yes",
+    "quote": "To let a turn continue, start a shared gateway for an existing profile",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "From v0.23.0, download the desktop installer for your platform",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "The Linux image supports `amd64`, `arm64`, `arm/v7`, `386` and `riscv64`.",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   },
+   "runs-on-raspberry-pi": {
+    "value": "yes",
+    "quote": "If `dpkg --print-architecture` reports `armhf`, use the Armv7 hard-float build.",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   },
+   "image-or-video-tools": {
+    "value": "yes",
+    "quote": "tools that call another program, such as FFmpeg for video",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   },
+   "multiple-profiles": {
+    "value": "yes",
+    "quote": "`auth.json`, `.env` or `profiles` folder",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "no `config.yaml`, `cli-config.yaml`, `gateway.json`",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   },
+   "managed-release-updates": {
+    "value": "yes",
+    "quote": "To update an installed binary in place on Linux or macOS, run `reformed update --apply`.",
+    "source": "https://github.com/yungSNAT/reformed-agent/blob/306048b5be9bddae551bcb15e5de00a14c84cc5c/README.md"
+   }
+  },
+  "itsflownium/mercury-hermes-rust-rewrite": {
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "Project and personal memory are stored separately, with no memory server to run.",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "reusable-skills": {
+    "value": "yes",
+    "quote": "review the proposed skill changes file by file",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "creates-its-own-skills": {
+    "value": "yes",
+    "quote": "Teach Mercury how you write release notes, review the proposed skill changes file by file",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "messaging-app-gateway": {
+    "value": "yes",
+    "quote": "Discord, Telegram, Slack, and WhatsApp are bundled.",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "subagents, skills and MCP, scheduled routines, and webhooks",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "telegram-bot": {
+    "value": "yes",
+    "quote": "Discord, Telegram, Slack, and WhatsApp are bundled.",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "mcp-servers": {
+    "value": "yes",
+    "quote": "subagents, skills and MCP, scheduled routines, and webhooks",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "installs-alongside-hermes-agent": {
+    "value": "yes",
+    "quote": "use the DMG to install `Mercury.app` alongside `Hermes.app`",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "searches-past-conversations": {
+    "value": "yes",
+    "quote": "ask why you dropped an approach three weeks ago and trace the answer back",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "tool approvals, subagents, skills and MCP",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "approval-prompts": {
+    "value": "yes",
+    "quote": "Streaming chats, attachments, tool approvals, subagents",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "installs-on-your-computer": {
+    "value": "yes",
+    "quote": "for Windows (x64), macOS (Apple Silicon), or Linux (x86_64)",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "provider-fallback": {
+    "value": "yes",
+    "quote": "[CLIProxyAPI] · [Command Code] · [Provider fallbacks]",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "saves-chat-sessions": {
+    "value": "yes",
+    "quote": "so you can reopen Mercury and pick up where you left off",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "runs-in-background": {
+    "value": "yes",
+    "quote": "The local profile's gateway keeps chats running in the background",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Mercury is a native Rust desktop app and agent engine for Hermes.",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "discord-bot": {
+    "value": "yes",
+    "quote": "Discord, Telegram, Slack, and WhatsApp are bundled.",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "whatsapp-chat": {
+    "value": "yes",
+    "quote": "Discord, Telegram, Slack, and WhatsApp are bundled.",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "voice-features": {
+    "value": "yes",
+    "quote": "Dictate or start a voice conversation.",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "plugins-or-hooks": {
+    "value": "yes",
+    "quote": "Mercury runs Hermes Agent Plugins v1 packages natively",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "webhook-triggers": {
+    "value": "yes",
+    "quote": "skills and MCP, scheduled routines, and webhooks",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "slash-commands": {
+    "value": "yes",
+    "quote": "Supported Python extensions include tools, slash commands, hooks, memory providers",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "streams-replies": {
+    "value": "yes",
+    "quote": "Streaming chats, attachments, tool approvals",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "external-memory-backends": {
+    "value": "yes",
+    "quote": "Supported Python extensions include tools, slash commands, hooks, memory providers",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "reviews-or-curates-skills": {
+    "value": "yes",
+    "quote": "review the proposed skill changes file by file, and approve the exact revision",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md"
+   },
+   "reuses-existing-agent-data": {
+    "value": "partial",
+    "quote": "The desktop importer doesn’t bring over attachments, profile settings, or sign-ins.",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md",
+    "second_check": true
+   },
+   "matrix-or-chinese-chat-apps": {
+    "value": "no",
+    "quote": "Feishu/Lark, Weixin, and QQ Bot have catalog entries but no bundled Mercury transport.",
+    "source": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/blob/ce2314e48b0addb80ff2e2e77cb6441c23a98a56/README.md",
+    "second_check": true
+   }
+  },
+  "sheawinkler/hermes-agent-ultra": {
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "Tool runtime with policy enforcement, MCP integration, cron, and memory backends",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "reusable-skills": {
+    "value": "yes",
+    "quote": "Skills commands support multi-registry search/install and local tap flows.",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "messaging-app-gateway": {
+    "value": "yes",
+    "quote": "Fully Rust-native core runtime (agent loop, tools, gateway, skills, CLI/TUI)",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "Tool runtime with policy enforcement, MCP integration, cron, and memory backends",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "multiple-model-providers": {
+    "value": "yes",
+    "quote": "Multi-provider inference routing and OAuth-capable provider flows",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "Interactive mode is single-instance per Hermes home by default",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "mcp-servers": {
+    "value": "yes",
+    "quote": "Tool runtime with policy enforcement, MCP integration, cron, and memory backends",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "installs-alongside-hermes-agent": {
+    "value": "yes",
+    "quote": "safe to run on machines that also have upstream NousResearch Hermes installed as `hermes`",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "web-search-or-fetch": {
+    "value": "yes",
+    "quote": "Tool Gateway routing for web search, image generation, text-to-speech, and cloud browser backends.",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "expose task boards, loop detection, resource-governed subagents",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "installs-on-your-computer": {
+    "value": "yes",
+    "quote": "cargo install --git https://github.com/sheawinkler/hermes-agent-ultra hermes-cli --locked",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "guided-setup": {
+    "value": "yes",
+    "quote": "`hermes-ultra setup` now includes local/self-host provider options with no mandatory API key",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "First-class local/self-host backends: Ollama, llama.cpp/llamafile, vLLM, MLX",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "Override endpoint URLs via env vars:",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "subscription-sign-in": {
+    "value": "yes",
+    "quote": "That starts Nous OAuth setup, sets Nous as the provider, and enables Tool Gateway routing.",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "switches-models-in-chat": {
+    "value": "yes",
+    "quote": "300+ models, selectable with `/model `.",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "saves-chat-sessions": {
+    "value": "yes",
+    "quote": "score real saved sessions and gate quality trends from actual usage",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "context-compression": {
+    "value": "yes",
+    "quote": "/compress rules autotune apply user",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "runs-in-background": {
+    "value": "yes",
+    "quote": "`hermes-ultra up` composes gateway service install/start/status into a single operator command",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "`hermes-http` supports a Rust-native dashboard OIDC mode",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "voice-features": {
+    "value": "yes",
+    "quote": "Tool Gateway routing for web search, image generation, text-to-speech, and cloud browser backends.",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "browser-or-computer-control": {
+    "value": "yes",
+    "quote": "Tool Gateway routing for web search, image generation, text-to-speech, and cloud browser backends.",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "image-or-video-tools": {
+    "value": "yes",
+    "quote": "Tool Gateway routing for web search, image generation, text-to-speech, and cloud browser backends.",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "api-for-other-programs": {
+    "value": "yes",
+    "quote": "preserving `HERMES_HTTP_API_KEY` bearer access for machine clients.",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "one-shot-queries": {
+    "value": "yes",
+    "quote": "hermes-ultra chat --query \"summarize this repository\"",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "slash-commands": {
+    "value": "yes",
+    "quote": "`/harness` and `harness_cockpit` unify skills, proof, OIDC, replay",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "undo-or-rewind": {
+    "value": "yes",
+    "quote": "checkpoint/rollback/replay navigation from the TUI",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "external-memory-backends": {
+    "value": "yes",
+    "quote": "`Memory fusion`: ContextLattice + external memory providers with scoring/fusion logic",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "multiple-profiles": {
+    "value": "yes",
+    "quote": "set `max_turns: 0` in config/profile",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "command-safety-policy": {
+    "value": "yes",
+    "quote": "Policy-controlled tool execution modes: `off`, `audit`, `simulate`, `enforce`",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "redacts-sensitive-data": {
+    "value": "yes",
+    "quote": "Sensitive field redaction in traces/log surfaces",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "Hermes writes the host to `mem0.json` and the secret to `$HERMES_HOME/.env`.",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   },
+   "diagnostic-tools": {
+    "value": "yes",
+    "quote": "Production operations surface (`doctor`, replay traces, sync gates, parity artifacts)",
+    "source": "https://github.com/sheawinkler/hermes-agent-ultra/blob/c002f8c4efe475c89c9f14d3995d44e6a5df5b27/README.md"
+   }
+  },
+  "adityasasidhar/zero-hermes": {
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "the `memory` tool stores durable key/value facts.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "reusable-skills": {
+    "value": "yes",
+    "quote": "Skills are ordinary local directories containing `SKILL.md`.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "creates-its-own-skills": {
+    "value": "yes",
+    "quote": "Store durable notes and create or improve local `SKILL.md` procedures.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "messaging-app-gateway": {
+    "value": "yes",
+    "quote": "Besides Telegram, `zero-hermes gateway` can serve a Matrix account",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "Run configured prompts on cron schedules.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "multiple-model-providers": {
+    "value": "yes",
+    "quote": "Speak Anthropic Messages or OpenAI-compatible Chat Completions APIs.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "Chat from the terminal, a local browser, or Telegram.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "telegram-bot": {
+    "value": "yes",
+    "quote": "Reach the Pi remotely through your bot",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "mcp-servers": {
+    "value": "yes",
+    "quote": "MCP stdio servers configured under `[mcp.servers. ]` are discovered at startup",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "searches-past-conversations": {
+    "value": "yes",
+    "quote": "Persist conversations in SQLite and recall matching prior discussions with FTS5 search.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Run shell commands; read and write files; fetch HTTP URLs.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "reads-local-files": {
+    "value": "yes",
+    "quote": "Run shell commands; read and write files; fetch HTTP URLs.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "web-search-or-fetch": {
+    "value": "yes",
+    "quote": "Run shell commands; read and write files; fetch HTTP URLs.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "Spawn up to four isolated subagents concurrently for independent work.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "installs-on-your-computer": {
+    "value": "yes",
+    "quote": "The executable is `target/release/zero-hermes`.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "Or a local OpenAI-compatible endpoint, for example Ollama",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "`openai_compat` works with OpenAI and servers that implement `/v1/chat/completions`",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "switches-models-in-chat": {
+    "value": "yes",
+    "quote": "`/undo`, `/compress` (model-written summary), `/model [name]`, and `/exit`.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "saves-chat-sessions": {
+    "value": "yes",
+    "quote": "CLI and Telegram histories are stored as durable, replayable transcripts in SQLite.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "context-compression": {
+    "value": "yes",
+    "quote": "Keep long conversations bounded with pair-safe trimming and token-budget summaries.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "runs-in-background": {
+    "value": "yes",
+    "quote": "For an always-on Pi, run it under a service manager such as systemd.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Browser chat with SSE streaming",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "matrix-or-chinese-chat-apps": {
+    "value": "yes",
+    "quote": "`zero-hermes gateway` can serve a Matrix account over plain HTTPS long-poll",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "runs-on-raspberry-pi": {
+    "value": "yes",
+    "quote": "zero-hermes is designed to run on Raspberry Pi OS 64-bit",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "one-shot-queries": {
+    "value": "yes",
+    "quote": "| One turn | `zero-hermes run \"…\"` | Scripting and smoke checks |",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "slash-commands": {
+    "value": "yes",
+    "quote": "Terminal chat supports `/help`, `/status`, `/tools`, `/clear`, `/retry`",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "streams-replies": {
+    "value": "yes",
+    "quote": "Stream model output and tool activity.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "undo-or-rewind": {
+    "value": "yes",
+    "quote": "Terminal chat supports `/help`, `/status`, `/tools`, `/clear`, `/retry`, `/undo`",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "reviews-or-curates-skills": {
+    "value": "yes",
+    "quote": "`zero-hermes curate` runs one agent turn that reviews the skill library",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "command-safety-policy": {
+    "value": "yes",
+    "quote": "A command guard (`[agent].command_guard`, on by default) refuses catastrophic shell commands",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "chat-user-allowlist": {
+    "value": "yes",
+    "quote": "The Telegram gateway refuses to start with an empty `allowed_chats` list",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "`~/.config/zero-hermes/zero_hermes.toml`",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "diagnostic-tools": {
+    "value": "yes",
+    "quote": "`zero-hermes doctor` checks your setup.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md"
+   },
+   "approval-prompts": {
+    "value": "no",
+    "quote": "voice stack, remote execution backend, approval UI, or semantic memory model.",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md",
+    "second_check": true
+   },
+   "desktop-app": {
+    "value": "no",
+    "quote": "there is no desktop application, multi-platform messaging layer",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md",
+    "second_check": true
+   },
+   "voice-features": {
+    "value": "no",
+    "quote": "there is no desktop application, multi-platform messaging layer, voice stack",
+    "source": "https://github.com/adityasasidhar/zero-hermes/blob/d9282d3fd0f70b9176cfda7be4ed2bb7b53191c1/README.md",
+    "second_check": true
+   }
+  },
+  "AMagicPear/perry_hermes": {
+   "reusable-skills": {
+    "value": "yes",
+    "quote": "`SKILL.md` files are loaded into the system prompt",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md"
+   },
+   "messaging-app-gateway": {
+    "value": "yes",
+    "quote": "`hermes-gateway` dispatches conversations across Telegram",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md"
+   },
+   "multiple-model-providers": {
+    "value": "yes",
+    "quote": "**OpenAI-compatible and Anthropic-compatible providers**",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md"
+   },
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "tool use, skills, context compaction, and a terminal TUI.",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md"
+   },
+   "telegram-bot": {
+    "value": "yes",
+    "quote": "the Telegram bot framework that powers the Telegram platform adapter in `hermes-gateway`.",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "built-in tools expose shell execution, file reads/writes, and skill discovery",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md"
+   },
+   "reads-local-files": {
+    "value": "yes",
+    "quote": "built-in tools expose shell execution, file reads/writes, and skill discovery",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md"
+   },
+   "installs-on-your-computer": {
+    "value": "yes",
+    "quote": "The installed binary name is `perry-hermes`",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "For OpenAI-compatible services, change `base_url`.",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md"
+   },
+   "context-compression": {
+    "value": "yes",
+    "quote": "manual or threshold-triggered compaction keeps the system prompt, first user message",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md"
+   },
+   "matrix-or-chinese-chat-apps": {
+    "value": "yes",
+    "quote": "the QQ bot SDK that enables QQ/Guild integration in `hermes-gateway`.",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md"
+   },
+   "slash-commands": {
+    "value": "yes",
+    "quote": "with slash commands, streaming output, cancellation, and compact status events.",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md"
+   },
+   "streams-replies": {
+    "value": "yes",
+    "quote": "with slash commands, streaming output, cancellation, and compact status events.",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md"
+   },
+   "interrupts-running-replies": {
+    "value": "yes",
+    "quote": "`Ctrl-C` cancels the current turn; a second `Ctrl-C` exits",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "`~/.perry_hermes/config.toml`",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md"
+   },
+   "creates-its-own-skills": {
+    "value": "no",
+    "quote": "the roadmap points toward Hermes Agent-style learning from experience, skill generation, and skill refinement",
+    "source": "https://github.com/AMagicPear/perry_hermes/blob/027062da5d6310378c239af8dcdc2165b2766c7f/README.md",
+    "second_check": true
+   }
+  },
+  "1deat0r/hermes-agent-rust": {
+   "messaging-app-gateway": {
+    "value": "partial",
+    "quote": "gateway, platform plugins, cron, TUI, ACP, the new P6 desktop surface",
+    "source": "https://github.com/1deat0r/hermes-agent-rust/blob/09c3003d752259d860d6c975c53c11e7b8f71021/README.md",
+    "second_check": true
+   },
+   "scheduled-tasks": {
+    "value": "partial",
+    "quote": "gateway, platform plugins, cron, TUI, ACP, the new P6 desktop surface",
+    "source": "https://github.com/1deat0r/hermes-agent-rust/blob/09c3003d752259d860d6c975c53c11e7b8f71021/README.md",
+    "second_check": true
+   },
+   "terminal-chat": {
+    "value": "partial",
+    "quote": "while the agent core, remaining tools, CLI, gateway, platform plugins, cron, TUI",
+    "source": "https://github.com/1deat0r/hermes-agent-rust/blob/09c3003d752259d860d6c975c53c11e7b8f71021/README.md",
+    "second_check": true
+   },
+   "desktop-app": {
+    "value": "partial",
+    "quote": "full parity-oracle surface remain in progress",
+    "source": "https://github.com/1deat0r/hermes-agent-rust/blob/09c3003d752259d860d6c975c53c11e7b8f71021/README.md",
+    "second_check": true
+   },
+   "plugins-or-hooks": {
+    "value": "partial",
+    "quote": "gateway, platform plugins, cron, TUI, ACP, the new P6 desktop surface",
+    "source": "https://github.com/1deat0r/hermes-agent-rust/blob/09c3003d752259d860d6c975c53c11e7b8f71021/README.md",
+    "second_check": true
+   },
+   "editor-integration": {
+    "value": "partial",
+    "quote": "cron, TUI, ACP, the new P6 desktop surface",
+    "source": "https://github.com/1deat0r/hermes-agent-rust/blob/09c3003d752259d860d6c975c53c11e7b8f71021/README.md",
+    "second_check": true
+   }
+  },
+  "DonMikone/hermes-rust": {
+   "reuses-existing-agent-data": {
+    "value": "yes",
+    "quote": "reads and writes the same `config.yaml`, `.env`, `SOUL.md`, `memories/`, `skills/`",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "a self-improving AI agent with persistent memory, skills, MCP",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "reusable-skills": {
+    "value": "yes",
+    "quote": "it keeps memory about you and its environment, writes and reuses skills",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "creates-its-own-skills": {
+    "value": "yes",
+    "quote": "it keeps memory about you and its environment, writes and reuses skills",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "messaging-app-gateway": {
+    "value": "yes",
+    "quote": "**Gateway**: Telegram, Discord, Mattermost, Slack, email (IMAP/SMTP, with an inbox mode) and webhooks",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "an API, and runs scheduled jobs on its own",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "multiple-model-providers": {
+    "value": "yes",
+    "quote": "every upstream provider profile compiled in (OpenRouter, Anthropic, OpenAI, DeepSeek, …)",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "**Interfaces**: REPL, full-screen TUI (`--tui`), optional Svelte web dashboard.",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "telegram-bot": {
+    "value": "yes",
+    "quote": "a Telegram/Discord/Mattermost/Slack/email/webhook gateway",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "mcp-servers": {
+    "value": "yes",
+    "quote": "**MCP client**: stdio, streamable HTTP, SSE; sampling, elicitation, OAuth",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "installs-alongside-hermes-agent": {
+    "value": "yes",
+    "quote": "Both can be installed side by side.",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "searches-past-conversations": {
+    "value": "yes",
+    "quote": "web search/extract, todo, clarify, session search, skills, cron",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "terminal (local and Docker), web search/extract",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "reads-local-files": {
+    "value": "yes",
+    "quote": "**Tools**: files (incl. PDF/DOCX/XLSX/PPTX/EPUB extraction)",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "web-search-or-fetch": {
+    "value": "yes",
+    "quote": "terminal (local and Docker), web search/extract",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "background review, sub-agents (`delegate_task`), shell hooks",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "approval-prompts": {
+    "value": "yes",
+    "quote": "skip dangerous-command approval prompts",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "installs-on-your-computer": {
+    "value": "yes",
+    "quote": "One-line install, a guided `hermes-rs setup`",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "guided-setup": {
+    "value": "yes",
+    "quote": "One-line install, a guided `hermes-rs setup`",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "custom OpenAI-compatible endpoints, fallback chains with cooldown",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "provider-fallback": {
+    "value": "yes",
+    "quote": "custom OpenAI-compatible endpoints, fallback chains with cooldown",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "saves-chat-sessions": {
+    "value": "yes",
+    "quote": "hermes-rs -r latest # resume by ID, title or 'latest'",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "context-compression": {
+    "value": "yes",
+    "quote": "context compression with lineage, background review",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "runs-in-background": {
+    "value": "yes",
+    "quote": "systemd/launchd units generated by `hermes-rs gateway install`",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "REPL, full-screen TUI (`--tui`), optional Svelte web dashboard.",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "discord-bot": {
+    "value": "yes",
+    "quote": "a Telegram/Discord/Mattermost/Slack/email/webhook gateway",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "email-or-sms-access": {
+    "value": "yes",
+    "quote": "email (IMAP/SMTP, with an inbox mode) and webhooks",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "voice-features": {
+    "value": "yes",
+    "quote": "**Local speech-to-text** in 14 languages via transcribe.cpp, or cloud STT.",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "systemd/launchd units generated by `hermes-rs gateway install`, and a Docker image.",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "runs-on-raspberry-pi": {
+    "value": "yes",
+    "quote": "Raspberry Pi 3/4/5 and Zero 2 W (64-bit OS), ARM servers",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "plugins-or-hooks": {
+    "value": "yes",
+    "quote": "background review, sub-agents (`delegate_task`), shell hooks",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "webhook-triggers": {
+    "value": "yes",
+    "quote": "email (IMAP/SMTP, with an inbox mode) and webhooks",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "api-for-other-programs": {
+    "value": "yes",
+    "quote": "**OpenAI-compatible API**: `/v1/chat/completions`, `/v1/responses`, `/v1/runs`, `/v1/models`.",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "one-shot-queries": {
+    "value": "yes",
+    "quote": "hermes-rs -z \"What is 2+2?\" # one-shot: prints only the final answer",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "slash-commands": {
+    "value": "yes",
+    "quote": "Type `/` in the REPL or TUI for autocompletion; `/help` lists everything.",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "interrupts-running-replies": {
+    "value": "yes",
+    "quote": "**Agent loop** with tool batching, interrupt/steer",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "undo-or-rewind": {
+    "value": "yes",
+    "quote": "Rewind to an earlier prompt to edit & resend it, or fork from there",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "multiple-profiles": {
+    "value": "yes",
+    "quote": "delivery ledger, multi-profile hosting",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "command-safety-policy": {
+    "value": "yes",
+    "quote": "session search, skills, cron — with smart command approval.",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "chat-user-allowlist": {
+    "value": "yes",
+    "quote": "bot token, allowed user IDs (Mattermost also the server URL",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "redacts-sensitive-data": {
+    "value": "yes",
+    "quote": "Export the current conversation (bare /save shows usage)",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "can-skip-approvals": {
+    "value": "yes",
+    "quote": "hermes-rs --yolo # skip dangerous-command approval prompts",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "reads and writes the same `config.yaml`, `.env`, `SOUL.md`",
+    "source": "https://github.com/DonMikone/hermes-rust/blob/4f089972593abfd609de7e1a63e3097897dad807/README.md"
+   }
+  },
+  "luosongen/rust-hermes-agent": {
+   "reusable-skills": {
+    "value": "yes",
+    "quote": "**技能系统** — 可扩展的程序化记忆，支持安装/创建自定义技能",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "messaging-app-gateway": {
+    "value": "yes",
+    "quote": "**多平台适配** — Telegram、企业微信、飞书、钉钉、微信、邮件、SMS",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "multiple-model-providers": {
+    "value": "yes",
+    "quote": "**多 LLM 提供商支持** — OpenAI、Anthropic Claude、自定义端点",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "**多 LLM 提供商支持** — OpenAI、Anthropic Claude、自定义端点",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "# 启动交互式聊天 hermes chat",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "telegram-bot": {
+    "value": "yes",
+    "quote": "**多平台适配** — Telegram、企业微信、飞书、钉钉、微信、邮件、SMS",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "mcp-servers": {
+    "value": "yes",
+    "quote": "| `hermes-tools-extended` | 扩展工具集（MCP、视觉等） |",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "searches-past-conversations": {
+    "value": "yes",
+    "quote": "| `hermes session` | 会话管理（列出/搜索/删除） |",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "**内置工具集** — 文件操作、终端执行、网页抓取、代码执行等",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "reads-local-files": {
+    "value": "yes",
+    "quote": "**内置工具集** — 文件操作、终端执行、网页抓取、代码执行等",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "web-search-or-fetch": {
+    "value": "yes",
+    "quote": "**内置工具集** — 文件操作、终端执行、网页抓取、代码执行等",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "installs-on-your-computer": {
+    "value": "yes",
+    "quote": "cargo build --release # 二进制文件位于 target/release/hermes",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "saves-chat-sessions": {
+    "value": "yes",
+    "quote": "**会话持久化** — SQLite 存储对话历史，支持断点续聊",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "context-compression": {
+    "value": "yes",
+    "quote": "**上下文压缩** — 自动管理长对话的 token 预算",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "email-or-sms-access": {
+    "value": "yes",
+    "quote": "**多平台适配** — Telegram、企业微信、飞书、钉钉、微信、邮件、SMS",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "matrix-or-chinese-chat-apps": {
+    "value": "yes",
+    "quote": "**多平台适配** — Telegram、企业微信、飞书、钉钉、微信、邮件、SMS",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "image-or-video-tools": {
+    "value": "yes",
+    "quote": "| `hermes-tools-extended` | 扩展工具集（MCP、视觉等） |",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "配置文件位置：`~/.config/hermes-agent/config.toml`",
+    "source": "https://github.com/luosongen/rust-hermes-agent/blob/99d079994b089d92d5cc5c52941711931562e39c/README.md"
+   }
+  },
+  "fajrisilmi6-prog/hermes-rust": {
+   "reuses-existing-agent-data": {
+    "value": "yes",
+    "quote": "Always-on context: `SOUL.md` + `memories/MEMORY.md` + `memories/USER.md` are loaded from the Hermes home at startup",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "`memories/USER.md` are loaded from the Hermes home at startup and injected into the system prompt",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "reusable-skills": {
+    "value": "yes",
+    "quote": "`hermes-rust skills [show ]` — list/load skills from `~/.hermes/skills`",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "messaging-app-gateway": {
+    "value": "yes",
+    "quote": "Gateway: two transports behind the same bridge core.",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "`hermes-rust cron` — ticker over the Python `cron/jobs.json`",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "`hermes-rust tui` — interactive terminal UI cloned from Antigravity's agent surface",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "telegram-bot": {
+    "value": "yes",
+    "quote": "`hermes-rust telegram` — live Telegram long-poll",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "installs-alongside-hermes-agent": {
+    "value": "yes",
+    "quote": "it never writes to the live Python Hermes database during the strangler-port phase.",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "OpenAI-compatible streaming + tool calling (`read_file`/`exec`)",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "reads-local-files": {
+    "value": "yes",
+    "quote": "OpenAI-compatible streaming + tool calling (`read_file`/`exec`)",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "env > `config.yaml` > `.env` `key_env` of the matching `custom_providers` entry > defaults.",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "saves-chat-sessions": {
+    "value": "yes",
+    "quote": "own SQLite store",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "discord-bot": {
+    "value": "yes",
+    "quote": "`hermes-rust discord` — live Discord gateway (v10)",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "whatsapp-chat": {
+    "value": "yes",
+    "quote": "`hermes-rust whatsapp` — live WhatsApp over the local Baileys bridge",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "webhook-triggers": {
+    "value": "yes",
+    "quote": "localhost webhook (`/health`, `/webhook`), Telegram-update + generic JSON shapes",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "slash-commands": {
+    "value": "yes",
+    "quote": "`/new` `/clear` `/quit` slash commands.",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "streams-replies": {
+    "value": "yes",
+    "quote": "Turns run on a worker thread streaming tokens over a channel",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "interrupts-running-replies": {
+    "value": "yes",
+    "quote": "Esc/Ctrl+C stops or quits",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "chat-user-allowlist": {
+    "value": "yes",
+    "quote": "`sendMessage` replies, `TELEGRAM_ALLOWED_USERS` allowlist",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "Config: parse `~/.hermes/config.yaml` (`model.default`/`base_url`/`api_key`",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   },
+   "diagnostic-tools": {
+    "value": "yes",
+    "quote": "`hermes-rust doctor` — resolves `$HERMES_HOME`, opens `state.db` read-only",
+    "source": "https://github.com/fajrisilmi6-prog/hermes-rust/blob/8429e219b2b669465a7d7ba5dac821e89a14f32b/README.md"
+   }
+  },
+  "Freeman-death/hermes-rust": {
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "privacy-conscious AI agent with profiles, memory, and skill-based automation",
+    "source": "https://github.com/Freeman-death/hermes-rust/blob/b07dbbde1315f4411a314fefd081e49966b6cd82/README.md"
+   },
+   "reusable-skills": {
+    "value": "yes",
+    "quote": "AI agent with profiles, memory, and skill-based automation.",
+    "source": "https://github.com/Freeman-death/hermes-rust/blob/b07dbbde1315f4411a314fefd081e49966b6cd82/README.md"
+   },
+   "terminal-chat": {
+    "value": "yes",
+    "quote": "# Start interactive session hermes",
+    "source": "https://github.com/Freeman-death/hermes-rust/blob/b07dbbde1315f4411a314fefd081e49966b6cd82/README.md"
+   },
+   "telegram-bot": {
+    "value": "yes",
+    "quote": "`lite` — Local-first Qwen interactions (file exploration, computer control, Telegram)",
+    "source": "https://github.com/Freeman-death/hermes-rust/blob/b07dbbde1315f4411a314fefd081e49966b6cd82/README.md"
+   },
+   "reads-local-files": {
+    "value": "yes",
+    "quote": "Local-first Qwen interactions (file exploration, computer control, Telegram)",
+    "source": "https://github.com/Freeman-death/hermes-rust/blob/b07dbbde1315f4411a314fefd081e49966b6cd82/README.md"
+   },
+   "installs-on-your-computer": {
+    "value": "yes",
+    "quote": "curl -sSL https://raw.githubusercontent.com/AyoubMzian-Dev/hermes-rust/main/install-hermes-rust.sh | bash",
+    "source": "https://github.com/Freeman-death/hermes-rust/blob/b07dbbde1315f4411a314fefd081e49966b6cd82/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "`lite` — Local-first Qwen interactions",
+    "source": "https://github.com/Freeman-death/hermes-rust/blob/b07dbbde1315f4411a314fefd081e49966b6cd82/README.md"
+   },
+   "browser-or-computer-control": {
+    "value": "yes",
+    "quote": "(file exploration, computer control, Telegram)",
+    "source": "https://github.com/Freeman-death/hermes-rust/blob/b07dbbde1315f4411a314fefd081e49966b6cd82/README.md"
+   },
+   "one-shot-queries": {
+    "value": "yes",
+    "quote": "hermes chat -q 'Hello, test this working'",
+    "source": "https://github.com/Freeman-death/hermes-rust/blob/b07dbbde1315f4411a314fefd081e49966b6cd82/README.md"
+   },
+   "multiple-profiles": {
+    "value": "yes",
+    "quote": "The installer sets up the following profiles:",
+    "source": "https://github.com/Freeman-death/hermes-rust/blob/b07dbbde1315f4411a314fefd081e49966b6cd82/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "Edit `~/.hermes/.env` to add your API keys.",
+    "source": "https://github.com/Freeman-death/hermes-rust/blob/b07dbbde1315f4411a314fefd081e49966b6cd82/README.md"
+   },
+   "diagnostic-tools": {
+    "value": "yes",
+    "quote": "# Check system hermes doctor",
+    "source": "https://github.com/Freeman-death/hermes-rust/blob/b07dbbde1315f4411a314fefd081e49966b6cd82/README.md"
+   }
+  },
+  "coding-hermes/hermes-rs": {
+   "api-for-other-programs": {
+    "value": "partial",
+    "quote": "a newline-delimited JSON-RPC stdio boundary for a standard-library Python client",
+    "source": "https://github.com/coding-hermes/hermes-rs/blob/71129d1c2d85ba00f4fb637e2beb238827300e01/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

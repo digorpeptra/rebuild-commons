@@ -1,0 +1,1641 @@
+{
+ "software": "ChatGPT",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "imports-past-chats",
+   "name": "Imports past chats",
+   "group": "Chat"
+  },
+  {
+   "id": "runs-local-models",
+   "name": "Runs local models",
+   "group": "Models"
+  },
+  {
+   "id": "cloud-model-providers",
+   "name": "Cloud model providers",
+   "group": "Models"
+  },
+  {
+   "id": "web-search",
+   "name": "Web search",
+   "group": "Chat"
+  },
+  {
+   "id": "chat-with-files",
+   "name": "Chat with files",
+   "group": "Files and knowledge"
+  },
+  {
+   "id": "remembers-you-across-chats",
+   "name": "Remembers you across chats",
+   "group": "Chat"
+  },
+  {
+   "id": "projects",
+   "name": "Projects",
+   "group": "Chat"
+  },
+  {
+   "id": "image-input",
+   "name": "Image input",
+   "group": "Images and voice"
+  },
+  {
+   "id": "image-generation",
+   "name": "Image generation",
+   "group": "Images and voice"
+  },
+  {
+   "id": "speech-to-text",
+   "name": "Speech to text",
+   "group": "Images and voice"
+  },
+  {
+   "id": "text-to-speech",
+   "name": "Text to speech",
+   "group": "Images and voice"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Apps and hosting"
+  },
+  {
+   "id": "mobile-app",
+   "name": "Mobile app",
+   "group": "Apps and hosting"
+  },
+  {
+   "id": "web-interface",
+   "name": "Web interface",
+   "group": "Apps and hosting"
+  },
+  {
+   "id": "use-across-devices",
+   "name": "Use across devices",
+   "group": "Apps and hosting"
+  },
+  {
+   "id": "self-hosting",
+   "name": "Self-hosting",
+   "group": "Apps and hosting"
+  },
+  {
+   "id": "hosted-cloud-option",
+   "name": "Hosted cloud option",
+   "group": "Apps and hosting"
+  },
+  {
+   "id": "works-without-account",
+   "name": "Works without account",
+   "group": "Privacy and access"
+  },
+  {
+   "id": "works-offline",
+   "name": "Works offline",
+   "group": "Privacy and access"
+  },
+  {
+   "id": "keeps-data-on-your-side",
+   "name": "Keeps data on your side",
+   "group": "Privacy and access"
+  },
+  {
+   "id": "telemetry-can-stay-off",
+   "name": "Telemetry can stay off",
+   "group": "Privacy and access"
+  },
+  {
+   "id": "private-chat-mode",
+   "name": "Private chat mode",
+   "group": "Privacy and access"
+  },
+  {
+   "id": "source-citations",
+   "name": "Source citations",
+   "group": "Files and knowledge"
+  },
+  {
+   "id": "document-knowledge-base",
+   "name": "Document knowledge base",
+   "group": "Files and knowledge"
+  },
+  {
+   "id": "connects-external-sources",
+   "name": "Connects external sources",
+   "group": "Files and knowledge"
+  },
+  {
+   "id": "choice-of-search-backends",
+   "name": "Choice of search backends",
+   "group": "Files and knowledge"
+  },
+  {
+   "id": "creates-office-documents",
+   "name": "Creates office documents",
+   "group": "Files and knowledge"
+  },
+  {
+   "id": "edits-existing-documents",
+   "name": "Edits existing documents",
+   "group": "Files and knowledge"
+  },
+  {
+   "id": "creates-interactive-artifacts",
+   "name": "Creates interactive artifacts",
+   "group": "Files and knowledge"
+  },
+  {
+   "id": "runs-code",
+   "name": "Runs code",
+   "group": "Agents and tools"
+  },
+  {
+   "id": "supports-mcp-servers",
+   "name": "Supports MCP servers",
+   "group": "Agents and tools"
+  },
+  {
+   "id": "ai-agents",
+   "name": "AI agents",
+   "group": "Agents and tools"
+  },
+  {
+   "id": "custom-assistants",
+   "name": "Custom assistants",
+   "group": "Agents and tools"
+  },
+  {
+   "id": "controls-your-computer",
+   "name": "Controls your computer",
+   "group": "Agents and tools"
+  },
+  {
+   "id": "agent-web-browsing",
+   "name": "Agent web browsing",
+   "group": "Agents and tools"
+  },
+  {
+   "id": "scheduled-tasks",
+   "name": "Scheduled tasks",
+   "group": "Agents and tools"
+  },
+  {
+   "id": "subagent-delegation",
+   "name": "Subagent delegation",
+   "group": "Agents and tools"
+  },
+  {
+   "id": "skills-or-plugins",
+   "name": "Skills or plugins",
+   "group": "Agents and tools"
+  },
+  {
+   "id": "external-coding-agents",
+   "name": "External coding agents",
+   "group": "Agents and tools"
+  },
+  {
+   "id": "edits-photos-with-ai",
+   "name": "Edits photos with AI",
+   "group": "Images and voice"
+  },
+  {
+   "id": "switches-between-models",
+   "name": "Switches between models",
+   "group": "Models"
+  },
+  {
+   "id": "automatic-model-routing",
+   "name": "Automatic model routing",
+   "group": "Models"
+  },
+  {
+   "id": "automatic-setup",
+   "name": "Automatic setup",
+   "group": "Models"
+  },
+  {
+   "id": "gpu-acceleration",
+   "name": "GPU acceleration",
+   "group": "Models"
+  },
+  {
+   "id": "openai-compatible-connections",
+   "name": "OpenAI-compatible connections",
+   "group": "Models"
+  },
+  {
+   "id": "uses-your-api-keys",
+   "name": "Uses your API keys",
+   "group": "Models"
+  },
+  {
+   "id": "chat-history-tools",
+   "name": "Chat history tools",
+   "group": "Chat"
+  },
+  {
+   "id": "shows-work-in-progress",
+   "name": "Shows work in progress",
+   "group": "Chat"
+  },
+  {
+   "id": "exports-your-data",
+   "name": "Exports your data",
+   "group": "Chat"
+  },
+  {
+   "id": "saved-prompts",
+   "name": "Saved prompts",
+   "group": "Chat"
+  },
+  {
+   "id": "multilingual",
+   "name": "Multilingual",
+   "group": "Apps and hosting"
+  },
+  {
+   "id": "customizable-look",
+   "name": "Customizable look",
+   "group": "Apps and hosting"
+  },
+  {
+   "id": "container-deployment",
+   "name": "Container deployment",
+   "group": "Apps and hosting"
+  },
+  {
+   "id": "developer-api",
+   "name": "Developer API",
+   "group": "Agents and tools"
+  },
+  {
+   "id": "embeds-in-other-apps",
+   "name": "Embeds in other apps",
+   "group": "Apps and hosting"
+  },
+  {
+   "id": "visual-workflow-builder",
+   "name": "Visual workflow builder",
+   "group": "Agents and tools"
+  },
+  {
+   "id": "multiple-users",
+   "name": "Multiple users",
+   "group": "Teams and admin"
+  },
+  {
+   "id": "team-sharing",
+   "name": "Team sharing",
+   "group": "Teams and admin"
+  },
+  {
+   "id": "secure-sign-in",
+   "name": "Secure sign-in",
+   "group": "Teams and admin"
+  },
+  {
+   "id": "oversight-tools",
+   "name": "Oversight tools",
+   "group": "Teams and admin"
+  }
+ ],
+ "answers": {
+  "open-webui/open-webui": {
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Connect local models through Ollama, use OpenAI-compatible APIs for local and cloud models",
+    "source": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md"
+   },
+   "cloud-model-providers": {
+    "value": "yes",
+    "quote": "use OpenAI-compatible APIs for local and cloud models",
+    "source": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md"
+   },
+   "openai-compatible-connections": {
+    "value": "yes",
+    "quote": "use OpenAI-compatible APIs for local and cloud models",
+    "source": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md"
+   },
+   "external-coding-agents": {
+    "value": "yes",
+    "quote": "add agents through Agent Client Protocol (ACP)",
+    "source": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "an extensible, easy-to-use, self-hosted platform built to run entirely offline",
+    "source": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "self-hosted platform built to run entirely offline",
+    "source": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md"
+   },
+   "multilingual": {
+    "value": "yes",
+    "quote": "[English] | [简体中文] | [繁體中文] | [한국어] | [Deutsch]",
+    "source": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "[Download the native desktop app] for macOS, Windows, and Linux.",
+    "source": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Then open [http://localhost:8080] .",
+    "source": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "For Docker Compose, Kubernetes, and other setups, see the [installation docs]",
+    "source": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Open WebUI with CUDA acceleration",
+    "source": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "`-e OPENAI_API_KEY=your_secret_key` | Set your OpenAI API key",
+    "source": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md"
+   },
+   "document-knowledge-base": {
+    "value": "yes",
+    "quote": "Mirror folders, repos, buckets, and wikis into Open WebUI Knowledge Bases with incremental sync.",
+    "source": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md"
+   },
+   "connects-external-sources": {
+    "value": "yes",
+    "quote": "Mirror folders, repos, buckets, and wikis into Open WebUI Knowledge Bases",
+    "source": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "The action layer that turns Open WebUI into a full agent harness",
+    "source": "https://github.com/open-webui/open-webui/blob/8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4/README.md"
+   }
+  },
+  "Mintplex-Labs/anything-llm": {
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Run local models on your CPU or GPU (NVIDIA via CUDA, AMD and Intel via Vulkan)",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "cloud-model-providers": {
+    "value": "yes",
+    "quote": "Connect your favorite local or cloud LLM, ingest your documents",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "chat-with-files": {
+    "value": "yes",
+    "quote": "Chat with your docs.",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "remembers-you-across-chats": {
+    "value": "yes",
+    "quote": "Have your LLM remember important information about you or your workspace.",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "image-input": {
+    "value": "yes",
+    "quote": "[Multi-modal support (both closed and open-source LLMs!)]",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "speech-to-text": {
+    "value": "yes",
+    "quote": "**STT (speech-to-text) support:** - Native Browser Built-in (default)",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "**TTS (text-to-speech) support:** - Native Browser Built-in (default)",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "AnythingLLM for desktop (Mac, Windows, & Linux)!",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "AnythingLLM Mobile (Android) is open source!",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "deployment methods, scripts, and templates that you can use to run AnythingLLM locally",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "hosted-cloud-option": {
+    "value": "yes",
+    "quote": "Docs | Hosted Instance",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "telemetry-can-stay-off": {
+    "value": "yes",
+    "quote": "Set `DISABLE_TELEMETRY` in your server or docker .env settings to \"true\" to opt out",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "source-citations": {
+    "value": "yes",
+    "quote": "Intuitive chat UI with drag-and-drop uploads and source citations.",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "document-knowledge-base": {
+    "value": "yes",
+    "quote": "built-in agents, multi-user support, vector databases, and document pipelines",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "supports-mcp-servers": {
+    "value": "yes",
+    "quote": "[MCP-compatibility]",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "Automate complex workflows with AI Agents.",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "custom-assistants": {
+    "value": "yes",
+    "quote": "[Custom AI Agents]",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "agent-web-browsing": {
+    "value": "yes",
+    "quote": "Agents inside your workspace (browse the web, etc.)",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "Run recurring tasks or prompts on a cron schedule with full agent capabilities.",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "skills-or-plugins": {
+    "value": "yes",
+    "quote": "Enable **unlimited** tools for your models while reducing token usage",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "automatic-model-routing": {
+    "value": "yes",
+    "quote": "Automatically route chats to the best provider & model for the conversation",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Run local models on your CPU or GPU (NVIDIA via CUDA, AMD and Intel via Vulkan)",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "openai-compatible-connections": {
+    "value": "yes",
+    "quote": "[OpenAI (Generic)]",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "customizable-look": {
+    "value": "yes",
+    "quote": "Pick a built-in palette like True Dark or create your own from your brand colors",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "Set `DISABLE_TELEMETRY` in your server or docker .env settings",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "Full Developer API for custom integrations!",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "embeds-in-other-apps": {
+    "value": "yes",
+    "quote": "A widget that allows you to embed AnythingLLM in your website.",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "visual-workflow-builder": {
+    "value": "yes",
+    "quote": "[No-code AI Agent builder]",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   },
+   "multiple-users": {
+    "value": "yes",
+    "quote": "AnythingLLM supports multiple users as well where you can control the access",
+    "source": "https://github.com/Mintplex-Labs/anything-llm/blob/5290caa96209d3cdb3d24ff0c308083f613a745e/README.md"
+   }
+  },
+  "LibreChat-AI/LibreChat": {
+   "imports-past-chats": {
+    "value": "yes",
+    "quote": "Import Conversations from LibreChat, ChatGPT, Chatbot UI",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Compatible with [Local & Remote AI Providers]",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "cloud-model-providers": {
+    "value": "yes",
+    "quote": "Anthropic (Claude), AWS Bedrock, OpenAI, Azure OpenAI, Google, Vertex AI",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "Search the internet and retrieve relevant information to enhance your AI context",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "chat-with-files": {
+    "value": "yes",
+    "quote": "Chat with Files using Custom Endpoints, OpenAI, Azure, Anthropic, AWS Bedrock, & Google",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "projects": {
+    "value": "yes",
+    "quote": "**Chat Projects:** Organize conversations with shared instructions and reference files.",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "image-input": {
+    "value": "yes",
+    "quote": "Upload and analyze images with Claude 3, GPT-4.5, GPT-4o",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "image-generation": {
+    "value": "yes",
+    "quote": "Text-to-image and image-to-image with [GPT-Image-1]",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "edits-photos-with-ai": {
+    "value": "yes",
+    "quote": "Produce stunning visuals from prompts or refine existing images with a single instruction",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "speech-to-text": {
+    "value": "yes",
+    "quote": "Chat hands-free with Speech-to-Text and Text-to-Speech",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "Chat hands-free with Speech-to-Text and Text-to-Speech",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Open the same chat in multiple tabs or pick up on another device",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "use-across-devices": {
+    "value": "yes",
+    "quote": "Multi-Tab & Multi-Device Sync: Open the same chat in multiple tabs or pick up on another device",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "LibreChat is a self-hosted AI chat platform",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "creates-interactive-artifacts": {
+    "value": "yes",
+    "quote": "[Code Artifacts] create React, HTML, and Mermaid content directly in chat",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "runs-code": {
+    "value": "yes",
+    "quote": "Secure, Sandboxed Execution in Python, Node.js (JS/TS), Go, C/C++, Java, PHP, Rust, and Fortran",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "supports-mcp-servers": {
+    "value": "yes",
+    "quote": "[Model Context Protocol (MCP) Support] for Tools",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "LibreChat provides AI Agents, Model Context Protocol (MCP) support",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "custom-assistants": {
+    "value": "yes",
+    "quote": "No-Code Agent Builder: Build specialized, AI-driven helpers",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "subagent-delegation": {
+    "value": "yes",
+    "quote": "[Subagents] : Delegate focused work to isolated child agent runs",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "skills-or-plugins": {
+    "value": "yes",
+    "quote": "[Skills] : Create reusable `SKILL.md` instruction bundles",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "switches-between-models": {
+    "value": "yes",
+    "quote": "Switch between AI Endpoints and Presets mid-chat",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "openai-compatible-connections": {
+    "value": "yes",
+    "quote": "Use any OpenAI-compatible API with LibreChat, no proxy required",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "chat-history-tools": {
+    "value": "yes",
+    "quote": "Search all messages/conversations",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "shows-work-in-progress": {
+    "value": "yes",
+    "quote": "follow resumable background Subagents with clearer task progress",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "exports-your-data": {
+    "value": "yes",
+    "quote": "Export conversations as screenshots, markdown, text, json",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "saved-prompts": {
+    "value": "yes",
+    "quote": "Create and share prompts with specific users and groups",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "multilingual": {
+    "value": "yes",
+    "quote": "**Multilingual UI**",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "customizable-look": {
+    "value": "yes",
+    "quote": "Light, dark, system, and high-contrast appearance modes",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "Bundled with the Docker Compose stacks for one-command setup",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "Agent Management API: Automate Agent, file, and Skill management",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "visual-workflow-builder": {
+    "value": "yes",
+    "quote": "No-Code Agent Builder: Build specialized, AI-driven helpers",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "multiple-users": {
+    "value": "yes",
+    "quote": "Multi-User, Secure Authentication with OAuth2, LDAP, & Email Login Support",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "team-sharing": {
+    "value": "yes",
+    "quote": "Collaborative Sharing: Share agents with specific users and groups",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "secure-sign-in": {
+    "value": "yes",
+    "quote": "Secure Authentication with OAuth2, LDAP, & Email Login Support",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   },
+   "oversight-tools": {
+    "value": "yes",
+    "quote": "Built-in Moderation, and Token spend tools",
+    "source": "https://github.com/LibreChat-AI/LibreChat/blob/f445c04b73675af84b80c66b4fa9c62a919620a8/README.md"
+   }
+  },
+  "janhq/jan": {
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Download and run LLMs (Llama, Gemma, Qwen, GPT-oss etc.) from HuggingFace",
+    "source": "https://github.com/janhq/jan/blob/49a84bdeaebdfc0f36c00f252eb638f516a48432/README.md"
+   },
+   "cloud-model-providers": {
+    "value": "yes",
+    "quote": "Connect to GPT models via OpenAI, Claude models via Anthropic, Mistral, Groq, MiniMax, and others",
+    "source": "https://github.com/janhq/jan/blob/49a84bdeaebdfc0f36c00f252eb638f516a48432/README.md"
+   },
+   "custom-assistants": {
+    "value": "yes",
+    "quote": "Create specialized AI assistants for your tasks",
+    "source": "https://github.com/janhq/jan/blob/49a84bdeaebdfc0f36c00f252eb638f516a48432/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "Local server at `localhost:1337` for other applications",
+    "source": "https://github.com/janhq/jan/blob/49a84bdeaebdfc0f36c00f252eb638f516a48432/README.md"
+   },
+   "supports-mcp-servers": {
+    "value": "yes",
+    "quote": "MCP integration for agentic capabilities",
+    "source": "https://github.com/janhq/jan/blob/49a84bdeaebdfc0f36c00f252eb638f516a48432/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "downloading one of the following versions for your respective operating system",
+    "source": "https://github.com/janhq/jan/blob/49a84bdeaebdfc0f36c00f252eb638f516a48432/README.md"
+   },
+   "keeps-data-on-your-side": {
+    "value": "yes",
+    "quote": "Everything runs locally when you want it to",
+    "source": "https://github.com/janhq/jan/blob/49a84bdeaebdfc0f36c00f252eb638f516a48432/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Most distributions work, GPU acceleration available",
+    "source": "https://github.com/janhq/jan/blob/49a84bdeaebdfc0f36c00f252eb638f516a48432/README.md"
+   }
+  },
+  "huggingface/chat-ui": {
+   "web-interface": {
+    "value": "yes",
+    "quote": "You now have Chat UI running locally. Open the browser and start chatting.",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "any service that speaks the OpenAI protocol (llama.cpp server, Ollama, OpenRouter, etc.) will work",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "cloud-model-providers": {
+    "value": "yes",
+    "quote": "The fastest way to get running is with the Hugging Face Inference Providers router",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "openai-compatible-connections": {
+    "value": "yes",
+    "quote": "Chat UI speaks to OpenAI-compatible APIs only.",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "`OPENAI_API_KEY` can come from any OpenAI-compatible endpoint you plan to call.",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "The `chat-ui-db` image bundles MongoDB inside the container",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "The `chat-ui-db` image bundles MongoDB inside the container",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "hosted-cloud-option": {
+    "value": "yes",
+    "quote": "it powers the [HuggingChat app on hf.co/chat]",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "customizable-look": {
+    "value": "yes",
+    "quote": "use a few environment variables to customize the look and feel of chat-ui",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "automatic-model-routing": {
+    "value": "yes",
+    "quote": "chooses the best route/model for each message",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "switches-between-models": {
+    "value": "yes",
+    "quote": "In Settings → Model, you can toggle “Tool calling (functions)” and “Multimodal input” per model.",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "image-input": {
+    "value": "yes",
+    "quote": "image inputs go to a `multimodal` route",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "supports-mcp-servers": {
+    "value": "yes",
+    "quote": "Chat UI can call tools exposed by Model Context Protocol (MCP) servers",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "{\"name\": \"Web Search (Exa)\", \"url\": \"https://mcp.exa.ai/mcp\"}",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "shows-work-in-progress": {
+    "value": "yes",
+    "quote": "the message shows a compact “tool” block with parameters, a progress bar while running",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "embeds-in-other-apps": {
+    "value": "yes",
+    "quote": "add the bot to your workspace, connect your account, and work with it in threads",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "multiple-users": {
+    "value": "yes",
+    "quote": "Chat history, users, settings, files, and stats all live in MongoDB.",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md"
+   },
+   "ai-agents": {
+    "value": "partial",
+    "quote": "ML Intern is an experimental mode that plans and runs machine-learning work",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md",
+    "second_check": true
+   },
+   "runs-code": {
+    "value": "partial",
+    "quote": "writes scripts, and runs them as [Hugging Face Jobs] and sandboxes",
+    "source": "https://github.com/huggingface/chat-ui/blob/9ade48c31be67fe65e209ddfe8fa7e49ebc84620/README.md",
+    "second_check": true
+   }
+  },
+  "SimonSchubert/Kai": {
+   "remembers-you-across-chats": {
+    "value": "yes",
+    "quote": "Kai remembers important details across conversations and uses them automatically",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "cloud-model-providers": {
+    "value": "yes",
+    "quote": "30 LLM providers with automatic failover",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "automatic-model-routing": {
+    "value": "yes",
+    "quote": "30 LLM providers with automatic failover",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "Web search, notifications, calendar events, shell commands, and more",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "supports-mcp-servers": {
+    "value": "yes",
+    "quote": "Connect to remote tool servers via the Model Context Protocol",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "A background self-check runs every 30 minutes.",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "calling tools (memory, web search, shell, etc.) in a loop until it has a final answer",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "keeps-data-on-your-side": {
+    "value": "yes",
+    "quote": "Conversations stored locally with encryption",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "**Text to speech** — Listen to AI responses",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "image-input": {
+    "value": "yes",
+    "quote": "Attach images to any conversation",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "creates-interactive-artifacts": {
+    "value": "yes",
+    "quote": "lets the AI generate full interactive screens — quizzes, dashboards, recipes, brainstorms",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "runs on **Android, iOS, Windows, Mac, Linux, and Web**",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "mobile-app": {
+    "value": "yes",
+    "quote": "runs on **Android, iOS, Windows, Mac, Linux, and Web**",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "runs on **Android, iOS, Windows, Mac, Linux, and Web**",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "openai-compatible-connections": {
+    "value": "yes",
+    "quote": "OpenAI-Compatible API · LiteRT On-Device (Android) · Free tier (no API key needed)",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "works-without-account": {
+    "value": "yes",
+    "quote": "Free tier (no API key needed)",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "multilingual": {
+    "value": "yes",
+    "quote": "Afrikaans, Albanian, Amharic, Arabic, Belarusian, Bengali, Bulgarian, Chinese (Simplified)",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   },
+   "connects-external-sources": {
+    "value": "yes",
+    "quote": "It reviews memories, pending tasks, and emails.",
+    "source": "https://github.com/SimonSchubert/Kai/blob/819eeb7c86a5e38a88b733e1b14899d9616457ca/README.md"
+   }
+  },
+  "vstorm-co/agenticos": {
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "local models through Ollama and vLLM",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "cloud-model-providers": {
+    "value": "yes",
+    "quote": "works with 28 model providers, including your ChatGPT subscription",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "chat-with-files": {
+    "value": "yes",
+    "quote": "upload a handbook, ask questions and check answers against cited sources",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "projects": {
+    "value": "yes",
+    "quote": "A project gives everyone the same files, instructions and a computer for the agents.",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Install it, open it and enter your team’s workspace address.",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "your team can build and share agents in the browser",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "use-across-devices": {
+    "value": "yes",
+    "quote": "The browser, desktop app and phone connect to that deployment with its accounts",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "It runs on your own infrastructure with Docker Compose",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "keeps-data-on-your-side": {
+    "value": "yes",
+    "quote": "Your data, vectors, code sandboxes, the credential vault and optional local models stay on your infrastructure.",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "source-citations": {
+    "value": "yes",
+    "quote": "ask questions and check answers against cited sources",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "document-knowledge-base": {
+    "value": "yes",
+    "quote": "search company documents with RAG",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "connects-external-sources": {
+    "value": "yes",
+    "quote": "connect business tools through MCP",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "creates-interactive-artifacts": {
+    "value": "yes",
+    "quote": "An agent publishes a dashboard or a report as a page with a stable link and versions.",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "runs-code": {
+    "value": "yes",
+    "quote": "They build in the agent's own computer",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "supports-mcp-servers": {
+    "value": "yes",
+    "quote": "Connect Notion, GitHub, Jira or your own server, and choose which tools each agent may call.",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "AgenticOS is an open-source AI agent platform for your whole company.",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "custom-assistants": {
+    "value": "yes",
+    "quote": "Teams configure an agent in the browser by writing its instructions, choosing a model and switching on tools.",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "agent-web-browsing": {
+    "value": "yes",
+    "quote": "Watch the agent browse the web, take over to sign in",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "Customize dashboards, inspect runs, schedule tasks and set budgets",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "subagent-delegation": {
+    "value": "yes",
+    "quote": "One agent splits a request across specialist subagents and brings their findings back",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "skills-or-plugins": {
+    "value": "yes",
+    "quote": "Reuse skills, context and searchable documents across agents",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "external-coding-agents": {
+    "value": "yes",
+    "quote": "Any agent can hand software work to Claude Code or Codex.",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "switches-between-models": {
+    "value": "yes",
+    "quote": "Choose a model for each agent, set budgets and review the audit log.",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "The installer asks for a model provider and key",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "shows-work-in-progress": {
+    "value": "yes",
+    "quote": "watch a teammate's agent answer as it is written",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "The supported deployment is Docker Compose on one host.",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "Your systems call agents through the API",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "embeds-in-other-apps": {
+    "value": "yes",
+    "quote": "The actual AgenticOS widget runs a published, read-only agent on the fictional Haven hotel website.",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "visual-workflow-builder": {
+    "value": "yes",
+    "quote": "connect typed steps, agent calls and MCP tools on a visual canvas",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "multiple-users": {
+    "value": "yes",
+    "quote": "Combine roles, department groups and company sign-in",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "team-sharing": {
+    "value": "yes",
+    "quote": "Choose models and tools, publish versions, share agents with colleagues",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "secure-sign-in": {
+    "value": "yes",
+    "quote": "data sovereignty, company sign-in, budgets, approvals and an audit trail",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   },
+   "oversight-tools": {
+    "value": "yes",
+    "quote": "Administrators control who can use each agent, what it may spend",
+    "source": "https://github.com/vstorm-co/agenticos/blob/9d9ecfb53899d8286a240a367d276c3b9d9b91ba/README.md"
+   }
+  },
+  "SourceWeft/SourceWeft": {
+   "cloud-model-providers": {
+    "value": "yes",
+    "quote": "Choose supported model providers and bring your own API keys.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "Extend agents with MCP servers, web search, and web extraction.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "chat-with-files": {
+    "value": "yes",
+    "quote": "Add sources** by uploading files, pasting URLs, writing notes",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "image-generation": {
+    "value": "yes",
+    "quote": "Produce reports, presentations, HTML pages, learning guides, comparison tables, audio overviews, and images.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Work through the web app or macOS, Windows, and Linux desktop clients.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Work through the web app or macOS, Windows, and Linux desktop clients.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "use-across-devices": {
+    "value": "yes",
+    "quote": "return to saved conversations and files across devices",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "you can self-host on your own machine or your team's server",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "source-citations": {
+    "value": "yes",
+    "quote": "follow citations back to the original material",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "document-knowledge-base": {
+    "value": "yes",
+    "quote": "Bring in PDFs, web pages, notes, YouTube, Notion, Google Drive",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "connects-external-sources": {
+    "value": "yes",
+    "quote": "Notion, Google Drive, Dropbox, GitHub, Linear, Jira, Confluence, Gmail, Slack",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "creates-office-documents": {
+    "value": "yes",
+    "quote": "use built-in Skills for presentations, HTML pages, images, meeting summaries",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "runs-code": {
+    "value": "yes",
+    "quote": "Run approved commands and process files in an isolated, temporary execution environment",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "supports-mcp-servers": {
+    "value": "yes",
+    "quote": "Extend agents with MCP servers, web search, and web extraction.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "let agents break it down and use the right tools",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "subagent-delegation": {
+    "value": "yes",
+    "quote": "Delegate research, exploration, planning, and execution to focused sub-agents.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "skills-or-plugins": {
+    "value": "yes",
+    "quote": "use built-in Skills for presentations, HTML pages, images, meeting summaries, and learning, or add custom Skills",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "Choose supported model providers and bring your own API keys.",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "initialize the configuration, start Compose",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "multiple-users": {
+    "value": "yes",
+    "quote": "organize shared workspaces with roles and access controls",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   },
+   "team-sharing": {
+    "value": "yes",
+    "quote": "organize shared workspaces with roles and access controls",
+    "source": "https://github.com/SourceWeft/SourceWeft/blob/7d0a0038324527a813ac2fdd11aa2a84ef6a4857/README.md"
+   }
+  },
+  "bitswired/rustgpt": {
+   "cloud-model-providers": {
+    "value": "yes",
+    "quote": "cloning the abilities of OpenAI's ChatGPT",
+    "source": "https://github.com/bitswired/rustgpt/blob/1390d8bb408b73fac6f1945728aed7530b251c2f/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "you'll find a web ChatGPT clone entirely crafted using Rust and HTMX",
+    "source": "https://github.com/bitswired/rustgpt/blob/1390d8bb408b73fac6f1945728aed7530b251c2f/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "only necessary for tests, users will add their own keys",
+    "source": "https://github.com/bitswired/rustgpt/blob/1390d8bb408b73fac6f1945728aed7530b251c2f/README.md"
+   },
+   "shows-work-in-progress": {
+    "value": "yes",
+    "quote": "Real-time streaming made easy to bring life to the ChatGPT interactions.",
+    "source": "https://github.com/bitswired/rustgpt/blob/1390d8bb408b73fac6f1945728aed7530b251c2f/README.md"
+   }
+  },
+  "FrigadeHQ/hob": {
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Hob picks the best frontier open-weight model that fits your computer and sets everything up for you.",
+    "source": "https://github.com/FrigadeHQ/hob/blob/74a09d6a69b87eb3297e19107c6410998c53ee79/README.md"
+   },
+   "chat-with-files": {
+    "value": "yes",
+    "quote": "Fill out PDFs, work through documents, and much more.",
+    "source": "https://github.com/FrigadeHQ/hob/blob/74a09d6a69b87eb3297e19107c6410998c53ee79/README.md"
+   },
+   "edits-existing-documents": {
+    "value": "yes",
+    "quote": "Fill out PDFs, work through documents, and much more.",
+    "source": "https://github.com/FrigadeHQ/hob/blob/74a09d6a69b87eb3297e19107c6410998c53ee79/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Download for Mac · Windows · Linux",
+    "source": "https://github.com/FrigadeHQ/hob/blob/74a09d6a69b87eb3297e19107c6410998c53ee79/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Free, private, and works offline.",
+    "source": "https://github.com/FrigadeHQ/hob/blob/74a09d6a69b87eb3297e19107c6410998c53ee79/README.md"
+   },
+   "keeps-data-on-your-side": {
+    "value": "yes",
+    "quote": "Free, private, and works offline.",
+    "source": "https://github.com/FrigadeHQ/hob/blob/74a09d6a69b87eb3297e19107c6410998c53ee79/README.md"
+   },
+   "automatic-setup": {
+    "value": "yes",
+    "quote": "picks the best frontier open-weight model that fits your computer and sets everything up for you.",
+    "source": "https://github.com/FrigadeHQ/hob/blob/74a09d6a69b87eb3297e19107c6410998c53ee79/README.md"
+   }
+  },
+  "GabrieleLozupone/kokon": {
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Kokon runs Qwen-Image 2.1, which leads the open-weights image-editing rankings, on the computer you already have.",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "image-input": {
+    "value": "yes",
+    "quote": "Drop or paste a photo, describe the change and press Enter",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "image-generation": {
+    "value": "yes",
+    "quote": "let Claude, Cursor or your own scripts create and edit images on your machine.",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "edits-photos-with-ai": {
+    "value": "yes",
+    "quote": "Brush an area, type what you want, get the edit.",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "One installer for Windows, Mac and Linux sets up the best open model for your hardware.",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "your phone, tablet or laptop uses Kokon in a browser.",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "use-across-devices": {
+    "value": "yes",
+    "quote": "Your computer with the graphics card makes the images; your phone, tablet or laptop uses Kokon in a browser.",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "**As a server:** `kokon-service` on a Linux box without a screen, or the Docker image for NVIDIA cards",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "works-without-account": {
+    "value": "yes",
+    "quote": "No account, no uploads, no telemetry, no limits.",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "| Works offline | ✅ after setup |",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "keeps-data-on-your-side": {
+    "value": "yes",
+    "quote": "Everything runs on your own GPU. No account, no uploads, no telemetry, no limits.",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "telemetry-can-stay-off": {
+    "value": "yes",
+    "quote": "No account, no uploads, no telemetry, no limits.",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "private-chat-mode": {
+    "value": "yes",
+    "quote": "A private mode keeps nothing at all.",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "supports-mcp-servers": {
+    "value": "yes",
+    "quote": "A built-in MCP server and local HTTP API let Claude, Cursor or your own scripts create",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "automatic-setup": {
+    "value": "yes",
+    "quote": "The first run detects your graphics card or your Mac's memory and downloads the right model, then verifies it.",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "NVIDIA cards run on the CUDA engine, the fastest and tested path.",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "multilingual": {
+    "value": "yes",
+    "quote": "The app itself is in English, Italian, Spanish, French, Simplified Chinese, Traditional Chinese and Russian.",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "The image `ghcr.io/gabrielelozupone/kokon` is published with every release",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "A built-in MCP server and local HTTP API let Claude, Cursor or your own scripts create",
+    "source": "https://github.com/GabrieleLozupone/kokon/blob/bc5a81ef407b451fe9732d1ed6f2ef5e4fbd88f2/README.md"
+   }
+  },
+  "LingX-AI/LinkSense": {
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Connect a cloud or self-hosted model to run code, process files, analyze data",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "cloud-model-providers": {
+    "value": "yes",
+    "quote": "Connect a cloud or self-hosted model to run code, process files",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "chat-with-files": {
+    "value": "yes",
+    "quote": "Connect a cloud or self-hosted model to run code, process files, analyze data",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "image-generation": {
+    "value": "yes",
+    "quote": "analyze data, generate images, and create documents, spreadsheets, presentations, and interactive apps.",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Start tasks from the web workspace, through messaging channels, or on a schedule.",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Fully open source, enterprise governance included, on existing servers or private cloud.",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "keeps-data-on-your-side": {
+    "value": "yes",
+    "quote": "Sensitive-data detection and smart routing keep public work on cloud models while sensitive requests can use local models.",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "document-knowledge-base": {
+    "value": "yes",
+    "quote": "Everything in Core, plus built-in Knowledge parsing, indexing, and retrieval (Elasticsearch + Docling)",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "connects-external-sources": {
+    "value": "yes",
+    "quote": "connect documents, email, ERP, and CRM within granted permissions.",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "creates-office-documents": {
+    "value": "yes",
+    "quote": "create documents, spreadsheets, presentations, and interactive apps.",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "creates-interactive-artifacts": {
+    "value": "yes",
+    "quote": "business needs built into interactive, reusable applications published through the organization application center.",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "runs-code": {
+    "value": "yes",
+    "quote": "Connect a cloud or self-hosted model to run code, process files",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "supports-mcp-servers": {
+    "value": "yes",
+    "quote": "extend tooling with Plugins and MCP",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "empowering teams with advanced AI agent capabilities",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "Start tasks from the web workspace, through messaging channels, or on a schedule.",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "skills-or-plugins": {
+    "value": "yes",
+    "quote": "**Plugins:** packaged tools and integrations that extend what the AI can call.",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "external-coding-agents": {
+    "value": "yes",
+    "quote": "The five agents available through Multi-Harness are Codex, Pi, DeepSeek Harness (DSH), Claude Agent (Claude Code), and AI SDK.",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "automatic-model-routing": {
+    "value": "yes",
+    "quote": "Sensitive-data detection and smart routing keep public work on cloud models while sensitive requests can use local models.",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "embeds-in-other-apps": {
+    "value": "yes",
+    "quote": "Start tasks from the web workspace, through messaging channels, or on a schedule.",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "On Linux or macOS with Docker, run this command to open the [terminal installer]",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "multiple-users": {
+    "value": "yes",
+    "quote": "Members, model credentials, permissions, tool access, and app publishing in one console",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "team-sharing": {
+    "value": "yes",
+    "quote": "Turn knowledge and working methods into reusable capabilities, shared with specific users and groups.",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "oversight-tools": {
+    "value": "yes",
+    "quote": "with usage statistics, quotas, resource limits, and audit records.",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   },
+   "multilingual": {
+    "value": "yes",
+    "quote": "English | 简体中文",
+    "source": "https://github.com/LingX-AI/LinkSense/blob/fae3cbdfda95a41af9050f1e4bff05f399515d09/README.md"
+   }
+  },
+  "reflex-dev/reflex-chat": {
+   "cloud-model-providers": {
+    "value": "yes",
+    "quote": "You'll need a valid OpenAI subscription - save your API key under the environment variable `OPENAI_API_KEY`",
+    "source": "https://github.com/reflex-dev/reflex-chat/blob/b5c02280292a5e9550974cc242a3096ba67099b0/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "save your API key under the environment variable `OPENAI_API_KEY`",
+    "source": "https://github.com/reflex-dev/reflex-chat/blob/b5c02280292a5e9550974cc242a3096ba67099b0/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Python web app designed to demonstrate LLMs in a ChatGPT format.",
+    "source": "https://github.com/reflex-dev/reflex-chat/blob/b5c02280292a5e9550974cc242a3096ba67099b0/README.md"
+   },
+   "customizable-look": {
+    "value": "yes",
+    "quote": "The application is fully customizable and no knowledge of web dev is required to use it.",
+    "source": "https://github.com/reflex-dev/reflex-chat/blob/b5c02280292a5e9550974cc242a3096ba67099b0/README.md"
+   },
+   "switches-between-models": {
+    "value": "yes",
+    "quote": "Easily swap out any LLM",
+    "source": "https://github.com/reflex-dev/reflex-chat/blob/b5c02280292a5e9550974cc242a3096ba67099b0/README.md"
+   }
+  },
+  "Cubicpath/ChatGPT-GUI": {
+   "desktop-app": {
+    "value": "yes",
+    "quote": "ChatGPT-GUI is an application written using [Qt for Python][PySide]",
+    "source": "https://github.com/Cubicpath/ChatGPT-GUI/blob/9c925e4ecb6dd298b3820ae7aeb7363c718aa480/README.md"
+   },
+   "cloud-model-providers": {
+    "value": "yes",
+    "quote": "allows you to easily talk to Assistant, the AI based on [ChatGPT].",
+    "source": "https://github.com/Cubicpath/ChatGPT-GUI/blob/9c925e4ecb6dd298b3820ae7aeb7363c718aa480/README.md"
+   },
+   "exports-your-data": {
+    "value": "yes",
+    "quote": "pressing the `Export Conversation To...` button.",
+    "source": "https://github.com/Cubicpath/ChatGPT-GUI/blob/9c925e4ecb6dd298b3820ae7aeb7363c718aa480/README.md"
+   },
+   "customizable-look": {
+    "value": "yes",
+    "quote": "Themes are a way to style already-existing elements (Think CSS).",
+    "source": "https://github.com/Cubicpath/ChatGPT-GUI/blob/9c925e4ecb6dd298b3820ae7aeb7363c718aa480/README.md"
+   },
+   "chat-history-tools": {
+    "value": "yes",
+    "quote": "You can save your currently selected conversation with ChatGPT by right-clicking any tab",
+    "source": "https://github.com/Cubicpath/ChatGPT-GUI/blob/9c925e4ecb6dd298b3820ae7aeb7363c718aa480/README.md"
+   }
+  },
+  "openinterpreter/interpreter-workstation": {
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "use your choice of supported cloud provider or local model",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "cloud-model-providers": {
+    "value": "yes",
+    "quote": "use your choice of supported cloud provider or local model",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "works-without-account": {
+    "value": "yes",
+    "quote": "it does not require an Interpreter account.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "The desktop app normally connects to the computer it runs on",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "The repository includes a static browser renderer for the complete Workstation shell",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "use-across-devices": {
+    "value": "yes",
+    "quote": "the same shell can also connect to a remote computer through its shared browser bridge.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "It is a self-hostable alternative to proprietary work agents",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "hosted-cloud-option": {
+    "value": "yes",
+    "quote": "The official hosted profile and its release configuration are public",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "keeps-data-on-your-side": {
+    "value": "yes",
+    "quote": "Bring your own model, keep work local when you choose",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "telemetry-can-stay-off": {
+    "value": "yes",
+    "quote": "Its hosted account, hosted API, telemetry, and external document engine fields are empty.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "Interpreter Workstation is an agent workspace for a computer.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "controls-your-computer": {
+    "value": "yes",
+    "quote": "The browser extension and computer-use driver are pinned Git submodules",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "skills-or-plugins": {
+    "value": "yes",
+    "quote": "Configuration, sessions, plugins, and global skills therefore work across both surfaces.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "runs-code": {
+    "value": "yes",
+    "quote": "Interpreter's primary document workflow is code execution plus skills.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "A custom read-only frontend can use the versioned [publication API]",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "oversight-tools": {
+    "value": "yes",
+    "quote": "control which files and applications each agent may access.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "edits-existing-documents": {
+    "value": "partial",
+    "quote": "Rich embedded editing and format conversion remain optional.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

@@ -1,0 +1,980 @@
+{
+ "software": "Reddit",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "own-discussion-platform",
+   "name": "Own discussion platform",
+   "group": "Community"
+  },
+  {
+   "id": "reads-reddit-content",
+   "name": "Reads Reddit content",
+   "group": "Reading"
+  },
+  {
+   "id": "voting",
+   "name": "Voting",
+   "group": "Posting"
+  },
+  {
+   "id": "threaded-comments",
+   "name": "Threaded comments",
+   "group": "Reading"
+  },
+  {
+   "id": "topic-subscriptions",
+   "name": "Topic subscriptions",
+   "group": "Community"
+  },
+  {
+   "id": "text-or-link-posts",
+   "name": "Text or link posts",
+   "group": "Posting"
+  },
+  {
+   "id": "image-or-video-uploads",
+   "name": "Image or video uploads",
+   "group": "Posting"
+  },
+  {
+   "id": "create-communities",
+   "name": "Create communities",
+   "group": "Community"
+  },
+  {
+   "id": "browse-without-an-account",
+   "name": "Browse without an account",
+   "group": "Accounts and privacy"
+  },
+  {
+   "id": "subscribe-without-reddit-account",
+   "name": "Subscribe without Reddit account",
+   "group": "Accounts and privacy"
+  },
+  {
+   "id": "no-ads",
+   "name": "No ads",
+   "group": "Accounts and privacy"
+  },
+  {
+   "id": "hosted-site-ready-to-use",
+   "name": "Hosted site ready to use",
+   "group": "Apps and access"
+  },
+  {
+   "id": "android-app",
+   "name": "Android app",
+   "group": "Apps and access"
+  },
+  {
+   "id": "ios-app",
+   "name": "iOS app",
+   "group": "Apps and access"
+  },
+  {
+   "id": "mobile-friendly-interface",
+   "name": "Mobile-friendly interface",
+   "group": "Apps and access"
+  },
+  {
+   "id": "search",
+   "name": "Search",
+   "group": "Reading"
+  },
+  {
+   "id": "post-sorting",
+   "name": "Post sorting",
+   "group": "Reading"
+  },
+  {
+   "id": "comment-sorting",
+   "name": "Comment sorting",
+   "group": "Reading"
+  },
+  {
+   "id": "comment-thread-controls",
+   "name": "Comment thread controls",
+   "group": "Reading"
+  },
+  {
+   "id": "community-discovery",
+   "name": "Community discovery",
+   "group": "Community"
+  },
+  {
+   "id": "choose-which-feed-opens",
+   "name": "Choose which feed opens",
+   "group": "Reading"
+  },
+  {
+   "id": "edit-or-delete-own-content",
+   "name": "Edit or delete own content",
+   "group": "Posting"
+  },
+  {
+   "id": "saved-posts",
+   "name": "Saved posts",
+   "group": "Reading"
+  },
+  {
+   "id": "reply-notifications",
+   "name": "Reply notifications",
+   "group": "Posting"
+  },
+  {
+   "id": "private-messages",
+   "name": "Private messages",
+   "group": "Posting"
+  },
+  {
+   "id": "live-updates",
+   "name": "Live updates",
+   "group": "Posting"
+  },
+  {
+   "id": "mention-or-emoji-autocomplete",
+   "name": "Mention or emoji autocomplete",
+   "group": "Posting"
+  },
+  {
+   "id": "cross-posting-tools",
+   "name": "Cross-posting tools",
+   "group": "Posting"
+  },
+  {
+   "id": "user-profiles",
+   "name": "User profiles",
+   "group": "Community"
+  },
+  {
+   "id": "moderation-tools",
+   "name": "Moderation tools",
+   "group": "Community"
+  },
+  {
+   "id": "public-moderation-logs",
+   "name": "Public moderation logs",
+   "group": "Community"
+  },
+  {
+   "id": "server-level-moderation-policy",
+   "name": "Server-level moderation policy",
+   "group": "Community"
+  },
+  {
+   "id": "adult-content-controls",
+   "name": "Adult content controls",
+   "group": "Reading"
+  },
+  {
+   "id": "content-filters",
+   "name": "Content filters",
+   "group": "Reading"
+  },
+  {
+   "id": "shows-removed-comments",
+   "name": "Shows removed comments",
+   "group": "Reading"
+  },
+  {
+   "id": "in-app-media-viewing",
+   "name": "In-app media viewing",
+   "group": "Reading"
+  },
+  {
+   "id": "swipe-style-feed",
+   "name": "Swipe-style feed",
+   "group": "Apps and access"
+  },
+  {
+   "id": "installable-web-app",
+   "name": "Installable web app",
+   "group": "Apps and access"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Apps and access"
+  },
+  {
+   "id": "terminal-interface",
+   "name": "Terminal interface",
+   "group": "Apps and access"
+  },
+  {
+   "id": "keyboard-or-mouse-controls",
+   "name": "Keyboard or mouse controls",
+   "group": "Apps and access"
+  },
+  {
+   "id": "color-themes",
+   "name": "Color themes",
+   "group": "Apps and access"
+  },
+  {
+   "id": "layout-options",
+   "name": "Layout options",
+   "group": "Apps and access"
+  },
+  {
+   "id": "multiple-interface-languages",
+   "name": "Multiple interface languages",
+   "group": "Apps and access"
+  },
+  {
+   "id": "sign-up-without-email",
+   "name": "Sign up without email",
+   "group": "Accounts and privacy"
+  },
+  {
+   "id": "email-or-social-sign-in",
+   "name": "Email or social sign-in",
+   "group": "Accounts and privacy"
+  },
+  {
+   "id": "hides-your-traffic-from-reddit",
+   "name": "Hides your traffic from Reddit",
+   "group": "Accounts and privacy"
+  },
+  {
+   "id": "works-without-javascript",
+   "name": "Works without JavaScript",
+   "group": "Accounts and privacy"
+  },
+  {
+   "id": "redirects-reddit-links",
+   "name": "Redirects Reddit links",
+   "group": "Apps and access"
+  },
+  {
+   "id": "choice-of-reddit-connection",
+   "name": "Choice of Reddit connection",
+   "group": "Hosting and federation"
+  },
+  {
+   "id": "rss-feeds",
+   "name": "RSS feeds",
+   "group": "Apps and access"
+  },
+  {
+   "id": "public-api",
+   "name": "Public API",
+   "group": "Hosting and federation"
+  },
+  {
+   "id": "federated-with-other-servers",
+   "name": "Federated with other servers",
+   "group": "Hosting and federation"
+  },
+  {
+   "id": "microblogging",
+   "name": "Microblogging",
+   "group": "Posting"
+  },
+  {
+   "id": "self-hostable",
+   "name": "Self-hostable",
+   "group": "Hosting and federation"
+  },
+  {
+   "id": "docker-deployment",
+   "name": "Docker deployment",
+   "group": "Hosting and federation"
+  },
+  {
+   "id": "installs-without-docker",
+   "name": "Installs without Docker",
+   "group": "Hosting and federation"
+  },
+  {
+   "id": "runs-on-arm",
+   "name": "Runs on ARM",
+   "group": "Hosting and federation"
+  },
+  {
+   "id": "instance-admin-settings",
+   "name": "Instance admin settings",
+   "group": "Hosting and federation"
+  },
+  {
+   "id": "editable-configuration",
+   "name": "Editable configuration",
+   "group": "Hosting and federation"
+  }
+ ],
+ "answers": {
+  "LemmyNet/lemmy": {
+   "own-discussion-platform": {
+    "value": "yes",
+    "quote": "A link aggregator and forum for the fediverse.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "voting": {
+    "value": "yes",
+    "quote": "post links and discussions, then vote, and comment on them",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "topic-subscriptions": {
+    "value": "yes",
+    "quote": "you subscribe to forums you're interested in",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "text-or-link-posts": {
+    "value": "yes",
+    "quote": "A post can consist of a title and any combination of self text, a URL",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "image-or-video-uploads": {
+    "value": "yes",
+    "quote": "Integrated image uploading in both posts and comments.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "create-communities": {
+    "value": "yes",
+    "quote": "Can transfer site and communities to others.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "no-ads": {
+    "value": "yes",
+    "quote": "meaning no advertising, monetizing, or venture capital, ever",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "mobile-friendly-interface": {
+    "value": "yes",
+    "quote": "Clean, mobile-friendly interface.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "edit-or-delete-own-content": {
+    "value": "yes",
+    "quote": "Can fully erase your data, replacing all posts and comments.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "reply-notifications": {
+    "value": "yes",
+    "quote": "Notifications, on comment replies and when you're tagged.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "private-messages": {
+    "value": "yes",
+    "quote": "Private messaging support.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "live-updates": {
+    "value": "yes",
+    "quote": "Live-updating Comment threads.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "mention-or-emoji-autocomplete": {
+    "value": "yes",
+    "quote": "Emojis with autocomplete support. Start typing `:`",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "cross-posting-tools": {
+    "value": "yes",
+    "quote": "Cross-posting support.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "user-profiles": {
+    "value": "yes",
+    "quote": "User avatar support.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "moderation-tools": {
+    "value": "yes",
+    "quote": "Can lock, remove, and restore posts and comments.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "public-moderation-logs": {
+    "value": "yes",
+    "quote": "Public Moderation Logs.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "server-level-moderation-policy": {
+    "value": "yes",
+    "quote": "Each Lemmy server can set its own moderation policy",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "adult-content-controls": {
+    "value": "yes",
+    "quote": "NSFW post / community support.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "Themes, including light, dark, and solarized.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "i18n / internationalization support.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "sign-up-without-email": {
+    "value": "yes",
+    "quote": "Only a minimum of a username and password is required to sign up!",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "rss-feeds": {
+    "value": "yes",
+    "quote": "RSS / Atom feeds for `All`, `Subscribed`, `Inbox`, `User`, and `Community`.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "federated-with-other-servers": {
+    "value": "yes",
+    "quote": "all these servers are federated (think email)",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Self hostable, easy to deploy.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "Comes with [Docker] and [Ansible] .",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   },
+   "runs-on-arm": {
+    "value": "yes",
+    "quote": "Supports arm64 / Raspberry Pi.",
+    "source": "https://github.com/LemmyNet/lemmy/blob/367901fb922ecde0a38dfafa8b8e3655feed2506/README.md"
+   }
+  },
+  "Docile-Alligator/Infinity-For-Reddit": {
+   "reads-reddit-content": {
+    "value": "yes",
+    "quote": "A Reddit client on Android written in Java.",
+    "source": "https://github.com/Docile-Alligator/Infinity-For-Reddit/blob/3214e19a0fd4e6d3af054c872ea1eb8e00a3c414/README.md"
+   },
+   "voting": {
+    "value": "yes",
+    "quote": "Vote posts and comments",
+    "source": "https://github.com/Docile-Alligator/Infinity-For-Reddit/blob/3214e19a0fd4e6d3af054c872ea1eb8e00a3c414/README.md"
+   },
+   "topic-subscriptions": {
+    "value": "yes",
+    "quote": "See all the subscribed subreddits and followed users",
+    "source": "https://github.com/Docile-Alligator/Infinity-For-Reddit/blob/3214e19a0fd4e6d3af054c872ea1eb8e00a3c414/README.md"
+   },
+   "text-or-link-posts": {
+    "value": "yes",
+    "quote": "Submit posts (text, link, image and video)",
+    "source": "https://github.com/Docile-Alligator/Infinity-For-Reddit/blob/3214e19a0fd4e6d3af054c872ea1eb8e00a3c414/README.md"
+   },
+   "image-or-video-uploads": {
+    "value": "yes",
+    "quote": "Submit posts (text, link, image and video)",
+    "source": "https://github.com/Docile-Alligator/Infinity-For-Reddit/blob/3214e19a0fd4e6d3af054c872ea1eb8e00a3c414/README.md"
+   },
+   "no-ads": {
+    "value": "yes",
+    "quote": "It does not have any ads and it features a clean UI",
+    "source": "https://github.com/Docile-Alligator/Infinity-For-Reddit/blob/3214e19a0fd4e6d3af054c872ea1eb8e00a3c414/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "A Reddit client on Android written in Java.",
+    "source": "https://github.com/Docile-Alligator/Infinity-For-Reddit/blob/3214e19a0fd4e6d3af054c872ea1eb8e00a3c414/README.md"
+   },
+   "ios-app": {
+    "value": "yes",
+    "quote": "Infinity for Reddit is finally on iOS!",
+    "source": "https://github.com/Docile-Alligator/Infinity-For-Reddit/blob/3214e19a0fd4e6d3af054c872ea1eb8e00a3c414/README.md"
+   },
+   "comment-thread-controls": {
+    "value": "yes",
+    "quote": "Expand and collapse comments section",
+    "source": "https://github.com/Docile-Alligator/Infinity-For-Reddit/blob/3214e19a0fd4e6d3af054c872ea1eb8e00a3c414/README.md"
+   },
+   "edit-or-delete-own-content": {
+    "value": "yes",
+    "quote": "Edit comments and delete comments",
+    "source": "https://github.com/Docile-Alligator/Infinity-For-Reddit/blob/3214e19a0fd4e6d3af054c872ea1eb8e00a3c414/README.md"
+   },
+   "saved-posts": {
+    "value": "yes",
+    "quote": "Save posts",
+    "source": "https://github.com/Docile-Alligator/Infinity-For-Reddit/blob/3214e19a0fd4e6d3af054c872ea1eb8e00a3c414/README.md"
+   },
+   "reply-notifications": {
+    "value": "yes",
+    "quote": "Get notifications of unread messages",
+    "source": "https://github.com/Docile-Alligator/Infinity-For-Reddit/blob/3214e19a0fd4e6d3af054c872ea1eb8e00a3c414/README.md"
+   },
+   "private-messages": {
+    "value": "yes",
+    "quote": "View the messages",
+    "source": "https://github.com/Docile-Alligator/Infinity-For-Reddit/blob/3214e19a0fd4e6d3af054c872ea1eb8e00a3c414/README.md"
+   }
+  },
+  "libreddit/libreddit": {
+   "no-ads": {
+    "value": "yes",
+    "quote": "Light: no JavaScript, no ads, no tracking, no bloat",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "browse-without-an-account": {
+    "value": "yes",
+    "quote": "Libreddit currently implements most of Reddit's (signed-out) functionalities",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "subscribe-without-reddit-account": {
+    "value": "yes",
+    "quote": "| `SUBSCRIPTIONS` | `+`-delimited list of subreddits",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "post-sorting": {
+    "value": "yes",
+    "quote": "| `POST_SORT` | `[\"hot\", \"new\", \"top\", \"rising\", \"controversial\"]`",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "comment-sorting": {
+    "value": "yes",
+    "quote": "| `COMMENT_SORT` | `[\"confidence\", \"top\", \"new\", \"controversial\", \"old\"]`",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "choose-which-feed-opens": {
+    "value": "yes",
+    "quote": "| `FRONT_PAGE` | `[\"default\", \"popular\", \"all\"]` | `default` |",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "adult-content-controls": {
+    "value": "yes",
+    "quote": "Enables SFW-only mode for the instance, i.e. all NSFW content is filtered.",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "`[\"system\", \"light\", \"dark\", \"black\", \"dracula\", \"nord\"",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "layout-options": {
+    "value": "yes",
+    "quote": "| `LAYOUT` | `[\"card\", \"clean\", \"compact\"]` | `card` |",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "hides-your-traffic-from-reddit": {
+    "value": "yes",
+    "quote": "all requests are proxied through the server, including media",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "works-without-javascript": {
+    "value": "yes",
+    "quote": "Light: no JavaScript, no ads, no tracking, no bloat",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "redirects-reddit-links": {
+    "value": "yes",
+    "quote": "Want to automatically redirect Reddit links to Libreddit? Use [LibRedirect]",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "To contribute your [self-hosted instance] to the list",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "Deploy the [Docker image] of Libreddit:",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "installs-without-docker": {
+    "value": "yes",
+    "quote": "Make sure Rust stable is installed along with `cargo`",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "runs-on-arm": {
+    "value": "yes",
+    "quote": "To deploy on `arm64` platforms, simply replace `libreddit/libreddit`",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "instance-admin-settings": {
+    "value": "yes",
+    "quote": "Assign a default value for each instance-specific setting by passing environment variables",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "editable-configuration": {
+    "value": "yes",
+    "quote": "You can also configure Libreddit with a configuration file.",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md"
+   },
+   "reads-reddit-content": {
+    "value": "no",
+    "quote": "Libreddit is currently not operational as Reddit's API changes",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md",
+    "second_check": true
+   },
+   "hosted-site-ready-to-use": {
+    "value": "no",
+    "quote": "Libreddit is currently not operational as Reddit's API changes",
+    "source": "https://github.com/libreddit/libreddit/blob/9b7ee5034ed0ea80fa29a63677f4b3507fe5d59f/README.md",
+    "second_check": true
+   }
+  },
+  "MbinOrg/mbin": {
+   "own-discussion-platform": {
+    "value": "yes",
+    "quote": "Mbin is a decentralized content aggregator, voting, discussion, and microblogging platform",
+    "source": "https://github.com/MbinOrg/mbin/blob/0ac5d4f226d9e194d472100042e91e7a839c8a43/README.md"
+   },
+   "voting": {
+    "value": "yes",
+    "quote": "content aggregator, voting, discussion, and microblogging platform",
+    "source": "https://github.com/MbinOrg/mbin/blob/0ac5d4f226d9e194d472100042e91e7a839c8a43/README.md"
+   },
+   "microblogging": {
+    "value": "yes",
+    "quote": "voting, discussion, and microblogging platform running on the fediverse",
+    "source": "https://github.com/MbinOrg/mbin/blob/0ac5d4f226d9e194d472100042e91e7a839c8a43/README.md"
+   },
+   "federated-with-other-servers": {
+    "value": "yes",
+    "quote": "can communicate with various ActivityPub services, including but not limited to: Mastodon, Lemmy",
+    "source": "https://github.com/MbinOrg/mbin/blob/0ac5d4f226d9e194d472100042e91e7a839c8a43/README.md"
+   },
+   "hosted-site-ready-to-use": {
+    "value": "yes",
+    "quote": "## Instances - [List of instances]",
+    "source": "https://github.com/MbinOrg/mbin/blob/0ac5d4f226d9e194d472100042e91e7a839c8a43/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Improved [bare metal/VM guide] and [Docker guide]",
+    "source": "https://github.com/MbinOrg/mbin/blob/0ac5d4f226d9e194d472100042e91e7a839c8a43/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "[Improved Docker setup]",
+    "source": "https://github.com/MbinOrg/mbin/blob/0ac5d4f226d9e194d472100042e91e7a839c8a43/README.md"
+   },
+   "installs-without-docker": {
+    "value": "yes",
+    "quote": "Improved [bare metal/VM guide]",
+    "source": "https://github.com/MbinOrg/mbin/blob/0ac5d4f226d9e194d472100042e91e7a839c8a43/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Following languages are currently supported/translated:",
+    "source": "https://github.com/MbinOrg/mbin/blob/0ac5d4f226d9e194d472100042e91e7a839c8a43/README.md"
+   }
+  },
+  "oppiliappan/lurker": {
+   "reads-reddit-content": {
+    "value": "yes",
+    "quote": "lurker is a selfhostable, read-only reddit client",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md"
+   },
+   "topic-subscriptions": {
+    "value": "yes",
+    "quote": "account-based subscription system",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md"
+   },
+   "subscribe-without-reddit-account": {
+    "value": "yes",
+    "quote": "no account necessary to subscribe to subreddits",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md"
+   },
+   "mobile-friendly-interface": {
+    "value": "yes",
+    "quote": "it renders well on mobile",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md"
+   },
+   "search": {
+    "value": "yes",
+    "quote": "| login | search | subreddit view |",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md"
+   },
+   "comment-thread-controls": {
+    "value": "yes",
+    "quote": "comment collapsing, jump-to-next/prev comment",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md"
+   },
+   "adult-content-controls": {
+    "value": "yes",
+    "quote": "over-18, spoiler images are hidden by default",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md"
+   },
+   "in-app-media-viewing": {
+    "value": "yes",
+    "quote": "inline post thumbnail expand",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "`LURKER_THEME`: name of CSS theme file.",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "lurker is a selfhostable, read-only reddit client",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "or with the docker image:",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md"
+   },
+   "installs-without-docker": {
+    "value": "yes",
+    "quote": "you can run lurker as a systemd service on nixos",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md"
+   },
+   "instance-admin-settings": {
+    "value": "yes",
+    "quote": "click on your username at the top-right to view the dashboard and to invite other users",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md"
+   },
+   "editable-configuration": {
+    "value": "yes",
+    "quote": "`LURKER_PORT`: port to listen on, defaults to `3000`.",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md"
+   },
+   "voting": {
+    "value": "no",
+    "quote": "lurker is a selfhostable, read-only reddit client",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md",
+    "second_check": true
+   },
+   "text-or-link-posts": {
+    "value": "no",
+    "quote": "lurker is a selfhostable, read-only reddit client",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md",
+    "second_check": true
+   },
+   "hosted-site-ready-to-use": {
+    "value": "partial",
+    "quote": "i host a version for myself and a few friends. reach out to me if you would like an invite.",
+    "source": "https://github.com/oppiliappan/lurker/blob/d5dd0e5ebce5bfd7e244575cfbd6f8c60d095797/readme.md",
+    "second_check": true
+   }
+  },
+  "hedgecox/Reddit-TikTok-Clone": {
+   "reads-reddit-content": {
+    "value": "yes",
+    "quote": "Connecting directly to the Reddit Apis with the following endpoints",
+    "source": "https://github.com/hedgecox/Reddit-TikTok-Clone/blob/ce3a5057d4fe31317dbd37a7a8d588ca410bfb81/README.md"
+   },
+   "mobile-friendly-interface": {
+    "value": "yes",
+    "quote": "Basic Reddit clone designed for mobile",
+    "source": "https://github.com/hedgecox/Reddit-TikTok-Clone/blob/ce3a5057d4fe31317dbd37a7a8d588ca410bfb81/README.md"
+   },
+   "installable-web-app": {
+    "value": "yes",
+    "quote": "Designed as a progressive web app so it works best when added to the home screen",
+    "source": "https://github.com/hedgecox/Reddit-TikTok-Clone/blob/ce3a5057d4fe31317dbd37a7a8d588ca410bfb81/README.md"
+   },
+   "swipe-style-feed": {
+    "value": "yes",
+    "quote": "CSS ScrollSnap for Post swiping",
+    "source": "https://github.com/hedgecox/Reddit-TikTok-Clone/blob/ce3a5057d4fe31317dbd37a7a8d588ca410bfb81/README.md"
+   },
+   "hosted-site-ready-to-use": {
+    "value": "yes",
+    "quote": "## Hosted With Netlify [https://reddit-tiktok.netlify.app]",
+    "source": "https://github.com/hedgecox/Reddit-TikTok-Clone/blob/ce3a5057d4fe31317dbd37a7a8d588ca410bfb81/README.md"
+   },
+   "search": {
+    "value": "yes",
+    "quote": "https://www.reddit.com/r/all/search.json",
+    "source": "https://github.com/hedgecox/Reddit-TikTok-Clone/blob/ce3a5057d4fe31317dbd37a7a8d588ca410bfb81/README.md"
+   }
+  },
+  "TalhaAksoy/reddtty": {
+   "reads-reddit-content": {
+    "value": "yes",
+    "quote": "A keyboard-first Reddit reader for the terminal",
+    "source": "https://github.com/TalhaAksoy/reddtty/blob/23c1b59a49c3c7e0820186b36a903f1b5cfdd29b/README.md"
+   },
+   "threaded-comments": {
+    "value": "yes",
+    "quote": "Feeds, post detail, nested comments and an image viewer",
+    "source": "https://github.com/TalhaAksoy/reddtty/blob/23c1b59a49c3c7e0820186b36a903f1b5cfdd29b/README.md"
+   },
+   "in-app-media-viewing": {
+    "value": "yes",
+    "quote": "nested comments and an image viewer (Kitty, iTerm2, Sixel, half-blocks)",
+    "source": "https://github.com/TalhaAksoy/reddtty/blob/23c1b59a49c3c7e0820186b36a903f1b5cfdd29b/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "A keyboard-first Reddit reader for the terminal",
+    "source": "https://github.com/TalhaAksoy/reddtty/blob/23c1b59a49c3c7e0820186b36a903f1b5cfdd29b/README.md"
+   },
+   "keyboard-or-mouse-controls": {
+    "value": "yes",
+    "quote": "Command palette, mouse support, 8 themes",
+    "source": "https://github.com/TalhaAksoy/reddtty/blob/23c1b59a49c3c7e0820186b36a903f1b5cfdd29b/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "Command palette, mouse support, 8 themes",
+    "source": "https://github.com/TalhaAksoy/reddtty/blob/23c1b59a49c3c7e0820186b36a903f1b5cfdd29b/README.md"
+   },
+   "saved-posts": {
+    "value": "yes",
+    "quote": "Local bookmarks, read state and filters",
+    "source": "https://github.com/TalhaAksoy/reddtty/blob/23c1b59a49c3c7e0820186b36a903f1b5cfdd29b/README.md"
+   },
+   "content-filters": {
+    "value": "yes",
+    "quote": "Local bookmarks, read state and filters",
+    "source": "https://github.com/TalhaAksoy/reddtty/blob/23c1b59a49c3c7e0820186b36a903f1b5cfdd29b/README.md"
+   },
+   "choice-of-reddit-connection": {
+    "value": "yes",
+    "quote": "Sources: Redlib, Old Reddit HTML, Reddit OAuth or offline demo data",
+    "source": "https://github.com/TalhaAksoy/reddtty/blob/23c1b59a49c3c7e0820186b36a903f1b5cfdd29b/README.md"
+   },
+   "runs-on-arm": {
+    "value": "yes",
+    "quote": "| Linux ARM64 | `reddtty-linux-aarch64.tar.gz` |",
+    "source": "https://github.com/TalhaAksoy/reddtty/blob/23c1b59a49c3c7e0820186b36a903f1b5cfdd29b/README.md"
+   },
+   "installs-without-docker": {
+    "value": "yes",
+    "quote": "cargo install --path .",
+    "source": "https://github.com/TalhaAksoy/reddtty/blob/23c1b59a49c3c7e0820186b36a903f1b5cfdd29b/README.md"
+   },
+   "editable-configuration": {
+    "value": "yes",
+    "quote": "The config lives at `~/.config/reddtty/config.toml`",
+    "source": "https://github.com/TalhaAksoy/reddtty/blob/23c1b59a49c3c7e0820186b36a903f1b5cfdd29b/README.md"
+   },
+   "voting": {
+    "value": "no",
+    "quote": "Local bookmarks, read state and filters; nothing is written to Reddit",
+    "source": "https://github.com/TalhaAksoy/reddtty/blob/23c1b59a49c3c7e0820186b36a903f1b5cfdd29b/README.md",
+    "second_check": true
+   }
+  },
+  "Zaydme/Reddit-client-unofficial": {
+   "reads-reddit-content": {
+    "value": "yes",
+    "quote": "the content which you get access throught it is all owned and provided by [Reddit]",
+    "source": "https://github.com/Zaydme/Reddit-client-unofficial/blob/2b40929b31a699b4821f9ccde625a64dfd9f8fd7/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "# unofficial Reddit desktop app",
+    "source": "https://github.com/Zaydme/Reddit-client-unofficial/blob/2b40929b31a699b4821f9ccde625a64dfd9f8fd7/README.md"
+   }
+  },
+  "msalah2024/saidit": {
+   "own-discussion-platform": {
+    "value": "yes",
+    "quote": "A fully open-source, feature-rich Reddit alternative built with Next.js & Supabase.",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "voting": {
+    "value": "yes",
+    "quote": "**Voting System (Upvote/Downvote)**",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "threaded-comments": {
+    "value": "yes",
+    "quote": "**Comment System (Nested Replies)**",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "text-or-link-posts": {
+    "value": "yes",
+    "quote": "**Post Creation (Text, Image, Video)**",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "image-or-video-uploads": {
+    "value": "yes",
+    "quote": "**Post Creation (Text, Image, Video)**",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "create-communities": {
+    "value": "yes",
+    "quote": "Allow users to create communities.",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "search": {
+    "value": "yes",
+    "quote": "Implement search for communities, posts, and users.",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "post-sorting": {
+    "value": "yes",
+    "quote": "The home feed supports four sorting modes: **New**, **Top**, **Hot**, and **Rising**.",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "comment-sorting": {
+    "value": "yes",
+    "quote": "Saidit supports multiple ways to sort comments: **Best**, **New**, **Old**, and **Controversial**.",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "community-discovery": {
+    "value": "yes",
+    "quote": "Surfaces the **top 5 communities** with the most engaging content in the last 7 days.",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "edit-or-delete-own-content": {
+    "value": "yes",
+    "quote": "Allow comment editing and deletion.",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "reply-notifications": {
+    "value": "yes",
+    "quote": "Notify users about new comments, upvotes, and replies.",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "live-updates": {
+    "value": "yes",
+    "quote": "**Real-Time Updates** (Live Comments & Notifications)",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "user-profiles": {
+    "value": "yes",
+    "quote": "Create user profile pages.",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "email-or-social-sign-in": {
+    "value": "yes",
+    "quote": "**User Authentication** (Email & Password, Google, Discord)",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "**Public API** (Reddit-like API for external apps)",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md"
+   },
+   "moderation-tools": {
+    "value": "no",
+    "quote": "- [ ] Allow moderators to delete posts and comments.",
+    "source": "https://github.com/msalah2024/saidit/blob/55907210a6776817f8c22c717228adb954011f90/README.md",
+    "second_check": true
+   }
+  },
+  "vishalnandagopal/creddit": {
+   "reads-reddit-content": {
+    "value": "yes",
+    "quote": "An unofficial cli client for Reddit, aimed at people who regularly browse specific subreddits",
+    "source": "https://github.com/vishalnandagopal/creddit/blob/a574902f322d60056457117576945a12b6a2e47d/README.md"
+   },
+   "no-ads": {
+    "value": "yes",
+    "quote": "No flashy gifs, awards, ads or posts.",
+    "source": "https://github.com/vishalnandagopal/creddit/blob/a574902f322d60056457117576945a12b6a2e47d/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "An unofficial cli client for Reddit",
+    "source": "https://github.com/vishalnandagopal/creddit/blob/a574902f322d60056457117576945a12b6a2e47d/README.md"
+   },
+   "keyboard-or-mouse-controls": {
+    "value": "yes",
+    "quote": "just by entering the number shown beside the post in the terminal",
+    "source": "https://github.com/vishalnandagopal/creddit/blob/a574902f322d60056457117576945a12b6a2e47d/README.md"
+   },
+   "installs-without-docker": {
+    "value": "yes",
+    "quote": "pip install creddit",
+    "source": "https://github.com/vishalnandagopal/creddit/blob/a574902f322d60056457117576945a12b6a2e47d/README.md"
+   }
+  }
+ }
+}

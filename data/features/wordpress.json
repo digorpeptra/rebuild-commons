@@ -1,0 +1,1787 @@
+{
+ "software": "WordPress",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "imports-wordpress-sites",
+   "name": "Imports WordPress sites",
+   "group": "Moving from WordPress"
+  },
+  {
+   "id": "uses-existing-wordpress-database",
+   "name": "Uses existing WordPress database",
+   "group": "Moving from WordPress"
+  },
+  {
+   "id": "keeps-existing-urls",
+   "name": "Keeps existing URLs",
+   "group": "Moving from WordPress"
+  },
+  {
+   "id": "low-risk-switch-from-wordpress",
+   "name": "Low-risk switch from WordPress",
+   "group": "Moving from WordPress"
+  },
+  {
+   "id": "exports-your-content",
+   "name": "Exports your content",
+   "group": "Moving from WordPress"
+  },
+  {
+   "id": "wordpress-compatible-rest-api",
+   "name": "WordPress-compatible REST API",
+   "group": "Moving from WordPress"
+  },
+  {
+   "id": "block-editor",
+   "name": "Block editor",
+   "group": "Writing and content"
+  },
+  {
+   "id": "classic-or-markdown-editor",
+   "name": "Classic or Markdown editor",
+   "group": "Writing and content"
+  },
+  {
+   "id": "visual-page-builder",
+   "name": "Visual page builder",
+   "group": "Design and themes"
+  },
+  {
+   "id": "core-blog-publishing",
+   "name": "Core blog publishing",
+   "group": "Writing and content"
+  },
+  {
+   "id": "custom-content-types",
+   "name": "Custom content types",
+   "group": "Writing and content"
+  },
+  {
+   "id": "scheduled-publishing",
+   "name": "Scheduled publishing",
+   "group": "Writing and content"
+  },
+  {
+   "id": "content-recovery",
+   "name": "Content recovery",
+   "group": "Writing and content"
+  },
+  {
+   "id": "comments",
+   "name": "Comments",
+   "group": "Writing and content"
+  },
+  {
+   "id": "media-library",
+   "name": "Media library",
+   "group": "Writing and content"
+  },
+  {
+   "id": "image-optimization",
+   "name": "Image optimization",
+   "group": "Writing and content"
+  },
+  {
+   "id": "external-media-storage",
+   "name": "External media storage",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "multilingual-support",
+   "name": "Multilingual support",
+   "group": "Writing and content"
+  },
+  {
+   "id": "form-builder",
+   "name": "Form builder",
+   "group": "Visitors and business"
+  },
+  {
+   "id": "site-search",
+   "name": "Site search",
+   "group": "Visitors and business"
+  },
+  {
+   "id": "team-editing-workflow",
+   "name": "Team editing workflow",
+   "group": "Writing and content"
+  },
+  {
+   "id": "block-themes",
+   "name": "Block themes",
+   "group": "Design and themes"
+  },
+  {
+   "id": "classic-wordpress-themes",
+   "name": "Classic WordPress themes",
+   "group": "Design and themes"
+  },
+  {
+   "id": "installable-themes",
+   "name": "Installable themes",
+   "group": "Design and themes"
+  },
+  {
+   "id": "visual-style-settings",
+   "name": "Visual style settings",
+   "group": "Design and themes"
+  },
+  {
+   "id": "imports-html-designs",
+   "name": "Imports HTML designs",
+   "group": "Design and themes"
+  },
+  {
+   "id": "reusable-layouts",
+   "name": "Reusable layouts",
+   "group": "Design and themes"
+  },
+  {
+   "id": "static-site-publishing",
+   "name": "Static site publishing",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "seo-tools",
+   "name": "SEO tools",
+   "group": "Visitors and business"
+  },
+  {
+   "id": "rss-feeds",
+   "name": "RSS feeds",
+   "group": "Visitors and business"
+  },
+  {
+   "id": "url-management",
+   "name": "URL management",
+   "group": "Visitors and business"
+  },
+  {
+   "id": "visitor-analytics",
+   "name": "Visitor analytics",
+   "group": "Visitors and business"
+  },
+  {
+   "id": "privacy-tools",
+   "name": "Privacy tools",
+   "group": "Visitors and business"
+  },
+  {
+   "id": "online-store",
+   "name": "Online store",
+   "group": "Visitors and business"
+  },
+  {
+   "id": "sends-email",
+   "name": "Sends email",
+   "group": "Visitors and business"
+  },
+  {
+   "id": "member-accounts",
+   "name": "Member accounts",
+   "group": "Visitors and business"
+  },
+  {
+   "id": "user-roles",
+   "name": "User roles",
+   "group": "Users and security"
+  },
+  {
+   "id": "two-factor-authentication",
+   "name": "Two-factor authentication",
+   "group": "Users and security"
+  },
+  {
+   "id": "login-protection",
+   "name": "Login protection",
+   "group": "Users and security"
+  },
+  {
+   "id": "security-monitoring-tools",
+   "name": "Security monitoring tools",
+   "group": "Users and security"
+  },
+  {
+   "id": "standalone-program",
+   "name": "Standalone program",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "container-deployment",
+   "name": "Container deployment",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "runs-on-hosted-platforms",
+   "name": "Runs on hosted platforms",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "sqlite-database",
+   "name": "SQLite database",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "server-database-support",
+   "name": "Server database support",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "browser-setup-wizard",
+   "name": "Browser setup wizard",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "command-line-management",
+   "name": "Command-line management",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "automatic-https",
+   "name": "Automatic HTTPS",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "server-configuration-options",
+   "name": "Server configuration options",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "built-in-updates",
+   "name": "Built-in updates",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "built-in-backups",
+   "name": "Built-in backups",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "built-in-caching",
+   "name": "Built-in caching",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "multisite",
+   "name": "Multisite",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "admin-convenience-tools",
+   "name": "Admin convenience tools",
+   "group": "Writing and content"
+  },
+  {
+   "id": "plugin-support",
+   "name": "Plugin support",
+   "group": "Extensions and AI"
+  },
+  {
+   "id": "sandboxed-plugins",
+   "name": "Sandboxed plugins",
+   "group": "Extensions and AI"
+  },
+  {
+   "id": "plugin-directory",
+   "name": "Plugin directory",
+   "group": "Extensions and AI"
+  },
+  {
+   "id": "connects-external-ai-agents",
+   "name": "Connects external AI agents",
+   "group": "Extensions and AI"
+  },
+  {
+   "id": "built-in-ai-agent",
+   "name": "Built-in AI agent",
+   "group": "Extensions and AI"
+  },
+  {
+   "id": "developer-api",
+   "name": "Developer API",
+   "group": "Extensions and AI"
+  }
+ ],
+ "answers": {
+  "CoreBunch/Instatic": {},
+  "hyscaler/HyScribe": {},
+  "cullenwebber/wprs": {},
+  "pursae/pursae": {
+   "imports-wordpress-sites": {
+    "value": "yes",
+    "quote": "Cart and Checkout blocks, an Analytics screen, and CSV and WXR import.",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "exports-your-content": {
+    "value": "yes",
+    "quote": "Webhooks, preview URLs, and export and import of entries (NDJSON) and schemas.",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "wordpress-compatible-rest-api": {
+    "value": "yes",
+    "quote": "both REST APIs are there, with `wc/v3` for existing tooling.",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "block-editor": {
+    "value": "yes",
+    "quote": "Pursae Editor — the real block editor",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "classic-or-markdown-editor": {
+    "value": "yes",
+    "quote": "TinyMCE editing, per-user switch",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "visual-page-builder": {
+    "value": "yes",
+    "quote": "A section-based visual page builder.",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "core-blog-publishing": {
+    "value": "yes",
+    "quote": "More core screens — posts, media, themes, menus, plugins, users, health, settings",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "custom-content-types": {
+    "value": "yes",
+    "quote": "**Content-Type Builder**: collection and single types, components and dynamic zones",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "scheduled-publishing": {
+    "value": "yes",
+    "quote": "Content Manager with draft & publish, scheduled publishing, history, review",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "media-library": {
+    "value": "yes",
+    "quote": "Images come from the Media Library",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "image-optimization": {
+    "value": "yes",
+    "quote": "Image service with resize, crop, quality, **WebP** and **AVIF** output and signed URLs.",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "external-media-storage": {
+    "value": "yes",
+    "quote": "Offload uploads to Amazon S3, Cloudflare R2, DigitalOcean Spaces, Backblaze B2",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "multilingual-support": {
+    "value": "yes",
+    "quote": "Languages, translations, hreflang",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "form-builder": {
+    "value": "yes",
+    "quote": "Forms, mail templates, spam guard",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "site-search": {
+    "value": "yes",
+    "quote": "Pursae is faster on every page without a cache (search: 98 vs 48 req/s",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "team-editing-workflow": {
+    "value": "yes",
+    "quote": "draft & publish, scheduled publishing, history, review and i18n",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "block-themes": {
+    "value": "yes",
+    "quote": "Twenty Twenty-Five — demo content in one click",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "installable-themes": {
+    "value": "yes",
+    "quote": "Import a theme from the theme library, or an HTML design 1:1.",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "imports-html-designs": {
+    "value": "yes",
+    "quote": "Import a theme from the theme library, or an HTML design 1:1.",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "reusable-layouts": {
+    "value": "yes",
+    "quote": "Build pages from sections (navigation, hero, features, FAQ, call to action, footer and more) or saved library sections",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "seo-tools": {
+    "value": "yes",
+    "quote": "Schema, breadcrumbs, XML sitemaps (including news and video), robots and instant indexing.",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "url-management": {
+    "value": "yes",
+    "quote": "Redirections, a 404 monitor, a link counter and a bulk editor.",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "visitor-analytics": {
+    "value": "yes",
+    "quote": "Privacy-friendly site statistics on one page",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "privacy-tools": {
+    "value": "yes",
+    "quote": "Cookie consent built to comply by design with GDPR / ePrivacy, KVKK, CCPA/CPRA",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "online-store": {
+    "value": "yes",
+    "quote": "A WooCommerce-style store built into the binary: products, cart, checkout, tax, shipping",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "sends-email": {
+    "value": "yes",
+    "quote": "Mailers, email log, reports",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "member-accounts": {
+    "value": "yes",
+    "quote": "Forums, email + Google sign-up, levels & badges",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "user-roles": {
+    "value": "yes",
+    "quote": "Users &amp; multi-role",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "two-factor-authentication": {
+    "value": "yes",
+    "quote": "**2FA** with an authenticator app (TOTP), backup codes and **passkeys** (WebAuthn)",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "login-protection": {
+    "value": "yes",
+    "quote": "Lockouts per IP and per username, IP allow and block lists",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "security-monitoring-tools": {
+    "value": "yes",
+    "quote": "Activity log, security headers, file-editor lockdown and a file integrity scan.",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "standalone-program": {
+    "value": "yes",
+    "quote": "Pursae is one binary.",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "**With Docker** (Compose v2, git and make; PostgreSQL comes in the compose file)",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "runs-on-hosted-platforms": {
+    "value": "yes",
+    "quote": "| [Render] | the button ([`render.yaml`] ) | SQLite on a disk",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "server-database-support": {
+    "value": "yes",
+    "quote": "It stores the site in **PostgreSQL 16 or 17**",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "browser-setup-wizard": {
+    "value": "yes",
+    "quote": "After the language, the installer asks for the database",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "command-line-management": {
+    "value": "yes",
+    "quote": "`pursae db convert --to='postgres://…'`",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "automatic-https": {
+    "value": "yes",
+    "quote": "**A Linux server** (any VPS with systemd; SQLite, HTTPS through Caddy",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "server-configuration-options": {
+    "value": "yes",
+    "quote": "Every setting is listed in [`.env.example`]",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "built-in-updates": {
+    "value": "yes",
+    "quote": "Updates arrive in **Dashboard › Updates** (one click)",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "built-in-backups": {
+    "value": "yes",
+    "quote": "One-click backup &amp; migrate",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "built-in-caching": {
+    "value": "yes",
+    "quote": "A full-page cache inside the Go process (on by default)",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "**Wasm plugins** Signed, sandboxed, permission-gated.",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "sandboxed-plugins": {
+    "value": "yes",
+    "quote": "Signed, sandboxed, permission-gated.",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "connects-external-ai-agents": {
+    "value": "yes",
+    "quote": "A built-in MCP server lets Claude, Cursor and other clients run the site.",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "Delivery REST API at `/wp-json/headlessgo/v1` and **GraphQL**, with API tokens",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md"
+   },
+   "sqlite-database": {
+    "value": "partial",
+    "quote": "or in a single **SQLite** file (beta)",
+    "source": "https://github.com/pursae/pursae/blob/f5d38dfffd0d6212de7b89f3a931909ef1e0a060/README.md",
+    "second_check": true
+   }
+  },
+  "Rust-CMS/radical": {
+   "container-deployment": {
+    "value": "yes",
+    "quote": "If you have docker, all you need to do is run [this] docker-compose.",
+    "source": "https://github.com/Rust-CMS/radical/blob/9641025f2bdc75231bda19dfc8df0cb9d79e30fd/README.md"
+   },
+   "server-database-support": {
+    "value": "yes",
+    "quote": "* MySQL (8.0+ preferred)",
+    "source": "https://github.com/Rust-CMS/radical/blob/9641025f2bdc75231bda19dfc8df0cb9d79e30fd/README.md"
+   },
+   "server-configuration-options": {
+    "value": "yes",
+    "quote": "we'll store them in a file named `.env` in the root of this project.",
+    "source": "https://github.com/Rust-CMS/radical/blob/9641025f2bdc75231bda19dfc8df0cb9d79e30fd/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "Radical is a headless (with a head that will be disable-able) CMS",
+    "source": "https://github.com/Rust-CMS/radical/blob/9641025f2bdc75231bda19dfc8df0cb9d79e30fd/README.md"
+   },
+   "browser-setup-wizard": {
+    "value": "no",
+    "quote": "Most all environment setup will be handled by an installer GUI in the future.",
+    "source": "https://github.com/Rust-CMS/radical/blob/9641025f2bdc75231bda19dfc8df0cb9d79e30fd/README.md",
+    "second_check": true
+   }
+  },
+  "Witsberry/RustPress": {
+   "imports-wordpress-sites": {
+    "value": "yes",
+    "quote": "import an export file (posts, pages, comments, menus, media) in the admin or with `rp import`",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "uses-existing-wordpress-database": {
+    "value": "yes",
+    "quote": "**an existing WordPress database can be used directly**",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "keeps-existing-urls": {
+    "value": "yes",
+    "quote": "`/wp-content/…` links in old content still resolve",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "exports-your-content": {
+    "value": "yes",
+    "quote": "write a WordPress export file",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "wordpress-compatible-rest-api": {
+    "value": "yes",
+    "quote": "`wp/v2` routes keep their standard shapes; `/wp-json/` also answers, for existing API clients",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "block-editor": {
+    "value": "yes",
+    "quote": "a block editor that edits Gutenberg content in place and keeps it byte for byte",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "core-blog-publishing": {
+    "value": "yes",
+    "quote": "Posts, pages and comments work the way WordPress users expect.",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "custom-content-types": {
+    "value": "yes",
+    "quote": "custom fields, custom post types and taxonomies (from plugins).",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "scheduled-publishing": {
+    "value": "yes",
+    "quote": "scheduled posts (published on time), trash and restore",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "content-recovery": {
+    "value": "yes",
+    "quote": "attachments, revisions (25 kept), sticky posts",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "comments": {
+    "value": "yes",
+    "quote": "**Comments**: threaded, moderation rules",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "media-library": {
+    "value": "yes",
+    "quote": "media library and uploads, comments moderation",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "site-search": {
+    "value": "yes",
+    "quote": "archives by category, tag, author, date and post type, search, pagination",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "installable-themes": {
+    "value": "yes",
+    "quote": "browse, install and update signed plugins and themes",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "reusable-layouts": {
+    "value": "yes",
+    "quote": "ready-made sections (`patterns/*.html`) the block editor offers under Insert › Sections",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "static-site-publishing": {
+    "value": "yes",
+    "quote": "Publish the site as plain files to GitHub Pages, Netlify or Cloudflare Pages.",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "seo-tools": {
+    "value": "yes",
+    "quote": "RSS 2 feeds, XML sitemaps, robots.txt",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "rss-feeds": {
+    "value": "yes",
+    "quote": "search, pagination, RSS 2 feeds, XML sitemaps",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "url-management": {
+    "value": "yes",
+    "quote": "pretty permalinks (all WordPress structure tags) and plain links",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "member-accounts": {
+    "value": "yes",
+    "quote": "server-side login sessions, nonces, password reset, registration.",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "user-roles": {
+    "value": "yes",
+    "quote": "the five roles with WordPress's capabilities and meta-capability mapping",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "standalone-program": {
+    "value": "yes",
+    "quote": "It's one self-contained program: no Rust, PHP, web server or database server needed.",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "A VPS or Docker gets everything.",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "runs-on-hosted-platforms": {
+    "value": "yes",
+    "quote": "Render, Railway and Fly.io work with the `Dockerfile` and the configs in `deploy/`.",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "sqlite-database": {
+    "value": "yes",
+    "quote": "| SQLite (default) | `sqlite://rp-content/database.sqlite` |",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "server-database-support": {
+    "value": "yes",
+    "quote": "SQLite needs no setup; MySQL, MariaDB, PostgreSQL or an existing WordPress database",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "browser-setup-wizard": {
+    "value": "yes",
+    "quote": "The setup wizard asks for a database",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "command-line-management": {
+    "value": "yes",
+    "quote": "the five-minute install, from the shell",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "server-configuration-options": {
+    "value": "yes",
+    "quote": "set `database_url` in `rp-config.toml` (or `$RP_DATABASE_URL`)",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "built-in-updates": {
+    "value": "yes",
+    "quote": "**Updating:** *Dashboard › Updates* in the admin, or `rp update` on the server.",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "built-in-caching": {
+    "value": "yes",
+    "quote": "clear every cache (pages on all servers, plugins' cached data, templates, Cloudflare)",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "admin-convenience-tools": {
+    "value": "yes",
+    "quote": "dashboard, posts/pages lists with bulk actions",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "a plugin system that accepts plugins in **any language** (WebAssembly, PHP, JavaScript, Python, or any HTTP service)",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "plugin-directory": {
+    "value": "yes",
+    "quote": "browse, install and update signed plugins and themes from Plugins › Add New",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "connects-external-ai-agents": {
+    "value": "yes",
+    "quote": "the site's AI tools as an MCP server",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "built-in-ai-agent": {
+    "value": "yes",
+    "quote": "**AI agents built into the admin** that build themes, plugins and content behind approvals.",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "a REST API and admin screens",
+    "source": "https://github.com/Witsberry/RustPress/blob/7a561b6b94d7bd2c4071c88abb80959d4a719a61/README.md"
+   }
+  },
+  "Trooper-lab/Daypress": {
+   "keeps-existing-urls": {
+    "value": "yes",
+    "quote": "1-click **Replace Media File Without Changing URL/ID** (`Enable Media Replace` parity)",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "block-editor": {
+    "value": "yes",
+    "quote": "A post editor with visual, block, and HTML source modes",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "classic-or-markdown-editor": {
+    "value": "yes",
+    "quote": "A post editor with visual, block, and HTML source modes",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "visual-page-builder": {
+    "value": "yes",
+    "quote": "It gives you a WordPress-style admin, a visual page builder, and a WordPress-compatible REST API",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "core-blog-publishing": {
+    "value": "yes",
+    "quote": "Posts, pages, categories, tags, and navigation menus.",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "custom-content-types": {
+    "value": "yes",
+    "quote": "visual Custom Post Type (CPT) & Custom Taxonomy builder with 7 1-click starter blueprints",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "scheduled-publishing": {
+    "value": "yes",
+    "quote": "publish with a future date, and the post stays off the site, the feeds",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "content-recovery": {
+    "value": "yes",
+    "quote": "automatic revision snapshots on edit with restore/delete controls",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "comments": {
+    "value": "yes",
+    "quote": "Comments with moderation and discussion settings (who can comment, manual approval).",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "media-library": {
+    "value": "yes",
+    "quote": "virtual media folders & tags, 1-click **Replace Media File Without Changing URL/ID**",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "image-optimization": {
+    "value": "yes",
+    "quote": "dual **AVIF + WebP** encoding alongside thumbnail/medium crops",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "external-media-storage": {
+    "value": "yes",
+    "quote": "optional S3 / Cloudflare R2 media offload and continuous SQLite replica streaming",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "multilingual-support": {
+    "value": "yes",
+    "quote": "multi-language content linking (`daypress_languages` & `daypress_translations`) with Polylang/WPML-style URL routing",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "form-builder": {
+    "value": "yes",
+    "quote": "multi-step wizards with progress bars, conditional field & email routing logic, 15 field types",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "site-search": {
+    "value": "yes",
+    "quote": "Blog index, category, tag, and author archives with pagination, plus site search.",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "team-editing-workflow": {
+    "value": "yes",
+    "quote": "**Shareable Secret Draft Preview Links** (`/preview/{token}`, no login required)",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "visual-style-settings": {
+    "value": "yes",
+    "quote": "A customizer for colors, fonts, and custom CSS.",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "reusable-layouts": {
+    "value": "yes",
+    "quote": "Figma-style Synced Global Components (`SymbolInstance`) with per-instance text/media/link overrides",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "static-site-publishing": {
+    "value": "yes",
+    "quote": "compile your local Daypress site into a self-contained static build",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "seo-tools": {
+    "value": "yes",
+    "quote": "SEO fields per post, `sitemap.xml`, `robots.txt`",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "rss-feeds": {
+    "value": "yes",
+    "quote": "RSS 2.0 and Atom 1.0 feeds for the blog",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "url-management": {
+    "value": "yes",
+    "quote": "`robots.txt` (including \"discourage search engines\"), redirects, and a 404 log.",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "visitor-analytics": {
+    "value": "yes",
+    "quote": "daily rotating SHA-256 visitor hash (zero cookies), interactive SVG time-series chart",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "privacy-tools": {
+    "value": "yes",
+    "quote": "plus personal data export and erase tools.",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "sends-email": {
+    "value": "yes",
+    "quote": "automated new-post email digests via SMTP, Resend, or Amazon SES.",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "user-roles": {
+    "value": "yes",
+    "quote": "fine-grained WordPress-parity role capabilities (`Administrator`, `Editor`, `Author`, `Contributor`, `Subscriber`)",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "two-factor-authentication": {
+    "value": "yes",
+    "quote": "Two-Factor Authentication (RFC 6238 TOTP authenticator app + single-use backup recovery codes",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "login-protection": {
+    "value": "yes",
+    "quote": "per-user session sign-out (\"Log Out Everywhere Else\" on `/d-admin/profile`)",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "security-monitoring-tools": {
+    "value": "yes",
+    "quote": "a built-in 10-point Security & Production Readiness Audit (`daypress doctor` & `/d-admin/site-health`)",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "standalone-program": {
+    "value": "yes",
+    "quote": "in a single binary with an embedded SQLite database: no PHP, no MySQL.",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "A `Dockerfile` and `docker-compose.yml` that pull `ghcr.io/trooper-lab/daypress:latest`",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "sqlite-database": {
+    "value": "yes",
+    "quote": "with an embedded SQLite database (WAL mode).",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "browser-setup-wizard": {
+    "value": "yes",
+    "quote": "First-time browser onboarding wizard (`/setup`, `/d-admin/install`, `/d-admin/setup`)",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "command-line-management": {
+    "value": "yes",
+    "quote": "`daypress doctor --benchmark` & `/d-admin/site-health`",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "automatic-https": {
+    "value": "yes",
+    "quote": "Built-in automatic Let's Encrypt TLS / ACME",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "built-in-updates": {
+    "value": "yes",
+    "quote": "Built-in self-updater (`/d-admin/updates` and `/d-admin/system?tab=updates`)",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "built-in-backups": {
+    "value": "yes",
+    "quote": "automatic pre-update SQLite snapshot, atomic executable hot-swap",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "admin-convenience-tools": {
+    "value": "yes",
+    "quote": "inline **Quick Edit** and multi-row **Bulk Edit** drawers on Posts/Pages",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "**Sandboxed WebAssembly (`.wasm`) Extension Crates (`crates/daypress-wasm` & `/d-admin/wasm`)**",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "sandboxed-plugins": {
+    "value": "yes",
+    "quote": "fuel-metered, linear-memory-capped `.wasm` bytecode sandbox with explicit capability permissions",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "connects-external-ai-agents": {
+    "value": "yes",
+    "quote": "generate a 1-click MCP Application Password for Claude Code, Codex, Cursor, or Antigravity.",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "HMAC-SHA256 signed outbound webhooks (`X-Daypress-Signature-256`) with Slack/Discord/JSON formatting",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md"
+   },
+   "imports-wordpress-sites": {
+    "value": "partial",
+    "quote": "it has an experimental WordPress importer that we want to improve together with the community.",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md",
+    "second_check": true
+   },
+   "wordpress-compatible-rest-api": {
+    "value": "partial",
+    "quote": "A subset of the WordPress REST API (`/wp-json/wp/v2/`): posts, pages, media, categories, tags",
+    "source": "https://github.com/Trooper-lab/Daypress/blob/112b73889d139fa63f2ee604fe009d2092a324cf/README.md",
+    "second_check": true
+   }
+  },
+  "dincertekin/bloogla": {
+   "imports-wordpress-sites": {
+    "value": "yes",
+    "quote": "In WordPress, use **Tools → Export**, then import the file in",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "keeps-existing-urls": {
+    "value": "yes",
+    "quote": "comments and images come along, and old addresses keep working.",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "exports-your-content": {
+    "value": "yes",
+    "quote": "Export everything as a WordPress file or as Markdown.",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "classic-or-markdown-editor": {
+    "value": "yes",
+    "quote": "**Writing:** a visual editor, drafts, scheduled posts, pages, categories",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "core-blog-publishing": {
+    "value": "yes",
+    "quote": "a visual editor, drafts, scheduled posts, pages, categories",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "scheduled-publishing": {
+    "value": "yes",
+    "quote": "a visual editor, drafts, scheduled posts, pages",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "content-recovery": {
+    "value": "yes",
+    "quote": "pictures, videos and embeds, revisions and a trash.",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "comments": {
+    "value": "yes",
+    "quote": "seven themes in light and dark, menus, search, comments, a",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "site-search": {
+    "value": "yes",
+    "quote": "seven themes in light and dark, menus, search, comments",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "installable-themes": {
+    "value": "yes",
+    "quote": "Themes are plain HTML and CSS, so you can also [make your own]",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "visual-style-settings": {
+    "value": "yes",
+    "quote": "Change a theme's logo, colors and menu in **Appearance**, without code.",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "seo-tools": {
+    "value": "yes",
+    "quote": "clean addresses, a sitemap, RSS, structured data and",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "rss-feeds": {
+    "value": "yes",
+    "quote": "clean addresses, a sitemap, RSS, structured data",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "visitor-analytics": {
+    "value": "yes",
+    "quote": "**Analytics:** views and referring sites, without cookies.",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "sends-email": {
+    "value": "yes",
+    "quote": "contact form and email subscriptions.",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "user-roles": {
+    "value": "yes",
+    "quote": "**People:** admins, editors and authors, each with their own page",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "two-factor-authentication": {
+    "value": "yes",
+    "quote": "**Safe:** two-factor login, signed updates, strict security by default.",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "standalone-program": {
+    "value": "yes",
+    "quote": "One program holds the site, the admin and the HTTPS certificate: no PHP, no database server",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "docker run -d --name bloogla --restart unless-stopped -p 80:80 -p 443:443",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "browser-setup-wizard": {
+    "value": "yes",
+    "quote": "**Simple:** set up in the browser, write in a visual editor.",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "automatic-https": {
+    "value": "yes",
+    "quote": "The HTTPS certificate comes from Let's Encrypt by itself.",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "built-in-updates": {
+    "value": "yes",
+    "quote": "checks the new version is a genuine, signed Bloogla and restarts in a few seconds.",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "built-in-backups": {
+    "value": "yes",
+    "quote": "built-in HTTPS, daily backups (also to S3-compatible storage), one-click restore",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md"
+   },
+   "plugin-support": {
+    "value": "no",
+    "quote": "no PHP, no database server, no plugins.",
+    "source": "https://github.com/dincertekin/bloogla/blob/1fd4b3a1fe2a7c9c1bd52f79edb06d74e7dba034/README.md",
+    "second_check": true
+   }
+  },
+  "ahmadina/ferropress": {
+   "wordpress-compatible-rest-api": {
+    "value": "no",
+    "quote": "**Status:** pre-implementation. The project is completing its feasibility, legal and contract-extraction",
+    "source": "https://github.com/ahmadina/ferropress/blob/22e030e93903f74883df9a455dbd03752b276111/README.md",
+    "second_check": true
+   },
+   "classic-wordpress-themes": {
+    "value": "no",
+    "quote": "Its goal is to run existing WordPress sites, plugins and themes **unchanged, without any PHP runtime installed**",
+    "source": "https://github.com/ahmadina/ferropress/blob/22e030e93903f74883df9a455dbd03752b276111/README.md",
+    "second_check": true
+   },
+   "plugin-support": {
+    "value": "no",
+    "quote": "Nothing here is production-ready, and no plugin or theme is certified yet.",
+    "source": "https://github.com/ahmadina/ferropress/blob/22e030e93903f74883df9a455dbd03752b276111/README.md",
+    "second_check": true
+   },
+   "multisite": {
+    "value": "no",
+    "quote": "**Status:** pre-implementation. The project is completing its feasibility, legal and contract-extraction",
+    "source": "https://github.com/ahmadina/ferropress/blob/22e030e93903f74883df9a455dbd03752b276111/README.md",
+    "second_check": true
+   }
+  },
+  "m4tinbeigi-official/wp-rust": {
+   "exports-your-content": {
+    "value": "yes",
+    "quote": "`site-health.php`, `export.php`, `admin-ajax.php`",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "wordpress-compatible-rest-api": {
+    "value": "yes",
+    "quote": "`crates/wp-rest`: WordPress REST API (`/wp-json/`",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "core-blog-publishing": {
+    "value": "yes",
+    "quote": "Admin dashboard (`install.php`, `index.php`, `edit.php`, `post.php`, `post-new.php`",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "scheduled-publishing": {
+    "value": "yes",
+    "quote": "Background `tokio` cron scheduler (`wp-cron.php`, scheduled future-post publishing)",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "content-recovery": {
+    "value": "yes",
+    "quote": "`user.php`, `comment.php`, `revision.php`, `nav-menu.php`",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "comments": {
+    "value": "yes",
+    "quote": "`Axum` HTTP server (`index.php`, `wp-comments-post.php`",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "media-library": {
+    "value": "yes",
+    "quote": "`post-new.php`, `upload.php`, `edit-tags.php`",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "seo-tools": {
+    "value": "yes",
+    "quote": "HTML5 renderer (`template-loader.php` + comments), RSS 2.0 & `wp-sitemap.xml`",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "rss-feeds": {
+    "value": "yes",
+    "quote": "RSS 2.0 & `wp-sitemap.xml`",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "url-management": {
+    "value": "yes",
+    "quote": "`crates/wp-theme`: Permalink matcher (`rewrite.php`)",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "user-roles": {
+    "value": "yes",
+    "quote": "PHPass (`$P$`/`$H$`) password verification, `UserCaps`",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "standalone-program": {
+    "value": "yes",
+    "quote": "`src/main.rs`: `Axum` HTTP server",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "sqlite-database": {
+    "value": "yes",
+    "quote": "SQLite via `libsqlite3-sys`",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "browser-setup-wizard": {
+    "value": "yes",
+    "quote": "`crates/wp-admin`: Admin dashboard (`install.php`",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "multisite": {
+    "value": "yes",
+    "quote": "`media.php`, `multisite`, `widgets.php`",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "Event / Hook system (`plugin.php` — `add_action`, `add_filter`) & native `WpPlugin` architecture",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "WordPress REST API (`/wp-json/`, `/wp-json/wp/v2/{posts,pages,categories,tags,menus,media,users,comments,settings,revisions}`)",
+    "source": "https://github.com/m4tinbeigi-official/wp-rust/blob/45eb5c161d01c37ca3d8b7eb40b30ff0d0e96269/README.md"
+   }
+  },
+  "ola1de/Wordless-CMS": {
+   "imports-wordpress-sites": {
+    "value": "yes",
+    "quote": "the WordPress importer (WXR + mysqldump, safe PHP",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "block-editor": {
+    "value": "yes",
+    "quote": "the React admin SPA with a Gutenberg",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "core-blog-publishing": {
+    "value": "yes",
+    "quote": "posts/ posts/pages CRUD, slug generation, statuses, auto-revisions",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "content-recovery": {
+    "value": "yes",
+    "quote": "revisions/ revision snapshots, autosave, restore, line diff",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "comments": {
+    "value": "yes",
+    "quote": "comments/ moderation, honeypot + link-count spam guard, count sync",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "media-library": {
+    "value": "yes",
+    "quote": "*Media library with the uploaded image (derivatives unavailable until",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "external-media-storage": {
+    "value": "yes",
+    "quote": "media/ uploads to R2, attachment records + postmeta (M3)",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "block-themes": {
+    "value": "yes",
+    "quote": "block-theme rendering, ZIP import, classic-theme analysis",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "installable-themes": {
+    "value": "yes",
+    "quote": "themes/ theme.json engine, templates, ZIP import, classic",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "visual-style-settings": {
+    "value": "yes",
+    "quote": "customizer > with preview + variations",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "reusable-layouts": {
+    "value": "yes",
+    "quote": "block-pattern rendering > from `patterns/*.php` files",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "seo-tools": {
+    "value": "yes",
+    "quote": "studio + SEO engine (per-post SEO fields, head tags with JSON-LD",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "rss-feeds": {
+    "value": "yes",
+    "quote": "feeds/ RSS 2.0, sitemap, robots.txt",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "url-management": {
+    "value": "yes",
+    "quote": "configurable robots.txt, redirect manager, 404 log",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "online-store": {
+    "value": "yes",
+    "quote": "products / cart / checkout / orders with",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "sends-email": {
+    "value": "yes",
+    "quote": "commerce (integration registry, transactional email",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "user-roles": {
+    "value": "yes",
+    "quote": "users/ users, PBKDF2 passwords, roles + capabilities",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "two-factor-authentication": {
+    "value": "yes",
+    "quote": "login lockout, TOTP two-factor, session idle",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "login-protection": {
+    "value": "yes",
+    "quote": "security/ headers, login lockout, TOTP 2FA, sessions",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "runs-on-hosted-platforms": {
+    "value": "yes",
+    "quote": "in TypeScript on Cloudflare Workers, D1 and R2",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "sqlite-database": {
+    "value": "yes",
+    "quote": "Wrangler local D1 (SQLite file under `.wrangler/`)",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "command-line-management": {
+    "value": "yes",
+    "quote": "npm run seed-admin # first administrator, so you can sign in at /admin",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "built-in-backups": {
+    "value": "yes",
+    "quote": "real backup/restore (ZIP bundles > with per-file SHA-256 checksums",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "built-in-caching": {
+    "value": "yes",
+    "quote": "performance/ cache rules + purge on publish, image derivatives (M9)",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "admin-convenience-tools": {
+    "value": "yes",
+    "quote": "*File manager — every file in the site's storage, with upload, download",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "built-in-ai-agent": {
+    "value": "yes",
+    "quote": "orchestrator > with three enforced operating modes, 15 specialist agents",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "All responses use the envelope `{ ok, data, error }`.",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md"
+   },
+   "site-search": {
+    "value": "partial",
+    "quote": "search/ LIKE-based search, title-ranked (NOT full-text)",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md",
+    "second_check": true
+   },
+   "plugin-support": {
+    "value": "partial",
+    "quote": "A plugin is never labelled as working while its report shows partial or blocked files.",
+    "source": "https://github.com/ola1de/Wordless-CMS/blob/0b3d42853ccb0651d837d8ccf898ec72cd4ad542/README.md",
+    "second_check": true
+   }
+  },
+  "ffmeet/WordPress-Rust": {
+   "classic-or-markdown-editor": {
+    "value": "yes",
+    "quote": "编辑器支持 Tiptap 可视化编辑和 Markdown 双向切换",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md"
+   },
+   "core-blog-publishing": {
+    "value": "yes",
+    "quote": "管理员文章分页、服务端搜索与全量统计，新建、修改、发布与撤回草稿。",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md"
+   },
+   "scheduled-publishing": {
+    "value": "yes",
+    "quote": "草稿、待审核、私密、立即发布和 UTC 定时公开。",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md"
+   },
+   "content-recovery": {
+    "value": "yes",
+    "quote": "文章/页面每次内容保存会保留上一版；编辑器可载入历史版本后保存",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md"
+   },
+   "comments": {
+    "value": "yes",
+    "quote": "评论公开提交/列表 API，后台分页搜索、审核、垃圾标记、回收恢复",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md"
+   },
+   "media-library": {
+    "value": "yes",
+    "quote": "媒体库支持图片/PDF 上传、搜索分页与名称/替代文本编辑",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md"
+   },
+   "team-editing-workflow": {
+    "value": "yes",
+    "quote": "用户中心支持个人名称修改、所有者创建团队编辑及账户停用。",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md"
+   },
+   "user-roles": {
+    "value": "yes",
+    "quote": "团队编辑共享内容权限，不能管理账户。",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md"
+   },
+   "login-protection": {
+    "value": "yes",
+    "quote": "会话登录、退出、登录限流及 CSRF 防护。",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md"
+   },
+   "sqlite-database": {
+    "value": "yes",
+    "quote": "SQLite 持久化，公开文章 API 仅返回发布时间已到的文章",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md"
+   },
+   "browser-setup-wizard": {
+    "value": "yes",
+    "quote": "无需前端构建的浏览器安装页与管理界面，访问 `/admin`。",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md"
+   },
+   "command-line-management": {
+    "value": "yes",
+    "quote": "cargo run -- key:generate cargo run -- migrate",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "接口：`/up`、`/api/version`、`/api/posts`。",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md"
+   },
+   "exports-your-content": {
+    "value": "partial",
+    "quote": "媒体原文件、账户和运行配置不在其中，不能用作完整备份",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md",
+    "second_check": true
+   },
+   "classic-wordpress-themes": {
+    "value": "no",
+    "quote": "不兼容 PHP 插件或主题代码。",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md",
+    "second_check": true
+   },
+   "installable-themes": {
+    "value": "no",
+    "quote": "主题渲染、隔离插件、备份恢复与一步安装分发包尚未实现",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md",
+    "second_check": true
+   },
+   "built-in-backups": {
+    "value": "no",
+    "quote": "隔离插件、备份恢复与一步安装分发包尚未实现",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md",
+    "second_check": true
+   },
+   "plugin-support": {
+    "value": "no",
+    "quote": "主题渲染、隔离插件、备份恢复与一步安装分发包尚未实现",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md",
+    "second_check": true
+   },
+   "sandboxed-plugins": {
+    "value": "no",
+    "quote": "主题渲染、隔离插件、备份恢复与一步安装分发包尚未实现",
+    "source": "https://github.com/ffmeet/WordPress-Rust/blob/31eb50489646543b6779382bb4ccff168498ddf1/README.md",
+    "second_check": true
+   }
+  },
+  "AntonieGeerts/RustFolio": {
+   "uses-existing-wordpress-database": {
+    "value": "yes",
+    "quote": "It reads and writes the WordPress database schema unchanged",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "keeps-existing-urls": {
+    "value": "yes",
+    "quote": "answers the same URLs (front end, `wp-admin`, `wp-login.php`, `/wp-json/`",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "low-risk-switch-from-wordpress": {
+    "value": "yes",
+    "quote": "A PHP WordPress can keep running on the same database while you try RustFolio",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "exports-your-content": {
+    "value": "yes",
+    "quote": "widgets, export (WXR), Site Health.",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "wordpress-compatible-rest-api": {
+    "value": "yes",
+    "quote": "REST API (`/wp-json/wp/v2/…` and the block-editor endpoints)",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "block-editor": {
+    "value": "yes",
+    "quote": "`wp-admin`: dashboard, block editor and site editor, posts, pages, media library",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "core-blog-publishing": {
+    "value": "yes",
+    "quote": "What carries over: posts, pages, revisions, media, comments, users",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "scheduled-publishing": {
+    "value": "yes",
+    "quote": "cookies and nonces compatible with WordPress, scheduled tasks (WP-cron).",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "comments": {
+    "value": "yes",
+    "quote": "media library (uploads, image sizes, editing), comments, users and profiles",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "media-library": {
+    "value": "yes",
+    "quote": "media library (uploads, image sizes, editing)",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "site-search": {
+    "value": "yes",
+    "quote": "the Interactivity API, archives, search, comments, feeds",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "block-themes": {
+    "value": "yes",
+    "quote": "Front end with block themes: the bundled **RustFolio One** theme (default)",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "installable-themes": {
+    "value": "yes",
+    "quote": "Uploading plugin or theme ZIP files through the admin is possible",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "visual-style-settings": {
+    "value": "yes",
+    "quote": "global styles and site-editor customisations",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "reusable-layouts": {
+    "value": "yes",
+    "quote": "reusable blocks and patterns, global styles",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "rss-feeds": {
+    "value": "yes",
+    "quote": "feeds (RSS2/Atom/RDF)",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "url-management": {
+    "value": "yes",
+    "quote": "`robots.txt`, embeds, pretty permalinks.",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "sends-email": {
+    "value": "yes",
+    "quote": "Outgoing mail needs an SMTP server or a local `sendmail`",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "member-accounts": {
+    "value": "yes",
+    "quote": "login, registration, lost password, cookies",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "user-roles": {
+    "value": "yes",
+    "quote": "users and profiles, roles and capabilities, settings",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "standalone-program": {
+    "value": "yes",
+    "quote": "No PHP is installed or executed: the server is one Rust binary.",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "docker compose up -d --build # first build compiles RustFolio",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "server-database-support": {
+    "value": "yes",
+    "quote": "**MySQL 8.0+ or MariaDB 10.6+**",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "browser-setup-wizard": {
+    "value": "yes",
+    "quote": "Without a `wp-config.php`, RustFolio starts the **setup wizard**",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "server-configuration-options": {
+    "value": "yes",
+    "quote": "RustFolio reads a standard **`wp-config.php`**.",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "REST API (`/wp-json/wp/v2/…` and the block-editor endpoints), XML-RPC",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md"
+   },
+   "classic-wordpress-themes": {
+    "value": "no",
+    "quote": "**Classic PHP themes do not render.** Use a block theme",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md",
+    "second_check": true
+   },
+   "multisite": {
+    "value": "no",
+    "quote": "**Multisite is not supported.**",
+    "source": "https://github.com/AntonieGeerts/RustFolio/blob/e090baa56ac2d8359442927d52f83b5da87d6069/README.md",
+    "second_check": true
+   }
+  },
+  "rustpress-cms/rustpress": {
+   "uses-existing-wordpress-database": {
+    "value": "yes",
+    "quote": "RustPress reads the existing MySQL/MariaDB database (the usual `wp_*` schema, no conversion)",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "keeps-existing-urls": {
+    "value": "yes",
+    "quote": "Canonical redirects, permalinks of every kind, feeds",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "low-risk-switch-from-wordpress": {
+    "value": "yes",
+    "quote": "It reads the WordPress files, the active theme and plugins and says which of them run.",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "exports-your-content": {
+    "value": "yes",
+    "quote": "media, comments, users, settings, privacy tools, export",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "wordpress-compatible-rest-api": {
+    "value": "yes",
+    "quote": "REST API `wp/v2` (posts, pages, media, categories, tags, users, comments), read and write",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "block-editor": {
+    "value": "yes",
+    "quote": "sign-in, posts and pages with the block editor",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "classic-or-markdown-editor": {
+    "value": "yes",
+    "quote": "the classic edit screen instead of the block editor",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "core-blog-publishing": {
+    "value": "yes",
+    "quote": "Pages, posts, archives, search and 404 with the site's block theme",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "custom-content-types": {
+    "value": "yes",
+    "quote": "post types and taxonomies defined in ACF",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "comments": {
+    "value": "yes",
+    "quote": "posts and pages with the block editor, media, comments, users",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "media-library": {
+    "value": "yes",
+    "quote": "posts and pages with the block editor, media, comments",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "form-builder": {
+    "value": "yes",
+    "quote": "forms, validation, spam checks and mail on the website; the list, the editor",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "site-search": {
+    "value": "yes",
+    "quote": "Pages, posts, archives, search and 404",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "block-themes": {
+    "value": "yes",
+    "quote": "**Block themes** (`theme.json` + HTML templates) run as they are",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "seo-tools": {
+    "value": "yes",
+    "quote": "title, meta description, robots, canonical, Open Graph, Twitter, the schema graph), XML sitemaps",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "rss-feeds": {
+    "value": "yes",
+    "quote": "feeds (RSS2, Atom, comment feeds), sitemaps",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "url-management": {
+    "value": "yes",
+    "quote": "redirects with all conditions and actions, custom headers, the canonical domain",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "privacy-tools": {
+    "value": "yes",
+    "quote": "the cookie banner with its settings, the statistics scripts, the cookie blocker",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "sends-email": {
+    "value": "yes",
+    "quote": "E-mail over SMTP (password reset, new users, comment notifications",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "member-accounts": {
+    "value": "yes",
+    "quote": "E-mail over SMTP (password reset, new users",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "standalone-program": {
+    "value": "yes",
+    "quote": "Shared hosting as a CGI program: one statically linked binary",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "container-deployment": {
+    "value": "yes",
+    "quote": "The container image is `ghcr.io/rustpress-cms/rustpress`",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "runs-on-hosted-platforms": {
+    "value": "yes",
+    "quote": "Shared hosting as a CGI program: one statically linked binary",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "server-database-support": {
+    "value": "yes",
+    "quote": "MySQL/MariaDB connection",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "browser-setup-wizard": {
+    "value": "yes",
+    "quote": "A WordPress-style installer (`setup-config.php`, `install.php`)",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "server-configuration-options": {
+    "value": "yes",
+    "quote": "Configuration comes from a TOML file (`RUSTPRESS_CONFIG=path.toml`) and/or environment variables",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "REST API `wp/v2` (posts, pages, media, categories, tags, users, comments), read and write",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md"
+   },
+   "classic-wordpress-themes": {
+    "value": "partial",
+    "quote": "Classic PHP themes other than Twenty Seventeen, Twenty Twenty and Twenty Twenty-One",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md",
+    "second_check": true
+   },
+   "online-store": {
+    "value": "no",
+    "quote": "Page builders (Elementor, Divi, WPBakery) and WooCommerce",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md",
+    "second_check": true
+   },
+   "multisite": {
+    "value": "no",
+    "quote": "Multisite, saving in the Customizer (its page and the preview work)",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md",
+    "second_check": true
+   },
+   "plugin-support": {
+    "value": "partial",
+    "quote": "Important plugins are rebuilt as native modules that take over while the plugin is active",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md",
+    "second_check": true
+   },
+   "plugin-directory": {
+    "value": "partial",
+    "quote": "**Plugins › Add Plugin** lists exactly these plugins and installs or updates",
+    "source": "https://github.com/rustpress-cms/rustpress/blob/0f38c1b73a6cf79135b58989284aee53a25815b8/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

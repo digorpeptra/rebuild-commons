@@ -1,0 +1,964 @@
+{
+ "software": "awk",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "csv-or-tsv-support",
+   "name": "CSV or TSV support",
+   "group": "Data formats"
+  },
+  {
+   "id": "json-input",
+   "name": "JSON input",
+   "group": "Data formats"
+  },
+  {
+   "id": "header-field-names",
+   "name": "Header field names",
+   "group": "Data formats"
+  },
+  {
+   "id": "runs-posix-awk-programs",
+   "name": "Runs POSIX awk programs",
+   "group": "AWK compatibility"
+  },
+  {
+   "id": "drop-in-awk-replacement",
+   "name": "Drop-in awk replacement",
+   "group": "AWK compatibility"
+  },
+  {
+   "id": "gnu-awk-extensions",
+   "name": "GNU awk extensions",
+   "group": "AWK compatibility"
+  },
+  {
+   "id": "selects-fields",
+   "name": "Selects fields",
+   "group": "Fields and records"
+  },
+  {
+   "id": "group-by-statistics",
+   "name": "Group-by statistics",
+   "group": "Fields and records"
+  },
+  {
+   "id": "filters-lines-by-pattern",
+   "name": "Filters lines by pattern",
+   "group": "Fields and records"
+  },
+  {
+   "id": "sorts-records",
+   "name": "Sorts records",
+   "group": "Fields and records"
+  },
+  {
+   "id": "format-conversion",
+   "name": "Format conversion",
+   "group": "Data formats"
+  },
+  {
+   "id": "regex-field-separators",
+   "name": "Regex field separators",
+   "group": "Fields and records"
+  },
+  {
+   "id": "custom-input-delimiter",
+   "name": "Custom input delimiter",
+   "group": "Fields and records"
+  },
+  {
+   "id": "computed-new-fields",
+   "name": "Computed new fields",
+   "group": "Fields and records"
+  },
+  {
+   "id": "streams-huge-files",
+   "name": "Streams huge files",
+   "group": "Speed and deployment"
+  },
+  {
+   "id": "parallel-execution",
+   "name": "Parallel execution",
+   "group": "Speed and deployment"
+  },
+  {
+   "id": "single-standalone-binary",
+   "name": "Single standalone binary",
+   "group": "Speed and deployment"
+  },
+  {
+   "id": "works-in-pipelines",
+   "name": "Works in pipelines",
+   "group": "Command line use"
+  },
+  {
+   "id": "inline-command-programs",
+   "name": "Inline command programs",
+   "group": "Command line use"
+  },
+  {
+   "id": "runs-script-files",
+   "name": "Runs script files",
+   "group": "Command line use"
+  },
+  {
+   "id": "pattern-action-programs",
+   "name": "Pattern-action programs",
+   "group": "Scripting language"
+  },
+  {
+   "id": "user-defined-functions",
+   "name": "User-defined functions",
+   "group": "Scripting language"
+  },
+  {
+   "id": "associative-arrays",
+   "name": "Associative arrays",
+   "group": "Scripting language"
+  },
+  {
+   "id": "regular-expression-patterns",
+   "name": "Regular expression patterns",
+   "group": "Scripting language"
+  },
+  {
+   "id": "built-in-functions",
+   "name": "Built-in functions",
+   "group": "Scripting language"
+  },
+  {
+   "id": "formatted-printf-output",
+   "name": "Formatted printf output",
+   "group": "Scripting language"
+  },
+  {
+   "id": "redirection-or-pipes",
+   "name": "Redirection or pipes",
+   "group": "Scripting language"
+  },
+  {
+   "id": "unicode-aware-text",
+   "name": "Unicode-aware text",
+   "group": "Scripting language"
+  },
+  {
+   "id": "own-scripting-syntax",
+   "name": "Own scripting syntax",
+   "group": "AWK compatibility"
+  },
+  {
+   "id": "replaces-cut-or-sed",
+   "name": "Replaces cut or sed",
+   "group": "AWK compatibility"
+  },
+  {
+   "id": "log-file-parsing",
+   "name": "Log file parsing",
+   "group": "Data formats"
+  },
+  {
+   "id": "custom-output-layouts",
+   "name": "Custom output layouts",
+   "group": "Data formats"
+  },
+  {
+   "id": "custom-output-separator",
+   "name": "Custom output separator",
+   "group": "Fields and records"
+  },
+  {
+   "id": "negative-field-indexes",
+   "name": "Negative field indexes",
+   "group": "Fields and records"
+  },
+  {
+   "id": "field-range-slicing",
+   "name": "Field range slicing",
+   "group": "Fields and records"
+  },
+  {
+   "id": "zero-based-field-numbers",
+   "name": "Zero-based field numbers",
+   "group": "Fields and records"
+  },
+  {
+   "id": "selects-character-positions",
+   "name": "Selects character positions",
+   "group": "Fields and records"
+  },
+  {
+   "id": "field-manipulation",
+   "name": "Field manipulation",
+   "group": "Fields and records"
+  },
+  {
+   "id": "chained-operations",
+   "name": "Chained operations",
+   "group": "Fields and records"
+  },
+  {
+   "id": "data-cleaning",
+   "name": "Data cleaning",
+   "group": "Fields and records"
+  },
+  {
+   "id": "follows-live-output",
+   "name": "Follows live output",
+   "group": "Command line use"
+  },
+  {
+   "id": "presets-script-variables",
+   "name": "Presets script variables",
+   "group": "Command line use"
+  },
+  {
+   "id": "clear-error-messages",
+   "name": "Clear error messages",
+   "group": "Command line use"
+  },
+  {
+   "id": "debugging-tools",
+   "name": "Debugging tools",
+   "group": "Command line use"
+  },
+  {
+   "id": "built-in-help",
+   "name": "Built-in help",
+   "group": "Command line use"
+  },
+  {
+   "id": "strict-posix-mode",
+   "name": "Strict POSIX mode",
+   "group": "AWK compatibility"
+  },
+  {
+   "id": "time-formatting",
+   "name": "Time formatting",
+   "group": "Scripting language"
+  },
+  {
+   "id": "extra-beyond-awk-functions",
+   "name": "Extra beyond-awk functions",
+   "group": "Scripting language"
+  },
+  {
+   "id": "sorted-array-iteration",
+   "name": "Sorted array iteration",
+   "group": "Scripting language"
+  },
+  {
+   "id": "type-inference",
+   "name": "Type inference",
+   "group": "Scripting language"
+  },
+  {
+   "id": "native-code-compilation",
+   "name": "Native code compilation",
+   "group": "Speed and deployment"
+  },
+  {
+   "id": "bytecode-interpreter",
+   "name": "Bytecode interpreter",
+   "group": "Speed and deployment"
+  },
+  {
+   "id": "compiles-scripts-to-go",
+   "name": "Compiles scripts to Go",
+   "group": "Speed and deployment"
+  },
+  {
+   "id": "embeddable-library",
+   "name": "Embeddable library",
+   "group": "Integration"
+  },
+  {
+   "id": "calls-host-functions",
+   "name": "Calls host functions",
+   "group": "Integration"
+  },
+  {
+   "id": "reuses-parsed-programs",
+   "name": "Reuses parsed programs",
+   "group": "Integration"
+  },
+  {
+   "id": "ai-agent-skill",
+   "name": "AI agent skill",
+   "group": "Integration"
+  },
+  {
+   "id": "mcp-server",
+   "name": "MCP server",
+   "group": "Integration"
+  }
+ ],
+ "answers": {
+  "johnkerl/miller": {
+   "csv-or-tsv-support": {
+    "value": "yes",
+    "quote": "using familiar formats such as CSV, TSV, JSON, JSON Lines",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "json-input": {
+    "value": "yes",
+    "quote": "Miller handles a **variety of data formats**, including but not limited to the familiar **CSV**, **TSV**, and **JSON**/**JSON Lines**.",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "header-field-names": {
+    "value": "yes",
+    "quote": "With Miller, you get to use named fields without needing to count positional indices",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "selects-fields": {
+    "value": "yes",
+    "quote": "then cut -f color,shape,quantity,rate,total example.csv",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "group-by-statistics": {
+    "value": "yes",
+    "quote": "Group-by aggregation on a CSV file:",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "sorts-records": {
+    "value": "yes",
+    "quote": "Computed columns, sort, and top-N, chained with `then`:",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "format-conversion": {
+    "value": "yes",
+    "quote": "Miller does **conversion** between formats.",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "computed-new-fields": {
+    "value": "yes",
+    "quote": "you can add new fields which are functions of existing fields, drop fields, sort, aggregate statistically",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "streams-huge-files": {
+    "value": "yes",
+    "quote": "you can operate on files which are larger than your system&rsquo;s available RAM",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "single-standalone-binary": {
+    "value": "yes",
+    "quote": "You can download or compile a single binary, `scp` it to a faraway machine",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "works-in-pipelines": {
+    "value": "yes",
+    "quote": "Miller is **pipe-friendly** and interoperates with the Unix toolkit.",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "inline-command-programs": {
+    "value": "yes",
+    "quote": "put '$total = $quantity * $rate'",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "own-scripting-syntax": {
+    "value": "yes",
+    "quote": "put '$total = $quantity * $rate'",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "replaces-cut-or-sed": {
+    "value": "yes",
+    "quote": "Miller is like awk, sed, cut, join, and sort for data formats",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "log-file-parsing": {
+    "value": "yes",
+    "quote": "You can use Miller to snarf and munge **log-file data**",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "custom-output-layouts": {
+    "value": "yes",
+    "quote": "Miller's I/O formats include **tabular pretty-printing**",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "field-manipulation": {
+    "value": "yes",
+    "quote": "you can add new fields which are functions of existing fields, drop fields",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "chained-operations": {
+    "value": "yes",
+    "quote": "Computed columns, sort, and top-N, chained with `then`:",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "data-cleaning": {
+    "value": "yes",
+    "quote": "it's useful for **data cleaning**",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "follows-live-output": {
+    "value": "yes",
+    "quote": "you can use Miller in **tail -f** contexts.",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "ai-agent-skill": {
+    "value": "yes",
+    "quote": "[Miller and AI] : the Miller agent skill, MCP server",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "[Miller and AI] : the Miller agent skill, MCP server",
+    "source": "https://github.com/johnkerl/miller/blob/7a6a230cc869dd8a047167dacccc23ddcca30310/README.md"
+   }
+  },
+  "theryangeary/choose": {
+   "selects-fields": {
+    "value": "yes",
+    "quote": "terse field selection syntax similar to Python's list slices",
+    "source": "https://github.com/theryangeary/choose/blob/f1c53eef5706a767b7327889c2bf1c09a3c4006e/readme.md"
+   },
+   "regex-field-separators": {
+    "value": "yes",
+    "quote": "regular expression field separators using Rust's regex syntax",
+    "source": "https://github.com/theryangeary/choose/blob/f1c53eef5706a767b7327889c2bf1c09a3c4006e/readme.md"
+   },
+   "custom-input-delimiter": {
+    "value": "yes",
+    "quote": "Specify field separator other than whitespace, using Rust `regex` syntax",
+    "source": "https://github.com/theryangeary/choose/blob/f1c53eef5706a767b7327889c2bf1c09a3c4006e/readme.md"
+   },
+   "replaces-cut-or-sed": {
+    "value": "yes",
+    "quote": "a human-friendly and fast alternative to `cut` and (sometimes) `awk`",
+    "source": "https://github.com/theryangeary/choose/blob/f1c53eef5706a767b7327889c2bf1c09a3c4006e/readme.md"
+   },
+   "custom-output-separator": {
+    "value": "yes",
+    "quote": "-o, --output-field-separator Specify output field separator",
+    "source": "https://github.com/theryangeary/choose/blob/f1c53eef5706a767b7327889c2bf1c09a3c4006e/readme.md"
+   },
+   "negative-field-indexes": {
+    "value": "yes",
+    "quote": "negative indexing from end of line",
+    "source": "https://github.com/theryangeary/choose/blob/f1c53eef5706a767b7327889c2bf1c09a3c4006e/readme.md"
+   },
+   "field-range-slicing": {
+    "value": "yes",
+    "quote": "choose 2:5 # print everything from the 2nd to 5th item on the line",
+    "source": "https://github.com/theryangeary/choose/blob/f1c53eef5706a767b7327889c2bf1c09a3c4006e/readme.md"
+   },
+   "zero-based-field-numbers": {
+    "value": "yes",
+    "quote": "choose 5 # print the 5th item from a line (zero indexed)",
+    "source": "https://github.com/theryangeary/choose/blob/f1c53eef5706a767b7327889c2bf1c09a3c4006e/readme.md"
+   },
+   "selects-character-positions": {
+    "value": "yes",
+    "quote": "-c, --character-wise Choose fields by character number",
+    "source": "https://github.com/theryangeary/choose/blob/f1c53eef5706a767b7327889c2bf1c09a3c4006e/readme.md"
+   },
+   "debugging-tools": {
+    "value": "yes",
+    "quote": "-d, --debug Activate debug mode",
+    "source": "https://github.com/theryangeary/choose/blob/f1c53eef5706a767b7327889c2bf1c09a3c4006e/readme.md"
+   },
+   "built-in-help": {
+    "value": "yes",
+    "quote": "-h, --help Prints help information",
+    "source": "https://github.com/theryangeary/choose/blob/f1c53eef5706a767b7327889c2bf1c09a3c4006e/readme.md"
+   },
+   "drop-in-awk-replacement": {
+    "value": "no",
+    "quote": "It is not meant to be a drop-in or complete replacement for either of the aforementioned tools",
+    "source": "https://github.com/theryangeary/choose/blob/f1c53eef5706a767b7327889c2bf1c09a3c4006e/readme.md",
+    "second_check": true
+   }
+  },
+  "benhoyt/goawk": {
+   "csv-or-tsv-support": {
+    "value": "yes",
+    "quote": "has a CSV mode for reading and writing CSV and TSV files",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "header-field-names": {
+    "value": "yes",
+    "quote": "Or use GoAWK's CSV and @\"named-field\" support:",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "runs-posix-awk-programs": {
+    "value": "yes",
+    "quote": "GoAWK is a POSIX-compatible version of AWK",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "selects-fields": {
+    "value": "yes",
+    "quote": "$ echo 1 2 3 | goawk '{ print $1 + $3 }'",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "works-in-pipelines": {
+    "value": "yes",
+    "quote": "$ echo 1 2 3 | goawk '{ print $1 + $3 }'",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "inline-command-programs": {
+    "value": "yes",
+    "quote": "$ goawk 'BEGIN { print \"foo\", 42 }'",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "pattern-action-programs": {
+    "value": "yes",
+    "quote": "goawk -i csv -H '{ total += @\"amount\" } END { print total }'",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "built-in-functions": {
+    "value": "yes",
+    "quote": "src := \"{ print NR, tolower($0) }\"",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "regular-expression-patterns": {
+    "value": "yes",
+    "quote": "Scripts that use regular expressions are slower than other implementations",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "unicode-aware-text": {
+    "value": "yes",
+    "quote": "[Unicode and bytes handling]",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "negative-field-indexes": {
+    "value": "yes",
+    "quote": "It supports negative field indexes to access fields from the right",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "presets-script-variables": {
+    "value": "yes",
+    "quote": "to control execution, set variables, and so on",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "debugging-tools": {
+    "value": "yes",
+    "quote": "It's the only AWK implementation we know with a [code coverage feature]",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "bytecode-interpreter": {
+    "value": "yes",
+    "quote": "converted the tree-walking interpreter to a [bytecode compiler and virtual machine]",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "embeddable-library": {
+    "value": "yes",
+    "quote": "It's embeddable in your Go programs!",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "calls-host-functions": {
+    "value": "yes",
+    "quote": "You can even call custom Go functions from your AWK scripts.",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "reuses-parsed-programs": {
+    "value": "yes",
+    "quote": "you can call [`interp.New`] once, and then call the returned object's [`Execute`] method",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md"
+   },
+   "compiles-scripts-to-go": {
+    "value": "partial",
+    "quote": "AWKGo, an AWK-to-Go compiler. This is experimental",
+    "source": "https://github.com/benhoyt/goawk/blob/a978f1e20863a10a41347134021a4f162f195fd9/README.md",
+    "second_check": true
+   }
+  },
+  "ezrosent/frawk": {
+   "csv-or-tsv-support": {
+    "value": "yes",
+    "quote": "if you want your scripts to handle escaped CSV/TSV like standard Awk fields",
+    "source": "https://github.com/ezrosent/frawk/blob/d548b159a5a76c12de508f8bf415fdc09e609f0a/README.md"
+   },
+   "type-inference": {
+    "value": "yes",
+    "quote": "A quick gloss on frawk's approach to types and type inference.",
+    "source": "https://github.com/ezrosent/frawk/blob/d548b159a5a76c12de508f8bf415fdc09e609f0a/README.md"
+   },
+   "parallel-execution": {
+    "value": "yes",
+    "quote": "An overview of frawk's parallelism support.",
+    "source": "https://github.com/ezrosent/frawk/blob/d548b159a5a76c12de508f8bf415fdc09e609f0a/README.md"
+   },
+   "native-code-compilation": {
+    "value": "yes",
+    "quote": "support for the Cranelift-based JIT and its bytecode interpreter.",
+    "source": "https://github.com/ezrosent/frawk/blob/d548b159a5a76c12de508f8bf415fdc09e609f0a/README.md"
+   },
+   "bytecode-interpreter": {
+    "value": "yes",
+    "quote": "support for the Cranelift-based JIT and its bytecode interpreter.",
+    "source": "https://github.com/ezrosent/frawk/blob/d548b159a5a76c12de508f8bf415fdc09e609f0a/README.md"
+   },
+   "built-in-functions": {
+    "value": "yes",
+    "quote": "A list of builtin functions implemented by frawk, including some that are new",
+    "source": "https://github.com/ezrosent/frawk/blob/d548b159a5a76c12de508f8bf415fdc09e609f0a/README.md"
+   },
+   "extra-beyond-awk-functions": {
+    "value": "yes",
+    "quote": "builtin functions implemented by frawk, including some that are new when compared with Awk.",
+    "source": "https://github.com/ezrosent/frawk/blob/d548b159a5a76c12de508f8bf415fdc09e609f0a/README.md"
+   }
+  },
+  "mibk/hawk": {
+   "own-scripting-syntax": {
+    "value": "yes",
+    "quote": "The language is basically Awk with a Go-like syntax.",
+    "source": "https://github.com/mibk/hawk/blob/f6948cc84d53e96bc2ee700e5e4909a013c955cb/README.md"
+   },
+   "inline-command-programs": {
+    "value": "yes",
+    "quote": "Usage: hawk 'program' [file ...]",
+    "source": "https://github.com/mibk/hawk/blob/f6948cc84d53e96bc2ee700e5e4909a013c955cb/README.md"
+   },
+   "runs-script-files": {
+    "value": "yes",
+    "quote": "or: hawk -f progfile [file ...]",
+    "source": "https://github.com/mibk/hawk/blob/f6948cc84d53e96bc2ee700e5e4909a013c955cb/README.md"
+   },
+   "pattern-action-programs": {
+    "value": "yes",
+    "quote": "Program is a set of pattern {action} pairs.",
+    "source": "https://github.com/mibk/hawk/blob/f6948cc84d53e96bc2ee700e5e4909a013c955cb/README.md"
+   },
+   "works-in-pipelines": {
+    "value": "yes",
+    "quote": "If no files are present, hawk reads from stdin.",
+    "source": "https://github.com/mibk/hawk/blob/f6948cc84d53e96bc2ee700e5e4909a013c955cb/README.md"
+   },
+   "regex-field-separators": {
+    "value": "yes",
+    "quote": "set the field separator, FS",
+    "source": "https://github.com/mibk/hawk/blob/f6948cc84d53e96bc2ee700e5e4909a013c955cb/README.md"
+   },
+   "custom-input-delimiter": {
+    "value": "yes",
+    "quote": "set the field separator, FS",
+    "source": "https://github.com/mibk/hawk/blob/f6948cc84d53e96bc2ee700e5e4909a013c955cb/README.md"
+   },
+   "built-in-help": {
+    "value": "yes",
+    "quote": "Running `hawk -help` gives you an extended help message on how to use Hawk",
+    "source": "https://github.com/mibk/hawk/blob/f6948cc84d53e96bc2ee700e5e4909a013c955cb/README.md"
+   },
+   "selects-fields": {
+    "value": "yes",
+    "quote": "print only the lines with the first field greater than 200",
+    "source": "https://github.com/mibk/hawk/blob/f6948cc84d53e96bc2ee700e5e4909a013c955cb/README.md"
+   },
+   "filters-lines-by-pattern": {
+    "value": "yes",
+    "quote": "the whole program to print only the lines with the first field greater than",
+    "source": "https://github.com/mibk/hawk/blob/f6948cc84d53e96bc2ee700e5e4909a013c955cb/README.md"
+   },
+   "associative-arrays": {
+    "value": "yes",
+    "quote": "Some of the features are taken from PHP (especially arrays/maps).",
+    "source": "https://github.com/mibk/hawk/blob/f6948cc84d53e96bc2ee700e5e4909a013c955cb/README.md"
+   },
+   "redirection-or-pipes": {
+    "value": "yes",
+    "quote": "You can pipe any statement to an external program.",
+    "source": "https://github.com/mibk/hawk/blob/f6948cc84d53e96bc2ee700e5e4909a013c955cb/README.md"
+   },
+   "formatted-printf-output": {
+    "value": "yes",
+    "quote": "END { printf \"%7d %7d %7d\\n\", NR, words, chars }",
+    "source": "https://github.com/mibk/hawk/blob/f6948cc84d53e96bc2ee700e5e4909a013c955cb/README.md"
+   },
+   "drop-in-awk-replacement": {
+    "value": "no",
+    "quote": "It was never meant to be a replacement for Awk.",
+    "source": "https://github.com/mibk/hawk/blob/f6948cc84d53e96bc2ee700e5e4909a013c955cb/README.md",
+    "second_check": true
+   }
+  },
+  "stefanalfbo/rawk": {
+   "embeddable-library": {
+    "value": "yes",
+    "quote": "The language core, including the AST, parser, and evaluator, suitable for embedding",
+    "source": "https://github.com/stefanalfbo/rawk/blob/bd6dfd584e2fbcbb50b2ac7239269f1ba4099313/README.md"
+   },
+   "works-in-pipelines": {
+    "value": "yes",
+    "quote": "a usable `rawk` binary with flags and file/stdin handling.",
+    "source": "https://github.com/stefanalfbo/rawk/blob/bd6dfd584e2fbcbb50b2ac7239269f1ba4099313/README.md"
+   },
+   "runs-posix-awk-programs": {
+    "value": "partial",
+    "quote": "A Rust implementation of AWK aimed at POSIX compatibility",
+    "source": "https://github.com/stefanalfbo/rawk/blob/bd6dfd584e2fbcbb50b2ac7239269f1ba4099313/README.md",
+    "second_check": true
+   }
+  },
+  "quinnjr/rawk": {
+   "runs-posix-awk-programs": {
+    "value": "yes",
+    "quote": "A 100% POSIX-compatible AWK implementation in Rust",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "gnu-awk-extensions": {
+    "value": "yes",
+    "quote": "GNU AWK extensions (optional)",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "selects-fields": {
+    "value": "yes",
+    "quote": "awk-rs '{ print $1 }' file.txt",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "filters-lines-by-pattern": {
+    "value": "yes",
+    "quote": "awk-rs '/error/ { print }' logfile.txt",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "regex-field-separators": {
+    "value": "yes",
+    "quote": "Set field separator (can be a regex)",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "custom-input-delimiter": {
+    "value": "yes",
+    "quote": "awk-rs -F: '{ print $1 }' /etc/passwd",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "works-in-pipelines": {
+    "value": "yes",
+    "quote": "echo \"one two three\" | awk-rs '{ print $2 }'",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "inline-command-programs": {
+    "value": "yes",
+    "quote": "awk-rs 'BEGIN { print \"Hello, World!\" }'",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "runs-script-files": {
+    "value": "yes",
+    "quote": "Read AWK program from file",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "pattern-action-programs": {
+    "value": "yes",
+    "quote": "awk-rs '/error/ { print }' logfile.txt",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "user-defined-functions": {
+    "value": "yes",
+    "quote": "User-defined functions",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "associative-arrays": {
+    "value": "yes",
+    "quote": "Associative arrays",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "regular-expression-patterns": {
+    "value": "yes",
+    "quote": "Regular expression patterns",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "built-in-functions": {
+    "value": "yes",
+    "quote": "Built-in string and math functions",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "formatted-printf-output": {
+    "value": "yes",
+    "quote": "Printf formatting",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "redirection-or-pipes": {
+    "value": "yes",
+    "quote": "I/O redirection and pipes",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "field-manipulation": {
+    "value": "yes",
+    "quote": "Field splitting and manipulation",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "presets-script-variables": {
+    "value": "yes",
+    "quote": "Assign variable before program execution",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "built-in-help": {
+    "value": "yes",
+    "quote": "Print usage help",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "strict-posix-mode": {
+    "value": "yes",
+    "quote": "Strict POSIX mode (disable extensions)",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   },
+   "embeddable-library": {
+    "value": "yes",
+    "quote": "lib.rs # Public API",
+    "source": "https://github.com/quinnjr/rawk/blob/7bb0f4acdccd91495e4650ef42f4ca1f6c0b0e90/README.md"
+   }
+  },
+  "hakuxyz/awk": {
+   "runs-posix-awk-programs": {
+    "value": "yes",
+    "quote": "Complete POSIX awk: patterns, range patterns, `BEGIN`/`END`, `getline`",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "drop-in-awk-replacement": {
+    "value": "yes",
+    "quote": "It is a drop-in replacement for the system `awk`",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "gnu-awk-extensions": {
+    "value": "yes",
+    "quote": "The GNU extensions that show up in real scripts: `gensub`, `asort`, `asorti`",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "selects-fields": {
+    "value": "yes",
+    "quote": "echo \"hello world\" | awk '{print $2}'",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "regex-field-separators": {
+    "value": "yes",
+    "quote": "field separator (char, string, or regex)",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "custom-input-delimiter": {
+    "value": "yes",
+    "quote": "-F fs field separator (char, string, or regex)",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "single-standalone-binary": {
+    "value": "yes",
+    "quote": "no runtime configuration, single static binary",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "works-in-pipelines": {
+    "value": "yes",
+    "quote": "seq 1 100 | awk '{ s += $1 } END { print s }'",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "inline-command-programs": {
+    "value": "yes",
+    "quote": "awk [-F fs] [-v var=value] [-f progfile | 'prog'] [file ...]",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "runs-script-files": {
+    "value": "yes",
+    "quote": "-f progfile read program from file",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "pattern-action-programs": {
+    "value": "yes",
+    "quote": "Patterns, range patterns, `BEGIN`/`END`, `next`, `exit`",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "user-defined-functions": {
+    "value": "yes",
+    "quote": "redirections, user functions, dynamic fields",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "regular-expression-patterns": {
+    "value": "yes",
+    "quote": "string, or an extended regular expression",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "built-in-functions": {
+    "value": "yes",
+    "quote": "String functions: `length`, `substr`, `index`, `split`, `sub`, `gsub`",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "formatted-printf-output": {
+    "value": "yes",
+    "quote": "`printf`/`sprintf` with `%d %i %o %x %X %f %F",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "redirection-or-pipes": {
+    "value": "yes",
+    "quote": "I/O redirection `>`, `>>`, `|` for both `print` and `getline`",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "unicode-aware-text": {
+    "value": "yes",
+    "quote": "Unicode aware: field indexes, `length`, `substr`, `match` and `RSTART`",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "presets-script-variables": {
+    "value": "yes",
+    "quote": "-v var=value assign variable before execution",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "time-formatting": {
+    "value": "yes",
+    "quote": "`IGNORECASE`, `nextfile`, `mktime`, `strftime`",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "sorted-array-iteration": {
+    "value": "yes",
+    "quote": "`for (k in arr)` iterates keys in sorted order",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md"
+   },
+   "embeddable-library": {
+    "value": "partial",
+    "quote": "It is not stable yet: while the crate is in 0.x, minor versions may change it",
+    "source": "https://github.com/hakuxyz/awk/blob/fcb8f2119f809f8559a01d7eb9e7d1233169e9a5/README.md",
+    "second_check": true
+   }
+  },
+  "bholt/aline": {
+   "csv-or-tsv-support": {
+    "value": "yes",
+    "quote": "# input format: csv",
+    "source": "https://github.com/bholt/aline/blob/5b289494f0496e7c757f95f75bdf92cd1bf71c19/README.md"
+   },
+   "json-input": {
+    "value": "yes",
+    "quote": "# input format: json",
+    "source": "https://github.com/bholt/aline/blob/5b289494f0496e7c757f95f75bdf92cd1bf71c19/README.md"
+   },
+   "selects-fields": {
+    "value": "yes",
+    "quote": "echo 'field0 field1 field2' | al -f1",
+    "source": "https://github.com/bholt/aline/blob/5b289494f0496e7c757f95f75bdf92cd1bf71c19/README.md"
+   },
+   "format-conversion": {
+    "value": "yes",
+    "quote": "al -f0,2 -o csv",
+    "source": "https://github.com/bholt/aline/blob/5b289494f0496e7c757f95f75bdf92cd1bf71c19/README.md"
+   },
+   "works-in-pipelines": {
+    "value": "yes",
+    "quote": "files || stdin",
+    "source": "https://github.com/bholt/aline/blob/5b289494f0496e7c757f95f75bdf92cd1bf71c19/README.md"
+   },
+   "replaces-cut-or-sed": {
+    "value": "yes",
+    "quote": "Replacement for `awk`/`cut`/`sed`, written in Rust.",
+    "source": "https://github.com/bholt/aline/blob/5b289494f0496e7c757f95f75bdf92cd1bf71c19/README.md"
+   },
+   "custom-output-layouts": {
+    "value": "yes",
+    "quote": "# custom output format (bash-style)",
+    "source": "https://github.com/bholt/aline/blob/5b289494f0496e7c757f95f75bdf92cd1bf71c19/README.md"
+   },
+   "custom-output-separator": {
+    "value": "yes",
+    "quote": "# multiple fields (new format)",
+    "source": "https://github.com/bholt/aline/blob/5b289494f0496e7c757f95f75bdf92cd1bf71c19/README.md"
+   },
+   "zero-based-field-numbers": {
+    "value": "yes",
+    "quote": "echo 'field0 field1 field2' | al -f1 field1",
+    "source": "https://github.com/bholt/aline/blob/5b289494f0496e7c757f95f75bdf92cd1bf71c19/README.md"
+   }
+  },
+  "Chubek/BRAWK": {
+   "bytecode-interpreter": {
+    "value": "partial",
+    "quote": "The stack VM is currently being implemented.",
+    "source": "https://github.com/Chubek/BRAWK/blob/c53b2040524cbc317748064c4f7efdb9369b8455/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

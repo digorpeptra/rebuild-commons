@@ -1,0 +1,1874 @@
+{
+ "software": "Claude Code",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "multiple-model-providers",
+   "name": "Multiple model providers",
+   "group": "Models and accounts"
+  },
+  {
+   "id": "subscription-or-account-sign-in",
+   "name": "Subscription or account sign-in",
+   "group": "Models and accounts"
+  },
+  {
+   "id": "mcp-servers",
+   "name": "MCP servers",
+   "group": "Extending and automating"
+  },
+  {
+   "id": "project-instruction-files",
+   "name": "Project instruction files",
+   "group": "Context and sessions"
+  },
+  {
+   "id": "permission-prompts",
+   "name": "Permission prompts",
+   "group": "Safety and control"
+  },
+  {
+   "id": "terminal-interface",
+   "name": "Terminal interface",
+   "group": "Interfaces and platforms"
+  },
+  {
+   "id": "editor-integration",
+   "name": "Editor integration",
+   "group": "Interfaces and platforms"
+  },
+  {
+   "id": "edits-project-files",
+   "name": "Edits project files",
+   "group": "Coding tasks"
+  },
+  {
+   "id": "runs-shell-commands",
+   "name": "Runs shell commands",
+   "group": "Coding tasks"
+  },
+  {
+   "id": "local-models",
+   "name": "Local models",
+   "group": "Models and accounts"
+  },
+  {
+   "id": "own-api-key",
+   "name": "Own API key",
+   "group": "Models and accounts"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Interfaces and platforms"
+  },
+  {
+   "id": "plan-mode",
+   "name": "Plan mode",
+   "group": "Safety and control"
+  },
+  {
+   "id": "subagents",
+   "name": "Subagents",
+   "group": "Extending and automating"
+  },
+  {
+   "id": "skills",
+   "name": "Skills",
+   "group": "Extending and automating"
+  },
+  {
+   "id": "lifecycle-hooks",
+   "name": "Lifecycle hooks",
+   "group": "Extending and automating"
+  },
+  {
+   "id": "plugin-extensions",
+   "name": "Plugin extensions",
+   "group": "Extending and automating"
+  },
+  {
+   "id": "slash-commands",
+   "name": "Slash commands",
+   "group": "Extending and automating"
+  },
+  {
+   "id": "resumes-saved-sessions",
+   "name": "Resumes saved sessions",
+   "group": "Context and sessions"
+  },
+  {
+   "id": "undo-checkpoints",
+   "name": "Undo checkpoints",
+   "group": "Safety and control"
+  },
+  {
+   "id": "fine-grained-permission-rules",
+   "name": "Fine-grained permission rules",
+   "group": "Safety and control"
+  },
+  {
+   "id": "auto-approve-mode",
+   "name": "Auto-approve mode",
+   "group": "Safety and control"
+  },
+  {
+   "id": "sandboxed-execution",
+   "name": "Sandboxed execution",
+   "group": "Safety and control"
+  },
+  {
+   "id": "non-interactive-mode",
+   "name": "Non-interactive mode",
+   "group": "Extending and automating"
+  },
+  {
+   "id": "custom-api-endpoints",
+   "name": "Custom API endpoints",
+   "group": "Models and accounts"
+  },
+  {
+   "id": "model-switching",
+   "name": "Model switching",
+   "group": "Models and accounts"
+  },
+  {
+   "id": "context-management",
+   "name": "Context management",
+   "group": "Context and sessions"
+  },
+  {
+   "id": "codebase-exploration",
+   "name": "Codebase exploration",
+   "group": "Context and sessions"
+  },
+  {
+   "id": "git-integration",
+   "name": "Git integration",
+   "group": "Coding tasks"
+  },
+  {
+   "id": "diff-review",
+   "name": "Diff review",
+   "group": "Safety and control"
+  },
+  {
+   "id": "web-access",
+   "name": "Web access",
+   "group": "Coding tasks"
+  },
+  {
+   "id": "reads-images-or-documents",
+   "name": "Reads images or documents",
+   "group": "Context and sessions"
+  },
+  {
+   "id": "multistep-task-execution",
+   "name": "Multistep task execution",
+   "group": "Coding tasks"
+  },
+  {
+   "id": "lint-or-test-fixing",
+   "name": "Lint or test fixing",
+   "group": "Coding tasks"
+  },
+  {
+   "id": "debugging-help",
+   "name": "Debugging help",
+   "group": "Coding tasks"
+  },
+  {
+   "id": "background-tasks",
+   "name": "Background tasks",
+   "group": "Coding tasks"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Interfaces and platforms"
+  },
+  {
+   "id": "cloud-web-agent",
+   "name": "Cloud web agent",
+   "group": "Interfaces and platforms"
+  },
+  {
+   "id": "agent-client-protocol",
+   "name": "Agent Client Protocol",
+   "group": "Interfaces and platforms"
+  },
+  {
+   "id": "runs-beyond-windows",
+   "name": "Runs beyond Windows",
+   "group": "Interfaces and platforms"
+  },
+  {
+   "id": "usage-cost-display",
+   "name": "Usage cost display",
+   "group": "Context and sessions"
+  },
+  {
+   "id": "configurable-settings",
+   "name": "Configurable settings",
+   "group": "Extending and automating"
+  },
+  {
+   "id": "long-term-memory",
+   "name": "Long-term memory",
+   "group": "Context and sessions"
+  },
+  {
+   "id": "inline-code-completion",
+   "name": "Inline code completion",
+   "group": "Coding tasks"
+  },
+  {
+   "id": "agent-sdk",
+   "name": "Agent SDK",
+   "group": "Extending and automating"
+  },
+  {
+   "id": "json-output",
+   "name": "JSON output",
+   "group": "Extending and automating"
+  },
+  {
+   "id": "programmable-server-interface",
+   "name": "Programmable server interface",
+   "group": "Extending and automating"
+  },
+  {
+   "id": "multi-agent-teams",
+   "name": "Multi-agent teams",
+   "group": "Extending and automating"
+  },
+  {
+   "id": "switchable-built-in-agents",
+   "name": "Switchable built-in agents",
+   "group": "Extending and automating"
+  },
+  {
+   "id": "data-privacy-controls",
+   "name": "Data privacy controls",
+   "group": "Safety and control"
+  },
+  {
+   "id": "customizable-interface",
+   "name": "Customizable interface",
+   "group": "Interfaces and platforms"
+  },
+  {
+   "id": "notifications",
+   "name": "Notifications",
+   "group": "Interfaces and platforms"
+  },
+  {
+   "id": "messaging-app-chat",
+   "name": "Messaging app chat",
+   "group": "Interfaces and platforms"
+  },
+  {
+   "id": "voice-input",
+   "name": "Voice input",
+   "group": "Interfaces and platforms"
+  },
+  {
+   "id": "simple-installation-upkeep",
+   "name": "Simple installation upkeep",
+   "group": "Interfaces and platforms"
+  },
+  {
+   "id": "public-session-sharing",
+   "name": "Public session sharing",
+   "group": "Context and sessions"
+  },
+  {
+   "id": "enterprise-deployment",
+   "name": "Enterprise deployment",
+   "group": "Safety and control"
+  },
+  {
+   "id": "usage-monitoring",
+   "name": "Usage monitoring",
+   "group": "Safety and control"
+  },
+  {
+   "id": "non-coding-tasks",
+   "name": "Non-coding tasks",
+   "group": "Coding tasks"
+  },
+  {
+   "id": "user-support-resources",
+   "name": "User support resources",
+   "group": "Interfaces and platforms"
+  }
+ ],
+ "answers": {
+  "anomalyco/opencode": {
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "The open source AI coding agent.",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "| Windows | `opencode-desktop-win-x64.exe` |",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "runs-beyond-windows": {
+    "value": "yes",
+    "quote": "brew install anomalyco/tap/opencode-v2 # macOS and Linux (recommended, always up to date)",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "switchable-built-in-agents": {
+    "value": "yes",
+    "quote": "OpenCode includes two built-in agents you can switch between with the `Tab` key.",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "plan-mode": {
+    "value": "yes",
+    "quote": "**plan** - Read-only agent for analysis and code exploration",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "permission-prompts": {
+    "value": "yes",
+    "quote": "Asks permission before running bash commands",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Asks permission before running bash commands",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "**build** - Default, full-access agent for development work",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "Also included is a **general** subagent for complex searches and multistep tasks.",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "multistep-task-execution": {
+    "value": "yes",
+    "quote": "a **general** subagent for complex searches and multistep tasks",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "codebase-exploration": {
+    "value": "yes",
+    "quote": "Ideal for exploring unfamiliar codebases or planning changes",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "user-support-resources": {
+    "value": "yes",
+    "quote": "For more info on how to configure OpenCode, [**head over to our docs**]",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "For more info on how to configure OpenCode",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "simple-installation-upkeep": {
+    "value": "yes",
+    "quote": "curl -fsSL https://opencode.ai/v2/install | bash",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md"
+   },
+   "desktop-app": {
+    "value": "partial",
+    "quote": "### Desktop App (BETA) OpenCode is also available as a desktop application.",
+    "source": "https://github.com/anomalyco/opencode/blob/1b18877181a7c61336769ab1ee4e189403096872/README.md",
+    "second_check": true
+   }
+  },
+  "openai/codex": {
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "Codex CLI is a coding agent from OpenAI that runs locally on your computer.",
+    "source": "https://github.com/openai/codex/blob/e8e42f9798d4a558309134c6a340dbb48b8d5eb0/README.md"
+   },
+   "editor-integration": {
+    "value": "yes",
+    "quote": "If you want Codex in your code editor (VS Code, Cursor, Windsurf), install in your IDE.",
+    "source": "https://github.com/openai/codex/blob/e8e42f9798d4a558309134c6a340dbb48b8d5eb0/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "If you want the desktop app experience, run codex app or visit the Codex App page",
+    "source": "https://github.com/openai/codex/blob/e8e42f9798d4a558309134c6a340dbb48b8d5eb0/README.md"
+   },
+   "cloud-web-agent": {
+    "value": "yes",
+    "quote": "the cloud-based agent from OpenAI, Codex Web , go to chatgpt.com/codex",
+    "source": "https://github.com/openai/codex/blob/e8e42f9798d4a558309134c6a340dbb48b8d5eb0/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Run the following on Windows to install Codex CLI:",
+    "source": "https://github.com/openai/codex/blob/e8e42f9798d4a558309134c6a340dbb48b8d5eb0/README.md"
+   },
+   "runs-beyond-windows": {
+    "value": "yes",
+    "quote": "Run the following on Mac or Linux to install Codex CLI:",
+    "source": "https://github.com/openai/codex/blob/e8e42f9798d4a558309134c6a340dbb48b8d5eb0/README.md"
+   },
+   "subscription-or-account-sign-in": {
+    "value": "yes",
+    "quote": "Run `codex` and select **Sign in with ChatGPT**.",
+    "source": "https://github.com/openai/codex/blob/e8e42f9798d4a558309134c6a340dbb48b8d5eb0/README.md"
+   },
+   "own-api-key": {
+    "value": "yes",
+    "quote": "You can also use Codex with an API key, but this requires [additional setup]",
+    "source": "https://github.com/openai/codex/blob/e8e42f9798d4a558309134c6a340dbb48b8d5eb0/README.md"
+   },
+   "simple-installation-upkeep": {
+    "value": "yes",
+    "quote": "curl -fsSL https://chatgpt.com/codex/install.sh | sh",
+    "source": "https://github.com/openai/codex/blob/e8e42f9798d4a558309134c6a340dbb48b8d5eb0/README.md"
+   },
+   "user-support-resources": {
+    "value": "yes",
+    "quote": "- [**Codex Documentation**]",
+    "source": "https://github.com/openai/codex/blob/e8e42f9798d4a558309134c6a340dbb48b8d5eb0/README.md"
+   }
+  },
+  "earendil-works/pi": {
+   "plugin-extensions": {
+    "value": "yes",
+    "quote": "Customize Pi with [extensions] , [skills] , [prompt templates] , and [themes]",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "skills": {
+    "value": "yes",
+    "quote": "Customize Pi with [extensions] , [skills] , [prompt templates] , and [themes]",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "customizable-interface": {
+    "value": "yes",
+    "quote": "Customize Pi with [extensions] , [skills] , [prompt templates] , and [themes]",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "Install the command-line interface:",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "non-interactive-mode": {
+    "value": "yes",
+    "quote": "automate it in [print or JSON mode]",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "automate it in [print or JSON mode]",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "programmable-server-interface": {
+    "value": "yes",
+    "quote": "control it over [RPC]",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "agent-sdk": {
+    "value": "yes",
+    "quote": "build apps with the [Pi TypeScript SDK]",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "The macOS, Linux, and Windows installers can install it if needed.",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "runs-beyond-windows": {
+    "value": "yes",
+    "quote": "The macOS, Linux, and Windows installers can install it if needed.",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "simple-installation-upkeep": {
+    "value": "yes",
+    "quote": "The installer pins all dependencies and updates Pi with `pi update`.",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "multiple-model-providers": {
+    "value": "yes",
+    "quote": "Unified multi-provider LLM API (OpenAI, Anthropic, Google, etc.)",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "subscription-or-account-sign-in": {
+    "value": "yes",
+    "quote": "run `/login` inside Pi to connect a subscription or API key",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "own-api-key": {
+    "value": "yes",
+    "quote": "run `/login` inside Pi to connect a subscription or API key",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "slash-commands": {
+    "value": "yes",
+    "quote": "run `/login` inside Pi to connect a subscription or API key",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "messaging-app-chat": {
+    "value": "yes",
+    "quote": "For Slack/chat automation and workflows see [earendil-works/pi-chat]",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "public-session-sharing": {
+    "value": "yes",
+    "quote": "To publish sessions, use [`badlogic/pi-share-hf`]",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "user-support-resources": {
+    "value": "yes",
+    "quote": "See the [documentation] for full setup and usage instructions",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md"
+   },
+   "subagents": {
+    "value": "no",
+    "quote": "skips features like sub-agents and plan mode",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md",
+    "second_check": true
+   },
+   "plan-mode": {
+    "value": "no",
+    "quote": "skips features like sub-agents and plan mode",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md",
+    "second_check": true
+   },
+   "permission-prompts": {
+    "value": "no",
+    "quote": "Pi does not include a built-in permission system for restricting filesystem, process, network, or credential access.",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md",
+    "second_check": true
+   },
+   "fine-grained-permission-rules": {
+    "value": "no",
+    "quote": "Pi does not include a built-in permission system for restricting filesystem, process, network, or credential access.",
+    "source": "https://github.com/earendil-works/pi/blob/507fc3a60a2d0f65be3bcb642adbd15883319252/README.md",
+    "second_check": true
+   }
+  },
+  "google-gemini/gemini-cli": {
+   "subscription-or-account-sign-in": {
+    "value": "yes",
+    "quote": "Sign in with Google (OAuth login using your Google Account)",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "mcp-servers": {
+    "value": "yes",
+    "quote": "Use MCP servers to connect new capabilities",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "project-instruction-files": {
+    "value": "yes",
+    "quote": "Provide persistent context to Gemini CLI.",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "Gemini CLI (`gemini`) is an open-source terminal agent",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "editor-integration": {
+    "value": "yes",
+    "quote": "[**IDE Integration**] - VS Code companion.",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "Query and edit large codebases",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "[Shell Commands]",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "own-api-key": {
+    "value": "yes",
+    "quote": "export GEMINI_API_KEY=\"YOUR_API_KEY\"",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "slash-commands": {
+    "value": "yes",
+    "quote": "All slash commands (`/help`, `/chat`, etc).",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "resumes-saved-sessions": {
+    "value": "yes",
+    "quote": "[**Checkpointing**] - Save and resume conversations.",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "plugin-extensions": {
+    "value": "yes",
+    "quote": "[**Custom Extensions**] - Build and share your own commands.",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "[**Sandboxing & Security**] - Safe execution environments.",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "fine-grained-permission-rules": {
+    "value": "yes",
+    "quote": "Control execution policies by folder.",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "non-interactive-mode": {
+    "value": "yes",
+    "quote": "Run non-interactively in scripts for workflow automation",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "the `--output-format json` flag to get structured output",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "model-switching": {
+    "value": "yes",
+    "quote": "**Model selection**: Choose specific Gemini models",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "context-management": {
+    "value": "yes",
+    "quote": "[**Token Caching**] - Optimize token usage.",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "codebase-exploration": {
+    "value": "yes",
+    "quote": "gemini -p \"Explain the architecture of this codebase\"",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "web-access": {
+    "value": "yes",
+    "quote": "[Web Fetch & Search]",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "reads-images-or-documents": {
+    "value": "yes",
+    "quote": "Generate new apps from PDFs, images, or sketches using multimodal capabilities",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "debugging-help": {
+    "value": "yes",
+    "quote": "Debug issues and troubleshoot with natural language",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "[**Configuration Guide**] - Settings and customization.",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "simple-installation-upkeep": {
+    "value": "yes",
+    "quote": "# Using npx (no installation required) npx @google/gemini-cli",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "enterprise-deployment": {
+    "value": "yes",
+    "quote": "[**Enterprise Guide**] - Deploy and manage in a corporate environment.",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "usage-monitoring": {
+    "value": "yes",
+    "quote": "[**Telemetry & Monitoring**] - Usage tracking.",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "runs-beyond-windows": {
+    "value": "yes",
+    "quote": "Install globally with Homebrew (macOS/Linux)",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   },
+   "user-support-resources": {
+    "value": "yes",
+    "quote": "[**Troubleshooting Guide**] - Common issues and solutions.",
+    "source": "https://github.com/google-gemini/gemini-cli/blob/2c4e541ce7e0b0b01800f46a6c64c35a4c316979/README.md"
+   }
+  },
+  "cline/cline": {
+   "multiple-model-providers": {
+    "value": "yes",
+    "quote": "Cline is not locked to a single AI provider.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "mcp-servers": {
+    "value": "yes",
+    "quote": "use [MCPs] to connect to databases, query APIs",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "project-instruction-files": {
+    "value": "yes",
+    "quote": "Define project-specific rules in `.clinerules` files that guide how Cline works",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "permission-prompts": {
+    "value": "yes",
+    "quote": "Every file edit and terminal command requires your approval",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "Run Cline in your terminal.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "editor-integration": {
+    "value": "yes",
+    "quote": "AI coding assistant in your editor.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "makes coordinated changes across your codebase",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Cline executes commands directly in your terminal and watches the output",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "Ollama / LM Studio | Run local models on your machine",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Cline as a native app for macOS and Windows.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "plan-mode": {
+    "value": "yes",
+    "quote": "Toggle between Plan mode and Act mode.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "A coordinator agent breaks the work into subtasks and delegates to specialist agents",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "skills": {
+    "value": "yes",
+    "quote": "Use skills to let the model load specific rules when needed.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "lifecycle-hooks": {
+    "value": "yes",
+    "quote": "register tools and lifecycle hooks programmatically through the plugin system",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "plugin-extensions": {
+    "value": "yes",
+    "quote": "Extend Cline's capabilities with plugins.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "resumes-saved-sessions": {
+    "value": "yes",
+    "quote": "Team state persists across sessions so you can pick up where you left off.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "undo-checkpoints": {
+    "value": "yes",
+    "quote": "All changes are tracked with checkpoints, so you can easily undo the agent's work.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "auto-approve-mode": {
+    "value": "yes",
+    "quote": "toggle auto-approve and let Cline run autonomously",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "non-interactive-mode": {
+    "value": "yes",
+    "quote": "Run Cline with zero interaction for scripting and automation.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "custom-api-endpoints": {
+    "value": "yes",
+    "quote": "Any OpenAI-compatible API | Self-hosted or third-party endpoints",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "codebase-exploration": {
+    "value": "yes",
+    "quote": "Cline reads your project structure, understands the relationships between files",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "diff-review": {
+    "value": "yes",
+    "quote": "every edit shows up as a diff you can review, modify, or revert",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "web-access": {
+    "value": "yes",
+    "quote": "Create files, run commands, browse the web",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "multistep-task-execution": {
+    "value": "yes",
+    "quote": "switch to Act mode and Cline executes the plan",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "lint-or-test-fixing": {
+    "value": "yes",
+    "quote": "It monitors linter and compiler errors as it works, fixing issues",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "debugging-help": {
+    "value": "yes",
+    "quote": "catching compile errors, test failures, and server crashes as they happen",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "background-tasks": {
+    "value": "yes",
+    "quote": "For long-running processes like dev servers, Cline continues working in the background",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Cline as a native app for macOS and Windows.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "runs-beyond-windows": {
+    "value": "yes",
+    "quote": "Download for macOS and Windows",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "agent-sdk": {
+    "value": "yes",
+    "quote": "Build your own AI agents and integrations powered by the same engine",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "Pipe input, get JSON output, chain commands",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "multi-agent-teams": {
+    "value": "yes",
+    "quote": "Coordinate multiple agents working together on complex tasks.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "messaging-app-chat": {
+    "value": "yes",
+    "quote": "Chat with your agent from any messaging platform: Telegram, Slack, Discord",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "simple-installation-upkeep": {
+    "value": "yes",
+    "quote": "npm i -g cline",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "non-coding-tasks": {
+    "value": "yes",
+    "quote": "Daily PR summaries, weekly dependency checks, codebase health reports.",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   },
+   "user-support-resources": {
+    "value": "yes",
+    "quote": "Join our [Discord] and head to the `#contributors` channel",
+    "source": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md"
+   }
+  },
+  "aaif-goose/goose": {
+   "multiple-model-providers": {
+    "value": "yes",
+    "quote": "connect to [over 85 providers] , including Anthropic, OpenAI, Gemini",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "mcp-servers": {
+    "value": "yes",
+    "quote": "Connect tools and data through the [Model Context Protocol (MCP)]",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "permission-prompts": {
+    "value": "yes",
+    "quote": "receives streamed responses, tool activity, and permission requests",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "or work from the terminal with the CLI",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "Load local models directly inside goose, without a separate model server",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Use the native desktop app on macOS, Linux, or Windows",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "resumes-saved-sessions": {
+    "value": "yes",
+    "quote": "goose supplies the agent, model connections, tools, and saved conversations",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "context-management": {
+    "value": "yes",
+    "quote": "Compose operations for tool execution, approvals, compaction",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "use its desktop app or CLI",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "agent-client-protocol": {
+    "value": "yes",
+    "quote": "Use the pre-built goose binary as the agent behind your own application",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "runs-beyond-windows": {
+    "value": "yes",
+    "quote": "desktop app on macOS, Linux, or Windows",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "programmable-server-interface": {
+    "value": "yes",
+    "quote": "make it the agent backend for your own application over ACP",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "non-coding-tasks": {
+    "value": "yes",
+    "quote": "general-purpose agent for coding, research, writing, automation, and data analysis",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "user-support-resources": {
+    "value": "yes",
+    "quote": "[Diagnostics & Reporting] - [Known Issues]",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "agent-sdk": {
+    "value": "partial",
+    "quote": "oi-kit is in alpha; use the documentation version that matches your dependencies.",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md",
+    "second_check": true
+   }
+  },
+  "Aider-AI/aider": {
+   "multiple-model-providers": {
+    "value": "yes",
+    "quote": "can connect to almost any LLM, including local models",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "AI Pair Programming in Your Terminal",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "editor-integration": {
+    "value": "yes",
+    "quote": "Use aider from within your favorite IDE or editor.",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "Ask for changes by adding comments to your code and aider will get to work.",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "can connect to almost any LLM, including local models",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "own-api-key": {
+    "value": "yes",
+    "quote": "aider --model sonnet --api-key anthropic=",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "model-switching": {
+    "value": "yes",
+    "quote": "aider --model deepseek --api-key deepseek=",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "codebase-exploration": {
+    "value": "yes",
+    "quote": "Aider makes a map of your entire codebase",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "git-integration": {
+    "value": "yes",
+    "quote": "Aider automatically commits changes with sensible commit messages.",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "diff-review": {
+    "value": "yes",
+    "quote": "Use familiar git tools to easily diff, manage and undo AI changes.",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "undo-checkpoints": {
+    "value": "yes",
+    "quote": "Use familiar git tools to easily diff, manage and undo AI changes.",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "web-access": {
+    "value": "yes",
+    "quote": "Add images and web pages to the chat to provide visual context",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "reads-images-or-documents": {
+    "value": "yes",
+    "quote": "Add images and web pages to the chat to provide visual context, screenshots, reference docs",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "lint-or-test-fixing": {
+    "value": "yes",
+    "quote": "Aider can fix problems detected by your linters and test suites.",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "debugging-help": {
+    "value": "yes",
+    "quote": "Request new features, test cases or bug fixes using your voice",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "voice-input": {
+    "value": "yes",
+    "quote": "Speak with aider about your code!",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "[Configuration Options]",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   },
+   "user-support-resources": {
+    "value": "yes",
+    "quote": "[Troubleshooting] - [FAQ] ### Community & Resources",
+    "source": "https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/README.md"
+   }
+  },
+  "charmbracelet/crush": {
+   "multiple-model-providers": {
+    "value": "yes",
+    "quote": "choose from a wide range of LLMs or add your own via OpenAI-",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "subscription-or-account-sign-in": {
+    "value": "yes",
+    "quote": "Sign in with `crush login`, a provider API key, or from the editor",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "mcp-servers": {
+    "value": "yes",
+    "quote": "add capabilities via MCPs (`http`, `stdio`, and `sse`)",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "permission-prompts": {
+    "value": "yes",
+    "quote": "runs the commands you approve in its terminal",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "now available in your favourite terminal",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "editor-integration": {
+    "value": "yes",
+    "quote": "editors such as Zed and JetBrains IDEs can use it as their agent",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "reads and searches your open files with their unsaved changes, writes through the editor",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "runs the commands you approve in its terminal, background jobs included",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "Anthropic, OpenAI, Gemini, OpenRouter, Bedrock, local models, and many more",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "own-api-key": {
+    "value": "yes",
+    "quote": "Press ctrl+l to open the model picker and paste your API key",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Windows (PowerShell and WSL), Android, FreeBSD",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "compactions, notices, a subagent's tool calls",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "skills": {
+    "value": "yes",
+    "quote": "MCPs, LSPs, skills, and [hooks]",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "lifecycle-hooks": {
+    "value": "yes",
+    "quote": "MCPs, LSPs, skills, and [hooks]",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "plugin-extensions": {
+    "value": "yes",
+    "quote": "[Plugins] : add providers and tools with a Bash script",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "resumes-saved-sessions": {
+    "value": "yes",
+    "quote": "maintain multiple work sessions and contexts per project",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "auto-approve-mode": {
+    "value": "yes",
+    "quote": "Commands in Yolo mode",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "custom-api-endpoints": {
+    "value": "yes",
+    "quote": "add your own via OpenAI- or Anthropic-compatible APIs",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "model-switching": {
+    "value": "yes",
+    "quote": "switch LLMs mid-session while preserving context",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "context-management": {
+    "value": "yes",
+    "quote": "how full the context window is and what the thread cost, compactions",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "codebase-exploration": {
+    "value": "yes",
+    "quote": "Crush uses LSPs for additional context, just like you do",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "background-tasks": {
+    "value": "yes",
+    "quote": "runs the commands you approve in its terminal, background jobs included",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "agent-client-protocol": {
+    "value": "yes",
+    "quote": "Crush speaks the [Agent Client Protocol][acp]",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "runs-beyond-windows": {
+    "value": "yes",
+    "quote": "first-class support in every terminal on macOS, Linux",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "usage-cost-display": {
+    "value": "yes",
+    "quote": "Editors that support them also show how full the context window is and what the thread cost",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "[Configuration] : `crushrc`, permissions, themes, notifications, and options",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "programmable-server-interface": {
+    "value": "yes",
+    "quote": "[Server] : client/server mode and its HTTP API",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "data-privacy-controls": {
+    "value": "yes",
+    "quote": "There are subscription and prepaid options, including zero data retention (ZDR).",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "customizable-interface": {
+    "value": "yes",
+    "quote": "permissions, themes, notifications, and options",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "permissions, themes, notifications, and options",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "simple-installation-upkeep": {
+    "value": "yes",
+    "quote": "brew install charmbracelet/tap/crush",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   },
+   "user-support-resources": {
+    "value": "yes",
+    "quote": "Need help? We gotchu. You can find us on:",
+    "source": "https://github.com/charmbracelet/crush/blob/815e0190c71da066da4161a827114d9486cd13cf/README.md"
+   }
+  },
+  "plandex-ai/plandex": {
+   "multiple-model-providers": {
+    "value": "yes",
+    "quote": "Combine the best models** from Anthropic, OpenAI, Google, and open source providers",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "subscription-or-account-sign-in": {
+    "value": "yes",
+    "quote": "If you have a Claude Pro or Max subscription, Plandex can use it",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "Plandex is a terminal-based AI development tool",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "Easily generate, review, revise, and apply changes spanning dozens of files.",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "it can load relevant files, plan and implement changes, execute commands",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "own-api-key": {
+    "value": "yes",
+    "quote": "Use your own [OpenRouter.ai] key",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "plan-mode": {
+    "value": "yes",
+    "quote": "A project-aware chat mode** that helps you flesh out ideas before moving to implementation.",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "undo-checkpoints": {
+    "value": "yes",
+    "quote": "Full-fledged version control** for every update to the plan",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "auto-approve-mode": {
+    "value": "yes",
+    "quote": "go from full auto mode to fine-grained control depending on the task",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "non-interactive-mode": {
+    "value": "yes",
+    "quote": "CLI interface** for scripting or piping data into context.",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "model-switching": {
+    "value": "yes",
+    "quote": "Easily try + combine models** from multiple providers.",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "context-management": {
+    "value": "yes",
+    "quote": "Plandex loads only what's needed for each step.",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "codebase-exploration": {
+    "value": "yes",
+    "quote": "can index directories with 20M tokens or more using tree-sitter project maps",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "git-integration": {
+    "value": "yes",
+    "quote": "Git integration** with commit message generation and optional automatic commits.",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "diff-review": {
+    "value": "yes",
+    "quote": "A cumulative diff review sandbox",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "multistep-task-execution": {
+    "value": "yes",
+    "quote": "large coding tasks that span many steps and touch dozens of files",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "lint-or-test-fixing": {
+    "value": "yes",
+    "quote": "Automated debugging** of terminal commands (like builds, linters, tests, deployments, and scripts)",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "debugging-help": {
+    "value": "yes",
+    "quote": "you can also automatically debug browser applications",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "runs-beyond-windows": {
+    "value": "yes",
+    "quote": "Windows is supported via [WSL]",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "it's also highly flexible and configurable",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "simple-installation-upkeep": {
+    "value": "yes",
+    "quote": "One-line, zero dependency CLI install",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "user-support-resources": {
+    "value": "yes",
+    "quote": "Please feel free to give your feedback, ask questions, report a bug",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md"
+   },
+   "runs-on-windows": {
+    "value": "partial",
+    "quote": "Plandex only works correctly on Windows in the WSL shell.",
+    "source": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md",
+    "second_check": true
+   }
+  },
+  "MoonshotAI/kimi-code": {
+   "multiple-model-providers": {
+    "value": "yes",
+    "quote": "can also be configured to use other compatible providers",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "subscription-or-account-sign-in": {
+    "value": "yes",
+    "quote": "run `/login` inside Kimi Code CLI and choose either Kimi Code OAuth",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "mcp-servers": {
+    "value": "yes",
+    "quote": "Add, edit, and authenticate Model Context Protocol servers conversationally with `/mcp-config`",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "Kimi Code CLI is an AI coding agent that runs in your terminal",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "editor-integration": {
+    "value": "yes",
+    "quote": "Drive a Kimi Code CLI session straight from Zed, JetBrains",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "it can read and edit code, run shell commands",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "it can read and edit code, run shell commands",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "own-api-key": {
+    "value": "yes",
+    "quote": "choose either Kimi Code OAuth or a Moonshot AI Open Platform API key",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "**Windows (PowerShell)**:",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "Dispatch built-in `coder`, `explore`, and `plan` subagents in isolated contexts",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "skills": {
+    "value": "yes",
+    "quote": "Install skills, MCP servers, and data sources from the marketplace",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "lifecycle-hooks": {
+    "value": "yes",
+    "quote": "Run local commands at key points to gate risky tool calls, audit decisions",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "plugin-extensions": {
+    "value": "yes",
+    "quote": "**Rich plugin ecosystem.** Install skills, MCP servers, and data sources from the marketplace",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "slash-commands": {
+    "value": "yes",
+    "quote": "run `/login` inside Kimi Code CLI",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "codebase-exploration": {
+    "value": "yes",
+    "quote": "run shell commands, search files, fetch web pages",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "web-access": {
+    "value": "yes",
+    "quote": "search files, fetch web pages, and choose the next step",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "reads-images-or-documents": {
+    "value": "yes",
+    "quote": "Drop a screen recording or demo clip into the chat and let the agent watch",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "multistep-task-execution": {
+    "value": "yes",
+    "quote": "choose the next step based on the feedback it receives",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "agent-client-protocol": {
+    "value": "yes",
+    "quote": "Kimi Code CLI speaks the [Agent Client Protocol]",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "runs-beyond-windows": {
+    "value": "yes",
+    "quote": "**macOS or Linux**:",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "trigger desktop notifications, or connect to your own automation",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "simple-installation-upkeep": {
+    "value": "yes",
+    "quote": "Install with one command: no Node.js setup, PATH gymnastics",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   },
+   "user-support-resources": {
+    "value": "yes",
+    "quote": "[Documentation] · [Issues] · [中文]",
+    "source": "https://github.com/MoonshotAI/kimi-code/blob/52368f07ef1dd2884412680e384b24b0e4941543/README.md"
+   }
+  },
+  "mistralai/mistral-vibe": {
+   "subscription-or-account-sign-in": {
+    "value": "yes",
+    "quote": "sign in with your Mistral account or an API key",
+    "source": "https://github.com/mistralai/mistral-vibe/blob/41cad90b80efbb33d2f6f6d23acca4cdef74d737/README.md"
+   },
+   "permission-prompts": {
+    "value": "yes",
+    "quote": "edits files and runs commands, asking before it does anything risky",
+    "source": "https://github.com/mistralai/mistral-vibe/blob/41cad90b80efbb33d2f6f6d23acca4cdef74d737/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "Mistral Vibe is an open-source coding agent for your terminal",
+    "source": "https://github.com/mistralai/mistral-vibe/blob/41cad90b80efbb33d2f6f6d23acca4cdef74d737/README.md"
+   },
+   "editor-integration": {
+    "value": "yes",
+    "quote": "[Use Vibe in other IDEs]",
+    "source": "https://github.com/mistralai/mistral-vibe/blob/41cad90b80efbb33d2f6f6d23acca4cdef74d737/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "it reads your code, edits files and runs commands",
+    "source": "https://github.com/mistralai/mistral-vibe/blob/41cad90b80efbb33d2f6f6d23acca4cdef74d737/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "it reads your code, edits files and runs commands",
+    "source": "https://github.com/mistralai/mistral-vibe/blob/41cad90b80efbb33d2f6f6d23acca4cdef74d737/README.md"
+   },
+   "own-api-key": {
+    "value": "yes",
+    "quote": "sign in with your Mistral account or an API key",
+    "source": "https://github.com/mistralai/mistral-vibe/blob/41cad90b80efbb33d2f6f6d23acca4cdef74d737/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "On Windows, install [uv] first",
+    "source": "https://github.com/mistralai/mistral-vibe/blob/41cad90b80efbb33d2f6f6d23acca4cdef74d737/README.md"
+   },
+   "slash-commands": {
+    "value": "yes",
+    "quote": "Type `/help` to see every command.",
+    "source": "https://github.com/mistralai/mistral-vibe/blob/41cad90b80efbb33d2f6f6d23acca4cdef74d737/README.md"
+   },
+   "non-interactive-mode": {
+    "value": "yes",
+    "quote": "[Programmatic mode, managed shell tools and proxy setup]",
+    "source": "https://github.com/mistralai/mistral-vibe/blob/41cad90b80efbb33d2f6f6d23acca4cdef74d737/README.md"
+   },
+   "runs-beyond-windows": {
+    "value": "yes",
+    "quote": "Install Vibe on macOS or Linux",
+    "source": "https://github.com/mistralai/mistral-vibe/blob/41cad90b80efbb33d2f6f6d23acca4cdef74d737/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "Set `enable_telemetry = false` in `config.toml`",
+    "source": "https://github.com/mistralai/mistral-vibe/blob/41cad90b80efbb33d2f6f6d23acca4cdef74d737/README.md"
+   },
+   "data-privacy-controls": {
+    "value": "yes",
+    "quote": "Set `enable_telemetry = false` in `config.toml` to turn off telemetry and crash reporting",
+    "source": "https://github.com/mistralai/mistral-vibe/blob/41cad90b80efbb33d2f6f6d23acca4cdef74d737/README.md"
+   },
+   "user-support-resources": {
+    "value": "yes",
+    "quote": "Read the [documentation] to learn more.",
+    "source": "https://github.com/mistralai/mistral-vibe/blob/41cad90b80efbb33d2f6f6d23acca4cdef74d737/README.md"
+   }
+  },
+  "OrionStarAI/EasyCode": {
+   "multiple-model-providers": {
+    "value": "yes",
+    "quote": "Easy Code 支持配置 OpenAI 兼容格式和 Anthropic Claude API 格式的自定义模型",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "subscription-or-account-sign-in": {
+    "value": "yes",
+    "quote": "| `/account` | 账户信息和余额查看 |",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "mcp-servers": {
+    "value": "yes",
+    "quote": "**第三方 MCP 服务器** - 接入外部数据源和工具",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "project-instruction-files": {
+    "value": "yes",
+    "quote": "初始化项目配置文件 `EASYCODE.md`",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "permission-prompts": {
+    "value": "yes",
+    "quote": "**🔒 安全可控** - 敏感操作需用户确认",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "终端 UI 组件 (React Ink)",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "editor-integration": {
+    "value": "yes",
+    "quote": "Easy Code 提供两个 VS Code 扩展，满足不同使用场景",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "| `replace` | 精准替换文件中的特定内容 |",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "| `shell` | 执行 Shell 命令 (bash/powershell) |",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "**本地部署** - 支持本地模型（LM Studio, Ollama 等）",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "own-api-key": {
+    "value": "yes",
+    "quote": "输入 API 密钥（推荐使用环境变量格式 `${OPENAI_API_KEY}`）",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "**操作系统** Windows / macOS / Linux",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "plan-mode": {
+    "value": "yes",
+    "quote": "| `/plan [on\\|off]` | 计划模式：只讨论不修改代码 |",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "subagents": {
+    "value": "yes",
+    "quote": "| `task` | 启动代码分析子 Agent |",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "skills": {
+    "value": "yes",
+    "quote": "**🔌 高度可扩展** - Hooks、Skills、MCP 服务器",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "lifecycle-hooks": {
+    "value": "yes",
+    "quote": "**PreToolExecution** - 工具执行前触发",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "slash-commands": {
+    "value": "yes",
+    "quote": "在交互模式下，使用以 `/` 开头的命令快速执行操作",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "resumes-saved-sessions": {
+    "value": "yes",
+    "quote": "**会话恢复** - 随时继续之前的工作",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "undo-checkpoints": {
+    "value": "yes",
+    "quote": "**检查点恢复** - 文件修改可回滚到之前状态",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "auto-approve-mode": {
+    "value": "yes",
+    "quote": "YOLO 模式：自动执行所有操作，无需确认",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "在沙箱环境中运行（增强安全性）",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "non-interactive-mode": {
+    "value": "yes",
+    "quote": "非交互模式，执行单次提示",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "custom-api-endpoints": {
+    "value": "yes",
+    "quote": "让你可以使用任何兼容的 AI 服务",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "model-switching": {
+    "value": "yes",
+    "quote": "| `/model [name]` | 切换 AI 模型，不带参数显示选择对话框 |",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "context-management": {
+    "value": "yes",
+    "quote": "**历史压缩** - 智能压缩对话历史，节省 Token",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "codebase-exploration": {
+    "value": "yes",
+    "quote": "在文件内容中搜索正则表达式 (ripgrep)",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "web-access": {
+    "value": "yes",
+    "quote": "| `web_search` | Google 搜索 |",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "reads-images-or-documents": {
+    "value": "yes",
+    "quote": "读取文件内容，支持文本、图片、PDF、Excel、Word",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "multistep-task-execution": {
+    "value": "yes",
+    "quote": "**自主编排工具完成复杂任务**的智能代理（Agent）",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "lint-or-test-fixing": {
+    "value": "yes",
+    "quote": "| `lint_fix` | 自动修复 Linter 错误 |",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "debugging-help": {
+    "value": "yes",
+    "quote": "**堆栈追踪诊断** - 理解调用链路，找出异常根因",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "runs-beyond-windows": {
+    "value": "yes",
+    "quote": "**操作系统** Windows / macOS / Linux",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "在项目根目录创建 `.easycode/settings.json`",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "long-term-memory": {
+    "value": "yes",
+    "quote": "💾 记忆系统 → memory (长期记忆)",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "inline-code-completion": {
+    "value": "yes",
+    "quote": "✨ 代码内联补全建议",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "customizable-interface": {
+    "value": "yes",
+    "quote": "| `/theme` | 主题选择对话框 |",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   },
+   "user-support-resources": {
+    "value": "yes",
+    "quote": "| `/help` | 显示帮助信息和快速入门指南 |",
+    "source": "https://github.com/OrionStarAI/EasyCode/blob/887b8bb4b5a8acfbb3dfe8b69953e7d850c30547/README.md"
+   }
+  },
+  "Blushyes/coro-code": {
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "AI coding agent written in Rust with a rich terminal UI",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "Built-in bash execution, file operations, and extensible tool system",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Built-in bash execution, file operations, and extensible tool system",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md"
+   },
+   "own-api-key": {
+    "value": "yes",
+    "quote": "Comprehensive support for API keys, base URLs, and model configuration",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Works seamlessly on macOS, Linux, and Windows",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md"
+   },
+   "non-interactive-mode": {
+    "value": "yes",
+    "quote": "# Single task coro \"Fix the bug in main.rs\"",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md"
+   },
+   "custom-api-endpoints": {
+    "value": "yes",
+    "quote": "Optional: Custom base URL and model for OpenAI-compatible APIs",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md"
+   },
+   "context-management": {
+    "value": "yes",
+    "quote": "Intelligent context compression, selective token reduction, adaptive context windows",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md"
+   },
+   "runs-beyond-windows": {
+    "value": "yes",
+    "quote": "Works seamlessly on macOS, Linux, and Windows",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "Support for multiple LLM providers with flexible config options",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md"
+   },
+   "agent-sdk": {
+    "value": "yes",
+    "quote": "The core supports exporting the conversation and execution context to JSON and restoring it later",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md"
+   },
+   "multiple-model-providers": {
+    "value": "partial",
+    "quote": "An API key (OpenAI recommended; Anthropic/Google coming soon)",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md",
+    "second_check": true
+   },
+   "project-instruction-files": {
+    "value": "no",
+    "quote": "📋 | **CORO.md Custom Prompts Support** | Project/subdirectory level overrides",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md",
+    "second_check": true
+   },
+   "permission-prompts": {
+    "value": "no",
+    "quote": "📋 | **Tool Call Permission System** | Tool/command/directory whitelist, interactive confirmation",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md",
+    "second_check": true
+   },
+   "plugin-extensions": {
+    "value": "no",
+    "quote": "📋 | **Plugin Tool System** | Third-party tool registration spec",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md",
+    "second_check": true
+   },
+   "fine-grained-permission-rules": {
+    "value": "no",
+    "quote": "📋 | **Tool Call Permission System** | Tool/command/directory whitelist",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md",
+    "second_check": true
+   },
+   "sandboxed-execution": {
+    "value": "no",
+    "quote": "📋 | **Security & Rate Limiting** | Sandbox mode (restricted bash/network switches)",
+    "source": "https://github.com/Blushyes/coro-code/blob/679c57af5376166538867a0aaf0fd877067821e3/README.md",
+    "second_check": true
+   }
+  },
+  "Foadsf/ollama-code": {
+   "permission-prompts": {
+    "value": "yes",
+    "quote": "Tools that modify files or run commands require explicit permission",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   },
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "A FLOSS terminal-based AI coding assistant powered by Ollama.",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   },
+   "edits-project-files": {
+    "value": "yes",
+    "quote": "File operations (read, edit, create)",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Safe shell command execution",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   },
+   "local-models": {
+    "value": "yes",
+    "quote": "Local inference with Ollama models",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   },
+   "slash-commands": {
+    "value": "yes",
+    "quote": "| `/help` | Show available commands |",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   },
+   "fine-grained-permission-rules": {
+    "value": "yes",
+    "quote": "olc config add allowedTools \"BashTool(npm test)\"",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   },
+   "non-interactive-mode": {
+    "value": "yes",
+    "quote": "| `olc -p \"query\"` | Process query and exit |",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   },
+   "custom-api-endpoints": {
+    "value": "yes",
+    "quote": "olc config set ollamaBaseUrl http://localhost:11434",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   },
+   "context-management": {
+    "value": "yes",
+    "quote": "| `/compact` | Compact conversation |",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   },
+   "codebase-exploration": {
+    "value": "yes",
+    "quote": "Code search and navigation",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   },
+   "git-integration": {
+    "value": "yes",
+    "quote": "Git integration",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   },
+   "usage-cost-display": {
+    "value": "yes",
+    "quote": "| `/cost` | Show token usage |",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "olc config set -g theme dark",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   },
+   "data-privacy-controls": {
+    "value": "yes",
+    "quote": "without sending your code to external servers",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   },
+   "simple-installation-upkeep": {
+    "value": "yes",
+    "quote": "npm install -g olc",
+    "source": "https://github.com/Foadsf/ollama-code/blob/af530315a1d43dc1a748ef7876558e4c5026b5ba/README.md"
+   }
+  }
+ }
+}

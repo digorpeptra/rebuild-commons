@@ -1,0 +1,1295 @@
+{
+ "software": "tmux",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "persistent-sessions",
+   "name": "Persistent sessions",
+   "group": "Sessions"
+  },
+  {
+   "id": "native-windows-support",
+   "name": "Native Windows support",
+   "group": "Platforms"
+  },
+  {
+   "id": "split-panes",
+   "name": "Split panes",
+   "group": "Panes and windows"
+  },
+  {
+   "id": "multiple-windows-or-tabs",
+   "name": "Multiple windows or tabs",
+   "group": "Panes and windows"
+  },
+  {
+   "id": "survives-ssh-disconnects",
+   "name": "Survives SSH disconnects",
+   "group": "Sessions"
+  },
+  {
+   "id": "reads-tmux-config-files",
+   "name": "Reads tmux config files",
+   "group": "tmux compatibility"
+  },
+  {
+   "id": "tmux-compatible-commands",
+   "name": "tmux-compatible commands",
+   "group": "tmux compatibility"
+  },
+  {
+   "id": "tmux-like-key-bindings",
+   "name": "tmux-like key bindings",
+   "group": "tmux compatibility"
+  },
+  {
+   "id": "custom-key-bindings",
+   "name": "Custom key bindings",
+   "group": "Copy and input"
+  },
+  {
+   "id": "mouse-support",
+   "name": "Mouse support",
+   "group": "Copy and input"
+  },
+  {
+   "id": "keyboard-copy-mode",
+   "name": "Keyboard copy mode",
+   "group": "Copy and input"
+  },
+  {
+   "id": "keeps-native-terminal-scrollback",
+   "name": "Keeps native terminal scrollback",
+   "group": "Copy and input"
+  },
+  {
+   "id": "scrollback-search",
+   "name": "Scrollback search",
+   "group": "Copy and input"
+  },
+  {
+   "id": "system-clipboard-integration",
+   "name": "System clipboard integration",
+   "group": "Copy and input"
+  },
+  {
+   "id": "restores-screen-on-reattach",
+   "name": "Restores screen on reattach",
+   "group": "Sessions"
+  },
+  {
+   "id": "restores-sessions-after-reboot",
+   "name": "Restores sessions after reboot",
+   "group": "Sessions"
+  },
+  {
+   "id": "named-sessions",
+   "name": "Named sessions",
+   "group": "Sessions"
+  },
+  {
+   "id": "session-management",
+   "name": "Session management",
+   "group": "Sessions"
+  },
+  {
+   "id": "interactive-session-chooser",
+   "name": "Interactive session chooser",
+   "group": "Sessions"
+  },
+  {
+   "id": "switch-between-sessions",
+   "name": "Switch between sessions",
+   "group": "Sessions"
+  },
+  {
+   "id": "shared-sessions-across-clients",
+   "name": "Shared sessions across clients",
+   "group": "Sessions"
+  },
+  {
+   "id": "share-sessions-with-other-users",
+   "name": "Share sessions with other users",
+   "group": "Sessions"
+  },
+  {
+   "id": "keyboard-pane-navigation",
+   "name": "Keyboard pane navigation",
+   "group": "Panes and windows"
+  },
+  {
+   "id": "resize-or-zoom-panes",
+   "name": "Resize or zoom panes",
+   "group": "Panes and windows"
+  },
+  {
+   "id": "rearrange-panes-or-windows",
+   "name": "Rearrange panes or windows",
+   "group": "Panes and windows"
+  },
+  {
+   "id": "layout-presets",
+   "name": "Layout presets",
+   "group": "Panes and windows"
+  },
+  {
+   "id": "customizable-status-bar",
+   "name": "Customizable status bar",
+   "group": "Panes and windows"
+  },
+  {
+   "id": "configuration-options",
+   "name": "Configuration options",
+   "group": "Setup and scripting"
+  },
+  {
+   "id": "scriptable-command-line-control",
+   "name": "Scriptable command-line control",
+   "group": "Setup and scripting"
+  },
+  {
+   "id": "programmatic-integration-interface",
+   "name": "Programmatic integration interface",
+   "group": "Setup and scripting"
+  },
+  {
+   "id": "event-hooks",
+   "name": "Event hooks",
+   "group": "Setup and scripting"
+  },
+  {
+   "id": "plugin-support",
+   "name": "Plugin support",
+   "group": "Setup and scripting"
+  },
+  {
+   "id": "command-prompt",
+   "name": "Command prompt",
+   "group": "Setup and scripting"
+  },
+  {
+   "id": "export-or-pipe-output",
+   "name": "Export or pipe output",
+   "group": "Setup and scripting"
+  },
+  {
+   "id": "paste-buffers",
+   "name": "Paste buffers",
+   "group": "Copy and input"
+  },
+  {
+   "id": "set-session-startup-options",
+   "name": "Set session startup options",
+   "group": "Setup and scripting"
+  },
+  {
+   "id": "choose-which-shell-runs",
+   "name": "Choose which shell runs",
+   "group": "Setup and scripting"
+  },
+  {
+   "id": "automatic-background-server",
+   "name": "Automatic background server",
+   "group": "Sessions"
+  },
+  {
+   "id": "manual-server-control",
+   "name": "Manual server control",
+   "group": "Setup and scripting"
+  },
+  {
+   "id": "access-protection",
+   "name": "Access protection",
+   "group": "Sessions"
+  },
+  {
+   "id": "agents-can-control-panes",
+   "name": "Agents can control panes",
+   "group": "Agents and extras"
+  },
+  {
+   "id": "agent-launch-support",
+   "name": "Agent launch support",
+   "group": "Agents and extras"
+  },
+  {
+   "id": "activity-notifications",
+   "name": "Activity notifications",
+   "group": "Agents and extras"
+  },
+  {
+   "id": "resumes-past-agent-sessions",
+   "name": "Resumes past agent sessions",
+   "group": "Agents and extras"
+  },
+  {
+   "id": "git-or-github-views",
+   "name": "Git or GitHub views",
+   "group": "Agents and extras"
+  },
+  {
+   "id": "project-file-browsing",
+   "name": "Project file browsing",
+   "group": "Agents and extras"
+  },
+  {
+   "id": "built-in-ssh-tools",
+   "name": "Built-in SSH tools",
+   "group": "Agents and extras"
+  },
+  {
+   "id": "remote-workspace-access",
+   "name": "Remote workspace access",
+   "group": "Agents and extras"
+  },
+  {
+   "id": "shell-integration",
+   "name": "Shell integration",
+   "group": "Setup and scripting"
+  },
+  {
+   "id": "command-line-editing-aids",
+   "name": "Command line editing aids",
+   "group": "Copy and input"
+  },
+  {
+   "id": "runs-inside-existing-terminals",
+   "name": "Runs inside existing terminals",
+   "group": "Platforms"
+  },
+  {
+   "id": "diagnostic-tools",
+   "name": "Diagnostic tools",
+   "group": "Setup and scripting"
+  },
+  {
+   "id": "key-binding-help",
+   "name": "Key binding help",
+   "group": "Copy and input"
+  },
+  {
+   "id": "pane-management-extras",
+   "name": "Pane management extras",
+   "group": "Panes and windows"
+  },
+  {
+   "id": "session-automation-extras",
+   "name": "Session automation extras",
+   "group": "Setup and scripting"
+  },
+  {
+   "id": "international-language-support",
+   "name": "International language support",
+   "group": "Platforms"
+  },
+  {
+   "id": "gpu-rendering",
+   "name": "GPU rendering",
+   "group": "Platforms"
+  },
+  {
+   "id": "resource-monitoring-tools",
+   "name": "Resource monitoring tools",
+   "group": "Agents and extras"
+  }
+ ],
+ "answers": {
+  "psmux/psmux": {
+   "persistent-sessions": {
+    "value": "yes",
+    "quote": "Split panes, multiple windows, session persistence, full mouse support",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "native-windows-support": {
+    "value": "yes",
+    "quote": "psmux is a **native Windows terminal multiplexer** built from the ground up in Rust.",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "Split panes, multiple windows, session persistence",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "multiple-windows-or-tabs": {
+    "value": "yes",
+    "quote": "Split panes, multiple windows, session persistence",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "reads-tmux-config-files": {
+    "value": "yes",
+    "quote": "speaks the tmux command language, reads your `.tmux.conf`, and supports tmux themes",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "tmux-compatible-commands": {
+    "value": "yes",
+    "quote": "90+ tmux-compatible commands (run `psmux list-commands` for the live list)",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "custom-key-bindings": {
+    "value": "yes",
+    "quote": "Default keys and customization",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "mouse-support": {
+    "value": "yes",
+    "quote": "Full mouse support · tmux themes · tmux config",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "keyboard-copy-mode": {
+    "value": "yes",
+    "quote": "140+ format variables, 53 vim copy-mode keys",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "named-sessions": {
+    "value": "yes",
+    "quote": "psmux new-session -s work # Named session",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "session-management": {
+    "value": "yes",
+    "quote": "psmux ls # List sessions",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "interactive-session-chooser": {
+    "value": "yes",
+    "quote": "Live preview pane in choose-tree and choose-session",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "layout-presets": {
+    "value": "yes",
+    "quote": "Multi window and multi pane project sessions, layout presets, bootstrap scripts",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "configuration-options": {
+    "value": "yes",
+    "quote": "Config files, options, environment variables",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "scriptable-command-line-control": {
+    "value": "yes",
+    "quote": "Write one tmux automation script that runs unchanged on Windows (psmux)",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "programmatic-integration-interface": {
+    "value": "yes",
+    "quote": "The `-C` / `-CC` wire protocol for IDE and plugin authors",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "event-hooks": {
+    "value": "yes",
+    "quote": "Commands, hooks, targets, pipe-pane",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "Plugin ecosystem: Catppuccin, Dracula, Nord, and more",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "export-or-pipe-output": {
+    "value": "yes",
+    "quote": "Commands, hooks, targets, pipe-pane",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "choose-which-shell-runs": {
+    "value": "yes",
+    "quote": "Running pwsh, cmd, Git Bash, WSL, and nushell side by side",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "automatic-background-server": {
+    "value": "yes",
+    "quote": "The pre-spawned server behind instant session creation",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "agents-can-control-panes": {
+    "value": "yes",
+    "quote": "teammate agents automatically spawn in separate tmux panes instead of running in-process",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "agent-launch-support": {
+    "value": "yes",
+    "quote": "psmux has first-class support for Claude Code agent teams.",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   },
+   "diagnostic-tools": {
+    "value": "yes",
+    "quote": "Debug logs, crash logs, state files, what to attach to a bug report",
+    "source": "https://github.com/psmux/psmux/blob/71f06996cfe8c66e5cc9c8e3957c3af33a018f86/README.md"
+   }
+  },
+  "neurosnap/zmx": {
+   "persistent-sessions": {
+    "value": "yes",
+    "quote": "Persist terminal shell sessions",
+    "source": "https://github.com/neurosnap/zmx/blob/ee04cbf6b49cddce663feda6709a7afa4ef99b87/README.md"
+   },
+   "keeps-native-terminal-scrollback": {
+    "value": "yes",
+    "quote": "Native terminal scrollback",
+    "source": "https://github.com/neurosnap/zmx/blob/ee04cbf6b49cddce663feda6709a7afa4ef99b87/README.md"
+   },
+   "restores-screen-on-reattach": {
+    "value": "yes",
+    "quote": "Re-attaching to a session restores previous terminal state and output",
+    "source": "https://github.com/neurosnap/zmx/blob/ee04cbf6b49cddce663feda6709a7afa4ef99b87/README.md"
+   },
+   "shared-sessions-across-clients": {
+    "value": "yes",
+    "quote": "Multiple clients can connect to the same session",
+    "source": "https://github.com/neurosnap/zmx/blob/ee04cbf6b49cddce663feda6709a7afa4ef99b87/README.md"
+   },
+   "scriptable-command-line-control": {
+    "value": "yes",
+    "quote": "Send commands to a session without attaching to it",
+    "source": "https://github.com/neurosnap/zmx/blob/ee04cbf6b49cddce663feda6709a7afa4ef99b87/README.md"
+   },
+   "programmatic-integration-interface": {
+    "value": "yes",
+    "quote": "Use `zmx` as a zig package",
+    "source": "https://github.com/neurosnap/zmx/blob/ee04cbf6b49cddce663feda6709a7afa4ef99b87/README.md"
+   },
+   "export-or-pipe-output": {
+    "value": "yes",
+    "quote": "Print scrollback history of a terminal session in plain text",
+    "source": "https://github.com/neurosnap/zmx/blob/ee04cbf6b49cddce663feda6709a7afa4ef99b87/README.md"
+   },
+   "split-panes": {
+    "value": "no",
+    "quote": "This project does **NOT** provide windows, tabs, or splits",
+    "source": "https://github.com/neurosnap/zmx/blob/ee04cbf6b49cddce663feda6709a7afa4ef99b87/README.md",
+    "second_check": true
+   },
+   "multiple-windows-or-tabs": {
+    "value": "no",
+    "quote": "This project does **NOT** provide windows, tabs, or splits",
+    "source": "https://github.com/neurosnap/zmx/blob/ee04cbf6b49cddce663feda6709a7afa4ef99b87/README.md",
+    "second_check": true
+   }
+  },
+  "shell-pool/shpool": {
+   "persistent-sessions": {
+    "value": "yes",
+    "quote": "`shpool` is a service that enables session persistence",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "survives-ssh-disconnects": {
+    "value": "yes",
+    "quote": "so that the session is not lost if the connection drops",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "keeps-native-terminal-scrollback": {
+    "value": "yes",
+    "quote": "`shpool` does not break native scrollback or copy-paste.",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "restores-screen-on-reattach": {
+    "value": "yes",
+    "quote": "On reattach, `shpool` will use this in-memory render to re-draw the screen",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "named-sessions": {
+    "value": "yes",
+    "quote": "creation of named shell sessions owned by `shpool`",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "session-management": {
+    "value": "yes",
+    "quote": "Lists all the current shell sessions.",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "switch-between-sessions": {
+    "value": "yes",
+    "quote": "The main purpose of templates is to support switching multiple sessions at once.",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "configuration-options": {
+    "value": "yes",
+    "quote": "You can customize some of `shpool`s behavior by editing your `~/.config/shpool/config.toml` file.",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "scriptable-command-line-control": {
+    "value": "yes",
+    "quote": "Detach from a one or more sessions without stopping them.",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "programmatic-integration-interface": {
+    "value": "yes",
+    "quote": "Supports a --json flag for a more machine friendly output format.",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "set-session-startup-options": {
+    "value": "yes",
+    "quote": "* the `attach --dir` flag * the `attach --cmd` flag",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "automatic-background-server": {
+    "value": "yes",
+    "quote": "Autodaemonization is enabled by default",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "manual-server-control": {
+    "value": "yes",
+    "quote": "The `daemon` subcommand causes `shpool` to run in daemon mode.",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "shell-integration": {
+    "value": "yes",
+    "quote": "automatically inject a prefix into your prompt to let you know the name of the `shpool` session",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "runs-inside-existing-terminals": {
+    "value": "yes",
+    "quote": "`shpool` just directly sends all shell output back to the user's local terminal.",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "diagnostic-tools": {
+    "value": "yes",
+    "quote": "Dynamically change the logging level of the shpool daemon. This is a diagnostic tool",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "session-automation-extras": {
+    "value": "yes",
+    "quote": "The `--ttl` flag can be used to limit how long the session will last.",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md"
+   },
+   "split-panes": {
+    "value": "no",
+    "quote": "`tmux` and `screen` take over the whole terminal and provide window splitting and tiling features, `shpool` only provides persistent sessions.",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md",
+    "second_check": true
+   },
+   "custom-key-bindings": {
+    "value": "partial",
+    "quote": "for the moment it supports keybinding, but in principle we could add more",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md",
+    "second_check": true
+   },
+   "shared-sessions-across-clients": {
+    "value": "no",
+    "quote": "`shpool` only allows a single client to be connected to a particular session at a time.",
+    "source": "https://github.com/shell-pool/shpool/blob/7fcee3d0ba494c7a1936babe0de7e6059db51b61/README.md",
+    "second_check": true
+   }
+  },
+  "l0ng-ai/tty7": {
+   "persistent-sessions": {
+    "value": "yes",
+    "quote": "quit the app and your shells keep running",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "native-windows-support": {
+    "value": "yes",
+    "quote": "Native builds for macOS, Windows, and Linux",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "tabs & splits · ⌘ P Search Everywhere",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "multiple-windows-or-tabs": {
+    "value": "yes",
+    "quote": "tabs & splits · ⌘ P Search Everywhere",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "scrollback-search": {
+    "value": "yes",
+    "quote": "⌘ F scrollback search",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "restores-screen-on-reattach": {
+    "value": "yes",
+    "quote": "after a reboot, layout, screen, and supported agent conversations come back",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "restores-sessions-after-reboot": {
+    "value": "yes",
+    "quote": "after a reboot, layout, screen, and supported agent conversations come back",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "mouse-support": {
+    "value": "yes",
+    "quote": "multi-line editing · click places the caret",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "configuration-options": {
+    "value": "yes",
+    "quote": "An agent launched through a wrapper script can be mapped to one by name with `agent_commands` in `config.json`.",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "scriptable-command-line-control": {
+    "value": "yes",
+    "quote": "`run` streams a command and exits with its code · `split` · `send`",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "export-or-pipe-output": {
+    "value": "yes",
+    "quote": "`send` · `wait --until free` · `capture`",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "automatic-background-server": {
+    "value": "yes",
+    "quote": "A background server owns your shells and panes — not the window.",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "agents-can-control-panes": {
+    "value": "yes",
+    "quote": "one agent opens a pane for another, hands off a task, waits, and reads the result",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "agent-launch-support": {
+    "value": "yes",
+    "quote": "Every agent on your `PATH` is also a row in Search Everywhere",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "activity-notifications": {
+    "value": "yes",
+    "quote": "status dot · notifications · branch + diff · tray icon when input is needed",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "resumes-past-agent-sessions": {
+    "value": "yes",
+    "quote": "resume after reboot · reopen any past session from Search Everywhere",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "git-or-github-views": {
+    "value": "yes",
+    "quote": "changes and diffs · find in files · GitHub issues and pull requests, read-only",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "project-file-browsing": {
+    "value": "yes",
+    "quote": "process tree and listening ports · file tree · changes and diffs",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "built-in-ssh-tools": {
+    "value": "yes",
+    "quote": "native russh stack: profiles with keychain secrets · SFTP panel · port forwarding · jump hosts",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "remote-workspace-access": {
+    "value": "yes",
+    "quote": "files, repos, panes, and git data stay on the remote machine, over a native SSH stack",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "shell-integration": {
+    "value": "yes",
+    "quote": "injected when a pane starts, nothing to install · prompt marks · working directory · exit codes",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "command-line-editing-aids": {
+    "value": "yes",
+    "quote": "suggestions, completion, highlighting, history search, with no plugin to install",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "international-language-support": {
+    "value": "yes",
+    "quote": "hibernate a tab to free its memory · IME",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "gpu-rendering": {
+    "value": "yes",
+    "quote": "Pure Rust · GPU rendering on Zed's gpui",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   },
+   "resource-monitoring-tools": {
+    "value": "yes",
+    "quote": "⌘ J · process tree and listening ports",
+    "source": "https://github.com/l0ng-ai/tty7/blob/6cc781a926b98346f12bfa75edfc2a1c464763ab/README.md"
+   }
+  },
+  "martanne/abduco": {
+   "persistent-sessions": {
+    "value": "yes",
+    "quote": "programs can be detached - run in the background - and then later reattached",
+    "source": "https://github.com/martanne/abduco/blob/8c32909a159aaa9484c82b71f05b7a73321eb491/README.md"
+   },
+   "named-sessions": {
+    "value": "yes",
+    "quote": "In order to create a new session `abduco` requires a session name",
+    "source": "https://github.com/martanne/abduco/blob/8c32909a159aaa9484c82b71f05b7a73321eb491/README.md"
+   },
+   "session-management": {
+    "value": "yes",
+    "quote": "**session list**, available by executing `abduco` without any arguments",
+    "source": "https://github.com/martanne/abduco/blob/8c32909a159aaa9484c82b71f05b7a73321eb491/README.md"
+   },
+   "shared-sessions-across-clients": {
+    "value": "yes",
+    "quote": "**better resize handling** on shared sessions",
+    "source": "https://github.com/martanne/abduco/blob/8c32909a159aaa9484c82b71f05b7a73321eb491/README.md"
+   },
+   "choose-which-shell-runs": {
+    "value": "yes",
+    "quote": "An arbitrary application can be started as follows",
+    "source": "https://github.com/martanne/abduco/blob/8c32909a159aaa9484c82b71f05b7a73321eb491/README.md"
+   },
+   "access-protection": {
+    "value": "yes",
+    "quote": "made sure that only the owner has access to the respective directory",
+    "source": "https://github.com/martanne/abduco/blob/8c32909a159aaa9484c82b71f05b7a73321eb491/README.md"
+   },
+   "diagnostic-tools": {
+    "value": "yes",
+    "quote": "The protocol content exchanged between client and server can be dumped to temporary files",
+    "source": "https://github.com/martanne/abduco/blob/8c32909a159aaa9484c82b71f05b7a73321eb491/README.md"
+   }
+  },
+  "richardscollin/tmux-rs": {},
+  "osen/vimux": {
+   "native-windows-support": {
+    "value": "yes",
+    "quote": "A tmux clone for Windows.",
+    "source": "https://github.com/osen/vimux/blob/75bb5cf3000e0e84e30cea854f1f08282566a638/README.md"
+   },
+   "multiple-windows-or-tabs": {
+    "value": "yes",
+    "quote": "**ctrl-b c** - Opens a new terminal instance",
+    "source": "https://github.com/osen/vimux/blob/75bb5cf3000e0e84e30cea854f1f08282566a638/README.md"
+   },
+   "runs-inside-existing-terminals": {
+    "value": "yes",
+    "quote": "Great for *ssh* connections or using terminals with no tab support.",
+    "source": "https://github.com/osen/vimux/blob/75bb5cf3000e0e84e30cea854f1f08282566a638/README.md"
+   },
+   "tmux-like-key-bindings": {
+    "value": "partial",
+    "quote": "Based on similar to tmux (but I only have 4 so far ;)",
+    "source": "https://github.com/osen/vimux/blob/75bb5cf3000e0e84e30cea854f1f08282566a638/README.md",
+    "second_check": true
+   }
+  },
+  "dualface/qscreen": {
+   "persistent-sessions": {
+    "value": "yes",
+    "quote": "It keeps shell sessions alive in a background daemon, lets you detach and reattach at any time",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "native-windows-support": {
+    "value": "yes",
+    "quote": "It does not require WSL, Cygwin, or MSYS2.",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "tmux-like-key-bindings": {
+    "value": "yes",
+    "quote": "Inside the session, press `Ctrl+B`, release the keys, then press `d`.",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "restores-screen-on-reattach": {
+    "value": "yes",
+    "quote": "Scrollback replay when reattaching.",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "named-sessions": {
+    "value": "yes",
+    "quote": "qscn new --name work # create and attach with display name work",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "session-management": {
+    "value": "yes",
+    "quote": "Create, list, attach, detach, and kill terminal sessions.",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "interactive-session-chooser": {
+    "value": "yes",
+    "quote": "Built-in session list for switching, creating, renaming, and killing sessions without leaving the attach UI.",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "switch-between-sessions": {
+    "value": "yes",
+    "quote": "switch to the next / previous live session by numeric ID",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "shared-sessions-across-clients": {
+    "value": "yes",
+    "quote": "Multiple clients can attach to the same session; output is broadcast to all attached clients",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "configuration-options": {
+    "value": "yes",
+    "quote": "`QSCREEN_PREFIX` sets a fallback prefix for every command",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "scriptable-command-line-control": {
+    "value": "yes",
+    "quote": "Script-oriented `qscn ls` state labels remain English.",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "programmatic-integration-interface": {
+    "value": "yes",
+    "quote": "Machine clients can request byte-stream attach by sending an attach request",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "set-session-startup-options": {
+    "value": "yes",
+    "quote": "New sessions inherit the directory where `qscn` is run. `qscn new --cwd ` overrides it",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "choose-which-shell-runs": {
+    "value": "yes",
+    "quote": "Use `qscn new --shell cmd --name work` to start `C:\\Windows\\System32\\cmd.exe` for a single session",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "automatic-background-server": {
+    "value": "yes",
+    "quote": "Background daemon starts on demand.",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "manual-server-control": {
+    "value": "yes",
+    "quote": "qscn shutdown # stop daemon and close sessions",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "runs-inside-existing-terminals": {
+    "value": "yes",
+    "quote": "Open a new terminal in the extracted directory and run `qscn` again.",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "key-binding-help": {
+    "value": "yes",
+    "quote": "show the key-binding help screen (Esc or q to close).",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "international-language-support": {
+    "value": "yes",
+    "quote": "Localized CLI and interactive UI in English, Simplified Chinese, Traditional Chinese, Japanese, Spanish, German, and French",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md"
+   },
+   "split-panes": {
+    "value": "no",
+    "quote": "qscreen does not create panes, tiled layouts, or terminal windows",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md",
+    "second_check": true
+   },
+   "multiple-windows-or-tabs": {
+    "value": "no",
+    "quote": "qscreen does not create panes, tiled layouts, or terminal windows",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md",
+    "second_check": true
+   },
+   "tmux-compatible-commands": {
+    "value": "partial",
+    "quote": "provides a small `tmux`-style command set through the `qscn` executable.",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md",
+    "second_check": true
+   },
+   "restores-sessions-after-reboot": {
+    "value": "no",
+    "quote": "do not survive daemon shutdown, daemon termination, or a machine restart.",
+    "source": "https://github.com/dualface/qscreen/blob/3783e78b47875c7714e4b85a2e0c806b27c75a6a/README.md",
+    "second_check": true
+   }
+  },
+  "turin-dev/tmux-windows": {
+   "persistent-sessions": {
+    "value": "yes",
+    "quote": "The server survives detach: `Ctrl-B d` leaves the client and keeps the shells running",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "native-windows-support": {
+    "value": "yes",
+    "quote": "A native Windows terminal multiplexer",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "split active pane left \\| right",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "multiple-windows-or-tabs": {
+    "value": "yes",
+    "quote": "windows (tabs) + status bar (window list + clock)",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "survives-ssh-disconnects": {
+    "value": "yes",
+    "quote": "including across an SSH disconnect",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "tmux-compatible-commands": {
+    "value": "yes",
+    "quote": "the familiar `tmux` name works too — `tmux` and `tmuxw` are the same binary",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "tmux-like-key-bindings": {
+    "value": "yes",
+    "quote": "### Key bindings (prefix = Ctrl-B)",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "custom-key-bindings": {
+    "value": "yes",
+    "quote": "Bindings are configurable — see the config file below.",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "mouse-support": {
+    "value": "yes",
+    "quote": "With `mouse on`, click a pane to select it, drag a divider to resize",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "keyboard-copy-mode": {
+    "value": "yes",
+    "quote": "scrollback + vi-style copy mode + clipboard",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "scrollback-search": {
+    "value": "yes",
+    "quote": "| `/` / `?` | search forward / backward |",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "system-clipboard-integration": {
+    "value": "yes",
+    "quote": "Scroll back through a pane's history and copy text to the Windows clipboard",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "restores-screen-on-reattach": {
+    "value": "yes",
+    "quote": "reconnecting finds your panes and shells exactly as you left them.",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "named-sessions": {
+    "value": "yes",
+    "quote": "tmux new -s work REM start/attach a named session",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "session-management": {
+    "value": "yes",
+    "quote": "tmux ls REM list running sessions (alias: list-sessions)",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "switch-between-sessions": {
+    "value": "yes",
+    "quote": "`switch-client -t ` reconnects an attached client to a different session's server in place",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "keyboard-pane-navigation": {
+    "value": "yes",
+    "quote": "| `Ctrl-B ←↑↓→` | select pane by direction |",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "resize-or-zoom-panes": {
+    "value": "yes",
+    "quote": "| `Ctrl-B z` | zoom / unzoom active pane |",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "rearrange-panes-or-windows": {
+    "value": "yes",
+    "quote": "| `Ctrl-B {` / `}` | swap pane with prev / next |",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "layout-presets": {
+    "value": "yes",
+    "quote": "Layout presets for `select-layout`: `even-horizontal`, `even-vertical`, `main-horizontal`, `main-vertical`, `tiled`",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "customizable-status-bar": {
+    "value": "yes",
+    "quote": "`status-left `, `status-right `.",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "configuration-options": {
+    "value": "yes",
+    "quote": "Options for `set`: `prefix `, `status on|off`, `mouse on|off`",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "scriptable-command-line-control": {
+    "value": "yes",
+    "quote": "tmux send-keys -t work \"make test\" Enter REM type a command into the session",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "command-prompt": {
+    "value": "yes",
+    "quote": "| `Ctrl-B :` | command prompt |",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "export-or-pipe-output": {
+    "value": "yes",
+    "quote": "`pipe-pane [-o] [ ]`",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "paste-buffers": {
+    "value": "yes",
+    "quote": "Paste buffers are a small internal stack (newest on top)",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "set-session-startup-options": {
+    "value": "yes",
+    "quote": "start a session with a given starting directory",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "choose-which-shell-runs": {
+    "value": "yes",
+    "quote": "build\\tmuxw.exe cmd.exe REM a specific command line",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "automatic-background-server": {
+    "value": "yes",
+    "quote": "Running `tmuxw` starts a background **server** (if one isn't already running)",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "manual-server-control": {
+    "value": "yes",
+    "quote": "tmux kill-server REM stop every tmuxw session",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "runs-inside-existing-terminals": {
+    "value": "yes",
+    "quote": "attaches this terminal as a thin **client**.",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "diagnostic-tools": {
+    "value": "yes",
+    "quote": "### Headless self-tests Useful without an interactive terminal",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "pane-management-extras": {
+    "value": "yes",
+    "quote": "| `Ctrl-B !` | break active pane into a new window |",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "session-automation-extras": {
+    "value": "yes",
+    "quote": "`wait-for` (no flag) blocks the *caller* until `wait-for -S ` is run elsewhere",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md"
+   },
+   "event-hooks": {
+    "value": "partial",
+    "quote": "accept and store any event name (matching tmux), but only those four ever fire on their own.",
+    "source": "https://github.com/turin-dev/tmux-windows/blob/bd012345209a50153e5ac66d8e28888ba7b7e095/README.md",
+    "second_check": true
+   }
+  },
+  "bahri-hirfanoglu/wmux": {
+   "persistent-sessions": {
+    "value": "yes",
+    "quote": "Persistent sessions** — shell processes survive terminal closes",
+    "source": "https://github.com/bahri-hirfanoglu/wmux/blob/e7b5c58bb8f3bb7b1dc4ba328019e79cd21c066f/README.md"
+   },
+   "native-windows-support": {
+    "value": "yes",
+    "quote": "Native Windows** — no WSL, no Cygwin, just Windows",
+    "source": "https://github.com/bahri-hirfanoglu/wmux/blob/e7b5c58bb8f3bb7b1dc4ba328019e79cd21c066f/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "Split panes** — horizontal and vertical splits via Windows Terminal",
+    "source": "https://github.com/bahri-hirfanoglu/wmux/blob/e7b5c58bb8f3bb7b1dc4ba328019e79cd21c066f/README.md"
+   },
+   "tmux-like-key-bindings": {
+    "value": "yes",
+    "quote": "`Ctrl+B` prefix, familiar to tmux users",
+    "source": "https://github.com/bahri-hirfanoglu/wmux/blob/e7b5c58bb8f3bb7b1dc4ba328019e79cd21c066f/README.md"
+   },
+   "session-management": {
+    "value": "yes",
+    "quote": "wmux ls # list all sessions",
+    "source": "https://github.com/bahri-hirfanoglu/wmux/blob/e7b5c58bb8f3bb7b1dc4ba328019e79cd21c066f/README.md"
+   },
+   "keyboard-pane-navigation": {
+    "value": "yes",
+    "quote": "switch between panes with keyboard shortcuts",
+    "source": "https://github.com/bahri-hirfanoglu/wmux/blob/e7b5c58bb8f3bb7b1dc4ba328019e79cd21c066f/README.md"
+   },
+   "resize-or-zoom-panes": {
+    "value": "yes",
+    "quote": "resize panes with Alt+Arrow keys",
+    "source": "https://github.com/bahri-hirfanoglu/wmux/blob/e7b5c58bb8f3bb7b1dc4ba328019e79cd21c066f/README.md"
+   },
+   "configuration-options": {
+    "value": "yes",
+    "quote": "TOML configuration** — customize shell and behavior",
+    "source": "https://github.com/bahri-hirfanoglu/wmux/blob/e7b5c58bb8f3bb7b1dc4ba328019e79cd21c066f/README.md"
+   },
+   "scriptable-command-line-control": {
+    "value": "yes",
+    "quote": "# Split the current pane horizontally (top/bottom) wmux split -H",
+    "source": "https://github.com/bahri-hirfanoglu/wmux/blob/e7b5c58bb8f3bb7b1dc4ba328019e79cd21c066f/README.md"
+   },
+   "choose-which-shell-runs": {
+    "value": "yes",
+    "quote": "# Override the default shell default_shell = \"pwsh.exe\"",
+    "source": "https://github.com/bahri-hirfanoglu/wmux/blob/e7b5c58bb8f3bb7b1dc4ba328019e79cd21c066f/README.md"
+   },
+   "automatic-background-server": {
+    "value": "yes",
+    "quote": "Auto-start daemon** — daemon starts automatically when needed",
+    "source": "https://github.com/bahri-hirfanoglu/wmux/blob/e7b5c58bb8f3bb7b1dc4ba328019e79cd21c066f/README.md"
+   },
+   "manual-server-control": {
+    "value": "yes",
+    "quote": "# Manually start the daemon wmux daemon-start",
+    "source": "https://github.com/bahri-hirfanoglu/wmux/blob/e7b5c58bb8f3bb7b1dc4ba328019e79cd21c066f/README.md"
+   },
+   "runs-inside-existing-terminals": {
+    "value": "yes",
+    "quote": "horizontal and vertical splits via Windows Terminal",
+    "source": "https://github.com/bahri-hirfanoglu/wmux/blob/e7b5c58bb8f3bb7b1dc4ba328019e79cd21c066f/README.md"
+   }
+  },
+  "ebonian/winmux": {
+   "persistent-sessions": {
+    "value": "yes",
+    "quote": "your shells survive closing the terminal or an SSH disconnect",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "native-windows-support": {
+    "value": "yes",
+    "quote": "A native [tmux] -style terminal multiplexer for Windows",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "Split pane left/right / top/bottom",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "multiple-windows-or-tabs": {
+    "value": "yes",
+    "quote": "New / next / previous / select window",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "survives-ssh-disconnects": {
+    "value": "yes",
+    "quote": "your shells survive closing the terminal or an SSH disconnect",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "reads-tmux-config-files": {
+    "value": "yes",
+    "quote": "winmux loads `~/.tmux.conf` at server startup",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "tmux-compatible-commands": {
+    "value": "yes",
+    "quote": "`winmux kill-session`, and the rest of the tmux CLI subset work as you'd expect.",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "tmux-like-key-bindings": {
+    "value": "yes",
+    "quote": "The prefix is `Ctrl-b`, exactly like tmux.",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "custom-key-bindings": {
+    "value": "yes",
+    "quote": "Every binding (including the prefix itself) is rebindable.",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "mouse-support": {
+    "value": "yes",
+    "quote": "click to focus, drag borders to resize, wheel to scroll into copy mode",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "keyboard-copy-mode": {
+    "value": "yes",
+    "quote": "Copy mode & paste buffers** — `prefix [`, emacs and vi key tables",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "scrollback-search": {
+    "value": "yes",
+    "quote": "scrollback history, search (`/`, `?`, `C-s`, `C-r`)",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "system-clipboard-integration": {
+    "value": "yes",
+    "quote": "OSC 52 clipboard integration (`set-clipboard`)",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "named-sessions": {
+    "value": "yes",
+    "quote": "`winmux attach -t work`",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "session-management": {
+    "value": "yes",
+    "quote": "`winmux ls`, `winmux attach -t work`, `winmux kill-session`",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "interactive-session-chooser": {
+    "value": "yes",
+    "quote": "`choose-tree` (`prefix w` / `prefix s`) with live preview",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "switch-between-sessions": {
+    "value": "yes",
+    "quote": "choose-tree: this session's windows / all sessions",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "keyboard-pane-navigation": {
+    "value": "yes",
+    "quote": "| arrows | Move focus between panes |",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "resize-or-zoom-panes": {
+    "value": "yes",
+    "quote": "| `z` | Toggle pane zoom |",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "rearrange-panes-or-windows": {
+    "value": "yes",
+    "quote": "`swap-pane` and `swap-window` (including cross-window/session), `rotate-window`",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "layout-presets": {
+    "value": "yes",
+    "quote": "the five tmux layout presets",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "customizable-status-bar": {
+    "value": "yes",
+    "quote": "`status-left`/`status-right`, `window-status-format`, styles, `status-justify`",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "configuration-options": {
+    "value": "yes",
+    "quote": "per-session/per-window option scopes, `@`-user options, and a large option set all work",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "scriptable-command-line-control": {
+    "value": "yes",
+    "quote": "one dispatcher powers keybindings, the `winmux ` CLI, the `prefix :` command prompt",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "command-prompt": {
+    "value": "yes",
+    "quote": "| `:` | Command prompt (`rename-window foo`, `set -g mouse on`, ...) |",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "export-or-pipe-output": {
+    "value": "yes",
+    "quote": "named paste buffers, `copy-pipe`",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "paste-buffers": {
+    "value": "yes",
+    "quote": "linear and rectangle selection, named paste buffers",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "automatic-background-server": {
+    "value": "yes",
+    "quote": "a background server owns all state; clients attach, detach",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "manual-server-control": {
+    "value": "yes",
+    "quote": "`winmux kill-server` before rebuilding release",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "activity-notifications": {
+    "value": "yes",
+    "quote": "alerts (bell/activity/silence monitoring with window flags)",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "runs-inside-existing-terminals": {
+    "value": "yes",
+    "quote": "winmux runs *inside* your existing terminal",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "key-binding-help": {
+    "value": "yes",
+    "quote": "or `prefix :` then `list-keys`",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   },
+   "pane-management-extras": {
+    "value": "yes",
+    "quote": "`break-pane`, `move-window`, `find-window` with regex",
+    "source": "https://github.com/ebonian/winmux/blob/5dc641b63fd0edd0ee3c081aade7a8a282ffc04a/README.md"
+   }
+  }
+ }
+}

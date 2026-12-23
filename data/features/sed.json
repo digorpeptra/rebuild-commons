@@ -1,0 +1,957 @@
+{
+ "software": "sed",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "drop-in-gnu-sed-replacement",
+   "name": "Drop-in GNU sed replacement",
+   "group": "Sed compatibility"
+  },
+  {
+   "id": "all-gnu-sed-commands",
+   "name": "All GNU sed commands",
+   "group": "Sed compatibility"
+  },
+  {
+   "id": "edits-files-in-place",
+   "name": "Edits files in place",
+   "group": "File editing"
+  },
+  {
+   "id": "previews-changes",
+   "name": "Previews changes",
+   "group": "File editing"
+  },
+  {
+   "id": "literal-string-mode",
+   "name": "Literal string mode",
+   "group": "Regex and replacement"
+  },
+  {
+   "id": "javascript-or-python-regex-style",
+   "name": "JavaScript or Python regex style",
+   "group": "Regex and replacement"
+  },
+  {
+   "id": "perl-compatible-regex",
+   "name": "Perl-compatible regex",
+   "group": "Regex and replacement"
+  },
+  {
+   "id": "multiline-matching",
+   "name": "Multiline matching",
+   "group": "Regex and replacement"
+  },
+  {
+   "id": "separate-find-and-replace-arguments",
+   "name": "Separate find and replace arguments",
+   "group": "General use"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Platforms and packaging"
+  },
+  {
+   "id": "identical-output-to-gnu-sed",
+   "name": "Identical output to GNU sed",
+   "group": "Sed compatibility"
+  },
+  {
+   "id": "all-posix-sed-features",
+   "name": "All POSIX sed features",
+   "group": "Sed compatibility"
+  },
+  {
+   "id": "extensions-to-standard-sed",
+   "name": "Extensions to standard sed",
+   "group": "Sed compatibility"
+  },
+  {
+   "id": "posix-regular-expressions",
+   "name": "POSIX regular expressions",
+   "group": "Regex and replacement"
+  },
+  {
+   "id": "numbered-capture-groups",
+   "name": "Numbered capture groups",
+   "group": "Regex and replacement"
+  },
+  {
+   "id": "named-capture-groups",
+   "name": "Named capture groups",
+   "group": "Regex and replacement"
+  },
+  {
+   "id": "optional-backup-files",
+   "name": "Optional backup files",
+   "group": "File editing"
+  },
+  {
+   "id": "replaces-across-a-project",
+   "name": "Replaces across a project",
+   "group": "File editing"
+  },
+  {
+   "id": "edits-files-in-parallel",
+   "name": "Edits files in parallel",
+   "group": "Input and performance"
+  },
+  {
+   "id": "multithreaded-large-file-processing",
+   "name": "Multithreaded large file processing",
+   "group": "Input and performance"
+  },
+  {
+   "id": "runs-complex-sed-scripts",
+   "name": "Runs complex sed scripts",
+   "group": "Scripting"
+  },
+  {
+   "id": "reads-script-files",
+   "name": "Reads script files",
+   "group": "Scripting"
+  },
+  {
+   "id": "multiple-script-expressions",
+   "name": "Multiple script expressions",
+   "group": "Scripting"
+  },
+  {
+   "id": "suppresses-automatic-printing",
+   "name": "Suppresses automatic printing",
+   "group": "Scripting"
+  },
+  {
+   "id": "line-addressing",
+   "name": "Line addressing",
+   "group": "Scripting"
+  },
+  {
+   "id": "case-insensitive-substitution",
+   "name": "Case-insensitive substitution",
+   "group": "Regex and replacement"
+  },
+  {
+   "id": "command-line-text-replacement",
+   "name": "Command line text replacement",
+   "group": "General use"
+  },
+  {
+   "id": "deletes-lines",
+   "name": "Deletes lines",
+   "group": "Scripting"
+  },
+  {
+   "id": "prints-blocks-between-markers",
+   "name": "Prints blocks between markers",
+   "group": "Scripting"
+  },
+  {
+   "id": "streams-input-to-output",
+   "name": "Streams input to output",
+   "group": "Input and performance"
+  },
+  {
+   "id": "low-memory-use",
+   "name": "Low memory use",
+   "group": "Input and performance"
+  },
+  {
+   "id": "reads-only-needed-input",
+   "name": "Reads only needed input",
+   "group": "Input and performance"
+  },
+  {
+   "id": "handles-binary-input",
+   "name": "Handles binary input",
+   "group": "Input and performance"
+  },
+  {
+   "id": "unicode-or-locale-support",
+   "name": "Unicode or locale support",
+   "group": "Regex and replacement"
+  },
+  {
+   "id": "follows-symlinks",
+   "name": "Follows symlinks",
+   "group": "File editing"
+  },
+  {
+   "id": "treats-files-separately",
+   "name": "Treats files separately",
+   "group": "File editing"
+  },
+  {
+   "id": "nul-separated-records",
+   "name": "NUL-separated records",
+   "group": "Input and performance"
+  },
+  {
+   "id": "unbuffered-mode",
+   "name": "Unbuffered mode",
+   "group": "Input and performance"
+  },
+  {
+   "id": "sandbox-mode",
+   "name": "Sandbox mode",
+   "group": "Scripting"
+  },
+  {
+   "id": "file-access-from-scripts",
+   "name": "File access from scripts",
+   "group": "Scripting"
+  },
+  {
+   "id": "runs-shell-commands",
+   "name": "Runs shell commands",
+   "group": "Scripting"
+  },
+  {
+   "id": "addresses-from-file-end",
+   "name": "Addresses from file end",
+   "group": "Scripting"
+  },
+  {
+   "id": "character-code-escapes",
+   "name": "Character code escapes",
+   "group": "Regex and replacement"
+  },
+  {
+   "id": "gnu-exit-status-codes",
+   "name": "GNU exit status codes",
+   "group": "Sed compatibility"
+  },
+  {
+   "id": "gnu-style-option-parsing",
+   "name": "GNU-style option parsing",
+   "group": "Sed compatibility"
+  },
+  {
+   "id": "strict-posix-mode",
+   "name": "Strict POSIX mode",
+   "group": "Sed compatibility"
+  },
+  {
+   "id": "rejects-unsupported-scripts-early",
+   "name": "Rejects unsupported scripts early",
+   "group": "Sed compatibility"
+  },
+  {
+   "id": "reimplements-sed",
+   "name": "Reimplements sed",
+   "group": "Sed compatibility"
+  },
+  {
+   "id": "script-debugging",
+   "name": "Script debugging",
+   "group": "Scripting"
+  },
+  {
+   "id": "configurable-line-wrapping",
+   "name": "Configurable line wrapping",
+   "group": "Scripting"
+  },
+  {
+   "id": "preserves-selinux-contexts",
+   "name": "Preserves SELinux contexts",
+   "group": "File editing"
+  },
+  {
+   "id": "reproduces-glibc-regex-behaviour",
+   "name": "Reproduces glibc regex behaviour",
+   "group": "Regex and replacement"
+  },
+  {
+   "id": "runs-on-unix-like-systems",
+   "name": "Runs on Unix-like systems",
+   "group": "Platforms and packaging"
+  },
+  {
+   "id": "standalone-prebuilt-binary",
+   "name": "Standalone prebuilt binary",
+   "group": "Platforms and packaging"
+  },
+  {
+   "id": "usable-as-a-library",
+   "name": "Usable as a library",
+   "group": "Platforms and packaging"
+  },
+  {
+   "id": "grep-style-searching",
+   "name": "Grep-style searching",
+   "group": "General use"
+  },
+  {
+   "id": "mode-chosen-by-program-name",
+   "name": "Mode chosen by program name",
+   "group": "General use"
+  },
+  {
+   "id": "browser-demo",
+   "name": "Browser demo",
+   "group": "Platforms and packaging"
+  },
+  {
+   "id": "alternative-memory-allocator-option",
+   "name": "Alternative memory allocator option",
+   "group": "Input and performance"
+  }
+ ],
+ "answers": {
+  "chmln/sd": {
+   "edits-files-in-place": {
+    "value": "yes",
+    "quote": "That's it. The file is modified in-place.",
+    "source": "https://github.com/chmln/sd/blob/44febdf86343c653255ae4f20f5e1882dad6be17/README.md"
+   },
+   "previews-changes": {
+    "value": "yes",
+    "quote": "To preview changes:",
+    "source": "https://github.com/chmln/sd/blob/44febdf86343c653255ae4f20f5e1882dad6be17/README.md"
+   },
+   "literal-string-mode": {
+    "value": "yes",
+    "quote": "*String-literal mode.* &nbsp; Non-regex find & replace.",
+    "source": "https://github.com/chmln/sd/blob/44febdf86343c653255ae4f20f5e1882dad6be17/README.md"
+   },
+   "javascript-or-python-regex-style": {
+    "value": "yes",
+    "quote": "`sd` uses regex syntax that you already know from JavaScript and Python.",
+    "source": "https://github.com/chmln/sd/blob/44febdf86343c653255ae4f20f5e1882dad6be17/README.md"
+   },
+   "multiline-matching": {
+    "value": "yes",
+    "quote": "If you need patterns to match **across line boundaries**",
+    "source": "https://github.com/chmln/sd/blob/44febdf86343c653255ae4f20f5e1882dad6be17/README.md"
+   },
+   "separate-find-and-replace-arguments": {
+    "value": "yes",
+    "quote": "Find & replace expressions are split up, which makes them easy to read and write.",
+    "source": "https://github.com/chmln/sd/blob/44febdf86343c653255ae4f20f5e1882dad6be17/README.md"
+   },
+   "numbered-capture-groups": {
+    "value": "yes",
+    "quote": "Indexed capture groups:",
+    "source": "https://github.com/chmln/sd/blob/44febdf86343c653255ae4f20f5e1882dad6be17/README.md"
+   },
+   "named-capture-groups": {
+    "value": "yes",
+    "quote": "Named capture groups:",
+    "source": "https://github.com/chmln/sd/blob/44febdf86343c653255ae4f20f5e1882dad6be17/README.md"
+   },
+   "replaces-across-a-project": {
+    "value": "yes",
+    "quote": "5. **Find & replace across project**",
+    "source": "https://github.com/chmln/sd/blob/44febdf86343c653255ae4f20f5e1882dad6be17/README.md"
+   },
+   "command-line-text-replacement": {
+    "value": "yes",
+    "quote": "`sd` is an intuitive find & replace CLI.",
+    "source": "https://github.com/chmln/sd/blob/44febdf86343c653255ae4f20f5e1882dad6be17/README.md"
+   },
+   "streams-input-to-output": {
+    "value": "yes",
+    "quote": "Streaming output for stdin (results appear before EOF)",
+    "source": "https://github.com/chmln/sd/blob/44febdf86343c653255ae4f20f5e1882dad6be17/README.md"
+   },
+   "low-memory-use": {
+    "value": "yes",
+    "quote": "Low memory usage (only one line in memory at a time)",
+    "source": "https://github.com/chmln/sd/blob/44febdf86343c653255ae4f20f5e1882dad6be17/README.md"
+   }
+  },
+  "uutils/sed": {
+   "all-posix-sed-features": {
+    "value": "yes",
+    "quote": "At this state _sed_ implements all [POSIX features]",
+    "source": "https://github.com/uutils/sed/blob/1ad1dcf37832c9899d5d63296de86510f8c07805/README.md"
+   },
+   "extensions-to-standard-sed": {
+    "value": "yes",
+    "quote": "Rust reimplementation of the [sed utility] with some [GNU sed] ,",
+    "source": "https://github.com/uutils/sed/blob/1ad1dcf37832c9899d5d63296de86510f8c07805/README.md"
+   },
+   "runs-complex-sed-scripts": {
+    "value": "yes",
+    "quote": "can run correctly the three complex scripts of its integration tests",
+    "source": "https://github.com/uutils/sed/blob/1ad1dcf37832c9899d5d63296de86510f8c07805/README.md"
+   },
+   "reimplements-sed": {
+    "value": "yes",
+    "quote": "Rust reimplementation of the [sed utility]",
+    "source": "https://github.com/uutils/sed/blob/1ad1dcf37832c9899d5d63296de86510f8c07805/README.md"
+   },
+   "runs-on-unix-like-systems": {
+    "value": "yes",
+    "quote": "We provide a Linux x86_64 binary archive from the main branch at",
+    "source": "https://github.com/uutils/sed/blob/1ad1dcf37832c9899d5d63296de86510f8c07805/README.md"
+   },
+   "standalone-prebuilt-binary": {
+    "value": "yes",
+    "quote": "We provide a Linux x86_64 binary archive from the main branch at",
+    "source": "https://github.com/uutils/sed/blob/1ad1dcf37832c9899d5d63296de86510f8c07805/README.md"
+   },
+   "browser-demo": {
+    "value": "yes",
+    "quote": "You can also try *sed* on the web",
+    "source": "https://github.com/uutils/sed/blob/1ad1dcf37832c9899d5d63296de86510f8c07805/README.md"
+   },
+   "drop-in-gnu-sed-replacement": {
+    "value": "partial",
+    "quote": "improve GNU _sed_ compatibility, especially on the regular expression front,",
+    "source": "https://github.com/uutils/sed/blob/1ad1dcf37832c9899d5d63296de86510f8c07805/README.md",
+    "second_check": true
+   },
+   "all-gnu-sed-commands": {
+    "value": "partial",
+    "quote": "implement more GNU extensions, and",
+    "source": "https://github.com/uutils/sed/blob/1ad1dcf37832c9899d5d63296de86510f8c07805/README.md",
+    "second_check": true
+   }
+  },
+  "uutils/red": {
+   "all-gnu-sed-commands": {
+    "value": "yes",
+    "quote": "**Full Command Support**: All GNU sed commands",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "edits-files-in-place": {
+    "value": "yes",
+    "quote": "edit files in place (makes backup if SUFFIX supplied)",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "**Cross-Platform**: Runs on Linux, macOS, and Windows",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "extensions-to-standard-sed": {
+    "value": "yes",
+    "quote": "--posix disable all GNU extensions",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "posix-regular-expressions": {
+    "value": "yes",
+    "quote": "use extended regular expressions",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "optional-backup-files": {
+    "value": "yes",
+    "quote": "edit files in place (makes backup if SUFFIX supplied)",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "reads-script-files": {
+    "value": "yes",
+    "quote": "add the contents of script-file to the commands",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "multiple-script-expressions": {
+    "value": "yes",
+    "quote": "red [OPTION]... -e SCRIPT... -f FILE... [FILE]...",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "suppresses-automatic-printing": {
+    "value": "yes",
+    "quote": "suppress automatic printing of pattern space",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "command-line-text-replacement": {
+    "value": "yes",
+    "quote": "Drop-in replacement for GNU sed",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "follows-symlinks": {
+    "value": "yes",
+    "quote": "--follow-symlinks follow symlinks when processing in place",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "treats-files-separately": {
+    "value": "yes",
+    "quote": "consider files as separate rather than continuous",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "nul-separated-records": {
+    "value": "yes",
+    "quote": "use NUL character as line separator",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "unbuffered-mode": {
+    "value": "yes",
+    "quote": "load minimal amounts of data and flush output often",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "sandbox-mode": {
+    "value": "yes",
+    "quote": "--sandbox disable e/r/w commands",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "gnu-style-option-parsing": {
+    "value": "yes",
+    "quote": "-n, --quiet, --silent suppress automatic printing of pattern space",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "strict-posix-mode": {
+    "value": "yes",
+    "quote": "--posix disable all GNU extensions",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "reimplements-sed": {
+    "value": "yes",
+    "quote": "how far one can go in creating a Rust replacement for GNU sed.",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "configurable-line-wrapping": {
+    "value": "yes",
+    "quote": "specify line-wrap length for 'l' command",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "preserves-selinux-contexts": {
+    "value": "yes",
+    "quote": "Preserves SELinux contexts during in-place editing (Linux)",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "runs-on-unix-like-systems": {
+    "value": "yes",
+    "quote": "**Cross-Platform**: Runs on Linux, macOS, and Windows",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "standalone-prebuilt-binary": {
+    "value": "yes",
+    "quote": "Pre-built binaries are available on the [Releases] page:",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md"
+   },
+   "drop-in-gnu-sed-replacement": {
+    "value": "partial",
+    "quote": "An experimental drop-in replacement for GNU sed, written in Rust.",
+    "source": "https://github.com/uutils/red/blob/f18ab518e41e98ab0d2ad72e54a342ddb7b1ca43/README.md",
+    "second_check": true
+   }
+  },
+  "mritunjaysharma394/sedpy": {
+   "edits-files-in-place": {
+    "value": "yes",
+    "quote": "change the '4' to '6' without opening the `test.txt` file.",
+    "source": "https://github.com/mritunjaysharma394/sedpy/blob/007288e63059adb44a868e9364f6e37b62b8f2a4/README.md"
+   },
+   "separate-find-and-replace-arguments": {
+    "value": "yes",
+    "quote": "sedpy \"initial string\" \"string to replace it\" \"path to the file where changes have to be made\"",
+    "source": "https://github.com/mritunjaysharma394/sedpy/blob/007288e63059adb44a868e9364f6e37b62b8f2a4/README.md"
+   },
+   "command-line-text-replacement": {
+    "value": "yes",
+    "quote": "This should successfully install the `sedpy` cli package.",
+    "source": "https://github.com/mritunjaysharma394/sedpy/blob/007288e63059adb44a868e9364f6e37b62b8f2a4/README.md"
+   },
+   "reimplements-sed": {
+    "value": "partial",
+    "quote": "The `sedpy` project initially supports only stream text replacement (supports regex).",
+    "source": "https://github.com/mritunjaysharma394/sedpy/blob/007288e63059adb44a868e9364f6e37b62b8f2a4/README.md",
+    "second_check": true
+   }
+  },
+  "quinnjr/sed-rs": {
+   "drop-in-gnu-sed-replacement": {
+    "value": "yes",
+    "quote": "**A GNU-compatible `sed` written in Rust — drop-in CLI and embeddable library.**",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "edits-files-in-place": {
+    "value": "yes",
+    "quote": "| `-i[SUFFIX]`, `--in-place[=SUFFIX]` | Edit files in place; with `SUFFIX`, keep a backup |",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "multiline-matching": {
+    "value": "yes",
+    "quote": "append `I` to ignore case, `M` for multi-line mode (GNU)",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "extensions-to-standard-sed": {
+    "value": "yes",
+    "quote": "| `first~step` | every `step`-th line starting at `first` (GNU extension) |",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "numbered-capture-groups": {
+    "value": "yes",
+    "quote": "Backreferences in the *replacement* text — `\\1`, `&` — work as usual.",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "optional-backup-files": {
+    "value": "yes",
+    "quote": "the optional backup suffix attaches directly to the flag — `-i.bak` or `--in-place=.bak`.",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "reads-script-files": {
+    "value": "yes",
+    "quote": "| `-f FILE`, `--file=FILE` | Read script from a file (repeatable; `-` reads standard input) |",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "multiple-script-expressions": {
+    "value": "yes",
+    "quote": "| `-e SCRIPT`, `--expression=SCRIPT` | Add a script expression (repeatable) |",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "suppresses-automatic-printing": {
+    "value": "yes",
+    "quote": "| `-n`, `--quiet`, `--silent` | Suppress automatic printing;",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "line-addressing": {
+    "value": "yes",
+    "quote": "| `addr1,addr2` | the inclusive range from `addr1` to `addr2` |",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "case-insensitive-substitution": {
+    "value": "yes",
+    "quote": "# case-insensitive, print only the changed line",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "command-line-text-replacement": {
+    "value": "yes",
+    "quote": "# substitution (first match per line, or /g for all)",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "deletes-lines": {
+    "value": "yes",
+    "quote": "sed '2d' file.txt # drop line 2",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "prints-blocks-between-markers": {
+    "value": "yes",
+    "quote": "sed -n '/BEGIN/,/END/p' file.txt # print a block between markers",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "streams-input-to-output": {
+    "value": "yes",
+    "quote": "// Streaming: read from any Read, write to any Write — never buffers the whole input.",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "handles-binary-input": {
+    "value": "yes",
+    "quote": "Input is processed as bytes, so files that aren't UTF-8 (or aren't text at all) go through unchanged",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "follows-symlinks": {
+    "value": "yes",
+    "quote": "| `--follow-symlinks` | With `-i`, edit the file a symlink points to",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "treats-files-separately": {
+    "value": "yes",
+    "quote": "| `-s`, `--separate` | Treat input files as separate streams rather than one |",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "nul-separated-records": {
+    "value": "yes",
+    "quote": "| `-z`, `--null-data`, `--zero-terminated` | Use NUL (`\\0`) as the line separator |",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "unbuffered-mode": {
+    "value": "yes",
+    "quote": "| `-u`, `--unbuffered` | Flush output after every line",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "sandbox-mode": {
+    "value": "yes",
+    "quote": "| `--sandbox` | Reject the `e`, `r`, `w` commands and the `e`/`w` flags of `s` |",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "file-access-from-scripts": {
+    "value": "yes",
+    "quote": "read or write files (`r`, `R`, `w`, `W`)",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "`e command` runs `command` via `sh -c` and writes its output to the stream",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "character-code-escapes": {
+    "value": "yes",
+    "quote": "GNU's `\\xHH` (hex), `\\oNNN` (octal), and `\\dNNN` (decimal) character escapes are interpreted",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "gnu-exit-status-codes": {
+    "value": "yes",
+    "quote": "| `4` | An I/O error at run time, or a branch to an undefined label |",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "gnu-style-option-parsing": {
+    "value": "yes",
+    "quote": "Options work the way GNU `getopt` handles them: short flags cluster",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "rejects-unsupported-scripts-early": {
+    "value": "yes",
+    "quote": "`Sed::new` parses and compiles the script eagerly, so a malformed script fails fast.",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "reimplements-sed": {
+    "value": "yes",
+    "quote": "`sed-rs` speaks fluent GNU [`sed`] — the same flags, the same scripting language",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "configurable-line-wrapping": {
+    "value": "yes",
+    "quote": "| `-l N`, `--line-length=N` | Wrap `l` output at `N` columns",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "usable-as-a-library": {
+    "value": "yes",
+    "quote": "The same engine that powers the CLI is exported as `sed_rs`",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md"
+   },
+   "identical-output-to-gnu-sed": {
+    "value": "partial",
+    "quote": "which is where the remaining divergences from GNU `sed` come from",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md",
+    "second_check": true
+   },
+   "posix-regular-expressions": {
+    "value": "partial",
+    "quote": "**A match is the first one found, not the longest.** POSIX (and GNU `sed`) take the longest match",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md",
+    "second_check": true
+   },
+   "strict-posix-mode": {
+    "value": "partial",
+    "quote": "**`--posix` only changes conflicting behaviour.** GNU extensions",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md",
+    "second_check": true
+   },
+   "script-debugging": {
+    "value": "no",
+    "quote": "**No `--debug`.** GNU's `--debug` option is not implemented.",
+    "source": "https://github.com/quinnjr/sed-rs/blob/4c88f55e086ba2fd9ecffb20a27d25437f6dc0e0/README.md",
+    "second_check": true
+   }
+  },
+  "small-gear-lab/ripgsed": {
+   "edits-files-in-place": {
+    "value": "yes",
+    "quote": "with `-s` and `-i` too (each file is a stream of its own, and the files are edited on several threads).",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "perl-compatible-regex": {
+    "value": "yes",
+    "quote": "The regular expressions of the script, in addresses and in `s`, are PCRE2 ones.",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "multiline-matching": {
+    "value": "yes",
+    "quote": "The commands, the flags `I` and `M`, the replacement",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "extensions-to-standard-sed": {
+    "value": "yes",
+    "quote": "**Addresses counted from the end**: `ripgsed '$,-9!d'` keeps the last 10 lines",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "posix-regular-expressions": {
+    "value": "yes",
+    "quote": "its own regular expression engine (BRE, ERE, `--posix`)",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "numbered-capture-groups": {
+    "value": "yes",
+    "quote": "the replacement (`\\1`, `&`, `\\U`) and the empty regexp are sed's.",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "optional-backup-files": {
+    "value": "yes",
+    "quote": "| `-i.bak '1d;$d'` (4 files) |",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "edits-files-in-parallel": {
+    "value": "yes",
+    "quote": "each file is a stream of its own, and the files are edited on several threads",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "multithreaded-large-file-processing": {
+    "value": "yes",
+    "quote": "scripts proven record-local by static analysis run in parallel on large regular files",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "runs-complex-sed-scripts": {
+    "value": "yes",
+    "quote": "a script that reads other records (`n`, `N`, `D`), uses the hold space",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "suppresses-automatic-printing": {
+    "value": "yes",
+    "quote": "`sed -n '1,10p'` stops after ten lines",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "line-addressing": {
+    "value": "yes",
+    "quote": "`sed -n '1,10p'` stops after ten lines",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "command-line-text-replacement": {
+    "value": "yes",
+    "quote": "`ripgsed -P 's/(\\d+)(?=px)/ /g'`",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "deletes-lines": {
+    "value": "yes",
+    "quote": "`ripgsed '$,-9!d'` keeps the last 10 lines",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "streams-input-to-output": {
+    "value": "yes",
+    "quote": "**Input** is searched as it is read: a pipe as it arrives",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "reads-only-needed-input": {
+    "value": "yes",
+    "quote": "**Reads only what a script needs**: `sed -n '$p' file` reads the end of the file",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "unicode-or-locale-support": {
+    "value": "yes",
+    "quote": "the C locale and every locale of the C library (UTF-8, EUC-JP, Shift_JIS",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "treats-files-separately": {
+    "value": "yes",
+    "quote": "`-i`, `-z`, `-s`, `--debug`",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "nul-separated-records": {
+    "value": "yes",
+    "quote": "`-i`, `-z`, `-s`, `--debug`",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "file-access-from-scripts": {
+    "value": "yes",
+    "quote": "`-s`, `--debug`, `w`/`r`/`R`/`W`",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "or reads files or runs commands (`r`, `R`, `e`) runs sequentially.",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "addresses-from-file-end": {
+    "value": "yes",
+    "quote": "**Addresses counted from the end**: `ripgsed '$,-9!d'` keeps the last 10 lines",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "strict-posix-mode": {
+    "value": "yes",
+    "quote": "`--posix` turns the GNU extensions off",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "reimplements-sed": {
+    "value": "yes",
+    "quote": "A fast GNU sed 4.9 in Rust, as a command and as a library.",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "script-debugging": {
+    "value": "yes",
+    "quote": "`-i`, `-z`, `-s`, `--debug`",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "reproduces-glibc-regex-behaviour": {
+    "value": "yes",
+    "quote": "`--glibc-compat` (or `RIPGSED_GLIBC_COMPAT=1`) reproduces GNU sed's result",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "runs-on-unix-like-systems": {
+    "value": "yes",
+    "quote": "It is developed and tested on Linux (Ubuntu, glibc), where the compatibility with GNU sed 4.9 is verified.",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "usable-as-a-library": {
+    "value": "yes",
+    "quote": "**A Rust library** with the same sed language, and a builder for scripts.",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "grep-style-searching": {
+    "value": "yes",
+    "quote": "**A grep**, when it runs as `grep`, `egrep` or `fgrep` (or with `--grep`)",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "mode-chosen-by-program-name": {
+    "value": "yes",
+    "quote": "The program takes its mode from the name it runs under",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md"
+   },
+   "drop-in-gnu-sed-replacement": {
+    "value": "partial",
+    "quote": "**Status: experimental (0.x).** The aim is a drop-in replacement for GNU sed",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md",
+    "second_check": true
+   },
+   "identical-output-to-gnu-sed": {
+    "value": "partial",
+    "quote": "Random differential tests of regular expressions and of whole scripts agree with GNU sed in about 99.9% of the cases.",
+    "source": "https://github.com/small-gear-lab/ripgsed/blob/b9aaeefb2fe4e3a6ec9b961b39e4577bc58623d8/README.md",
+    "second_check": true
+   }
+  },
+  "jasisz/sedes": {
+   "numbered-capture-groups": {
+    "value": "yes",
+    "quote": "./target/release/sedes -n 's/a\\(b*\\)c/\\1/p' file",
+    "source": "https://github.com/jasisz/sedes/blob/47d38a1a2a45f108c285f867087266361c4893a5/README.md"
+   },
+   "suppresses-automatic-printing": {
+    "value": "yes",
+    "quote": "./target/release/sedes -n 's/a\\(b*\\)c/\\1/p' file",
+    "source": "https://github.com/jasisz/sedes/blob/47d38a1a2a45f108c285f867087266361c4893a5/README.md"
+   },
+   "command-line-text-replacement": {
+    "value": "yes",
+    "quote": "./target/release/sedes -n 's/a\\(b*\\)c/\\1/p' file",
+    "source": "https://github.com/jasisz/sedes/blob/47d38a1a2a45f108c285f867087266361c4893a5/README.md"
+   },
+   "rejects-unsupported-scripts-early": {
+    "value": "yes",
+    "quote": "or it refuses the script before reading any input",
+    "source": "https://github.com/jasisz/sedes/blob/47d38a1a2a45f108c285f867087266361c4893a5/README.md"
+   },
+   "reimplements-sed": {
+    "value": "yes",
+    "quote": "**sedes** is a fast sed in Rust.",
+    "source": "https://github.com/jasisz/sedes/blob/47d38a1a2a45f108c285f867087266361c4893a5/README.md"
+   },
+   "alternative-memory-allocator-option": {
+    "value": "yes",
+    "quote": "`--features mi` uses mimalloc",
+    "source": "https://github.com/jasisz/sedes/blob/47d38a1a2a45f108c285f867087266361c4893a5/README.md"
+   },
+   "drop-in-gnu-sed-replacement": {
+    "value": "partial",
+    "quote": "What it cannot do exactly, it refuses: exit status 1, `sedes: refused: ` on stderr",
+    "source": "https://github.com/jasisz/sedes/blob/47d38a1a2a45f108c285f867087266361c4893a5/README.md",
+    "second_check": true
+   },
+   "edits-files-in-place": {
+    "value": "no",
+    "quote": "Refused today, among others: `-i`, `R`",
+    "source": "https://github.com/jasisz/sedes/blob/47d38a1a2a45f108c285f867087266361c4893a5/README.md",
+    "second_check": true
+   },
+   "unicode-or-locale-support": {
+    "value": "no",
+    "quote": "Locales other than C are not supported.",
+    "source": "https://github.com/jasisz/sedes/blob/47d38a1a2a45f108c285f867087266361c4893a5/README.md",
+    "second_check": true
+   },
+   "file-access-from-scripts": {
+    "value": "partial",
+    "quote": "stdout, the files written by `w` and the exit status are those of GNU sed 4.10",
+    "source": "https://github.com/jasisz/sedes/blob/47d38a1a2a45f108c285f867087266361c4893a5/README.md",
+    "second_check": true
+   },
+   "character-code-escapes": {
+    "value": "no",
+    "quote": "Refused today, among others: `-i`, `R`, the escapes `\\d \\o \\x \\c`",
+    "source": "https://github.com/jasisz/sedes/blob/47d38a1a2a45f108c285f867087266361c4893a5/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

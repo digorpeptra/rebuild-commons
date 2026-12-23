@@ -1,0 +1,1314 @@
+{
+ "software": "Telegram",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "one-to-one-messaging",
+   "name": "One-to-one messaging",
+   "group": "Messaging"
+  },
+  {
+   "id": "message-replies",
+   "name": "Message replies",
+   "group": "Messaging"
+  },
+  {
+   "id": "message-reactions",
+   "name": "Message reactions",
+   "group": "Messaging"
+  },
+  {
+   "id": "rich-text-formatting",
+   "name": "Rich text formatting",
+   "group": "Messaging"
+  },
+  {
+   "id": "link-previews",
+   "name": "Link previews",
+   "group": "Messaging"
+  },
+  {
+   "id": "read-status-indicators",
+   "name": "Read status indicators",
+   "group": "Messaging"
+  },
+  {
+   "id": "scheduled-messages",
+   "name": "Scheduled messages",
+   "group": "Messaging"
+  },
+  {
+   "id": "recalling-sent-messages",
+   "name": "Recalling sent messages",
+   "group": "Messaging"
+  },
+  {
+   "id": "message-forwarding",
+   "name": "Message forwarding",
+   "group": "Messaging"
+  },
+  {
+   "id": "message-search",
+   "name": "Message search",
+   "group": "Messaging"
+  },
+  {
+   "id": "chat-organization-tools",
+   "name": "Chat organization tools",
+   "group": "Messaging"
+  },
+  {
+   "id": "multi-device-sync",
+   "name": "Multi-device sync",
+   "group": "Messaging"
+  },
+  {
+   "id": "push-notifications",
+   "name": "Push notifications",
+   "group": "Messaging"
+  },
+  {
+   "id": "file-sharing",
+   "name": "File sharing",
+   "group": "Media and calls"
+  },
+  {
+   "id": "photo-sharing",
+   "name": "Photo sharing",
+   "group": "Media and calls"
+  },
+  {
+   "id": "built-in-media-player",
+   "name": "Built-in media player",
+   "group": "Media and calls"
+  },
+  {
+   "id": "stickers",
+   "name": "Stickers",
+   "group": "Media and calls"
+  },
+  {
+   "id": "voice-messages",
+   "name": "Voice messages",
+   "group": "Media and calls"
+  },
+  {
+   "id": "location-sharing",
+   "name": "Location sharing",
+   "group": "Media and calls"
+  },
+  {
+   "id": "voice-calls",
+   "name": "Voice calls",
+   "group": "Media and calls"
+  },
+  {
+   "id": "video-calls",
+   "name": "Video calls",
+   "group": "Media and calls"
+  },
+  {
+   "id": "group-calls",
+   "name": "Group calls",
+   "group": "Media and calls"
+  },
+  {
+   "id": "end-to-end-encryption",
+   "name": "End-to-end encryption",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "quantum-resistant-encryption",
+   "name": "Quantum-resistant encryption",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "hides-message-metadata",
+   "name": "Hides message metadata",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "no-user-identifier-needed",
+   "name": "No user identifier needed",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "privacy-by-default",
+   "name": "Privacy by default",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "local-data-protection",
+   "name": "Local data protection",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "contact-identity-verification",
+   "name": "Contact identity verification",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "user-blocking",
+   "name": "User blocking",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "account-session-controls",
+   "name": "Account session controls",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "verifiable-app-downloads",
+   "name": "Verifiable app downloads",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "uses-your-telegram-account",
+   "name": "Uses your Telegram account",
+   "group": "Accounts and contacts"
+  },
+  {
+   "id": "password-or-qr-sign-in",
+   "name": "Password or QR sign-in",
+   "group": "Accounts and contacts"
+  },
+  {
+   "id": "nostr-network",
+   "name": "Nostr network",
+   "group": "Accounts and contacts"
+  },
+  {
+   "id": "multiple-accounts",
+   "name": "Multiple accounts",
+   "group": "Accounts and contacts"
+  },
+  {
+   "id": "contact-list",
+   "name": "Contact list",
+   "group": "Accounts and contacts"
+  },
+  {
+   "id": "custom-user-profiles",
+   "name": "Custom user profiles",
+   "group": "Accounts and contacts"
+  },
+  {
+   "id": "invite-links",
+   "name": "Invite links",
+   "group": "Accounts and contacts"
+  },
+  {
+   "id": "group-chats",
+   "name": "Group chats",
+   "group": "Groups and community"
+  },
+  {
+   "id": "broadcast-channels",
+   "name": "Broadcast channels",
+   "group": "Groups and community"
+  },
+  {
+   "id": "public-group-directory",
+   "name": "Public group directory",
+   "group": "Groups and community"
+  },
+  {
+   "id": "group-moderation-tools",
+   "name": "Group moderation tools",
+   "group": "Groups and community"
+  },
+  {
+   "id": "polls",
+   "name": "Polls",
+   "group": "Groups and community"
+  },
+  {
+   "id": "chat-bots",
+   "name": "Chat bots",
+   "group": "Groups and community"
+  },
+  {
+   "id": "ai-assistant",
+   "name": "AI assistant",
+   "group": "Groups and community"
+  },
+  {
+   "id": "third-party-integrations",
+   "name": "Third-party integrations",
+   "group": "Groups and community"
+  },
+  {
+   "id": "support-contact-in-app",
+   "name": "Support contact in-app",
+   "group": "Groups and community"
+  },
+  {
+   "id": "android-app",
+   "name": "Android app",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "ios-app",
+   "name": "iOS app",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "web-app",
+   "name": "Web app",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "downloads-outside-main-stores",
+   "name": "Downloads outside main stores",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "beta-or-update-channel",
+   "name": "Beta or update channel",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "customizable-appearance",
+   "name": "Customizable appearance",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "translated-interface",
+   "name": "Translated interface",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "self-hosted-server",
+   "name": "Self-hosted server",
+   "group": "Servers and developers"
+  },
+  {
+   "id": "telegram-compatible-server",
+   "name": "Telegram-compatible server",
+   "group": "Servers and developers"
+  },
+  {
+   "id": "server-administration-tools",
+   "name": "Server administration tools",
+   "group": "Servers and developers"
+  },
+  {
+   "id": "flexible-server-backends",
+   "name": "Flexible server backends",
+   "group": "Servers and developers"
+  }
+ ],
+ "answers": {
+  "signalapp/Signal-Android": {
+   "one-to-one-messaging": {
+    "value": "yes",
+    "quote": "Send and receive high-fidelity messages, participate in HD voice/video calls",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   },
+   "voice-calls": {
+    "value": "yes",
+    "quote": "participate in HD voice/video calls",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   },
+   "video-calls": {
+    "value": "yes",
+    "quote": "participate in HD voice/video calls",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   },
+   "privacy-by-default": {
+    "value": "yes",
+    "quote": "Signal’s advanced privacy-preserving technology is always enabled",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "Signal Android Beta releases",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   },
+   "ios-app": {
+    "value": "yes",
+    "quote": "Also available on [iOS] and [Desktop]",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Also available on [iOS] and [Desktop]",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   },
+   "downloads-outside-main-stores": {
+    "value": "yes",
+    "quote": "Currently available on the [Play Store] and [signal.org]",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   },
+   "beta-or-update-channel": {
+    "value": "yes",
+    "quote": "You can subscribe to Signal Android Beta releases here",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "Interested in helping translate Signal? Contribute here",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   }
+  },
+  "simplex-chat/simplex-chat": {
+   "one-to-one-messaging": {
+    "value": "yes",
+    "quote": "to make a connection and start messaging",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "multi-device-sync": {
+    "value": "yes",
+    "quote": "link mobile and desktop apps via quantum resistant protocol",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "file-sharing": {
+    "value": "yes",
+    "quote": "v5.0 released with videos and files up to 1gb",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "voice-calls": {
+    "value": "yes",
+    "quote": "v6.1 released with better calls and user experience",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "end-to-end-encryption": {
+    "value": "yes",
+    "quote": "Double ratchet end-to-end encryption, with additional encryption layer",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "hides-message-metadata": {
+    "value": "yes",
+    "quote": "Protects your messages and metadata - who you talk to and when",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "no-user-identifier-needed": {
+    "value": "yes",
+    "quote": "SimpleX has no identifiers assigned to the users",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "privacy-by-default": {
+    "value": "yes",
+    "quote": "the first messaging platform that has no user identifiers of any kind - 100% private by design",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "contact-identity-verification": {
+    "value": "yes",
+    "quote": "After you connect, you can [verify connection security code]",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "verifiable-app-downloads": {
+    "value": "yes",
+    "quote": "The SHA-256 hash of the downloaded binary will be compared by the install script",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "invite-links": {
+    "value": "yes",
+    "quote": "you cannot be contacted unless you share a one-time invitation link",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "group-chats": {
+    "value": "yes",
+    "quote": "You can find the groups created by users in [SimpleX Directory]",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "broadcast-channels": {
+    "value": "yes",
+    "quote": "SimpleX Channels, SimpleX Network Consortium and Community Crowdfunding",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "public-group-directory": {
+    "value": "yes",
+    "quote": "allows to add your own groups and communities to the directory",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "group-moderation-tools": {
+    "value": "yes",
+    "quote": "welcome your contacts, review members to protect groups",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "chat-bots": {
+    "value": "yes",
+    "quote": "[develop a chat bot] for SimpleX Chat!",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "for developers who build on SimpleX platform: - chat bots and automations - integrations with other apps",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "support-contact-in-app": {
+    "value": "yes",
+    "quote": "You can connect to the team via the \"Ask SimpleX Team\" contact",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "Mobile apps for Android ([Google Play] , [APK] ) and [iOS]",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "ios-app": {
+    "value": "yes",
+    "quote": "Mobile apps for Android ([Google Play] , [APK] ) and [iOS]",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "link mobile and desktop apps via quantum resistant protocol",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "downloads-outside-main-stores": {
+    "value": "yes",
+    "quote": "Mobile apps for Android ([Google Play] , [APK] )",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "beta-or-update-channel": {
+    "value": "yes",
+    "quote": "[TestFlight preview for iOS] with the new features 1-2 weeks earlier",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "v5.8 released with IP address protection and chat themes",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "SimpleX Chat apps, website and documents are translated to many other languages",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "You can use SimpleX with your own servers",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   }
+  },
+  "HuLaSpark/HuLa": {
+   "group-chats": {
+    "value": "yes",
+    "quote": "使用 HuLa 移动端扫码加入下方 Issues 群",
+    "source": "https://github.com/HuLaSpark/HuLa/blob/db1f5b8076721b9f5a32077c18b407d251ed9c32/README.md"
+   },
+   "ai-assistant": {
+    "value": "yes",
+    "quote": "在 HuLa AI 聊天里用一个 Key 体验多家模型",
+    "source": "https://github.com/HuLaSpark/HuLa/blob/db1f5b8076721b9f5a32077c18b407d251ed9c32/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "| Android | Android 12+ (SDK30+) |",
+    "source": "https://github.com/HuLaSpark/HuLa/blob/db1f5b8076721b9f5a32077c18b407d251ed9c32/README.md"
+   },
+   "ios-app": {
+    "value": "yes",
+    "quote": "iOS 9.0+ (iOS26 真机已支持",
+    "source": "https://github.com/HuLaSpark/HuLa/blob/db1f5b8076721b9f5a32077c18b407d251ed9c32/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "| Windows | Windows 10, Windows 11 |",
+    "source": "https://github.com/HuLaSpark/HuLa/blob/db1f5b8076721b9f5a32077c18b407d251ed9c32/README.md"
+   },
+   "downloads-outside-main-stores": {
+    "value": "yes",
+    "quote": "网页上下载安装包会提示安装包已损坏",
+    "source": "https://github.com/HuLaSpark/HuLa/blob/db1f5b8076721b9f5a32077c18b407d251ed9c32/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "☕️ 服务端： GitHub / Gitee",
+    "source": "https://github.com/HuLaSpark/HuLa/blob/db1f5b8076721b9f5a32077c18b407d251ed9c32/README.md"
+   },
+   "web-app": {
+    "value": "no",
+    "quote": "| Web | ⚠️暂不支持(需要自定义移除对桌面功能) |",
+    "source": "https://github.com/HuLaSpark/HuLa/blob/db1f5b8076721b9f5a32077c18b407d251ed9c32/README.md",
+    "second_check": true
+   }
+  },
+  "TGX-Android/Telegram-X": {
+   "uses-your-telegram-account": {
+    "value": "yes",
+    "quote": "official alternative Android client for the Telegram messenger, based on the [Telegram API]",
+    "source": "https://github.com/TGX-Android/Telegram-X/blob/ec7971cf821afc81822eb6e1bfb8d2e668f44e8a/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "official alternative Android client for the Telegram messenger",
+    "source": "https://github.com/TGX-Android/Telegram-X/blob/ec7971cf821afc81822eb6e1bfb8d2e668f44e8a/README.md"
+   },
+   "downloads-outside-main-stores": {
+    "value": "yes",
+    "quote": "[APKs and Build Info]",
+    "source": "https://github.com/TGX-Android/Telegram-X/blob/ec7971cf821afc81822eb6e1bfb8d2e668f44e8a/README.md"
+   },
+   "beta-or-update-channel": {
+    "value": "yes",
+    "quote": "[**Telegram X** on Google Play] ([subscribe to beta] )",
+    "source": "https://github.com/TGX-Android/Telegram-X/blob/ec7971cf821afc81822eb6e1bfb8d2e668f44e8a/README.md"
+   },
+   "verifiable-app-downloads": {
+    "value": "yes",
+    "quote": "In order to verify that there is no additional source code injected inside official APKs",
+    "source": "https://github.com/TGX-Android/Telegram-X/blob/ec7971cf821afc81822eb6e1bfb8d2e668f44e8a/README.md"
+   }
+  },
+  "teamgram/teamgram-server": {
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Compatible with Telegram clients; supports self-hosted deployment.",
+    "source": "https://github.com/teamgram/teamgram-server/blob/8adf26bc071159c12a62c22ad49625a73e922e79/README.md"
+   },
+   "telegram-compatible-server": {
+    "value": "yes",
+    "quote": "Unofficial open-source [MTProto] server implementation in Go. Compatible with Telegram clients",
+    "source": "https://github.com/teamgram/teamgram-server/blob/8adf26bc071159c12a62c22ad49625a73e922e79/README.md"
+   },
+   "one-to-one-messaging": {
+    "value": "yes",
+    "quote": "**Core features** - **private chat**",
+    "source": "https://github.com/teamgram/teamgram-server/blob/8adf26bc071159c12a62c22ad49625a73e922e79/README.md"
+   },
+   "group-chats": {
+    "value": "yes",
+    "quote": "- **basic group**",
+    "source": "https://github.com/teamgram/teamgram-server/blob/8adf26bc071159c12a62c22ad49625a73e922e79/README.md"
+   },
+   "contact-list": {
+    "value": "yes",
+    "quote": "- **contacts**",
+    "source": "https://github.com/teamgram/teamgram-server/blob/8adf26bc071159c12a62c22ad49625a73e922e79/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "| Android | [https://github.com/teamgram/teamgram-android] | [teamgram-android] |",
+    "source": "https://github.com/teamgram/teamgram-server/blob/8adf26bc071159c12a62c22ad49625a73e922e79/README.md"
+   },
+   "ios-app": {
+    "value": "yes",
+    "quote": "| iOS | [https://github.com/teamgram/teamgram-ios] | [teamgram-ios] |",
+    "source": "https://github.com/teamgram/teamgram-server/blob/8adf26bc071159c12a62c22ad49625a73e922e79/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "| Desktop (TDesktop) | [https://github.com/teamgram/teamgram-tdesktop] | [teamgram-tdesktop] |",
+    "source": "https://github.com/teamgram/teamgram-server/blob/8adf26bc071159c12a62c22ad49625a73e922e79/README.md"
+   }
+  },
+  "paper-plane-developers/paper-plane": {
+   "uses-your-telegram-account": {
+    "value": "yes",
+    "quote": "Paper Plane is an alternative Telegram client.",
+    "source": "https://github.com/paper-plane-developers/paper-plane/blob/ab48a3eb6dca05374189b216f2559bfa56d88204/README.md"
+   },
+   "multiple-accounts": {
+    "value": "yes",
+    "quote": "The use of multiple accounts at the same time.",
+    "source": "https://github.com/paper-plane-developers/paper-plane/blob/ab48a3eb6dca05374189b216f2559bfa56d88204/README.md"
+   },
+   "message-replies": {
+    "value": "yes",
+    "quote": "- Replying to messages.",
+    "source": "https://github.com/paper-plane-developers/paper-plane/blob/ab48a3eb6dca05374189b216f2559bfa56d88204/README.md"
+   },
+   "photo-sharing": {
+    "value": "yes",
+    "quote": "Sending text messages and images.",
+    "source": "https://github.com/paper-plane-developers/paper-plane/blob/ab48a3eb6dca05374189b216f2559bfa56d88204/README.md"
+   },
+   "beta-or-update-channel": {
+    "value": "yes",
+    "quote": "you can install the latest release from `Flathub Beta`",
+    "source": "https://github.com/paper-plane-developers/paper-plane/blob/ab48a3eb6dca05374189b216f2559bfa56d88204/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "If you want to translate, you can refer to [our weblate project]",
+    "source": "https://github.com/paper-plane-developers/paper-plane/blob/ab48a3eb6dca05374189b216f2559bfa56d88204/README.md"
+   },
+   "desktop-app": {
+    "value": "partial",
+    "quote": "Paper Plane is still under development and not yet feature-complete.",
+    "source": "https://github.com/paper-plane-developers/paper-plane/blob/ab48a3eb6dca05374189b216f2559bfa56d88204/README.md",
+    "second_check": true
+   },
+   "stickers": {
+    "value": "partial",
+    "quote": "Viewing text messages, images, stickers and files.",
+    "source": "https://github.com/paper-plane-developers/paper-plane/blob/ab48a3eb6dca05374189b216f2559bfa56d88204/README.md",
+    "second_check": true
+   },
+   "file-sharing": {
+    "value": "partial",
+    "quote": "Viewing text messages, images, stickers and files.",
+    "source": "https://github.com/paper-plane-developers/paper-plane/blob/ab48a3eb6dca05374189b216f2559bfa56d88204/README.md",
+    "second_check": true
+   }
+  },
+  "monogram-android/monogram": {
+   "uses-your-telegram-account": {
+    "value": "yes",
+    "quote": "Monogram is a blazing-fast, fully native Telegram client for Android 7.0 and newer.",
+    "source": "https://github.com/monogram-android/monogram/blob/d8f2c2d6a2c6cd800548bfed5c9787d56b5047c4/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "fully native Telegram client for Android 7.0 and newer",
+    "source": "https://github.com/monogram-android/monogram/blob/d8f2c2d6a2c6cd800548bfed5c9787d56b5047c4/README.md"
+   },
+   "stickers": {
+    "value": "yes",
+    "quote": "Photos, videos, and animated stickers in your conversations",
+    "source": "https://github.com/monogram-android/monogram/blob/d8f2c2d6a2c6cd800548bfed5c9787d56b5047c4/README.md"
+   },
+   "photo-sharing": {
+    "value": "yes",
+    "quote": "Photos, videos, and animated stickers in your conversations",
+    "source": "https://github.com/monogram-android/monogram/blob/d8f2c2d6a2c6cd800548bfed5c9787d56b5047c4/README.md"
+   },
+   "push-notifications": {
+    "value": "yes",
+    "quote": "The app includes UnifiedPush registration support.",
+    "source": "https://github.com/monogram-android/monogram/blob/d8f2c2d6a2c6cd800548bfed5c9787d56b5047c4/README.md"
+   },
+   "rich-text-formatting": {
+    "value": "yes",
+    "quote": "Rust Markdown, syntax highlighting, and math parsing",
+    "source": "https://github.com/monogram-android/monogram/blob/d8f2c2d6a2c6cd800548bfed5c9787d56b5047c4/README.md"
+   },
+   "chat-organization-tools": {
+    "value": "yes",
+    "quote": "Authentication, chat list, conversations, folders, profiles, and settings",
+    "source": "https://github.com/monogram-android/monogram/blob/d8f2c2d6a2c6cd800548bfed5c9787d56b5047c4/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "Add or update `values- /strings.xml` in each relevant module (for example, `values-de/strings.xml`).",
+    "source": "https://github.com/monogram-android/monogram/blob/d8f2c2d6a2c6cd800548bfed5c9787d56b5047c4/README.md"
+   }
+  },
+  "NavoMessenger/Navo": {
+   "uses-your-telegram-account": {
+    "value": "yes",
+    "quote": "Sign in with your existing Telegram account",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "one-to-one-messaging": {
+    "value": "yes",
+    "quote": "Sign in with your existing Telegram account to message friends and groups",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "group-chats": {
+    "value": "yes",
+    "quote": "to message friends and groups in a clean, focused interface",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "stickers": {
+    "value": "yes",
+    "quote": "Stickers and animated stickers (`.tgs` / `.webm`)",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "voice-messages": {
+    "value": "yes",
+    "quote": "Voice notes, photos, files, and media",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "photo-sharing": {
+    "value": "yes",
+    "quote": "Voice notes, photos, files, and media",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "file-sharing": {
+    "value": "yes",
+    "quote": "Voice notes, photos, files, and media",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "polls": {
+    "value": "yes",
+    "quote": "Polls, checklists, and location sharing",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "location-sharing": {
+    "value": "yes",
+    "quote": "Polls, checklists, and location sharing",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "contact-list": {
+    "value": "yes",
+    "quote": "Contacts, profiles, and Stories-style moments",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "voice-calls": {
+    "value": "yes",
+    "quote": "One-to-one voice and video calls",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "video-calls": {
+    "value": "yes",
+    "quote": "One-to-one voice and video calls",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "Light and dark themes, plus customizable app icons",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "**Android** — Install from [Google Play]",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "**Windows / macOS** — Download the installer from [Latest Release]",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "downloads-outside-main-stores": {
+    "value": "yes",
+    "quote": "or grab the APK from [Latest Release]",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "beta-or-update-channel": {
+    "value": "yes",
+    "quote": "Apple users can also join the [TestFlight beta] when a compatible build is available.",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md"
+   },
+   "ios-app": {
+    "value": "partial",
+    "quote": "iOS is currently distributed as a public beta through [TestFlight]",
+    "source": "https://github.com/NavoMessenger/Navo/blob/26742205bc529ef4d0afd65765ca68e89f5cc1c0/README.md",
+    "second_check": true
+   }
+  },
+  "aykutalparslan/Telegram-Server-Java": {
+   "telegram-compatible-server": {
+    "value": "partial",
+    "quote": "This project is currently being developed and only a small number of API calls work",
+    "source": "https://github.com/aykutalparslan/Telegram-Server-Java/blob/8594c0c95f7a56069bf6cff50a2edddf66aafd48/README.md",
+    "second_check": true
+   },
+   "self-hosted-server": {
+    "value": "partial",
+    "quote": "it is not recommended for any other uses other than experimental use",
+    "source": "https://github.com/aykutalparslan/Telegram-Server-Java/blob/8594c0c95f7a56069bf6cff50a2edddf66aafd48/README.md",
+    "second_check": true
+   },
+   "one-to-one-messaging": {
+    "value": "partial",
+    "quote": "Sending Messages(incomplete)",
+    "source": "https://github.com/aykutalparslan/Telegram-Server-Java/blob/8594c0c95f7a56069bf6cff50a2edddf66aafd48/README.md",
+    "second_check": true
+   }
+  },
+  "aykutalparslan/Telegram-Server": {
+   "one-to-one-messaging": {
+    "value": "yes",
+    "quote": "One-to-one and group messaging, basic groups, channels and supergroups",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "group-chats": {
+    "value": "yes",
+    "quote": "One-to-one and group messaging, basic groups, channels and supergroups",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "broadcast-channels": {
+    "value": "yes",
+    "quote": "basic groups, channels and supergroups",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "scheduled-messages": {
+    "value": "yes",
+    "quote": "scheduled messages, search, reactions, and moderation controls",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "message-search": {
+    "value": "yes",
+    "quote": "scheduled messages, search, reactions, and moderation controls",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "message-reactions": {
+    "value": "yes",
+    "quote": "scheduled messages, search, reactions, and moderation controls",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "group-moderation-tools": {
+    "value": "yes",
+    "quote": "scheduled messages, search, reactions, and moderation controls",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "file-sharing": {
+    "value": "yes",
+    "quote": "Photo, document, and media upload/download",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "photo-sharing": {
+    "value": "yes",
+    "quote": "Photo, document, and media upload/download",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "end-to-end-encryption": {
+    "value": "yes",
+    "quote": "plus end-to-end encrypted secret",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "voice-calls": {
+    "value": "yes",
+    "quote": "Private voice and video calls, group calls",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "video-calls": {
+    "value": "yes",
+    "quote": "Private voice and video calls, group calls",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "group-calls": {
+    "value": "yes",
+    "quote": "Private voice and video calls, group calls",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "contact-list": {
+    "value": "yes",
+    "quote": "profiles, contacts, and dialogs",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Run real Telegram Android/iOS clients against your own open-source MTProto server.",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "telegram-compatible-server": {
+    "value": "yes",
+    "quote": "Ferrite is a C#/.NET implementation of Telegram's server",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "flexible-server-backends": {
+    "value": "yes",
+    "quote": "Local filesystem storage for a minimal node, or a two-node development stack",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md"
+   },
+   "chat-bots": {
+    "value": "no",
+    "quote": "namespaces are deliberately disabled and return `403 METHOD_DISABLED`",
+    "source": "https://github.com/aykutalparslan/Telegram-Server/blob/1b6a4feec874352789301cc8c4b10d631899eaa1/README.md",
+    "second_check": true
+   }
+  },
+  "shinycake/quill": {
+   "one-to-one-messaging": {
+    "value": "yes",
+    "quote": "You sign in with your normal Telegram account and get your real chats, groups, channels and calls.",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "message-replies": {
+    "value": "yes",
+    "quote": "Replies and quote-replies, forwarding, scheduled and silent messages",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "message-reactions": {
+    "value": "yes",
+    "quote": "a full-pane pinned messages view, reactions and polls",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "rich-text-formatting": {
+    "value": "yes",
+    "quote": "bold, italic, code, spoilers, quotes and links",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "link-previews": {
+    "value": "yes",
+    "quote": "an audio player bar, link previews and a downloads list",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "scheduled-messages": {
+    "value": "yes",
+    "quote": "forwarding, scheduled and silent messages",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "message-forwarding": {
+    "value": "yes",
+    "quote": "Replies and quote-replies, forwarding, scheduled and silent messages",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "message-search": {
+    "value": "yes",
+    "quote": "cloud drafts, search inside a chat",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "chat-organization-tools": {
+    "value": "yes",
+    "quote": "your folders as feeds and the channels in the feed",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "multi-device-sync": {
+    "value": "yes",
+    "quote": "scheduled and silent messages, cloud drafts",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "file-sharing": {
+    "value": "yes",
+    "quote": "a photo sent as a file is shown in high dynamic range",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "photo-sharing": {
+    "value": "yes",
+    "quote": "photos, videos, albums, GIFs and stickers",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "built-in-media-player": {
+    "value": "yes",
+    "quote": "A fullscreen media viewer, an audio player bar",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "stickers": {
+    "value": "yes",
+    "quote": "photos, videos, albums, GIFs and stickers",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "voice-messages": {
+    "value": "yes",
+    "quote": "Voice and video messages recorded in the app, with transcription.",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "voice-calls": {
+    "value": "yes",
+    "quote": "one-to-one audio and video calls with screen sharing",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "video-calls": {
+    "value": "yes",
+    "quote": "one-to-one audio and video calls with screen sharing",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "group-calls": {
+    "value": "yes",
+    "quote": "group voice and video chats",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "end-to-end-encryption": {
+    "value": "yes",
+    "quote": "secret chats, a local passcode lock, active-session management",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "local-data-protection": {
+    "value": "yes",
+    "quote": "The local database is encrypted with a key held in the macOS keychain, Windows DPAPI",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "account-session-controls": {
+    "value": "yes",
+    "quote": "active-session management, two-step verification",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "verifiable-app-downloads": {
+    "value": "yes",
+    "quote": "checks it against the release's SHA-256 checksums",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "uses-your-telegram-account": {
+    "value": "yes",
+    "quote": "You sign in with your normal Telegram account",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "password-or-qr-sign-in": {
+    "value": "yes",
+    "quote": "Sign in with a phone code, a QR code or a password",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "multiple-accounts": {
+    "value": "yes",
+    "quote": "switch between several accounts",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "invite-links": {
+    "value": "yes",
+    "quote": "admin tools, invite links, join requests, forum topics",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "group-chats": {
+    "value": "yes",
+    "quote": "get your real chats, groups, channels and calls",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "broadcast-channels": {
+    "value": "yes",
+    "quote": "get your real chats, groups, channels and calls",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "group-moderation-tools": {
+    "value": "yes",
+    "quote": "admin tools, invite links, join requests",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "polls": {
+    "value": "yes",
+    "quote": "a full-pane pinned messages view, reactions and polls",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "chat-bots": {
+    "value": "yes",
+    "quote": "keyboards, inline results, games and mini apps",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "Agent access lets an AI agent on your computer",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Quill is a free, open-source Telegram desktop client written in Rust",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "downloads-outside-main-stores": {
+    "value": "yes",
+    "quote": "Each script downloads the latest release from [GitHub Releases]",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "Light and dark themes with automatic night mode, accent colors, chat wallpapers",
+    "source": "https://github.com/shinycake/quill/blob/b97af50f14954ba7edc78aaef06df0e037395f93/README.md"
+   }
+  },
+  "brilliancebitcoin/nostrgram": {
+   "one-to-one-messaging": {
+    "value": "yes",
+    "quote": "show a green message counter in dms",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md"
+   },
+   "message-replies": {
+    "value": "yes",
+    "quote": "[x] add message replies via long press or right click",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md"
+   },
+   "built-in-media-player": {
+    "value": "yes",
+    "quote": "[x] create a mini player for youtube videos",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md"
+   },
+   "user-blocking": {
+    "value": "yes",
+    "quote": "[x] let users block individuals from appearing in their dms",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md"
+   },
+   "nostr-network": {
+    "value": "yes",
+    "quote": "A clone of telegram built on nostr",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md"
+   },
+   "custom-user-profiles": {
+    "value": "yes",
+    "quote": "[x] add an about section to profile pages",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md"
+   },
+   "invite-links": {
+    "value": "yes",
+    "quote": "let people link a user directly into a channel",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md"
+   },
+   "group-chats": {
+    "value": "yes",
+    "quote": "show a grey message counter in channels with messages you didn't read yet",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "[x] integrate lnbits",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "Click here: [https://anigma.io]",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "[x] dark mode",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md"
+   },
+   "message-reactions": {
+    "value": "no",
+    "quote": "[ ] nip07 support (likes and reactions)",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md",
+    "second_check": true
+   },
+   "message-search": {
+    "value": "no",
+    "quote": "[ ] search channel history",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md",
+    "second_check": true
+   },
+   "stickers": {
+    "value": "no",
+    "quote": "[ ] add sticker packs",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md",
+    "second_check": true
+   },
+   "voice-messages": {
+    "value": "no",
+    "quote": "[ ] make the mic button record and broadcast voice chats",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md",
+    "second_check": true
+   },
+   "contact-identity-verification": {
+    "value": "no",
+    "quote": "[ ] nip05 support (domain-based checkmarks)",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md",
+    "second_check": true
+   },
+   "public-group-directory": {
+    "value": "no",
+    "quote": "[ ] search for channels & users",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md",
+    "second_check": true
+   },
+   "group-moderation-tools": {
+    "value": "no",
+    "quote": "[ ] let channel creators blacklist posts and users",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md",
+    "second_check": true
+   },
+   "translated-interface": {
+    "value": "no",
+    "quote": "[ ] add a i18n solution",
+    "source": "https://github.com/brilliancebitcoin/nostrgram/blob/aa362d07754c443cbd78a061395371d9c6642efb/README.md",
+    "second_check": true
+   }
+  },
+  "privchat/privchat": {
+   "one-to-one-messaging": {
+    "value": "yes",
+    "quote": "**Read receipts**: Per-chat and per-group read state, lists, stats",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "read-status-indicators": {
+    "value": "yes",
+    "quote": "**Read receipts**: Per-chat and per-group read state, lists, stats",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "recalling-sent-messages": {
+    "value": "yes",
+    "quote": "**Message revoke**: Within 2 minutes (sender, owner, admin); replaces editing",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "message-search": {
+    "value": "yes",
+    "quote": "**Search**: User search, message history, QR search",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "chat-organization-tools": {
+    "value": "yes",
+    "quote": "**Conversations**: List, pin, hide, mute; unified Channel model; auto-creation",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "multi-device-sync": {
+    "value": "yes",
+    "quote": "**Multi-device sync**: Telegram-style pts sync, multi-device presence",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "push-notifications": {
+    "value": "yes",
+    "quote": "**9 push vendors out of the box**",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "file-sharing": {
+    "value": "yes",
+    "quote": "**Messaging**: Text, image, audio, video, file, location, and more",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "photo-sharing": {
+    "value": "yes",
+    "quote": "**Messaging**: Text, image, audio, video, file, location, and more",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "location-sharing": {
+    "value": "yes",
+    "quote": "**Messaging**: Text, image, audio, video, file, location, and more",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "user-blocking": {
+    "value": "yes",
+    "quote": "**Friends**: Request, accept, list, remove, blacklist",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "contact-list": {
+    "value": "yes",
+    "quote": "**Friends**: Request, accept, list, remove, blacklist",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "group-chats": {
+    "value": "yes",
+    "quote": "**Groups**: Create, members, roles, mute, approval, QR join",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "group-moderation-tools": {
+    "value": "yes",
+    "quote": "**Groups**: Create, members, roles, mute, approval, QR join",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "chat-bots": {
+    "value": "yes",
+    "quote": "Account, message, group, friend, channel, sync, file, device, presence, QR, sticker, blacklist, bot.",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Rust, no JVM or runtime to install. Migrations are compiled into the binary",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "server-administration-tools": {
+    "value": "yes",
+    "quote": "File HTTP (upload/download + Admin API)",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "flexible-server-backends": {
+    "value": "yes",
+    "quote": "Local FS plus anything speaking the S3 API",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md"
+   },
+   "stickers": {
+    "value": "partial",
+    "quote": "**Stickers**: Sticker messages (storage TBD)",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md",
+    "second_check": true
+   },
+   "voice-calls": {
+    "value": "no",
+    "quote": "long-run soak testing, backup/DR runbooks, message-body E2EE, voice/video.",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md",
+    "second_check": true
+   },
+   "video-calls": {
+    "value": "no",
+    "quote": "long-run soak testing, backup/DR runbooks, message-body E2EE, voice/video.",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md",
+    "second_check": true
+   },
+   "group-calls": {
+    "value": "no",
+    "quote": "long-run soak testing, backup/DR runbooks, message-body E2EE, voice/video.",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md",
+    "second_check": true
+   },
+   "end-to-end-encryption": {
+    "value": "no",
+    "quote": "long-run soak testing, backup/DR runbooks, message-body E2EE, voice/video.",
+    "source": "https://github.com/privchat/privchat/blob/cf7feaedd2f5f7f1119a98bb997933cfbbd5d81c/README.md",
+    "second_check": true
+   }
+  },
+  "Yumcoder-dev/mini-telegram": {
+   "telegram-compatible-server": {
+    "value": "partial",
+    "quote": "The intent of this project is to provide a MVP (minimum viable product) of MTProto server.",
+    "source": "https://github.com/Yumcoder-dev/mini-telegram/blob/bd75fff49847aeab9429bbadc5305a29ec0f33be/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

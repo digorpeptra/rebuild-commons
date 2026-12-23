@@ -1,0 +1,1684 @@
+{
+ "software": "Power BI Desktop",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "opens-power-bi-files",
+   "name": "Opens Power BI files",
+   "group": "Files and projects"
+  },
+  {
+   "id": "saves-power-bi-formats",
+   "name": "Saves Power BI formats",
+   "group": "Files and projects"
+  },
+  {
+   "id": "runs-on-macos-or-linux",
+   "name": "Runs on macOS or Linux",
+   "group": "Platform"
+  },
+  {
+   "id": "native-desktop-app",
+   "name": "Native desktop app",
+   "group": "Platform"
+  },
+  {
+   "id": "works-offline",
+   "name": "Works offline",
+   "group": "Platform"
+  },
+  {
+   "id": "runs-in-a-browser",
+   "name": "Runs in a browser",
+   "group": "Platform"
+  },
+  {
+   "id": "dax-formulas",
+   "name": "DAX formulas",
+   "group": "Data modeling"
+  },
+  {
+   "id": "power-query-editor",
+   "name": "Power Query editor",
+   "group": "Data connections"
+  },
+  {
+   "id": "power-query-m-language",
+   "name": "Power Query M language",
+   "group": "Data connections"
+  },
+  {
+   "id": "table-relationships",
+   "name": "Table relationships",
+   "group": "Data modeling"
+  },
+  {
+   "id": "interactive-dashboards",
+   "name": "Interactive dashboards",
+   "group": "Reports"
+  },
+  {
+   "id": "wide-range-of-charts",
+   "name": "Wide range of charts",
+   "group": "Reports"
+  },
+  {
+   "id": "cross-filtering",
+   "name": "Cross-filtering",
+   "group": "Reports"
+  },
+  {
+   "id": "drill-through-navigation",
+   "name": "Drill-through navigation",
+   "group": "Reports"
+  },
+  {
+   "id": "custom-visuals",
+   "name": "Custom visuals",
+   "group": "Reports"
+  },
+  {
+   "id": "imports-data-files",
+   "name": "Imports data files",
+   "group": "Data connections"
+  },
+  {
+   "id": "connects-to-sql-databases",
+   "name": "Connects to SQL databases",
+   "group": "Data connections"
+  },
+  {
+   "id": "connects-to-data-warehouses",
+   "name": "Connects to data warehouses",
+   "group": "Data connections"
+  },
+  {
+   "id": "many-data-source-types",
+   "name": "Many data source types",
+   "group": "Data connections"
+  },
+  {
+   "id": "connects-to-online-services",
+   "name": "Connects to online services",
+   "group": "Data connections"
+  },
+  {
+   "id": "data-source-plugins",
+   "name": "Data source plugins",
+   "group": "Data connections"
+  },
+  {
+   "id": "data-refresh",
+   "name": "Data refresh",
+   "group": "Data connections"
+  },
+  {
+   "id": "live-database-queries",
+   "name": "Live database queries",
+   "group": "Data connections"
+  },
+  {
+   "id": "handles-large-data",
+   "name": "Handles large data",
+   "group": "Data connections"
+  },
+  {
+   "id": "calculated-columns",
+   "name": "Calculated columns",
+   "group": "Data modeling"
+  },
+  {
+   "id": "dax-time-intelligence",
+   "name": "DAX time intelligence",
+   "group": "Data modeling"
+  },
+  {
+   "id": "quick-measures",
+   "name": "Quick measures",
+   "group": "Data modeling"
+  },
+  {
+   "id": "dax-editor-assistance",
+   "name": "DAX editor assistance",
+   "group": "Data modeling"
+  },
+  {
+   "id": "calculation-groups",
+   "name": "Calculation groups",
+   "group": "Data modeling"
+  },
+  {
+   "id": "shared-metric-definitions",
+   "name": "Shared metric definitions",
+   "group": "Data modeling"
+  },
+  {
+   "id": "row-level-security",
+   "name": "Row-level security",
+   "group": "Sharing"
+  },
+  {
+   "id": "user-permissions",
+   "name": "User permissions",
+   "group": "Sharing"
+  },
+  {
+   "id": "model-health-checks",
+   "name": "Model health checks",
+   "group": "Data modeling"
+  },
+  {
+   "id": "model-documentation",
+   "name": "Model documentation",
+   "group": "Data modeling"
+  },
+  {
+   "id": "sql-editor",
+   "name": "SQL editor",
+   "group": "Data connections"
+  },
+  {
+   "id": "no-code-data-exploration",
+   "name": "No-code data exploration",
+   "group": "Reports"
+  },
+  {
+   "id": "data-grid-view",
+   "name": "Data grid view",
+   "group": "Reports"
+  },
+  {
+   "id": "map-visuals",
+   "name": "Map visuals",
+   "group": "Reports"
+  },
+  {
+   "id": "report-themes",
+   "name": "Report themes",
+   "group": "Reports"
+  },
+  {
+   "id": "undo-or-crash-recovery",
+   "name": "Undo or crash recovery",
+   "group": "Reports"
+  },
+  {
+   "id": "familiar-or-adjustable-workspace",
+   "name": "Familiar or adjustable workspace",
+   "group": "Reports"
+  },
+  {
+   "id": "templates-or-sample-content",
+   "name": "Templates or sample content",
+   "group": "Reports"
+  },
+  {
+   "id": "pdf-or-image-export",
+   "name": "PDF or image export",
+   "group": "Sharing"
+  },
+  {
+   "id": "exports-table-data",
+   "name": "Exports table data",
+   "group": "Sharing"
+  },
+  {
+   "id": "shares-reports-with-others",
+   "name": "Shares reports with others",
+   "group": "Sharing"
+  },
+  {
+   "id": "embeds-in-other-apps",
+   "name": "Embeds in other apps",
+   "group": "Sharing"
+  },
+  {
+   "id": "scheduled-report-delivery",
+   "name": "Scheduled report delivery",
+   "group": "Sharing"
+  },
+  {
+   "id": "data-alerts",
+   "name": "Data alerts",
+   "group": "Sharing"
+  },
+  {
+   "id": "comments-or-peer-review",
+   "name": "Comments or peer review",
+   "group": "Sharing"
+  },
+  {
+   "id": "git-friendly-projects",
+   "name": "Git-friendly projects",
+   "group": "Files and projects"
+  },
+  {
+   "id": "self-hosting",
+   "name": "Self-hosting",
+   "group": "Platform"
+  },
+  {
+   "id": "hosted-cloud-service",
+   "name": "Hosted cloud service",
+   "group": "Platform"
+  },
+  {
+   "id": "multilingual-interface",
+   "name": "Multilingual interface",
+   "group": "Platform"
+  },
+  {
+   "id": "privacy-protections",
+   "name": "Privacy protections",
+   "group": "Platform"
+  },
+  {
+   "id": "natural-language-questions",
+   "name": "Natural language questions",
+   "group": "AI and automation"
+  },
+  {
+   "id": "ai-authoring-help",
+   "name": "AI authoring help",
+   "group": "AI and automation"
+  },
+  {
+   "id": "mcp-server-for-agents",
+   "name": "MCP server for agents",
+   "group": "AI and automation"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command-line interface",
+   "group": "AI and automation"
+  },
+  {
+   "id": "programming-interface",
+   "name": "Programming interface",
+   "group": "AI and automation"
+  },
+  {
+   "id": "external-code-editor-support",
+   "name": "External code editor support",
+   "group": "AI and automation"
+  }
+ ],
+ "answers": {
+  "apache/superset": {
+   "runs-in-a-browser": {
+    "value": "yes",
+    "quote": "A modern, enterprise-ready business intelligence web application.",
+    "source": "https://github.com/apache/superset/blob/43c24048a099f4f2f4c483d5a7e2aa6949fbc455/README.md"
+   },
+   "interactive-dashboards": {
+    "value": "yes",
+    "quote": "Craft Beautiful, Dynamic Dashboards",
+    "source": "https://github.com/apache/superset/blob/43c24048a099f4f2f4c483d5a7e2aa6949fbc455/README.md"
+   },
+   "wide-range-of-charts": {
+    "value": "yes",
+    "quote": "A wide array of **beautiful visualizations** to showcase your data, ranging from simple bar charts to geospatial visualizations",
+    "source": "https://github.com/apache/superset/blob/43c24048a099f4f2f4c483d5a7e2aa6949fbc455/README.md"
+   },
+   "custom-visuals": {
+    "value": "yes",
+    "quote": "[Managing and Deploying Custom Viz Plugins]",
+    "source": "https://github.com/apache/superset/blob/43c24048a099f4f2f4c483d5a7e2aa6949fbc455/README.md"
+   },
+   "connects-to-sql-databases": {
+    "value": "yes",
+    "quote": "Superset can query data from any SQL-speaking datastore or data engine",
+    "source": "https://github.com/apache/superset/blob/43c24048a099f4f2f4c483d5a7e2aa6949fbc455/README.md"
+   },
+   "connects-to-data-warehouses": {
+    "value": "yes",
+    "quote": "(Presto, Trino, Athena, [and more] ) that has a Python DB-API driver",
+    "source": "https://github.com/apache/superset/blob/43c24048a099f4f2f4c483d5a7e2aa6949fbc455/README.md"
+   },
+   "many-data-source-types": {
+    "value": "yes",
+    "quote": "Out of the box support for **nearly any SQL** database or data engine",
+    "source": "https://github.com/apache/superset/blob/43c24048a099f4f2f4c483d5a7e2aa6949fbc455/README.md"
+   },
+   "data-source-plugins": {
+    "value": "yes",
+    "quote": "Want to add support for your datastore or data engine? Read more [here]",
+    "source": "https://github.com/apache/superset/blob/43c24048a099f4f2f4c483d5a7e2aa6949fbc455/README.md"
+   },
+   "shared-metric-definitions": {
+    "value": "yes",
+    "quote": "A **lightweight semantic layer** for quickly defining custom dimensions and metrics",
+    "source": "https://github.com/apache/superset/blob/43c24048a099f4f2f4c483d5a7e2aa6949fbc455/README.md"
+   },
+   "user-permissions": {
+    "value": "yes",
+    "quote": "Highly extensible **security roles and authentication** options",
+    "source": "https://github.com/apache/superset/blob/43c24048a099f4f2f4c483d5a7e2aa6949fbc455/README.md"
+   },
+   "sql-editor": {
+    "value": "yes",
+    "quote": "A powerful, web-based **SQL Editor** for advanced querying",
+    "source": "https://github.com/apache/superset/blob/43c24048a099f4f2f4c483d5a7e2aa6949fbc455/README.md"
+   },
+   "no-code-data-exploration": {
+    "value": "yes",
+    "quote": "A **no-code interface** for building charts quickly",
+    "source": "https://github.com/apache/superset/blob/43c24048a099f4f2f4c483d5a7e2aa6949fbc455/README.md"
+   },
+   "map-visuals": {
+    "value": "yes",
+    "quote": "ranging from simple bar charts to geospatial visualizations",
+    "source": "https://github.com/apache/superset/blob/43c24048a099f4f2f4c483d5a7e2aa6949fbc455/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Install, configure, and operate Superset.",
+    "source": "https://github.com/apache/superset/blob/43c24048a099f4f2f4c483d5a7e2aa6949fbc455/README.md"
+   },
+   "programming-interface": {
+    "value": "yes",
+    "quote": "An **API** for programmatic customization",
+    "source": "https://github.com/apache/superset/blob/43c24048a099f4f2f4c483d5a7e2aa6949fbc455/README.md"
+   }
+  },
+  "metabase/metabase": {
+   "interactive-dashboards": {
+    "value": "yes",
+    "quote": "Build handsome, interactive [dashboards] with filters, auto-refresh, fullscreen, custom click behavior",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "connects-to-sql-databases": {
+    "value": "yes",
+    "quote": "Use the [SQL editor] for more complex queries.",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "data-source-plugins": {
+    "value": "yes",
+    "quote": "[Community drivers]",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "data-refresh": {
+    "value": "yes",
+    "quote": "interactive [dashboards] with filters, auto-refresh, fullscreen",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "shared-metric-definitions": {
+    "value": "yes",
+    "quote": "define canonical metrics in Metabase's [Data Studio]",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "user-permissions": {
+    "value": "yes",
+    "quote": "Set granular [permissions] that work for both internal teams and embedded analytics",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "sql-editor": {
+    "value": "yes",
+    "quote": "Use the [SQL editor] for more complex queries.",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "no-code-data-exploration": {
+    "value": "yes",
+    "quote": "Let anyone on your team [ask questions] without knowing SQL.",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "shares-reports-with-others": {
+    "value": "yes",
+    "quote": "schedule [dashboard subscriptions] to email, Slack, or even a webhook.",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "embeds-in-other-apps": {
+    "value": "yes",
+    "quote": "[Embed Metabase in your app] , with components for charts, dashboards, data browser",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "scheduled-report-delivery": {
+    "value": "yes",
+    "quote": "schedule [dashboard subscriptions] to email, Slack, or even a webhook.",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "data-alerts": {
+    "value": "yes",
+    "quote": "Set up [alerts on your data]",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "comments-or-peer-review": {
+    "value": "yes",
+    "quote": "Use [documents] for long-form data analysis, and invite people to comment.",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "git-friendly-projects": {
+    "value": "yes",
+    "quote": "Curate content in a [Library] , and [version your work with Git]",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "you can always switch to [self-hosting] Metabase at any time",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "sign up for a free trial of [Metabase Cloud]",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "multilingual-interface": {
+    "value": "yes",
+    "quote": "See which translations are available and help contribute to internationalization",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "natural-language-questions": {
+    "value": "yes",
+    "quote": "Ask AI: [Metabot] gives you answers you can trust, helps you write queries",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "ai-authoring-help": {
+    "value": "yes",
+    "quote": "[Metabot] gives you answers you can trust, helps you write queries, and more.",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   },
+   "programming-interface": {
+    "value": "yes",
+    "quote": "Hit our API to integrate analytics.",
+    "source": "https://github.com/metabase/metabase/blob/dd06649bcda2a0766da3aa96a2f61f0931740636/README.md"
+   }
+  },
+  "getredash/redash": {
+   "runs-in-a-browser": {
+    "value": "yes",
+    "quote": "**Browser-based**: Everything in your browser, with a shareable URL.",
+    "source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/README.md"
+   },
+   "interactive-dashboards": {
+    "value": "yes",
+    "quote": "Create [beautiful visualizations] with drag and drop, and combine them into a single dashboard.",
+    "source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/README.md"
+   },
+   "connects-to-sql-databases": {
+    "value": "yes",
+    "quote": "Redash supports more than 35 SQL and NoSQL [data sources]",
+    "source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/README.md"
+   },
+   "connects-to-data-warehouses": {
+    "value": "yes",
+    "quote": "- Amazon Redshift",
+    "source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/README.md"
+   },
+   "many-data-source-types": {
+    "value": "yes",
+    "quote": "Redash supports more than 35 SQL and NoSQL [data sources]",
+    "source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/README.md"
+   },
+   "connects-to-online-services": {
+    "value": "yes",
+    "quote": "- Google Analytics 4",
+    "source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/README.md"
+   },
+   "data-source-plugins": {
+    "value": "yes",
+    "quote": "An extensible data source API with native support for a long list of common databases",
+    "source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/README.md"
+   },
+   "data-refresh": {
+    "value": "yes",
+    "quote": "Automatically update your charts and dashboards at regular intervals you define.",
+    "source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/README.md"
+   },
+   "sql-editor": {
+    "value": "yes",
+    "quote": "Quickly compose SQL and NoSQL queries with a schema browser and auto-complete.",
+    "source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/README.md"
+   },
+   "shares-reports-with-others": {
+    "value": "yes",
+    "quote": "Collaborate easily by sharing visualizations and their associated queries",
+    "source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/README.md"
+   },
+   "data-alerts": {
+    "value": "yes",
+    "quote": "Define conditions and be alerted instantly when your data changes.",
+    "source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/README.md"
+   },
+   "comments-or-peer-review": {
+    "value": "yes",
+    "quote": "enabling peer review of reports and queries.",
+    "source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "[Setting up a Redash instance] (includes links to ready-made AWS/GCE images).",
+    "source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/README.md"
+   },
+   "programming-interface": {
+    "value": "yes",
+    "quote": "Everything that can be done in the UI is also available through the REST API.",
+    "source": "https://github.com/getredash/redash/blob/4b6a2fad4c304960cc3a3c97d38184a86f6335fc/README.md"
+   }
+  },
+  "dataease/dataease": {
+   "imports-data-files": {
+    "value": "yes",
+    "quote": "数据文件： 本地 Excel/CSV、远程 Excel/CSV 等",
+    "source": "https://github.com/dataease/dataease/blob/62a7f86fdd7f4f7a87c7f081d7c93ebfe86e7488/README.md"
+   },
+   "connects-to-sql-databases": {
+    "value": "yes",
+    "quote": "OLTP 数据库： MySQL、Oracle、SQL Server、PostgreSQL、MariaDB",
+    "source": "https://github.com/dataease/dataease/blob/62a7f86fdd7f4f7a87c7f081d7c93ebfe86e7488/README.md"
+   },
+   "connects-to-data-warehouses": {
+    "value": "yes",
+    "quote": "数据仓库/数据湖： Amazon RedShift 等",
+    "source": "https://github.com/dataease/dataease/blob/62a7f86fdd7f4f7a87c7f081d7c93ebfe86e7488/README.md"
+   },
+   "many-data-source-types": {
+    "value": "yes",
+    "quote": "DataEase 支持丰富的数据源连接",
+    "source": "https://github.com/dataease/dataease/blob/62a7f86fdd7f4f7a87c7f081d7c93ebfe86e7488/README.md"
+   },
+   "data-source-plugins": {
+    "value": "yes",
+    "quote": "数据源插件： 达梦 DM、Apache Hive、飞书多维表格、SAP HANA、TDengine、Trino 等",
+    "source": "https://github.com/dataease/dataease/blob/62a7f86fdd7f4f7a87c7f081d7c93ebfe86e7488/README.md"
+   },
+   "no-code-data-exploration": {
+    "value": "yes",
+    "quote": "极易上手，通过鼠标点击和拖拽即可完成分析",
+    "source": "https://github.com/dataease/dataease/blob/62a7f86fdd7f4f7a87c7f081d7c93ebfe86e7488/README.md"
+   },
+   "shares-reports-with-others": {
+    "value": "yes",
+    "quote": "支持多种数据分享方式，确保数据安全",
+    "source": "https://github.com/dataease/dataease/blob/62a7f86fdd7f4f7a87c7f081d7c93ebfe86e7488/README.md"
+   },
+   "embeds-in-other-apps": {
+    "value": "yes",
+    "quote": "全场景支持：多平台安装和多样化嵌入支持",
+    "source": "https://github.com/dataease/dataease/blob/62a7f86fdd7f4f7a87c7f081d7c93ebfe86e7488/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "准备一台 2 核 4G 以上的 Linux 服务器",
+    "source": "https://github.com/dataease/dataease/blob/62a7f86fdd7f4f7a87c7f081d7c93ebfe86e7488/README.md"
+   },
+   "runs-on-macos-or-linux": {
+    "value": "yes",
+    "quote": "准备一台 2 核 4G 以上的 Linux 服务器，并在 [飞致云开源社区] 上下载离线安装包",
+    "source": "https://github.com/dataease/dataease/blob/62a7f86fdd7f4f7a87c7f081d7c93ebfe86e7488/README.md"
+   }
+  },
+  "lightdash/lightdash": {
+   "interactive-dashboards": {
+    "value": "yes",
+    "quote": "dashboards, AI agents, data apps, embedded analytics, SDKs, and MCP",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "connects-to-sql-databases": {
+    "value": "yes",
+    "quote": "Warehouse adapters for BigQuery, Snowflake, Redshift, Databricks, Postgres, Trino, ClickHouse, and more",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "connects-to-data-warehouses": {
+    "value": "yes",
+    "quote": "Warehouse adapters for BigQuery, Snowflake, Redshift, Databricks, Postgres",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "shared-metric-definitions": {
+    "value": "yes",
+    "quote": "Define metrics, dimensions, joins, descriptions, caching, and access rules in one governed layer.",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "table-relationships": {
+    "value": "yes",
+    "quote": "Your context layer defines trusted metrics, joins, permissions, business logic, and caching once",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "row-level-security": {
+    "value": "yes",
+    "quote": "Lightdash SDK which supports configurable row-level security, user attributes",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "user-permissions": {
+    "value": "yes",
+    "quote": "They respect permissions, return inspectable queries",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "scheduled-report-delivery": {
+    "value": "yes",
+    "quote": "ready for AI agents, Data Apps, scheduled deliveries, embedding, and enterprise controls",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "embeds-in-other-apps": {
+    "value": "yes",
+    "quote": "Embed dashboards, AI agents, and Data Apps in your product with the Lightdash SDK",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "comments-or-peer-review": {
+    "value": "yes",
+    "quote": "preview changes from the CLI, validate in CI, and review analytics in pull requests",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "git-friendly-projects": {
+    "value": "yes",
+    "quote": "Your metrics, charts, and dashboards live as files.",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Run Lightdash on your own infrastructure with Docker or Kubernetes.",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "Sign up for [Lightdash Cloud] to get a hosted workspace in minutes.",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "natural-language-questions": {
+    "value": "yes",
+    "quote": "Business users can ask questions in plain English",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "ai-authoring-help": {
+    "value": "yes",
+    "quote": "Build custom reports, workbooks, slide decks, forecasting tools, and customer-facing data products from a prompt",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "mcp-server-for-agents": {
+    "value": "yes",
+    "quote": "Use agent skills and the Lightdash MCP server to build charts, dashboards, metrics",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Ship analytics through Git, CI, MCP, and the Lightdash CLI.",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "programming-interface": {
+    "value": "yes",
+    "quote": "A CLI, MCP server, SDKs, Git integrations, and content-as-code workflows",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   },
+   "external-code-editor-support": {
+    "value": "yes",
+    "quote": "build charts, dashboards, metrics, and Data Apps from your editor or terminal",
+    "source": "https://github.com/lightdash/lightdash/blob/ffd0f8b137ca88b51e63be18fb3fdae6f05bde63/README.md"
+   }
+  },
+  "UCSLabs/metriccraft": {
+   "runs-on-macos-or-linux": {
+    "value": "yes",
+    "quote": "Native on Linux, Windows and macOS",
+    "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md"
+   },
+   "native-desktop-app": {
+    "value": "yes",
+    "quote": "Native on Linux, Windows and macOS; a reduced web build via WASM.",
+    "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md"
+   },
+   "power-query-editor": {
+    "value": "yes",
+    "quote": "shapes data in a Power Query editor",
+    "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md"
+   },
+   "table-relationships": {
+    "value": "yes",
+    "quote": "models relationships, evaluates DAX and draws six visual types",
+    "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md"
+   },
+   "imports-data-files": {
+    "value": "yes",
+    "quote": "The desktop app connects to CSV/XLSX/Parquet",
+    "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md"
+   },
+   "git-friendly-projects": {
+    "value": "yes",
+    "quote": "Your work saves to an open, text-based file.",
+    "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "cargo run --release -p metriccraft-cli -- dax PROJECT 'EVALUATE Sales' # no window",
+    "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md"
+   },
+   "opens-power-bi-files": {
+    "value": "no",
+    "quote": "It does not open `.pbix`/`.pbip` files",
+    "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md",
+    "second_check": true
+   },
+   "runs-in-a-browser": {
+    "value": "partial",
+    "quote": "a reduced web build via WASM",
+    "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md",
+    "second_check": true
+   },
+   "dax-formulas": {
+    "value": "partial",
+    "quote": "supports only file data sources, a subset of DAX and M, and six visuals",
+    "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md",
+    "second_check": true
+   },
+   "power-query-m-language": {
+    "value": "partial",
+    "quote": "a subset of DAX and M",
+    "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md",
+    "second_check": true
+   },
+   "wide-range-of-charts": {
+    "value": "partial",
+    "quote": "supports only file data sources, a subset of DAX and M, and six visuals",
+    "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md",
+    "second_check": true
+   },
+   "many-data-source-types": {
+    "value": "partial",
+    "quote": "supports only file data sources",
+    "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md",
+    "second_check": true
+   },
+   "shares-reports-with-others": {
+    "value": "no",
+    "quote": "There is no publishing or sharing",
+    "source": "https://github.com/UCSLabs/metriccraft/blob/46fd30d55b11d1ae14d7b817618ec4ea8d7158c5/README.md",
+    "second_check": true
+   }
+  },
+  "Jxck-S/dashcraft": {
+   "opens-power-bi-files": {
+    "value": "yes",
+    "quote": "Open Power BI files anywhere, offline, in a native app and CLI written in Rust.",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "runs-on-macos-or-linux": {
+    "value": "yes",
+    "quote": "on macOS, Windows and Linux. No Power BI Desktop, no Windows VM, no sign-in.",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "native-desktop-app": {
+    "value": "yes",
+    "quote": "Open Power BI files anywhere, offline, in a native app and CLI written in Rust.",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Its own DAX and Power Query M engines, a clean-room VertiPaq decoder",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "dax-formulas": {
+    "value": "yes",
+    "quote": "299 DAX functions with filter and row context, calculation groups and many-to-many relationships",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "power-query-m-language": {
+    "value": "yes",
+    "quote": "Its own DAX and Power Query M engines",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "table-relationships": {
+    "value": "yes",
+    "quote": "the relationships editor with ambiguity checks",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/docs/FEATURES.md"
+   },
+   "interactive-dashboards": {
+    "value": "yes",
+    "quote": "Slicers, cross-filtering, tooltips, scrolling tables and expandable matrices",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "cross-filtering": {
+    "value": "yes",
+    "quote": "Slicers, cross-filtering per the report's interactions, tooltips",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "imports-data-files": {
+    "value": "yes",
+    "quote": "\"Load CSV manually…\" as a fallback.",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/docs/FEATURES.md"
+   },
+   "calculated-columns": {
+    "value": "yes",
+    "quote": "new calculated tables, columns and measures, Enter data tables",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/docs/FEATURES.md"
+   },
+   "dax-editor-assistance": {
+    "value": "yes",
+    "quote": "diagnostics with quick fixes, completion, hover, signature help",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/docs/FEATURES.md"
+   },
+   "calculation-groups": {
+    "value": "yes",
+    "quote": "v0.7.0 (advanced modeling and security: calculation groups, field and what-if parameters, roles, RLS and OLS",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "row-level-security": {
+    "value": "yes",
+    "quote": "\"View as\" a role to check row-level security.",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "model-health-checks": {
+    "value": "yes",
+    "quote": "Broken-reference and model linter",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/docs/FEATURES.md"
+   },
+   "model-documentation": {
+    "value": "yes",
+    "quote": "model to JSON or a Markdown data dictionary",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/docs/FEATURES.md"
+   },
+   "data-grid-view": {
+    "value": "yes",
+    "quote": "a virtualized grid sorts, filters with SQL and exports to CSV or Parquet.",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "map-visuals": {
+    "value": "yes",
+    "quote": "PDF export, maps and ribbon charts, cultures",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "report-themes": {
+    "value": "yes",
+    "quote": "Themes (base and custom, `ThemeDataColor`, `visualStyles`, text classes)",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/docs/FEATURES.md"
+   },
+   "undo-or-crash-recovery": {
+    "value": "yes",
+    "quote": "undo/redo with document revisions and dirty tracking",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/docs/FEATURES.md"
+   },
+   "familiar-or-adjustable-workspace": {
+    "value": "yes",
+    "quote": "The ribbon, view rail, Filters, Visualizations and Data panes and page tabs sit where Power BI Desktop puts them.",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "templates-or-sample-content": {
+    "value": "yes",
+    "quote": "Try it on the example in this repository",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "pdf-or-image-export": {
+    "value": "yes",
+    "quote": "# Render every page of a report to PNG",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "exports-table-data": {
+    "value": "yes",
+    "quote": "Exports: table to CSV (optional formula-injection guard) or Parquet",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/docs/FEATURES.md"
+   },
+   "privacy-protections": {
+    "value": "yes",
+    "quote": "with AI off, DashCraft makes no network requests at all",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "ai-authoring-help": {
+    "value": "yes",
+    "quote": "`ai.explainMeasure` and `ai.generateMeasure` (suggestions are parsed, checked against the model",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/docs/FEATURES.md"
+   },
+   "mcp-server-for-agents": {
+    "value": "yes",
+    "quote": "`dashcraft mcp` serves the agent-safe commands as MCP tools",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/docs/FEATURES.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "cargo build --release -p dashcraft-cli # the dashcraft CLI",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md"
+   },
+   "programming-interface": {
+    "value": "yes",
+    "quote": "`dashcraft serve` (JSON-RPC 2.0 over stdio with progress and `$/cancel`)",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/docs/FEATURES.md"
+   },
+   "external-code-editor-support": {
+    "value": "yes",
+    "quote": "`dashcraft lsp` is a Language Server Protocol server for `.dax`, `.m` and `.tmdl` files in external editors",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/docs/FEATURES.md"
+   },
+   "saves-power-bi-formats": {
+    "value": "partial",
+    "quote": "makes a growing set of undoable edits that it saves back to PBIP projects",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md",
+    "second_check": true
+   },
+   "power-query-editor": {
+    "value": "partial",
+    "quote": "report editing and the Power Query editor, 2–3.",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md",
+    "second_check": true
+   },
+   "custom-visuals": {
+    "value": "no",
+    "quote": "embedded scripts and custom visuals are never executed",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/README.md",
+    "second_check": true
+   },
+   "data-refresh": {
+    "value": "partial",
+    "quote": "M refresh (offline subset), or `.pbi/cache.abf`",
+    "source": "https://github.com/Jxck-S/dashcraft/blob/e36fd4fe1300ed0259314265dd0114b115b07f2b/docs/FEATURES.md",
+    "second_check": true
+   }
+  },
+  "digorpeptra/BIcraft": {
+   "opens-power-bi-files": {
+    "value": "yes",
+    "quote": "Create, read, edit, validate and convert PBIX, PBIT and PBIP files",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "saves-power-bi-formats": {
+    "value": "yes",
+    "quote": "converts between them; writes full PBIX files",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "runs-on-macos-or-linux": {
+    "value": "yes",
+    "quote": "The app runs natively on Windows, Linux and macOS",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "native-desktop-app": {
+    "value": "yes",
+    "quote": "The app runs natively on Windows, Linux and macOS",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "runs-in-a-browser": {
+    "value": "yes",
+    "quote": "and the same app runs in the browser.",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "dax-formulas": {
+    "value": "yes",
+    "quote": "tables, measures, relationships, roles, calculation groups and translations, with DAX checked as you type",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "power-query-editor": {
+    "value": "yes",
+    "quote": "the Power Query editor (steps, transforms, preview",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "power-query-m-language": {
+    "value": "yes",
+    "quote": "BIcraft's own M evaluator in Rust",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "table-relationships": {
+    "value": "yes",
+    "quote": "Tables, columns, calculated columns and tables, measures with dynamic format strings, relationships",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "interactive-dashboards": {
+    "value": "yes",
+    "quote": "Readers cross-filter, cross-highlight, drill, follow drillthrough",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "wide-range-of-charts": {
+    "value": "yes",
+    "quote": "[fourteen visuals of its own] (org chart, Sankey, Waterfall+, box plot…)",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "cross-filtering": {
+    "value": "yes",
+    "quote": "Readers cross-filter, cross-highlight, drill",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "drill-through-navigation": {
+    "value": "yes",
+    "quote": "drill, follow drillthrough, see report-page tooltips and records",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "custom-visuals": {
+    "value": "yes",
+    "quote": "custom visual import (`.pbiviz`)",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "imports-data-files": {
+    "value": "yes",
+    "quote": "its own Power Query engine loads and refreshes files, databases and cloud services",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "data-refresh": {
+    "value": "yes",
+    "quote": "`model.refresh` runs a model's import partitions in BIcraft's evaluator",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "handles-large-data": {
+    "value": "yes",
+    "quote": "a columnar engine measured up to 100 million rows",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "calculated-columns": {
+    "value": "yes",
+    "quote": "Tables, columns, calculated columns and tables, measures",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "dax-time-intelligence": {
+    "value": "yes",
+    "quote": "ready templates for year to date, month to date, previous year and year-over-year change",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "quick-measures": {
+    "value": "yes",
+    "quote": "groups and bins, quick measures, incremental refresh policies",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "dax-editor-assistance": {
+    "value": "yes",
+    "quote": "with DAX checked as you type",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "calculation-groups": {
+    "value": "yes",
+    "quote": "relationships, hierarchies, calculation groups, roles (RLS and OLS)",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "row-level-security": {
+    "value": "yes",
+    "quote": "roles (RLS and OLS), perspectives",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "model-health-checks": {
+    "value": "yes",
+    "quote": "best-practice rules (`model.analyze`",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "model-documentation": {
+    "value": "yes",
+    "quote": "write a data dictionary of the model with where each object is used, as Markdown",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "map-visuals": {
+    "value": "yes",
+    "quote": "Waterfall+, box plot…",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "report-themes": {
+    "value": "yes",
+    "quote": "**Reports**: pages, visuals, themes, filters, conditional formatting",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "undo-or-crash-recovery": {
+    "value": "yes",
+    "quote": "undo and redo, atomic batches, auto-recovery",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "templates-or-sample-content": {
+    "value": "yes",
+    "quote": "Thirteen finished reports with synthetic data, in English and French",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "pdf-or-image-export": {
+    "value": "yes",
+    "quote": "PNG and PDF export",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "exports-table-data": {
+    "value": "yes",
+    "quote": "export a page to PDF (tagged) or a visual's data to CSV or XLSX",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "git-friendly-projects": {
+    "value": "yes",
+    "quote": "semantic diff and merge for Git.",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "multilingual-interface": {
+    "value": "yes",
+    "quote": "It speaks seven languages; all but English are automatic translations",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "privacy-protections": {
+    "value": "yes",
+    "quote": "`file.redact` writes a copy without connection details, credentials, paths",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/docs/FEATURES.md"
+   },
+   "mcp-server-for-agents": {
+    "value": "yes",
+    "quote": "`bicraft-cli setup` registers the MCP server with Claude Code",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "every operation is one command, the same in the app, the CLI",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "external-code-editor-support": {
+    "value": "yes",
+    "quote": "[MCP and CLI] · [Editor support (LSP)]",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md"
+   },
+   "connects-to-sql-databases": {
+    "value": "partial",
+    "quote": "Most database and cloud connectors were tested against test servers only, not real accounts.",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md",
+    "second_check": true
+   },
+   "connects-to-online-services": {
+    "value": "partial",
+    "quote": "Most database and cloud connectors were tested against test servers only, not real accounts.",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md",
+    "second_check": true
+   },
+   "user-permissions": {
+    "value": "partial",
+    "quote": "**Teams (preview)**: a [server] with sign-in and access control",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md",
+    "second_check": true
+   },
+   "shares-reports-with-others": {
+    "value": "partial",
+    "quote": "**Teams (preview)**: a [server] with sign-in and access control",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md",
+    "second_check": true
+   },
+   "self-hosting": {
+    "value": "partial",
+    "quote": "The server and Kubernetes parts are a preview.",
+    "source": "https://github.com/digorpeptra/BIcraft/blob/688fe948a6b41111b88e6b553aa31bd065201773/README.md",
+    "second_check": true
+   }
+  },
+  "NibrasAz7/ReportCraft": {
+   "native-desktop-app": {
+    "value": "yes",
+    "quote": "native `egui` Desktop Studio styled with `craft-ui`",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "locally, offline, and drivable via Studio UI",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "table-relationships": {
+    "value": "yes",
+    "quote": "one-to-many star-schema relationships with cross-table slicer filter propagation",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "interactive-dashboards": {
+    "value": "yes",
+    "quote": "publish interactive dashboards",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "wide-range-of-charts": {
+    "value": "yes",
+    "quote": "`Bar`, `Line`, `Area`, `Scatter`, `Pie`, `Treemap`, `Gauge`, `KpiCard`, `Table`, and `Matrix` visuals",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "cross-filtering": {
+    "value": "yes",
+    "quote": "vector charts with click-to-cross-filter",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "imports-data-files": {
+    "value": "yes",
+    "quote": "CSV/TSV and JSON record ingestion/export",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "calculated-columns": {
+    "value": "yes",
+    "quote": "calculated-column builder",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "row-level-security": {
+    "value": "yes",
+    "quote": "enforce Row-Level Security (RLS)",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "data-grid-view": {
+    "value": "yes",
+    "quote": "**Data** (table grid, calculated-column builder",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "undo-or-crash-recovery": {
+    "value": "yes",
+    "quote": "crash-safe atomic file saves/exports via `craft-atomic`",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "templates-or-sample-content": {
+    "value": "yes",
+    "quote": "cargo run -p reportcraft-cli -- export-pdf demo northwind.pdf",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "pdf-or-image-export": {
+    "value": "yes",
+    "quote": "multi-page paginated PDF 1.4 reports (`render_report_pdf`)",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "exports-table-data": {
+    "value": "yes",
+    "quote": "CSV/TSV and JSON record ingestion/export",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "mcp-server-for-agents": {
+    "value": "yes",
+    "quote": "JSON-RPC 2.0 MCP server over stdio",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Headless CLI (`demo`, `commands`, `--cmd`, `export-svg`",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "programming-interface": {
+    "value": "yes",
+    "quote": "23 engine commands reachable identically from Studio, TCP `--control PORT`",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md"
+   },
+   "opens-power-bi-files": {
+    "value": "partial",
+    "quote": "proprietary binary `.pbix` container extraction (use `.pbip`/`.tmdl` text format) are planned for M5",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md",
+    "second_check": true
+   },
+   "connects-to-sql-databases": {
+    "value": "no",
+    "quote": "Live database drivers (PostgreSQL/SQL Server/MySQL/Oracle wire protocols;",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md",
+    "second_check": true
+   },
+   "sql-editor": {
+    "value": "no",
+    "quote": "It is not a SQL IDE or a general-purpose query editor",
+    "source": "https://github.com/NibrasAz7/ReportCraft/blob/fe00fcc317378d644c5c43d0b7159cd5dc793ac2/README.md",
+    "second_check": true
+   }
+  },
+  "ludoviciphilip/VetroBI": {
+   "opens-power-bi-files": {
+    "value": "yes",
+    "quote": "direct reading of `.pbip` folders",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "saves-power-bi-formats": {
+    "value": "yes",
+    "quote": "**`.pbip` Round-Trip (`v0.6.0`):** export preserving Power Query (`M`) scripts",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "runs-on-macos-or-linux": {
+    "value": "yes",
+    "quote": "Open-source Power BI alternative for Linux & Windows",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "native-desktop-app": {
+    "value": "yes",
+    "quote": "a native, lightweight BI desktop app",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "dax-formulas": {
+    "value": "yes",
+    "quote": "Measured DAX conformance: 446/446 (100%) in the native Rust engine",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "power-query-editor": {
+    "value": "yes",
+    "quote": "**Visual Power Query (`v0.9.0`):** a Power BI-style editor",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "power-query-m-language": {
+    "value": "yes",
+    "quote": "**M is genuinely parsed and generated** (round-trip on `.pbip` import and export)",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "table-relationships": {
+    "value": "yes",
+    "quote": "Power BI-style relationship editor (diagram with cardinality ends and real filter direction",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "interactive-dashboards": {
+    "value": "yes",
+    "quote": "**Interactive Analysis:** bidirectional cross-filtering on click",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "wide-range-of-charts": {
+    "value": "yes",
+    "quote": "Column, Stacked Column, Bar, Stacked Bar, Line, Area, Combo (Column + Line), Treemap, Scatter, and Gauge.",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "cross-filtering": {
+    "value": "yes",
+    "quote": "bidirectional cross-filtering on click",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "drill-through-navigation": {
+    "value": "yes",
+    "quote": "cross-page Drill-Through, Visual Calculations",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "imports-data-files": {
+    "value": "yes",
+    "quote": "fast native ingestion of **Excel (`.xlsx`/`.xls`)**, **CSV**, **Parquet**, **JSON**",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "connects-to-sql-databases": {
+    "value": "yes",
+    "quote": "**PostgreSQL, MySQL/MariaDB, SQLite, `.duckdb` files and partitioned Parquet",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "many-data-source-types": {
+    "value": "yes",
+    "quote": "**CSV**, **Parquet**, **JSON**, and **REST API (JSON)** endpoints",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "data-refresh": {
+    "value": "yes",
+    "quote": "**Refresh Data** reloads linked files/sources without losing visuals, measures, or relationships",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "handles-large-data": {
+    "value": "yes",
+    "quote": "the Rust engine reads tables straight from DuckDB (1M rows in ~0.13 s)",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "dax-time-intelligence": {
+    "value": "yes",
+    "quote": "full Time Intelligence (`TOTALYTD`, `TOTALQTD`, `TOTALMTD`, `PARALLELPERIOD`",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "quick-measures": {
+    "value": "yes",
+    "quote": "**Quick Measures & UDF Library:** quick measure wizard",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "dax-editor-assistance": {
+    "value": "yes",
+    "quote": "DAX editor with IntelliSense",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "calculation-groups": {
+    "value": "yes",
+    "quote": "calculation groups (`SELECTEDMEASURE`)",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "row-level-security": {
+    "value": "yes",
+    "quote": "row-level security (role-based \"view as\")",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "sql-editor": {
+    "value": "yes",
+    "quote": "**Schema/table navigator, preview, and SQL editor** that runs inside the connected database",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "data-grid-view": {
+    "value": "yes",
+    "quote": "**Data & Model Views:** tabular data inspector",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "report-themes": {
+    "value": "yes",
+    "quote": "light/dark theme manager",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "undo-or-crash-recovery": {
+    "value": "yes",
+    "quote": "**Undo / Redo** (`Ctrl+Z`, `Ctrl+Y`, and Ribbon controls)",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "familiar-or-adjustable-workspace": {
+    "value": "yes",
+    "quote": "with the same fluidity and familiarity as **Power BI Desktop**",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "pdf-or-image-export": {
+    "value": "yes",
+    "quote": "PNG per visual and multi-page PDF of the report",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "exports-table-data": {
+    "value": "yes",
+    "quote": "export of any visual's data to CSV/Excel with the current filters",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "multilingual-interface": {
+    "value": "yes",
+    "quote": "multi-language UI (`EN`, `PT`, `ES`)",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "The same binary also runs **headless** subcommands",
+    "source": "https://github.com/ludoviciphilip/VetroBI/blob/17395e129d0ea7269ede94bc6102e8d6bff204ec/README.md"
+   }
+  },
+  "Axis-Analytica/charted": {
+   "opens-power-bi-files": {
+    "value": "yes",
+    "quote": "Import Power BI projects (TMDL or `model.bim`, PBIR or the older `report.json`)",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "saves-power-bi-formats": {
+    "value": "yes",
+    "quote": "Export to a Power BI project: PBIP with the model in TMDL",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "runs-on-macos-or-linux": {
+    "value": "yes",
+    "quote": "A lightweight, local-first Power BI Desktop alternative for [Omarchy]",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "native-desktop-app": {
+    "value": "yes",
+    "quote": "A native window for Omarchy that follows your theme",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "dax-formulas": {
+    "value": "yes",
+    "quote": "A compiler from DAX to DuckDB SQL covering filter context",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "power-query-editor": {
+    "value": "yes",
+    "quote": "A query editor in the spirit of Power Query: applied steps you can select",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "table-relationships": {
+    "value": "yes",
+    "quote": "Drag one column onto another to relate them; charted counts the keys",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "interactive-dashboards": {
+    "value": "yes",
+    "quote": "build interactive reports with drill-down, drill-through, bookmarks and parameters",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "wide-range-of-charts": {
+    "value": "yes",
+    "quote": "clustered and stacked column and bar, line, pie, donut, scatter/bubble",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "cross-filtering": {
+    "value": "yes",
+    "quote": "Cross-filtering and highlighting between visuals",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "drill-through-navigation": {
+    "value": "yes",
+    "quote": "drill-through pages that open filtered to the data point you right-clicked",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "imports-data-files": {
+    "value": "yes",
+    "quote": "Sources: CSV, Excel (with a sheet navigator), JSON, Parquet",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "connects-to-sql-databases": {
+    "value": "yes",
+    "quote": "SQLite and PostgreSQL (their connectors are downloaded only after you agree",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "many-data-source-types": {
+    "value": "yes",
+    "quote": "JSON, Parquet, a folder of files, files on the web, and SQLite and PostgreSQL",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "handles-large-data": {
+    "value": "yes",
+    "quote": "A virtual grid that scrolls 10 million rows at 60 fps",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "calculated-columns": {
+    "value": "yes",
+    "quote": "Calculated columns written in DAX, with `RELATED`.",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "dax-time-intelligence": {
+    "value": "yes",
+    "quote": "time intelligence (`SAMEPERIODLASTYEAR`, `DATEADD`, `PARALLELPERIOD`",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "quick-measures": {
+    "value": "yes",
+    "quote": "Quick measures write the DAX for totals, averages and counts",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "dax-editor-assistance": {
+    "value": "yes",
+    "quote": "A Monaco editor with autocomplete, parameter hints, hover help, errors as you type",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "calculation-groups": {
+    "value": "yes",
+    "quote": "calculated tables and columns, calculation groups",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "data-grid-view": {
+    "value": "yes",
+    "quote": "A virtual grid that scrolls 10 million rows at 60 fps: sort, filter, find, copy.",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "report-themes": {
+    "value": "yes",
+    "quote": "Themes: one theme restyles charted itself and your reports together.",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "undo-or-crash-recovery": {
+    "value": "yes",
+    "quote": "Atomic saves, crash recovery, unlimited undo.",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "familiar-or-adjustable-workspace": {
+    "value": "yes",
+    "quote": "Layout profiles (Standard, Report + model, Two report pages, and your own): dock panes left or right",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "templates-or-sample-content": {
+    "value": "yes",
+    "quote": "The \"Harbor & Pine Outfitters\" sample: a deterministic retail star schema",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "pdf-or-image-export": {
+    "value": "yes",
+    "quote": "PDF export goes through the system's print dialog",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "exports-table-data": {
+    "value": "yes",
+    "quote": "Focus mode, show as a table, and export a visual's data to CSV.",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "shares-reports-with-others": {
+    "value": "yes",
+    "quote": "`.chartedz` bundles: a whole project in one file to share.",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "git-friendly-projects": {
+    "value": "yes",
+    "quote": "one small JSON file per page and visual, so changes diff well in git",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "multilingual-interface": {
+    "value": "yes",
+    "quote": "English, Danish and Arabic so far, right-to-left included",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "privacy-protections": {
+    "value": "yes",
+    "quote": "No telemetry. The network is used for database connectors",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "natural-language-questions": {
+    "value": "yes",
+    "quote": "asks the agent already on your desktop (Claude Code or Codex, Omarchy's default) to build or change things",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "ai-authoring-help": {
+    "value": "yes",
+    "quote": "an agent inside the app (Claude Code > or Codex) that builds pages and edits the model",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "mcp-server-for-agents": {
+    "value": "yes",
+    "quote": "`charted mcp --project DIR` serves them to agents run elsewhere",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "A command line for scripts and agents, all with `--json`",
+    "source": "https://github.com/Axis-Analytica/charted/blob/36faf40a3efda1919ca51d64745462a100141de6/README.md"
+   }
+  },
+  "diegoleteliers10/datan": {
+   "runs-on-macos-or-linux": {
+    "value": "yes",
+    "quote": "Requisitos: macOS 13+, Linux con glibc 2.35+",
+    "source": "https://github.com/diegoleteliers10/datan/blob/599bb95b11979de1883c3a3cb694f4f4ed6a3112/README.md"
+   },
+   "native-desktop-app": {
+    "value": "yes",
+    "quote": "App de escritorio multiplataforma para analisis de datos.",
+    "source": "https://github.com/diegoleteliers10/datan/blob/599bb95b11979de1883c3a3cb694f4f4ed6a3112/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Local first, sin servidor.",
+    "source": "https://github.com/diegoleteliers10/datan/blob/599bb95b11979de1883c3a3cb694f4f4ed6a3112/README.md"
+   },
+   "dax-formulas": {
+    "value": "yes",
+    "quote": "Motor DuckDB, lenguaje de medidas DAX-compatible",
+    "source": "https://github.com/diegoleteliers10/datan/blob/599bb95b11979de1883c3a3cb694f4f4ed6a3112/README.md"
+   },
+   "cross-filtering": {
+    "value": "yes",
+    "quote": "un informe de punta a punta contra Postgres, con cross-filter",
+    "source": "https://github.com/diegoleteliers10/datan/blob/599bb95b11979de1883c3a3cb694f4f4ed6a3112/README.md"
+   },
+   "connects-to-sql-databases": {
+    "value": "yes",
+    "quote": "el primer uso de PostgreSQL no descarga nada",
+    "source": "https://github.com/diegoleteliers10/datan/blob/599bb95b11979de1883c3a3cb694f4f4ed6a3112/README.md"
+   },
+   "dax-time-intelligence": {
+    "value": "yes",
+    "quote": "Completa. `DATEADD`, `DATESYTD`, `PARALLELPERIOD`, `PREVIOUSYEAR`.",
+    "source": "https://github.com/diegoleteliers10/datan/blob/599bb95b11979de1883c3a3cb694f4f4ed6a3112/README.md"
+   },
+   "data-grid-view": {
+    "value": "yes",
+    "quote": "La app abre, elige conexion, muestra el informe, cruza datos, guarda y exporta CSV.",
+    "source": "https://github.com/diegoleteliers10/datan/blob/599bb95b11979de1883c3a3cb694f4f4ed6a3112/README.md"
+   },
+   "exports-table-data": {
+    "value": "yes",
+    "quote": "muestra el informe, cruza datos, guarda y exporta CSV",
+    "source": "https://github.com/diegoleteliers10/datan/blob/599bb95b11979de1883c3a3cb694f4f4ed6a3112/README.md"
+   },
+   "opens-power-bi-files": {
+    "value": "no",
+    "quote": "| 4, import de PBIP / TMDL | Pendiente.",
+    "source": "https://github.com/diegoleteliers10/datan/blob/599bb95b11979de1883c3a3cb694f4f4ed6a3112/README.md",
+    "second_check": true
+   }
+  },
+  "pedrordgsr/measura": {
+   "runs-on-macos-or-linux": {
+    "value": "yes",
+    "quote": "same screens, on Windows, macOS and Linux.",
+    "source": "https://github.com/pedrordgsr/measura/blob/f540de82a33ce24cdb9ef8afe5827dc7a9e9509d/README.md"
+   },
+   "native-desktop-app": {
+    "value": "yes",
+    "quote": "An open-source clone of Power BI Desktop: same Power Query, same DAX, same screens",
+    "source": "https://github.com/pedrordgsr/measura/blob/f540de82a33ce24cdb9ef8afe5827dc7a9e9509d/README.md"
+   }
+  }
+ }
+}

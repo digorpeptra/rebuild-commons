@@ -1,0 +1,1498 @@
+{
+ "software": "frp",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "works-with-frp-peers",
+   "name": "Works with frp peers",
+   "group": "Setup"
+  },
+  {
+   "id": "reads-frp-config-files",
+   "name": "Reads frp config files",
+   "group": "Setup"
+  },
+  {
+   "id": "tcp-port-forwarding",
+   "name": "TCP port forwarding",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "udp-port-forwarding",
+   "name": "UDP port forwarding",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "http-domain-routing",
+   "name": "HTTP domain routing",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "https-passthrough-by-sni",
+   "name": "HTTPS passthrough by SNI",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "private-secret-key-tunnels",
+   "name": "Private secret-key tunnels",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "peer-to-peer-hole-punching",
+   "name": "Peer-to-peer hole punching",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "web-dashboard",
+   "name": "Web dashboard",
+   "group": "Management"
+  },
+  {
+   "id": "tls-encrypted-transport",
+   "name": "TLS encrypted transport",
+   "group": "Security"
+  },
+  {
+   "id": "token-authentication",
+   "name": "Token authentication",
+   "group": "Security"
+  },
+  {
+   "id": "config-hot-reload",
+   "name": "Config hot reload",
+   "group": "Management"
+  },
+  {
+   "id": "quic-transport",
+   "name": "QUIC transport",
+   "group": "Transport"
+  },
+  {
+   "id": "websocket-transport",
+   "name": "WebSocket transport",
+   "group": "Transport"
+  },
+  {
+   "id": "kcp-transport",
+   "name": "KCP transport",
+   "group": "Transport"
+  },
+  {
+   "id": "http-connect-multiplexing",
+   "name": "HTTP CONNECT multiplexing",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "https-termination",
+   "name": "HTTPS termination",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "proxy-protocol-support",
+   "name": "PROXY protocol support",
+   "group": "Traffic control"
+  },
+  {
+   "id": "stream-multiplexing",
+   "name": "Stream multiplexing",
+   "group": "Transport"
+  },
+  {
+   "id": "connection-pooling",
+   "name": "Connection pooling",
+   "group": "Transport"
+  },
+  {
+   "id": "bandwidth-limiting",
+   "name": "Bandwidth limiting",
+   "group": "Traffic control"
+  },
+  {
+   "id": "traffic-compression",
+   "name": "Traffic compression",
+   "group": "Traffic control"
+  },
+  {
+   "id": "traffic-encryption",
+   "name": "Traffic encryption",
+   "group": "Security"
+  },
+  {
+   "id": "load-balancing",
+   "name": "Load balancing",
+   "group": "Traffic control"
+  },
+  {
+   "id": "backend-health-checks",
+   "name": "Backend health checks",
+   "group": "Traffic control"
+  },
+  {
+   "id": "automatic-reconnection",
+   "name": "Automatic reconnection",
+   "group": "Transport"
+  },
+  {
+   "id": "connects-through-outbound-proxy",
+   "name": "Connects through outbound proxy",
+   "group": "Transport"
+  },
+  {
+   "id": "forward-proxy-plugins",
+   "name": "Forward proxy plugins",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "static-file-serving",
+   "name": "Static file serving",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "ssh-tunnel-gateway",
+   "name": "SSH tunnel gateway",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "virtual-network-vpn",
+   "name": "Virtual network VPN",
+   "group": "Tunnel types"
+  },
+  {
+   "id": "oidc-authentication",
+   "name": "OIDC authentication",
+   "group": "Security"
+  },
+  {
+   "id": "mutual-tls",
+   "name": "Mutual TLS",
+   "group": "Security"
+  },
+  {
+   "id": "per-client-credentials",
+   "name": "Per-client credentials",
+   "group": "Security"
+  },
+  {
+   "id": "allowed-port-limits",
+   "name": "Allowed port limits",
+   "group": "Traffic control"
+  },
+  {
+   "id": "automatic-remote-port-allocation",
+   "name": "Automatic remote port allocation",
+   "group": "Traffic control"
+  },
+  {
+   "id": "ip-allow-lists",
+   "name": "IP allow lists",
+   "group": "Security"
+  },
+  {
+   "id": "management-api",
+   "name": "Management API",
+   "group": "Management"
+  },
+  {
+   "id": "adds-proxies-at-runtime",
+   "name": "Adds proxies at runtime",
+   "group": "Management"
+  },
+  {
+   "id": "prometheus-metrics",
+   "name": "Prometheus metrics",
+   "group": "Management"
+  },
+  {
+   "id": "status-commands",
+   "name": "Status commands",
+   "group": "Management"
+  },
+  {
+   "id": "client-web-ui",
+   "name": "Client web UI",
+   "group": "Management"
+  },
+  {
+   "id": "toml-configuration-files",
+   "name": "TOML configuration files",
+   "group": "Setup"
+  },
+  {
+   "id": "command-line-quick-setup",
+   "name": "Command-line quick setup",
+   "group": "Setup"
+  },
+  {
+   "id": "single-self-contained-binary",
+   "name": "Single self-contained binary",
+   "group": "Setup"
+  },
+  {
+   "id": "docker-image",
+   "name": "Docker image",
+   "group": "Setup"
+  },
+  {
+   "id": "runs-as-system-service",
+   "name": "Runs as system service",
+   "group": "Setup"
+  },
+  {
+   "id": "cross-platform-support",
+   "name": "Cross-platform support",
+   "group": "Setup"
+  },
+  {
+   "id": "prebuilt-release-packages",
+   "name": "Prebuilt release packages",
+   "group": "Setup"
+  },
+  {
+   "id": "log-management",
+   "name": "Log management",
+   "group": "Management"
+  },
+  {
+   "id": "external-server-plugins",
+   "name": "External server plugins",
+   "group": "Management"
+  },
+  {
+   "id": "role-based-access-control",
+   "name": "Role-based access control",
+   "group": "Security"
+  },
+  {
+   "id": "audit-log",
+   "name": "Audit log",
+   "group": "Security"
+  },
+  {
+   "id": "brute-force-protection",
+   "name": "Brute-force protection",
+   "group": "Security"
+  },
+  {
+   "id": "external-token-source",
+   "name": "External token source",
+   "group": "Security"
+  },
+  {
+   "id": "noise-protocol-encryption",
+   "name": "Noise protocol encryption",
+   "group": "Security"
+  },
+  {
+   "id": "censorship-circumvention",
+   "name": "Censorship circumvention",
+   "group": "Transport"
+  },
+  {
+   "id": "network-tuning-options",
+   "name": "Network tuning options",
+   "group": "Transport"
+  },
+  {
+   "id": "ipv6-support",
+   "name": "IPv6 support",
+   "group": "Transport"
+  },
+  {
+   "id": "embeddable-as-a-library",
+   "name": "Embeddable as a library",
+   "group": "Setup"
+  }
+ ],
+ "answers": {
+  "rathole-org/rathole": {
+   "tcp-port-forwarding": {
+    "value": "yes",
+    "quote": "The protocol that needs forwarding. Possible values: [\"tcp\", \"udp\"].",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "udp-port-forwarding": {
+    "value": "yes",
+    "quote": "The protocol that needs forwarding. Possible values: [\"tcp\", \"udp\"].",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "tls-encrypted-transport": {
+    "value": "yes",
+    "quote": "TLS is also supported.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "token-authentication": {
+    "value": "yes",
+    "quote": "Tokens of services are mandatory and service-wise.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "config-hot-reload": {
+    "value": "yes",
+    "quote": "Services can be added or removed dynamically by hot-reloading the configuration file.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "websocket-transport": {
+    "value": "yes",
+    "quote": "# Necessary if `type` is \"websocket\"",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "traffic-encryption": {
+    "value": "yes",
+    "quote": "With the optional Noise Protocol, encryption can be configured at ease.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "noise-protocol-encryption": {
+    "value": "yes",
+    "quote": "With the optional Noise Protocol, encryption can be configured at ease.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "automatic-reconnection": {
+    "value": "yes",
+    "quote": "The interval between retry to connect to the server.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "connects-through-outbound-proxy": {
+    "value": "yes",
+    "quote": "The proxy used to connect to the server. `http` and `socks5` is supported.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "adds-proxies-at-runtime": {
+    "value": "yes",
+    "quote": "Services can be added or removed dynamically by hot-reloading the configuration file.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "toml-configuration-files": {
+    "value": "yes",
+    "quote": "Create `server.toml` with the following content and accommodate it to your needs.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "docker-image": {
+    "value": "yes",
+    "quote": "A [Docker image] is also available.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "runs-as-system-service": {
+    "value": "yes",
+    "quote": "To run `rathole` run as a background service on Linux, checkout the [systemd examples]",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "[build from source] **for other platforms and minimizing the binary**",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "prebuilt-release-packages": {
+    "value": "yes",
+    "quote": "A full-powered `rathole` can be obtained from the [release] page.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "log-management": {
+    "value": "yes",
+    "quote": "use environment variables to control the logging level.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "network-tuning-options": {
+    "value": "yes",
+    "quote": "If the bandwidth is more important, TCP_NODELAY can be opted out with `nodelay = false`.",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md"
+   },
+   "management-api": {
+    "value": "no",
+    "quote": "- [ ] HTTP APIs for configuration",
+    "source": "https://github.com/rathole-org/rathole/blob/a292f7ed5402f840415fc6a53827da2f34337856/README.md",
+    "second_check": true
+   }
+  },
+  "AkinoKaede/asport": {
+   "udp-port-forwarding": {
+    "value": "yes",
+    "quote": "ASPORT uses QUIC's unidirectional stream and unreliable datagram to",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "quic-transport": {
+    "value": "yes",
+    "quote": "A quick and secure reverse tunnel based on QUIC.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "tls-encrypted-transport": {
+    "value": "yes",
+    "quote": "which uses TLS 1.3 for encryption.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "traffic-encryption": {
+    "value": "yes",
+    "quote": "which uses TLS 1.3 for encryption.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "stream-multiplexing": {
+    "value": "yes",
+    "quote": "All streams and datagrams are multiplexed in a single QUIC connection.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "proxy-protocol-support": {
+    "value": "yes",
+    "quote": "[PROXY protocol] support in Client.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "noise-protocol-encryption": {
+    "value": "yes",
+    "quote": "Noise serves as a security layer that replaces TLS",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "network-tuning-options": {
+    "value": "yes",
+    "quote": "User-space congestion control. You can use BBR on any platform",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "embeddable-as-a-library": {
+    "value": "yes",
+    "quote": "Library. The protocol itself, protocol & model abstraction",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md"
+   },
+   "web-dashboard": {
+    "value": "no",
+    "quote": "- [ ] Web status monitor for `asport-server`.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md",
+    "second_check": true
+   },
+   "management-api": {
+    "value": "no",
+    "quote": "- [ ] REST/RPC interface for `asport-server`.",
+    "source": "https://github.com/AkinoKaede/asport/blob/980c3d4d8abaf8f45800b0704dfd4bc552b2e53e/README.md",
+    "second_check": true
+   }
+  },
+  "Nu0vo1212/Rust-Frp": {
+   "works-with-frp-peers": {
+    "value": "yes",
+    "quote": "interoperates directly with official `frps` / `frpc` (verified against v0.71.0).",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "reads-frp-config-files": {
+    "value": "yes",
+    "quote": "Parse legacy `frpc.ini` / `frps.ini`",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "tcp-port-forwarding": {
+    "value": "yes",
+    "quote": "The most common port forwarding",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "udp-port-forwarding": {
+    "value": "yes",
+    "quote": "UDP forwarding; each proxy uses a single work connection",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "http-domain-routing": {
+    "value": "yes",
+    "quote": "Domain-based routing with `locations` prefixes, Basic Auth, Host rewriting",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "https-passthrough-by-sni": {
+    "value": "yes",
+    "quote": "Routes by sniffing only the SNI in ClientHello; TLS is not terminated",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "private-secret-key-tunnels": {
+    "value": "yes",
+    "quote": "Private tunnel; the server opens no public port, `secret_key` plus an `allow_users` allowlist",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "peer-to-peer-hole-punching": {
+    "value": "yes",
+    "quote": "UDP hole punching with QUIC / KCP direct connections; data bypasses the server.",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Built-in web dashboard plus Prometheus `/metrics`",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "tls-encrypted-transport": {
+    "value": "yes",
+    "quote": "TLS (`transport.tls`) with upstream's custom-first-byte disguise.",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "quic-transport": {
+    "value": "yes",
+    "quote": "QUIC transport (`transport_protocol = \"quic\"`): 1-RTT handshake, per-stream multiplexing",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "websocket-transport": {
+    "value": "yes",
+    "quote": "WebSocket / WSS (`websocket = true`), auto-detected by path on the same port",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "kcp-transport": {
+    "value": "yes",
+    "quote": "KCP for lossy networks: usable as an xtcp direct-connect channel or as a standalone transport",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "http-connect-multiplexing": {
+    "value": "yes",
+    "quote": "HTTP CONNECT multiplexing; several proxies share one server port",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "https-termination": {
+    "value": "yes",
+    "quote": "a static site, or a TLS terminator.",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "proxy-protocol-support": {
+    "value": "yes",
+    "quote": "Proxy Protocol v1 / v2 to pass the real client IP",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "stream-multiplexing": {
+    "value": "yes",
+    "quote": "yamux multiplexing (`transport.tcpMux`); control and work connections share one TCP connection",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "bandwidth-limiting": {
+    "value": "yes",
+    "quote": "Bandwidth limiting: per-proxy `bandwidth_limit` (e.g. `1MB`) enforced by a token bucket",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "traffic-encryption": {
+    "value": "yes",
+    "quote": "TLS (`transport.tls`) with upstream's custom-first-byte disguise.",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "load-balancing": {
+    "value": "yes",
+    "quote": "Group load balancing: several proxies sharing a `group` and a `remote_port`",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "backend-health-checks": {
+    "value": "yes",
+    "quote": "Health checks: `tcp` / `http` probes; failing backends are removed and re-added automatically",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "forward-proxy-plugins": {
+    "value": "yes",
+    "quote": "All nine upstream plugins are implemented: `http_proxy` / `socks5`",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "static-file-serving": {
+    "value": "yes",
+    "quote": "frpc alone can act as a forward proxy, a static site",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "ssh-tunnel-gateway": {
+    "value": "yes",
+    "quote": "SSH tunnel gateway (`sshTunnelGateway`): an SSH server embedded in the server",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "virtual-network-vpn": {
+    "value": "yes",
+    "quote": "(TCP / UDP proxies, vhost, VNet, xtcp rendezvous, dashboard)",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "oidc-authentication": {
+    "value": "yes",
+    "quote": "OIDC authentication (`auth.method = \"oidc\"`) against any standards-compliant IdP",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "mutual-tls": {
+    "value": "yes",
+    "quote": "`trustedCaFile` enables client certificates (mTLS).",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "allowed-port-limits": {
+    "value": "yes",
+    "quote": "Port allowlist: `allowPorts` + `maxPortsPerClient`",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "ip-allow-lists": {
+    "value": "yes",
+    "quote": "IP allow/deny lists (`[acl]`) with CIDR syntax, `deny` wins.",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "management-api": {
+    "value": "yes",
+    "quote": "Dashboard API v2 (`/api/v2/*`): uniform error envelope, pagination, stable ordering",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "adds-proxies-at-runtime": {
+    "value": "yes",
+    "quote": "Add or remove proxies and kick clients from the dashboard",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "Prometheus `/metrics` (opt-in via `enablePrometheus = true`, off by default)",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "client-web-ui": {
+    "value": "yes",
+    "quote": "Client local web UI / API (`[webServer] port = 7400`)",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "toml-configuration-files": {
+    "value": "yes",
+    "quote": "Read/write frp TOML config (with key-name compatibility)",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "single-self-contained-binary": {
+    "value": "yes",
+    "quote": "Single binary, no runtime",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "(Windows / Linux amd64 / Linux arm64 / Android, plus a source tarball).",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "prebuilt-release-packages": {
+    "value": "yes",
+    "quote": "Grab the package for your platform from",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "log-management": {
+    "value": "yes",
+    "quote": "Log rotation: `log.to` + `log.maxDays`, split and cleaned daily",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "external-server-plugins": {
+    "value": "yes",
+    "quote": "HTTP plugins (`httpPlugins`): the server calls out to an external HTTP service",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "RBAC role table (`[[roles]]`) matched in order",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "audit-log": {
+    "value": "yes",
+    "quote": "Audit log (`[audit]`): append-only JSONL plus an in-memory ring buffer",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   },
+   "embeddable-as-a-library": {
+    "value": "yes",
+    "quote": "Or: use protocol / config / crypto as a library",
+    "source": "https://github.com/Nu0vo1212/Rust-Frp/blob/bf6163976b40c34d0c7b9a8a37d985933bd14e5c/README.md"
+   }
+  },
+  "liudf0716/rust-frp-client": {
+   "works-with-frp-peers": {
+    "value": "yes",
+    "quote": "用rust语言实现的frp客户端",
+    "source": "https://github.com/liudf0716/rust-frp-client/blob/87733f556bcbb306c63fa444caea1d901a1d50b7/README.md"
+   },
+   "connection-pooling": {
+    "value": "yes",
+    "quote": "处理xfrpc端发送的TypeNewWorkConn消息，注册该工作连接到连接池中",
+    "source": "https://github.com/liudf0716/rust-frp-client/blob/87733f556bcbb306c63fa444caea1d901a1d50b7/README.md"
+   },
+   "traffic-encryption": {
+    "value": "yes",
+    "quote": "本流程图默认配置只有控制连接加密，工作连接不加密（可配置）",
+    "source": "https://github.com/liudf0716/rust-frp-client/blob/87733f556bcbb306c63fa444caea1d901a1d50b7/README.md"
+   }
+  },
+  "xbclub/rabbithole": {
+   "tcp-port-forwarding": {
+    "value": "yes",
+    "quote": "`TCP` / `UDP` 端口映射",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "udp-port-forwarding": {
+    "value": "yes",
+    "quote": "`TCP` / `UDP` 端口映射",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "http-domain-routing": {
+    "value": "yes",
+    "quote": "`HTTP`（域名 / 子域名路由、头改写、Basic 鉴权、自定义 404）",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "https-passthrough-by-sni": {
+    "value": "yes",
+    "quote": "`HTTPS`（SNI 透传 + 多证书服务端终结）",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "private-secret-key-tunnels": {
+    "value": "yes",
+    "quote": "`STCP` / `SUDP`（点对点密钥访问，不暴露公网端口）",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "peer-to-peer-hole-punching": {
+    "value": "yes",
+    "quote": "`XTCP`（P2P NAT 打洞，支持 KCP 直连与失败自动回退）",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "内置 React 19 + shadcn/ui 控制台与 SQLite",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "tls-encrypted-transport": {
+    "value": "yes",
+    "quote": "支持 `tcp` / `tls`（自动生成自签证书）",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "token-authentication": {
+    "value": "yes",
+    "quote": "HMAC 挑战应答、一键轮换密钥",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "config-hot-reload": {
+    "value": "yes",
+    "quote": "单二进制开箱即用 · 客户端零配置热更新",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "quic-transport": {
+    "value": "yes",
+    "quote": "`ws` / `wss` / `quic` / `kcp` 与 yamux 多路复用",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "websocket-transport": {
+    "value": "yes",
+    "quote": "`ws` / `wss` / `quic` / `kcp` 与 yamux 多路复用",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "kcp-transport": {
+    "value": "yes",
+    "quote": "`ws` / `wss` / `quic` / `kcp` 与 yamux 多路复用",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "http-connect-multiplexing": {
+    "value": "yes",
+    "quote": "`TCPMux`（HTTP CONNECT 多路复用）",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "https-termination": {
+    "value": "yes",
+    "quote": "`HTTPS`（SNI 透传 + 多证书服务端终结）",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "proxy-protocol-support": {
+    "value": "yes",
+    "quote": "Snappy 压缩、PROXY protocol v1/v2",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "stream-multiplexing": {
+    "value": "yes",
+    "quote": "`ws` / `wss` / `quic` / `kcp` 与 yamux 多路复用",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "connection-pooling": {
+    "value": "yes",
+    "quote": "连接预热池、TCP / HTTP 健康检查",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "bandwidth-limiting": {
+    "value": "yes",
+    "quote": "Group 负载均衡、双向带宽限速、Snappy 压缩",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "traffic-compression": {
+    "value": "yes",
+    "quote": "双向带宽限速、Snappy 压缩、PROXY protocol v1/v2",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "traffic-encryption": {
+    "value": "yes",
+    "quote": "客户端控制面与隧道入口（默认 TLS）",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "load-balancing": {
+    "value": "yes",
+    "quote": "TCP / HTTP 健康检查、Group 负载均衡",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "backend-health-checks": {
+    "value": "yes",
+    "quote": "连接预热池、TCP / HTTP 健康检查",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "automatic-reconnection": {
+    "value": "yes",
+    "quote": "零配置自动重连",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "connects-through-outbound-proxy": {
+    "value": "yes",
+    "quote": "客户端支持经 HTTP CONNECT / SOCKS5 代理出网与自定义 DNS",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "forward-proxy-plugins": {
+    "value": "yes",
+    "quote": "内置 **9 种客户端插件**：`http_proxy`、`socks5`、`static_file`",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "static-file-serving": {
+    "value": "yes",
+    "quote": "`http_proxy`、`socks5`、`static_file`、`unix_domain_socket`",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "ssh-tunnel-gateway": {
+    "value": "yes",
+    "quote": "内置 **SSH Tunnel Gateway**：支持免装客户端直接 `ssh -R` 建立临时转发",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "per-client-credentials": {
+    "value": "yes",
+    "quote": "填入名称后系统会签发一次性密钥",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "allowed-port-limits": {
+    "value": "yes",
+    "quote": "端口白名单与自动分配、IPv4/IPv6、客户端级配额",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "automatic-remote-port-allocation": {
+    "value": "yes",
+    "quote": "端口白名单与自动分配",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "management-api": {
+    "value": "yes",
+    "quote": "Web 管理控制台与 API",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "adds-proxies-at-runtime": {
+    "value": "yes",
+    "quote": "在 Web 控制台或 `rhctl` CLI 中随时增删改转发规则，秒级推送生效",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "操作事件审计、Prometheus 指标导出",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "status-commands": {
+    "value": "yes",
+    "quote": "rhctl stats overview",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "toml-configuration-files": {
+    "value": "yes",
+    "quote": "均可在 `server.toml` 自定义",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "command-line-quick-setup": {
+    "value": "yes",
+    "quote": "在内网机器上粘贴一条命令接入后，再也不需要碰客户端配置",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "single-self-contained-binary": {
+    "value": "yes",
+    "quote": "**单二进制开箱即用**：内置 React 19 + shadcn/ui 控制台与 SQLite",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "docker-image": {
+    "value": "yes",
+    "quote": "多架构官方 Docker 镜像（`linux/amd64` + `linux/arm64`）",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "runs-as-system-service": {
+    "value": "yes",
+    "quote": "Linux 一键安装脚本（推荐，自动注册 systemd 服务）",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "Linux（musl 静态链接）/ macOS / Windows（`amd64` + `arm64`）单二进制",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "prebuilt-release-packages": {
+    "value": "yes",
+    "quote": "从 [GitHub Releases] 下载对应平台包",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "audit-log": {
+    "value": "yes",
+    "quote": "一次性密钥分发与在线轮换、操作事件审计",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "network-tuning-options": {
+    "value": "yes",
+    "quote": "把系统和 RabbitHole 两头的缓存一起调大",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "ipv6-support": {
+    "value": "yes",
+    "quote": "端口白名单与自动分配、IPv4/IPv6",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md"
+   },
+   "works-with-frp-peers": {
+    "value": "no",
+    "quote": "自有 RHTP 协议（功能对齐 frp，**不兼容** frpc/frps）",
+    "source": "https://github.com/xbclub/rabbithole/blob/b89d2efda93b2484132f11871ac782b06c0f38b6/README.md",
+    "second_check": true
+   }
+  },
+  "bit-hot/frp": {},
+  "viogus/frp-rs": {
+   "works-with-frp-peers": {
+    "value": "yes",
+    "quote": "It speaks the same wire protocol as the Go version",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "reads-frp-config-files": {
+    "value": "yes",
+    "quote": "identical v0.72.0 TOML configs, zero errors across all rounds",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "tcp-port-forwarding": {
+    "value": "yes",
+    "quote": "| TCP proxy | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "udp-port-forwarding": {
+    "value": "yes",
+    "quote": "| UDP proxy | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "http-domain-routing": {
+    "value": "yes",
+    "quote": "| HTTP VHost routing | — | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "https-passthrough-by-sni": {
+    "value": "yes",
+    "quote": "| HTTPS VHost routing | — | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "private-secret-key-tunnels": {
+    "value": "yes",
+    "quote": "| STCP / sk routing | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "peer-to-peer-hole-punching": {
+    "value": "yes",
+    "quote": "| XTCP (NAT hole punch)| ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "| Dashboard (web UI) | — | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "tls-encrypted-transport": {
+    "value": "yes",
+    "quote": "| TLS transport | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "token-authentication": {
+    "value": "yes",
+    "quote": "| Token authentication | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "config-hot-reload": {
+    "value": "yes",
+    "quote": "| Server config reload | — | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "quic-transport": {
+    "value": "yes",
+    "quote": "| QUIC transport | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "websocket-transport": {
+    "value": "yes",
+    "quote": "| WebSocket transport | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "kcp-transport": {
+    "value": "yes",
+    "quote": "| KCP transport | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "http-connect-multiplexing": {
+    "value": "yes",
+    "quote": "| TCPMux HTTP CONNECT | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "https-termination": {
+    "value": "yes",
+    "quote": "`static_file`, `unix_domain_socket`, `http2https`, `https2http`, `https2https`",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "stream-multiplexing": {
+    "value": "yes",
+    "quote": "| TCP multiplexing (yamux) | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "bandwidth-limiting": {
+    "value": "yes",
+    "quote": "| Bandwidth limiting | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "traffic-compression": {
+    "value": "yes",
+    "quote": "| Compression (Snappy) | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "traffic-encryption": {
+    "value": "yes",
+    "quote": "| Encryption (AES-128-CFB) | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "backend-health-checks": {
+    "value": "yes",
+    "quote": "| TCP health checks | ✅ | — |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "forward-proxy-plugins": {
+    "value": "yes",
+    "quote": "Client plugins: `http_proxy`, `socks5`, `static_file`",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "static-file-serving": {
+    "value": "yes",
+    "quote": "Client plugins: `http_proxy`, `socks5`, `static_file`",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "ssh-tunnel-gateway": {
+    "value": "yes",
+    "quote": "**The SSH gateway fails closed**",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "virtual-network-vpn": {
+    "value": "yes",
+    "quote": "| VirtualNet (L3 VPN) | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "oidc-authentication": {
+    "value": "yes",
+    "quote": "| OIDC authentication | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "automatic-remote-port-allocation": {
+    "value": "yes",
+    "quote": "| Auto port allocation | — | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "management-api": {
+    "value": "yes",
+    "quote": "| Management REST API | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "adds-proxies-at-runtime": {
+    "value": "yes",
+    "quote": "persists runtime proxy/visitor entries for admin API CRUD",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "| Prometheus metrics | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "toml-configuration-files": {
+    "value": "yes",
+    "quote": "identical v0.72.0 TOML configs, zero errors across all rounds",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   },
+   "external-token-source": {
+    "value": "yes",
+    "quote": "| Dynamic auth tokenSource | ✅ | ✅ |",
+    "source": "https://github.com/viogus/frp-rs/blob/b942c91e0924090ad808165eb5a34a2527af661e/README.md"
+   }
+  },
+  "HuChengSheng/rfrp": {
+   "works-with-frp-peers": {
+    "value": "yes",
+    "quote": "Use `--mode frp` to connect **rfrpc to frps** or **frpc to rfrps**.",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "tcp-port-forwarding": {
+    "value": "yes",
+    "quote": "Forward TCP or UDP, route HTTP and HTTPS by hostname",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "udp-port-forwarding": {
+    "value": "yes",
+    "quote": "Forward TCP or UDP, route HTTP and HTTPS by hostname",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "http-domain-routing": {
+    "value": "yes",
+    "quote": "route HTTP and HTTPS by hostname",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "https-passthrough-by-sni": {
+    "value": "yes",
+    "quote": "Share a port by hostname and path, pass TLS through or terminate HTTPS",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "private-secret-key-tunnels": {
+    "value": "yes",
+    "quote": "Keep an existing frp endpoint or use UDP, HTTP, STCP and XTCP",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "peer-to-peer-hole-punching": {
+    "value": "yes",
+    "quote": "Keep an existing frp endpoint or use UDP, HTTP, STCP and XTCP",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "tls-encrypted-transport": {
+    "value": "yes",
+    "quote": "rfrp runs in native mode, sets up TLS 1.3",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "token-authentication": {
+    "value": "yes",
+    "quote": "The Connection Key authenticates the tunnel client.",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "config-hot-reload": {
+    "value": "yes",
+    "quote": "Map ports, reload services, run under systemd or troubleshoot",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "http-connect-multiplexing": {
+    "value": "yes",
+    "quote": "Route TCP by CONNECT destination or limit traffic",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "https-termination": {
+    "value": "yes",
+    "quote": "pass TLS through or terminate HTTPS",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "proxy-protocol-support": {
+    "value": "yes",
+    "quote": "[Load balancing and health checks] · [PROXY protocol]",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "stream-multiplexing": {
+    "value": "yes",
+    "quote": "[Choose multiplexed or dedicated connections per service] on the same client.",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "connection-pooling": {
+    "value": "yes",
+    "quote": "The client adjusts spare connections as demand changes.",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "bandwidth-limiting": {
+    "value": "yes",
+    "quote": "[Shared TCP listener] · [Bandwidth limits]",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "traffic-compression": {
+    "value": "yes",
+    "quote": "Native clients use [automatic Zstandard compression] by default.",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "traffic-encryption": {
+    "value": "yes",
+    "quote": "rfrp runs in native mode, sets up TLS 1.3",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "load-balancing": {
+    "value": "yes",
+    "quote": "Balance backend traffic, check health and forward visitor addresses",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "backend-health-checks": {
+    "value": "yes",
+    "quote": "Balance backend traffic, check health and forward visitor addresses",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "ssh-tunnel-gateway": {
+    "value": "yes",
+    "quote": "[Virtual network] · [SSH reverse forwarding]",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "virtual-network-vpn": {
+    "value": "yes",
+    "quote": "[Virtual network] · [SSH reverse forwarding]",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "mutual-tls": {
+    "value": "yes",
+    "quote": "[Tunnel accounts] · [Token and mTLS on one gateway]",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "per-client-credentials": {
+    "value": "yes",
+    "quote": "Give clients separate credentials and ports",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "allowed-port-limits": {
+    "value": "yes",
+    "quote": "Configure TLS, credentials, allowed ports, compression or the dashboard",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "automatic-remote-port-allocation": {
+    "value": "yes",
+    "quote": "Use `-m 0:8080` to request a [free gateway port]",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "management-api": {
+    "value": "yes",
+    "quote": "[Gateway API] · [Store] · [Reload]",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "adds-proxies-at-runtime": {
+    "value": "yes",
+    "quote": "Inspect quotas and change mappings while running",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "status-commands": {
+    "value": "yes",
+    "quote": "Run `rfrpc st` to find the assigned number",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "toml-configuration-files": {
+    "value": "yes",
+    "quote": "On the first run, `rfrps` creates `rfrps.toml`.",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "command-line-quick-setup": {
+    "value": "yes",
+    "quote": "rfrpc -s 192.168.1.3 -m 6000:8080",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "docker-image": {
+    "value": "yes",
+    "quote": "| Docker | [Gateway image] · [Client image]",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "runs-as-system-service": {
+    "value": "yes",
+    "quote": "Map ports, reload services, run under systemd or troubleshoot",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "[Choose an OS and CPU architecture and verify SHA-256]",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "prebuilt-release-packages": {
+    "value": "yes",
+    "quote": "| Prebuilt binaries | [v0.3.0 archives]",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   },
+   "embeddable-as-a-library": {
+    "value": "yes",
+    "quote": "Embed either endpoint in Rust",
+    "source": "https://github.com/HuChengSheng/rfrp/blob/926268205169e145dd4344c8e325dafba9ee2814/README.md"
+   }
+  },
+  "qianqianjie-999/rust_frp": {
+   "tcp-port-forwarding": {
+    "value": "yes",
+    "quote": "**TCP 代理**：将内网 TCP 服务暴露到公网，支持任意端口",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "udp-port-forwarding": {
+    "value": "yes",
+    "quote": "**UDP 代理**：支持 UDP 数据包双向转发",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "http-domain-routing": {
+    "value": "yes",
+    "quote": "**HTTP 虚拟主机**：基于域名的 HTTP/HTTPS 路由",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "private-secret-key-tunnels": {
+    "value": "yes",
+    "quote": "**STCP（安全 TCP）**：服务端中转的安全 TCP，无需在服务端开放额外端口映射",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "peer-to-peer-hole-punching": {
+    "value": "yes",
+    "quote": "**XTCP（P2P TCP）**：点对点直连，支持 NAT 穿透打洞",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "| Dashboard 凭据 | `web_server.user/password` 必须成对配置且非空",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "tls-encrypted-transport": {
+    "value": "yes",
+    "quote": "**TLS 加密**：使用 rustls 实现",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "token-authentication": {
+    "value": "yes",
+    "quote": "认证：Token 认证、HMAC 签名、OIDC 认证",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "config-hot-reload": {
+    "value": "yes",
+    "quote": "**配置热重载**：支持 SIGHUP 信号、文件监听、API 触发三种方式重载配置",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "quic-transport": {
+    "value": "yes",
+    "quote": "**QUIC 协议**：基于 quinn 的 QUIC (TLS 1.3) 传输",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "websocket-transport": {
+    "value": "yes",
+    "quote": "**WebSocket / WSS 传输**：`protocol = \"websocket\"`（明文）",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "kcp-transport": {
+    "value": "yes",
+    "quote": "**KCP 协议**：基于 UDP 的低延迟可靠传输协议",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "http-connect-multiplexing": {
+    "value": "yes",
+    "quote": "HTTP CONNECT 复用：服务器在 `tcpmux_http_connect_port` 单端口按域名",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "https-termination": {
+    "value": "yes",
+    "quote": "`socks5`、`https2http`/`tls2raw`、`https2https`、`http2http`、`http2https`",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "proxy-protocol-support": {
+    "value": "yes",
+    "quote": "**PROXY Protocol（v1 / v2）**：可选启用，透传真实访问者 IP",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "stream-multiplexing": {
+    "value": "yes",
+    "quote": "单 UDP 连接多路复用承载控制连接与全部工作连接",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "connection-pooling": {
+    "value": "yes",
+    "quote": "**连接池**：内置连接池管理，支持空闲超时和生命周期控制",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "bandwidth-limiting": {
+    "value": "yes",
+    "quote": "**带宽限制**：支持代理级和全局级带宽限制，基于令牌桶算法",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "traffic-compression": {
+    "value": "yes",
+    "quote": "**应用层压缩**：per-proxy `use_compression`，工作连接 snappy 压缩",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "traffic-encryption": {
+    "value": "yes",
+    "quote": "`use_encryption`：工作连接 AES-256-GCM 加密",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "load-balancing": {
+    "value": "yes",
+    "quote": "| 负载均衡 | 配合健康检查实现负载分配 |",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "backend-health-checks": {
+    "value": "yes",
+    "quote": "**健康检查**：支持 TCP 和 HTTP 健康检查，自动检测后端服务状态",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "forward-proxy-plugins": {
+    "value": "yes",
+    "quote": "`http_proxy`（CONNECT 隧道 + 普通 HTTP 正向代理）、`socks5`",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "static-file-serving": {
+    "value": "yes",
+    "quote": "`unix_domain_socket`、`static_file`（路径遍历防护）",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "oidc-authentication": {
+    "value": "yes",
+    "quote": "**OIDC 认证**：服务端拉取 issuer 的 Discovery + JWKS",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "mutual-tls": {
+    "value": "yes",
+    "quote": "mTLS 强制（`require_client_cert = true`）后再打开此项",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "allowed-port-limits": {
+    "value": "yes",
+    "quote": "**端口白名单**：服务器默认拒绝未明确允许的端口",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "management-api": {
+    "value": "yes",
+    "quote": "服务端 `/api/proxies`（`traffic_in/out`）+ Prometheus per-proxy 指标",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "adds-proxies-at-runtime": {
+    "value": "yes",
+    "quote": "| 动态调整 | 运行时调整代理规则 |",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "服务端 `/api/proxies`（`traffic_in/out`）+ Prometheus per-proxy 指标",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "status-commands": {
+    "value": "yes",
+    "quote": "`verify`（校验配置）/ `reload`（热重载）/ `status`（代理状态）",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "toml-configuration-files": {
+    "value": "yes",
+    "quote": "**多格式配置**：支持 TOML、YAML、JSON 配置格式",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "command-line-quick-setup": {
+    "value": "yes",
+    "quote": "`frpc [visitor]`（单代理/访客快速启动，9 类代理）",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "single-self-contained-binary": {
+    "value": "yes",
+    "quote": "静态编译生成的可执行文件不依赖系统动态库，可直接在任何 Linux 系统上运行",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "cargo build --release --target x86_64-pc-windows-gnu",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "log-management": {
+    "value": "yes",
+    "quote": "stderr + 文件双写、按天轮转、保留 `maxDays` 天",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "external-server-plugins": {
+    "value": "yes",
+    "quote": "**服务端 HTTP 插件**：`[[http_plugins]]` 配置外部 HTTP 服务",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "brute-force-protection": {
+    "value": "yes",
+    "quote": "次连续失败后锁定 `auth.login_lockout_secs`（默认 600）秒",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "external-token-source": {
+    "value": "yes",
+    "quote": "**tokenSource 动态令牌**：`auth.tokenSource` 支持 `type = \"file\"`（读文件）",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md"
+   },
+   "works-with-frp-peers": {
+    "value": "no",
+    "quote": "线协议是我们自己的——不兼容，也不计划兼容。",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md",
+    "second_check": true
+   },
+   "reads-frp-config-files": {
+    "value": "partial",
+    "quote": "**仍有部分原版字段暂未支持**，非严格模式下解析成功并 WARN 提示、严格模式下直接报错",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md",
+    "second_check": true
+   },
+   "ssh-tunnel-gateway": {
+    "value": "no",
+    "quote": "尚未支持的主要项： > 客户端插件 `virtual_net`、SSH 隧道网关",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md",
+    "second_check": true
+   },
+   "virtual-network-vpn": {
+    "value": "no",
+    "quote": "尚未支持的主要项： > 客户端插件 `virtual_net`",
+    "source": "https://github.com/qianqianjie-999/rust_frp/blob/2a561261ab08de59f0b5f7e32c851b034ddf3d93/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

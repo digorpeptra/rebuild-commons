@@ -1,0 +1,1644 @@
+{
+ "software": "MobaXterm",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "sftp-file-browser",
+   "name": "SFTP file browser",
+   "group": "Files"
+  },
+  {
+   "id": "x11-forwarding",
+   "name": "X11 forwarding",
+   "group": "Connections"
+  },
+  {
+   "id": "imports-mobaxterm-sessions",
+   "name": "Imports MobaXterm sessions",
+   "group": "Sessions"
+  },
+  {
+   "id": "ssh-connections",
+   "name": "SSH connections",
+   "group": "Connections"
+  },
+  {
+   "id": "saved-sessions",
+   "name": "Saved sessions",
+   "group": "Sessions"
+  },
+  {
+   "id": "session-folders",
+   "name": "Session folders",
+   "group": "Sessions"
+  },
+  {
+   "id": "rdp-remote-desktop",
+   "name": "RDP remote desktop",
+   "group": "Connections"
+  },
+  {
+   "id": "vnc-connections",
+   "name": "VNC connections",
+   "group": "Connections"
+  },
+  {
+   "id": "serial-console",
+   "name": "Serial console",
+   "group": "Connections"
+  },
+  {
+   "id": "telnet-connections",
+   "name": "Telnet connections",
+   "group": "Connections"
+  },
+  {
+   "id": "port-forwarding",
+   "name": "Port forwarding",
+   "group": "Connections"
+  },
+  {
+   "id": "jump-hosts",
+   "name": "Jump hosts",
+   "group": "Connections"
+  },
+  {
+   "id": "multi-terminal-input",
+   "name": "Multi-terminal input",
+   "group": "Terminal"
+  },
+  {
+   "id": "split-panes",
+   "name": "Split panes",
+   "group": "Terminal"
+  },
+  {
+   "id": "tabbed-interface",
+   "name": "Tabbed interface",
+   "group": "Terminal"
+  },
+  {
+   "id": "remote-file-editing",
+   "name": "Remote file editing",
+   "group": "Files"
+  },
+  {
+   "id": "password-vault",
+   "name": "Password vault",
+   "group": "Security"
+  },
+  {
+   "id": "ssh-key-login",
+   "name": "SSH key login",
+   "group": "Security"
+  },
+  {
+   "id": "local-shells",
+   "name": "Local shells",
+   "group": "Terminal"
+  },
+  {
+   "id": "runs-on-several-systems",
+   "name": "Runs on several systems",
+   "group": "Setup and appearance"
+  },
+  {
+   "id": "portable-version",
+   "name": "Portable version",
+   "group": "Setup and appearance"
+  },
+  {
+   "id": "command-snippets",
+   "name": "Command snippets",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "session-logging",
+   "name": "Session logging",
+   "group": "Terminal"
+  },
+  {
+   "id": "server-monitoring",
+   "name": "Server monitoring",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "extra-connection-protocols",
+   "name": "Extra connection protocols",
+   "group": "Connections"
+  },
+  {
+   "id": "automatic-reconnect",
+   "name": "Automatic reconnect",
+   "group": "Connections"
+  },
+  {
+   "id": "host-key-verification",
+   "name": "Host key verification",
+   "group": "Security"
+  },
+  {
+   "id": "keyword-highlighting",
+   "name": "Keyword highlighting",
+   "group": "Terminal"
+  },
+  {
+   "id": "terminal-text-search",
+   "name": "Terminal text search",
+   "group": "Terminal"
+  },
+  {
+   "id": "detachable-tabs",
+   "name": "Detachable tabs",
+   "group": "Terminal"
+  },
+  {
+   "id": "saved-workspaces",
+   "name": "Saved workspaces",
+   "group": "Sessions"
+  },
+  {
+   "id": "paste-protection",
+   "name": "Paste protection",
+   "group": "Security"
+  },
+  {
+   "id": "clipboard-features",
+   "name": "Clipboard features",
+   "group": "Terminal"
+  },
+  {
+   "id": "color-themes",
+   "name": "Color themes",
+   "group": "Setup and appearance"
+  },
+  {
+   "id": "adjustable-fonts",
+   "name": "Adjustable fonts",
+   "group": "Setup and appearance"
+  },
+  {
+   "id": "background-images",
+   "name": "Background images",
+   "group": "Setup and appearance"
+  },
+  {
+   "id": "keyboard-shortcuts",
+   "name": "Keyboard shortcuts",
+   "group": "Setup and appearance"
+  },
+  {
+   "id": "quick-launch",
+   "name": "Quick launch",
+   "group": "Sessions"
+  },
+  {
+   "id": "login-scripts",
+   "name": "Login scripts",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "command-line-control",
+   "name": "Command line control",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "plugin-support",
+   "name": "Plugin support",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "cloud-sync",
+   "name": "Cloud sync",
+   "group": "Sessions"
+  },
+  {
+   "id": "imports-other-sessions",
+   "name": "Imports other sessions",
+   "group": "Sessions"
+  },
+  {
+   "id": "settings-backup",
+   "name": "Settings backup",
+   "group": "Sessions"
+  },
+  {
+   "id": "zmodem-transfers",
+   "name": "Zmodem transfers",
+   "group": "Files"
+  },
+  {
+   "id": "resumable-transfers",
+   "name": "Resumable transfers",
+   "group": "Files"
+  },
+  {
+   "id": "folder-sync",
+   "name": "Folder sync",
+   "group": "Files"
+  },
+  {
+   "id": "s3-storage-browser",
+   "name": "S3 storage browser",
+   "group": "Files"
+  },
+  {
+   "id": "file-previews",
+   "name": "File previews",
+   "group": "Files"
+  },
+  {
+   "id": "password-manager-integration",
+   "name": "Password manager integration",
+   "group": "Security"
+  },
+  {
+   "id": "ai-assistant",
+   "name": "AI assistant",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "mcp-support",
+   "name": "MCP support",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "activity-notifications",
+   "name": "Activity notifications",
+   "group": "Terminal"
+  },
+  {
+   "id": "command-history",
+   "name": "Command history",
+   "group": "Terminal"
+  },
+  {
+   "id": "full-terminal-emulation",
+   "name": "Full terminal emulation",
+   "group": "Terminal"
+  },
+  {
+   "id": "multiple-interface-languages",
+   "name": "Multiple interface languages",
+   "group": "Setup and appearance"
+  },
+  {
+   "id": "web-version",
+   "name": "Web version",
+   "group": "Setup and appearance"
+  },
+  {
+   "id": "container-management",
+   "name": "Container management",
+   "group": "Connections"
+  },
+  {
+   "id": "works-without-account",
+   "name": "Works without account",
+   "group": "Setup and appearance"
+  },
+  {
+   "id": "automatic-updates",
+   "name": "Automatic updates",
+   "group": "Setup and appearance"
+  }
+ ],
+ "answers": {
+  "Eugeny/tabby": {
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "[sftp-tab] - open sftp tab for ssh connection like SecureCRT",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "x11-forwarding": {
+    "value": "yes",
+    "quote": "X11 and port forwarding",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "ssh-connections": {
+    "value": "yes",
+    "quote": "SSH2 client with a connection manager",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "Integrated SSH and Telnet client and connection manager",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "serial-console": {
+    "value": "yes",
+    "quote": "Integrated serial terminal",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "telnet-connections": {
+    "value": "yes",
+    "quote": "Integrated SSH and Telnet client and connection manager",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "X11 and port forwarding",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "jump-hosts": {
+    "value": "yes",
+    "quote": "Automatic jump host management",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "multi-terminal-input": {
+    "value": "yes",
+    "quote": "quickly send commands to one or all terminal tabs",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "Multiple nested split panes",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "tabbed-interface": {
+    "value": "yes",
+    "quote": "Tabs on any side of the window",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "password-vault": {
+    "value": "yes",
+    "quote": "Integrated encrypted container for SSH secrets and configuration",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "local-shells": {
+    "value": "yes",
+    "quote": "PowerShell (and PS Core), WSL, Git-Bash, Cygwin, MSYS2, Cmder and CMD support",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "runs-on-several-systems": {
+    "value": "yes",
+    "quote": "SSH and serial client for Windows, macOS and Linux",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "Tabby will run as a portable app on Windows",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "command-snippets": {
+    "value": "yes",
+    "quote": "[quick-cmds] - quickly send commands to one or all terminal tabs",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "session-logging": {
+    "value": "yes",
+    "quote": "[save-output] - record terminal output into a file",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "automatic-reconnect": {
+    "value": "yes",
+    "quote": "Automatic reconnection",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "keyword-highlighting": {
+    "value": "yes",
+    "quote": "Tabby terminal keyword highlight plugin",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "saved-workspaces": {
+    "value": "yes",
+    "quote": "allows creating custom workspace profiles based on the given config",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "paste-protection": {
+    "value": "yes",
+    "quote": "Bracketed paste, multiline paste warnings",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "clipboard-features": {
+    "value": "yes",
+    "quote": "Optional RMB paste and copy-on select (PuTTY style)",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "Theming and color schemes",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "background-images": {
+    "value": "yes",
+    "quote": "[background] - change Tabby background image and more",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Fully configurable shortcuts and multi-chord shortcuts",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "quick-launch": {
+    "value": "yes",
+    "quote": "Optional dockable window with a global spawn hotkey",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "login-scripts": {
+    "value": "yes",
+    "quote": "Login scripts",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "Plugins and themes can be installed directly from the Settings view inside Tabby.",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "cloud-sync": {
+    "value": "yes",
+    "quote": "[sync-config] - sync the config to Gist or Gitee",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "zmodem-transfers": {
+    "value": "yes",
+    "quote": "Direct file transfer from/to SSH sessions via Zmodem",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "Powerful Model Context Protocol server integration for Tabby",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "activity-notifications": {
+    "value": "yes",
+    "quote": "Notification on process completion",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "full-terminal-emulation": {
+    "value": "yes",
+    "quote": "A VT220 terminal + various extensions",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   },
+   "web-version": {
+    "value": "yes",
+    "quote": "SSH, SFTP and Telnet client available as a [web app]",
+    "source": "https://github.com/Eugeny/tabby/blob/4f0654da4b95ed5b68a34abd09e15d268535c82d/README.md"
+   }
+  },
+  "wavetermdev/waveterm": {
+   "ssh-connections": {
+    "value": "yes",
+    "quote": "Wave also supports durable SSH sessions that survive network interruptions and restarts",
+    "source": "https://github.com/wavetermdev/waveterm/blob/2c128dd47baf4cf2a38153da4d2504c3720832bd/README.md"
+   },
+   "tabbed-interface": {
+    "value": "yes",
+    "quote": "Rich customization including tab themes, terminal styles, and background images",
+    "source": "https://github.com/wavetermdev/waveterm/blob/2c128dd47baf4cf2a38153da4d2504c3720832bd/README.md"
+   },
+   "remote-file-editing": {
+    "value": "yes",
+    "quote": "Edit remote files with a built-in graphical editor",
+    "source": "https://github.com/wavetermdev/waveterm/blob/2c128dd47baf4cf2a38153da4d2504c3720832bd/README.md"
+   },
+   "password-vault": {
+    "value": "yes",
+    "quote": "Secure secret storage using native system backends",
+    "source": "https://github.com/wavetermdev/waveterm/blob/2c128dd47baf4cf2a38153da4d2504c3720832bd/README.md"
+   },
+   "runs-on-several-systems": {
+    "value": "yes",
+    "quote": "Wave Terminal works on macOS, Linux, and Windows.",
+    "source": "https://github.com/wavetermdev/waveterm/blob/2c128dd47baf4cf2a38153da4d2504c3720832bd/README.md"
+   },
+   "automatic-reconnect": {
+    "value": "yes",
+    "quote": "network changes, and Wave restarts with automatic reconnection",
+    "source": "https://github.com/wavetermdev/waveterm/blob/2c128dd47baf4cf2a38153da4d2504c3720832bd/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "Rich customization including tab themes, terminal styles, and background images",
+    "source": "https://github.com/wavetermdev/waveterm/blob/2c128dd47baf4cf2a38153da4d2504c3720832bd/README.md"
+   },
+   "background-images": {
+    "value": "yes",
+    "quote": "tab themes, terminal styles, and background images",
+    "source": "https://github.com/wavetermdev/waveterm/blob/2c128dd47baf4cf2a38153da4d2504c3720832bd/README.md"
+   },
+   "command-line-control": {
+    "value": "yes",
+    "quote": "Powerful `wsh` command system for managing your workspace from the CLI",
+    "source": "https://github.com/wavetermdev/waveterm/blob/2c128dd47baf4cf2a38153da4d2504c3720832bd/README.md"
+   },
+   "file-previews": {
+    "value": "yes",
+    "quote": "Rich file preview system for remote files (markdown, images, video, PDFs, CSVs, directories)",
+    "source": "https://github.com/wavetermdev/waveterm/blob/2c128dd47baf4cf2a38153da4d2504c3720832bd/README.md"
+   },
+   "ai-assistant": {
+    "value": "yes",
+    "quote": "Wave AI is your context-aware terminal assistant with access to your workspace",
+    "source": "https://github.com/wavetermdev/waveterm/blob/2c128dd47baf4cf2a38153da4d2504c3720832bd/README.md"
+   },
+   "works-without-account": {
+    "value": "yes",
+    "quote": "No accounts required.",
+    "source": "https://github.com/wavetermdev/waveterm/blob/2c128dd47baf4cf2a38153da4d2504c3720832bd/README.md"
+   }
+  },
+  "electerm/electerm": {
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "Works as a terminal/file manager, ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "ssh-connections": {
+    "value": "yes",
+    "quote": "open-source terminal that supports SSH, SFTP, Telnet, serial connections, RDP, VNC",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "Sync data including bookmarks to github/gitee secret gist/webdav/custom server/electerm cloud",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "rdp-remote-desktop": {
+    "value": "yes",
+    "quote": "supports SSH, SFTP, Telnet, serial connections, RDP, VNC, Spice, and FTP",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "vnc-connections": {
+    "value": "yes",
+    "quote": "supports SSH, SFTP, Telnet, serial connections, RDP, VNC, Spice, and FTP",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "serial-console": {
+    "value": "yes",
+    "quote": "supports SSH, SFTP, Telnet, serial connections",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "telnet-connections": {
+    "value": "yes",
+    "quote": "supports SSH, SFTP, Telnet, serial connections",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "Support ssh related features: tunnel, connection hopping.",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "jump-hosts": {
+    "value": "yes",
+    "quote": "Support ssh related features: tunnel, connection hopping.",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "multi-terminal-input": {
+    "value": "yes",
+    "quote": "Quick input/mirror input to one or all terminals.",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "remote-file-editing": {
+    "value": "yes",
+    "quote": "Double click to directly edit (small) remote files.",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "ssh-key-login": {
+    "value": "yes",
+    "quote": "All kind of auth methods: publicKey, password, ssh agent, certificates, otp",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "runs-on-several-systems": {
+    "value": "yes",
+    "quote": "(Linux, Mac, Windows, Android, HarmonyOS, iOS)",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "command-snippets": {
+    "value": "yes",
+    "quote": "Quick commands/triggers to do predefined tasks and automattic operations",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "extra-connection-protocols": {
+    "value": "yes",
+    "quote": "serial connections, RDP, VNC, Spice, and FTP",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "Customizable UI: themes, background image, transparent window(Mac, win).",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "background-images": {
+    "value": "yes",
+    "quote": "Customizable UI: themes, background image, transparent window(Mac, win).",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Global hotkey to toggle window visibility",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "quick-launch": {
+    "value": "yes",
+    "quote": "Global hotkey to toggle window visibility (similar to guake",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "command-line-control": {
+    "value": "yes",
+    "quote": "Command line usage: check [wiki]",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "cloud-sync": {
+    "value": "yes",
+    "quote": "Sync data including bookmarks to github/gitee secret gist/webdav/custom server/electerm cloud",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "zmodem-transfers": {
+    "value": "yes",
+    "quote": "Support Zmodem(rz, sz), and [Trzsz] (trz/tsz).",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "ai-assistant": {
+    "value": "yes",
+    "quote": "AI assistant integration (supporting multiple LLM API formats",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "MCP (Model Context Protocol) widget for AI assistants and external tools integration",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Multi-language support([electerm-locales] , contributions/fixes welcome)",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "web-version": {
+    "value": "yes",
+    "quote": "electerm-web — Web app version running in browser (including mobile device)",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "You can then click the upgrade button to upgrade.",
+    "source": "https://github.com/electerm/electerm/blob/0daad7decc3f157ebfef86bae049a74cabd76948/README.md"
+   }
+  },
+  "mRemoteNG/mRemoteNG": {
+   "ssh-connections": {
+    "value": "yes",
+    "quote": "* SSH (Secure Shell)",
+    "source": "https://github.com/mRemoteNG/mRemoteNG/blob/7621cfcee0194e4d353b3e6fe0a7d69eb1eb6a35/README.md"
+   },
+   "rdp-remote-desktop": {
+    "value": "yes",
+    "quote": "* RDP (Remote Desktop Protocol)",
+    "source": "https://github.com/mRemoteNG/mRemoteNG/blob/7621cfcee0194e4d353b3e6fe0a7d69eb1eb6a35/README.md"
+   },
+   "vnc-connections": {
+    "value": "yes",
+    "quote": "* VNC (Virtual Network Computing)",
+    "source": "https://github.com/mRemoteNG/mRemoteNG/blob/7621cfcee0194e4d353b3e6fe0a7d69eb1eb6a35/README.md"
+   },
+   "telnet-connections": {
+    "value": "yes",
+    "quote": "* Telnet (TELecommunication NETwork)",
+    "source": "https://github.com/mRemoteNG/mRemoteNG/blob/7621cfcee0194e4d353b3e6fe0a7d69eb1eb6a35/README.md"
+   },
+   "tabbed-interface": {
+    "value": "yes",
+    "quote": "multi-protocol, tabbed remote connections manager",
+    "source": "https://github.com/mRemoteNG/mRemoteNG/blob/7621cfcee0194e4d353b3e6fe0a7d69eb1eb6a35/README.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "allowing you to view all of your connections in a simple yet powerful interface",
+    "source": "https://github.com/mRemoteNG/mRemoteNG/blob/7621cfcee0194e4d353b3e6fe0a7d69eb1eb6a35/README.md"
+   },
+   "extra-connection-protocols": {
+    "value": "yes",
+    "quote": "* rlogin (Remote Login) * Raw Socket Connections",
+    "source": "https://github.com/mRemoteNG/mRemoteNG/blob/7621cfcee0194e4d353b3e6fe0a7d69eb1eb6a35/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "available as a redistributable MSI package or as a portable ZIP package",
+    "source": "https://github.com/mRemoteNG/mRemoteNG/blob/7621cfcee0194e4d353b3e6fe0a7d69eb1eb6a35/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "Plugin projects are built from a separate plugin-only solution and loaded from the app's plugin folder",
+    "source": "https://github.com/mRemoteNG/mRemoteNG/blob/7621cfcee0194e4d353b3e6fe0a7d69eb1eb6a35/README.md"
+   }
+  },
+  "1Remote/1Remote": {
+   "rdp-remote-desktop": {
+    "value": "yes",
+    "quote": "Supports RDP, SSH, VNC, Telnet, (S)FTP",
+    "source": "https://github.com/1Remote/1Remote/blob/30fd11dfc4fce3ea05a456ac7d4ef1bb7d2f57c8/readme.md"
+   },
+   "ssh-connections": {
+    "value": "yes",
+    "quote": "Supports RDP, SSH, VNC, Telnet, (S)FTP",
+    "source": "https://github.com/1Remote/1Remote/blob/30fd11dfc4fce3ea05a456ac7d4ef1bb7d2f57c8/readme.md"
+   },
+   "vnc-connections": {
+    "value": "yes",
+    "quote": "Supports RDP, SSH, VNC, Telnet, (S)FTP",
+    "source": "https://github.com/1Remote/1Remote/blob/30fd11dfc4fce3ea05a456ac7d4ef1bb7d2f57c8/readme.md"
+   },
+   "telnet-connections": {
+    "value": "yes",
+    "quote": "Supports RDP, SSH, VNC, Telnet, (S)FTP",
+    "source": "https://github.com/1Remote/1Remote/blob/30fd11dfc4fce3ea05a456ac7d4ef1bb7d2f57c8/readme.md"
+   },
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "Supports RDP, SSH, VNC, Telnet, (S)FTP",
+    "source": "https://github.com/1Remote/1Remote/blob/30fd11dfc4fce3ea05a456ac7d4ef1bb7d2f57c8/readme.md"
+   },
+   "extra-connection-protocols": {
+    "value": "yes",
+    "quote": "[RemoteApp] , [NoMachine and other app]",
+    "source": "https://github.com/1Remote/1Remote/blob/30fd11dfc4fce3ea05a456ac7d4ef1bb7d2f57c8/readme.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "It is a single place to manage all your remote sessions",
+    "source": "https://github.com/1Remote/1Remote/blob/30fd11dfc4fce3ea05a456ac7d4ef1bb7d2f57c8/readme.md"
+   },
+   "quick-launch": {
+    "value": "yes",
+    "quote": "Quick and convenient remote session launcher (Alt + M)",
+    "source": "https://github.com/1Remote/1Remote/blob/30fd11dfc4fce3ea05a456ac7d4ef1bb7d2f57c8/readme.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Quick and convenient remote session launcher (Alt + M)",
+    "source": "https://github.com/1Remote/1Remote/blob/30fd11dfc4fce3ea05a456ac7d4ef1bb7d2f57c8/readme.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Multiple languages, themes and tabbed interface",
+    "source": "https://github.com/1Remote/1Remote/blob/30fd11dfc4fce3ea05a456ac7d4ef1bb7d2f57c8/readme.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "Multiple languages, themes and tabbed interface",
+    "source": "https://github.com/1Remote/1Remote/blob/30fd11dfc4fce3ea05a456ac7d4ef1bb7d2f57c8/readme.md"
+   },
+   "tabbed-interface": {
+    "value": "yes",
+    "quote": "Multiple languages, themes and tabbed interface",
+    "source": "https://github.com/1Remote/1Remote/blob/30fd11dfc4fce3ea05a456ac7d4ef1bb7d2f57c8/readme.md"
+   },
+   "detachable-tabs": {
+    "value": "yes",
+    "quote": "tabs can be dragged out into separate windows and docked back",
+    "source": "https://github.com/1Remote/1Remote/blob/30fd11dfc4fce3ea05a456ac7d4ef1bb7d2f57c8/readme.md"
+   },
+   "imports-other-sessions": {
+    "value": "yes",
+    "quote": "[Import connections from mRemoteNG]",
+    "source": "https://github.com/1Remote/1Remote/blob/30fd11dfc4fce3ea05a456ac7d4ef1bb7d2f57c8/readme.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "Portable - just unpack and run",
+    "source": "https://github.com/1Remote/1Remote/blob/30fd11dfc4fce3ea05a456ac7d4ef1bb7d2f57c8/readme.md"
+   }
+  },
+  "OthmaneBlial/MobaRust": {
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "Files sit next to the terminal. Double-click one, change it and save it back.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "x11-forwarding": {
+    "value": "yes",
+    "quote": "MobaRust forwards X11 to one you install, such as XQuartz",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "imports-mobaxterm-sessions": {
+    "value": "yes",
+    "quote": "choose **Import → Import MobaXterm sessions** and open the file",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "ssh-connections": {
+    "value": "yes",
+    "quote": "open-source app for SSH, remote files and tunnels",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "MobaRust can keep its sessions and settings in a folder you choose",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "session-folders": {
+    "value": "yes",
+    "quote": "Connect to every server in a folder with one click.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "Local, remote and SOCKS5 tunnels, with jump hosts.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "jump-hosts": {
+    "value": "yes",
+    "quote": "Local, remote and SOCKS5 tunnels, with jump hosts.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "multi-terminal-input": {
+    "value": "yes",
+    "quote": "Pick several terminals and type once.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "tabbed-interface": {
+    "value": "yes",
+    "quote": "Move a tab to its own window",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "detachable-tabs": {
+    "value": "yes",
+    "quote": "Move a tab to its own window, for example on another screen, and bring it back.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "remote-file-editing": {
+    "value": "yes",
+    "quote": "Double-click one, change it and save it back.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "password-vault": {
+    "value": "yes",
+    "quote": "turn on **Encrypted password vault** in Settings",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "ssh-key-login": {
+    "value": "yes",
+    "quote": "RSA, Ed25519, ECDSA, cloud `.pem` files and PuTTY `.ppk` files.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "runs-on-several-systems": {
+    "value": "yes",
+    "quote": "SSH, remote files and tunnels on macOS, Windows and Linux",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "A folder named `portable-data` next to the app, if you create one",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "session-logging": {
+    "value": "yes",
+    "quote": "Write every terminal, or only the servers you choose, to a text or HTML file.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "server-monitoring": {
+    "value": "yes",
+    "quote": "See CPU, memory and disk for every open SSH connection.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "host-key-verification": {
+    "value": "yes",
+    "quote": "MobaRust refuses to connect when a known server's key changes.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "keyword-highlighting": {
+    "value": "yes",
+    "quote": "Color errors, warnings and addresses in the output",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "terminal-text-search": {
+    "value": "yes",
+    "quote": "Find text or a regular expression in everything a terminal still holds.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "paste-protection": {
+    "value": "yes",
+    "quote": "See pasted lines before they are sent, with hidden characters named.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "clipboard-features": {
+    "value": "yes",
+    "quote": "Let vim or tmux on a server copy to your clipboard.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "Built-in color schemes, your own, and imports from iTerm2 and Windows Terminal",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "adjustable-fonts": {
+    "value": "yes",
+    "quote": "Any installed fixed-width font, or font files in the `fonts` folder",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "`Mod+Shift+H` lists what you typed in every tab.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "password-manager-integration": {
+    "value": "yes",
+    "quote": "Sign in with passwords from Bitwarden or your own Vaultwarden",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "activity-notifications": {
+    "value": "yes",
+    "quote": "A tab that printed something while you were elsewhere gets a ring around its lamp",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "command-history": {
+    "value": "yes",
+    "quote": "`Mod+Shift+H` lists what you typed in every tab.",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md"
+   },
+   "vnc-connections": {
+    "value": "partial",
+    "quote": "or more than experimental VNC",
+    "source": "https://github.com/OthmaneBlial/MobaRust/blob/447c131aa54abeed456b5bc84cb025797c6d103c/README.md",
+    "second_check": true
+   }
+  },
+  "alexandrosnt/Reach": {
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "**SFTP explorer**: drag and drop, edit in place",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "x11-forwarding": {
+    "value": "yes",
+    "quote": "ProxyJump, ProxyCommand, ControlMaster, Kerberos (GSSAPI), X11 forwarding",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "ssh-connections": {
+    "value": "yes",
+    "quote": "**SSH** with tabs, split panes and tab groups",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "**Encrypted vault** for sessions, passwords and keys",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "rdp-remote-desktop": {
+    "value": "yes",
+    "quote": "**Remote Desktop (RDP) and VNC** in a tab.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "vnc-connections": {
+    "value": "yes",
+    "quote": "**Remote Desktop (RDP) and VNC** in a tab.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "serial-console": {
+    "value": "yes",
+    "quote": "plus a **serial console** for routers and switches",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "**Port forwarding**: local and SOCKS proxies from the Tunnels panel",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "jump-hosts": {
+    "value": "yes",
+    "quote": "ProxyJump, ProxyCommand, ControlMaster, Kerberos (GSSAPI)",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "**SSH** with tabs, split panes and tab groups",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "tabbed-interface": {
+    "value": "yes",
+    "quote": "**SSH** with tabs, split panes and tab groups",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "remote-file-editing": {
+    "value": "yes",
+    "quote": "**SFTP explorer**: drag and drop, edit in place",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "password-vault": {
+    "value": "yes",
+    "quote": "**Encrypted vault** for sessions, passwords and keys",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "ssh-key-login": {
+    "value": "yes",
+    "quote": "PKCS#11 and FIDO2 keys, and the rest of the 104 keywords",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "local-shells": {
+    "value": "yes",
+    "quote": "**WSL distros and local shells** next to your servers",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "runs-on-several-systems": {
+    "value": "yes",
+    "quote": "the same app on Windows, macOS, Linux and Android",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "command-snippets": {
+    "value": "yes",
+    "quote": "**Snippets** with Tab completion, and **Recipes**: parameterised scripts",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "session-logging": {
+    "value": "yes",
+    "quote": "**Session logging** to plain text files.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "server-monitoring": {
+    "value": "yes",
+    "quote": "**Live server stats** (CPU, memory, disk, network, who's logged in)",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "host-key-verification": {
+    "value": "yes",
+    "quote": "Trust on first use, a loud stop when a key changes",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "clipboard-features": {
+    "value": "yes",
+    "quote": "RDP shares the clipboard, files and a local folder as a drive.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "**Themes** that colour the whole app, not just the terminal",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "adjustable-fonts": {
+    "value": "yes",
+    "quote": "for the whole window, separate from the terminal's text size",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "**Command palette** (Ctrl+Shift+P): any session, tab, page",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "quick-launch": {
+    "value": "yes",
+    "quote": "any session, tab, page, snippet or action in a few keystrokes",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "**Lua plugins** in a sandbox.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "cloud-sync": {
+    "value": "yes",
+    "quote": "with optional encrypted cloud sync",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "settings-backup": {
+    "value": "yes",
+    "quote": "**Backups** of your sessions and settings, optionally password-protected.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "password-manager-integration": {
+    "value": "yes",
+    "quote": "**Password managers**: point a session at a Passbolt entry",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "ai-assistant": {
+    "value": "yes",
+    "quote": "**AI assistant** with your own API key.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "mcp-support": {
+    "value": "yes",
+    "quote": "**MCP server**: hand a session to Claude Code, Cursor",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "**Ten languages**: English, Czech, German, Spanish, French",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "container-management": {
+    "value": "yes",
+    "quote": "Docker, Podman, Compose, Kubernetes and Helm on the servers",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "works-without-account": {
+    "value": "yes",
+    "quote": "No Electron, no subscription, no account.",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "and updates itself once installed",
+    "source": "https://github.com/alexandrosnt/Reach/blob/1e37827bbfa3bf6487cc4d5bfb2d6badb38d3ff1/README.md"
+   }
+  },
+  "pkhorenyan/termstead": {
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "The SFTP sidebar then browses that computer's files",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "ssh-connections": {
+    "value": "yes",
+    "quote": "A native macOS SSH, SFTP, S3, RDP, VNC and Telnet client",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "a jump host can be a saved session",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "session-folders": {
+    "value": "yes",
+    "quote": "**Sessions in a tree.** Groups and subgroups",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "rdp-remote-desktop": {
+    "value": "yes",
+    "quote": "**Remote desktops (RDP) in tabs.** An RDP session opens as a tab",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "vnc-connections": {
+    "value": "yes",
+    "quote": "**VNC desktops in tabs**. Connect directly or through SSH jump",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "telnet-connections": {
+    "value": "yes",
+    "quote": "**Telnet** for switches, routers and older gear, in a tab",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "**Port forwarding.** Local, remote and SOCKS tunnels",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "jump-hosts": {
+    "value": "yes",
+    "quote": "**Jump hosts.** Chain as many as you need",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "multi-terminal-input": {
+    "value": "yes",
+    "quote": "Broadcast input types into every visible pane at once",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "Two panes side by side or stacked, or four",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "tabbed-interface": {
+    "value": "yes",
+    "quote": "**Tabs you can arrange.** Each carries its session's icon",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "remote-file-editing": {
+    "value": "yes",
+    "quote": "**Edit SFTP files in Mac apps.** Termstead uploads each save",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "password-vault": {
+    "value": "yes",
+    "quote": "**Passwords and key passphrases in the Keychain**",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "ssh-key-login": {
+    "value": "yes",
+    "quote": "enter its SSH host, port, user and key or password there",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "local-shells": {
+    "value": "yes",
+    "quote": "**Your Mac's own terminal, in a tab**",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "command-snippets": {
+    "value": "yes",
+    "quote": "**Snippets.** Commands you type often, kept in a Snippets tab",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "session-logging": {
+    "value": "yes",
+    "quote": "**Terminal session logs.** An SSH, Telnet or local terminal's output",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "server-monitoring": {
+    "value": "yes",
+    "quote": "The status bar shows the CPU, memory, disk and network of the Linux server",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "automatic-reconnect": {
+    "value": "yes",
+    "quote": "A connection dropped by sleep, Wi-Fi or a VPN reconnects on its own",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "keyword-highlighting": {
+    "value": "yes",
+    "quote": "**Keyword highlighting** of errors, warnings, IP addresses and URLs",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "terminal-text-search": {
+    "value": "yes",
+    "quote": "**Find where you are** (⌘F or ⌥F). Search terminal output",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "saved-workspaces": {
+    "value": "yes",
+    "quote": "Save the current tabs, pane layout, sidebar and file folders",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "clipboard-features": {
+    "value": "yes",
+    "quote": "Release the mouse to copy",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "Selections stay readable in light themes",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "step through them with ⇧⌘[ and ⇧⌘]",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "imports-other-sessions": {
+    "value": "yes",
+    "quote": "**Import from `~/.ssh/config`** — your existing hosts become sessions",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "resumable-transfers": {
+    "value": "yes",
+    "quote": "Before resuming an upload, Termstead checks that the partial file matches",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "s3-storage-browser": {
+    "value": "yes",
+    "quote": "**S3-compatible storage.** Choose **S3** in New Session",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   },
+   "activity-notifications": {
+    "value": "yes",
+    "quote": "Optional macOS notifications report transfer errors or completed batches",
+    "source": "https://github.com/pkhorenyan/termstead/blob/0bc66003330c863ca28c7c01f008ec75c20bc172/README.md"
+   }
+  },
+  "dimastriann/mobaxtauri": {
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "browsing remote files over SFTP",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "imports-mobaxterm-sessions": {
+    "value": "yes",
+    "quote": "OpenSSH config import, and MobaXterm bookmark import",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "ssh-connections": {
+    "value": "yes",
+    "quote": "Multiple Xterm.js terminal tabs backed by asynchronous Rust SSH sessions",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "multiple tabs from one saved profile",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "session-folders": {
+    "value": "yes",
+    "quote": "Folders, drag and drop, environment tags",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "multi-terminal-input": {
+    "value": "yes",
+    "quote": "optional per-session startup commands, broadcast input",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "saved tab workspaces with 1/2/4-pane layouts with draggable split ratios",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "tabbed-interface": {
+    "value": "yes",
+    "quote": "Multiple Xterm.js terminal tabs",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "remote-file-editing": {
+    "value": "yes",
+    "quote": "upload, download, copy, rename, edit, create, delete",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "password-vault": {
+    "value": "yes",
+    "quote": "saved passwords stored in a local Stronghold vault",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "ssh-key-login": {
+    "value": "yes",
+    "quote": "Password, OpenSSH private-key, SSH agent, and keyboard-interactive/MFA (OTP) authentication",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "local-shells": {
+    "value": "yes",
+    "quote": "local terminal profiles (PowerShell, cmd, Git Bash, WSL distributions",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "runs-on-several-systems": {
+    "value": "yes",
+    "quote": "MobaXTauri is a lightweight, cross-platform desktop application",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "configured to produce Windows MSI/NSIS installers and a portable executable",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "command-snippets": {
+    "value": "yes",
+    "quote": "Command snippets, command palette with workspace results",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "session-logging": {
+    "value": "yes",
+    "quote": "opt-in plain-text session logs with retention",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "server-monitoring": {
+    "value": "yes",
+    "quote": "Linux-focused OS detection and CPU, memory, swap, and disk health display",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "automatic-reconnect": {
+    "value": "yes",
+    "quote": "automatic reconnect with backoff",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "host-key-verification": {
+    "value": "yes",
+    "quote": "SSH host-key verification with trust prompt (TOFU)",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "terminal-text-search": {
+    "value": "yes",
+    "quote": "configurable shortcuts including the workspace library shortcut, terminal search",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "detachable-tabs": {
+    "value": "yes",
+    "quote": "detachable pop-out terminal windows",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "saved-workspaces": {
+    "value": "yes",
+    "quote": "saved tab workspaces with 1/2/4-pane layouts",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "three selectable app skins (Aurora, Graphite & Amber, Nord Frost)",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "configurable shortcuts including the workspace library shortcut",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "quick-launch": {
+    "value": "yes",
+    "quote": "quick connect with saved-host suggestions",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "login-scripts": {
+    "value": "yes",
+    "quote": "optional per-session startup commands",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "imports-other-sessions": {
+    "value": "yes",
+    "quote": "Application backup/restore, OpenSSH config import",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "settings-backup": {
+    "value": "yes",
+    "quote": "Application backup/restore, OpenSSH config import",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "resumable-transfers": {
+    "value": "yes",
+    "quote": "resume interrupted transfers, retry persisted failures",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "folder-sync": {
+    "value": "yes",
+    "quote": "one-way directory sync (push/pull with a dry-run preview)",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "command-history": {
+    "value": "yes",
+    "quote": "Opt-in, Rust-owned local command history across SSH and local tabs",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "English/Bahasa Indonesia localization across the UI",
+    "source": "https://github.com/dimastriann/mobaxtauri/blob/a8cac24b206e31d2b4af3e5aabbf325e9f8b4668/README.md"
+   }
+  },
+  "alesloa/FluXterm": {
+   "sftp-file-browser": {
+    "value": "yes",
+    "quote": "SFTP file browser: navigate, rename, mkdir, delete, upload, download",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md"
+   },
+   "ssh-connections": {
+    "value": "yes",
+    "quote": "SSH with agent, private key, or password auth",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "It keeps your saved sessions, a real terminal, an SFTP file browser",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "SSH local port forwarding (`ssh -L`) with a start/stop manager",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md"
+   },
+   "jump-hosts": {
+    "value": "yes",
+    "quote": "Jump host / bastion support (ProxyJump style, two hops)",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md"
+   },
+   "multi-terminal-input": {
+    "value": "yes",
+    "quote": "MultiExec: type once and broadcast to every open session",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "Tabs and split panes you can drag to resize",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md"
+   },
+   "tabbed-interface": {
+    "value": "yes",
+    "quote": "Tabs and split panes you can drag to resize",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md"
+   },
+   "password-vault": {
+    "value": "yes",
+    "quote": "Master-password vault (argon2id + AES-256-GCM) so saved passwords are encrypted at rest",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md"
+   },
+   "ssh-key-login": {
+    "value": "yes",
+    "quote": "SSH with agent, private key, or password auth",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md"
+   },
+   "local-shells": {
+    "value": "yes",
+    "quote": "Local shell tabs (native zsh or bash on macOS and Linux, PowerShell on Windows)",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md"
+   },
+   "runs-on-several-systems": {
+    "value": "yes",
+    "quote": "A cross-platform SSH and terminal client for macOS, Linux, and Windows.",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md"
+   },
+   "host-key-verification": {
+    "value": "yes",
+    "quote": "Host keys are pinned the first time you connect and checked on every reconnect.",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "Tabs and split panes you can drag to resize, plus a few color themes",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md"
+   },
+   "x11-forwarding": {
+    "value": "no",
+    "quote": "No X11 server, no RDP, no VNC, no serial.",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md",
+    "second_check": true
+   },
+   "rdp-remote-desktop": {
+    "value": "no",
+    "quote": "No X11 server, no RDP, no VNC, no serial.",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md",
+    "second_check": true
+   },
+   "vnc-connections": {
+    "value": "no",
+    "quote": "No X11 server, no RDP, no VNC, no serial.",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md",
+    "second_check": true
+   },
+   "serial-console": {
+    "value": "no",
+    "quote": "No X11 server, no RDP, no VNC, no serial.",
+    "source": "https://github.com/alesloa/FluXterm/blob/73643992ad1c4bc7ed4bba73420c956530c6c241/README.md",
+    "second_check": true
+   }
+  },
+  "Litexplorer/RustMobaX": {
+   "ssh-connections": {
+    "value": "yes",
+    "quote": "SSH（密码/私钥/指纹三态/一跳跳板）",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md"
+   },
+   "saved-sessions": {
+    "value": "yes",
+    "quote": "已交付：会话管理、本地终端",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md"
+   },
+   "port-forwarding": {
+    "value": "yes",
+    "quote": "隧道（本地/远程/SOCKS5）",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md"
+   },
+   "jump-hosts": {
+    "value": "yes",
+    "quote": "SSH（密码/私钥/指纹三态/一跳跳板）",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md"
+   },
+   "split-panes": {
+    "value": "yes",
+    "quote": "终端体验（分屏/搜索/粘贴保护）",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md"
+   },
+   "password-vault": {
+    "value": "yes",
+    "quote": "凭据库、终端体验（分屏/搜索/粘贴保护）",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md"
+   },
+   "ssh-key-login": {
+    "value": "yes",
+    "quote": "SSH（密码/私钥/指纹三态/一跳跳板）",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md"
+   },
+   "local-shells": {
+    "value": "yes",
+    "quote": "已交付：会话管理、本地终端",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md"
+   },
+   "runs-on-several-systems": {
+    "value": "yes",
+    "quote": "三平台（Windows / macOS / Linux），无功能阉割",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md"
+   },
+   "command-snippets": {
+    "value": "yes",
+    "quote": "左侧栏四分页（会话/工具/宏/文件，SFTP 常驻）",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md"
+   },
+   "host-key-verification": {
+    "value": "yes",
+    "quote": "SSH（密码/私钥/指纹三态/一跳跳板）",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md"
+   },
+   "terminal-text-search": {
+    "value": "yes",
+    "quote": "终端体验（分屏/搜索/粘贴保护）",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md"
+   },
+   "paste-protection": {
+    "value": "yes",
+    "quote": "终端体验（分屏/搜索/粘贴保护）",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md"
+   },
+   "color-themes": {
+    "value": "yes",
+    "quote": "设置与外观（5 套主题 + 导入自定义主题、缩放、终端字号与字体）",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md"
+   },
+   "adjustable-fonts": {
+    "value": "yes",
+    "quote": "缩放、终端字号与字体",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md"
+   },
+   "sftp-file-browser": {
+    "value": "partial",
+    "quote": "凭据库、终端体验（分屏/搜索/粘贴保护）、SFTP 文本级、隧道（本地/远程/SOCKS5）",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md",
+    "second_check": true
+   },
+   "x11-forwarding": {
+    "value": "no",
+    "quote": "保留这两条主线，X11 分阶段实现（先外挂，后自研）",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md",
+    "second_check": true
+   },
+   "rdp-remote-desktop": {
+    "value": "no",
+    "quote": "`ironrdp` / `vnc-rs`（P2 阶段，MVP 允许外挂）",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md",
+    "second_check": true
+   },
+   "vnc-connections": {
+    "value": "no",
+    "quote": "`ironrdp` / `vnc-rs`（P2 阶段，MVP 允许外挂）",
+    "source": "https://github.com/Litexplorer/RustMobaX/blob/deaa36dff4b9e056336f9a881b77ea5262845cd3/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

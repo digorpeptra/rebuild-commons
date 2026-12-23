@@ -1,0 +1,1380 @@
+{
+ "software": "Apache Kafka",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "kafka-protocol-compatible",
+   "name": "Kafka protocol compatible",
+   "group": "Kafka compatibility"
+  },
+  {
+   "id": "works-with-kafka-tools",
+   "name": "Works with Kafka tools",
+   "group": "Kafka compatibility"
+  },
+  {
+   "id": "consumer-groups",
+   "name": "Consumer groups",
+   "group": "Messaging features"
+  },
+  {
+   "id": "data-replication",
+   "name": "Data replication",
+   "group": "Clustering"
+  },
+  {
+   "id": "automatic-failover",
+   "name": "Automatic failover",
+   "group": "Clustering"
+  },
+  {
+   "id": "exactly-once-transactions",
+   "name": "Exactly-once transactions",
+   "group": "Messaging features"
+  },
+  {
+   "id": "works-with-kafka-connect",
+   "name": "Works with Kafka Connect",
+   "group": "Kafka compatibility"
+  },
+  {
+   "id": "works-with-stream-processors",
+   "name": "Works with stream processors",
+   "group": "Kafka compatibility"
+  },
+  {
+   "id": "no-external-dependencies",
+   "name": "No external dependencies",
+   "group": "Deployment"
+  },
+  {
+   "id": "log-compaction",
+   "name": "Log compaction",
+   "group": "Storage and durability"
+  },
+  {
+   "id": "time-based-retention",
+   "name": "Time-based retention",
+   "group": "Storage and durability"
+  },
+  {
+   "id": "configurable-write-durability",
+   "name": "Configurable write durability",
+   "group": "Storage and durability"
+  },
+  {
+   "id": "idempotent-producer",
+   "name": "Idempotent producer",
+   "group": "Messaging features"
+  },
+  {
+   "id": "sasl-authentication",
+   "name": "SASL authentication",
+   "group": "Security"
+  },
+  {
+   "id": "tls-encryption",
+   "name": "TLS encryption",
+   "group": "Security"
+  },
+  {
+   "id": "access-control-lists",
+   "name": "Access control lists",
+   "group": "Security"
+  },
+  {
+   "id": "built-in-schema-registry",
+   "name": "Built-in schema registry",
+   "group": "Messaging features"
+  },
+  {
+   "id": "single-binary",
+   "name": "Single binary",
+   "group": "Deployment"
+  },
+  {
+   "id": "raft-consensus",
+   "name": "Raft consensus",
+   "group": "Clustering"
+  },
+  {
+   "id": "crash-recovery",
+   "name": "Crash recovery",
+   "group": "Storage and durability"
+  },
+  {
+   "id": "s3-tiered-storage",
+   "name": "S3 tiered storage",
+   "group": "Storage and durability"
+  },
+  {
+   "id": "offset-seeking",
+   "name": "Offset seeking",
+   "group": "Messaging features"
+  },
+  {
+   "id": "message-compression",
+   "name": "Message compression",
+   "group": "Messaging features"
+  },
+  {
+   "id": "size-based-retention",
+   "name": "Size-based retention",
+   "group": "Storage and durability"
+  },
+  {
+   "id": "messaging",
+   "name": "Messaging",
+   "group": "Messaging features"
+  },
+  {
+   "id": "queue-style-delivery",
+   "name": "Queue-style delivery",
+   "group": "Messaging features"
+  },
+  {
+   "id": "hosted-cloud-service",
+   "name": "Hosted cloud service",
+   "group": "Deployment"
+  },
+  {
+   "id": "automatic-cluster-scaling",
+   "name": "Automatic cluster scaling",
+   "group": "Clustering"
+  },
+  {
+   "id": "kubernetes-deployment",
+   "name": "Kubernetes deployment",
+   "group": "Deployment"
+  },
+  {
+   "id": "docker-images",
+   "name": "Docker images",
+   "group": "Deployment"
+  },
+  {
+   "id": "docker-compose-setup",
+   "name": "Docker Compose setup",
+   "group": "Deployment"
+  },
+  {
+   "id": "prometheus-metrics",
+   "name": "Prometheus metrics",
+   "group": "Monitoring and administration"
+  },
+  {
+   "id": "consumer-lag-monitoring",
+   "name": "Consumer lag monitoring",
+   "group": "Monitoring and administration"
+  },
+  {
+   "id": "monitoring-dashboards",
+   "name": "Monitoring dashboards",
+   "group": "Monitoring and administration"
+  },
+  {
+   "id": "command-line-tools",
+   "name": "Command line tools",
+   "group": "Monitoring and administration"
+  },
+  {
+   "id": "topic-management",
+   "name": "Topic management",
+   "group": "Monitoring and administration"
+  },
+  {
+   "id": "automatic-topic-creation",
+   "name": "Automatic topic creation",
+   "group": "Monitoring and administration"
+  },
+  {
+   "id": "built-in-broker-statistics",
+   "name": "Built-in broker statistics",
+   "group": "Monitoring and administration"
+  },
+  {
+   "id": "health-check-endpoints",
+   "name": "Health check endpoints",
+   "group": "Monitoring and administration"
+  },
+  {
+   "id": "configurable-logging",
+   "name": "Configurable logging",
+   "group": "Monitoring and administration"
+  },
+  {
+   "id": "configurable-server-settings",
+   "name": "Configurable server settings",
+   "group": "Deployment"
+  },
+  {
+   "id": "client-quotas",
+   "name": "Client quotas",
+   "group": "Security"
+  },
+  {
+   "id": "token-authentication",
+   "name": "Token authentication",
+   "group": "Security"
+  },
+  {
+   "id": "multi-tenant-isolation",
+   "name": "Multi-tenant isolation",
+   "group": "Security"
+  },
+  {
+   "id": "graceful-shutdown",
+   "name": "Graceful shutdown",
+   "group": "Clustering"
+  },
+  {
+   "id": "single-node-mode",
+   "name": "Single-node mode",
+   "group": "Deployment"
+  },
+  {
+   "id": "sql-stream-processing",
+   "name": "SQL stream processing",
+   "group": "Messaging features"
+  },
+  {
+   "id": "built-in-data-sinks",
+   "name": "Built-in data sinks",
+   "group": "Messaging features"
+  },
+  {
+   "id": "message-transform-plugins",
+   "name": "Message transform plugins",
+   "group": "Messaging features"
+  },
+  {
+   "id": "non-kafka-client-api",
+   "name": "Non-Kafka client API",
+   "group": "Messaging features"
+  },
+  {
+   "id": "own-client-libraries",
+   "name": "Own client libraries",
+   "group": "Messaging features"
+  },
+  {
+   "id": "speaks-other-broker-protocols",
+   "name": "Speaks other broker protocols",
+   "group": "Kafka compatibility"
+  },
+  {
+   "id": "key-based-state-queries",
+   "name": "Key-based state queries",
+   "group": "Messaging features"
+  },
+  {
+   "id": "s3-backup",
+   "name": "S3 backup",
+   "group": "Storage and durability"
+  },
+  {
+   "id": "in-memory-message-storage",
+   "name": "In-memory message storage",
+   "group": "Storage and durability"
+  },
+  {
+   "id": "indexed-disk-log",
+   "name": "Indexed disk log",
+   "group": "Storage and durability"
+  },
+  {
+   "id": "embeddable-in-applications",
+   "name": "Embeddable in applications",
+   "group": "Deployment"
+  },
+  {
+   "id": "runs-natively-on-windows",
+   "name": "Runs natively on Windows",
+   "group": "Deployment"
+  },
+  {
+   "id": "benchmark-tooling",
+   "name": "Benchmark tooling",
+   "group": "Monitoring and administration"
+  }
+ ],
+ "answers": {
+  "travisjeffery/jocko": {
+   "kafka-protocol-compatible": {
+    "value": "yes",
+    "quote": "Wire-protocol compatible with Apache Kafka so standard Kafka clients",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "works-with-kafka-tools": {
+    "value": "yes",
+    "quote": "standard Kafka clients (`librdkafka`, `rskafka`, `franz-go`, `kafka-clients`, `kcat`, etc.) work out of the box",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "consumer-groups": {
+    "value": "yes",
+    "quote": "**Consumer groups**: Classic protocol (with static membership KIP-345 & KIP-394) and KIP-848 server-side cooperative rebalancing",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "data-replication": {
+    "value": "yes",
+    "quote": "leader/follower log replication, ISR tracking, `acks=0/1/all`",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "automatic-failover": {
+    "value": "yes",
+    "quote": "`min.insync.replicas`, and automatic leader failover",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "exactly-once-transactions": {
+    "value": "yes",
+    "quote": "**Exactly-once semantics (EOS)**: Idempotent producer sequence deduplication, epoch fencing, multi-partition transactions",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "no-external-dependencies": {
+    "value": "yes",
+    "quote": "Distribute a single standalone binary with no JVM and no ZooKeeper",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "log-compaction": {
+    "value": "yes",
+    "quote": "`retention.disk.percent`, and key-based log compaction",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "time-based-retention": {
+    "value": "yes",
+    "quote": "crash recovery, `retention.ms`, `retention.bytes`, `retention.disk.percent`",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "configurable-write-durability": {
+    "value": "yes",
+    "quote": "`acks=0/1/all`, `min.insync.replicas`",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "idempotent-producer": {
+    "value": "yes",
+    "quote": "Idempotent producer sequence deduplication, epoch fencing",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "sasl-authentication": {
+    "value": "yes",
+    "quote": "SASL (`PLAIN`, `SCRAM-SHA-256`, `SCRAM-SHA-512`)",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "**Security**: TLS/mTLS (`rustls`)",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "access-control-lists": {
+    "value": "yes",
+    "quote": "`StandardAuthorizer`-compatible ACLs, and per-user/client-id throughput quotas",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "single-binary": {
+    "value": "yes",
+    "quote": "Kafka-compatible distributed commit log broker in Rust — single binary, zero ZooKeeper.",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "raft-consensus": {
+    "value": "yes",
+    "quote": "Embedded Raft consensus (`openraft`) for cluster metadata and automatic leader failover",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "crash-recovery": {
+    "value": "yes",
+    "quote": "sparse `.index`/`.timeindex`, crash recovery",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "offset-seeking": {
+    "value": "yes",
+    "quote": "jocko consume --topic events --from-beginning --max-messages 1",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "message-compression": {
+    "value": "yes",
+    "quote": "zero-decompression passthrough, `none`/`gzip`/`snappy`/`lz4`/`zstd`",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "size-based-retention": {
+    "value": "yes",
+    "quote": "including disk-percentage retention (`retention.disk.percent`) alongside time and byte retention",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "messaging": {
+    "value": "yes",
+    "quote": "Kafka-compatible distributed commit log broker in Rust",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "kubernetes-deployment": {
+    "value": "yes",
+    "quote": "Helm chart for a Kubernetes StatefulSet cluster",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "docker-images": {
+    "value": "yes",
+    "quote": "Multi-architecture container images (`linux/amd64`, `linux/arm64`) are published to the GitHub Container Registry.",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "docker-compose-setup": {
+    "value": "yes",
+    "quote": "Run a 3-Node Cluster with Docker Compose",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "Built-in Prometheus `/metrics`, `/healthz`, `/readyz`",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "command-line-tools": {
+    "value": "yes",
+    "quote": "admin/produce/consume CLI in the same binary",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "topic-management": {
+    "value": "yes",
+    "quote": "jocko topic create --topic events --partitions 3",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "health-check-endpoints": {
+    "value": "yes",
+    "quote": "Built-in Prometheus `/metrics`, `/healthz`, `/readyz`, structured logs",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "config.example.toml annotated TOML broker config",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "client-quotas": {
+    "value": "yes",
+    "quote": "per-user/client-id throughput quotas",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "graceful-shutdown": {
+    "value": "yes",
+    "quote": "graceful `SIGINT`/`SIGTERM` shutdown",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "single-node-mode": {
+    "value": "yes",
+    "quote": "### Run a Single Broker",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "indexed-disk-log": {
+    "value": "yes",
+    "quote": "commit log segments, indexes, compression, retention, compaction",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   },
+   "benchmark-tooling": {
+    "value": "yes",
+    "quote": "Jocko ships a reproducible container harness (`bench/`) comparing Jocko against pinned **Apache Kafka 4.0.2**",
+    "source": "https://github.com/travisjeffery/jocko/blob/17ed9c817df30004f43e6b7db1da4726dcd3432b/README.md"
+   }
+  },
+  "gbram1/streamhouse": {
+   "kafka-protocol-compatible": {
+    "value": "yes",
+    "quote": "Kafka protocol compatible. 1 TB of retention costs ~$23/month.",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "works-with-kafka-tools": {
+    "value": "yes",
+    "quote": "Works with any Kafka client — kcat, kafka-python, confluent-kafka, etc.",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "consumer-groups": {
+    "value": "yes",
+    "quote": "**Kafka protocol** — 23 APIs, consumer groups, transactions, SASL auth",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "exactly-once-transactions": {
+    "value": "yes",
+    "quote": "23 APIs, consumer groups, transactions, SASL auth",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "log-compaction": {
+    "value": "yes",
+    "quote": "**Log compaction** — Tombstone handling, background compaction",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "configurable-write-durability": {
+    "value": "yes",
+    "quote": "**Flexibility.** Choose durability per-write:",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "sasl-authentication": {
+    "value": "yes",
+    "quote": "consumer groups, transactions, SASL auth",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "access-control-lists": {
+    "value": "yes",
+    "quote": "Org-scoped isolation, API keys with permissions and topic scopes",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "built-in-schema-registry": {
+    "value": "yes",
+    "quote": "**Schema Registry** — JSON Schema, Avro, Protobuf with compatibility checking",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "single-binary": {
+    "value": "yes",
+    "quote": "S3-native event streaming. One binary replaces Kafka.",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "s3-tiered-storage": {
+    "value": "yes",
+    "quote": "StreamHouse stores everything in S3 — no broker fleets, no disk replication",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "offset-seeking": {
+    "value": "yes",
+    "quote": "records = consumer.poll(\"events\", partition=0, offset=0)",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "message-compression": {
+    "value": "yes",
+    "quote": "Segment read (LZ4) | 3.10M records/sec",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "messaging": {
+    "value": "yes",
+    "quote": "S3-native event streaming.",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "Sign up at [streamhouse.app] , create an org, grab your API key.",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "docker-compose-setup": {
+    "value": "yes",
+    "quote": "### Self-Hosted ```bash docker compose up -d",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "**Observability** — Prometheus metrics, Grafana dashboards",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "monitoring-dashboards": {
+    "value": "yes",
+    "quote": "Prometheus metrics, Grafana dashboards, real-time WebSocket metrics",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "command-line-tools": {
+    "value": "yes",
+    "quote": "stm topic create events --partitions 3",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "topic-management": {
+    "value": "yes",
+    "quote": "sh.admin.create_topic(\"events\", partitions=3)",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "built-in-broker-statistics": {
+    "value": "yes",
+    "quote": "# Metrics stm metrics overview",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "Env vars, tuning, durability",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "token-authentication": {
+    "value": "yes",
+    "quote": "sh = StreamHouse(api_key=\"sk_live_...\")",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "multi-tenant-isolation": {
+    "value": "yes",
+    "quote": "**Multi-tenancy** — Org-scoped isolation",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "sql-stream-processing": {
+    "value": "yes",
+    "quote": "**SQL engine** — Query streams with SQL, window aggregations, JSON operators",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "built-in-data-sinks": {
+    "value": "yes",
+    "quote": "Supported sinks: **PostgreSQL**, **S3** (Parquet/JSON/CSV), **Elasticsearch**.",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "message-transform-plugins": {
+    "value": "yes",
+    "quote": "Stream data from topics to external systems with optional SQL transforms.",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "non-kafka-client-api": {
+    "value": "yes",
+    "quote": "**REST + gRPC APIs** — OpenAPI docs at `/swagger-ui/`",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "own-client-libraries": {
+    "value": "yes",
+    "quote": "pip install streamhouse",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   },
+   "s3-backup": {
+    "value": "yes",
+    "quote": "**Disaster recovery** — S3 metadata snapshots, self-healing reconciliation",
+    "source": "https://github.com/gbram1/streamhouse/blob/cbca01ebcb5ce7910c3e4526d6eb1802b7deeed9/README.md"
+   }
+  },
+  "Cleafy/Blink": {
+   "kafka-protocol-compatible": {
+    "value": "yes",
+    "quote": "**Wire Protocol**: Binary compatibility with all Kafka clients",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "works-with-kafka-tools": {
+    "value": "yes",
+    "quote": "**Monitoring Tools**: Kafka monitoring solutions work out-of-the-box",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "works-with-kafka-connect": {
+    "value": "yes",
+    "quote": "**Connectors**: Existing Kafka Connect integrations function normally",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "works-with-stream-processors": {
+    "value": "yes",
+    "quote": "**Stream Processing**: Kafka Streams, Apache Flink, Apache Storm compatibility",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "no-external-dependencies": {
+    "value": "yes",
+    "quote": "Single binary, YAML configuration, built-in monitoring - no external dependencies.",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "log-compaction": {
+    "value": "yes",
+    "quote": "**WAL Compaction**: Automatic log compaction and segment cleanup",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "time-based-retention": {
+    "value": "yes",
+    "quote": "**Time-Based**: Remove messages older than configured retention period",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "configurable-write-durability": {
+    "value": "yes",
+    "quote": "**Crash Recovery**: Durable writes with configurable consistency levels",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "single-binary": {
+    "value": "yes",
+    "quote": "Deploy as a single binary with minimal configuration.",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "crash-recovery": {
+    "value": "yes",
+    "quote": "**Crash Recovery**: Durable writes with configurable consistency levels",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "offset-seeking": {
+    "value": "yes",
+    "quote": "**Offset Management**: Standard offset tracking and seeking",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "messaging": {
+    "value": "yes",
+    "quote": "**Kafka-compatible, ultra-low latency message broker built from the ground up in Rust**",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "topic-management": {
+    "value": "yes",
+    "quote": "`CreateTopics`/`DeleteTopics` | Topic management | ✅ Full",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "Single binary, YAML configuration, built-in monitoring",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "single-node-mode": {
+    "value": "yes",
+    "quote": "**Single-Node Simplicity**: No distributed coordination overhead.",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "in-memory-message-storage": {
+    "value": "yes",
+    "quote": "Messages live primarily in memory with intelligent spill-to-disk only under memory pressure",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md"
+   },
+   "consumer-groups": {
+    "value": "partial",
+    "quote": "**Simplified Consumer Groups**: Optional, memory-only coordination",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md",
+    "second_check": true
+   },
+   "data-replication": {
+    "value": "no",
+    "quote": "**Single-Node**: No cluster coordination or replication",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md",
+    "second_check": true
+   },
+   "message-transform-plugins": {
+    "value": "partial",
+    "quote": "Blink includes an early version of a **WebAssembly (WASM) plugin system**",
+    "source": "https://github.com/Cleafy/Blink/blob/645c814fe18edc43fc1d619d3f90f646ba18bedd/README.md",
+    "second_check": true
+   }
+  },
+  "lucidmq/lucidmq": {
+   "messaging": {
+    "value": "yes",
+    "quote": "LucidMQ is a lightweight messaging and state-store system",
+    "source": "https://github.com/lucidmq/lucidmq/blob/823319cd7332a458a3ef966a7cd371bfa43e2705/README.md"
+   },
+   "log-compaction": {
+    "value": "yes",
+    "quote": "It supports both stream-style reads and compacted \"latest value by key\" reads.",
+    "source": "https://github.com/lucidmq/lucidmq/blob/823319cd7332a458a3ef966a7cd371bfa43e2705/README.md"
+   },
+   "key-based-state-queries": {
+    "value": "yes",
+    "quote": "It supports both stream-style reads and compacted \"latest value by key\" reads.",
+    "source": "https://github.com/lucidmq/lucidmq/blob/823319cd7332a458a3ef966a7cd371bfa43e2705/README.md"
+   },
+   "non-kafka-client-api": {
+    "value": "yes",
+    "quote": "LucidMQ's TCP protocol uses a small length-prefixed JSON payload",
+    "source": "https://github.com/lucidmq/lucidmq/blob/823319cd7332a458a3ef966a7cd371bfa43e2705/README.md"
+   },
+   "own-client-libraries": {
+    "value": "yes",
+    "quote": "lucidmq-py # Python client library and integration tests",
+    "source": "https://github.com/lucidmq/lucidmq/blob/823319cd7332a458a3ef966a7cd371bfa43e2705/README.md"
+   },
+   "docker-images": {
+    "value": "yes",
+    "quote": "docker build -f images/Lucidmq.Dockerfile -t lucidmq:latest .",
+    "source": "https://github.com/lucidmq/lucidmq/blob/823319cd7332a458a3ef966a7cd371bfa43e2705/README.md"
+   }
+  },
+  "tsenart/gofka": {},
+  "faxioman/rustka": {
+   "kafka-protocol-compatible": {
+    "value": "yes",
+    "quote": "**Kafka Protocol Compatible**: Works with standard Kafka clients",
+    "source": "https://github.com/faxioman/rustka/blob/e307526f3e7312a61f830542d6acb0131b05c857/README.md"
+   },
+   "consumer-groups": {
+    "value": "yes",
+    "quote": "Consumer Groups with proper rebalancing and offset management",
+    "source": "https://github.com/faxioman/rustka/blob/e307526f3e7312a61f830542d6acb0131b05c857/README.md"
+   },
+   "no-external-dependencies": {
+    "value": "yes",
+    "quote": "**Zero Dependencies**: No JVM, Zookeeper, or external services required",
+    "source": "https://github.com/faxioman/rustka/blob/e307526f3e7312a61f830542d6acb0131b05c857/README.md"
+   },
+   "automatic-topic-creation": {
+    "value": "yes",
+    "quote": "Metadata with auto-topic creation",
+    "source": "https://github.com/faxioman/rustka/blob/e307526f3e7312a61f830542d6acb0131b05c857/README.md"
+   },
+   "sasl-authentication": {
+    "value": "yes",
+    "quote": "SASL/PLAIN authentication support",
+    "source": "https://github.com/faxioman/rustka/blob/e307526f3e7312a61f830542d6acb0131b05c857/README.md"
+   },
+   "in-memory-message-storage": {
+    "value": "yes",
+    "quote": "Rustka is an in-memory message broker that implements the Kafka wire protocol.",
+    "source": "https://github.com/faxioman/rustka/blob/e307526f3e7312a61f830542d6acb0131b05c857/README.md"
+   },
+   "time-based-retention": {
+    "value": "yes",
+    "quote": "**Message Retention**: 5 minutes (messages older than this are automatically removed)",
+    "source": "https://github.com/faxioman/rustka/blob/e307526f3e7312a61f830542d6acb0131b05c857/README.md"
+   },
+   "messaging": {
+    "value": "yes",
+    "quote": "Produce/Fetch for message publishing and consumption",
+    "source": "https://github.com/faxioman/rustka/blob/e307526f3e7312a61f830542d6acb0131b05c857/README.md"
+   },
+   "monitoring-dashboards": {
+    "value": "yes",
+    "quote": "Rustka includes a web dashboard for monitoring and management",
+    "source": "https://github.com/faxioman/rustka/blob/e307526f3e7312a61f830542d6acb0131b05c857/README.md"
+   },
+   "built-in-broker-statistics": {
+    "value": "yes",
+    "quote": "**Broker Stats**: Uptime, total messages produced/fetched, active connections",
+    "source": "https://github.com/faxioman/rustka/blob/e307526f3e7312a61f830542d6acb0131b05c857/README.md"
+   },
+   "consumer-lag-monitoring": {
+    "value": "yes",
+    "quote": "**Consumer Groups**: Active groups, state, members, and lag information",
+    "source": "https://github.com/faxioman/rustka/blob/e307526f3e7312a61f830542d6acb0131b05c857/README.md"
+   },
+   "configurable-logging": {
+    "value": "yes",
+    "quote": "**`RUST_LOG`**: Controls log verbosity",
+    "source": "https://github.com/faxioman/rustka/blob/e307526f3e7312a61f830542d6acb0131b05c857/README.md"
+   },
+   "kubernetes-deployment": {
+    "value": "yes",
+    "quote": "In Kubernetes: Set to your Service name",
+    "source": "https://github.com/faxioman/rustka/blob/e307526f3e7312a61f830542d6acb0131b05c857/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "partial",
+    "quote": "The following values are currently hardcoded but may become configurable in future versions",
+    "source": "https://github.com/faxioman/rustka/blob/e307526f3e7312a61f830542d6acb0131b05c857/README.md",
+    "second_check": true
+   }
+  },
+  "yuhuotech/rustkafka": {
+   "kafka-protocol-compatible": {
+    "value": "yes",
+    "quote": "designed as a drop-in Kafka-protocol-compatible replacement for Apache Kafka",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "works-with-kafka-tools": {
+    "value": "yes",
+    "quote": "while remaining fully compatible with `kafka-topics.sh`, `kcat`, and standard third-party tools",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "consumer-groups": {
+    "value": "yes",
+    "quote": "Classic rebalance, static membership (`group.instance.id`), **KIP-848** (`ConsumerGroupHeartbeat`)",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "data-replication": {
+    "value": "yes",
+    "quote": "built-in control-plane Raft consensus, data-plane ISR replication",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "automatic-failover": {
+    "value": "yes",
+    "quote": "dual-stage hard-kill failover (data broker + active controller)",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "exactly-once-transactions": {
+    "value": "yes",
+    "quote": "Idempotent sequence deduplication, single/cross-topic atomic transactions, `SendOffsetsToTransaction`, `read_committed` isolation",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "works-with-kafka-connect": {
+    "value": "yes",
+    "quote": "Kafka Streams EOS v2 / Distributed Kafka Connect / Flink EOS 2PC / Spark Structured Streaming all verified end-to-end",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "works-with-stream-processors": {
+    "value": "yes",
+    "quote": "Kafka Streams EOS v2 / Distributed Kafka Connect / Flink EOS 2PC / Spark Structured Streaming all verified end-to-end",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "no-external-dependencies": {
+    "value": "yes",
+    "quote": "zero JVM, zero ZooKeeper, minimal configuration",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "log-compaction": {
+    "value": "yes",
+    "quote": "background log compaction (`compact`)",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "time-based-retention": {
+    "value": "yes",
+    "quote": "retention = \"7d\"",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "configurable-write-durability": {
+    "value": "yes",
+    "quote": "flush_policy = \"periodic\" # replicated-async | periodic | strict-sync",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "idempotent-producer": {
+    "value": "yes",
+    "quote": "Idempotent sequence deduplication, single/cross-topic atomic transactions",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "sasl-authentication": {
+    "value": "yes",
+    "quote": "SASL (`PLAIN`, `SCRAM-SHA-256/512`, `OAUTHBEARER`",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "TLS 1.2/1.3 + mTLS",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "access-control-lists": {
+    "value": "yes",
+    "quote": "TLS + mTLS, PLAIN / SCRAM-256 / SCRAM-512 / OAUTHBEARER, ACL enforcement",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "single-binary": {
+    "value": "yes",
+    "quote": "**RustKafka** is a **single static binary** distributed event streaming platform",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "raft-consensus": {
+    "value": "yes",
+    "quote": "`openraft` control-plane consensus",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "crash-recovery": {
+    "value": "yes",
+    "quote": "100% `SIGKILL`/`SIGTERM` recovery",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "s3-tiered-storage": {
+    "value": "yes",
+    "quote": "KIP-405 Tiered Storage (verified against real VersityGW S3 cold-read after restart)",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "offset-seeking": {
+    "value": "yes",
+    "quote": "sparse offset/timestamp indexes, record-level timestamp lookup",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "message-compression": {
+    "value": "yes",
+    "quote": "record-level timestamp lookup, 5 compression codecs",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "messaging": {
+    "value": "yes",
+    "quote": "distributed event streaming platform written from scratch in 100% Safe Rust",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "queue-style-delivery": {
+    "value": "yes",
+    "quote": "**KIP-932 Share Groups** (concurrent acquire/ACK/Release/Reject/timeout redelivery)",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "Prometheus metrics: `GET /metrics`",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "monitoring-dashboards": {
+    "value": "yes",
+    "quote": "an embedded Web Console, Prometheus metrics, and a native CLI toolchain",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "command-line-tools": {
+    "value": "yes",
+    "quote": "Built-in CLI, Web Console, and Monitoring Endpoints",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "topic-management": {
+    "value": "yes",
+    "quote": "./target/release/rustkafka topic create orders --partitions 3 --replication-factor 1",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "automatic-topic-creation": {
+    "value": "yes",
+    "quote": "auto_create_topics = true",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "health-check-endpoints": {
+    "value": "yes",
+    "quote": "Liveness / Readiness probes: `GET /healthz`, `GET /readyz`",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "pass a small TOML file via `rustkafka start -c rustkafka.toml`",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "client-quotas": {
+    "value": "yes",
+    "quote": "ACLs, Delegation Tokens, read/write client quotas",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "token-authentication": {
+    "value": "yes",
+    "quote": "ACLs, Delegation Tokens, read/write client quotas",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "graceful-shutdown": {
+    "value": "yes",
+    "quote": "# Graceful shutdown and cleanup",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "single-node-mode": {
+    "value": "yes",
+    "quote": "Standalone Mode (Zero-Config Single Command)",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "indexed-disk-log": {
+    "value": "yes",
+    "quote": "Native RecordBatch v2 on disk, sparse offset/timestamp indexes",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "runs-natively-on-windows": {
+    "value": "yes",
+    "quote": "Operating systems: Linux / macOS / Windows",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   },
+   "benchmark-tooling": {
+    "value": "yes",
+    "quote": "# Built-in high-speed producer benchmark tool",
+    "source": "https://github.com/yuhuotech/rustkafka/blob/bab9b1b530b4f7513ebf5729d2d479cec343bf81/README.md"
+   }
+  },
+  "rafaelpontani/taba": {
+   "consumer-groups": {
+    "value": "yes",
+    "quote": "partitioned, replicated logs with offsets and consumer groups",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "data-replication": {
+    "value": "yes",
+    "quote": "Every message is replicated across nodes and kept in memory",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "automatic-failover": {
+    "value": "yes",
+    "quote": "a node that fails is voted out and rejoins by itself",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "no-external-dependencies": {
+    "value": "yes",
+    "quote": "with **no external dependencies** (no coordinator, no database, no separate broker)",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "sasl-authentication": {
+    "value": "yes",
+    "quote": "The address, SASL/PLAIN with a Taba token",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "crash-recovery": {
+    "value": "yes",
+    "quote": "lets a whole cluster that went down **restore itself** at start",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "offset-seeking": {
+    "value": "yes",
+    "quote": "each reader keeps its position (an offset), so the history can be read again",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "messaging": {
+    "value": "yes",
+    "quote": "queues (like SQS), FIFO queues, pub/sub (like SNS) and streams (like Kafka)",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "queue-style-delivery": {
+    "value": "yes",
+    "quote": "it records the delivery, waits for the ack, redelivers on the deadline",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "automatic-cluster-scaling": {
+    "value": "yes",
+    "quote": "Autoscaling with KEDA on Kubernetes",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "kubernetes-deployment": {
+    "value": "yes",
+    "quote": "or the **Helm chart** at `oci://ghcr.io/rafaelpontani/charts/taba`",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "docker-images": {
+    "value": "yes",
+    "quote": "One Docker image (58 MB), Docker Compose",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "docker-compose-setup": {
+    "value": "yes",
+    "quote": "With Docker, a three-node cluster (behind an example HAProxy) starts with one command",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "plus Prometheus and OpenTelemetry metrics",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "consumer-lag-monitoring": {
+    "value": "yes",
+    "quote": "The partitions of a stream and the lag of each consumer group",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "monitoring-dashboards": {
+    "value": "yes",
+    "quote": "a command line with a **full-screen terminal UI** (cluster health, topics, queue charts",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "command-line-tools": {
+    "value": "yes",
+    "quote": "`taba-cli`, a command line with a **full-screen terminal UI**",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "topic-management": {
+    "value": "yes",
+    "quote": "docker compose run --rm taba-cli topic create orders --type queue",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "token-authentication": {
+    "value": "yes",
+    "quote": "with `Authorization: Bearer `; the token is in the `secrets` volume",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "graceful-shutdown": {
+    "value": "yes",
+    "quote": "`docker compose stop` sends `SIGTERM`, which triggers a graceful *drain*",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "single-node-mode": {
+    "value": "yes",
+    "quote": "The same image on 3 nodes (1 for dev)",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "non-kafka-client-api": {
+    "value": "yes",
+    "quote": "Plain HTTP from any language",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "own-client-libraries": {
+    "value": "yes",
+    "quote": "ready connectors for **Java, C#/.NET, Python, PHP, Ruby, Node.js, Go and Rust**",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "speaks-other-broker-protocols": {
+    "value": "yes",
+    "quote": "for a **RabbitMQ client (AMQP 0-9-1)** or for a **Kafka client** runs on Taba",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "s3-backup": {
+    "value": "yes",
+    "quote": "kept in memory, with a **continuous backup to S3**",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "in-memory-message-storage": {
+    "value": "yes",
+    "quote": "Messages are written to and served from **memory**, replicated across the nodes",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "benchmark-tooling": {
+    "value": "yes",
+    "quote": "plus a driver for the [OpenMessaging Benchmark]",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md"
+   },
+   "kafka-protocol-compatible": {
+    "value": "partial",
+    "quote": "The address, SASL/PLAIN with a Taba token, no transactions",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md",
+    "second_check": true
+   },
+   "exactly-once-transactions": {
+    "value": "no",
+    "quote": "They are new, with limits: no transactions, no stream processing of their own",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md",
+    "second_check": true
+   },
+   "sql-stream-processing": {
+    "value": "no",
+    "quote": "no transactions, no stream processing of their own",
+    "source": "https://github.com/rafaelpontani/taba/blob/2168d80cb128ae5591e8687d68d2c1ff1d48b993/README.md",
+    "second_check": true
+   }
+  },
+  "Shindora/redcrab": {
+   "kafka-protocol-compatible": {
+    "value": "yes",
+    "quote": "redcrab is a streaming broker that speaks the Apache Kafka wire protocol",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md"
+   },
+   "works-with-kafka-tools": {
+    "value": "yes",
+    "quote": "It is tested with the stock Apache Kafka Java command-line tools",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md"
+   },
+   "data-replication": {
+    "value": "yes",
+    "quote": "replicates every partition with Raft",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md"
+   },
+   "automatic-failover": {
+    "value": "yes",
+    "quote": "The cluster survives the loss of any one node",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md"
+   },
+   "no-external-dependencies": {
+    "value": "yes",
+    "quote": "ships as a single binary, with no JVM and no ZooKeeper",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md"
+   },
+   "single-binary": {
+    "value": "yes",
+    "quote": "ships as a single binary, with no JVM and no ZooKeeper",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md"
+   },
+   "raft-consensus": {
+    "value": "yes",
+    "quote": "**Raft replication:** one group per partition, plus one metadata group",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md"
+   },
+   "crash-recovery": {
+    "value": "yes",
+    "quote": "a segmented log with CRC-32C checks and crash recovery that truncates a torn tail",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md"
+   },
+   "messaging": {
+    "value": "yes",
+    "quote": "redcrab is a streaming broker that speaks the Apache Kafka wire protocol",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md"
+   },
+   "topic-management": {
+    "value": "yes",
+    "quote": "**Topics:** create, delete, list and describe, with 1 to 10,000 partitions",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md"
+   },
+   "configurable-logging": {
+    "value": "yes",
+    "quote": "`RUST_LOG` takes a single level (`error`, `warn`, `info`, `debug` or `trace`",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md"
+   },
+   "configurable-server-settings": {
+    "value": "yes",
+    "quote": "redcrab is configured only with command-line flags.",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md"
+   },
+   "graceful-shutdown": {
+    "value": "yes",
+    "quote": "it answers the requests it has already read for up to 5 seconds, fsyncs its logs",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md"
+   },
+   "single-node-mode": {
+    "value": "yes",
+    "quote": "redcrab runs as a single node or as a cluster with a fixed set of nodes",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md"
+   },
+   "benchmark-tooling": {
+    "value": "yes",
+    "quote": "The benchmark compares redcrab with Apache Kafka and Redpanda under the same durability guarantees.",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md"
+   },
+   "exactly-once-transactions": {
+    "value": "no",
+    "quote": "Transactional producers are refused.",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md",
+    "second_check": true
+   },
+   "log-compaction": {
+    "value": "no",
+    "quote": "Data is never deleted, except by deleting the whole topic",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md",
+    "second_check": true
+   },
+   "time-based-retention": {
+    "value": "no",
+    "quote": "Data is never deleted, except by deleting the whole topic",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md",
+    "second_check": true
+   },
+   "size-based-retention": {
+    "value": "no",
+    "quote": "Data is never deleted, except by deleting the whole topic",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md",
+    "second_check": true
+   },
+   "idempotent-producer": {
+    "value": "no",
+    "quote": "Producer ids are issued, but sequence numbers are not checked, so a retried batch can be stored twice",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md",
+    "second_check": true
+   },
+   "sasl-authentication": {
+    "value": "no",
+    "quote": "redcrab has no TLS, no authentication and no > authorization",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md",
+    "second_check": true
+   },
+   "tls-encryption": {
+    "value": "no",
+    "quote": "redcrab has no TLS, no authentication and no",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md",
+    "second_check": true
+   },
+   "access-control-lists": {
+    "value": "no",
+    "quote": "TLS, SASL, ACLs, quotas, metrics | None.",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md",
+    "second_check": true
+   },
+   "automatic-cluster-scaling": {
+    "value": "no",
+    "quote": "Nodes cannot be added, removed or replaced, partitions cannot be moved",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md",
+    "second_check": true
+   },
+   "docker-images": {
+    "value": "no",
+    "quote": "There are no prebuilt binaries or container images yet.",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md",
+    "second_check": true
+   },
+   "prometheus-metrics": {
+    "value": "no",
+    "quote": "TLS, SASL, ACLs, quotas, metrics | None.",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md",
+    "second_check": true
+   },
+   "client-quotas": {
+    "value": "no",
+    "quote": "TLS, SASL, ACLs, quotas, metrics | None.",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md",
+    "second_check": true
+   },
+   "token-authentication": {
+    "value": "no",
+    "quote": "redcrab has no TLS, no authentication and no",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md",
+    "second_check": true
+   },
+   "runs-natively-on-windows": {
+    "value": "no",
+    "quote": "Windows is not supported.",
+    "source": "https://github.com/Shindora/redcrab/blob/d6127da17d9c7192bf857acd65deaa4562981c1a/README.md",
+    "second_check": true
+   }
+  },
+  "sderosiaux/kafka-rust": {
+   "works-with-kafka-tools": {
+    "value": "yes",
+    "quote": "Works with standard Kafka CLI tools",
+    "source": "https://github.com/sderosiaux/kafka-rust/blob/5e0b3c929db7da6e84496a1aedab4d86bc6be661/README.md"
+   },
+   "messaging": {
+    "value": "yes",
+    "quote": "Kafka binary protocol (ApiVersions, Metadata, Produce, Fetch)",
+    "source": "https://github.com/sderosiaux/kafka-rust/blob/5e0b3c929db7da6e84496a1aedab4d86bc6be661/README.md"
+   },
+   "topic-management": {
+    "value": "yes",
+    "quote": "Topic and partition management",
+    "source": "https://github.com/sderosiaux/kafka-rust/blob/5e0b3c929db7da6e84496a1aedab4d86bc6be661/README.md"
+   },
+   "indexed-disk-log": {
+    "value": "yes",
+    "quote": "Append-only storage engine with WAL segments",
+    "source": "https://github.com/sderosiaux/kafka-rust/blob/5e0b3c929db7da6e84496a1aedab4d86bc6be661/README.md"
+   },
+   "configurable-logging": {
+    "value": "yes",
+    "quote": "RUST_LOG=debug ./target/release/kafka-broker",
+    "source": "https://github.com/sderosiaux/kafka-rust/blob/5e0b3c929db7da6e84496a1aedab4d86bc6be661/README.md"
+   },
+   "kafka-protocol-compatible": {
+    "value": "partial",
+    "quote": "An experimental Kafka-compatible message broker written in Rust.",
+    "source": "https://github.com/sderosiaux/kafka-rust/blob/5e0b3c929db7da6e84496a1aedab4d86bc6be661/README.md",
+    "second_check": true
+   },
+   "raft-consensus": {
+    "value": "partial",
+    "quote": "kafka-raft/ # Raft consensus (WIP)",
+    "source": "https://github.com/sderosiaux/kafka-rust/blob/5e0b3c929db7da6e84496a1aedab4d86bc6be661/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

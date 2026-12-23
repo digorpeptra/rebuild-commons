@@ -1,0 +1,682 @@
+{
+ "software": "wc",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "counts-files-in-parallel",
+   "name": "Counts files in parallel",
+   "group": "Speed"
+  },
+  {
+   "id": "same-flags-as-wc",
+   "name": "Same flags as wc",
+   "group": "Compatibility"
+  },
+  {
+   "id": "simd-acceleration",
+   "name": "SIMD acceleration",
+   "group": "Speed"
+  },
+  {
+   "id": "formatted-table-output",
+   "name": "Formatted table output",
+   "group": "Output"
+  },
+  {
+   "id": "live-progress-display",
+   "name": "Live progress display",
+   "group": "Output"
+  },
+  {
+   "id": "counts-utf-8-characters",
+   "name": "Counts UTF-8 characters",
+   "group": "Counting"
+  },
+  {
+   "id": "counts-lines",
+   "name": "Counts lines",
+   "group": "Counting"
+  },
+  {
+   "id": "counts-words",
+   "name": "Counts words",
+   "group": "Counting"
+  },
+  {
+   "id": "counts-bytes",
+   "name": "Counts bytes",
+   "group": "Counting"
+  },
+  {
+   "id": "longest-line-length",
+   "name": "Longest line length",
+   "group": "Counting"
+  },
+  {
+   "id": "shows-several-counts-together",
+   "name": "Shows several counts together",
+   "group": "Counting"
+  },
+  {
+   "id": "choose-which-counts-print",
+   "name": "Choose which counts print",
+   "group": "Output"
+  },
+  {
+   "id": "one-option-for-all-counts",
+   "name": "One option for all counts",
+   "group": "Output"
+  },
+  {
+   "id": "accepts-multiple-files",
+   "name": "Accepts multiple files",
+   "group": "Input"
+  },
+  {
+   "id": "totals-across-files",
+   "name": "Totals across files",
+   "group": "Output"
+  },
+  {
+   "id": "reads-standard-input",
+   "name": "Reads standard input",
+   "group": "Input"
+  },
+  {
+   "id": "reads-file-name-lists",
+   "name": "Reads file name lists",
+   "group": "Input"
+  },
+  {
+   "id": "nul-separated-file-lists",
+   "name": "NUL-separated file lists",
+   "group": "Input"
+  },
+  {
+   "id": "counts-a-given-file",
+   "name": "Counts a given file",
+   "group": "Input"
+  },
+  {
+   "id": "locale-independent-processing",
+   "name": "Locale-independent processing",
+   "group": "Compatibility"
+  },
+  {
+   "id": "runs-on-arm64-macs",
+   "name": "Runs on ARM64 Macs",
+   "group": "Compatibility"
+  },
+  {
+   "id": "shell-completions",
+   "name": "Shell completions",
+   "group": "Ease of use"
+  },
+  {
+   "id": "built-in-help",
+   "name": "Built-in help",
+   "group": "Ease of use"
+  },
+  {
+   "id": "shows-version-information",
+   "name": "Shows version information",
+   "group": "Ease of use"
+  },
+  {
+   "id": "several-programming-language-versions",
+   "name": "Several programming language versions",
+   "group": "Compatibility"
+  }
+ ],
+ "answers": {
+  "Freaky/cw": {
+   "counts-files-in-parallel": {
+    "value": "yes",
+    "quote": "Counts of multiple files may be accelerated by use of the `--threads` option",
+    "source": "https://github.com/Freaky/cw/blob/9bd1157310533179fa1a8d1ec53b3363342e55a2/README.md"
+   },
+   "counts-utf-8-characters": {
+    "value": "yes",
+    "quote": "-m, --chars Count UTF-8 characters instead of bytes",
+    "source": "https://github.com/Freaky/cw/blob/9bd1157310533179fa1a8d1ec53b3363342e55a2/README.md"
+   },
+   "counts-lines": {
+    "value": "yes",
+    "quote": "-l, --lines Count lines",
+    "source": "https://github.com/Freaky/cw/blob/9bd1157310533179fa1a8d1ec53b3363342e55a2/README.md"
+   },
+   "counts-words": {
+    "value": "yes",
+    "quote": "-w, --words Count words",
+    "source": "https://github.com/Freaky/cw/blob/9bd1157310533179fa1a8d1ec53b3363342e55a2/README.md"
+   },
+   "counts-bytes": {
+    "value": "yes",
+    "quote": "-c, --bytes Count bytes",
+    "source": "https://github.com/Freaky/cw/blob/9bd1157310533179fa1a8d1ec53b3363342e55a2/README.md"
+   },
+   "longest-line-length": {
+    "value": "yes",
+    "quote": "-L, --max-line-length Count bytes (default) or characters (-m) of the longest line",
+    "source": "https://github.com/Freaky/cw/blob/9bd1157310533179fa1a8d1ec53b3363342e55a2/README.md"
+   },
+   "shows-several-counts-together": {
+    "value": "yes",
+    "quote": "3449440 51715840 341152640 Dickens_Charles_Pickwick_Papers.xml",
+    "source": "https://github.com/Freaky/cw/blob/9bd1157310533179fa1a8d1ec53b3363342e55a2/README.md"
+   },
+   "choose-which-counts-print": {
+    "value": "yes",
+    "quote": "-l, --lines Count lines",
+    "source": "https://github.com/Freaky/cw/blob/9bd1157310533179fa1a8d1ec53b3363342e55a2/README.md"
+   },
+   "accepts-multiple-files": {
+    "value": "yes",
+    "quote": "Counts of multiple files may be accelerated",
+    "source": "https://github.com/Freaky/cw/blob/9bd1157310533179fa1a8d1ec53b3363342e55a2/README.md"
+   },
+   "reads-file-name-lists": {
+    "value": "yes",
+    "quote": "--files-from Read input from the newline-terminated list of filenames in the given file.",
+    "source": "https://github.com/Freaky/cw/blob/9bd1157310533179fa1a8d1ec53b3363342e55a2/README.md"
+   },
+   "nul-separated-file-lists": {
+    "value": "yes",
+    "quote": "--files0-from Read input from the NUL-terminated list of filenames in the given file.",
+    "source": "https://github.com/Freaky/cw/blob/9bd1157310533179fa1a8d1ec53b3363342e55a2/README.md"
+   },
+   "counts-a-given-file": {
+    "value": "yes",
+    "quote": "% cw Dickens_Charles_Pickwick_Papers.xml",
+    "source": "https://github.com/Freaky/cw/blob/9bd1157310533179fa1a8d1ec53b3363342e55a2/README.md"
+   },
+   "locale-independent-processing": {
+    "value": "yes",
+    "quote": "it never cares about your locale.",
+    "source": "https://github.com/Freaky/cw/blob/9bd1157310533179fa1a8d1ec53b3363342e55a2/README.md"
+   },
+   "built-in-help": {
+    "value": "yes",
+    "quote": "-h, --help Prints help information",
+    "source": "https://github.com/Freaky/cw/blob/9bd1157310533179fa1a8d1ec53b3363342e55a2/README.md"
+   },
+   "shows-version-information": {
+    "value": "yes",
+    "quote": "-V, --version Prints version information",
+    "source": "https://github.com/Freaky/cw/blob/9bd1157310533179fa1a8d1ec53b3363342e55a2/README.md"
+   }
+  },
+  "eliben/wcx64": {
+   "counts-lines": {
+    "value": "yes",
+    "quote": "Always prints the all three counters: line, word, byte.",
+    "source": "https://github.com/eliben/wcx64/blob/f77d41d7cc8e807b63768d5516c23b9f73f226ae/README.md"
+   },
+   "counts-words": {
+    "value": "yes",
+    "quote": "Always prints the all three counters: line, word, byte.",
+    "source": "https://github.com/eliben/wcx64/blob/f77d41d7cc8e807b63768d5516c23b9f73f226ae/README.md"
+   },
+   "counts-bytes": {
+    "value": "yes",
+    "quote": "Always prints the all three counters: line, word, byte.",
+    "source": "https://github.com/eliben/wcx64/blob/f77d41d7cc8e807b63768d5516c23b9f73f226ae/README.md"
+   },
+   "shows-several-counts-together": {
+    "value": "yes",
+    "quote": "Always prints the all three counters: line, word, byte.",
+    "source": "https://github.com/eliben/wcx64/blob/f77d41d7cc8e807b63768d5516c23b9f73f226ae/README.md"
+   },
+   "accepts-multiple-files": {
+    "value": "yes",
+    "quote": "$ wcx64 /tmp/1 /tmp/2 /usr/share/dict/words",
+    "source": "https://github.com/eliben/wcx64/blob/f77d41d7cc8e807b63768d5516c23b9f73f226ae/README.md"
+   },
+   "totals-across-files": {
+    "value": "yes",
+    "quote": "99173 99177 938873 total",
+    "source": "https://github.com/eliben/wcx64/blob/f77d41d7cc8e807b63768d5516c23b9f73f226ae/README.md"
+   },
+   "reads-standard-input": {
+    "value": "yes",
+    "quote": "When not given any command-line arguments, reads from stdin",
+    "source": "https://github.com/eliben/wcx64/blob/f77d41d7cc8e807b63768d5516c23b9f73f226ae/README.md"
+   },
+   "counts-a-given-file": {
+    "value": "yes",
+    "quote": "$ wcx64 /tmp/1 /tmp/2 /usr/share/dict/words",
+    "source": "https://github.com/eliben/wcx64/blob/f77d41d7cc8e807b63768d5516c23b9f73f226ae/README.md"
+   },
+   "choose-which-counts-print": {
+    "value": "no",
+    "quote": "Always prints the all three counters: line, word, byte.",
+    "source": "https://github.com/eliben/wcx64/blob/f77d41d7cc8e807b63768d5516c23b9f73f226ae/README.md",
+    "second_check": true
+   }
+  },
+  "CallMeAlphabet/fastwc": {
+   "same-flags-as-wc": {
+    "value": "yes",
+    "quote": "All flags are the same and behave the same.",
+    "source": "https://github.com/CallMeAlphabet/fastwc/blob/6bf9c9faf2916cd22d111a117a1f51a98284e32a/README.md"
+   },
+   "counts-utf-8-characters": {
+    "value": "yes",
+    "quote": "All flags are the same and behave the same.",
+    "source": "https://github.com/CallMeAlphabet/fastwc/blob/6bf9c9faf2916cd22d111a117a1f51a98284e32a/README.md"
+   },
+   "counts-lines": {
+    "value": "yes",
+    "quote": "All flags are the same and behave the same.",
+    "source": "https://github.com/CallMeAlphabet/fastwc/blob/6bf9c9faf2916cd22d111a117a1f51a98284e32a/README.md"
+   },
+   "counts-words": {
+    "value": "yes",
+    "quote": "All flags are the same and behave the same.",
+    "source": "https://github.com/CallMeAlphabet/fastwc/blob/6bf9c9faf2916cd22d111a117a1f51a98284e32a/README.md"
+   },
+   "counts-bytes": {
+    "value": "yes",
+    "quote": "All flags are the same and behave the same.",
+    "source": "https://github.com/CallMeAlphabet/fastwc/blob/6bf9c9faf2916cd22d111a117a1f51a98284e32a/README.md"
+   },
+   "longest-line-length": {
+    "value": "yes",
+    "quote": "All flags are the same and behave the same.",
+    "source": "https://github.com/CallMeAlphabet/fastwc/blob/6bf9c9faf2916cd22d111a117a1f51a98284e32a/README.md"
+   },
+   "choose-which-counts-print": {
+    "value": "yes",
+    "quote": "All flags are the same and behave the same.",
+    "source": "https://github.com/CallMeAlphabet/fastwc/blob/6bf9c9faf2916cd22d111a117a1f51a98284e32a/README.md"
+   },
+   "accepts-multiple-files": {
+    "value": "yes",
+    "quote": "random-5GiB.parts, four files",
+    "source": "https://github.com/CallMeAlphabet/fastwc/blob/6bf9c9faf2916cd22d111a117a1f51a98284e32a/README.md"
+   },
+   "reads-file-name-lists": {
+    "value": "yes",
+    "quote": "All flags are the same and behave the same.",
+    "source": "https://github.com/CallMeAlphabet/fastwc/blob/6bf9c9faf2916cd22d111a117a1f51a98284e32a/README.md"
+   },
+   "nul-separated-file-lists": {
+    "value": "yes",
+    "quote": "All flags are the same and behave the same.",
+    "source": "https://github.com/CallMeAlphabet/fastwc/blob/6bf9c9faf2916cd22d111a117a1f51a98284e32a/README.md"
+   },
+   "counts-a-given-file": {
+    "value": "yes",
+    "quote": "fastwc /path/to/file",
+    "source": "https://github.com/CallMeAlphabet/fastwc/blob/6bf9c9faf2916cd22d111a117a1f51a98284e32a/README.md"
+   },
+   "built-in-help": {
+    "value": "yes",
+    "quote": "The --help message was changed though.",
+    "source": "https://github.com/CallMeAlphabet/fastwc/blob/6bf9c9faf2916cd22d111a117a1f51a98284e32a/README.md"
+   },
+   "shows-version-information": {
+    "value": "yes",
+    "quote": "All flags are the same and behave the same.",
+    "source": "https://github.com/CallMeAlphabet/fastwc/blob/6bf9c9faf2916cd22d111a117a1f51a98284e32a/README.md"
+   }
+  },
+  "neoeno/wcarm64": {
+   "counts-lines": {
+    "value": "yes",
+    "quote": "Always prints the all three counters: line, word, byte.",
+    "source": "https://github.com/neoeno/wcarm64/blob/f8f59ba1c24c7131aaa76783fb86e8a123462a83/README.md"
+   },
+   "counts-words": {
+    "value": "yes",
+    "quote": "Always prints the all three counters: line, word, byte.",
+    "source": "https://github.com/neoeno/wcarm64/blob/f8f59ba1c24c7131aaa76783fb86e8a123462a83/README.md"
+   },
+   "counts-bytes": {
+    "value": "yes",
+    "quote": "Always prints the all three counters: line, word, byte.",
+    "source": "https://github.com/neoeno/wcarm64/blob/f8f59ba1c24c7131aaa76783fb86e8a123462a83/README.md"
+   },
+   "shows-several-counts-together": {
+    "value": "yes",
+    "quote": "Always prints the all three counters: line, word, byte.",
+    "source": "https://github.com/neoeno/wcarm64/blob/f8f59ba1c24c7131aaa76783fb86e8a123462a83/README.md"
+   },
+   "accepts-multiple-files": {
+    "value": "yes",
+    "quote": "$ wcarm64 /tmp/1 /tmp/2 /usr/share/dict/words",
+    "source": "https://github.com/neoeno/wcarm64/blob/f8f59ba1c24c7131aaa76783fb86e8a123462a83/README.md"
+   },
+   "totals-across-files": {
+    "value": "yes",
+    "quote": "99173 99177 938873 total",
+    "source": "https://github.com/neoeno/wcarm64/blob/f8f59ba1c24c7131aaa76783fb86e8a123462a83/README.md"
+   },
+   "reads-standard-input": {
+    "value": "yes",
+    "quote": "When not given any command-line arguments, reads from stdin:",
+    "source": "https://github.com/neoeno/wcarm64/blob/f8f59ba1c24c7131aaa76783fb86e8a123462a83/README.md"
+   },
+   "counts-a-given-file": {
+    "value": "yes",
+    "quote": "$ wcarm64 /tmp/1 /tmp/2 /usr/share/dict/words",
+    "source": "https://github.com/neoeno/wcarm64/blob/f8f59ba1c24c7131aaa76783fb86e8a123462a83/README.md"
+   },
+   "runs-on-arm64-macs": {
+    "value": "yes",
+    "quote": "simplistic `wc` clone in ARM64/AArch64/Apple Silicon assembly",
+    "source": "https://github.com/neoeno/wcarm64/blob/f8f59ba1c24c7131aaa76783fb86e8a123462a83/README.md"
+   }
+  },
+  "iamcodemaker/rust-wc": {
+   "same-flags-as-wc": {
+    "value": "yes",
+    "quote": "Rust-wc and GNU wc have the same command line interface",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   },
+   "counts-utf-8-characters": {
+    "value": "yes",
+    "quote": "characters count is a count of valid UTF-8 encoded unicode characters.",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   },
+   "counts-lines": {
+    "value": "yes",
+    "quote": "-l, --lines print the newline counts",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   },
+   "counts-words": {
+    "value": "yes",
+    "quote": "-w, --words print the word counts",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   },
+   "counts-bytes": {
+    "value": "yes",
+    "quote": "-c, --bytes print the byte counts",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   },
+   "longest-line-length": {
+    "value": "yes",
+    "quote": "-L, --max-line-length print the length of the longest line",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   },
+   "shows-several-counts-together": {
+    "value": "yes",
+    "quote": "Print newline, word, and byte counts for each FILE",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   },
+   "choose-which-counts-print": {
+    "value": "yes",
+    "quote": "Which counts are printed can be filtered using the options below.",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   },
+   "accepts-multiple-files": {
+    "value": "yes",
+    "quote": "rust-wc [OPTION]... [FILE]...",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   },
+   "totals-across-files": {
+    "value": "yes",
+    "quote": "a total if more than one FILE is specified",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   },
+   "reads-standard-input": {
+    "value": "yes",
+    "quote": "If no FILEs are provide or if FILE is -, then read from stdin.",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   },
+   "reads-file-name-lists": {
+    "value": "yes",
+    "quote": "--files0-from F read input file list from the specified file",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   },
+   "nul-separated-file-lists": {
+    "value": "yes",
+    "quote": "containing a NUL-terminated list of file names",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   },
+   "counts-a-given-file": {
+    "value": "yes",
+    "quote": "Print newline, word, and byte counts for each FILE",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   },
+   "built-in-help": {
+    "value": "yes",
+    "quote": "-h, --help display this help text and exit",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   },
+   "shows-version-information": {
+    "value": "yes",
+    "quote": "-v, --version output version information and exit",
+    "source": "https://github.com/iamcodemaker/rust-wc/blob/a52c47ba2326da5e718e56fef31de5ec70ed4497/README.md"
+   }
+  },
+  "Jedsek/rust-wc": {
+   "counts-files-in-parallel": {
+    "value": "yes",
+    "quote": "Support for reading multiple files and calculating the result in parrllel",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "formatted-table-output": {
+    "value": "yes",
+    "quote": "Pretty tabled output",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "live-progress-display": {
+    "value": "yes",
+    "quote": "Colorful progress bar for reading files",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "counts-utf-8-characters": {
+    "value": "yes",
+    "quote": "-c, --chars Print the character counts",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "counts-lines": {
+    "value": "yes",
+    "quote": "-l, --lines Print the line counts",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "counts-words": {
+    "value": "yes",
+    "quote": "-w, --words Print the word counts",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "counts-bytes": {
+    "value": "yes",
+    "quote": "-b, --bytes Print the byte counts",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "longest-line-length": {
+    "value": "yes",
+    "quote": "-L, --longest-line Print the maximum line width (Unicode)",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "shows-several-counts-together": {
+    "value": "yes",
+    "quote": "Count the files in the specified directory with all options enabled",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "choose-which-counts-print": {
+    "value": "yes",
+    "quote": "-w, --words Print the word counts -l, --lines Print the line counts",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "one-option-for-all-counts": {
+    "value": "yes",
+    "quote": "all Enabled all available options",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "accepts-multiple-files": {
+    "value": "yes",
+    "quote": "Support for reading multiple files",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "reads-standard-input": {
+    "value": "yes",
+    "quote": "Note when without FILE or it is `-`, read standard input",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "counts-a-given-file": {
+    "value": "yes",
+    "quote": "[PATH]... The path(s) you should provide",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "shell-completions": {
+    "value": "yes",
+    "quote": "Completions for common shells",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "built-in-help": {
+    "value": "yes",
+    "quote": "-h, --help Print help information",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   },
+   "shows-version-information": {
+    "value": "yes",
+    "quote": "-V, --version Print version information",
+    "source": "https://github.com/Jedsek/rust-wc/blob/0bdc0ea852c92f6833826c3eced4fbc731d07448/README.md"
+   }
+  },
+  "xnacly/xc": {
+   "several-programming-language-versions": {
+    "value": "yes",
+    "quote": "implementation of the word counter shell utility (wc) in various languages",
+    "source": "https://github.com/xnacly/xc/blob/19f7bc024b53b2537266328dd58f97479229af84/README.md"
+   },
+   "counts-lines": {
+    "value": "yes",
+    "quote": "`-l` / `--lines`: print only line count",
+    "source": "https://github.com/xnacly/xc/blob/19f7bc024b53b2537266328dd58f97479229af84/README.md"
+   },
+   "counts-words": {
+    "value": "yes",
+    "quote": "`-w` / `--words`: print only word count",
+    "source": "https://github.com/xnacly/xc/blob/19f7bc024b53b2537266328dd58f97479229af84/README.md"
+   },
+   "shows-several-counts-together": {
+    "value": "yes",
+    "quote": "counts words, lines and characters by default for the specified file",
+    "source": "https://github.com/xnacly/xc/blob/19f7bc024b53b2537266328dd58f97479229af84/README.md"
+   },
+   "choose-which-counts-print": {
+    "value": "yes",
+    "quote": "`-m` / `--chars`: print only char count",
+    "source": "https://github.com/xnacly/xc/blob/19f7bc024b53b2537266328dd58f97479229af84/README.md"
+   },
+   "accepts-multiple-files": {
+    "value": "yes",
+    "quote": "support multiple files, add a total sum after reading all files",
+    "source": "https://github.com/xnacly/xc/blob/19f7bc024b53b2537266328dd58f97479229af84/README.md"
+   },
+   "totals-across-files": {
+    "value": "yes",
+    "quote": "add a total sum after reading all files",
+    "source": "https://github.com/xnacly/xc/blob/19f7bc024b53b2537266328dd58f97479229af84/README.md"
+   },
+   "counts-a-given-file": {
+    "value": "yes",
+    "quote": "characters by default for the specified file",
+    "source": "https://github.com/xnacly/xc/blob/19f7bc024b53b2537266328dd58f97479229af84/README.md"
+   },
+   "built-in-help": {
+    "value": "yes",
+    "quote": "`-h` / `--help`: print the usage screen and exit",
+    "source": "https://github.com/xnacly/xc/blob/19f7bc024b53b2537266328dd58f97479229af84/README.md"
+   },
+   "shows-version-information": {
+    "value": "yes",
+    "quote": "`-v` / `--version`: print the version and exit",
+    "source": "https://github.com/xnacly/xc/blob/19f7bc024b53b2537266328dd58f97479229af84/README.md"
+   }
+  },
+  "bephemeral/textcount": {
+   "formatted-table-output": {
+    "value": "yes",
+    "quote": "Neatly printed output with `tabled`",
+    "source": "https://github.com/bephemeral/textcount/blob/1486856ac3657e2aa69c2ea1f746597b291bcb63/README.md"
+   },
+   "counts-lines": {
+    "value": "yes",
+    "quote": "Count lines, words, characters, bytes",
+    "source": "https://github.com/bephemeral/textcount/blob/1486856ac3657e2aa69c2ea1f746597b291bcb63/README.md"
+   },
+   "counts-words": {
+    "value": "yes",
+    "quote": "Count lines, words, characters, bytes",
+    "source": "https://github.com/bephemeral/textcount/blob/1486856ac3657e2aa69c2ea1f746597b291bcb63/README.md"
+   },
+   "counts-bytes": {
+    "value": "yes",
+    "quote": "Count lines, words, characters, bytes",
+    "source": "https://github.com/bephemeral/textcount/blob/1486856ac3657e2aa69c2ea1f746597b291bcb63/README.md"
+   },
+   "longest-line-length": {
+    "value": "yes",
+    "quote": "Measure maximum line length",
+    "source": "https://github.com/bephemeral/textcount/blob/1486856ac3657e2aa69c2ea1f746597b291bcb63/README.md"
+   },
+   "accepts-multiple-files": {
+    "value": "yes",
+    "quote": "Read from multiple files at a time",
+    "source": "https://github.com/bephemeral/textcount/blob/1486856ac3657e2aa69c2ea1f746597b291bcb63/README.md"
+   },
+   "reads-standard-input": {
+    "value": "yes",
+    "quote": "Read from standard input and files",
+    "source": "https://github.com/bephemeral/textcount/blob/1486856ac3657e2aa69c2ea1f746597b291bcb63/README.md"
+   },
+   "counts-a-given-file": {
+    "value": "yes",
+    "quote": "Read from standard input and files",
+    "source": "https://github.com/bephemeral/textcount/blob/1486856ac3657e2aa69c2ea1f746597b291bcb63/README.md"
+   }
+  },
+  "trytonlux/wurds": {
+   "live-progress-display": {
+    "value": "yes",
+    "quote": "Rust rewrite of wc with an interactive count-up.",
+    "source": "https://github.com/trytonlux/wurds/blob/316237ff8d6c51ef92e3d3e037f07f390300ee0f/README.md"
+   },
+   "counts-lines": {
+    "value": "yes",
+    "quote": "-l, --lines print the line counts",
+    "source": "https://github.com/trytonlux/wurds/blob/316237ff8d6c51ef92e3d3e037f07f390300ee0f/README.md"
+   },
+   "counts-words": {
+    "value": "yes",
+    "quote": "-w, --words print the word counts",
+    "source": "https://github.com/trytonlux/wurds/blob/316237ff8d6c51ef92e3d3e037f07f390300ee0f/README.md"
+   },
+   "counts-bytes": {
+    "value": "yes",
+    "quote": "-c, --bytes print the byte counts",
+    "source": "https://github.com/trytonlux/wurds/blob/316237ff8d6c51ef92e3d3e037f07f390300ee0f/README.md"
+   },
+   "choose-which-counts-print": {
+    "value": "yes",
+    "quote": "-c, --bytes print the byte counts",
+    "source": "https://github.com/trytonlux/wurds/blob/316237ff8d6c51ef92e3d3e037f07f390300ee0f/README.md"
+   },
+   "accepts-multiple-files": {
+    "value": "yes",
+    "quote": "wurds [OPTIONS] [FILE]...",
+    "source": "https://github.com/trytonlux/wurds/blob/316237ff8d6c51ef92e3d3e037f07f390300ee0f/README.md"
+   },
+   "counts-a-given-file": {
+    "value": "yes",
+    "quote": "wurds [OPTIONS] [FILE]...",
+    "source": "https://github.com/trytonlux/wurds/blob/316237ff8d6c51ef92e3d3e037f07f390300ee0f/README.md"
+   },
+   "built-in-help": {
+    "value": "yes",
+    "quote": "-h, --help Print help information",
+    "source": "https://github.com/trytonlux/wurds/blob/316237ff8d6c51ef92e3d3e037f07f390300ee0f/README.md"
+   },
+   "shows-version-information": {
+    "value": "yes",
+    "quote": "-V, --version Print version information",
+    "source": "https://github.com/trytonlux/wurds/blob/316237ff8d6c51ef92e3d3e037f07f390300ee0f/README.md"
+   }
+  }
+ }
+}

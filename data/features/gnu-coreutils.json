@@ -1,0 +1,1189 @@
+{
+ "software": "GNU coreutils",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "drop-in-gnu-replacement",
+   "name": "Drop-in GNU replacement",
+   "group": "GNU compatibility"
+  },
+  {
+   "id": "matches-gnu-output",
+   "name": "Matches GNU output",
+   "group": "GNU compatibility"
+  },
+  {
+   "id": "gnu-compatible-command-line",
+   "name": "GNU-compatible command line",
+   "group": "GNU compatibility"
+  },
+  {
+   "id": "replaces-system-coreutils-package",
+   "name": "Replaces system coreutils package",
+   "group": "GNU compatibility"
+  },
+  {
+   "id": "cross-platform-support",
+   "name": "Cross-platform support",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-natively-on-windows",
+   "name": "Runs natively on Windows",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-on-unix-like-systems",
+   "name": "Runs on Unix-like systems",
+   "group": "Platforms"
+  },
+  {
+   "id": "file-management-tools",
+   "name": "File management tools",
+   "group": "Core utilities"
+  },
+  {
+   "id": "text-processing-tools",
+   "name": "Text processing tools",
+   "group": "Core utilities"
+  },
+  {
+   "id": "directory-listing",
+   "name": "Directory listing",
+   "group": "Core utilities"
+  },
+  {
+   "id": "file-content-viewing",
+   "name": "File content viewing",
+   "group": "Core utilities"
+  },
+  {
+   "id": "permission-changing-tools",
+   "name": "Permission changing tools",
+   "group": "Core utilities"
+  },
+  {
+   "id": "prefixed-program-names",
+   "name": "Prefixed program names",
+   "group": "GNU compatibility"
+  },
+  {
+   "id": "options-beyond-gnu",
+   "name": "Options beyond GNU",
+   "group": "GNU compatibility"
+  },
+  {
+   "id": "posix-based-behavior",
+   "name": "POSIX-based behavior",
+   "group": "GNU compatibility"
+  },
+  {
+   "id": "clean-uninstall",
+   "name": "Clean uninstall",
+   "group": "GNU compatibility"
+  },
+  {
+   "id": "prebuilt-binaries",
+   "name": "Prebuilt binaries",
+   "group": "Packaging and performance"
+  },
+  {
+   "id": "single-multicall-binary",
+   "name": "Single multicall binary",
+   "group": "Packaging and performance"
+  },
+  {
+   "id": "performance-optimizations",
+   "name": "Performance optimizations",
+   "group": "Packaging and performance"
+  },
+  {
+   "id": "memory-safe-implementation",
+   "name": "Memory-safe implementation",
+   "group": "Packaging and performance"
+  },
+  {
+   "id": "checksum-tools",
+   "name": "Checksum tools",
+   "group": "Core utilities"
+  },
+  {
+   "id": "path-handling-tools",
+   "name": "Path handling tools",
+   "group": "Core utilities"
+  },
+  {
+   "id": "process-control-tools",
+   "name": "Process control tools",
+   "group": "Core utilities"
+  },
+  {
+   "id": "system-information-tools",
+   "name": "System information tools",
+   "group": "Core utilities"
+  },
+  {
+   "id": "disk-usage-reporting",
+   "name": "Disk usage reporting",
+   "group": "Core utilities"
+  },
+  {
+   "id": "basic-shell-commands",
+   "name": "Basic shell commands",
+   "group": "Core utilities"
+  },
+  {
+   "id": "number-processing-tools",
+   "name": "Number processing tools",
+   "group": "Core utilities"
+  },
+  {
+   "id": "terminal-control-tools",
+   "name": "Terminal control tools",
+   "group": "Core utilities"
+  },
+  {
+   "id": "encoding-tools",
+   "name": "Encoding tools",
+   "group": "Core utilities"
+  },
+  {
+   "id": "secure-file-overwriting",
+   "name": "Secure file overwriting",
+   "group": "Core utilities"
+  },
+  {
+   "id": "selinux-context-tools",
+   "name": "SELinux context tools",
+   "group": "Core utilities"
+  },
+  {
+   "id": "tab-completion",
+   "name": "Tab completion",
+   "group": "Shell"
+  },
+  {
+   "id": "written-documentation",
+   "name": "Written documentation",
+   "group": "Help and language"
+  },
+  {
+   "id": "built-in-command-help",
+   "name": "Built-in command help",
+   "group": "Help and language"
+  },
+  {
+   "id": "localization-support",
+   "name": "Localization support",
+   "group": "Help and language"
+  },
+  {
+   "id": "detailed-error-diagnostics",
+   "name": "Detailed error diagnostics",
+   "group": "Help and language"
+  },
+  {
+   "id": "ships-with-ubuntu",
+   "name": "Ships with Ubuntu",
+   "group": "Platforms"
+  },
+  {
+   "id": "supports-multiple-linux-distributions",
+   "name": "Supports multiple Linux distributions",
+   "group": "Platforms"
+  },
+  {
+   "id": "works-on-arm64",
+   "name": "Works on arm64",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-on-webassembly",
+   "name": "Runs on WebAssembly",
+   "group": "Platforms"
+  },
+  {
+   "id": "container-image",
+   "name": "Container image",
+   "group": "Platforms"
+  },
+  {
+   "id": "dependency-free-executables",
+   "name": "Dependency-free executables",
+   "group": "Packaging and performance"
+  },
+  {
+   "id": "modular-utility-builds",
+   "name": "Modular utility builds",
+   "group": "Packaging and performance"
+  },
+  {
+   "id": "windows-desktop-integration",
+   "name": "Windows desktop integration",
+   "group": "Packaging and performance"
+  },
+  {
+   "id": "code-quality-checks",
+   "name": "Code quality checks",
+   "group": "Packaging and performance"
+  },
+  {
+   "id": "includes-a-shell",
+   "name": "Includes a shell",
+   "group": "Shell"
+  },
+  {
+   "id": "shell-scripting",
+   "name": "Shell scripting",
+   "group": "Shell"
+  },
+  {
+   "id": "interactive-editing-comforts",
+   "name": "Interactive editing comforts",
+   "group": "Shell"
+  },
+  {
+   "id": "background-job-handling",
+   "name": "Background job handling",
+   "group": "Shell"
+  },
+  {
+   "id": "search-tools",
+   "name": "Search tools",
+   "group": "Extra tools"
+  },
+  {
+   "id": "network-tools",
+   "name": "Network tools",
+   "group": "Extra tools"
+  },
+  {
+   "id": "built-in-text-editor",
+   "name": "Built-in text editor",
+   "group": "Extra tools"
+  },
+  {
+   "id": "gzip-compression",
+   "name": "Gzip compression",
+   "group": "Extra tools"
+  },
+  {
+   "id": "clipboard-access",
+   "name": "Clipboard access",
+   "group": "Extra tools"
+  },
+  {
+   "id": "developer-utilities",
+   "name": "Developer utilities",
+   "group": "Extra tools"
+  },
+  {
+   "id": "structured-data-processing",
+   "name": "Structured data processing",
+   "group": "Extra tools"
+  },
+  {
+   "id": "output-routing",
+   "name": "Output routing",
+   "group": "Extra tools"
+  },
+  {
+   "id": "snapshot-comparison",
+   "name": "Snapshot comparison",
+   "group": "Extra tools"
+  },
+  {
+   "id": "policy-controls",
+   "name": "Policy controls",
+   "group": "Extra tools"
+  },
+  {
+   "id": "browser-interface",
+   "name": "Browser interface",
+   "group": "Help and language"
+  }
+ ],
+ "answers": {
+  "uutils/coreutils": {
+   "replaces-system-coreutils-package": {
+    "value": "yes",
+    "quote": "uutils coreutils ships by default on Ubuntu since version 25.10.",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "uutils coreutils is a cross-platform reimplementation of the GNU coreutils",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "runs-natively-on-windows": {
+    "value": "yes",
+    "quote": "cargo build --release --features windows",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "runs-on-unix-like-systems": {
+    "value": "yes",
+    "quote": "cargo build --release --features unix",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "file-management-tools": {
+    "value": "yes",
+    "quote": "cargo build -p uu_base32 -p uu_cat -p uu_echo -p uu_rm",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "text-processing-tools": {
+    "value": "yes",
+    "quote": "While all programs have been implemented, some",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "directory-listing": {
+    "value": "yes",
+    "quote": "So, to install the manpage for `ls` to",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "file-content-viewing": {
+    "value": "yes",
+    "quote": "cargo build -p uu_base32 -p uu_cat -p uu_echo -p uu_rm",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "permission-changing-tools": {
+    "value": "yes",
+    "quote": "While all programs have been implemented, some",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "prefixed-program-names": {
+    "value": "yes",
+    "quote": "To install every program with a prefix (e.g. uu-echo uu-cat):",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "options-beyond-gnu": {
+    "value": "yes",
+    "quote": "[Extensions] when relevant (example: --progress)",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "clean-uninstall": {
+    "value": "yes",
+    "quote": "If you used GNU Make to install, use Make to uninstall.",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "prebuilt-binaries": {
+    "value": "yes",
+    "quote": "We provide prebuilt binaries, manpages, and shell completions",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "single-multicall-binary": {
+    "value": "yes",
+    "quote": "(BusyBox-type) binary, named 'coreutils', on most Rust-supported platforms.",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "performance-optimizations": {
+    "value": "yes",
+    "quote": "Continuously improving performance; significant slowdowns relative to other coreutils implementations",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "memory-safe-implementation": {
+    "value": "yes",
+    "quote": "[Rust] . While all programs have been implemented",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "checksum-tools": {
+    "value": "yes",
+    "quote": "To speed up the checksum utilities (`md5sum`, `sha1sum`, `sha224sum`, `sha256sum`,",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "path-handling-tools": {
+    "value": "yes",
+    "quote": "While all programs have been implemented, some",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "process-control-tools": {
+    "value": "yes",
+    "quote": "While all programs have been implemented, some",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "system-information-tools": {
+    "value": "yes",
+    "quote": "While all programs have been implemented, some",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "disk-usage-reporting": {
+    "value": "yes",
+    "quote": "While all programs have been implemented, some",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "basic-shell-commands": {
+    "value": "yes",
+    "quote": "cargo build --features \"base32 cat echo rm\" --no-default-features",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "number-processing-tools": {
+    "value": "yes",
+    "quote": "While all programs have been implemented, some",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "terminal-control-tools": {
+    "value": "yes",
+    "quote": "While all programs have been implemented, some",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "encoding-tools": {
+    "value": "yes",
+    "quote": "cargo build -p uu_base32 -p uu_cat -p uu_echo -p uu_rm",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "secure-file-overwriting": {
+    "value": "yes",
+    "quote": "While all programs have been implemented, some",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "selinux-context-tools": {
+    "value": "yes",
+    "quote": "To build SELinux-specific features, including `chcon` and `runcon`",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "tab-completion": {
+    "value": "yes",
+    "quote": "Installing with `make` installs shell completions for all installed utilities",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "written-documentation": {
+    "value": "yes",
+    "quote": "uutils has both user and developer documentation available:",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "localization-support": {
+    "value": "yes",
+    "quote": "Providing comprehensive internationalization support (UTF-8)",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "detailed-error-diagnostics": {
+    "value": "yes",
+    "quote": "compiler-style report with a caret under the argument at fault",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "ships-with-ubuntu": {
+    "value": "yes",
+    "quote": "uutils coreutils ships by default on Ubuntu since version 25.10.",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "runs-on-webassembly": {
+    "value": "yes",
+    "quote": "cargo build --release --target wasm32-wasip1 --no-default-features --features feat_wasm",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "modular-utility-builds": {
+    "value": "yes",
+    "quote": "you can also specify which ones you want to build manually.",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "browser-interface": {
+    "value": "yes",
+    "quote": "You can try the utilities in your browser through the",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md"
+   },
+   "drop-in-gnu-replacement": {
+    "value": "partial",
+    "quote": "uutils coreutils aims to be a drop-in replacement for the GNU utils.",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md",
+    "second_check": true
+   },
+   "matches-gnu-output": {
+    "value": "partial",
+    "quote": "options might be missing or different behavior might be experienced.",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md",
+    "second_check": true
+   },
+   "gnu-compatible-command-line": {
+    "value": "partial",
+    "quote": "options might be missing or different behavior might be experienced.",
+    "source": "https://github.com/uutils/coreutils/blob/2f722062a3d5505577a9db411317818193604cc6/README.md",
+    "second_check": true
+   }
+  },
+  "GrayJack/coreutils": {
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "The compilation is tested for Rust Tier 1 and Tier 2 _x86_64 Unix/Unix-like_",
+    "source": "https://github.com/GrayJack/coreutils/blob/6331456671988214772208cef95426971bbf75ed/README.md"
+   },
+   "runs-on-unix-like-systems": {
+    "value": "yes",
+    "quote": "The compilation is tested for Rust Tier 1 and Tier 2 _x86_64 Unix/Unix-like_",
+    "source": "https://github.com/GrayJack/coreutils/blob/6331456671988214772208cef95426971bbf75ed/README.md"
+   },
+   "posix-based-behavior": {
+    "value": "yes",
+    "quote": "This project aims at the _POSIX_ specification basic",
+    "source": "https://github.com/GrayJack/coreutils/blob/6331456671988214772208cef95426971bbf75ed/README.md"
+   },
+   "memory-safe-implementation": {
+    "value": "yes",
+    "quote": "An in-progress safe implementation of `coreutils`",
+    "source": "https://github.com/GrayJack/coreutils/blob/6331456671988214772208cef95426971bbf75ed/README.md"
+   },
+   "path-handling-tools": {
+    "value": "yes",
+    "quote": "| basename | | | X |",
+    "source": "https://github.com/GrayJack/coreutils/blob/6331456671988214772208cef95426971bbf75ed/README.md"
+   },
+   "system-information-tools": {
+    "value": "yes",
+    "quote": "| uname | | | X |",
+    "source": "https://github.com/GrayJack/coreutils/blob/6331456671988214772208cef95426971bbf75ed/README.md"
+   },
+   "terminal-control-tools": {
+    "value": "yes",
+    "quote": "| clear | | | X |",
+    "source": "https://github.com/GrayJack/coreutils/blob/6331456671988214772208cef95426971bbf75ed/README.md"
+   },
+   "code-quality-checks": {
+    "value": "yes",
+    "quote": "platforms (except _Redox_), with _CI_.",
+    "source": "https://github.com/GrayJack/coreutils/blob/6331456671988214772208cef95426971bbf75ed/README.md"
+   },
+   "permission-changing-tools": {
+    "value": "no",
+    "quote": "| chmod | X | | |",
+    "source": "https://github.com/GrayJack/coreutils/blob/6331456671988214772208cef95426971bbf75ed/README.md",
+    "second_check": true
+   }
+  },
+  "AiBrush/coreutils-rs": {
+   "cross-platform-support": {
+    "value": "yes",
+    "quote": "SIMD-accelerated, drop-in compatible, cross-platform.",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "runs-on-unix-like-systems": {
+    "value": "yes",
+    "quote": "([independent benchmarks] v0.7.1, Linux, hyperfine)",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "prefixed-program-names": {
+    "value": "yes",
+    "quote": "Each tool is prefixed with `f` to avoid conflicts with system utilities:",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "performance-optimizations": {
+    "value": "yes",
+    "quote": "Large files are memory-mapped directly, avoiding copies",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "memory-safe-implementation": {
+    "value": "yes",
+    "quote": "High-performance GNU coreutils replacement in Rust",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "file-management-tools": {
+    "value": "yes",
+    "quote": "| cp | `fcp` | Copy files and directories |",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "text-processing-tools": {
+    "value": "yes",
+    "quote": "| cut | `fcut` | Field/byte/char extraction (mmap, SIMD) |",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "directory-listing": {
+    "value": "yes",
+    "quote": "| ls | `fls` | List directory contents |",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "file-content-viewing": {
+    "value": "yes",
+    "quote": "| cat | `fcat` | Concatenate files (zero-copy splice/sendfile, mmap) |",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "permission-changing-tools": {
+    "value": "yes",
+    "quote": "| chmod | `fchmod` | Change file mode/permission bits |",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "checksum-tools": {
+    "value": "yes",
+    "quote": "| sha256sum | `fsha256sum` | SHA-256 checksums",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "path-handling-tools": {
+    "value": "yes",
+    "quote": "| basename | `fbasename` | Strip directory and suffix from paths |",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "process-control-tools": {
+    "value": "yes",
+    "quote": "| nice | `fnice` | Run with modified scheduling priority |",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "system-information-tools": {
+    "value": "yes",
+    "quote": "| uname | `funame` | Print system information |",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "basic-shell-commands": {
+    "value": "yes",
+    "quote": "| echo | `fecho` | Display a line of text |",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "number-processing-tools": {
+    "value": "yes",
+    "quote": "| seq | `fseq` | Generate number sequences |",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "encoding-tools": {
+    "value": "yes",
+    "quote": "| base64 | `fbase64` | Base64 encode/decode",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "secure-file-overwriting": {
+    "value": "yes",
+    "quote": "| shred | `fshred` | Overwrite files to hide contents |",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md"
+   },
+   "drop-in-gnu-replacement": {
+    "value": "partial",
+    "quote": "Tools with Known Issues (compatibility in progress)",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md",
+    "second_check": true
+   },
+   "matches-gnu-output": {
+    "value": "partial",
+    "quote": "**1683/1748 tests passing (96.3%)**",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md",
+    "second_check": true
+   },
+   "gnu-compatible-command-line": {
+    "value": "partial",
+    "quote": "Tools with Known Issues (compatibility in progress)",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md",
+    "second_check": true
+   },
+   "disk-usage-reporting": {
+    "value": "partial",
+    "quote": "| df | `fdf` | Report filesystem disk space usage | 4/17 ⚠️",
+    "source": "https://github.com/AiBrush/coreutils-rs/blob/ac554c0fbb5cfdd19ca4d35e9a8d9688050be3ab/README.md",
+    "second_check": true
+   }
+  },
+  "CryptixOS/Cryptix-CoreUtils": {
+   "memory-safe-implementation": {
+    "value": "yes",
+    "quote": "a minimal set of Unix-like core utilities written in Rust.",
+    "source": "https://github.com/CryptixOS/Cryptix-CoreUtils/blob/6b1cc6d5c69c51798c78e87ad7e2d4b70a91305c/README.md"
+   },
+   "modular-utility-builds": {
+    "value": "yes",
+    "quote": "To build a specific utility: ```sh cargo build -p clear",
+    "source": "https://github.com/CryptixOS/Cryptix-CoreUtils/blob/6b1cc6d5c69c51798c78e87ad7e2d4b70a91305c/README.md"
+   },
+   "code-quality-checks": {
+    "value": "yes",
+    "quote": "Run `clippy` with warnings treated as errors",
+    "source": "https://github.com/CryptixOS/Cryptix-CoreUtils/blob/6b1cc6d5c69c51798c78e87ad7e2d4b70a91305c/README.md"
+   },
+   "drop-in-gnu-replacement": {
+    "value": "no",
+    "quote": "tight integration with the operating system rather than feature completeness or full GNU compatibility.",
+    "source": "https://github.com/CryptixOS/Cryptix-CoreUtils/blob/6b1cc6d5c69c51798c78e87ad7e2d4b70a91305c/README.md",
+    "second_check": true
+   },
+   "matches-gnu-output": {
+    "value": "partial",
+    "quote": "Behavior may differ from GNU coreutils and POSIX in some cases.",
+    "source": "https://github.com/CryptixOS/Cryptix-CoreUtils/blob/6b1cc6d5c69c51798c78e87ad7e2d4b70a91305c/README.md",
+    "second_check": true
+   },
+   "posix-based-behavior": {
+    "value": "partial",
+    "quote": "Behavior may differ from GNU coreutils and POSIX in some cases.",
+    "source": "https://github.com/CryptixOS/Cryptix-CoreUtils/blob/6b1cc6d5c69c51798c78e87ad7e2d4b70a91305c/README.md",
+    "second_check": true
+   },
+   "basic-shell-commands": {
+    "value": "partial",
+    "quote": "This project is under active development and most of the utilities are incomplete.",
+    "source": "https://github.com/CryptixOS/Cryptix-CoreUtils/blob/6b1cc6d5c69c51798c78e87ad7e2d4b70a91305c/README.md",
+    "second_check": true
+   }
+  },
+  "Babkock/unix": {
+   "memory-safe-implementation": {
+    "value": "yes",
+    "quote": "This is a variety of GNU coreutils re-implemented in Rust.",
+    "source": "https://github.com/Babkock/unix/blob/5022148855c5fb7611ade11102899e0e30c3f18c/README.md"
+   },
+   "modular-utility-builds": {
+    "value": "yes",
+    "quote": "You can also compile any of the programs individually with",
+    "source": "https://github.com/Babkock/unix/blob/5022148855c5fb7611ade11102899e0e30c3f18c/README.md"
+   },
+   "written-documentation": {
+    "value": "yes",
+    "quote": "You can also build the documentation individually, or as a whole",
+    "source": "https://github.com/Babkock/unix/blob/5022148855c5fb7611ade11102899e0e30c3f18c/README.md"
+   },
+   "code-quality-checks": {
+    "value": "yes",
+    "quote": "The `builder` script is also capable of running unit tests for any of the programs.",
+    "source": "https://github.com/Babkock/unix/blob/5022148855c5fb7611ade11102899e0e30c3f18c/README.md"
+   }
+  },
+  "USER12mSD4C/sfc": {
+   "drop-in-gnu-replacement": {
+    "value": "yes",
+    "quote": "SFC is a complete replacement for GNU Coreutils.",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "matches-gnu-output": {
+    "value": "yes",
+    "quote": "It provides the same command-line interface and behavior",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "gnu-compatible-command-line": {
+    "value": "yes",
+    "quote": "It provides the same command-line interface and behavior",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "replaces-system-coreutils-package": {
+    "value": "yes",
+    "quote": "SFC completely replaces the system coreutils.",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "runs-on-unix-like-systems": {
+    "value": "yes",
+    "quote": "Tested on NixOS, Fedora, and Gentoo; Arch Linux is best-effort.",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "supports-multiple-linux-distributions": {
+    "value": "yes",
+    "quote": "Tested on NixOS, Fedora, and Gentoo; Arch Linux is best-effort.",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "clean-uninstall": {
+    "value": "yes",
+    "quote": "To restore the original GNU coreutils:",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "performance-optimizations": {
+    "value": "yes",
+    "quote": "The build profile is optimized for execution speed and a small binary",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "memory-safe-implementation": {
+    "value": "yes",
+    "quote": "is written in Rust for better performance and memory safety.",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "includes-a-shell": {
+    "value": "yes",
+    "quote": "A custom interactive command-line shell built on top of `rustyline`",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "tab-completion": {
+    "value": "yes",
+    "quote": "**Context-Aware Tab Completion:**",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "interactive-editing-comforts": {
+    "value": "yes",
+    "quote": "Unobtrusive autocomplete suggestions rendered in an elegant, dim dark-gray color",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "background-job-handling": {
+    "value": "yes",
+    "quote": "Background tasks (`&`) are spawned in their own separate process groups",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "search-tools": {
+    "value": "yes",
+    "quote": "Recursively searches for substrings in text files",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "disk-usage-reporting": {
+    "value": "yes",
+    "quote": "Scans directories recursively, automatically sorting all contents by size in descending order",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "file-content-viewing": {
+    "value": "yes",
+    "quote": "A specialized viewer for binary dumps.",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "clipboard-access": {
+    "value": "yes",
+    "quote": "**`clip` (Unified Clipboard Bridge):** Automatically directs data to `wl-copy`/`wl-paste`",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "network-tools": {
+    "value": "yes",
+    "quote": "Instantly resolves which PID is listening on a specific TCP/UDP port.",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "system-information-tools": {
+    "value": "yes",
+    "quote": "A systems-query fetch tool supporting Kitty terminal graphics protocol",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   },
+   "developer-utilities": {
+    "value": "yes",
+    "quote": "simple command benching tool just for comparing GNUcoreutils with mine",
+    "source": "https://github.com/USER12mSD4C/sfc/blob/b85ac98b97576dba863522d36e63c0c684654b1b/README.md"
+   }
+  },
+  "twbaty/winix": {
+   "runs-natively-on-windows": {
+    "value": "yes",
+    "quote": "Winix is a native Windows Unix shell and coreutils suite",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "file-management-tools": {
+    "value": "yes",
+    "quote": "`ls` `cp` `mv` `rm` `mkdir` `rmdir` `touch` `find` `ln`",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "text-processing-tools": {
+    "value": "yes",
+    "quote": "`cat` `grep` `sed` `awk` `sort` `uniq` `wc` `head` `tail` `cut`",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "directory-listing": {
+    "value": "yes",
+    "quote": "130+ Unix command-line tools (`ls`, `grep`, `sed`, `awk`, `cat`, `find`, and more)",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "file-content-viewing": {
+    "value": "yes",
+    "quote": "`cat` `grep` `sed` `awk` `sort` `uniq` `wc` `head` `tail`",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "permission-changing-tools": {
+    "value": "yes",
+    "quote": "`ln` `chmod` `chown`",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "clean-uninstall": {
+    "value": "yes",
+    "quote": "Right-click `uninstall.bat` → **Run as administrator**",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "prebuilt-binaries": {
+    "value": "yes",
+    "quote": "**No build tools required — just download and run.**",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "checksum-tools": {
+    "value": "yes",
+    "quote": "`md5sum` `sha256sum` `sha512sum` `sha1sum` `sha224sum` `sha384sum` `b2sum`",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "process-control-tools": {
+    "value": "yes",
+    "quote": "| System | `ps` `kill` `uname` `uptime`",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "system-information-tools": {
+    "value": "yes",
+    "quote": "`uname` `uptime` `who` `whoami` `id` `groups`",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "basic-shell-commands": {
+    "value": "yes",
+    "quote": "Bash-compatible syntax: pipes, redirection, variables, functions, arrays",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "number-processing-tools": {
+    "value": "yes",
+    "quote": "| Dev | `bc` `awk` `xxd` `hexdump` `od` `strings` `expr` `dd` |",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "tab-completion": {
+    "value": "yes",
+    "quote": "Tab completion, command history, PS1 prompts",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "built-in-command-help": {
+    "value": "yes",
+    "quote": "Built-in `man CMD` (shows `--help` through `less`)",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "dependency-free-executables": {
+    "value": "yes",
+    "quote": "No runtime dependencies; everything ships in the zip",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "windows-desktop-integration": {
+    "value": "yes",
+    "quote": "Adds an **\"Open Winix here\"** right-click context menu for Explorer",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "includes-a-shell": {
+    "value": "yes",
+    "quote": "**Winix** is a free, open-source Windows shell and GNU coreutils suite",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "shell-scripting": {
+    "value": "yes",
+    "quote": "Shell scripting: `if/elif/else`, `for`, `while`, `case`, `select`, `read`",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "interactive-editing-comforts": {
+    "value": "yes",
+    "quote": "Tab completion, command history, PS1 prompts",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "search-tools": {
+    "value": "yes",
+    "quote": "`ls`, `grep`, `sed`, `awk`, `cat`, `find`, and more",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "built-in-text-editor": {
+    "value": "yes",
+    "quote": "| Winix-native | `nix` (editor) `wlint` (lint) `wsim` (similarity) |",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "gzip-compression": {
+    "value": "yes",
+    "quote": "| Archive | `gzip` `gunzip` |",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "developer-utilities": {
+    "value": "yes",
+    "quote": "`nix` (editor) `wlint` (lint) `wsim` (similarity)",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   },
+   "output-routing": {
+    "value": "yes",
+    "quote": "Bash-compatible syntax: pipes, redirection, variables, functions, arrays",
+    "source": "https://github.com/twbaty/winix/blob/f3459d860eaaaf3b14a2295f90bff7e8ffef73b3/README.md"
+   }
+  },
+  "ginglis13/rustutils": {
+   "runs-on-unix-like-systems": {
+    "value": "yes",
+    "quote": "At the moment, only compatible on Unix.",
+    "source": "https://github.com/ginglis13/rustutils/blob/42b3f2817d6b68a5d0c9cafef681359a87edfb4a/README.md"
+   },
+   "memory-safe-implementation": {
+    "value": "yes",
+    "quote": "A few basic coreutils implementations written in Rust.",
+    "source": "https://github.com/ginglis13/rustutils/blob/42b3f2817d6b68a5d0c9cafef681359a87edfb4a/README.md"
+   },
+   "modular-utility-builds": {
+    "value": "yes",
+    "quote": "If you want to only build one binary: `cargo build --bin `.",
+    "source": "https://github.com/ginglis13/rustutils/blob/42b3f2817d6b68a5d0c9cafef681359a87edfb4a/README.md"
+   },
+   "built-in-command-help": {
+    "value": "yes",
+    "quote": "-h, --help print help information",
+    "source": "https://github.com/ginglis13/rustutils/blob/42b3f2817d6b68a5d0c9cafef681359a87edfb4a/README.md"
+   },
+   "matches-gnu-output": {
+    "value": "partial",
+    "quote": "recursive doesn't produce same style output as coreutils",
+    "source": "https://github.com/ginglis13/rustutils/blob/42b3f2817d6b68a5d0c9cafef681359a87edfb4a/README.md",
+    "second_check": true
+   },
+   "gnu-compatible-command-line": {
+    "value": "partial",
+    "quote": "either missing options or implementationdetails for fixing existing options to match coreutils behavior.",
+    "source": "https://github.com/ginglis13/rustutils/blob/42b3f2817d6b68a5d0c9cafef681359a87edfb4a/README.md",
+    "second_check": true
+   },
+   "runs-natively-on-windows": {
+    "value": "no",
+    "quote": "At the moment, only compatible on Unix.",
+    "source": "https://github.com/ginglis13/rustutils/blob/42b3f2817d6b68a5d0c9cafef681359a87edfb4a/README.md",
+    "second_check": true
+   },
+   "directory-listing": {
+    "value": "partial",
+    "quote": "-R recursively list contents of directory",
+    "source": "https://github.com/ginglis13/rustutils/blob/42b3f2817d6b68a5d0c9cafef681359a87edfb4a/README.md",
+    "second_check": true
+   },
+   "file-content-viewing": {
+    "value": "partial",
+    "quote": "Pretty much just the base implementation is in place.",
+    "source": "https://github.com/ginglis13/rustutils/blob/42b3f2817d6b68a5d0c9cafef681359a87edfb4a/README.md",
+    "second_check": true
+   }
+  },
+  "gvlnm/gvnix": {
+   "matches-gnu-output": {
+    "value": "yes",
+    "quote": "gvnix ls -l # GNU ls -l, byte for byte",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "gnu-compatible-command-line": {
+    "value": "yes",
+    "quote": "GNU-compatible command-line tools in one static binary",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "file-management-tools": {
+    "value": "yes",
+    "quote": "| [`cp`] | Copies files and trees | 0.1.4 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "text-processing-tools": {
+    "value": "yes",
+    "quote": "| [`cut`] | Removes sections from each line | 0.1.2 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "directory-listing": {
+    "value": "yes",
+    "quote": "| [`ls`] | Lists directory contents | 0.1.12 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "file-content-viewing": {
+    "value": "yes",
+    "quote": "| [`cat`] | Concatenates files | 0.1.1 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "permission-changing-tools": {
+    "value": "yes",
+    "quote": "| [`chmod`] | Changes file modes | 0.1.0 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "options-beyond-gnu": {
+    "value": "yes",
+    "quote": "filter, sort and aggregate them with SQL (`--sql`), pick fields (`--select`)",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "single-multicall-binary": {
+    "value": "yes",
+    "quote": "./target/release/gvnix --list # the commands; link one as its name to run it as `ls`, …",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "memory-safe-implementation": {
+    "value": "yes",
+    "quote": "Build from source with Rust (`rust-toolchain.toml` pins the version)",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "checksum-tools": {
+    "value": "yes",
+    "quote": "| [`sha256sum`] | Computes and checks SHA-256 digests | 0.1.0 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "path-handling-tools": {
+    "value": "yes",
+    "quote": "| [`realpath`] | Prints the resolved absolute file name of each operand | 0.1.1 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "process-control-tools": {
+    "value": "yes",
+    "quote": "| [`kill`] | Sends a signal to processes by pid | 0.1.1 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "system-information-tools": {
+    "value": "yes",
+    "quote": "| [`uname`] | Prints system information | 0.1.1 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "disk-usage-reporting": {
+    "value": "yes",
+    "quote": "| [`du`] | Estimates file space usage | 0.1.3 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "basic-shell-commands": {
+    "value": "yes",
+    "quote": "| [`echo`] | Prints its arguments | 0.1.0 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "number-processing-tools": {
+    "value": "yes",
+    "quote": "| [`factor`] | Prints the prime factors of its numbers | 0.1.0 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "terminal-control-tools": {
+    "value": "yes",
+    "quote": "| [`stty`] | Prints and changes terminal line characteristics | 0.1.0 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "encoding-tools": {
+    "value": "yes",
+    "quote": "| [`base64`] | Encodes and decodes base64 | 0.1.0 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "secure-file-overwriting": {
+    "value": "yes",
+    "quote": "| [`shred`] | Overwrites each FILE in place with random data | 0.1.0 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "written-documentation": {
+    "value": "yes",
+    "quote": "[Guides] : ls, find, du, ps, snapshots, ports, policies, images, one topic each",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "built-in-command-help": {
+    "value": "yes",
+    "quote": "gvnix ls --examples # commented examples of any command",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "works-on-arm64": {
+    "value": "yes",
+    "quote": "built for x86-64 and arm64 (Apple silicon)",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "container-image": {
+    "value": "yes",
+    "quote": "podman run --rm docker.io/gssmahadevan/gvnix # lists the commands",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "dependency-free-executables": {
+    "value": "yes",
+    "quote": "The image is `FROM scratch` plus gvnix: no libc, no package manager",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "code-quality-checks": {
+    "value": "yes",
+    "quote": "`cargo xtask gate NAME` runs them (build, lint, goldens recorded from the reference tool",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "includes-a-shell": {
+    "value": "yes",
+    "quote": "no libc, no package manager; `sh` is gvnix's own.",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "search-tools": {
+    "value": "yes",
+    "quote": "| [`find`] | Searches a directory tree | 0.2.5 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "network-tools": {
+    "value": "yes",
+    "quote": "| [`curl`] | Transfers a URL over HTTP/1.1 or HTTPS | 0.1.0 |",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "structured-data-processing": {
+    "value": "yes",
+    "quote": "**typed rows**: filter, sort and aggregate them with SQL (`--sql`)",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "output-routing": {
+    "value": "yes",
+    "quote": "send them to files, S3, MQTT or NATS (`--port`)",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "snapshot-comparison": {
+    "value": "yes",
+    "quote": "rows, `--sql`, `--select`, `--emit`, ports, snapshots and diffs, `explain`",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "policy-controls": {
+    "value": "yes",
+    "quote": "under one policy and audit log.",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "browser-interface": {
+    "value": "yes",
+    "quote": "`gvnix serve --open` opens [the playground page] in your browser",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md"
+   },
+   "drop-in-gnu-replacement": {
+    "value": "partial",
+    "quote": "Release 0.1 is a preview: 117 commands, each checked against the tool it replaces",
+    "source": "https://github.com/gvlnm/gvnix/blob/088dd2590aa9213cd42690db01a3aa75b47f9b5c/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

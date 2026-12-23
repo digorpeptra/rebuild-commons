@@ -1,0 +1,988 @@
+{
+ "software": "Pi-hole",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "network-wide-ad-blocking",
+   "name": "Network-wide ad blocking",
+   "group": "Blocking"
+  },
+  {
+   "id": "web-interface",
+   "name": "Web interface",
+   "group": "Management"
+  },
+  {
+   "id": "custom-blocklists",
+   "name": "Custom blocklists",
+   "group": "Filter lists"
+  },
+  {
+   "id": "allowlist",
+   "name": "Allowlist",
+   "group": "Filter lists"
+  },
+  {
+   "id": "custom-domain-rules",
+   "name": "Custom domain rules",
+   "group": "Filter lists"
+  },
+  {
+   "id": "docker-image",
+   "name": "Docker image",
+   "group": "Installation"
+  },
+  {
+   "id": "per-device-settings",
+   "name": "Per-device settings",
+   "group": "Blocking"
+  },
+  {
+   "id": "query-log",
+   "name": "Query log",
+   "group": "Management"
+  },
+  {
+   "id": "encrypted-upstream-dns",
+   "name": "Encrypted upstream DNS",
+   "group": "DNS features"
+  },
+  {
+   "id": "built-in-dhcp-server",
+   "name": "Built-in DHCP server",
+   "group": "DNS features"
+  },
+  {
+   "id": "no-client-software-needed",
+   "name": "No client software needed",
+   "group": "Blocking"
+  },
+  {
+   "id": "statistics-charts",
+   "name": "Statistics charts",
+   "group": "Management"
+  },
+  {
+   "id": "scheduled-list-updates",
+   "name": "Scheduled list updates",
+   "group": "Filter lists"
+  },
+  {
+   "id": "default-blocklists",
+   "name": "Default blocklists",
+   "group": "Filter lists"
+  },
+  {
+   "id": "blocks-malicious-domains",
+   "name": "Blocks malicious domains",
+   "group": "Blocking"
+  },
+  {
+   "id": "recursive-resolution",
+   "name": "Recursive resolution",
+   "group": "DNS features"
+  },
+  {
+   "id": "encrypted-dns-for-clients",
+   "name": "Encrypted DNS for clients",
+   "group": "DNS features"
+  },
+  {
+   "id": "custom-upstream-servers",
+   "name": "Custom upstream servers",
+   "group": "DNS features"
+  },
+  {
+   "id": "standard-list-formats",
+   "name": "Standard list formats",
+   "group": "Filter lists"
+  },
+  {
+   "id": "blocks-subdomains",
+   "name": "Blocks subdomains",
+   "group": "Blocking"
+  },
+  {
+   "id": "runs-on-multiple-platforms",
+   "name": "Runs on multiple platforms",
+   "group": "Installation"
+  },
+  {
+   "id": "prebuilt-packages",
+   "name": "Prebuilt packages",
+   "group": "Installation"
+  },
+  {
+   "id": "guided-installer",
+   "name": "Guided installer",
+   "group": "Installation"
+  },
+  {
+   "id": "standalone-local-server",
+   "name": "Standalone local server",
+   "group": "Installation"
+  },
+  {
+   "id": "single-binary",
+   "name": "Single binary",
+   "group": "Installation"
+  },
+  {
+   "id": "password-protected-admin",
+   "name": "Password-protected admin",
+   "group": "Security and privacy"
+  },
+  {
+   "id": "http-api",
+   "name": "HTTP API",
+   "group": "Management"
+  },
+  {
+   "id": "command-line-management",
+   "name": "Command-line management",
+   "group": "Management"
+  },
+  {
+   "id": "adult-content-blocking",
+   "name": "Adult content blocking",
+   "group": "Blocking"
+  },
+  {
+   "id": "forced-safe-search",
+   "name": "Forced safe search",
+   "group": "Blocking"
+  },
+  {
+   "id": "bedtime-schedules",
+   "name": "Bedtime schedules",
+   "group": "Blocking"
+  },
+  {
+   "id": "cname-cloaking-inspection",
+   "name": "CNAME cloaking inspection",
+   "group": "Blocking"
+  },
+  {
+   "id": "dnssec-validation",
+   "name": "DNSSEC validation",
+   "group": "DNS features"
+  },
+  {
+   "id": "answer-caching",
+   "name": "Answer caching",
+   "group": "DNS features"
+  },
+  {
+   "id": "upstream-failover",
+   "name": "Upstream failover",
+   "group": "DNS features"
+  },
+  {
+   "id": "dns-over-quic-transports",
+   "name": "DNS over QUIC transports",
+   "group": "DNS features"
+  },
+  {
+   "id": "client-access-control",
+   "name": "Client access control",
+   "group": "Security and privacy"
+  },
+  {
+   "id": "no-cloud-telemetry",
+   "name": "No cloud telemetry",
+   "group": "Security and privacy"
+  },
+  {
+   "id": "private-logging-options",
+   "name": "Private logging options",
+   "group": "Security and privacy"
+  },
+  {
+   "id": "secure-admin-certificates",
+   "name": "Secure admin certificates",
+   "group": "Security and privacy"
+  },
+  {
+   "id": "runs-without-root",
+   "name": "Runs without root",
+   "group": "Security and privacy"
+  },
+  {
+   "id": "sandboxed-service",
+   "name": "Sandboxed service",
+   "group": "Security and privacy"
+  },
+  {
+   "id": "managed-background-service",
+   "name": "Managed background service",
+   "group": "Installation"
+  },
+  {
+   "id": "upgrade-tooling",
+   "name": "Upgrade tooling",
+   "group": "Installation"
+  },
+  {
+   "id": "file-based-configuration",
+   "name": "File-based configuration",
+   "group": "Management"
+  },
+  {
+   "id": "configuration-checking",
+   "name": "Configuration checking",
+   "group": "Management"
+  },
+  {
+   "id": "list-validation",
+   "name": "List validation",
+   "group": "Filter lists"
+  },
+  {
+   "id": "mobile-app",
+   "name": "Mobile app",
+   "group": "Management"
+  },
+  {
+   "id": "multiple-server-management",
+   "name": "Multiple server management",
+   "group": "Management"
+  },
+  {
+   "id": "home-assistant-integration",
+   "name": "Home Assistant integration",
+   "group": "Management"
+  },
+  {
+   "id": "health-monitoring",
+   "name": "Health monitoring",
+   "group": "Management"
+  },
+  {
+   "id": "flexible-listening-setup",
+   "name": "Flexible listening setup",
+   "group": "DNS features"
+  },
+  {
+   "id": "selectable-block-response",
+   "name": "Selectable block response",
+   "group": "Blocking"
+  },
+  {
+   "id": "sni-based-filtering",
+   "name": "SNI-based filtering",
+   "group": "Blocking"
+  },
+  {
+   "id": "cloudflare-gateway-hosting",
+   "name": "Cloudflare Gateway hosting",
+   "group": "Installation"
+  },
+  {
+   "id": "coredns-plugin",
+   "name": "CoreDNS plugin",
+   "group": "Installation"
+  },
+  {
+   "id": "dry-run-preview",
+   "name": "Dry run preview",
+   "group": "Installation"
+  },
+  {
+   "id": "ai-agent-management",
+   "name": "AI agent management",
+   "group": "Management"
+  },
+  {
+   "id": "interface-translations",
+   "name": "Interface translations",
+   "group": "Management"
+  }
+ ],
+ "answers": {
+  "AdguardTeam/AdGuardHome": {
+   "network-wide-ad-blocking": {
+    "value": "yes",
+    "quote": "AdGuard Home is a network-wide software for blocking ads and tracking.",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "| HTTPS for the Admin interface | ✅ |",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "custom-blocklists": {
+    "value": "yes",
+    "quote": "| Customizing blocklists | ✅ | ✅ |",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "allowlist": {
+    "value": "yes",
+    "quote": "Choose what exactly the server blocks and permits.",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "custom-domain-rules": {
+    "value": "yes",
+    "quote": "Add your own custom filtering rules.",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "docker-image": {
+    "value": "yes",
+    "quote": "You can use our official Docker image on [Docker Hub].",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "per-device-settings": {
+    "value": "yes",
+    "quote": "| Per-client (device) configuration | ✅ | ✅ |",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "encrypted-upstream-dns": {
+    "value": "yes",
+    "quote": "Encrypted DNS upstream servers (DNS-over-HTTPS, DNS-over-TLS, DNSCrypt) | ✅",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "built-in-dhcp-server": {
+    "value": "yes",
+    "quote": "| Built-in DHCP server | ✅ | ✅ |",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "no-client-software-needed": {
+    "value": "yes",
+    "quote": "you don't need any client-side software for that.",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "blocks-malicious-domains": {
+    "value": "yes",
+    "quote": "| Blocking phishing and malware domains | ✅ |",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "encrypted-dns-for-clients": {
+    "value": "yes",
+    "quote": "| Running as a DNS-over-HTTPS or DNS-over-TLS server | ✅ |",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "runs-on-multiple-platforms": {
+    "value": "yes",
+    "quote": "You can build AdGuard Home for any OS/ARCH that Go supports.",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "prebuilt-packages": {
+    "value": "yes",
+    "quote": "Standalone builds. Use the automated installation script or look for the available builds",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "guided-installer": {
+    "value": "yes",
+    "quote": "Automated install (Linux/Unix/MacOS/FreeBSD/OpenBSD)",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "If you want to integrate with AdGuard Home, you can use our [REST API][openapi].",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "adult-content-blocking": {
+    "value": "yes",
+    "quote": "| Parental control (blocking adult domains) | ✅ |",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "forced-safe-search": {
+    "value": "yes",
+    "quote": "| Force Safe search on search engines | ✅ |",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "client-access-control": {
+    "value": "yes",
+    "quote": "| Access settings (choose who can use AGH DNS) | ✅ |",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "secure-admin-certificates": {
+    "value": "yes",
+    "quote": "| HTTPS for the Admin interface | ✅ |",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "runs-without-root": {
+    "value": "yes",
+    "quote": "| Running [without root privileges][wiki-noroot] | ✅ |",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "home-assistant-integration": {
+    "value": "yes",
+    "quote": "which can be used to build the [AdGuard Home Assistant integration][assistant-integration].",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   },
+   "interface-translations": {
+    "value": "yes",
+    "quote": "If you want to help with AdGuard Home translations",
+    "source": "https://github.com/AdguardTeam/AdGuardHome/blob/ad5429a3aae024a4003c6717d28abf239b4c23bb/README.md"
+   }
+  },
+  "mrrfv/cloudflare-gateway-pihole-scripts": {
+   "custom-blocklists": {
+    "value": "yes",
+    "quote": "`BLOCKLIST_URLS`: Uses your own blocklists. One URL per line.",
+    "source": "https://github.com/mrrfv/cloudflare-gateway-pihole-scripts/blob/a03ae2429edc0ebd16e05fdd4524560d190b0893/README.md"
+   },
+   "allowlist": {
+    "value": "yes",
+    "quote": "**Allowlist support**, allowing you to prevent false positives and breakage",
+    "source": "https://github.com/mrrfv/cloudflare-gateway-pihole-scripts/blob/a03ae2429edc0ebd16e05fdd4524560d190b0893/README.md"
+   },
+   "scheduled-list-updates": {
+    "value": "yes",
+    "quote": "The default settings will update your filters every week at 3 AM UTC.",
+    "source": "https://github.com/mrrfv/cloudflare-gateway-pihole-scripts/blob/a03ae2429edc0ebd16e05fdd4524560d190b0893/README.md"
+   },
+   "default-blocklists": {
+    "value": "yes",
+    "quote": "A script that downloads recommended blocklists, `download_lists.js`, is included.",
+    "source": "https://github.com/mrrfv/cloudflare-gateway-pihole-scripts/blob/a03ae2429edc0ebd16e05fdd4524560d190b0893/README.md"
+   },
+   "standard-list-formats": {
+    "value": "yes",
+    "quote": "Support for basic hosts files - Full support for domain lists",
+    "source": "https://github.com/mrrfv/cloudflare-gateway-pihole-scripts/blob/a03ae2429edc0ebd16e05fdd4524560d190b0893/README.md"
+   },
+   "file-based-configuration": {
+    "value": "yes",
+    "quote": "Copy `.env.example` to `.env` and fill in the values.",
+    "source": "https://github.com/mrrfv/cloudflare-gateway-pihole-scripts/blob/a03ae2429edc0ebd16e05fdd4524560d190b0893/README.md"
+   },
+   "list-validation": {
+    "value": "yes",
+    "quote": "Automatically cleans up filter lists: removes duplicates, invalid domains, comments and more",
+    "source": "https://github.com/mrrfv/cloudflare-gateway-pihole-scripts/blob/a03ae2429edc0ebd16e05fdd4524560d190b0893/README.md"
+   },
+   "health-monitoring": {
+    "value": "yes",
+    "quote": "Optional health check: Sends a ping request ensuring continuous monitoring and alerting",
+    "source": "https://github.com/mrrfv/cloudflare-gateway-pihole-scripts/blob/a03ae2429edc0ebd16e05fdd4524560d190b0893/README.md"
+   },
+   "cloudflare-gateway-hosting": {
+    "value": "yes",
+    "quote": "similar experience as if you were using Pi-hole, but with Cloudflare Gateway",
+    "source": "https://github.com/mrrfv/cloudflare-gateway-pihole-scripts/blob/a03ae2429edc0ebd16e05fdd4524560d190b0893/README.md"
+   },
+   "sni-based-filtering": {
+    "value": "partial",
+    "quote": "Experimental **SNI-based filtering** that works independently of DNS settings",
+    "source": "https://github.com/mrrfv/cloudflare-gateway-pihole-scripts/blob/a03ae2429edc0ebd16e05fdd4524560d190b0893/README.md",
+    "second_check": true
+   },
+   "dry-run-preview": {
+    "value": "partial",
+    "quote": "**Warning:** This currently only works for `cf_list_create.js`.",
+    "source": "https://github.com/mrrfv/cloudflare-gateway-pihole-scripts/blob/a03ae2429edc0ebd16e05fdd4524560d190b0893/README.md",
+    "second_check": true
+   }
+  },
+  "LuckyTurtleDev/crab-hole": {
+   "network-wide-ad-blocking": {
+    "value": "yes",
+    "quote": "It can be used as a network wide Ad and spy blocker",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "custom-blocklists": {
+    "value": "yes",
+    "quote": "\"https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt\", \"file:///blocked.txt\"",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "allowlist": {
+    "value": "yes",
+    "quote": "# allow domains blocked by the blocklist again",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "docker-image": {
+    "value": "yes",
+    "quote": "A docker image is available at the Github Container Registry.",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "encrypted-upstream-dns": {
+    "value": "yes",
+    "quote": "builtin support for doh(https), doq(quic) and dot(tls) for down- and upstreams",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "encrypted-dns-for-clients": {
+    "value": "yes",
+    "quote": "builtin support for doh(https), doq(quic) and dot(tls) for down- and upstreams",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "custom-upstream-servers": {
+    "value": "yes",
+    "quote": "Example config file using cloudflare as dot (dns-over-tls) upstream.",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "blocks-subdomains": {
+    "value": "yes",
+    "quote": "include_subdomains = true",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "runs-on-multiple-platforms": {
+    "value": "yes",
+    "quote": "Crab-hole is a cross platform Pi-hole clone written in Rust",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "prebuilt-packages": {
+    "value": "yes",
+    "quote": "Prebuilt binaries can also been downloaded from the [Github release]",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "standalone-local-server": {
+    "value": "yes",
+    "quote": "network wide Ad and spy blocker or run on your local pc.",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "show_doc = true # OpenAPI doc loads content from third party websites",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "dnssec-validation": {
+    "value": "yes",
+    "quote": "validate = true # use DNSSEC",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "dns-over-quic-transports": {
+    "value": "yes",
+    "quote": "builtin support for doh(https), doq(quic) and dot(tls)",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "private-logging-options": {
+    "value": "yes",
+    "quote": "It also comes with privacy friendly default logging settings.",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "file-based-configuration": {
+    "value": "yes",
+    "quote": "Example config file using cloudflare as dot (dns-over-tls) upstream.",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "configuration-checking": {
+    "value": "yes",
+    "quote": "To check if the config has a valid syntax, the following command can be used.",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "list-validation": {
+    "value": "yes",
+    "quote": "The config and blocklists can be validated by running the following command.",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "flexible-listening-setup": {
+    "value": "yes",
+    "quote": "to use unix sockets, start listener with `unix://`",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "selectable-block-response": {
+    "value": "yes",
+    "quote": "blocking_mode = \"nxdomain\" # or use \"zero\" so client will get 0.0.0.0",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   },
+   "standard-list-formats": {
+    "value": "yes",
+    "quote": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/fakenews-gambling-porn/hosts",
+    "source": "https://github.com/LuckyTurtleDev/crab-hole/blob/8002d100994ea67bcbda381166de88bdc50f78bf/README.md"
+   }
+  },
+  "tsutsu3/pi-hole-client": {
+   "mobile-app": {
+    "value": "yes",
+    "quote": "Pi-hole client is an unofficial Pi-hole® mobile client",
+    "source": "https://github.com/tsutsu3/pi-hole-client/blob/b3c06553dc0afaf9eef46645e484cafdaf6d713d/README.md"
+   },
+   "statistics-charts": {
+    "value": "yes",
+    "quote": "Visualize detailed statistics with clear, dynamic charts.",
+    "source": "https://github.com/tsutsu3/pi-hole-client/blob/b3c06553dc0afaf9eef46645e484cafdaf6d713d/README.md"
+   },
+   "multiple-server-management": {
+    "value": "yes",
+    "quote": "Add multiple servers and manage them all in one place.",
+    "source": "https://github.com/tsutsu3/pi-hole-client/blob/b3c06553dc0afaf9eef46645e484cafdaf6d713d/README.md"
+   },
+   "query-log": {
+    "value": "yes",
+    "quote": "Explore query logs and access detailed log information.",
+    "source": "https://github.com/tsutsu3/pi-hole-client/blob/b3c06553dc0afaf9eef46645e484cafdaf6d713d/README.md"
+   },
+   "allowlist": {
+    "value": "yes",
+    "quote": "add or remove domains from the allowlist or blocklist.",
+    "source": "https://github.com/tsutsu3/pi-hole-client/blob/b3c06553dc0afaf9eef46645e484cafdaf6d713d/README.md"
+   },
+   "custom-domain-rules": {
+    "value": "yes",
+    "quote": "Manage your domain lists: add or remove domains from the allowlist or blocklist.",
+    "source": "https://github.com/tsutsu3/pi-hole-client/blob/b3c06553dc0afaf9eef46645e484cafdaf6d713d/README.md"
+   }
+  },
+  "shoenig/donutdns": {
+   "coredns-plugin": {
+    "value": "yes",
+    "quote": "module provides a [CoreDNS] plugin",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   },
+   "standalone-local-server": {
+    "value": "yes",
+    "quote": "as well as a standalone executable DNS server that can be used to block DNS queries",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   },
+   "runs-without-root": {
+    "value": "yes",
+    "quote": "easy to run as a **non-root** [Docker container]",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   },
+   "docker-image": {
+    "value": "yes",
+    "quote": "Docker images are available from [Docker Hub] .",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   },
+   "default-blocklists": {
+    "value": "yes",
+    "quote": "The default set of blocked domains are retrieved from the source lists in [sources.json]",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   },
+   "blocks-malicious-domains": {
+    "value": "yes",
+    "quote": "domains used by online advertisers, trackers, scammers, and crypto miners.",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   },
+   "custom-blocklists": {
+    "value": "yes",
+    "quote": "Additional domains can be blocked by `donutdns` by setting any of the `DONUT_DNS_BLOCK`",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   },
+   "allowlist": {
+    "value": "yes",
+    "quote": "domains can be explicitly allowed by setting the `DONUT_DNS_ALLOW`",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   },
+   "custom-domain-rules": {
+    "value": "yes",
+    "quote": "This configuration uses `block` and `allow` to explicitly block and allow certain domains.",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   },
+   "blocks-subdomains": {
+    "value": "yes",
+    "quote": "`donutdns` supports blocking domains by suffix matching.",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   },
+   "prebuilt-packages": {
+    "value": "yes",
+    "quote": "Pre-compiled binaries are available for download from the [Releases] page.",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   },
+   "encrypted-upstream-dns": {
+    "value": "yes",
+    "quote": "| `DONUT_DNS_UPSTREAM_NAME` | Fallback DNS Server TLS name | `cloudflare-dns.com` |",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   },
+   "custom-upstream-servers": {
+    "value": "yes",
+    "quote": "| `DONUT_DNS_UPSTREAM_1` | Fallback DNS Server for non-blocked queries |`1.1.1.1` |",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   },
+   "file-based-configuration": {
+    "value": "yes",
+    "quote": "configured using the `donutdns` block in a standard [CoreConfig] configuration file.",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   },
+   "dry-run-preview": {
+    "value": "yes",
+    "quote": "Use the `check` command to simulate whether a DNS query would be blocked or allowed.",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   },
+   "managed-background-service": {
+    "value": "yes",
+    "quote": "file provides an example Systemd Service Unit file for running donutdns via systemd.",
+    "source": "https://github.com/shoenig/donutdns/blob/ec6c48a5e1fc35f80810247938b4bd8a8f5939a2/README.md"
+   }
+  },
+  "pyhole/pyhole": {
+   "network-wide-ad-blocking": {
+    "value": "yes",
+    "quote": "[Pi-Hole] is a DNS ad-blocker. It's awesome, but it didn't quite fit my needs",
+    "source": "https://github.com/pyhole/pyhole/blob/0203eec4bd7b7dc2187bd61a1263bd0cb25cfa80/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Password protect the admin web interface at the web server level.",
+    "source": "https://github.com/pyhole/pyhole/blob/0203eec4bd7b7dc2187bd61a1263bd0cb25cfa80/README.md"
+   },
+   "password-protected-admin": {
+    "value": "yes",
+    "quote": "Password protect the admin web interface at the web server level.",
+    "source": "https://github.com/pyhole/pyhole/blob/0203eec4bd7b7dc2187bd61a1263bd0cb25cfa80/README.md"
+   },
+   "guided-installer": {
+    "value": "yes",
+    "quote": "Run pyhole-config, which will guide you through configuring pyhole.",
+    "source": "https://github.com/pyhole/pyhole/blob/0203eec4bd7b7dc2187bd61a1263bd0cb25cfa80/README.md"
+   },
+   "custom-upstream-servers": {
+    "value": "yes",
+    "quote": "Support for upstream DNS servers running on custom ports",
+    "source": "https://github.com/pyhole/pyhole/blob/0203eec4bd7b7dc2187bd61a1263bd0cb25cfa80/README.md"
+   },
+   "allowlist": {
+    "value": "yes",
+    "quote": "Blacklisting and whitelisting have been overhauled and are greatly simplified.",
+    "source": "https://github.com/pyhole/pyhole/blob/0203eec4bd7b7dc2187bd61a1263bd0cb25cfa80/README.md"
+   },
+   "custom-domain-rules": {
+    "value": "yes",
+    "quote": "Blacklisted domains are now written to a separate hosts file - blacklists.hosts.",
+    "source": "https://github.com/pyhole/pyhole/blob/0203eec4bd7b7dc2187bd61a1263bd0cb25cfa80/README.md"
+   },
+   "secure-admin-certificates": {
+    "value": "no",
+    "quote": "No HTTPS support.",
+    "source": "https://github.com/pyhole/pyhole/blob/0203eec4bd7b7dc2187bd61a1263bd0cb25cfa80/README.md",
+    "second_check": true
+   }
+  },
+  "purge-cc/warden": {
+   "network-wide-ad-blocking": {
+    "value": "yes",
+    "quote": "**Network-wide blocking** — ads, trackers, malware. No per-device apps.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "custom-blocklists": {
+    "value": "yes",
+    "quote": "Lists from [lists.purge.cc] , plus any file or URL you trust.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "allowlist": {
+    "value": "yes",
+    "quote": "profiles, bedtime schedules, per-device exceptions.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "per-device-settings": {
+    "value": "yes",
+    "quote": "**Different rules for different people** — profiles, bedtime schedules, per-device exceptions.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "query-log": {
+    "value": "yes",
+    "quote": "`warden dashboard` over SSH: query log, devices, lists, rules.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "encrypted-upstream-dns": {
+    "value": "yes",
+    "quote": "**Encrypted upstreams** — DNS-over-HTTPS, DNS-over-TLS, or plain DNS, with a fallback chain.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "no-client-software-needed": {
+    "value": "yes",
+    "quote": "No per-device apps.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "default-blocklists": {
+    "value": "yes",
+    "quote": "A default profile is already wired, so the network is filtered from the first query.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "blocks-malicious-domains": {
+    "value": "yes",
+    "quote": "**Network-wide blocking** — ads, trackers, malware.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "custom-upstream-servers": {
+    "value": "yes",
+    "quote": "point it at Unbound if you want recursion.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "prebuilt-packages": {
+    "value": "yes",
+    "quote": "Downloads the x86_64 release, checks SHA-256, and runs the installer.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "guided-installer": {
+    "value": "yes",
+    "quote": "It detects the LAN, writes a working config, installs the hardened systemd unit",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "single-binary": {
+    "value": "yes",
+    "quote": "A Pi-hole / AdGuard Home alternative in Rust: one binary, one TOML file",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "command-line-management": {
+    "value": "yes",
+    "quote": "`warden --help` is the CLI source of truth.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "bedtime-schedules": {
+    "value": "yes",
+    "quote": "profiles, bedtime schedules, per-device exceptions.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "cname-cloaking-inspection": {
+    "value": "yes",
+    "quote": "CNAME cloaking is inspected",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "upstream-failover": {
+    "value": "yes",
+    "quote": "DNS-over-HTTPS, DNS-over-TLS, or plain DNS, with a fallback chain.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "no-cloud-telemetry": {
+    "value": "yes",
+    "quote": "No cloud account, no telemetry, no Docker, no database.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "sandboxed-service": {
+    "value": "yes",
+    "quote": "the systemd unit ships 25+ sandbox directives.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "managed-background-service": {
+    "value": "yes",
+    "quote": "one binary, one TOML file, a systemd service, and a terminal dashboard.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "upgrade-tooling": {
+    "value": "yes",
+    "quote": "Later: `sudo ./scripts/install.sh --upgrade`.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "file-based-configuration": {
+    "value": "yes",
+    "quote": "Every change is a TOML edit plus a reload. No hidden live state.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "dry-run-preview": {
+    "value": "yes",
+    "quote": "Preview first: ```bash curl -fsSL https://get.purge.cc | sudo sh -s -- --dry-run",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "ai-agent-management": {
+    "value": "yes",
+    "quote": "Claude Code, the only supported client, reads Warden over MCP and proposes or applies policy changes.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md"
+   },
+   "web-interface": {
+    "value": "no",
+    "quote": "**Not in this repo:** a web UI, Docker images, or a recursive DNS server.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md",
+    "second_check": true
+   },
+   "docker-image": {
+    "value": "no",
+    "quote": "**Not in this repo:** a web UI, Docker images, or a recursive DNS server.",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md",
+    "second_check": true
+   },
+   "recursive-resolution": {
+    "value": "no",
+    "quote": "Warden is a filtering *forwarder*, not a recursive resolver",
+    "source": "https://github.com/purge-cc/warden/blob/8532f8697c5248dee281eacad3fab3b97d0eefa5/README.md",
+    "second_check": true
+   }
+  },
+  "jaoppb/styx": {
+   "docker-image": {
+    "value": "yes",
+    "quote": "Each `v*` release publishes `ghcr.io/jaoppb/styx` for `linux/amd64` and `linux/arm64`.",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "recursive-resolution": {
+    "value": "yes",
+    "quote": "the sharded answer cache, the iterative recursor, and encrypted inbound",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "encrypted-dns-for-clients": {
+    "value": "yes",
+    "quote": "encrypted inbound (DoT and DoH) listeners.",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "custom-upstream-servers": {
+    "value": "yes",
+    "quote": "add a forwarder member",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "runs-on-multiple-platforms": {
+    "value": "yes",
+    "quote": "publishes `ghcr.io/jaoppb/styx` for `linux/amd64` and `linux/arm64`.",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "prebuilt-packages": {
+    "value": "yes",
+    "quote": "The release tarball holds the static binary, the default config, the root hints",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "single-binary": {
+    "value": "yes",
+    "quote": "all in a single binary on top of Tokio.",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "answer-caching": {
+    "value": "yes",
+    "quote": "the sharded answer cache, the iterative recursor",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "upstream-failover": {
+    "value": "yes",
+    "quote": "the upstream pool with the Do53 forwarder, health tracking and circuit breaker",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "client-access-control": {
+    "value": "yes",
+    "quote": "If you set `allow_networks` or `deny_networks`, keep the address the healthcheck queries",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "runs-without-root": {
+    "value": "yes",
+    "quote": "The unit runs styx as a transient unprivileged user that holds only the capability to bind port 53",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "sandboxed-service": {
+    "value": "yes",
+    "quote": "Its sandbox hides `/home` and `/root`",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "managed-background-service": {
+    "value": "yes",
+    "quote": "restarts it on failure, and keeps `/var/lib/styx` as its only persistent writable path.",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "file-based-configuration": {
+    "value": "yes",
+    "quote": "Without arguments it reads `styx.toml` from the current directory",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "configuration-checking": {
+    "value": "yes",
+    "quote": "A misspelled key is a startup error, not a silently ignored line.",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "health-monitoring": {
+    "value": "yes",
+    "quote": "The image's healthcheck runs `/styx health` with no argument",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "flexible-listening-setup": {
+    "value": "yes",
+    "quote": "set `dot_listen_addrs = [\"0.0.0.0:853\"]` and `doh_listen_addrs = [\"0.0.0.0:443\"]`",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md"
+   },
+   "network-wide-ad-blocking": {
+    "value": "no",
+    "quote": "DNSSEC validation, filtering, storage and the admin UI are still ahead",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md",
+    "second_check": true
+   },
+   "web-interface": {
+    "value": "no",
+    "quote": "DNSSEC validation, filtering, storage and the admin UI are still ahead",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md",
+    "second_check": true
+   },
+   "dnssec-validation": {
+    "value": "no",
+    "quote": "DNSSEC validation, filtering, storage and the admin UI are still ahead",
+    "source": "https://github.com/jaoppb/styx/blob/308cea2a206316d27cb8ef080037f1465165c8b7/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

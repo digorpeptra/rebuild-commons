@@ -42,9 +42,10 @@ What is left and the next step: [ROADMAP.md](ROADMAP.md). Known limits and what 
   alternative, with `"client": true` and a note that it still needs the original service. Libraries, bots and web wrappers stay out.
 - A project that says it replaces several software is under each: its entry is in one file and `also` names the others. A file with
   no project of its own is a page made only of such entries. Totals count a project once.
-- Feature tables (owner, 2026-12-23): on 10 pages for now, in `data/features/`. The criteria are what the projects of the page announce, taken
+- Feature tables (owner, 2026-12-23): on the 137 pages with about 10 projects or more, in `data/features/`, written by `scripts/features.py`. The criteria are what the projects of the page announce, taken
   together; an AI model reads up to 15 projects a page, and each answer keeps the project's own words and their source. "Partial" and "no"
-  passed a second reading. 63% of the cells are "Not stated". The owner agreed the same day to extend them to the pages with 10 projects or more.
+  passed a second reading. 66% of the cells are "Not stated". The 127 pages added last cost $78. Of 146 of their answers reread by hand,
+  none was plainly false. Paid steps are kept in `.scan/features/`; no routine refreshes the tables yet.
 - A fork that keeps the original's code (Valkey, KeyDB, ClassicPress, HyFetch) is not a rebuild or an alternative to it, and is not listed.
 - A rebuild of a shell command with no star is left out (2026-12-23): 105 were exercises, such as 17 copies of `wc`.
 - `claude-code` holds alternatives with their own code, checked by hand (README only). Copies stay out: its source leaked.

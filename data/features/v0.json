@@ -1,0 +1,1596 @@
+{
+ "software": "v0",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "self-hostable",
+   "name": "Self-hostable",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "runs-on-your-computer",
+   "name": "Runs on your computer",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "bring-your-own-api-key",
+   "name": "Bring your own API key",
+   "group": "AI models"
+  },
+  {
+   "id": "choice-of-ai-providers",
+   "name": "Choice of AI providers",
+   "group": "AI models"
+  },
+  {
+   "id": "local-ai-models",
+   "name": "Local AI models",
+   "group": "AI models"
+  },
+  {
+   "id": "generates-apps-from-prompts",
+   "name": "Generates apps from prompts",
+   "group": "Building and agent"
+  },
+  {
+   "id": "edits-by-chatting",
+   "name": "Edits by chatting",
+   "group": "Building and agent"
+  },
+  {
+   "id": "live-preview",
+   "name": "Live preview",
+   "group": "Preview and design"
+  },
+  {
+   "id": "no-sign-up-needed",
+   "name": "No sign-up needed",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "imports-existing-code",
+   "name": "Imports existing code",
+   "group": "Code and files"
+  },
+  {
+   "id": "downloads-source-code",
+   "name": "Downloads source code",
+   "group": "Code and files"
+  },
+  {
+   "id": "github-sync",
+   "name": "GitHub sync",
+   "group": "Code and files"
+  },
+  {
+   "id": "version-history",
+   "name": "Version history",
+   "group": "Code and files"
+  },
+  {
+   "id": "uses-v0-platform-api",
+   "name": "Uses v0 Platform API",
+   "group": "Code and files"
+  },
+  {
+   "id": "subscription-or-agent-sign-in",
+   "name": "Subscription or agent sign-in",
+   "group": "AI models"
+  },
+  {
+   "id": "openai-models",
+   "name": "OpenAI models",
+   "group": "AI models"
+  },
+  {
+   "id": "claude-models",
+   "name": "Claude models",
+   "group": "AI models"
+  },
+  {
+   "id": "gemini-models",
+   "name": "Gemini models",
+   "group": "AI models"
+  },
+  {
+   "id": "groq-models",
+   "name": "Groq models",
+   "group": "AI models"
+  },
+  {
+   "id": "custom-model-endpoints",
+   "name": "Custom model endpoints",
+   "group": "AI models"
+  },
+  {
+   "id": "model-picker",
+   "name": "Model picker",
+   "group": "AI models"
+  },
+  {
+   "id": "provider-connection-test",
+   "name": "Provider connection test",
+   "group": "AI models"
+  },
+  {
+   "id": "visual-element-editing",
+   "name": "Visual element editing",
+   "group": "Preview and design"
+  },
+  {
+   "id": "device-size-previews",
+   "name": "Device size previews",
+   "group": "Preview and design"
+  },
+  {
+   "id": "design-system-controls",
+   "name": "Design system controls",
+   "group": "Preview and design"
+  },
+  {
+   "id": "design-canvas",
+   "name": "Design canvas",
+   "group": "Preview and design"
+  },
+  {
+   "id": "designs-beyond-web-apps",
+   "name": "Designs beyond web apps",
+   "group": "Preview and design"
+  },
+  {
+   "id": "exports-design-files",
+   "name": "Exports design files",
+   "group": "Preview and design"
+  },
+  {
+   "id": "ui-component-generation",
+   "name": "UI component generation",
+   "group": "Building and agent"
+  },
+  {
+   "id": "any-web-framework",
+   "name": "Any web framework",
+   "group": "Building and agent"
+  },
+  {
+   "id": "built-in-code-editor",
+   "name": "Built-in code editor",
+   "group": "Code and files"
+  },
+  {
+   "id": "plans-before-building",
+   "name": "Plans before building",
+   "group": "Building and agent"
+  },
+  {
+   "id": "shows-agent-progress",
+   "name": "Shows agent progress",
+   "group": "Building and agent"
+  },
+  {
+   "id": "steers-running-generation",
+   "name": "Steers running generation",
+   "group": "Building and agent"
+  },
+  {
+   "id": "resumes-after-reload",
+   "name": "Resumes after reload",
+   "group": "Building and agent"
+  },
+  {
+   "id": "parallel-tasks",
+   "name": "Parallel tasks",
+   "group": "Building and agent"
+  },
+  {
+   "id": "image-or-file-attachments",
+   "name": "Image or file attachments",
+   "group": "Building and agent"
+  },
+  {
+   "id": "image-generation",
+   "name": "Image generation",
+   "group": "Building and agent"
+  },
+  {
+   "id": "voice-input",
+   "name": "Voice input",
+   "group": "Building and agent"
+  },
+  {
+   "id": "external-tool-integrations",
+   "name": "External tool integrations",
+   "group": "Building and agent"
+  },
+  {
+   "id": "reusable-custom-instructions",
+   "name": "Reusable custom instructions",
+   "group": "Building and agent"
+  },
+  {
+   "id": "database-for-apps",
+   "name": "Database for apps",
+   "group": "Backend and hosting"
+  },
+  {
+   "id": "database-schema-designer",
+   "name": "Database schema designer",
+   "group": "Backend and hosting"
+  },
+  {
+   "id": "backend-code-generation",
+   "name": "Backend code generation",
+   "group": "Backend and hosting"
+  },
+  {
+   "id": "authentication-for-built-apps",
+   "name": "Authentication for built apps",
+   "group": "Backend and hosting"
+  },
+  {
+   "id": "app-publishing",
+   "name": "App publishing",
+   "group": "Backend and hosting"
+  },
+  {
+   "id": "shareable-preview-links",
+   "name": "Shareable preview links",
+   "group": "Backend and hosting"
+  },
+  {
+   "id": "docker-setup",
+   "name": "Docker setup",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "runs-on-macos",
+   "name": "Runs on macOS",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "hosted-web-version",
+   "name": "Hosted web version",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "demo-mode-without-ai-key",
+   "name": "Demo mode without AI key",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "sandboxed-code-execution",
+   "name": "Sandboxed code execution",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "local-data-storage",
+   "name": "Local data storage",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "user-accounts",
+   "name": "User accounts",
+   "group": "Backend and hosting"
+  },
+  {
+   "id": "project-management",
+   "name": "Project management",
+   "group": "Code and files"
+  },
+  {
+   "id": "starter-templates",
+   "name": "Starter templates",
+   "group": "Code and files"
+  },
+  {
+   "id": "automatic-error-checks",
+   "name": "Automatic error checks",
+   "group": "Building and agent"
+  },
+  {
+   "id": "http-api",
+   "name": "HTTP API",
+   "group": "Backend and hosting"
+  }
+ ],
+ "answers": {
+  "firecrawl/open-lovable": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "git clone https://github.com/firecrawl/open-lovable.git",
+    "source": "https://github.com/firecrawl/open-lovable/blob/806b8072f28afea11fa2b028cac1449eff74c511/README.md"
+   },
+   "runs-on-your-computer": {
+    "value": "yes",
+    "quote": "pnpm dev # or npm run dev / yarn dev",
+    "source": "https://github.com/firecrawl/open-lovable/blob/806b8072f28afea11fa2b028cac1449eff74c511/README.md"
+   },
+   "bring-your-own-api-key": {
+    "value": "yes",
+    "quote": "ANTHROPIC_API_KEY=your_anthropic_api_key # https://console.anthropic.com",
+    "source": "https://github.com/firecrawl/open-lovable/blob/806b8072f28afea11fa2b028cac1449eff74c511/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "# AI PROVIDER - Choose your LLM",
+    "source": "https://github.com/firecrawl/open-lovable/blob/806b8072f28afea11fa2b028cac1449eff74c511/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "OPENAI_API_KEY=your_openai_api_key # https://platform.openai.com",
+    "source": "https://github.com/firecrawl/open-lovable/blob/806b8072f28afea11fa2b028cac1449eff74c511/README.md"
+   },
+   "claude-models": {
+    "value": "yes",
+    "quote": "ANTHROPIC_API_KEY=your_anthropic_api_key # https://console.anthropic.com",
+    "source": "https://github.com/firecrawl/open-lovable/blob/806b8072f28afea11fa2b028cac1449eff74c511/README.md"
+   },
+   "gemini-models": {
+    "value": "yes",
+    "quote": "GEMINI_API_KEY=your_gemini_api_key # https://aistudio.google.com/app/apikey",
+    "source": "https://github.com/firecrawl/open-lovable/blob/806b8072f28afea11fa2b028cac1449eff74c511/README.md"
+   },
+   "groq-models": {
+    "value": "yes",
+    "quote": "GROQ_API_KEY=your_groq_api_key # https://console.groq.com",
+    "source": "https://github.com/firecrawl/open-lovable/blob/806b8072f28afea11fa2b028cac1449eff74c511/README.md"
+   },
+   "generates-apps-from-prompts": {
+    "value": "yes",
+    "quote": "Chat with AI to build React apps instantly.",
+    "source": "https://github.com/firecrawl/open-lovable/blob/806b8072f28afea11fa2b028cac1449eff74c511/README.md"
+   },
+   "sandboxed-code-execution": {
+    "value": "yes",
+    "quote": "SANDBOX PROVIDER - Choose ONE: Vercel (default) or E2B",
+    "source": "https://github.com/firecrawl/open-lovable/blob/806b8072f28afea11fa2b028cac1449eff74c511/README.md"
+   }
+  },
+  "onlook-dev/onlook": {
+   "runs-on-your-computer": {
+    "value": "yes",
+    "quote": "Onlook runs on your computer. Your code stays on your computer",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "subscription-or-agent-sign-in": {
+    "value": "yes",
+    "quote": "Connect the Claude Code or ChatGPT/Codex account you already have",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "Bring your own Claude Code or ChatGPT/Codex plan",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "claude-models": {
+    "value": "yes",
+    "quote": "Onlook hands the request to the Claude Code or ChatGPT/Codex account you connected",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "Connect the Claude Code or ChatGPT/Codex account you already have",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "generates-apps-from-prompts": {
+    "value": "yes",
+    "quote": "Use the input box in the lower right corner of the screen to write what you'd like",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "edits-by-chatting": {
+    "value": "yes",
+    "quote": "Describe what you want in chat.",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "live-preview": {
+    "value": "yes",
+    "quote": "You see your real app running live on a canvas",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "no-sign-up-needed": {
+    "value": "yes",
+    "quote": "the source build needs no Onlook account, cloud keys, or `.env` file.",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "imports-existing-code": {
+    "value": "yes",
+    "quote": "Onlook opens any Git repository on your machine and runs your own dev server",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "version-history": {
+    "value": "yes",
+    "quote": "Git keeps track of everything that changed.",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "visual-element-editing": {
+    "value": "yes",
+    "quote": "double-click on a specific element to use the inline chat and guide the AI to edit",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "device-size-previews": {
+    "value": "yes",
+    "quote": "Mobile, tablet, and desktop frames side by side",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "design-canvas": {
+    "value": "yes",
+    "quote": "Live app on an infinite canvas",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "designs-beyond-web-apps": {
+    "value": "yes",
+    "quote": "Design apps, websites, posters, graphics, and more with your local fonts and assets.",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "exports-design-files": {
+    "value": "yes",
+    "quote": "Export Samples as self-contained HTML, PNG, JPEG, or PDF",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "any-web-framework": {
+    "value": "yes",
+    "quote": "it works with all web frameworks or languages your dev server already supports.",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "parallel-tasks": {
+    "value": "yes",
+    "quote": "Work on multiple design tasks at once across repos and pages.",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "image-or-file-attachments": {
+    "value": "yes",
+    "quote": "Reference images on the canvas",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "external-tool-integrations": {
+    "value": "yes",
+    "quote": "Plug in more tools through MCP connectors",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "A desktop app, local-first.",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Windows (x64) → [Download]",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "macOS (Apple Silicon · Intel x64) → [Download]",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "Your code stays on your computer",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   },
+   "project-management": {
+    "value": "yes",
+    "quote": "Parallel projects as tabs",
+    "source": "https://github.com/onlook-dev/onlook/blob/70f0abeb646c20cdf19e620116eaf2737589f07d/README.md"
+   }
+  },
+  "wandb/openui": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "docker run --rm --name openui -p 7878:7878",
+    "source": "https://github.com/wandb/openui/blob/42d7ab4ab6650433486dfb12eb3783c393a3e475/README.md"
+   },
+   "runs-on-your-computer": {
+    "value": "yes",
+    "quote": "tell Docker to use the Ollama instance running on your machine.",
+    "source": "https://github.com/wandb/openui/blob/42d7ab4ab6650433486dfb12eb3783c393a3e475/README.md"
+   },
+   "bring-your-own-api-key": {
+    "value": "yes",
+    "quote": "# Set API keys for any LLM's you want to use",
+    "source": "https://github.com/wandb/openui/blob/42d7ab4ab6650433486dfb12eb3783c393a3e475/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "OpenUI supports [OpenAI] , [Groq] , and any model [LiteLLM] supports",
+    "source": "https://github.com/wandb/openui/blob/42d7ab4ab6650433486dfb12eb3783c393a3e475/README.md"
+   },
+   "local-ai-models": {
+    "value": "yes",
+    "quote": "You can also use models available to [Ollama]",
+    "source": "https://github.com/wandb/openui/blob/42d7ab4ab6650433486dfb12eb3783c393a3e475/README.md"
+   },
+   "edits-by-chatting": {
+    "value": "yes",
+    "quote": "You can ask for changes and convert HTML to React, Svelte, Web Components",
+    "source": "https://github.com/wandb/openui/blob/42d7ab4ab6650433486dfb12eb3783c393a3e475/README.md"
+   },
+   "live-preview": {
+    "value": "yes",
+    "quote": "describe UI using your imagination, then see it rendered live.",
+    "source": "https://github.com/wandb/openui/blob/42d7ab4ab6650433486dfb12eb3783c393a3e475/README.md"
+   },
+   "ui-component-generation": {
+    "value": "yes",
+    "quote": "OpenUI let's you describe UI using your imagination, then see it rendered live.",
+    "source": "https://github.com/wandb/openui/blob/42d7ab4ab6650433486dfb12eb3783c393a3e475/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "OpenUI supports [OpenAI] , [Groq]",
+    "source": "https://github.com/wandb/openui/blob/42d7ab4ab6650433486dfb12eb3783c393a3e475/README.md"
+   },
+   "claude-models": {
+    "value": "yes",
+    "quote": "such as [Gemini] or [Anthropic (Claude)]",
+    "source": "https://github.com/wandb/openui/blob/42d7ab4ab6650433486dfb12eb3783c393a3e475/README.md"
+   },
+   "gemini-models": {
+    "value": "yes",
+    "quote": "such as [Gemini] or [Anthropic (Claude)]",
+    "source": "https://github.com/wandb/openui/blob/42d7ab4ab6650433486dfb12eb3783c393a3e475/README.md"
+   },
+   "groq-models": {
+    "value": "yes",
+    "quote": "To use the super fast [Groq] models, set `GROQ_API_KEY`",
+    "source": "https://github.com/wandb/openui/blob/42d7ab4ab6650433486dfb12eb3783c393a3e475/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "you can set `OPENAI_COMPATIBLE_ENDPOINT` and optionally `OPENAI_COMPATIBLE_API_KEY`",
+    "source": "https://github.com/wandb/openui/blob/42d7ab4ab6650433486dfb12eb3783c393a3e475/README.md"
+   },
+   "model-picker": {
+    "value": "yes",
+    "quote": "to have the models available listed in the UI's model selector under LiteLLM.",
+    "source": "https://github.com/wandb/openui/blob/42d7ab4ab6650433486dfb12eb3783c393a3e475/README.md"
+   },
+   "docker-setup": {
+    "value": "yes",
+    "quote": "### Docker (preferred)",
+    "source": "https://github.com/wandb/openui/blob/42d7ab4ab6650433486dfb12eb3783c393a3e475/README.md"
+   }
+  },
+  "dyad-sh/dyad": {
+   "runs-on-your-computer": {
+    "value": "yes",
+    "quote": "like Lovable, v0, or Bolt, but running right on your machine.",
+    "source": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/README.md"
+   },
+   "bring-your-own-api-key": {
+    "value": "yes",
+    "quote": "Use your own AI API keys — no vendor lock-in.",
+    "source": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "Use your own AI API keys — no vendor lock-in.",
+    "source": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/README.md"
+   },
+   "generates-apps-from-prompts": {
+    "value": "yes",
+    "quote": "Dyad is a local, open-source AI app builder.",
+    "source": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/README.md"
+   },
+   "no-sign-up-needed": {
+    "value": "yes",
+    "quote": "No sign-up required. Just download and go.",
+    "source": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "**Cross-platform**: Easy to run on Mac or Windows.",
+    "source": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Easy to run on Mac or Windows.",
+    "source": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Easy to run on Mac or Windows.",
+    "source": "https://github.com/dyad-sh/dyad/blob/bbd4588e22a823699c20116d990f2b05bbf66392/README.md"
+   }
+  },
+  "OpenCoworkAI/open-codesign": {
+   "runs-on-your-computer": {
+    "value": "yes",
+    "quote": "**Runs on your laptop** — no mandatory cloud workspace",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "bring-your-own-api-key": {
+    "value": "yes",
+    "quote": "with BYOK for any model (Claude, GPT, Gemini, DeepSeek, Kimi, GLM, Ollama",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "**Works with your model** — Claude, GPT, Gemini, Ollama, OpenRouter, and more",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "local-ai-models": {
+    "value": "yes",
+    "quote": "**Local / keyless** — use Ollama or an IP-allowlisted OpenAI-compatible gateway.",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "generates-apps-from-prompts": {
+    "value": "yes",
+    "quote": "Turn a prompt into a polished prototype, slide deck, or marketing asset",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "edits-by-chatting": {
+    "value": "yes",
+    "quote": "**Queue follow-up** (Enter) adds a text request",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "live-preview": {
+    "value": "yes",
+    "quote": "A sandboxed prototype appears in seconds.",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "downloads-source-code": {
+    "value": "yes",
+    "quote": "**Exports real files** — HTML, PDF, PPTX, ZIP, Markdown",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "version-history": {
+    "value": "yes",
+    "quote": "Designs are saved locally, with instant switching between recent versions.",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "subscription-or-agent-sign-in": {
+    "value": "yes",
+    "quote": "sign in with ChatGPT to use Codex models without pasting an API key.",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "paste Anthropic (`sk-ant-...`), OpenAI (`sk-...`)",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "claude-models": {
+    "value": "yes",
+    "quote": "**Works with your model** — Claude, GPT, Gemini, Ollama, OpenRouter, and more",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "gemini-models": {
+    "value": "yes",
+    "quote": "**Works with your model** — Claude, GPT, Gemini, Ollama, OpenRouter, and more",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "or any OpenAI-compatible endpoint",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "provider-connection-test": {
+    "value": "yes",
+    "quote": "for authenticated endpoints, enter a key and click **Test connection**.",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "visual-element-editing": {
+    "value": "yes",
+    "quote": "Click any element, drop a pin, and let the model rewrite only that region.",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "design-system-controls": {
+    "value": "yes",
+    "quote": "The model surfaces the parameters worth tweaking, so you can refine color, spacing, and typography",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "designs-beyond-web-apps": {
+    "value": "yes",
+    "quote": "Turn a prompt into a polished prototype, slide deck, or marketing asset",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "exports-design-files": {
+    "value": "yes",
+    "quote": "**Exports real files** — HTML, PDF, PPTX, ZIP, Markdown",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "built-in-code-editor": {
+    "value": "yes",
+    "quote": "inspect or edit them in Files, then send",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "plans-before-building": {
+    "value": "yes",
+    "quote": "the agent plans, writes, self-checks, and ships something",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "shows-agent-progress": {
+    "value": "yes",
+    "quote": "Todos, tool calls, and live progress stay visible and interruptible throughout generation.",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "steers-running-generation": {
+    "value": "yes",
+    "quote": "**Steer next step** supplies it after the current assistant response and tool batch finish",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "image-or-file-attachments": {
+    "value": "yes",
+    "quote": "Active-run messages are text-only: remove attached files, reference URLs, and queued comments before sending",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "image-generation": {
+    "value": "yes",
+    "quote": "AI image generation · ChatGPT Plus/Codex subscription support",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "reusable-custom-instructions": {
+    "value": "yes",
+    "quote": "recognizes local `DESIGN.md` guidance.",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "An MIT-licensed desktop app, local-first from day one",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "**Runs on:** macOS 12+ (Monterey or later, Apple Silicon), Windows 10+",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "**Runs on:** macOS 12+ (Monterey or later, Apple Silicon), Windows 10+",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "sandboxed-code-execution": {
+    "value": "yes",
+    "quote": "A sandboxed prototype appears in seconds.",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "✅ On-device app state",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "starter-templates": {
+    "value": "yes",
+    "quote": "The **Examples** gallery also includes three editable, asset-backed starting points",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   },
+   "automatic-error-checks": {
+    "value": "yes",
+    "quote": "Missing assets and paths outside that workspace remain verification errors.",
+    "source": "https://github.com/OpenCoworkAI/open-codesign/blob/2f7e6dd68ac85e9a8888b427c0005877f99c5fee/README.md"
+   }
+  },
+  "zernonia/vue0": {
+   "ui-component-generation": {
+    "value": "yes",
+    "quote": "- [x] Generate metadata `json` for component",
+    "source": "https://github.com/zernonia/vue0/blob/80c492214592065818e5c92505a29ec75a2b47d5/README.md"
+   },
+   "live-preview": {
+    "value": "yes",
+    "quote": "- [x] Render generated code",
+    "source": "https://github.com/zernonia/vue0/blob/80c492214592065818e5c92505a29ec75a2b47d5/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "- [x] Add user feature",
+    "source": "https://github.com/zernonia/vue0/blob/80c492214592065818e5c92505a29ec75a2b47d5/README.md"
+   },
+   "image-or-file-attachments": {
+    "value": "no",
+    "quote": "- [ ] Support image upload",
+    "source": "https://github.com/zernonia/vue0/blob/80c492214592065818e5c92505a29ec75a2b47d5/README.md",
+    "second_check": true
+   }
+  },
+  "tinykit-studio/tinykit": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Self-Hosted**: Your server, your data. Powered by PocketBase. Docker optional.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "runs-on-your-computer": {
+    "value": "yes",
+    "quote": "you can run it locally with Docker or Node.js.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "bring-your-own-api-key": {
+    "value": "yes",
+    "quote": "Bring Your Own LLM**: OpenAI, Anthropic, Gemini, DeepSeek, or a compatible local/custom server.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "OpenAI, Anthropic, Gemini, DeepSeek, or a compatible local/custom server.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "local-ai-models": {
+    "value": "yes",
+    "quote": "For a local server, choose **Custom / local (OpenAI-compatible)** and set the API base URL",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "generates-apps-from-prompts": {
+    "value": "yes",
+    "quote": "Prompt the AI to write code, create fields and tables, and wire it all up.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "version-history": {
+    "value": "yes",
+    "quote": "Time Travel**: Snapshots on every change. Undo anything.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "Bring Your Own LLM**: OpenAI, Anthropic, Gemini",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "claude-models": {
+    "value": "yes",
+    "quote": "Bring Your Own LLM**: OpenAI, Anthropic, Gemini",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "gemini-models": {
+    "value": "yes",
+    "quote": "OpenAI, Anthropic, Gemini, DeepSeek, or a compatible local/custom server.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "choose **Custom / local (OpenAI-compatible)** and set the API base URL",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "model-picker": {
+    "value": "yes",
+    "quote": "Open `/tinykit/settings` to choose a provider and enter its exact model ID.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "provider-connection-test": {
+    "value": "yes",
+    "quote": "**Test** checks connectivity and authentication; it does not verify generation or tool support.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "design-system-controls": {
+    "value": "yes",
+    "quote": "Design System**: Update colors, fonts, shadows from a visual editor.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "built-in-code-editor": {
+    "value": "yes",
+    "quote": "Code Editor**: Direct access to your source. One Svelte file per app.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "image-or-file-attachments": {
+    "value": "yes",
+    "quote": "Image Uploads**: Built-in asset storage for images and files.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "database-for-apps": {
+    "value": "yes",
+    "quote": "Realtime Database**: Auto-generated tables that sync in real-time.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "app-publishing": {
+    "value": "yes",
+    "quote": "open-source platform for building and deploying web apps with AI.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "docker-setup": {
+    "value": "yes",
+    "quote": "cd tinykit/deploy/docker docker compose up -d --build",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "demo-mode-without-ai-key": {
+    "value": "yes",
+    "quote": "Start from a template, edit code and content, and run your apps without an LLM API key.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "Visit http://localhost:3000/setup to create your account.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "project-management": {
+    "value": "yes",
+    "quote": "| `/tinykit` | See all apps |",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "starter-templates": {
+    "value": "yes",
+    "quote": "Starter templates to kickstart your apps:",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md"
+   },
+   "subscription-or-agent-sign-in": {
+    "value": "no",
+    "quote": "local coding-agent and subscription-based integrations are not included.",
+    "source": "https://github.com/tinykit-studio/tinykit/blob/b4aea2b575dbb149f2c4b9b01f8f0603d7c23da1/README.md",
+    "second_check": true
+   }
+  },
+  "Jamessdevops/micracode": {
+   "runs-on-your-computer": {
+    "value": "yes",
+    "quote": "edit the code directly in a Monaco editor — everything runs on your laptop.",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "bring-your-own-api-key": {
+    "value": "yes",
+    "quote": "open **Settings** and paste a key for whichever LLM provider",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "whichever LLM provider you want to use — OpenAI, Google (Gemini), or Anthropic.",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "generates-apps-from-prompts": {
+    "value": "yes",
+    "quote": "Describe an app in natural language and Micracode streams code into an in-browser workspace.",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "edits-by-chatting": {
+    "value": "yes",
+    "quote": "Iterate by chat or edit the code directly in a Monaco editor",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "live-preview": {
+    "value": "yes",
+    "quote": "Chat to iterate, edit code in the Monaco editor, and preview your app live",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "no-sign-up-needed": {
+    "value": "yes",
+    "quote": "Your local AI coding workspace — no database, no auth",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "you want to use — OpenAI, Google (Gemini), or Anthropic.",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "claude-models": {
+    "value": "yes",
+    "quote": "An **OpenAI**, **Google Gemini**, or **Anthropic** API key",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "gemini-models": {
+    "value": "yes",
+    "quote": "OpenAI, Google (Gemini), or Anthropic.",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "model-picker": {
+    "value": "yes",
+    "quote": "The model picker shows whichever providers have a key set.",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "built-in-code-editor": {
+    "value": "yes",
+    "quote": "edit the code directly in a Monaco editor",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "shareable-preview-links": {
+    "value": "yes",
+    "quote": "Explicitly build and share a public static preview through [temp.md]",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Micracode ships as a desktop app.",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Download the latest macOS build from the",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "Projects are saved as plain folders at `~/opener-apps/`",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "project-management": {
+    "value": "yes",
+    "quote": "| GET/POST | `/v1/projects` | List / create projects |",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "The core exposes a `/v1` HTTP + SSE contract that the renderer speaks.",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md"
+   },
+   "version-history": {
+    "value": "no",
+    "quote": "Some endpoints (VCS/checkpoints, threads, command bus, project download, snapshots) are stubbed and return `501`",
+    "source": "https://github.com/Jamessdevops/micracode/blob/5eebf86939afc2cb6285f1f70ac39672a9fd4ef3/README.md",
+    "second_check": true
+   }
+  },
+  "SujalXplores/v0.diy": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "**Self-hosted.** Run it on Vercel, your own server or your laptop.",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "runs-on-your-computer": {
+    "value": "yes",
+    "quote": "Run it on Vercel, your own server or your laptop.",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "bring-your-own-api-key": {
+    "value": "yes",
+    "quote": "**Bring your own key.** Each user adds their own v0 API key.",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "generates-apps-from-prompts": {
+    "value": "yes",
+    "quote": "Describe an app in plain English. Watch v0 think, write files, run commands",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "live-preview": {
+    "value": "yes",
+    "quote": "**Live preview** served from an isolated origin",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "imports-existing-code": {
+    "value": "yes",
+    "quote": "**Import** existing code from a GitHub repo, a ZIP or a local folder",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "downloads-source-code": {
+    "value": "yes",
+    "quote": "**Restore** any earlier version, **download a ZIP**",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "version-history": {
+    "value": "yes",
+    "quote": "**Restore** any earlier version",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "uses-v0-platform-api": {
+    "value": "yes",
+    "quote": "built on the official [v0 Platform API]",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "model-picker": {
+    "value": "yes",
+    "quote": "Pick a model (Mini, Pro, Max, Max Fast) or use your plan's default",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "device-size-previews": {
+    "value": "yes",
+    "quote": "with desktop, tablet and phone sizes and a fullscreen mode",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "built-in-code-editor": {
+    "value": "yes",
+    "quote": "**Edit files in place** and save them back to v0",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "plans-before-building": {
+    "value": "yes",
+    "quote": "Answer v0's **questions**, approve its **plans**",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "shows-agent-progress": {
+    "value": "yes",
+    "quote": "Watch v0 **think**, **read and edit files**, **search** and **run commands** in real time",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "resumes-after-reload": {
+    "value": "yes",
+    "quote": "Generations survive reloads and serverless timeouts, and reconnect automatically",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "image-or-file-attachments": {
+    "value": "yes",
+    "quote": "Image attachments, voice input and drafts that survive a reload",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "image-generation": {
+    "value": "yes",
+    "quote": "turn on **image generation** when you want it",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "voice-input": {
+    "value": "yes",
+    "quote": "Image attachments, voice input and drafts that survive a reload",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "external-tool-integrations": {
+    "value": "yes",
+    "quote": "grant **permissions** and connect **integrations** without leaving the chat",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "app-publishing": {
+    "value": "yes",
+    "quote": "**deploy to Vercel** in one click",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "Email and password auth, a per-user daily limit on new chats",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   },
+   "project-management": {
+    "value": "yes",
+    "quote": "Search, rename, duplicate, delete and change chat visibility",
+    "source": "https://github.com/SujalXplores/v0.diy/blob/cdbf4be0b334d59626aff42e2cb19d85bbff3b6f/README.md"
+   }
+  },
+  "scafoldr/scafoldr": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "# Start all services with Docker docker compose up -d",
+    "source": "https://github.com/scafoldr/scafoldr/blob/f18ca87a0d963e1fa3a64882ab26863255f61c62/README.md"
+   },
+   "runs-on-your-computer": {
+    "value": "yes",
+    "quote": "Once running, the app will be available at http://localhost:80",
+    "source": "https://github.com/scafoldr/scafoldr/blob/f18ca87a0d963e1fa3a64882ab26863255f61c62/README.md"
+   },
+   "bring-your-own-api-key": {
+    "value": "yes",
+    "quote": "Edit .env file to add your OPENAI_API_KEY (required for AI features)",
+    "source": "https://github.com/scafoldr/scafoldr/blob/f18ca87a0d963e1fa3a64882ab26863255f61c62/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "add your OPENAI_API_KEY (required for AI features)",
+    "source": "https://github.com/scafoldr/scafoldr/blob/f18ca87a0d963e1fa3a64882ab26863255f61c62/README.md"
+   },
+   "generates-apps-from-prompts": {
+    "value": "yes",
+    "quote": "Simply describe your project idea and our architect assistant will help you design the database schema",
+    "source": "https://github.com/scafoldr/scafoldr/blob/f18ca87a0d963e1fa3a64882ab26863255f61c62/README.md"
+   },
+   "edits-by-chatting": {
+    "value": "yes",
+    "quote": "Work with the architect assistant to refine your database schema",
+    "source": "https://github.com/scafoldr/scafoldr/blob/f18ca87a0d963e1fa3a64882ab26863255f61c62/README.md"
+   },
+   "live-preview": {
+    "value": "yes",
+    "quote": "Live preview of generated code",
+    "source": "https://github.com/scafoldr/scafoldr/blob/f18ca87a0d963e1fa3a64882ab26863255f61c62/README.md"
+   },
+   "downloads-source-code": {
+    "value": "yes",
+    "quote": "Download complete projects as ZIP files",
+    "source": "https://github.com/scafoldr/scafoldr/blob/f18ca87a0d963e1fa3a64882ab26863255f61c62/README.md"
+   },
+   "database-schema-designer": {
+    "value": "yes",
+    "quote": "Chat with our architect to design your database schema",
+    "source": "https://github.com/scafoldr/scafoldr/blob/f18ca87a0d963e1fa3a64882ab26863255f61c62/README.md"
+   },
+   "backend-code-generation": {
+    "value": "yes",
+    "quote": "Our templating engine converts your DBML schema into clean backend code",
+    "source": "https://github.com/scafoldr/scafoldr/blob/f18ca87a0d963e1fa3a64882ab26863255f61c62/README.md"
+   },
+   "authentication-for-built-apps": {
+    "value": "yes",
+    "quote": "Authentication and authorization setup",
+    "source": "https://github.com/scafoldr/scafoldr/blob/f18ca87a0d963e1fa3a64882ab26863255f61c62/README.md"
+   },
+   "docker-setup": {
+    "value": "yes",
+    "quote": "#### With Docker (recommended)",
+    "source": "https://github.com/scafoldr/scafoldr/blob/f18ca87a0d963e1fa3a64882ab26863255f61c62/README.md"
+   },
+   "hosted-web-version": {
+    "value": "yes",
+    "quote": "### Web Interface 1. Visit [scafoldr.com]",
+    "source": "https://github.com/scafoldr/scafoldr/blob/f18ca87a0d963e1fa3a64882ab26863255f61c62/README.md"
+   }
+  },
+  "mlejva/oss-v0": {
+   "runs-on-your-computer": {
+    "value": "yes",
+    "quote": "Open [http://localhost:3000] with your browser to see the result.",
+    "source": "https://github.com/mlejva/oss-v0/blob/41dc112aac01b27b45d531a2046745cca875aff4/README.md"
+   }
+  },
+  "lokeswaran-aj/notv0.dev": {
+   "runs-on-your-computer": {
+    "value": "yes",
+    "quote": "Open [http://localhost:3000] to see the application.",
+    "source": "https://github.com/lokeswaran-aj/notv0.dev/blob/76b8de7ae0b95a520134675c3f6dafb3c74b203d/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "git clone https://github.com/lokeswaran-aj/notv0.dev.git",
+    "source": "https://github.com/lokeswaran-aj/notv0.dev/blob/76b8de7ae0b95a520134675c3f6dafb3c74b203d/README.md"
+   },
+   "bring-your-own-api-key": {
+    "value": "yes",
+    "quote": "Get your API key from [Anthropic Console]",
+    "source": "https://github.com/lokeswaran-aj/notv0.dev/blob/76b8de7ae0b95a520134675c3f6dafb3c74b203d/README.md"
+   },
+   "claude-models": {
+    "value": "yes",
+    "quote": "Interactive conversations with Claude 3.7 Sonnet",
+    "source": "https://github.com/lokeswaran-aj/notv0.dev/blob/76b8de7ae0b95a520134675c3f6dafb3c74b203d/README.md"
+   },
+   "generates-apps-from-prompts": {
+    "value": "yes",
+    "quote": "Create full-stack Next.js applications through natural language conversations powered by Claude AI.",
+    "source": "https://github.com/lokeswaran-aj/notv0.dev/blob/76b8de7ae0b95a520134675c3f6dafb3c74b203d/README.md"
+   },
+   "edits-by-chatting": {
+    "value": "yes",
+    "quote": "Chat**: Engage with Claude AI to build applications, ask questions, or get coding help",
+    "source": "https://github.com/lokeswaran-aj/notv0.dev/blob/76b8de7ae0b95a520134675c3f6dafb3c74b203d/README.md"
+   },
+   "live-preview": {
+    "value": "yes",
+    "quote": "Preview your application in real-time with E2B",
+    "source": "https://github.com/lokeswaran-aj/notv0.dev/blob/76b8de7ae0b95a520134675c3f6dafb3c74b203d/README.md"
+   },
+   "sandboxed-code-execution": {
+    "value": "yes",
+    "quote": "Preview your application in real-time with E2B",
+    "source": "https://github.com/lokeswaran-aj/notv0.dev/blob/76b8de7ae0b95a520134675c3f6dafb3c74b203d/README.md"
+   },
+   "built-in-code-editor": {
+    "value": "yes",
+    "quote": "In-browser code editing with syntax highlighting",
+    "source": "https://github.com/lokeswaran-aj/notv0.dev/blob/76b8de7ae0b95a520134675c3f6dafb3c74b203d/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "Secure login with Google using Supabase Auth",
+    "source": "https://github.com/lokeswaran-aj/notv0.dev/blob/76b8de7ae0b95a520134675c3f6dafb3c74b203d/README.md"
+   },
+   "version-history": {
+    "value": "no",
+    "quote": "**Version Control**: Git integration and project versioning",
+    "source": "https://github.com/lokeswaran-aj/notv0.dev/blob/76b8de7ae0b95a520134675c3f6dafb3c74b203d/README.md",
+    "second_check": true
+   },
+   "app-publishing": {
+    "value": "no",
+    "quote": "**Deployment**: One-click deployment to various platforms",
+    "source": "https://github.com/lokeswaran-aj/notv0.dev/blob/76b8de7ae0b95a520134675c3f6dafb3c74b203d/README.md",
+    "second_check": true
+   }
+  },
+  "raunak-wtf/curator-oss": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "is a self-hostable prompt-to-app platform.",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "bring-your-own-api-key": {
+    "value": "yes",
+    "quote": "Configurable model endpoint, API key, and tool-calling coding model",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "Bring any OpenAI-compatible model (OpenAI, Anthropic, Gemini, OpenRouter, DeepSeek, local vLLM)",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "local-ai-models": {
+    "value": "yes",
+    "quote": "OpenRouter, DeepSeek, local vLLM) & self-host on a single VM",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "generates-apps-from-prompts": {
+    "value": "yes",
+    "quote": "Turn a prompt into an editable full-stack app with live previews",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "edits-by-chatting": {
+    "value": "yes",
+    "quote": "then refine it in a workspace with chat, source files, terminal output",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "live-preview": {
+    "value": "yes",
+    "quote": "a workspace with chat, source files, terminal output, a live preview, and visual editing.",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "imports-existing-code": {
+    "value": "yes",
+    "quote": "Repository import, synchronization, branches, commits, and pull requests",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "downloads-source-code": {
+    "value": "yes",
+    "quote": "live editor, `.tar.gz` clean export",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "github-sync": {
+    "value": "yes",
+    "quote": "Two-way GitHub sync and source export",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "version-history": {
+    "value": "yes",
+    "quote": "Every build turn snapshots touched file paths, line additions/deletions, unified/split diffs",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "Bring any OpenAI-compatible model (OpenAI, Anthropic, Gemini, OpenRouter",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "claude-models": {
+    "value": "yes",
+    "quote": "Bring any OpenAI-compatible model (OpenAI, Anthropic, Gemini, OpenRouter",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "gemini-models": {
+    "value": "yes",
+    "quote": "Bring any OpenAI-compatible model (OpenAI, Anthropic, Gemini, OpenRouter",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "Configurable model endpoint, API key, and tool-calling coding model",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "visual-element-editing": {
+    "value": "yes",
+    "quote": "Point-and-click visual editing and Theme Studio",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "device-size-previews": {
+    "value": "yes",
+    "quote": "HTTPS subdomains, Desktop/Tablet/Phone stage, auto-sleep leases",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "design-system-controls": {
+    "value": "yes",
+    "quote": "direct style/copy/Tailwind edits + live CSS variable **Theme Studio**",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "ui-component-generation": {
+    "value": "yes",
+    "quote": "The agent rebuilds the visible page as editable components",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "built-in-code-editor": {
+    "value": "yes",
+    "quote": "Chat edits, source editor, diffs, and checkpoint restore",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "plans-before-building": {
+    "value": "yes",
+    "quote": "Architectural discovery and read-only inspection that produces structured implementation plans",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "shows-agent-progress": {
+    "value": "yes",
+    "quote": "streams events from an append-only database log.",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "resumes-after-reload": {
+    "value": "yes",
+    "quote": "closing or refreshing the browser does not stop the build",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "image-or-file-attachments": {
+    "value": "yes",
+    "quote": "Drag-and-drop up to 10 files per prompt (PNG, JPEG, WebP, GIF, PDF",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "voice-input": {
+    "value": "yes",
+    "quote": "Built-in browser speech-to-text dictation",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "reusable-custom-instructions": {
+    "value": "yes",
+    "quote": "Personal slash-command skill library (`/skill-name`), Markdown/URL skill import",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "database-for-apps": {
+    "value": "yes",
+    "quote": "opt-in per-project **Neon PostgreSQL**, Drizzle migrations, branches, snapshots & SQL runner",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "backend-code-generation": {
+    "value": "yes",
+    "quote": "Turn a prompt into an editable full-stack app",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "authentication-for-built-apps": {
+    "value": "yes",
+    "quote": "automatic **Better Auth** + Drizzle schema, email and password login",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "app-publishing": {
+    "value": "yes",
+    "quote": "Published app subdomains and custom domains",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "shareable-preview-links": {
+    "value": "yes",
+    "quote": "Email-verified private preview invites (`/auth?key=…`), 24h passcode-protected public previews",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "sandboxed-code-execution": {
+    "value": "yes",
+    "quote": "Customer apps run inside isolated Daytona sandboxes.",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "Sign-in and sessions for people using the Curator builder",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "project-management": {
+    "value": "yes",
+    "quote": "The builder manages project state, identity, provider credentials",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "starter-templates": {
+    "value": "yes",
+    "quote": "Blank Next.js App Router starter with installed dependencies",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   },
+   "automatic-error-checks": {
+    "value": "yes",
+    "quote": "runs `npm run build`, verifies HTTP & console health",
+    "source": "https://github.com/raunak-wtf/curator-oss/blob/0082024e1d83beb80bfda43b282ce8f8f4494a99/README.md"
+   }
+  },
+  "lwakis/purl": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Similar in spirit to Vercel v0 and Lovable, but self-hostable.",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "runs-on-your-computer": {
+    "value": "yes",
+    "quote": "clone the repo and build the same image locally with Docker Compose",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "bring-your-own-api-key": {
+    "value": "yes",
+    "quote": "each provider is enabled by its own `*_API_KEY`.",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "choice-of-ai-providers": {
+    "value": "yes",
+    "quote": "Pick a provider and model from a catalog",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "local-ai-models": {
+    "value": "yes",
+    "quote": "OpenAI-compatible presets (OpenAI, OpenRouter, Groq, DeepSeek, Gemini, Ollama)",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "generates-apps-from-prompts": {
+    "value": "yes",
+    "quote": "Type a prompt, get a complete HTML/CSS/JS page",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "edits-by-chatting": {
+    "value": "yes",
+    "quote": "Purl rewrites the page and the preview updates.",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "live-preview": {
+    "value": "yes",
+    "quote": "streamed live and previewed in a sandboxed iframe",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "downloads-source-code": {
+    "value": "yes",
+    "quote": "Live preview, syntax-highlighted source, copy and download.",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "version-history": {
+    "value": "yes",
+    "quote": "Projects keep a version history you can roll back",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "OpenAI-compatible presets (OpenAI, OpenRouter, Groq, DeepSeek, Gemini, Ollama)",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "claude-models": {
+    "value": "yes",
+    "quote": "Multi-provider: OpenAI-compatible presets (OpenAI, OpenRouter, Groq, DeepSeek, Gemini, Ollama) + Anthropic",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "gemini-models": {
+    "value": "yes",
+    "quote": "OpenAI-compatible presets (OpenAI, OpenRouter, Groq, DeepSeek, Gemini, Ollama)",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "groq-models": {
+    "value": "yes",
+    "quote": "OpenAI-compatible presets (OpenAI, OpenRouter, Groq, DeepSeek, Gemini, Ollama)",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "custom-model-endpoints": {
+    "value": "yes",
+    "quote": "Override provider base URL (required for `custom`)",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "model-picker": {
+    "value": "yes",
+    "quote": "Pick a provider and model from a catalog",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "provider-connection-test": {
+    "value": "yes",
+    "quote": "Test the connection right from the picker",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "visual-element-editing": {
+    "value": "yes",
+    "quote": "or click an element in the preview to iterate on it.",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "plans-before-building": {
+    "value": "yes",
+    "quote": "ask for a plan before code",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "shows-agent-progress": {
+    "value": "yes",
+    "quote": "streams the generation to the browser over Server-Sent Events",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "image-or-file-attachments": {
+    "value": "yes",
+    "quote": "attach up to 8 images (5 MB each)",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "docker-setup": {
+    "value": "yes",
+    "quote": "Purl runs as a single all-in-one container",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "On Windows, use PowerShell or Git Bash (both handle these commands as-is)",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "demo-mode-without-ai-key": {
+    "value": "yes",
+    "quote": "With no LLM provider keys configured, Purl still works end to end.",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "sandboxed-code-execution": {
+    "value": "yes",
+    "quote": "renders it in a sandboxed iframe",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "local-data-storage": {
+    "value": "yes",
+    "quote": "with SQLite persisted in a volume at `/app/data`.",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "project-management": {
+    "value": "yes",
+    "quote": "duplicate a project, or branch a new one from any snapshot.",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "starter-templates": {
+    "value": "yes",
+    "quote": "A page-type recipe (landing, dashboard, auth, pricing, ecommerce, editorial) gives the model a proven section architecture",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "Interactive docs are served at `/docs` when the backend is running",
+    "source": "https://github.com/lwakis/purl/blob/36f6e7aa24607f8c0b20bcd198c394be6555d17e/README.md"
+   }
+  }
+ }
+}

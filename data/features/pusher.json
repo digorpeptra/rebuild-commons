@@ -1,0 +1,1364 @@
+{
+ "software": "Pusher",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "speaks-pusher-protocol",
+   "name": "Speaks Pusher protocol",
+   "group": "Pusher fit"
+  },
+  {
+   "id": "works-with-pusher-libraries",
+   "name": "Works with Pusher libraries",
+   "group": "Pusher fit"
+  },
+  {
+   "id": "self-hosted",
+   "name": "Self-hosted",
+   "group": "Pusher fit"
+  },
+  {
+   "id": "real-time-messaging",
+   "name": "Real-time messaging",
+   "group": "Channels and users"
+  },
+  {
+   "id": "private-channels",
+   "name": "Private channels",
+   "group": "Channels and users"
+  },
+  {
+   "id": "presence-channels",
+   "name": "Presence channels",
+   "group": "Channels and users"
+  },
+  {
+   "id": "client-events",
+   "name": "Client events",
+   "group": "Channels and users"
+  },
+  {
+   "id": "encrypted-channels",
+   "name": "Encrypted channels",
+   "group": "Channels and users"
+  },
+  {
+   "id": "cache-channels",
+   "name": "Cache channels",
+   "group": "Channels and users"
+  },
+  {
+   "id": "http-publishing-api",
+   "name": "HTTP publishing API",
+   "group": "Messaging and APIs"
+  },
+  {
+   "id": "webhooks",
+   "name": "Webhooks",
+   "group": "Messaging and APIs"
+  },
+  {
+   "id": "user-sign-in",
+   "name": "User sign-in",
+   "group": "Channels and users"
+  },
+  {
+   "id": "channel-state-queries",
+   "name": "Channel state queries",
+   "group": "Messaging and APIs"
+  },
+  {
+   "id": "batch-publishing",
+   "name": "Batch publishing",
+   "group": "Messaging and APIs"
+  },
+  {
+   "id": "official-client-sdks",
+   "name": "Official client SDKs",
+   "group": "Clients and transports"
+  },
+  {
+   "id": "any-backend-language",
+   "name": "Any backend language",
+   "group": "Clients and transports"
+  },
+  {
+   "id": "message-history",
+   "name": "Message history",
+   "group": "Messaging and APIs"
+  },
+  {
+   "id": "missed-message-recovery",
+   "name": "Missed message recovery",
+   "group": "Messaging and APIs"
+  },
+  {
+   "id": "scales-with-redis",
+   "name": "Scales with Redis",
+   "group": "Scaling and storage"
+  },
+  {
+   "id": "runs-as-single-node",
+   "name": "Runs as single node",
+   "group": "Scaling and storage"
+  },
+  {
+   "id": "scales-without-redis",
+   "name": "Scales without Redis",
+   "group": "Scaling and storage"
+  },
+  {
+   "id": "multiple-apps",
+   "name": "Multiple apps",
+   "group": "Scaling and storage"
+  },
+  {
+   "id": "tls-encryption",
+   "name": "TLS encryption",
+   "group": "Security and limits"
+  },
+  {
+   "id": "rate-limiting",
+   "name": "Rate limiting",
+   "group": "Security and limits"
+  },
+  {
+   "id": "origin-restrictions",
+   "name": "Origin restrictions",
+   "group": "Security and limits"
+  },
+  {
+   "id": "overload-protection",
+   "name": "Overload protection",
+   "group": "Security and limits"
+  },
+  {
+   "id": "token-or-proxy-authentication",
+   "name": "Token or proxy authentication",
+   "group": "Security and limits"
+  },
+  {
+   "id": "channel-permission-rules",
+   "name": "Channel permission rules",
+   "group": "Security and limits"
+  },
+  {
+   "id": "private-api-listener",
+   "name": "Private API listener",
+   "group": "Security and limits"
+  },
+  {
+   "id": "web-admin-dashboard",
+   "name": "Web admin dashboard",
+   "group": "Operations"
+  },
+  {
+   "id": "prometheus-metrics",
+   "name": "Prometheus metrics",
+   "group": "Operations"
+  },
+  {
+   "id": "health-check-endpoints",
+   "name": "Health check endpoints",
+   "group": "Operations"
+  },
+  {
+   "id": "graceful-shutdown",
+   "name": "Graceful shutdown",
+   "group": "Operations"
+  },
+  {
+   "id": "docker-image",
+   "name": "Docker image",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "kubernetes-helm-chart",
+   "name": "Kubernetes Helm chart",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "prebuilt-binaries",
+   "name": "Prebuilt binaries",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "https-proxy-setups",
+   "name": "HTTPS proxy setups",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "cloud-platform-guides",
+   "name": "Cloud platform guides",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "systemd-service",
+   "name": "Systemd service",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "configuration-file",
+   "name": "Configuration file",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "environment-or-flag-settings",
+   "name": "Environment or flag settings",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "config-reload-without-restart",
+   "name": "Config reload without restart",
+   "group": "Operations"
+  },
+  {
+   "id": "database-app-storage",
+   "name": "Database app storage",
+   "group": "Scaling and storage"
+  },
+  {
+   "id": "activity-logging",
+   "name": "Activity logging",
+   "group": "Operations"
+  },
+  {
+   "id": "load-testing-tools",
+   "name": "Load testing tools",
+   "group": "Operations"
+  },
+  {
+   "id": "non-websocket-transports",
+   "name": "Non-WebSocket transports",
+   "group": "Clients and transports"
+  },
+  {
+   "id": "multiplexed-channels",
+   "name": "Multiplexed channels",
+   "group": "Clients and transports"
+  },
+  {
+   "id": "binary-protobuf-messages",
+   "name": "Binary Protobuf messages",
+   "group": "Clients and transports"
+  },
+  {
+   "id": "delta-compression",
+   "name": "Delta compression",
+   "group": "Messaging and APIs"
+  },
+  {
+   "id": "push-notifications",
+   "name": "Push notifications",
+   "group": "Messaging and APIs"
+  },
+  {
+   "id": "advanced-subscription-types",
+   "name": "Advanced subscription types",
+   "group": "Channels and users"
+  },
+  {
+   "id": "shared-live-objects",
+   "name": "Shared live objects",
+   "group": "Messaging and APIs"
+  },
+  {
+   "id": "editable-published-messages",
+   "name": "Editable published messages",
+   "group": "Messaging and APIs"
+  },
+  {
+   "id": "tag-filtering",
+   "name": "Tag filtering",
+   "group": "Messaging and APIs"
+  },
+  {
+   "id": "rpc-calls",
+   "name": "RPC calls",
+   "group": "Messaging and APIs"
+  },
+  {
+   "id": "database-or-kafka-ingestion",
+   "name": "Database or Kafka ingestion",
+   "group": "Scaling and storage"
+  },
+  {
+   "id": "ai-agent-tooling",
+   "name": "AI agent tooling",
+   "group": "Clients and transports"
+  },
+  {
+   "id": "embeds-in-existing-app",
+   "name": "Embeds in existing app",
+   "group": "Deployment and setup"
+  },
+  {
+   "id": "ably-protocol-compatibility",
+   "name": "Ably protocol compatibility",
+   "group": "Pusher fit"
+  }
+ ],
+ "answers": {
+  "centrifugal/centrifugo": {
+   "real-time-messaging": {
+    "value": "yes",
+    "quote": "Centrifugo is an open-source scalable real-time messaging server.",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "http-publishing-api": {
+    "value": "yes",
+    "quote": "Simple HTTP and GRPC server API to communicate with Centrifugo from the app backend",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "official-client-sdks": {
+    "value": "yes",
+    "quote": "Official SDKs wrap Centrifugo's bidirectional protocol and handle reconnects, subscription state, message recovery",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "any-backend-language": {
+    "value": "yes",
+    "quote": "can be used to build chat apps, live comments, multiplayer games",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "message-history": {
+    "value": "yes",
+    "quote": "Hot message history in channels, with automatic message recovery upon reconnect",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "missed-message-recovery": {
+    "value": "yes",
+    "quote": "Hot message history in channels, with automatic message recovery upon reconnect",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "cache-channels": {
+    "value": "yes",
+    "quote": "cache recovery mode (deliver latest publication immediately upon subscription)",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "scales-with-redis": {
+    "value": "yes",
+    "quote": "Built-in scalability with Redis (or Redis Cluster, or Redis-compatible storage",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "scales-without-redis": {
+    "value": "yes",
+    "quote": "Redis-compatible storage – ex. AWS Elasticache, Valkey, KeyDB, DragonflyDB, etc), PostgreSQL or Nats.",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "token-or-proxy-authentication": {
+    "value": "yes",
+    "quote": "Flexible connection authentication mechanisms: JWT and proxy-like (via request from Centrifugo to the backend)",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "channel-permission-rules": {
+    "value": "yes",
+    "quote": "Various channel permission strategies, channel namespace concept",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "web-admin-dashboard": {
+    "value": "yes",
+    "quote": "Beautiful embedded admin web UI",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "Great observability with lots of Prometheus metrics exposed and official Grafana dashboard",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "docker-image": {
+    "value": "yes",
+    "quote": "docker run -it --rm -p 8000:8000 centrifugo/centrifugo:latest centrifugo",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "prebuilt-binaries": {
+    "value": "yes",
+    "quote": "For native binaries, Homebrew, packages, and production configuration see the [installation instructions]",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "environment-or-flag-settings": {
+    "value": "yes",
+    "quote": "--client.insecure --admin.enabled --admin.insecure",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "non-websocket-transports": {
+    "value": "yes",
+    "quote": "WebSocket, HTTP-streaming, Server-Sent Events, GRPC, WebTransport (experimental)",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "multiplexed-channels": {
+    "value": "yes",
+    "quote": "Channel subscription multiplexing over a single connection",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "binary-protobuf-messages": {
+    "value": "yes",
+    "quote": "JSON and binary Protobuf message transfer, with optimized serialization and built-in batching",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "delta-compression": {
+    "value": "yes",
+    "quote": "Delta compression in channels based on Fossil algorithm",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "presence-channels": {
+    "value": "yes",
+    "quote": "Online channel presence information, with join/leave notifications",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "advanced-subscription-types": {
+    "value": "yes",
+    "quote": "Rich subscription model: stream (client-side and server-side), map, shared poll, and proxy subscription streams",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "rpc-calls": {
+    "value": "yes",
+    "quote": "A way to send RPC calls to the backend over the real-time connection",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   },
+   "database-or-kafka-ingestion": {
+    "value": "yes",
+    "quote": "Asynchronous PostgreSQL and Kafka consumers to support transactional outbox and CDC patterns",
+    "source": "https://github.com/centrifugal/centrifugo/blob/1a485747451360087046ddb7044aad77c38bc8c5/README.md"
+   }
+  },
+  "sockudo/sockudo": {
+   "speaks-pusher-protocol": {
+    "value": "yes",
+    "quote": "Protocol V1 is a strict Pusher compatibility target",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "works-with-pusher-libraries": {
+    "value": "yes",
+    "quote": "point `pusher-js` or Laravel Echo at Sockudo and keep channel auth and signed HTTP publishing.",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Self-hosted in Rust.",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "real-time-messaging": {
+    "value": "yes",
+    "quote": "Your backend publishes once over the signed HTTP API. The adapter fans the event out",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "private-channels": {
+    "value": "yes",
+    "quote": "[authentication] for private and presence channels.",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "presence-channels": {
+    "value": "yes",
+    "quote": "[authentication] for private and presence channels.",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "http-publishing-api": {
+    "value": "yes",
+    "quote": "Your backend publishes once over the signed HTTP API.",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "Prometheus metrics, webhooks, rate limits, readiness probes,",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "user-sign-in": {
+    "value": "yes",
+    "quote": "Server SDKs publish events, sign private and presence channel auth, authenticate users, validate webhooks",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "channel-state-queries": {
+    "value": "yes",
+    "quote": "authenticate users, validate webhooks, query channel state",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "official-client-sdks": {
+    "value": "yes",
+    "quote": "6 realtime clients and 10 server SDKs, plus the AI Transport SDK",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "message-history": {
+    "value": "yes",
+    "quote": "recovery and rewind, durable history, LiveObjects, mutable messages",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "missed-message-recovery": {
+    "value": "yes",
+    "quote": "Protocol V2 clients that drop out resume from the hot replay buffer or durable history.",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "scales-with-redis": {
+    "value": "yes",
+    "quote": "Fan out across nodes through Redis, Redis Cluster, NATS, Kafka,",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "scales-without-redis": {
+    "value": "yes",
+    "quote": "Fan out across nodes through Redis, Redis Cluster, NATS, Kafka, RabbitMQ, Pulsar, Google Pub/Sub",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "runs-as-single-node": {
+    "value": "yes",
+    "quote": "A minimal single-node shape:",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "multiple-apps": {
+    "value": "yes",
+    "quote": "with app records in MySQL, PostgreSQL, DynamoDB, ScyllaDB or SurrealDB.",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "rate-limiting": {
+    "value": "yes",
+    "quote": "Prometheus metrics, webhooks, rate limits, readiness probes,",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "web-admin-dashboard": {
+    "value": "yes",
+    "quote": "graceful drains, a Helm chart and an operator dashboard.",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "Prometheus metrics, webhooks, rate limits, readiness probes,",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "health-check-endpoints": {
+    "value": "yes",
+    "quote": "Prometheus metrics, webhooks, rate limits, readiness probes,",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "graceful-shutdown": {
+    "value": "yes",
+    "quote": "readiness probes, graceful drains, a Helm chart",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "docker-image": {
+    "value": "yes",
+    "quote": "docker run -p 6001:6001 ghcr.io/sockudo/sockudo:latest",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "kubernetes-helm-chart": {
+    "value": "yes",
+    "quote": "helm install sockudo oci://ghcr.io/sockudo/charts/sockudo --version 5.3.0",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "prebuilt-binaries": {
+    "value": "yes",
+    "quote": "**Linux binary.** x86_64 or ARM64, GNU libc or musl, SHA-256 verified",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "configuration-file": {
+    "value": "yes",
+    "quote": "Sockudo reads TOML and falls back to JSON",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "environment-or-flag-settings": {
+    "value": "yes",
+    "quote": "most settings can be overridden with environment variables.",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "database-app-storage": {
+    "value": "yes",
+    "quote": "with app records in MySQL, PostgreSQL, DynamoDB, ScyllaDB or SurrealDB.",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "delta-compression": {
+    "value": "yes",
+    "quote": "annotations, tag filtering and delta compression",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "push-notifications": {
+    "value": "yes",
+    "quote": "| `push` | Push notification runtime and HTTP APIs |",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "shared-live-objects": {
+    "value": "yes",
+    "quote": "| [LiveObjects] | Not available | Shared maps and counters |",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "editable-published-messages": {
+    "value": "yes",
+    "quote": "publish events, mutate versioned messages, manage push",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "tag-filtering": {
+    "value": "yes",
+    "quote": "| `tag-filtering` | Server-side tag filtering |",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "ai-agent-tooling": {
+    "value": "yes",
+    "quote": "Sockudo exposes a Model Context Protocol server so agents can inspect channels",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md"
+   },
+   "ably-protocol-compatibility": {
+    "value": "partial",
+    "quote": "REST and WebSocket are supported. Realtime fallback transports such as Comet are unavailable.",
+    "source": "https://github.com/sockudo/sockudo/blob/5e7babd81e7606c7e29d9b17d31555bb38df961f/README.md",
+    "second_check": true
+   }
+  },
+  "sony/micro-notifier": {
+   "works-with-pusher-libraries": {
+    "value": "yes",
+    "quote": "The protocol is a subset of Pusher, so you can use Pusher's client libraries.",
+    "source": "https://github.com/sony/micro-notifier/blob/c5941c8d6938776f9a0985f839cbef2ca15ead99/README.md"
+   },
+   "real-time-messaging": {
+    "value": "yes",
+    "quote": "You can push events to multiple Web browsers via WebSocket.",
+    "source": "https://github.com/sony/micro-notifier/blob/c5941c8d6938776f9a0985f839cbef2ca15ead99/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "You have to run Redis server and a load balancer on your own.",
+    "source": "https://github.com/sony/micro-notifier/blob/c5941c8d6938776f9a0985f839cbef2ca15ead99/README.md"
+   },
+   "http-publishing-api": {
+    "value": "yes",
+    "quote": "When initializing `pusher.Client`, pass the application name as `AppID` and the key as `Key`.",
+    "source": "https://github.com/sony/micro-notifier/blob/c5941c8d6938776f9a0985f839cbef2ca15ead99/README.md"
+   },
+   "scales-with-redis": {
+    "value": "yes",
+    "quote": "With this mode, notifiers communicate each other via Redis server.",
+    "source": "https://github.com/sony/micro-notifier/blob/c5941c8d6938776f9a0985f839cbef2ca15ead99/README.md"
+   },
+   "runs-as-single-node": {
+    "value": "yes",
+    "quote": "In the standalone mode, you just run a single notifier process",
+    "source": "https://github.com/sony/micro-notifier/blob/c5941c8d6938776f9a0985f839cbef2ca15ead99/README.md"
+   },
+   "multiple-apps": {
+    "value": "yes",
+    "quote": "`applications`: An array of application definitions.",
+    "source": "https://github.com/sony/micro-notifier/blob/c5941c8d6938776f9a0985f839cbef2ca15ead99/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "If `certificate` and `private-key` are given, the server serves with TLS.",
+    "source": "https://github.com/sony/micro-notifier/blob/c5941c8d6938776f9a0985f839cbef2ca15ead99/README.md"
+   },
+   "configuration-file": {
+    "value": "yes",
+    "quote": "MicroNotifier's configuration file is in JSON",
+    "source": "https://github.com/sony/micro-notifier/blob/c5941c8d6938776f9a0985f839cbef2ca15ead99/README.md"
+   },
+   "speaks-pusher-protocol": {
+    "value": "partial",
+    "quote": "The protocol is a subset of Pusher, so you can use Pusher's client libraries.",
+    "source": "https://github.com/sony/micro-notifier/blob/c5941c8d6938776f9a0985f839cbef2ca15ead99/README.md",
+    "second_check": true
+   }
+  },
+  "danbeaulieu/PushPlay2S": {
+   "works-with-pusher-libraries": {
+    "value": "yes",
+    "quote": "It is compatible with the MIT licensed pusher javascript library.",
+    "source": "https://github.com/danbeaulieu/PushPlay2S/blob/fe5fbf1477a88194ee0654fedadf95ede291b325/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "use this application as a sandboxed piece of your infrastructure",
+    "source": "https://github.com/danbeaulieu/PushPlay2S/blob/fe5fbf1477a88194ee0654fedadf95ede291b325/README.md"
+   },
+   "real-time-messaging": {
+    "value": "yes",
+    "quote": "deploy both your existing web application and real time messaging support",
+    "source": "https://github.com/danbeaulieu/PushPlay2S/blob/fe5fbf1477a88194ee0654fedadf95ede291b325/README.md"
+   },
+   "embeds-in-existing-app": {
+    "value": "yes",
+    "quote": "You can also embed this project inside an existing Play! 2.0 as a module",
+    "source": "https://github.com/danbeaulieu/PushPlay2S/blob/fe5fbf1477a88194ee0654fedadf95ede291b325/README.md"
+   },
+   "webhooks": {
+    "value": "no",
+    "quote": "Add webhooks support",
+    "source": "https://github.com/danbeaulieu/PushPlay2S/blob/fe5fbf1477a88194ee0654fedadf95ede291b325/README.md",
+    "second_check": true
+   },
+   "scales-without-redis": {
+    "value": "no",
+    "quote": "Add hazelcast/0mq support instead of Redis",
+    "source": "https://github.com/danbeaulieu/PushPlay2S/blob/fe5fbf1477a88194ee0654fedadf95ede291b325/README.md",
+    "second_check": true
+   },
+   "configuration-file": {
+    "value": "partial",
+    "quote": "They currently don't mean anything, but are required and will be meaningful in the future",
+    "source": "https://github.com/danbeaulieu/PushPlay2S/blob/fe5fbf1477a88194ee0654fedadf95ede291b325/README.md",
+    "second_check": true
+   }
+  },
+  "ferdiunal/soketi.rs": {
+   "speaks-pusher-protocol": {
+    "value": "yes",
+    "quote": "Rust ile yazılmış, yüksek performanslı, Pusher uyumlu WebSocket sunucusu.",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "works-with-pusher-libraries": {
+    "value": "yes",
+    "quote": "Pusher istemci kütüphaneleriyle %100 uyumlu",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Docker Hub'dan en son imajı çekin ve çalıştırın",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "real-time-messaging": {
+    "value": "yes",
+    "quote": "public, private ve presence kanalları desteğiyle gerçek zamanlı mesajlaşma yetenekleri sağlar",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "private-channels": {
+    "value": "yes",
+    "quote": "Private ve presence kanalları için yerleşik destek",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "presence-channels": {
+    "value": "yes",
+    "quote": "Gerçek zamanlı kullanıcı takibi ve üye listeleri",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "client-events": {
+    "value": "yes",
+    "quote": "Doğrudan istemciden istemciye mesajlaşma",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "http-publishing-api": {
+    "value": "yes",
+    "quote": "Olay tetikleme için REST API",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "HTTP callback'leri ile olay bildirimleri",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "channel-state-queries": {
+    "value": "yes",
+    "quote": "GET /apps/{app_id}/channels/{channel_name}",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "scales-with-redis": {
+    "value": "yes",
+    "quote": "Çoklu sunucu dağıtımları için Redis adaptörü",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "runs-as-single-node": {
+    "value": "yes",
+    "quote": "**Redis** (opsiyonel, kümeleme için)",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "scales-without-redis": {
+    "value": "yes",
+    "quote": "NATS mesajlaşma entegrasyonu",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "multiple-apps": {
+    "value": "yes",
+    "quote": "uygulama listesi korumalı Cloudflare Durable Object içinde saklanır",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "SSL/TLS yapılandırması",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "rate-limiting": {
+    "value": "yes",
+    "quote": "Uygulama başına yapılandırılabilir hız limitleri",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "İzleme için Prometheus metrikleri",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "health-check-endpoints": {
+    "value": "yes",
+    "quote": "Otomatik kurtarma için health check'leri kullanın",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "docker-image": {
+    "value": "yes",
+    "quote": "Production-ready Docker imajları",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "https-proxy-setups": {
+    "value": "yes",
+    "quote": "Caddy reverse proxy ile (otomatik HTTPS)",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "cloud-platform-guides": {
+    "value": "yes",
+    "quote": "Cloudflare Containers üzerinde dağıtım",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "configuration-file": {
+    "value": "yes",
+    "quote": "Yapılandırma dosyasını belirtmek için `--config-file` parametresini kullanın.",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "environment-or-flag-settings": {
+    "value": "yes",
+    "quote": "Ortam değişkenleri ile yapılandırma rehberi",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   },
+   "database-app-storage": {
+    "value": "yes",
+    "quote": "MySQL, PostgreSQL, DynamoDB desteği",
+    "source": "https://github.com/ferdiunal/soketi.rs/blob/a9b917e2a7b98f63469180b1722e0fe8fe1d7cce/README.md"
+   }
+  },
+  "rushsocket/rushsocket": {
+   "speaks-pusher-protocol": {
+    "value": "yes",
+    "quote": "Connect Pusher Channels protocol v7 clients",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "works-with-pusher-libraries": {
+    "value": "yes",
+    "quote": "Connect Pusher Channels protocol v7 clients, publish events through a signed HTTP API",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "**RushSocket** is a self-hosted WebSocket server written in Rust.",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "real-time-messaging": {
+    "value": "yes",
+    "quote": "**Realtime delivery** with public, private, presence, encrypted-private and cache channels",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "private-channels": {
+    "value": "yes",
+    "quote": "with public, private, presence, encrypted-private and cache channels",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "presence-channels": {
+    "value": "yes",
+    "quote": "Maximum unique users in a presence channel",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "client-events": {
+    "value": "yes",
+    "quote": "cache channels, client events and user sign-in",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "encrypted-channels": {
+    "value": "yes",
+    "quote": "presence, encrypted-private and cache channels",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "cache-channels": {
+    "value": "yes",
+    "quote": "Enable cache channel replay for new subscribers",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "http-publishing-api": {
+    "value": "yes",
+    "quote": "publish events through a signed HTTP API",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "connection counts, user termination and signed webhooks",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "user-sign-in": {
+    "value": "yes",
+    "quote": "client events and user sign-in",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "channel-state-queries": {
+    "value": "yes",
+    "quote": "signed single and batch events, connection counts, user termination",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "batch-publishing": {
+    "value": "yes",
+    "quote": "signed single and batch events",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "scales-with-redis": {
+    "value": "yes",
+    "quote": "Redis for cross-node delivery, presence and connection quotas",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "runs-as-single-node": {
+    "value": "yes",
+    "quote": "**Single-node or clustered operation** with in-memory state by default",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "multiple-apps": {
+    "value": "yes",
+    "quote": "Each app needs a unique `id`, a unique `key` and a nonblank `secret`.",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "Enable TLS on the main and optional private listeners.",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "rate-limiting": {
+    "value": "yes",
+    "quote": "Connection cap and per-second rate limits",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "origin-restrictions": {
+    "value": "yes",
+    "quote": "To restrict WebSocket origins, use [\"https://app.example.com\"]",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "overload-protection": {
+    "value": "yes",
+    "quote": "per-app limits, slow-consumer protection, health checks",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "private-api-listener": {
+    "value": "yes",
+    "quote": "Optional private IP and port for REST and health checks.",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "health-check-endpoints": {
+    "value": "yes",
+    "quote": "Independent IP address for `/stats` and `/health`.",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "graceful-shutdown": {
+    "value": "yes",
+    "quote": "systemd readiness and graceful shutdown",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "prebuilt-binaries": {
+    "value": "yes",
+    "quote": "provides Linux archives for [x86_64] and [ARM64]",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "systemd-service": {
+    "value": "yes",
+    "quote": "The service uses `Type=notify` and starts RushSocket with",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "configuration-file": {
+    "value": "yes",
+    "quote": "For production, use a configuration file with unique credentials.",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   },
+   "activity-logging": {
+    "value": "yes",
+    "quote": "Enable verbose debug logging",
+    "source": "https://github.com/rushsocket/rushsocket/blob/83680fc21bfb736a0f86e47f5073b05b121f810e/README.md"
+   }
+  },
+  "anilkumarthakur60/rust-socket": {
+   "speaks-pusher-protocol": {
+    "value": "yes",
+    "quote": "A production-ready WebSocket server that speaks the Pusher protocol",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "works-with-pusher-libraries": {
+    "value": "yes",
+    "quote": "every existing Pusher-compatible client SDK",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Self-hosting Pusher-compatible real-time messaging behind your existing app",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "real-time-messaging": {
+    "value": "yes",
+    "quote": "`rust-socket` is a real-time messaging server.",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "private-channels": {
+    "value": "yes",
+    "quote": "Subscribe / unsubscribe to public, private, presence, and encrypted channels.",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "presence-channels": {
+    "value": "yes",
+    "quote": "Presence channels with member tracking (one member per user, however many tabs)",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "client-events": {
+    "value": "yes",
+    "quote": "Client events (`client-*`) relayed to the other subscribers of private/presence channels",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "encrypted-channels": {
+    "value": "yes",
+    "quote": "Subscribe / unsubscribe to public, private, presence, and encrypted channels.",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "cache-channels": {
+    "value": "yes",
+    "quote": "new subscribers get the last event immediately, or `pusher:cache_miss`.",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "http-publishing-api": {
+    "value": "yes",
+    "quote": "Single publish at `POST /apps/{id}/events`",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "**Webhook fan-out** — bounded per-destination queues + retries",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "user-sign-in": {
+    "value": "yes",
+    "quote": "**User authentication** (`pusher:signin`): send an event to every connection of a user",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "channel-state-queries": {
+    "value": "yes",
+    "quote": "Channel introspection at `GET /apps/{id}/channels`",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "batch-publishing": {
+    "value": "yes",
+    "quote": "Batch publish at `POST /apps/{id}/batch_events` (up to 10 events, validated as a whole).",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "runs-as-single-node": {
+    "value": "yes",
+    "quote": "It runs as a single instance: no Redis, no database.",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "multiple-apps": {
+    "value": "yes",
+    "quote": "**Multi-tenant by design.** Each application lives in its own `apps.d/*.json` file",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "rate-limiting": {
+    "value": "yes",
+    "quote": "**Per-connection rate limiting** — token bucket on inbound frames, configurable per second.",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "overload-protection": {
+    "value": "yes",
+    "quote": "**Load shedding** — process-wide `max_total_connections` cap with structured rejection logs",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "channel-permission-rules": {
+    "value": "yes",
+    "quote": "pin which channel names this app is allowed to publish or subscribe to (glob patterns)",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "web-admin-dashboard": {
+    "value": "yes",
+    "quote": "**Admin dashboard** at `/dashboard`",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "**Prometheus** at `/metrics`",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "health-check-endpoints": {
+    "value": "yes",
+    "quote": "Same posture as `/health`",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "graceful-shutdown": {
+    "value": "yes",
+    "quote": "**Graceful shutdown** — `SIGTERM` triggers a coordinated drain.",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "docker-image": {
+    "value": "yes",
+    "quote": "Distroless runtime image at ~25 MB total",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "https-proxy-setups": {
+    "value": "yes",
+    "quote": "Docker Compose + Caddy with automatic HTTPS, or systemd + nginx",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "systemd-service": {
+    "value": "yes",
+    "quote": "Docker Compose + Caddy with automatic HTTPS, or systemd + nginx",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "configuration-file": {
+    "value": "yes",
+    "quote": "re-reads `config.json` + `apps.d/` and applies the diff",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "environment-or-flag-settings": {
+    "value": "yes",
+    "quote": "GitOps: `config.json` + `apps.d/*.json`, env vars, secret backends",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "config-reload-without-restart": {
+    "value": "yes",
+    "quote": "**`SIGHUP` hot reload** — re-reads `config.json` + `apps.d/` and applies the diff.",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "activity-logging": {
+    "value": "yes",
+    "quote": "every connect / subscribe / unsubscribe / publish / disconnect emits a structured `tracing::info!` event",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "load-testing-tools": {
+    "value": "yes",
+    "quote": "**Load tester** ships in the repo (`examples/bench.rs`, plus a k6 script)",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "non-websocket-transports": {
+    "value": "yes",
+    "quote": "Server-Sent Events (`/sse/{key}/{channel}`) as a one-way alternative to WebSocket",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md"
+   },
+   "scales-with-redis": {
+    "value": "no",
+    "quote": "It runs as a single instance: no Redis, no database.",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md",
+    "second_check": true
+   },
+   "scales-without-redis": {
+    "value": "no",
+    "quote": "Soketi and Reverb can spread one app over several servers through Redis; rust-socket runs as one instance.",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md",
+    "second_check": true
+   },
+   "database-app-storage": {
+    "value": "no",
+    "quote": "It runs as a single instance: no Redis, no database.",
+    "source": "https://github.com/anilkumarthakur60/rust-socket/blob/2b78090e0006660278f66d0a70476b5ec53a2a01/README.md",
+    "second_check": true
+   }
+  },
+  "chokhu-hq/pulse": {
+   "speaks-pusher-protocol": {
+    "value": "yes",
+    "quote": "A Pusher Protocol v7 compatible server for Linux, written in Rust.",
+    "source": "https://github.com/chokhu-hq/pulse/blob/9242248219fc7783882d4716a97a133d97a52110/README.md"
+   },
+   "works-with-pusher-libraries": {
+    "value": "yes",
+    "quote": "allowing you to use any Pusher SDK with your own self-hosted server",
+    "source": "https://github.com/chokhu-hq/pulse/blob/9242248219fc7783882d4716a97a133d97a52110/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "allowing you to use any Pusher SDK with your own self-hosted server",
+    "source": "https://github.com/chokhu-hq/pulse/blob/9242248219fc7783882d4716a97a133d97a52110/README.md"
+   },
+   "client-events": {
+    "value": "yes",
+    "quote": "Allow clients to trigger events prefixed with `client-`",
+    "source": "https://github.com/chokhu-hq/pulse/blob/9242248219fc7783882d4716a97a133d97a52110/README.md"
+   },
+   "http-publishing-api": {
+    "value": "yes",
+    "quote": "await pusher.trigger(\"my-channel\", \"my-event\", message);",
+    "source": "https://github.com/chokhu-hq/pulse/blob/9242248219fc7783882d4716a97a133d97a52110/README.md"
+   },
+   "batch-publishing": {
+    "value": "yes",
+    "quote": "Maximum number of events in a batch trigger",
+    "source": "https://github.com/chokhu-hq/pulse/blob/9242248219fc7783882d4716a97a133d97a52110/README.md"
+   },
+   "multiple-apps": {
+    "value": "yes",
+    "quote": "Each app is an `[[apps]]` table.",
+    "source": "https://github.com/chokhu-hq/pulse/blob/9242248219fc7783882d4716a97a133d97a52110/README.md"
+   },
+   "rate-limiting": {
+    "value": "yes",
+    "quote": "Maximum client events per second (default: 10)",
+    "source": "https://github.com/chokhu-hq/pulse/blob/9242248219fc7783882d4716a97a133d97a52110/README.md"
+   },
+   "origin-restrictions": {
+    "value": "yes",
+    "quote": "CORS allowed origins (`[\"*\"]` for all origins)",
+    "source": "https://github.com/chokhu-hq/pulse/blob/9242248219fc7783882d4716a97a133d97a52110/README.md"
+   },
+   "overload-protection": {
+    "value": "yes",
+    "quote": "Maximum concurrent HTTP connections, not counting upgraded WebSocket connections. Extra connections are closed",
+    "source": "https://github.com/chokhu-hq/pulse/blob/9242248219fc7783882d4716a97a133d97a52110/README.md"
+   },
+   "prebuilt-binaries": {
+    "value": "yes",
+    "quote": "Prebuilt binaries need glibc 2.35 or newer.",
+    "source": "https://github.com/chokhu-hq/pulse/blob/9242248219fc7783882d4716a97a133d97a52110/README.md"
+   },
+   "configuration-file": {
+    "value": "yes",
+    "quote": "An example config in TOML (name this as `config.toml`",
+    "source": "https://github.com/chokhu-hq/pulse/blob/9242248219fc7783882d4716a97a133d97a52110/README.md"
+   },
+   "environment-or-flag-settings": {
+    "value": "yes",
+    "quote": "Port to listen on, overriding the config file",
+    "source": "https://github.com/chokhu-hq/pulse/blob/9242248219fc7783882d4716a97a133d97a52110/README.md"
+   }
+  },
+  "i-rocky/pylon": {
+   "speaks-pusher-protocol": {
+    "value": "yes",
+    "quote": "It speaks the Pusher Channels v7 wire protocol and the Pusher HTTP API",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "works-with-pusher-libraries": {
+    "value": "yes",
+    "quote": "work against it unchanged — you just point them at your Pylon host",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Pylon is a self-hostable, Pusher Channels–compatible realtime WebSocket server",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "real-time-messaging": {
+    "value": "yes",
+    "quote": "Pusher Channels–compatible realtime WebSocket server, written in Rust.",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "private-channels": {
+    "value": "yes",
+    "quote": "public, private, presence, encrypted, and cache channels; client events",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "presence-channels": {
+    "value": "yes",
+    "quote": "**Presence** — member add/remove events, presence rosters, and configurable member/data limits.",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "client-events": {
+    "value": "yes",
+    "quote": "public, private, presence, encrypted, and cache channels; client events",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "encrypted-channels": {
+    "value": "yes",
+    "quote": "public, `private-`, `presence-`, `private-encrypted-`, and all cache variants",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "cache-channels": {
+    "value": "yes",
+    "quote": "public, private, presence, encrypted, and cache channels",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "http-publishing-api": {
+    "value": "yes",
+    "quote": "**REST API** — trigger (single + batch), channel and presence-user queries",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "**Webhooks** — `channel_occupied`/`channel_vacated`, `member_added`/`member_removed`",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "user-sign-in": {
+    "value": "yes",
+    "quote": "private/presence subscription auth, user authentication (signin)",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "channel-state-queries": {
+    "value": "yes",
+    "quote": "trigger (single + batch), channel and presence-user queries",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "batch-publishing": {
+    "value": "yes",
+    "quote": "**REST API** — trigger (single + batch)",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "scales-with-redis": {
+    "value": "yes",
+    "quote": "**Clustering** — horizontal scale-out across nodes via Redis",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "runs-as-single-node": {
+    "value": "yes",
+    "quote": "`local` (single node) or `redis` (clustered)",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "multiple-apps": {
+    "value": "yes",
+    "quote": "# 1. Configure your app(s)",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "tls-encryption": {
+    "value": "yes",
+    "quote": "**TLS** — native `rustls` (serves `wss://` and REST on the same port)",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "rate-limiting": {
+    "value": "yes",
+    "quote": "client-event authorization with per-connection rate limiting",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "overload-protection": {
+    "value": "yes",
+    "quote": "**Overload control** — drop-head queues, CoDel, graduated shedding, and a memory budget",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "**Observability** — Prometheus `/metrics`",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "health-check-endpoints": {
+    "value": "yes",
+    "quote": "plus `/health` (liveness) and `/ready` (readiness)",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "graceful-shutdown": {
+    "value": "yes",
+    "quote": "**Graceful shutdown** — on `SIGTERM`, connections are drained",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "docker-image": {
+    "value": "yes",
+    "quote": "A ready-to-use multi-arch image (`linux/amd64` + `linux/arm64`) is published",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "kubernetes-helm-chart": {
+    "value": "yes",
+    "quote": "**Kubernetes** — a Helm chart.",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "prebuilt-binaries": {
+    "value": "yes",
+    "quote": "Each tagged release attaches Linux binaries for `x86_64` and `aarch64`",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "https-proxy-setups": {
+    "value": "yes",
+    "quote": "**TLS** — reverse-proxy examples for Caddy (automatic HTTPS) and nginx.",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "systemd-service": {
+    "value": "yes",
+    "quote": "**Bare-metal** — a `systemd` unit and `sysctl` tuning",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "configuration-file": {
+    "value": "yes",
+    "quote": "Apps are declared in `apps.json` (see `apps.example.json`).",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "environment-or-flag-settings": {
+    "value": "yes",
+    "quote": "Server behavior is tuned with `PYLON_*` environment variables.",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   },
+   "load-testing-tools": {
+    "value": "yes",
+    "quote": "**Scenario harness** — [`load/`] drives a running server",
+    "source": "https://github.com/i-rocky/pylon/blob/a85a8c03df97537997aaa631dbb205a6ac6b56b9/README.md"
+   }
+  }
+ }
+}

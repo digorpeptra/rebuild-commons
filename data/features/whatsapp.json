@@ -1,0 +1,1810 @@
+{
+ "software": "WhatsApp",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "end-to-end-encryption",
+   "name": "End-to-end encryption",
+   "group": "Privacy"
+  },
+  {
+   "id": "works-without-phone-number",
+   "name": "Works without phone number",
+   "group": "Privacy"
+  },
+  {
+   "id": "works-with-whatsapp-account",
+   "name": "Works with WhatsApp account",
+   "group": "Accounts"
+  },
+  {
+   "id": "android-app",
+   "name": "Android app",
+   "group": "Platforms"
+  },
+  {
+   "id": "ios-app",
+   "name": "iOS app",
+   "group": "Platforms"
+  },
+  {
+   "id": "sends-messages",
+   "name": "Sends messages",
+   "group": "Messaging"
+  },
+  {
+   "id": "group-chats",
+   "name": "Group chats",
+   "group": "Calls and groups"
+  },
+  {
+   "id": "voice-calls",
+   "name": "Voice calls",
+   "group": "Calls and groups"
+  },
+  {
+   "id": "video-calls",
+   "name": "Video calls",
+   "group": "Calls and groups"
+  },
+  {
+   "id": "no-data-collection",
+   "name": "No data collection",
+   "group": "Privacy"
+  },
+  {
+   "id": "protects-message-metadata",
+   "name": "Protects message metadata",
+   "group": "Privacy"
+  },
+  {
+   "id": "no-central-server",
+   "name": "No central server",
+   "group": "Privacy"
+  },
+  {
+   "id": "self-hosted-servers",
+   "name": "Self-hosted servers",
+   "group": "Privacy"
+  },
+  {
+   "id": "sends-files",
+   "name": "Sends files",
+   "group": "Messaging"
+  },
+  {
+   "id": "voice-messages",
+   "name": "Voice messages",
+   "group": "Messaging"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Platforms"
+  },
+  {
+   "id": "windows-support",
+   "name": "Windows support",
+   "group": "Platforms"
+  },
+  {
+   "id": "macos-support",
+   "name": "macOS support",
+   "group": "Platforms"
+  },
+  {
+   "id": "linux-support",
+   "name": "Linux support",
+   "group": "Platforms"
+  },
+  {
+   "id": "web-version",
+   "name": "Web version",
+   "group": "Platforms"
+  },
+  {
+   "id": "notifications",
+   "name": "Notifications",
+   "group": "Interface"
+  },
+  {
+   "id": "message-replies",
+   "name": "Message replies",
+   "group": "Messaging"
+  },
+  {
+   "id": "message-reactions",
+   "name": "Message reactions",
+   "group": "Messaging"
+  },
+  {
+   "id": "edits-or-deletes-messages",
+   "name": "Edits or deletes messages",
+   "group": "Messaging"
+  },
+  {
+   "id": "message-search",
+   "name": "Message search",
+   "group": "Messaging"
+  },
+  {
+   "id": "stores-chats-locally",
+   "name": "Stores chats locally",
+   "group": "Privacy"
+  },
+  {
+   "id": "encrypted-local-storage",
+   "name": "Encrypted local storage",
+   "group": "Privacy"
+  },
+  {
+   "id": "locks-private-chats",
+   "name": "Locks private chats",
+   "group": "Privacy"
+  },
+  {
+   "id": "disappearing-messages",
+   "name": "Disappearing messages",
+   "group": "Privacy"
+  },
+  {
+   "id": "hides-your-activity",
+   "name": "Hides your activity",
+   "group": "Privacy"
+  },
+  {
+   "id": "multiple-accounts",
+   "name": "Multiple accounts",
+   "group": "Accounts"
+  },
+  {
+   "id": "syncs-chat-history",
+   "name": "Syncs chat history",
+   "group": "Accounts"
+  },
+  {
+   "id": "exports-chat-history",
+   "name": "Exports chat history",
+   "group": "Accounts"
+  },
+  {
+   "id": "polls",
+   "name": "Polls",
+   "group": "Messaging"
+  },
+  {
+   "id": "stickers",
+   "name": "Stickers",
+   "group": "Messaging"
+  },
+  {
+   "id": "media-previews",
+   "name": "Media previews",
+   "group": "Messaging"
+  },
+  {
+   "id": "contact-or-location-sharing",
+   "name": "Contact or location sharing",
+   "group": "Messaging"
+  },
+  {
+   "id": "text-formatting",
+   "name": "Text formatting",
+   "group": "Messaging"
+  },
+  {
+   "id": "read-receipts",
+   "name": "Read receipts",
+   "group": "Messaging"
+  },
+  {
+   "id": "organizes-chats",
+   "name": "Organizes chats",
+   "group": "Messaging"
+  },
+  {
+   "id": "scheduled-messages",
+   "name": "Scheduled messages",
+   "group": "Messaging"
+  },
+  {
+   "id": "channels-or-communities",
+   "name": "Channels or communities",
+   "group": "Calls and groups"
+  },
+  {
+   "id": "status-updates",
+   "name": "Status updates",
+   "group": "Calls and groups"
+  },
+  {
+   "id": "call-history",
+   "name": "Call history",
+   "group": "Calls and groups"
+  },
+  {
+   "id": "keeps-deleted-messages",
+   "name": "Keeps deleted messages",
+   "group": "Privacy"
+  },
+  {
+   "id": "message-translation",
+   "name": "Message translation",
+   "group": "Messaging"
+  },
+  {
+   "id": "translated-interface",
+   "name": "Translated interface",
+   "group": "Interface"
+  },
+  {
+   "id": "custom-themes",
+   "name": "Custom themes",
+   "group": "Interface"
+  },
+  {
+   "id": "keyboard-shortcuts",
+   "name": "Keyboard shortcuts",
+   "group": "Interface"
+  },
+  {
+   "id": "clipboard-tools",
+   "name": "Clipboard tools",
+   "group": "Interface"
+  },
+  {
+   "id": "runs-in-background",
+   "name": "Runs in background",
+   "group": "Interface"
+  },
+  {
+   "id": "tablet-layout",
+   "name": "Tablet layout",
+   "group": "Platforms"
+  },
+  {
+   "id": "terminal-client",
+   "name": "Terminal client",
+   "group": "Platforms"
+  },
+  {
+   "id": "no-browser-engine",
+   "name": "No browser engine",
+   "group": "Platforms"
+  },
+  {
+   "id": "self-updates",
+   "name": "Self-updates",
+   "group": "Platforms"
+  },
+  {
+   "id": "reproducible-builds",
+   "name": "Reproducible builds",
+   "group": "Privacy"
+  },
+  {
+   "id": "automation-tools",
+   "name": "Automation tools",
+   "group": "Extensions"
+  },
+  {
+   "id": "plugins",
+   "name": "Plugins",
+   "group": "Extensions"
+  },
+  {
+   "id": "demo-mode",
+   "name": "Demo mode",
+   "group": "Accounts"
+  },
+  {
+   "id": "troubleshooting-tools",
+   "name": "Troubleshooting tools",
+   "group": "Extensions"
+  }
+ ],
+ "answers": {
+  "telegramdesktop/tdesktop": {
+   "desktop-app": {
+    "value": "yes",
+    "quote": "official [Telegram][telegram] messenger desktop client",
+    "source": "https://github.com/telegramdesktop/tdesktop/blob/be80088b699f1e9e3f1a1c1f9cc7302d97978441/README.md"
+   },
+   "windows-support": {
+    "value": "yes",
+    "quote": "[Windows 7 and above (64 bit)]",
+    "source": "https://github.com/telegramdesktop/tdesktop/blob/be80088b699f1e9e3f1a1c1f9cc7302d97978441/README.md"
+   },
+   "macos-support": {
+    "value": "yes",
+    "quote": "[macOS 10.13 and above]",
+    "source": "https://github.com/telegramdesktop/tdesktop/blob/be80088b699f1e9e3f1a1c1f9cc7302d97978441/README.md"
+   },
+   "linux-support": {
+    "value": "yes",
+    "quote": "[Linux static build for 64 bit]",
+    "source": "https://github.com/telegramdesktop/tdesktop/blob/be80088b699f1e9e3f1a1c1f9cc7302d97978441/README.md"
+   }
+  },
+  "signalapp/Signal-Android": {
+   "android-app": {
+    "value": "yes",
+    "quote": "Currently available on the [Play Store] and [signal.org]",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   },
+   "ios-app": {
+    "value": "yes",
+    "quote": "Also available on [iOS] and [Desktop]",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Also available on [iOS] and [Desktop]",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   },
+   "sends-messages": {
+    "value": "yes",
+    "quote": "Send and receive high-fidelity messages",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   },
+   "voice-calls": {
+    "value": "yes",
+    "quote": "participate in HD voice/video calls",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   },
+   "video-calls": {
+    "value": "yes",
+    "quote": "participate in HD voice/video calls",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "Interested in helping translate Signal? Contribute here",
+    "source": "https://github.com/signalapp/Signal-Android/blob/c05596c69b6af86bd7383ff32c30090f6d80d0d2/README.md"
+   }
+  },
+  "simplex-chat/simplex-chat": {
+   "end-to-end-encryption": {
+    "value": "yes",
+    "quote": "Double ratchet end-to-end encryption, with additional encryption layer.",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "works-without-phone-number": {
+    "value": "yes",
+    "quote": "the first messaging platform that has no user identifiers of any kind",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "Mobile apps for Android ([Google Play] , [APK] ) and [iOS]",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "ios-app": {
+    "value": "yes",
+    "quote": "Mobile apps for Android ([Google Play] , [APK] ) and [iOS]",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "sends-messages": {
+    "value": "yes",
+    "quote": "to make a connection and start messaging",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "group-chats": {
+    "value": "yes",
+    "quote": "You can find the groups created by users in [SimpleX Directory]",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "protects-message-metadata": {
+    "value": "yes",
+    "quote": "Protects your messages and metadata - who you talk to and when.",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "no-central-server": {
+    "value": "yes",
+    "quote": "You can use SimpleX with your own servers and still communicate with people",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "self-hosted-servers": {
+    "value": "yes",
+    "quote": "You can use SimpleX with your own servers",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "sends-files": {
+    "value": "yes",
+    "quote": "v5.0 released with videos and files up to 1gb",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "link mobile and desktop apps via quantum resistant protocol",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "windows-support": {
+    "value": "yes",
+    "quote": "Available as a terminal (console) [app / CLI] on Linux, MacOS, Windows.",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "macos-support": {
+    "value": "yes",
+    "quote": "Available as a terminal (console) [app / CLI] on Linux, MacOS, Windows.",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "linux-support": {
+    "value": "yes",
+    "quote": "Available as a terminal (console) [app / CLI] on Linux, MacOS, Windows.",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "terminal-client": {
+    "value": "yes",
+    "quote": "Available as a terminal (console) [app / CLI] on Linux, MacOS, Windows.",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "stores-chats-locally": {
+    "value": "yes",
+    "quote": "SimpleX stores all user data on client devices",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "multiple-accounts": {
+    "value": "yes",
+    "quote": "\"Ask SimpleX Team\" contact (added to each new profile)",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "channels-or-communities": {
+    "value": "yes",
+    "quote": "SimpleX Channels, SimpleX Network Consortium and Community Crowdfunding",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "SimpleX Chat apps, website and documents are translated to many other languages.",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "v5.8 released with IP address protection and chat themes",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   },
+   "automation-tools": {
+    "value": "yes",
+    "quote": "developers who build on SimpleX platform: - chat bots and automations",
+    "source": "https://github.com/simplex-chat/simplex-chat/blob/9e9761b897dde1db7d7c72f0c1891f6a12f1b297/README.md"
+   }
+  },
+  "crmne/zapfast": {
+   "works-with-whatsapp-account": {
+    "value": "yes",
+    "quote": "ZapFast is a WhatsApp client written in Rust",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "sends-messages": {
+    "value": "yes",
+    "quote": "Send formatted text, replies, edits, reactions, forwards, pictures, files",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "sends-files": {
+    "value": "yes",
+    "quote": "forwards, pictures, files, stickers, GIFs, polls, and voice messages",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "voice-messages": {
+    "value": "yes",
+    "quote": "stickers, GIFs, polls, and voice messages.",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "A lightweight WhatsApp app for Linux, macOS, and Windows.",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "windows-support": {
+    "value": "yes",
+    "quote": "A lightweight WhatsApp app for Linux, macOS, and Windows.",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "macos-support": {
+    "value": "yes",
+    "quote": "A lightweight WhatsApp app for Linux, macOS, and Windows.",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "linux-support": {
+    "value": "yes",
+    "quote": "A lightweight WhatsApp app for Linux, macOS, and Windows.",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "Native notifications use Fastframe on Linux, macOS and Windows.",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "message-replies": {
+    "value": "yes",
+    "quote": "Send formatted text, replies, edits, reactions",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "message-reactions": {
+    "value": "yes",
+    "quote": "Send formatted text, replies, edits, reactions",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "edits-or-deletes-messages": {
+    "value": "yes",
+    "quote": "Send formatted text, replies, edits, reactions",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "stores-chats-locally": {
+    "value": "yes",
+    "quote": "Keep your chats in an encrypted archive on this computer",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "encrypted-local-storage": {
+    "value": "yes",
+    "quote": "Keep your chats in an encrypted archive on this computer",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "locks-private-chats": {
+    "value": "yes",
+    "quote": "Hide locked chats behind a code, or the whole window behind an app lock.",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "multiple-accounts": {
+    "value": "yes",
+    "quote": "Link more than one WhatsApp number and switch between them in one window.",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "syncs-chat-history": {
+    "value": "yes",
+    "quote": "Your recent chats arrive from the phone. Older messages follow as you",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "exports-chat-history": {
+    "value": "yes",
+    "quote": "export locally saved chat history as text or a ZIP with downloaded attachments",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "polls": {
+    "value": "yes",
+    "quote": "files, stickers, GIFs, polls, and voice messages.",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "stickers": {
+    "value": "yes",
+    "quote": "files, stickers, GIFs, polls, and voice messages.",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "media-previews": {
+    "value": "yes",
+    "quote": "Play voice messages, videos, round video messages, GIFs, and animated stickers in place.",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "text-formatting": {
+    "value": "yes",
+    "quote": "Send formatted text, replies, edits",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "The interface is available in English, Chinese (Simplified and Traditional)",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "Choose light, dark, system appearance, or custom colours.",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Use keyboard shortcuts, select and copy text across messages",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "clipboard-tools": {
+    "value": "yes",
+    "quote": "select and copy text across messages",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "runs-in-background": {
+    "value": "yes",
+    "quote": "stay linked in the tray with notifications.",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "no-browser-engine": {
+    "value": "yes",
+    "quote": "[whatsapp-rust] and has no browser engine.",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "demo-mode": {
+    "value": "yes",
+    "quote": "To look at the interface without a WhatsApp account, run:",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   },
+   "no-data-collection": {
+    "value": "yes",
+    "quote": "Nothing goes to a server of ours.",
+    "source": "https://github.com/crmne/zapfast/blob/a9992c0363156f2b07de5bf7ff0e125dd617f9b5/README.md"
+   }
+  },
+  "threema-ch/threema-android": {
+   "android-app": {
+    "value": "yes",
+    "quote": "This repository contains the complete source code of [Threema] for Android.",
+    "source": "https://github.com/threema-ch/threema-android/blob/991a8e16e6355eb5f11f4eb64df224337b1871a4/README.md"
+   },
+   "sends-messages": {
+    "value": "yes",
+    "quote": "connecting to the chat server, encrypting messages",
+    "source": "https://github.com/threema-ch/threema-android/blob/991a8e16e6355eb5f11f4eb64df224337b1871a4/README.md"
+   },
+   "no-data-collection": {
+    "value": "yes",
+    "quote": "no ads, no collection of user data!",
+    "source": "https://github.com/threema-ch/threema-android/blob/991a8e16e6355eb5f11f4eb64df224337b1871a4/README.md"
+   },
+   "reproducible-builds": {
+    "value": "yes",
+    "quote": "Instructions on how to reproduce the build process used to publish the official Threema app",
+    "source": "https://github.com/threema-ch/threema-android/blob/991a8e16e6355eb5f11f4eb64df224337b1871a4/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "We manage our app translations on Crowdin.",
+    "source": "https://github.com/threema-ch/threema-android/blob/991a8e16e6355eb5f11f4eb64df224337b1871a4/README.md"
+   },
+   "self-updates": {
+    "value": "yes",
+    "quote": "contains proprietary push services and a self-updater",
+    "source": "https://github.com/threema-ch/threema-android/blob/991a8e16e6355eb5f11f4eb64df224337b1871a4/README.md"
+   },
+   "self-hosted-servers": {
+    "value": "yes",
+    "quote": "| `onprem` | Threema OnPremises version | Threema Work |",
+    "source": "https://github.com/threema-ch/threema-android/blob/991a8e16e6355eb5f11f4eb64df224337b1871a4/README.md"
+   }
+  },
+  "briar/briar": {
+   "sends-messages": {
+    "value": "yes",
+    "quote": "Briar is a messaging app designed for activists, journalists",
+    "source": "https://github.com/briar/briar/blob/8d30232061ceed195e9e1a3cfab07fd79a600b01/README.md"
+   },
+   "no-central-server": {
+    "value": "yes",
+    "quote": "Briar doesn't rely on a central server",
+    "source": "https://github.com/briar/briar/blob/8d30232061ceed195e9e1a3cfab07fd79a600b01/README.md"
+   },
+   "protects-message-metadata": {
+    "value": "yes",
+    "quote": "Briar can sync via the Tor network, protecting users and their relationships from surveillance.",
+    "source": "https://github.com/briar/briar/blob/8d30232061ceed195e9e1a3cfab07fd79a600b01/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "You can also [download the APK file] directly from our site.",
+    "source": "https://github.com/briar/briar/blob/8d30232061ceed195e9e1a3cfab07fd79a600b01/README.md"
+   },
+   "reproducible-builds": {
+    "value": "yes",
+    "quote": "verifying that the published APK binaries include nothing but our publicly available source code.",
+    "source": "https://github.com/briar/briar/blob/8d30232061ceed195e9e1a3cfab07fd79a600b01/README.md"
+   }
+  },
+  "luminusOS/zaptide": {
+   "works-with-whatsapp-account": {
+    "value": "yes",
+    "quote": "ZapTide links to your phone through [whatsapp-rust]",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "no-browser-engine": {
+    "value": "yes",
+    "quote": "without a browser engine. Messages stay in a local, encrypted archive.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "stores-chats-locally": {
+    "value": "yes",
+    "quote": "Messages stay in a local, encrypted archive.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "sends-messages": {
+    "value": "yes",
+    "quote": "Messages, voice notes, polls, stickers and attachments.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "voice-messages": {
+    "value": "yes",
+    "quote": "Messages, voice notes, polls, stickers and attachments.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "polls": {
+    "value": "yes",
+    "quote": "Messages, voice notes, polls, stickers and attachments.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "stickers": {
+    "value": "yes",
+    "quote": "Messages, voice notes, polls, stickers and attachments.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "sends-files": {
+    "value": "yes",
+    "quote": "Messages, voice notes, polls, stickers and attachments.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "multiple-accounts": {
+    "value": "yes",
+    "quote": "Multiple accounts with separate history and settings.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "message-search": {
+    "value": "yes",
+    "quote": "Chat search, starred messages and link previews.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "media-previews": {
+    "value": "yes",
+    "quote": "Chat search, starred messages and link previews.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "organizes-chats": {
+    "value": "yes",
+    "quote": "Chat search, starred messages and link previews.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "Desktop notifications, synced read status and call history.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "read-receipts": {
+    "value": "yes",
+    "quote": "Desktop notifications, synced read status and call history.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "call-history": {
+    "value": "yes",
+    "quote": "Desktop notifications, synced read status and call history.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "Light, dark and custom themes.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "linux-support": {
+    "value": "yes",
+    "quote": "A native WhatsApp companion for Linux",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "A native WhatsApp companion for Linux, built with Rust, GTK4 and libadwaita.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "syncs-chat-history": {
+    "value": "yes",
+    "quote": "History may take a few minutes to arrive.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md"
+   },
+   "encrypted-local-storage": {
+    "value": "partial",
+    "quote": "`archive.db` alone cannot be decrypted. Downloads and settings are not encrypted.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md",
+    "second_check": true
+   },
+   "voice-calls": {
+    "value": "partial",
+    "quote": "Voice and video calls are experimental. Calls against a phone have not been verified",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md",
+    "second_check": true
+   },
+   "video-calls": {
+    "value": "partial",
+    "quote": "Voice and video calls are experimental. Calls against a phone have not been verified",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md",
+    "second_check": true
+   },
+   "status-updates": {
+    "value": "no",
+    "quote": "Group calls, status posts, communities and group administration are not supported.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md",
+    "second_check": true
+   },
+   "disappearing-messages": {
+    "value": "partial",
+    "quote": "ZapTide removes disappearing messages with a known deadline from the local archive.",
+    "source": "https://github.com/luminusOS/zaptide/blob/918623c9ce0e1a9e3106b6075d8d35715a3059bb/README.md",
+    "second_check": true
+   }
+  },
+  "shukiv/whatsappgo": {
+   "works-with-whatsapp-account": {
+    "value": "yes",
+    "quote": "to connect through WhatsApp's multi-device protocol",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "native WhatsApp client for Linux, Windows, and macOS",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "windows-support": {
+    "value": "yes",
+    "quote": "native WhatsApp client for Linux, Windows, and macOS",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "macos-support": {
+    "value": "yes",
+    "quote": "`WhatsAppGo-arm64.dmg` is for **Apple silicon**",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "linux-support": {
+    "value": "yes",
+    "quote": "native WhatsApp client for Linux, Windows, and macOS",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "no-browser-engine": {
+    "value": "yes",
+    "quote": "There is no Chromium, WebKit, Electron, or WhatsApp Web page in the application.",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "terminal-client": {
+    "value": "yes",
+    "quote": "The same file holds a terminal client.",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "sends-messages": {
+    "value": "yes",
+    "quote": "text and media messages, voice notes, documents, replies, reactions, edits",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "sends-files": {
+    "value": "yes",
+    "quote": "text and media messages, voice notes, documents, replies, reactions, edits",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "voice-messages": {
+    "value": "yes",
+    "quote": "text and media messages, voice notes, documents, replies, reactions, edits",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "message-replies": {
+    "value": "yes",
+    "quote": "voice notes, documents, replies, reactions, edits",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "message-reactions": {
+    "value": "yes",
+    "quote": "voice notes, documents, replies, reactions, edits",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "edits-or-deletes-messages": {
+    "value": "yes",
+    "quote": "replies, reactions, edits, delete-for-everyone, receipts, and typing indicators",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "read-receipts": {
+    "value": "yes",
+    "quote": "delete-for-everyone, receipts, and typing indicators",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "scheduled-messages": {
+    "value": "yes",
+    "quote": "write a message now and send it later: pick a moment",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "multiple-accounts": {
+    "value": "yes",
+    "quote": "multiple isolated account profiles with top-level account tabs",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "message-search": {
+    "value": "yes",
+    "quote": "SQLite-backed history with 50-message pagination and message search",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "stores-chats-locally": {
+    "value": "yes",
+    "quote": "`messages.db` stores every message delivered to this linked device.",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "self-updates": {
+    "value": "yes",
+    "quote": "one-click updates: a packaged build finds a new release, verifies it",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "media-previews": {
+    "value": "yes",
+    "quote": "inline photo, video, and sticker previews before the full file is fetched",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "stickers": {
+    "value": "yes",
+    "quote": "inline photo, video, and sticker previews before the full file is fetched",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "contact-or-location-sharing": {
+    "value": "yes",
+    "quote": "shared contacts and places as cards, with a phone number to message and a map",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "clipboard-tools": {
+    "value": "yes",
+    "quote": "image copy/paste, native media preview, downloads, and cached avatars",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "organizes-chats": {
+    "value": "yes",
+    "quote": "chat filters, pinned and favorite conversations",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "group-chats": {
+    "value": "yes",
+    "quote": "group member management and permission-aware group name/description editing",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "status-updates": {
+    "value": "yes",
+    "quote": "groups, statuses, channels, communities, synchronized call records",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "channels-or-communities": {
+    "value": "yes",
+    "quote": "followed channels open onto their posts in the conversation view",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "call-history": {
+    "value": "yes",
+    "quote": "Call records may be displayed when WhatsApp supplies them",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "native system notifications with sender avatars and message sounds",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "runs-in-background": {
+    "value": "yes",
+    "quote": "closing the window keeps WhatsAppGo connected in the tray",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "automation-tools": {
+    "value": "yes",
+    "quote": "`whatsappctl` command-line automation with JSON output, live event streams",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "troubleshooting-tools": {
+    "value": "yes",
+    "quote": "**Report a problem** opens the WhatsAppGo GitHub issues page directly",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "The keys that work at any moment are listed along the bottom.",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md"
+   },
+   "voice-calls": {
+    "value": "no",
+    "quote": "Voice and video calls cannot be placed because the underlying protocol library does not implement them",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md",
+    "second_check": true
+   },
+   "video-calls": {
+    "value": "no",
+    "quote": "Voice and video calls cannot be placed because the underlying protocol library does not implement them",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md",
+    "second_check": true
+   },
+   "encrypted-local-storage": {
+    "value": "no",
+    "quote": "per-user Unix permissions but no additional application-level encryption.",
+    "source": "https://github.com/shukiv/whatsappgo/blob/f1a815134f68eb824cf6e2af473b9206d6e681e3/README.md",
+    "second_check": true
+   }
+  },
+  "oxidezap/client": {
+   "works-with-whatsapp-account": {
+    "value": "yes",
+    "quote": "An unofficial WhatsApp client in Rust",
+    "source": "https://github.com/oxidezap/client/blob/9c2d6590304e647faf43ae53298c9c892d9b2936/README.md"
+   },
+   "voice-calls": {
+    "value": "yes",
+    "quote": "media, plugins and 1:1 voice and video calls work, on the desktop and in a browser.",
+    "source": "https://github.com/oxidezap/client/blob/9c2d6590304e647faf43ae53298c9c892d9b2936/README.md"
+   },
+   "video-calls": {
+    "value": "yes",
+    "quote": "media, plugins and 1:1 voice and video calls work, on the desktop and in a browser.",
+    "source": "https://github.com/oxidezap/client/blob/9c2d6590304e647faf43ae53298c9c892d9b2936/README.md"
+   },
+   "web-version": {
+    "value": "yes",
+    "quote": "The same window builds to WebAssembly.",
+    "source": "https://github.com/oxidezap/client/blob/9c2d6590304e647faf43ae53298c9c892d9b2936/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "`oxidezap` is the GPUI desktop window",
+    "source": "https://github.com/oxidezap/client/blob/9c2d6590304e647faf43ae53298c9c892d9b2936/README.md"
+   },
+   "windows-support": {
+    "value": "yes",
+    "quote": "Prebuilt binaries for Linux, macOS and Windows are attached to each [release]",
+    "source": "https://github.com/oxidezap/client/blob/9c2d6590304e647faf43ae53298c9c892d9b2936/README.md"
+   },
+   "macos-support": {
+    "value": "yes",
+    "quote": "Prebuilt binaries for Linux, macOS and Windows are attached to each [release]",
+    "source": "https://github.com/oxidezap/client/blob/9c2d6590304e647faf43ae53298c9c892d9b2936/README.md"
+   },
+   "linux-support": {
+    "value": "yes",
+    "quote": "Prebuilt binaries for Linux, macOS and Windows are attached to each [release]",
+    "source": "https://github.com/oxidezap/client/blob/9c2d6590304e647faf43ae53298c9c892d9b2936/README.md"
+   },
+   "stores-chats-locally": {
+    "value": "yes",
+    "quote": "State lives in one SQLite file under the platform data directory",
+    "source": "https://github.com/oxidezap/client/blob/9c2d6590304e647faf43ae53298c9c892d9b2936/README.md"
+   },
+   "message-search": {
+    "value": "yes",
+    "quote": "SQLite chat history materialized from the event stream, with FTS5 search.",
+    "source": "https://github.com/oxidezap/client/blob/9c2d6590304e647faf43ae53298c9c892d9b2936/README.md"
+   },
+   "plugins": {
+    "value": "yes",
+    "quote": "Runs `.wasm` plugins inside the daemon: discovery, the sandbox, approvals.",
+    "source": "https://github.com/oxidezap/client/blob/9c2d6590304e647faf43ae53298c9c892d9b2936/README.md"
+   },
+   "automation-tools": {
+    "value": "yes",
+    "quote": "`oxidezap-cli` is the scriptable front end onto that same daemon.",
+    "source": "https://github.com/oxidezap/client/blob/9c2d6590304e647faf43ae53298c9c892d9b2936/README.md"
+   },
+   "runs-in-background": {
+    "value": "yes",
+    "quote": "The WhatsApp connection lives in one background process, `oxidezapd`",
+    "source": "https://github.com/oxidezap/client/blob/9c2d6590304e647faf43ae53298c9c892d9b2936/README.md"
+   },
+   "voice-messages": {
+    "value": "yes",
+    "quote": "A page records and sends voice notes wherever the browser has an Opus encoder.",
+    "source": "https://github.com/oxidezap/client/blob/9c2d6590304e647faf43ae53298c9c892d9b2936/README.md"
+   }
+  },
+  "Ruchin-Audichya/velo": {
+   "end-to-end-encryption": {
+    "value": "yes",
+    "quote": "End-to-end encrypted, exactly like WhatsApp Web.",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "works-with-whatsapp-account": {
+    "value": "yes",
+    "quote": "It links to your phone exactly like WhatsApp Web, with a QR code",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "sends-messages": {
+    "value": "yes",
+    "quote": "keeps delivering messages and calls from the tray when the window is closed",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "group-chats": {
+    "value": "yes",
+    "quote": "Chats, groups, communities (organised like WhatsApp, with Announcements under each), channels and Status",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "sends-files": {
+    "value": "yes",
+    "quote": "Document, Photos & videos, Camera, Audio, Contact, Poll and New sticker",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "voice-messages": {
+    "value": "yes",
+    "quote": "Record and play on whatever microphone and speakers actually work",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "An unofficial native client for Windows, Linux and Apple Silicon Macs.",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "windows-support": {
+    "value": "yes",
+    "quote": "Free and open source · Windows 10 &amp; 11",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "macos-support": {
+    "value": "yes",
+    "quote": "macOS 12+ on Apple Silicon",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "linux-support": {
+    "value": "yes",
+    "quote": "Tested on **Ubuntu 22.04 and 24.04, Debian 12, Fedora and Arch Linux**",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "Native notifications with the Velo logo (click one to open the chat)",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "message-replies": {
+    "value": "yes",
+    "quote": "Reply, react, edit, forward, and delete for you or for everyone.",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "message-reactions": {
+    "value": "yes",
+    "quote": "Reply, react, edit, forward, and delete for you or for everyone.",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "edits-or-deletes-messages": {
+    "value": "yes",
+    "quote": "Reply, react, edit, forward, and delete for you or for everyone.",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "message-search": {
+    "value": "yes",
+    "quote": "Search across every chat at once (Ctrl+K), search inside one chat",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "stores-chats-locally": {
+    "value": "yes",
+    "quote": "Your chats are stored only on your computer",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "syncs-chat-history": {
+    "value": "yes",
+    "quote": "channels and Status, synced from your phone.",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "polls": {
+    "value": "yes",
+    "quote": "Ask a question with up to 12 options, single or multiple choice",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "stickers": {
+    "value": "yes",
+    "quote": "60 original stickers built in (Hinglish, English and memes), plus your own",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "media-previews": {
+    "value": "yes",
+    "quote": "Preview photos and videos **before** downloading them",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "contact-or-location-sharing": {
+    "value": "yes",
+    "quote": "Share any contact as a card the other person can message or save.",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "read-receipts": {
+    "value": "yes",
+    "quote": "Message info showing who read what.",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "organizes-chats": {
+    "value": "yes",
+    "quote": "unlimited **pinned chats**",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "scheduled-messages": {
+    "value": "yes",
+    "quote": "Velo sends it on schedule, even with the window closed",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "channels-or-communities": {
+    "value": "yes",
+    "quote": "Chats, groups, communities (organised like WhatsApp, with Announcements under each), channels",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "status-updates": {
+    "value": "yes",
+    "quote": "channels and Status, synced from your phone.",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "Switch the whole interface in *Settings → Appearance*.",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "29 themes with live previews, your own accent colour, 18 chat wallpapers",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Keyboard-first (Ctrl+Shift+P command palette, Ctrl+N new chat, Alt+↑↓ between chats)",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "clipboard-tools": {
+    "value": "yes",
+    "quote": "Drag files in or paste from the clipboard too.",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "runs-in-background": {
+    "value": "yes",
+    "quote": "keeps delivering messages and calls from the tray when the window is closed",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "terminal-client": {
+    "value": "yes",
+    "quote": "a command-line client `velo-cli`",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "no-browser-engine": {
+    "value": "yes",
+    "quote": "A native app: Rust, drawn on the GPU",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "self-updates": {
+    "value": "yes",
+    "quote": "Velo downloads it from this page, checks its checksum and installs it.",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "automation-tools": {
+    "value": "yes",
+    "quote": "a command-line client `velo-cli`, sandboxed WebAssembly plugins, and an MCP server",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "plugins": {
+    "value": "yes",
+    "quote": "sandboxed WebAssembly plugins",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md"
+   },
+   "voice-calls": {
+    "value": "partial",
+    "quote": "Calls are in beta, so please report what you find.",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md",
+    "second_check": true
+   },
+   "video-calls": {
+    "value": "partial",
+    "quote": "Calls are in beta, so please report what you find.",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md",
+    "second_check": true
+   },
+   "locks-private-chats": {
+    "value": "partial",
+    "quote": "**hidden chats** behind a PIN, and **hide call buttons**. All off until you turn them on, and all marked experimental.",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md",
+    "second_check": true
+   },
+   "hides-your-activity": {
+    "value": "partial",
+    "quote": "**Ghost mode** (no blue ticks, no \"typing…\", **hide online**, **freeze last seen**)",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md",
+    "second_check": true
+   },
+   "keeps-deleted-messages": {
+    "value": "partial",
+    "quote": "**view deleted messages and statuses**",
+    "source": "https://github.com/Ruchin-Audichya/velo/blob/4baf0a34f5bd1c2da37424bbe000986e8415ff42/README.md",
+    "second_check": true
+   }
+  },
+  "thinkter/rust-meow": {
+   "works-with-whatsapp-account": {
+    "value": "yes",
+    "quote": "make dev # real backend; scan the QR code in WhatsApp > Linked devices",
+    "source": "https://github.com/thinkter/rust-meow/blob/dd552d495ada3953ad4565f4ad88b1aa9279e1b0/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Rust Meow is an unofficial WhatsApp desktop client for private testing.",
+    "source": "https://github.com/thinkter/rust-meow/blob/dd552d495ada3953ad4565f4ad88b1aa9279e1b0/README.md"
+   },
+   "linux-support": {
+    "value": "yes",
+    "quote": "Linux `.deb` with the Go sidecar",
+    "source": "https://github.com/thinkter/rust-meow/blob/dd552d495ada3953ad4565f4ad88b1aa9279e1b0/README.md"
+   },
+   "stores-chats-locally": {
+    "value": "yes",
+    "quote": "a Go/whatsmeow sidecar for WhatsApp, local storage, and media.",
+    "source": "https://github.com/thinkter/rust-meow/blob/dd552d495ada3953ad4565f4ad88b1aa9279e1b0/README.md"
+   },
+   "demo-mode": {
+    "value": "yes",
+    "quote": "make dev-fake # deterministic data; no WhatsApp account needed",
+    "source": "https://github.com/thinkter/rust-meow/blob/dd552d495ada3953ad4565f4ad88b1aa9279e1b0/README.md"
+   },
+   "automation-tools": {
+    "value": "partial",
+    "quote": "Agent Control is experimental and off by default.",
+    "source": "https://github.com/thinkter/rust-meow/blob/dd552d495ada3953ad4565f4ad88b1aa9279e1b0/README.md",
+    "second_check": true
+   }
+  },
+  "wilssola/zapive": {
+   "works-with-whatsapp-account": {
+    "value": "yes",
+    "quote": "Zapive links to your phone as a WhatsApp companion device",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "sends-messages": {
+    "value": "yes",
+    "quote": "Messages queue in an outbox while you are offline and are sent when the connection comes back.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "group-chats": {
+    "value": "yes",
+    "quote": "Group read receipts turn blue only when **every** member has read the message.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "voice-calls": {
+    "value": "yes",
+    "quote": "One-to-one voice and video calls with mute, camera toggle and device selection",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "video-calls": {
+    "value": "yes",
+    "quote": "One-to-one voice and video calls with mute, camera toggle and device selection",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "sends-files": {
+    "value": "yes",
+    "quote": "Photos, videos, GIFs, stickers, documents and voice notes, sent and received.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "voice-messages": {
+    "value": "yes",
+    "quote": "Recording encodes straight to Ogg/Opus.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "A native WhatsApp desktop client written in Rust.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "windows-support": {
+    "value": "yes",
+    "quote": "Windows 10/11 (x64) | `Zapive-Setup- .exe`",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "macos-support": {
+    "value": "yes",
+    "quote": "macOS 11+ (Apple silicon) | `Zapive- .dmg`",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "linux-support": {
+    "value": "yes",
+    "quote": "Linux (x86_64) | `Zapive- -x86_64.AppImage`",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "Native notifications where a click opens the chat, inline reply",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "message-replies": {
+    "value": "yes",
+    "quote": "replies with a quote, reactions, forwarding, editing",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "message-reactions": {
+    "value": "yes",
+    "quote": "replies with a quote, reactions, forwarding, editing",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "edits-or-deletes-messages": {
+    "value": "yes",
+    "quote": "forwarding, editing, starring, pinning and deleting (for me or for everyone).",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "message-search": {
+    "value": "yes",
+    "quote": "Full-text search on SQLite FTS5 over keyed, prefix-preserving word hashes",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "stores-chats-locally": {
+    "value": "yes",
+    "quote": "**Encrypted at rest:** message history, chat data, media and avatar cache",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "encrypted-local-storage": {
+    "value": "yes",
+    "quote": "Chats, message history, media and avatars are sealed with AES-256-GCM.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "disappearing-messages": {
+    "value": "yes",
+    "quote": "Disappearing messages (off, 24 h, 7 days, 90 days)",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "multiple-accounts": {
+    "value": "yes",
+    "quote": "start at login, single instance, and up to five WhatsApp accounts.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "syncs-chat-history": {
+    "value": "yes",
+    "quote": "Your chat list appears as soon as the first sync arrives. History keeps arriving in the background.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "exports-chat-history": {
+    "value": "yes",
+    "quote": "group member management for admins, and chat export to `.txt`.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "polls": {
+    "value": "yes",
+    "quote": "**Polls:** create them (up to 12 options, single or multiple answers)",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "stickers": {
+    "value": "yes",
+    "quote": "Photos, videos, GIFs, stickers, documents and voice notes, sent and received.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "media-previews": {
+    "value": "yes",
+    "quote": "a media gallery in the info panel, and an in-app PDF viewer.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "text-formatting": {
+    "value": "yes",
+    "quote": "WhatsApp formatting (`*bold*`, `_italic_`, `~strike~`",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "read-receipts": {
+    "value": "yes",
+    "quote": "Group read receipts turn blue only when **every** member has read",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "organizes-chats": {
+    "value": "yes",
+    "quote": "Chat list with pinned, archived and muted chats",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "channels-or-communities": {
+    "value": "yes",
+    "quote": "custom lists, channels and communities.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "call-history": {
+    "value": "yes",
+    "quote": "selection, plus a call log.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "keeps-deleted-messages": {
+    "value": "yes",
+    "quote": "a message the sender deletes stays visible here unless you change either setting.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "message-translation": {
+    "value": "yes",
+    "quote": "Translate any message, or translate a language automatically every time",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "English or Portuguese UI.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "**Chat wallpaper** with custom background and doodle colours",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "**Keyboard shortcuts** for switching, archiving and muting chats",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "clipboard-tools": {
+    "value": "yes",
+    "quote": "paste an image from the clipboard",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "runs-in-background": {
+    "value": "yes",
+    "quote": "System tray on Windows, start at login, single instance",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "no-browser-engine": {
+    "value": "yes",
+    "quote": "One executable, no browser engine, private by default.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "self-updates": {
+    "value": "yes",
+    "quote": "Checks GitHub Releases, verifies the SHA-256 checksum, swaps the binary",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "automation-tools": {
+    "value": "yes",
+    "quote": "A local MCP server (off by default, behind a token) lets AI assistants",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "demo-mode": {
+    "value": "yes",
+    "quote": "Demo mode runs the real UI on invented data in a throwaway directory.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "troubleshooting-tools": {
+    "value": "yes",
+    "quote": "See [docs/building.md] for checks, self-tests and packaging.",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md"
+   },
+   "locks-private-chats": {
+    "value": "no",
+    "quote": "Locked chats, auto-lock after inactivity, proxy settings",
+    "source": "https://github.com/wilssola/zapive/blob/dcf926296c0d0486ba0fb6f18a974d5ab20c0ccc/README.md",
+    "second_check": true
+   }
+  },
+  "riyaniii/Conversations": {
+   "works-with-whatsapp-account": {
+    "value": "yes",
+    "quote": "Conversations is an unofficial WhatsApp client for GNOME",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "encrypted-local-storage": {
+    "value": "yes",
+    "quote": "keeps your chats in an encrypted archive on your computer",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "stores-chats-locally": {
+    "value": "yes",
+    "quote": "keeps your chats in an encrypted archive on your computer",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "A libadwaita UI that works on desktops, tablets and phones",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "tablet-layout": {
+    "value": "yes",
+    "quote": "A libadwaita UI that works on desktops, tablets and phones",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "linux-support": {
+    "value": "yes",
+    "quote": "You can install Conversations as a flatpak on Linux",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "message-replies": {
+    "value": "yes",
+    "quote": "Replies, reactions, edits and deleting messages",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "message-reactions": {
+    "value": "yes",
+    "quote": "Replies, reactions, edits and deleting messages",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "edits-or-deletes-messages": {
+    "value": "yes",
+    "quote": "Replies, reactions, edits and deleting messages",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "text-formatting": {
+    "value": "yes",
+    "quote": "Bold, italic, strikethrough, monospace and spoiler formatting",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "sends-files": {
+    "value": "yes",
+    "quote": "Photos, videos, voice messages and files, including view once",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "voice-messages": {
+    "value": "yes",
+    "quote": "Photos, videos, voice messages and files, including view once",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "group-chats": {
+    "value": "yes",
+    "quote": "Groups, communities, pinned, archived and muted chats",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "channels-or-communities": {
+    "value": "yes",
+    "quote": "Groups, communities, pinned, archived and muted chats",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "organizes-chats": {
+    "value": "yes",
+    "quote": "Groups, communities, pinned, archived and muted chats",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "polls": {
+    "value": "yes",
+    "quote": "Polls and quizzes, events, locations and contacts",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "contact-or-location-sharing": {
+    "value": "yes",
+    "quote": "Polls and quizzes, events, locations and contacts",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "message-search": {
+    "value": "yes",
+    "quote": "Search through all of your messages",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "Notifications, even while the window is closed",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "runs-in-background": {
+    "value": "yes",
+    "quote": "Notifications, even while the window is closed",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   },
+   "media-previews": {
+    "value": "yes",
+    "quote": "PDF previews are rendered with [Poppler]",
+    "source": "https://github.com/riyaniii/Conversations/blob/336b687f909c394ada156cf0c5d8d2417caf769a/README.md"
+   }
+  },
+  "andygeeked/WALegacy": {
+   "works-with-whatsapp-account": {
+    "value": "yes",
+    "quote": "It links to your account like WhatsApp Web / \"Linked devices\"",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "ios-app": {
+    "value": "yes",
+    "quote": "An unofficial, native **iOS 6** companion client for WhatsApp",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "no-browser-engine": {
+    "value": "yes",
+    "quote": "native **iOS 6** companion client for WhatsApp, written in Objective-C",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "group-chats": {
+    "value": "yes",
+    "quote": "Chats and groups, replies, reactions, polls (create and vote)",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "message-replies": {
+    "value": "yes",
+    "quote": "Chats and groups, replies, reactions, polls (create and vote)",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "message-reactions": {
+    "value": "yes",
+    "quote": "Chats and groups, replies, reactions, polls (create and vote)",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "polls": {
+    "value": "yes",
+    "quote": "polls (create and vote)",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "voice-messages": {
+    "value": "yes",
+    "quote": "photos, videos, voice notes, location, contacts",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "sends-files": {
+    "value": "yes",
+    "quote": "photos, videos, voice notes, location, contacts",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "contact-or-location-sharing": {
+    "value": "yes",
+    "quote": "photos, videos, voice notes, location, contacts",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "message-search": {
+    "value": "yes",
+    "quote": "Search inside a chat, starred messages",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "edits-or-deletes-messages": {
+    "value": "yes",
+    "quote": "edit sent messages (15 min)",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "status-updates": {
+    "value": "yes",
+    "quote": "Statuses (photo / video, 3:4 frames)",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "Background notifications (VoIP keep-alive socket)",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "runs-in-background": {
+    "value": "yes",
+    "quote": "optional background service for jailbroken devices",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "tablet-layout": {
+    "value": "yes",
+    "quote": "iPad two-column setup",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "8 interface languages that follow the iPhone language",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "stores-chats-locally": {
+    "value": "yes",
+    "quote": "Messages and encryption keys stay on the device (Keychain + app Documents)",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "troubleshooting-tools": {
+    "value": "yes",
+    "quote": "The \"Connection log\" (Settings) stays on the device unless you copy and share it.",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md"
+   },
+   "voice-calls": {
+    "value": "partial",
+    "quote": "Voice and video **calls ring but carry no audio**",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md",
+    "second_check": true
+   },
+   "video-calls": {
+    "value": "partial",
+    "quote": "Voice and video **calls ring but carry no audio**",
+    "source": "https://github.com/andygeeked/WALegacy/blob/2c8754e9643d112cc62fcd3c0361567bbe7a3f54/README.md",
+    "second_check": true
+   }
+  },
+  "NullSeile/wstui": {
+   "works-with-whatsapp-account": {
+    "value": "yes",
+    "quote": "A **WhatsApp client** for the terminal.",
+    "source": "https://github.com/NullSeile/wstui/blob/d896b431e9796e8554fcf798b30bc746f1c25903/README.md"
+   },
+   "terminal-client": {
+    "value": "yes",
+    "quote": "A **WhatsApp client** for the terminal.",
+    "source": "https://github.com/NullSeile/wstui/blob/d896b431e9796e8554fcf798b30bc746f1c25903/README.md"
+   },
+   "no-browser-engine": {
+    "value": "yes",
+    "quote": "Built in Rust with [ratatui]",
+    "source": "https://github.com/NullSeile/wstui/blob/d896b431e9796e8554fcf798b30bc746f1c25903/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "gives you a keyboard-driven, vim-style TUI to chat",
+    "source": "https://github.com/NullSeile/wstui/blob/d896b431e9796e8554fcf798b30bc746f1c25903/README.md"
+   },
+   "linux-support": {
+    "value": "yes",
+    "quote": "There is an official AUR package that provides the `wstui` command",
+    "source": "https://github.com/NullSeile/wstui/blob/d896b431e9796e8554fcf798b30bc746f1c25903/README.md"
+   },
+   "sends-messages": {
+    "value": "yes",
+    "quote": "Send message | `Ctrl+X`",
+    "source": "https://github.com/NullSeile/wstui/blob/d896b431e9796e8554fcf798b30bc746f1c25903/README.md"
+   },
+   "sends-files": {
+    "value": "yes",
+    "quote": "Attach document | `Space a d`",
+    "source": "https://github.com/NullSeile/wstui/blob/d896b431e9796e8554fcf798b30bc746f1c25903/README.md"
+   },
+   "message-replies": {
+    "value": "yes",
+    "quote": "Reply to message | `r`",
+    "source": "https://github.com/NullSeile/wstui/blob/d896b431e9796e8554fcf798b30bc746f1c25903/README.md"
+   },
+   "clipboard-tools": {
+    "value": "yes",
+    "quote": "Paste from clipboard | `Space p`",
+    "source": "https://github.com/NullSeile/wstui/blob/d896b431e9796e8554fcf798b30bc746f1c25903/README.md"
+   },
+   "stores-chats-locally": {
+    "value": "yes",
+    "quote": "The local message cache is in `whatsapp.db`.",
+    "source": "https://github.com/NullSeile/wstui/blob/d896b431e9796e8554fcf798b30bc746f1c25903/README.md"
+   },
+   "troubleshooting-tools": {
+    "value": "yes",
+    "quote": "Toggle logs | `Ctrl+Shift+L`",
+    "source": "https://github.com/NullSeile/wstui/blob/d896b431e9796e8554fcf798b30bc746f1c25903/README.md"
+   }
+  }
+ }
+}

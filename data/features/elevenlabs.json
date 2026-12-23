@@ -1,0 +1,2028 @@
+{
+ "software": "ElevenLabs",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "voice-cloning",
+   "name": "Voice cloning",
+   "group": "Voices"
+  },
+  {
+   "id": "text-to-speech",
+   "name": "Text to speech",
+   "group": "Speech generation"
+  },
+  {
+   "id": "multilingual-speech",
+   "name": "Multilingual speech",
+   "group": "Speech generation"
+  },
+  {
+   "id": "built-in-voices",
+   "name": "Built-in voices",
+   "group": "Voices"
+  },
+  {
+   "id": "voice-design-from-text",
+   "name": "Voice design from text",
+   "group": "Voices"
+  },
+  {
+   "id": "expression-tags",
+   "name": "Expression tags",
+   "group": "Speech generation"
+  },
+  {
+   "id": "delivery-style-controls",
+   "name": "Delivery style controls",
+   "group": "Speech generation"
+  },
+  {
+   "id": "long-text-handling",
+   "name": "Long text handling",
+   "group": "Speech generation"
+  },
+  {
+   "id": "runs-locally",
+   "name": "Runs locally",
+   "group": "Platforms and privacy"
+  },
+  {
+   "id": "works-without-an-account",
+   "name": "Works without an account",
+   "group": "Platforms and privacy"
+  },
+  {
+   "id": "multiple-speech-models",
+   "name": "Multiple speech models",
+   "group": "Speech generation"
+  },
+  {
+   "id": "multi-speaker-dialogue",
+   "name": "Multi-speaker dialogue",
+   "group": "Speech generation"
+  },
+  {
+   "id": "pronunciation-control",
+   "name": "Pronunciation control",
+   "group": "Speech generation"
+  },
+  {
+   "id": "streaming-speech",
+   "name": "Streaming speech",
+   "group": "Speech generation"
+  },
+  {
+   "id": "generation-parameter-settings",
+   "name": "Generation parameter settings",
+   "group": "Speech generation"
+  },
+  {
+   "id": "audio-export-formats",
+   "name": "Audio export formats",
+   "group": "Studio and media"
+  },
+  {
+   "id": "audiobook-creation",
+   "name": "Audiobook creation",
+   "group": "Studio and media"
+  },
+  {
+   "id": "chaptered-m4b-export",
+   "name": "Chaptered M4B export",
+   "group": "Studio and media"
+  },
+  {
+   "id": "saved-voice-library",
+   "name": "Saved voice library",
+   "group": "Voices"
+  },
+  {
+   "id": "custom-voice-training",
+   "name": "Custom voice training",
+   "group": "Voices"
+  },
+  {
+   "id": "voice-conversion",
+   "name": "Voice conversion",
+   "group": "Voices"
+  },
+  {
+   "id": "in-app-voice-recording",
+   "name": "In-app voice recording",
+   "group": "Voices"
+  },
+  {
+   "id": "reference-audio-preprocessing",
+   "name": "Reference audio preprocessing",
+   "group": "Voices"
+  },
+  {
+   "id": "dubbing",
+   "name": "Dubbing",
+   "group": "Transcription and dubbing"
+  },
+  {
+   "id": "preserves-timing-or-background-audio",
+   "name": "Preserves timing or background audio",
+   "group": "Transcription and dubbing"
+  },
+  {
+   "id": "translation",
+   "name": "Translation",
+   "group": "Transcription and dubbing"
+  },
+  {
+   "id": "speech-to-text-transcription",
+   "name": "Speech-to-text transcription",
+   "group": "Transcription and dubbing"
+  },
+  {
+   "id": "transcript-tools",
+   "name": "Transcript tools",
+   "group": "Transcription and dubbing"
+  },
+  {
+   "id": "system-wide-dictation",
+   "name": "System-wide dictation",
+   "group": "Transcription and dubbing"
+  },
+  {
+   "id": "subtitle-files",
+   "name": "Subtitle files",
+   "group": "Transcription and dubbing"
+  },
+  {
+   "id": "subtitles-on-video",
+   "name": "Subtitles on video",
+   "group": "Transcription and dubbing"
+  },
+  {
+   "id": "video-link-downloads",
+   "name": "Video link downloads",
+   "group": "Transcription and dubbing"
+  },
+  {
+   "id": "timeline-editor",
+   "name": "Timeline editor",
+   "group": "Studio and media"
+  },
+  {
+   "id": "audio-effects-or-cleanup",
+   "name": "Audio effects or cleanup",
+   "group": "Studio and media"
+  },
+  {
+   "id": "sound-effects-generation",
+   "name": "Sound effects generation",
+   "group": "Studio and media"
+  },
+  {
+   "id": "music-generation",
+   "name": "Music generation",
+   "group": "Studio and media"
+  },
+  {
+   "id": "stem-separation",
+   "name": "Stem separation",
+   "group": "Studio and media"
+  },
+  {
+   "id": "video-or-image-tools",
+   "name": "Video or image tools",
+   "group": "Studio and media"
+  },
+  {
+   "id": "generation-history",
+   "name": "Generation history",
+   "group": "Workflow"
+  },
+  {
+   "id": "batch-job-queue",
+   "name": "Batch job queue",
+   "group": "Workflow"
+  },
+  {
+   "id": "ai-assisted-editing",
+   "name": "AI-assisted editing",
+   "group": "Workflow"
+  },
+  {
+   "id": "output-quality-checks",
+   "name": "Output quality checks",
+   "group": "Workflow"
+  },
+  {
+   "id": "ai-audio-watermarking",
+   "name": "AI audio watermarking",
+   "group": "Workflow"
+  },
+  {
+   "id": "openai-compatible-api",
+   "name": "OpenAI-compatible API",
+   "group": "Developer and server"
+  },
+  {
+   "id": "http-api",
+   "name": "HTTP API",
+   "group": "Developer and server"
+  },
+  {
+   "id": "ai-agent-integration",
+   "name": "AI agent integration",
+   "group": "Developer and server"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command-line interface",
+   "group": "Developer and server"
+  },
+  {
+   "id": "self-hosted-server",
+   "name": "Self-hosted server",
+   "group": "Developer and server"
+  },
+  {
+   "id": "docker-deployment",
+   "name": "Docker deployment",
+   "group": "Developer and server"
+  },
+  {
+   "id": "web-interface",
+   "name": "Web interface",
+   "group": "Developer and server"
+  },
+  {
+   "id": "accounts-access-control-or-billing",
+   "name": "Accounts, access control or billing",
+   "group": "Developer and server"
+  },
+  {
+   "id": "cloud-service-integrations",
+   "name": "Cloud service integrations",
+   "group": "Developer and server"
+  },
+  {
+   "id": "desktop-apps",
+   "name": "Desktop apps",
+   "group": "Platforms and privacy"
+  },
+  {
+   "id": "mobile-apps",
+   "name": "Mobile apps",
+   "group": "Platforms and privacy"
+  },
+  {
+   "id": "gpu-acceleration",
+   "name": "GPU acceleration",
+   "group": "Platforms and privacy"
+  },
+  {
+   "id": "runs-without-a-gpu",
+   "name": "Runs without a GPU",
+   "group": "Platforms and privacy"
+  },
+  {
+   "id": "in-app-model-management",
+   "name": "In-app model management",
+   "group": "Platforms and privacy"
+  },
+  {
+   "id": "automatic-app-updates",
+   "name": "Automatic app updates",
+   "group": "App interface"
+  },
+  {
+   "id": "multilingual-interface",
+   "name": "Multilingual interface",
+   "group": "App interface"
+  }
+ ],
+ "answers": {
+  "debpalash/VoiceStudio": {
+   "voice-cloning": {
+    "value": "yes",
+    "quote": "Turn a clean reference recording into speech in a familiar voice.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "pick a voice or add a clean reference recording, type your text and generate.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "multilingual-speech": {
+    "value": "yes",
+    "quote": "Clone, design, dub, dictate, transcribe and narrate in 646 languages.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "voice-design-from-text": {
+    "value": "yes",
+    "quote": "Describe a voice in words and generate it.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "expression-tags": {
+    "value": "yes",
+    "quote": "For inline reactions such as laughter and whispers, choose Fish Audio Drama 3.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "runs-locally": {
+    "value": "yes",
+    "quote": "Everything above is free, runs on your own hardware and needs no account.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "Everything above is free, runs on your own hardware and needs no account.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "multiple-speech-models": {
+    "value": "yes",
+    "quote": "or pick from dozens of other engines in the Model Manager.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "audiobook-creation": {
+    "value": "yes",
+    "quote": "**Narrate & batch** — Stories, audiobooks and queued jobs",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "dubbing": {
+    "value": "yes",
+    "quote": "Translate and dub videos with speech timed to the original.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "preserves-timing-or-background-audio": {
+    "value": "yes",
+    "quote": "Translate and dub videos with speech timed to the original.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "translation": {
+    "value": "yes",
+    "quote": "Translate and dub videos with speech timed to the original.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "speech-to-text-transcription": {
+    "value": "yes",
+    "quote": "A floating dictation widget and local transcription",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "system-wide-dictation": {
+    "value": "yes",
+    "quote": "**Dictate & transcribe** — A floating dictation widget and local transcription",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "music-generation": {
+    "value": "yes",
+    "quote": "Create local instrumental tracks or songs with [ACE Music]",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "batch-job-queue": {
+    "value": "yes",
+    "quote": "**Narrate & batch** — Stories, audiobooks and queued jobs",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "**Connect & automate** — Local API, MCP, reusable recipes and watch folders.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "ai-agent-integration": {
+    "value": "yes",
+    "quote": "**Connect & automate** — Local API, MCP, reusable recipes and watch folders.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "| Integrations | [CLI] · [Local API] · [MCP] · [Examples] |",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "The app UI runs on Intel; connect it to a VoiceStudio backend on another computer.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "Stable images · CPU · NVIDIA CUDA · AMD ROCm.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Open http://localhost:3900 and use the API key printed below.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "Desktop and phone installers are on the [latest release]",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Native GGUF engines support Vulkan on AMD, Intel and NVIDIA GPUs",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "No GPU? The app is fully usable on the CPU, just slower.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "in-app-model-management": {
+    "value": "yes",
+    "quote": "Choose your engines and download only the models you need.",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   },
+   "multilingual-interface": {
+    "value": "yes",
+    "quote": "[Change the interface language] · 50 languages",
+    "source": "https://github.com/debpalash/VoiceStudio/blob/d8ced3bec8717ae034271478a994c1d16c2d398e/README.md"
+   }
+  },
+  "jamiepine/voicebox": {
+   "voice-cloning": {
+    "value": "yes",
+    "quote": "zero-shot cloning from a reference sample",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "Clone any voice. Generate speech. Dictate into any app.",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "multilingual-speech": {
+    "value": "yes",
+    "quote": "generate speech in 23 languages across 9 TTS engines",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "built-in-voices": {
+    "value": "yes",
+    "quote": "50+ curated preset voices via Kokoro and Qwen CustomVoice",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "voice-design-from-text": {
+    "value": "yes",
+    "quote": "describe a voice in words (\"a warm, gravelly older man with a slow Scottish lilt\") and get a profile back",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "expression-tags": {
+    "value": "yes",
+    "quote": "paralinguistic tags like `[laugh]`, `[sigh]`, `[gasp]` via Chatterbox Turbo",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "delivery-style-controls": {
+    "value": "yes",
+    "quote": "natural-language delivery control via Qwen CustomVoice",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "long-text-handling": {
+    "value": "yes",
+    "quote": "**Unlimited length** — auto-chunking with crossfade for scripts, articles, and chapters",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "runs-locally": {
+    "value": "yes",
+    "quote": "The full voice I/O stack, running locally on your machine.",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "multiple-speech-models": {
+    "value": "yes",
+    "quote": "Nine TTS engines with different strengths, switchable per-generation",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "multi-speaker-dialogue": {
+    "value": "yes",
+    "quote": "Multi-voice timeline editor for conversations, podcasts, and narratives.",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "generation-parameter-settings": {
+    "value": "yes",
+    "quote": "Configurable auto-chunking limit (100–5,000 chars; Chatterbox uses a UTF-8 byte budget)",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "audio-export-formats": {
+    "value": "yes",
+    "quote": "export stories as chaptered M4B audiobooks or MP3, and single generations as MP3",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "audiobook-creation": {
+    "value": "yes",
+    "quote": "export stories as chaptered M4B audiobooks or MP3",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "chaptered-m4b-export": {
+    "value": "yes",
+    "quote": "export stories as chaptered M4B audiobooks or MP3",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "saved-voice-library": {
+    "value": "yes",
+    "quote": "Import/export profiles to share or back up",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "in-app-voice-recording": {
+    "value": "yes",
+    "quote": "Create profiles from audio files or record directly in-app",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "speech-to-text-transcription": {
+    "value": "yes",
+    "quote": "Voicebox runs OpenAI Whisper for transcription by default",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "transcript-tools": {
+    "value": "yes",
+    "quote": "**Edit inline** — tweak the transcript and save on blur",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "system-wide-dictation": {
+    "value": "yes",
+    "quote": "dictate into any text field with a global hotkey",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "timeline-editor": {
+    "value": "yes",
+    "quote": "**Stories editor** — multi-track timeline for conversations, podcasts, and narratives",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "audio-effects-or-cleanup": {
+    "value": "yes",
+    "quote": "**Post-processing effects** — pitch shift, reverb, delay, chorus, compression, and filters",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "generation-history": {
+    "value": "yes",
+    "quote": "Every generation supports multiple versions with provenance tracking",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "batch-job-queue": {
+    "value": "yes",
+    "quote": "Serial execution queue prevents GPU contention",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "ai-assisted-editing": {
+    "value": "yes",
+    "quote": "**LLM refinement** — optional cleanup of ums, stutters, and false starts before paste",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "openai-compatible-api": {
+    "value": "yes",
+    "quote": "`POST /v1/audio/speech` and `GET /v1/models`, so any OpenAI TTS client works",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "REST API plus a built-in MCP server",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "ai-agent-integration": {
+    "value": "yes",
+    "quote": "REST API plus a built-in MCP server for integrating voice I/O",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "| Docker | `docker compose up` |",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "cloud-service-integrations": {
+    "value": "yes",
+    "quote": "send dictation refinement and personalities to any OpenAI-compatible chat endpoint",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "macOS (MLX/Metal), Windows (CUDA), Linux (CUDA or ROCm), Docker.",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "macOS (MLX/Metal), Windows (CUDA), Linux (CUDA or ROCm)",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "Installers ship CPU, CUDA and Linux ROCm",
+    "source": "https://github.com/jamiepine/voicebox/blob/3448b18eb769349bf64a1e54737aa368a1446678/README.md"
+   }
+  },
+  "abus-aikorea/voice-pro": {
+   "voice-cloning": {
+    "value": "yes",
+    "quote": "Zero-shot voice cloning: **F5-TTS**, **E2-TTS**, **CosyVoice**",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "Multilingual text-to-speech: **Edge-TTS**, **kokoro**",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "multilingual-speech": {
+    "value": "yes",
+    "quote": "zero-shot voice cloning in 30 languages including Korean, with 48kHz output",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "built-in-voices": {
+    "value": "yes",
+    "quote": "**Edge-TTS**: 100+ languages, 400+ voices",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "voice-design-from-text": {
+    "value": "yes",
+    "quote": "**Voice Design** (describe a voice in words, no reference audio needed)",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "delivery-style-controls": {
+    "value": "yes",
+    "quote": "TTS with speed, volume, & pitch controls",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "long-text-handling": {
+    "value": "yes",
+    "quote": "CosyVoice keeps the whole sentence when it synthesizes a long line in several pieces",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "multiple-speech-models": {
+    "value": "yes",
+    "quote": "Options: **Edge-TTS**, **F5-TTS**, **CosyVoice**, **VoxCPM2**, **kokoro**",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "generation-parameter-settings": {
+    "value": "yes",
+    "quote": "CFG and inference steps are now in a collapsed **Advanced Settings** section.",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "audio-export-formats": {
+    "value": "yes",
+    "quote": "Output options: WAV, FLAC, MP3",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "dubbing": {
+    "value": "yes",
+    "quote": "An AI-powered web application for speech recognition, translation, and dubbing",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "preserves-timing-or-background-audio": {
+    "value": "yes",
+    "quote": "Subtitle-based TTS keeps each line's original duration when lines are pushed back",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "translation": {
+    "value": "yes",
+    "quote": "Instant translation for 100+ languages: **Deep-Translator**",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "speech-to-text-transcription": {
+    "value": "yes",
+    "quote": "Top-tier speech recognition: **Whisper**, **Faster-Whisper**, **Whisper-Timestamped**",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "subtitle-files": {
+    "value": "yes",
+    "quote": "Supports subtitle files (ASS, SSA, SRT, etc.)",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "subtitles-on-video": {
+    "value": "yes",
+    "quote": "Video-integrated subtitle display",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "video-link-downloads": {
+    "value": "yes",
+    "quote": "YouTube video downloads & audio extraction",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "audio-effects-or-cleanup": {
+    "value": "yes",
+    "quote": "Word-level highlighting & denoise options",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "stem-separation": {
+    "value": "yes",
+    "quote": "Voice separation with **Demucs**",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Voice-Pro is a state-of-the-art web app that transforms multimedia content creation.",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "cloud-service-integrations": {
+    "value": "yes",
+    "quote": "optional **Azure TTS** with your own keys",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "It works well on Windows with NVIDIA GPU.",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "laptops with an integrated + NVIDIA GPU are no longer installed in CPU mode",
+    "source": "https://github.com/abus-aikorea/voice-pro/blob/5a280a686a3d703827b8f2fa846d13e534b113d6/README.md"
+   }
+  },
+  "tarpetos/mimvox": {
+   "voice-cloning": {
+    "value": "yes",
+    "quote": "Clone your own voice on your own computer, then type text in any of 70 languages",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "from then on you type any text in any of 70 languages and hear it spoken",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "multilingual-speech": {
+    "value": "yes",
+    "quote": "type text in any of 70 languages and hear it in your voice",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "voice-design-from-text": {
+    "value": "yes",
+    "quote": "setup, recording a voice, training, speaking, audiobooks, dubbing, and designing new voices",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "expression-tags": {
+    "value": "yes",
+    "quote": "Write `[laugh]`, `[sigh]`, `[oh]`, `[ah]` or `[hmm]` for a sound",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "delivery-style-controls": {
+    "value": "yes",
+    "quote": "`[whisper]`, `[shout]`, `[sad]`, `[happy]` or `[angry]` for the style of the rest of a sentence",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "long-text-handling": {
+    "value": "yes",
+    "quote": "Long text is split into segments and each segment plays as soon as it is ready",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "runs-locally": {
+    "value": "yes",
+    "quote": "Everything runs on your computer: your recordings, your voice models and the generated speech are never",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "No account, no cloud, no telemetry.",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "multiple-speech-models": {
+    "value": "yes",
+    "quote": "Five optional parts add other models to choose from",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "multi-speaker-dialogue": {
+    "value": "yes",
+    "quote": "a local language model (Gemma 4, optional) finds who says each line",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "streaming-speech": {
+    "value": "yes",
+    "quote": "each segment plays as soon as it is ready, while the rest is still being generated",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "generation-parameter-settings": {
+    "value": "yes",
+    "quote": "**Expressiveness** and **Voice match**. The validated defaults are already set",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "audio-export-formats": {
+    "value": "yes",
+    "quote": "WAV by default, or MP3, FLAC, OGG, Opus, M4A, AIFF",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "audiobook-creation": {
+    "value": "yes",
+    "quote": "**Book** mode reads it in your voice, one file per chapter",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "chaptered-m4b-export": {
+    "value": "yes",
+    "quote": "optionally one M4B with chapter marks",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "saved-voice-library": {
+    "value": "yes",
+    "quote": "Keep more than one voice (for example \"Studio\" and \"Casual\"), rename or delete them",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "custom-voice-training": {
+    "value": "yes",
+    "quote": "The app prepares the dataset, extracts features, trains the timbre model, builds its index",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "voice-conversion": {
+    "value": "yes",
+    "quote": "it translates and dubs it (or re-speaks it, or converts the voice) in your voice",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "in-app-voice-recording": {
+    "value": "yes",
+    "quote": "read a short guided text into your microphone",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "reference-audio-preprocessing": {
+    "value": "yes",
+    "quote": "A fan, hum, the street or people talking nearby are removed while you record",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "dubbing": {
+    "value": "yes",
+    "quote": "Drop a video on **Edit** and it translates and dubs it",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "preserves-timing-or-background-audio": {
+    "value": "yes",
+    "quote": "the original music and sound effects are separated from the old voice and kept under yours",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "translation": {
+    "value": "yes",
+    "quote": "Also in Edit's Translate & dub and Re-speak into English.",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "speech-to-text-transcription": {
+    "value": "yes",
+    "quote": "OpenAI-compatible speech and transcription endpoints",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "stem-separation": {
+    "value": "yes",
+    "quote": "the original music and sound effects are separated from the old voice",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "audio-effects-or-cleanup": {
+    "value": "yes",
+    "quote": "**Background noise removal**",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "generation-history": {
+    "value": "yes",
+    "quote": "Every result is saved as one file in the format you pick",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "ai-audio-watermarking": {
+    "value": "yes",
+    "quote": "Every voice Mimvox generates carries a mark in its sound",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "openai-compatible-api": {
+    "value": "yes",
+    "quote": "OpenAI-compatible speech and transcription endpoints",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "other programs use Mimvox over HTTP",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "ai-agent-integration": {
+    "value": "yes",
+    "quote": "`mimvox-mcp` lets Claude and other AI assistants speak in your voice and read books",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "`mimvox-server` runs it all without the window.",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "Mimvox is a desktop app.",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "A graphics card (8 GB recommended) or an Apple Silicon Mac",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "in-app-model-management": {
+    "value": "yes",
+    "quote": "Five optional parts add other models to choose from",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "multilingual-interface": {
+    "value": "yes",
+    "quote": "Every screen, the speech engine's messages and the release notes are in English, Ukrainian, Russian",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "partial",
+    "quote": "Depends on your hardware; slow without a graphics card",
+    "source": "https://github.com/tarpetos/mimvox/blob/fe5763460ace93d4ee32e735452ba8b75d09565b/README.md",
+    "second_check": true
+   }
+  },
+  "devnen/Chatterbox-TTS-Server": {
+   "voice-cloning": {
+    "value": "yes",
+    "quote": "Generate speech using a voice similar to an uploaded reference audio file.",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "capabilities for generating high-quality speech",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "multilingual-speech": {
+    "value": "yes",
+    "quote": "Multilingual brings **23-language support**",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "built-in-voices": {
+    "value": "yes",
+    "quote": "Select from curated, ready-to-use synthetic voices",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "expression-tags": {
+    "value": "yes",
+    "quote": "Supported tags include `[laugh]`, `[cough]`, and `[chuckle]`",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "delivery-style-controls": {
+    "value": "yes",
+    "quote": "emotion exaggeration control and zero-shot voice cloning",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "long-text-handling": {
+    "value": "yes",
+    "quote": "Intelligently splits long plain text inputs into manageable chunks based on sentence structure",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "runs-locally": {
+    "value": "yes",
+    "quote": "**Self-host Resemble AI's [Chatterbox] open-source TTS family",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "multiple-speech-models": {
+    "value": "yes",
+    "quote": "Instantly hot-swap between **Original Chatterbox**, **Chatterbox Multilingual**, and **Chatterbox‑Turbo**",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "streaming-speech": {
+    "value": "yes",
+    "quote": "opt-in `stream: true` parameter returns a `StreamingResponse` that flushes WAV bytes per chunk",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "generation-parameter-settings": {
+    "value": "yes",
+    "quote": "preset loading, reference audio management, and generation parameter tuning",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "audiobook-creation": {
+    "value": "yes",
+    "quote": "simply paste an entire book's text and the server automatically processes it",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "openai-compatible-api": {
+    "value": "yes",
+    "quote": "behind an OpenAI‑compatible API and a modern Web UI",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "**Streaming `/tts` endpoint**",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "providing a robust [FastAPI] server",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "**Docker support** for easy, reproducible containerized deployment on any platform.",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "A **modern Web UI** for easy experimentation",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Runs accelerated on NVIDIA (CUDA), AMD (ROCm), and Apple Silicon (MPS) GPUs",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "with an automatic fallback to **CPU**, ensuring you can run on any hardware",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   },
+   "in-app-model-management": {
+    "value": "yes",
+    "quote": "simply select from the dropdown and the backend automatically loads your choice",
+    "source": "https://github.com/devnen/Chatterbox-TTS-Server/blob/915ae289340e10c6047f27f47e22eae9bf350c32/README.md"
+   }
+  },
+  "mirli-ai/soundbox": {
+   "voice-cloning": {
+    "value": "yes",
+    "quote": "Clone a voice from up to five clips, recorded or uploaded",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "**Text-to-speech and voice cloning.** 45 speech models",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "built-in-voices": {
+    "value": "yes",
+    "quote": "Clone it, pick a built-in, or import one.",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "long-text-handling": {
+    "value": "yes",
+    "quote": "voice it paragraph by paragraph with takes and locks",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "runs-locally": {
+    "value": "yes",
+    "quote": "app that runs open-weight models on your own computer",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "No account, no credits, works offline.",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "multiple-speech-models": {
+    "value": "yes",
+    "quote": "45 speech models, from Kokoro to Chatterbox, IndexTTS 2 and Fish Audio S2 Pro",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "multi-speaker-dialogue": {
+    "value": "yes",
+    "quote": "Paste a script, cast saved voices onto its lines",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "pronunciation-control": {
+    "value": "yes",
+    "quote": "Cast a narrator and a voice per character, fix pronunciations",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "streaming-speech": {
+    "value": "yes",
+    "quote": "`POST /api/speak/stream` sends audio while the line is still being generated",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "audio-export-formats": {
+    "value": "yes",
+    "quote": "export MP3, WAV, FLAC or M4B with chapters",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "audiobook-creation": {
+    "value": "yes",
+    "quote": "Import an EPUB, PDF, DOCX, text file or web page",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "chaptered-m4b-export": {
+    "value": "yes",
+    "quote": "export MP3, WAV, FLAC or M4B with chapters",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "saved-voice-library": {
+    "value": "yes",
+    "quote": "keep it in Voice Lab to reuse anywhere",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "voice-conversion": {
+    "value": "yes",
+    "quote": "Voice conversion turns one recording into another voice.",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "in-app-voice-recording": {
+    "value": "yes",
+    "quote": "Up to five clips of one speaker, recorded or uploaded.",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "speech-to-text-transcription": {
+    "value": "yes",
+    "quote": "`/v1/audio/transcriptions` routes",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "timeline-editor": {
+    "value": "yes",
+    "quote": "A timeline with effects racks, MIDI and a piano roll",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "audio-effects-or-cleanup": {
+    "value": "yes",
+    "quote": "A timeline with effects racks",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "sound-effects-generation": {
+    "value": "yes",
+    "quote": "Type the material, the action and the space, and get foley, game SFX, UI sounds",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "music-generation": {
+    "value": "yes",
+    "quote": "Instrumentals and loops from a style prompt, or full songs with vocals from a lyric sheet",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "stem-separation": {
+    "value": "yes",
+    "quote": "Split any track into vocals, drums, bass and the rest",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "generation-history": {
+    "value": "yes",
+    "quote": "Every take in one list, with the player along the bottom.",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "ai-assisted-editing": {
+    "value": "yes",
+    "quote": "An assistant in the editor turns a request into steps you accept or reject.",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "output-quality-checks": {
+    "value": "yes",
+    "quote": "Every render is checked as it is saved for silence, clipping and a level that is too loud",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "openai-compatible-api": {
+    "value": "yes",
+    "quote": "OpenAI-compatible `/v1/audio/speech` and `/v1/audio/transcriptions` routes",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "Everything the app does is available on port 17494",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "ai-agent-integration": {
+    "value": "yes",
+    "quote": "An MCP server with 49 tools for Claude Code, Cursor and other clients",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "The command > is `mirli` and the MCP tools are `mirli.*`",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "The server and web UI run headless in one container",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "docker compose up -d",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "The server and web UI run headless in one container",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "cloud-service-integrations": {
+    "value": "yes",
+    "quote": "Bring your own ElevenLabs or fal key through custom endpoints",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "The [download page] picks the installer for your system.",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "CUDA. A few GB of VRAM covers the verified models",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   },
+   "in-app-model-management": {
+    "value": "yes",
+    "quote": "Four packs, or pick models one at a time.",
+    "source": "https://github.com/mirli-ai/soundbox/blob/6097b5d3bd14265156e42138cb8c869946596309/README.md"
+   }
+  },
+  "devnen/Dia-TTS-Server": {
+   "voice-cloning": {
+    "value": "yes",
+    "quote": "Perform voice cloning using reference audio prompts.",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "allowing you to use Dia TTS with tools expecting OpenAI's API structure.",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "built-in-voices": {
+    "value": "yes",
+    "quote": "Select from 43 curated, ready-to-use synthetic voices",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "expression-tags": {
+    "value": "yes",
+    "quote": "Include non-verbal sounds like `(laughs)`, `(sighs)`, `(clears throat)`.",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "long-text-handling": {
+    "value": "yes",
+    "quote": "Intelligently splits long text inputs into manageable chunks based on sentence structure and speaker tags",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "runs-locally": {
+    "value": "yes",
+    "quote": "Self-host the powerful [Nari Labs Dia TTS models]",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "multiple-speech-models": {
+    "value": "yes",
+    "quote": "Switch between all three models directly from the Web UI without restarting the server.",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "multi-speaker-dialogue": {
+    "value": "yes",
+    "quote": "Generate multi-speaker dialogue using `[S1]` / `[S2]` tags.",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "generation-parameter-settings": {
+    "value": "yes",
+    "quote": "Adjust generation settings (CFG Scale, Temperature, Speed, Seed, etc.) via sliders and inputs.",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "saved-voice-library": {
+    "value": "yes",
+    "quote": "43 curated, ready-to-use synthetic voices stored in the `./voices` directory.",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "reference-audio-preprocessing": {
+    "value": "yes",
+    "quote": "Automatic reference audio processing: mono conversion, resampling to 44.1kHz, truncation (~20s).",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "audio-effects-or-cleanup": {
+    "value": "yes",
+    "quote": "Automatically applies silence trimming (leading/trailing), internal silence reduction, and unvoiced segment removal",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "openai-compatible-api": {
+    "value": "yes",
+    "quote": "**OpenAI-Compatible API Endpoint** (`/v1/audio/speech`) for easy integration",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "**Custom API Endpoint** (`/tts`) exposing all Dia generation parameters",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Self-host the powerful [Nari Labs Dia TTS models]",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "Containerized deployment via [Docker] and Docker Compose.",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "A **modern Web UI** for easy experimentation, preset loading, reference audio management",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Automatically uses NVIDIA CUDA if available, falls back to CPU.",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "Runs accelerated on NVIDIA GPUs (CUDA) with CPU fallback.",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "in-app-model-management": {
+    "value": "yes",
+    "quote": "Cancel in-progress model downloads via the UI when you change your mind mid-switch.",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md"
+   },
+   "speech-to-text-transcription": {
+    "value": "partial",
+    "quote": "Added `openai-whisper` for automatic transcript generation as an experimental fallback during cloning.",
+    "source": "https://github.com/devnen/Dia-TTS-Server/blob/14c8db426b4d5934da71fc5575f0e424eaf7fc45/README.md",
+    "second_check": true
+   }
+  },
+  "msrbuilds/voice-studio": {
+   "voice-cloning": {
+    "value": "yes",
+    "quote": "zero-shot voice cloning across 23 languages.",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "A local web UI for **multiple open-source TTS models**",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "multilingual-speech": {
+    "value": "yes",
+    "quote": "0.6B zero-shot multilingual TTS (600+ languages)",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "built-in-voices": {
+    "value": "yes",
+    "quote": "1.7B with 9 premium built-in voices, free-text style control, and 10 languages",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "voice-design-from-text": {
+    "value": "yes",
+    "quote": "2B tokenizer-free TTS, 48 kHz, 30 languages, with voice design",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "delivery-style-controls": {
+    "value": "yes",
+    "quote": "Qwen3-TTS pairs 9 premium built-in voices with an always-on free-text **style prompt**",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "runs-locally": {
+    "value": "yes",
+    "quote": "**Fully offline** — no cloud, no telemetry, audio never leaves your machine.",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "multiple-speech-models": {
+    "value": "yes",
+    "quote": "**Seven TTS engines, switchable from the UI**",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "multi-speaker-dialogue": {
+    "value": "yes",
+    "quote": "the 1.5B model supports up to 4 speakers; UI lets you assign a different voice",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "generation-parameter-settings": {
+    "value": "yes",
+    "quote": "an Advanced panel (temperature / top-p / top-k / repetition penalty / seed).",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "saved-voice-library": {
+    "value": "yes",
+    "quote": "mono 1–60s clips, with name / gender / language fields, stored in `backend/uploads/`.",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "dubbing": {
+    "value": "yes",
+    "quote": "pick any voice, and **re-voice the whole clip** in that voice.",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "preserves-timing-or-background-audio": {
+    "value": "yes",
+    "quote": "audio-in → audio-out, with the original pauses preserved (natural timing, no time-stretch).",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "translation": {
+    "value": "yes",
+    "quote": "Powers cross-language dubbing and translating a transcript (with `.srt` / `.vtt` export)",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "speech-to-text-transcription": {
+    "value": "yes",
+    "quote": "**Whisper large-v3-turbo**, in-process, 99 languages.",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "transcript-tools": {
+    "value": "yes",
+    "quote": "Drop an audio file for an editable transcript, then Copy, \"Send to Text-to-Voice\"",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "subtitle-files": {
+    "value": "yes",
+    "quote": "editable transcript, then Copy, \"Send to Text-to-Voice\", or export `.srt` / `.vtt` subtitles.",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "build the UI and serve it + the API on one port (:8880)",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "python -m backend.cli --engine vibevoice --device cuda",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "A local web UI for **multiple open-source TTS models**",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "**GPU / CPU / MPS** — auto-detects; falls back to CPU if CUDA is unavailable.",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "Runs on CPU with no torch/GPU — the \"runs on anything\" tier.",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   },
+   "in-app-model-management": {
+    "value": "yes",
+    "quote": "**install / download weights / delete weights / uninstall** straight from the engine menu",
+    "source": "https://github.com/msrbuilds/voice-studio/blob/4ffa945627dd599e308b7e6ef4e55fb172c6a09c/README.md"
+   }
+  },
+  "BernieTv/ElevenLabs-Clone": {
+   "voice-cloning": {
+    "value": "yes",
+    "quote": "**Seed-VC** for seamless voice cloning",
+    "source": "https://github.com/BernieTv/ElevenLabs-Clone/blob/5c3aff322c172ae714c57e930057065982f9f8a8/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "**StyleTTS2** for lifelike text-to-speech",
+    "source": "https://github.com/BernieTv/ElevenLabs-Clone/blob/5c3aff322c172ae714c57e930057065982f9f8a8/README.md"
+   },
+   "built-in-voices": {
+    "value": "yes",
+    "quote": "Multiple pre-trained voice models",
+    "source": "https://github.com/BernieTv/ElevenLabs-Clone/blob/5c3aff322c172ae714c57e930057065982f9f8a8/README.md"
+   },
+   "custom-voice-training": {
+    "value": "yes",
+    "quote": "All models are fine-tuned for custom voices",
+    "source": "https://github.com/BernieTv/ElevenLabs-Clone/blob/5c3aff322c172ae714c57e930057065982f9f8a8/README.md"
+   },
+   "voice-conversion": {
+    "value": "yes",
+    "quote": "**🎭 Voice Conversion** with **Seed-VC**",
+    "source": "https://github.com/BernieTv/ElevenLabs-Clone/blob/5c3aff322c172ae714c57e930057065982f9f8a8/README.md"
+   },
+   "sound-effects-generation": {
+    "value": "yes",
+    "quote": "| Text-to-SFX / Audio | [`Make-an-audio`] |",
+    "source": "https://github.com/BernieTv/ElevenLabs-Clone/blob/5c3aff322c172ae714c57e930057065982f9f8a8/README.md"
+   },
+   "generation-history": {
+    "value": "yes",
+    "quote": "📝 Audio history tracking",
+    "source": "https://github.com/BernieTv/ElevenLabs-Clone/blob/5c3aff322c172ae714c57e930057065982f9f8a8/README.md"
+   },
+   "batch-job-queue": {
+    "value": "yes",
+    "quote": "Inngest queue to manage workload",
+    "source": "https://github.com/BernieTv/ElevenLabs-Clone/blob/5c3aff322c172ae714c57e930057065982f9f8a8/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "exposed through blazing-fast FastAPI endpoints",
+    "source": "https://github.com/BernieTv/ElevenLabs-Clone/blob/5c3aff322c172ae714c57e930057065982f9f8a8/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "This is a full-stack, self-hosted clone of ElevenLabs",
+    "source": "https://github.com/BernieTv/ElevenLabs-Clone/blob/5c3aff322c172ae714c57e930057065982f9f8a8/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "Dockerized AI stack for easy deployment",
+    "source": "https://github.com/BernieTv/ElevenLabs-Clone/blob/5c3aff322c172ae714c57e930057065982f9f8a8/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "The frontend is powered by **Next.js** and the **T3 Stack**",
+    "source": "https://github.com/BernieTv/ElevenLabs-Clone/blob/5c3aff322c172ae714c57e930057065982f9f8a8/README.md"
+   },
+   "accounts-access-control-or-billing": {
+    "value": "yes",
+    "quote": "Auth.js handles authentication, credits are managed dynamically",
+    "source": "https://github.com/BernieTv/ElevenLabs-Clone/blob/5c3aff322c172ae714c57e930057065982f9f8a8/README.md"
+   },
+   "cloud-service-integrations": {
+    "value": "yes",
+    "quote": "AWS S3 integration for audio file storage",
+    "source": "https://github.com/BernieTv/ElevenLabs-Clone/blob/5c3aff322c172ae714c57e930057065982f9f8a8/README.md"
+   }
+  },
+  "itsjwill/vanta": {
+   "voice-cloning": {
+    "value": "yes",
+    "quote": "Give it 60 seconds of anyone's voice. It creates a clone that can say anything you type",
+    "source": "https://github.com/itsjwill/vanta/blob/350b053ee18fb856a87516cfbfd1ad2295c26a73/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "voice.speak(\"your text\")` returns an audio URL",
+    "source": "https://github.com/itsjwill/vanta/blob/350b053ee18fb856a87516cfbfd1ad2295c26a73/README.md"
+   },
+   "multilingual-speech": {
+    "value": "yes",
+    "quote": "say anything you type, in real-time, in any language.",
+    "source": "https://github.com/itsjwill/vanta/blob/350b053ee18fb856a87516cfbfd1ad2295c26a73/README.md"
+   },
+   "runs-locally": {
+    "value": "yes",
+    "quote": "motion graphics — all running locally.",
+    "source": "https://github.com/itsjwill/vanta/blob/350b053ee18fb856a87516cfbfd1ad2295c26a73/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "No API keys. No subscriptions. No per-video charges.",
+    "source": "https://github.com/itsjwill/vanta/blob/350b053ee18fb856a87516cfbfd1ad2295c26a73/README.md"
+   },
+   "multiple-speech-models": {
+    "value": "yes",
+    "quote": "The `voice-clone.ts` integration runs a local GPT-SoVITS or OpenVoice server.",
+    "source": "https://github.com/itsjwill/vanta/blob/350b053ee18fb856a87516cfbfd1ad2295c26a73/README.md"
+   },
+   "speech-to-text-transcription": {
+    "value": "yes",
+    "quote": "The `auto-captions.ts` integration sends audio to a local Whisper server",
+    "source": "https://github.com/itsjwill/vanta/blob/350b053ee18fb856a87516cfbfd1ad2295c26a73/README.md"
+   },
+   "subtitles-on-video": {
+    "value": "yes",
+    "quote": "Render them as animated captions in your video",
+    "source": "https://github.com/itsjwill/vanta/blob/350b053ee18fb856a87516cfbfd1ad2295c26a73/README.md"
+   },
+   "timeline-editor": {
+    "value": "yes",
+    "quote": "drag-and-drop editor, video timeline, 100+ GPU-accelerated transitions",
+    "source": "https://github.com/itsjwill/vanta/blob/350b053ee18fb856a87516cfbfd1ad2295c26a73/README.md"
+   },
+   "sound-effects-generation": {
+    "value": "yes",
+    "quote": "it generates synchronized sound effects — footsteps, doors, ambience",
+    "source": "https://github.com/itsjwill/vanta/blob/350b053ee18fb856a87516cfbfd1ad2295c26a73/README.md"
+   },
+   "music-generation": {
+    "value": "yes",
+    "quote": "The `ai-music.ts` integration sends a text prompt to the local ACE-Step server",
+    "source": "https://github.com/itsjwill/vanta/blob/350b053ee18fb856a87516cfbfd1ad2295c26a73/README.md"
+   },
+   "video-or-image-tools": {
+    "value": "yes",
+    "quote": "talking-head avatars + animated captions + AI video generation + AI music generation + background removal",
+    "source": "https://github.com/itsjwill/vanta/blob/350b053ee18fb856a87516cfbfd1ad2295c26a73/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "100+ GPU-accelerated transitions, and motion graphics",
+    "source": "https://github.com/itsjwill/vanta/blob/350b053ee18fb856a87516cfbfd1ad2295c26a73/README.md"
+   }
+  },
+  "nasa8x/voice-studio": {
+   "voice-cloning": {
+    "value": "yes",
+    "quote": "Clone any voice in seconds from an uploaded audio/video file, live microphone recording",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "Studio Text-to-Speech (Smart Long-Form Synthesis & Expression Tags)",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "multilingual-speech": {
+    "value": "yes",
+    "quote": "**600+ languages**, zero-shot voice cloning & structured Voice Design",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "built-in-voices": {
+    "value": "yes",
+    "quote": "**16 languages**, 8 built-in voices (`Nina`..`Sam`)",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "voice-design-from-text": {
+    "value": "yes",
+    "quote": "Have no audio sample? Describe the exact character in plain text",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "expression-tags": {
+    "value": "yes",
+    "quote": "supports **19 canonical Sound & Delivery expression tags**",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "delivery-style-controls": {
+    "value": "yes",
+    "quote": "lets you tune **Speed**, **Sentence Pause**, and **Line-Break Pause**",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "long-text-handling": {
+    "value": "yes",
+    "quote": "uses **sentence-preserving balanced chunking** with seamless crossfade stitching",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "runs-locally": {
+    "value": "yes",
+    "quote": "it runs **100% locally** on Apple Silicon",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "multiple-speech-models": {
+    "value": "yes",
+    "quote": "run any Hugging Face voice model privately on your own hardware",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "multi-speaker-dialogue": {
+    "value": "yes",
+    "quote": "Script podcasts, skits, and training scenarios with multiple speakers, per-turn voice overrides",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "generation-parameter-settings": {
+    "value": "yes",
+    "quote": "lets you tune **Speed**, **Sentence Pause**, and **Line-Break Pause**",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "audio-export-formats": {
+    "value": "yes",
+    "quote": "export chapter-indexed **`.M4B`** or **`.MP3`** audiobooks",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "audiobook-creation": {
+    "value": "yes",
+    "quote": "Import `.EPUB`, `.TXT`, or `.MD` manuscripts, attach **cover art** and author metadata",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "chaptered-m4b-export": {
+    "value": "yes",
+    "quote": "export chapter-indexed **`.M4B`** or **`.MP3`** audiobooks",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "saved-voice-library": {
+    "value": "yes",
+    "quote": "tag rich profile attributes (**Gender**, **6 Age Tiers**, **Timbre**, **10 Styles**), and confirm usage rights before saving.",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "voice-conversion": {
+    "value": "yes",
+    "quote": "Singing & speech voice conversion",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "in-app-voice-recording": {
+    "value": "yes",
+    "quote": "live microphone recording, or **OS-native System Audio Loopback**",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "reference-audio-preprocessing": {
+    "value": "yes",
+    "quote": "**waveform trimmer**, toggle automatic noise reduction & silence trimming",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "dubbing": {
+    "value": "yes",
+    "quote": "Upload your source video and `.srt` file, assign a default narrator or distinct character voices per cue",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "preserves-timing-or-background-audio": {
+    "value": "yes",
+    "quote": "sync each spoken line to its exact subtitle window via FFmpeg `atempo`",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "speech-to-text-transcription": {
+    "value": "yes",
+    "quote": "transcribes locally with `mlx-audio` Whisper or `faster-whisper`",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "system-wide-dictation": {
+    "value": "yes",
+    "quote": "enable **Global Dictation** to speak into any desktop app with a system-wide hotkey.",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "subtitle-files": {
+    "value": "yes",
+    "quote": "ready for 1-click export to **SRT**, **WebVTT**, or **JSON**.",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "timeline-editor": {
+    "value": "yes",
+    "quote": "Layer generated voiceovers, dialogue stems, and background music on a responsive multi-track timeline.",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "audio-effects-or-cleanup": {
+    "value": "yes",
+    "quote": "apply automatic voice-over-BGM ducking, and export loudness-normalized mixes via FFmpeg.",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "music-generation": {
+    "value": "yes",
+    "quote": "Full-song local generation with lyrics, style tags, cover & repaint",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "stem-separation": {
+    "value": "yes",
+    "quote": "Vocal/instrumental & multi-stem separation (RoFormer / Demucs)",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "openai-compatible-api": {
+    "value": "yes",
+    "quote": "with an OpenAI-compatible REST API and native MCP server built in.",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "http-api": {
+    "value": "yes",
+    "quote": "OpenAI-compatible REST API",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "ai-agent-integration": {
+    "value": "yes",
+    "quote": "wire **Claude Desktop**, **Cursor**, **Windsurf**, or **Antigravity** directly via **Streamable HTTP MCP**",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "Built with a native **Tauri v2 + Rust** shell",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "NVIDIA (`CUDA`), AMD (`ROCm`)",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "and modern CPUs (`ONNX`/`GGUF`)",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "in-app-model-management": {
+    "value": "yes",
+    "quote": "Deleting a model safely frees its physical weights and unused driver venv",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   },
+   "multilingual-interface": {
+    "value": "yes",
+    "quote": "studio interface (7 languages: `EN`, `VI`, `ZH`, `JA`, `KO`, `FR`, `ES`)",
+    "source": "https://github.com/nasa8x/voice-studio/blob/507a1fb2e669f27571280bcbe9ae8c99d55cee70/README.md"
+   }
+  },
+  "stronghamjji/PersoDub": {
+   "voice-cloning": {
+    "value": "yes",
+    "quote": "Drop in a video. Clone the voice. Dub it into any of 646 languages.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "multilingual-speech": {
+    "value": "yes",
+    "quote": "646 languages on your computer with OmniVoice, 100+ with the Perso API",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "runs-locally": {
+    "value": "yes",
+    "quote": "PersoDub dubs on this computer by default.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "Start dubbing uses this computer by default and needs no key.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "multiple-speech-models": {
+    "value": "yes",
+    "quote": "a local LLM or ChatGPT, Qwen3-TTS or OmniVoice.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "multi-speaker-dialogue": {
+    "value": "yes",
+    "quote": "One video in, one dubbed video out, in each speaker's own voice.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "dubbing": {
+    "value": "yes",
+    "quote": "One video in, one dubbed video out, in each speaker's own voice.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "preserves-timing-or-background-audio": {
+    "value": "yes",
+    "quote": "**Everything else is kept.** Music and effects stay.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "translation": {
+    "value": "yes",
+    "quote": "set **Translation**, under **Dubbing step settings**, to **Hunyuan** or **Gemma 3**.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "speech-to-text-transcription": {
+    "value": "yes",
+    "quote": "Speech-to-text uses Whisper unless you choose Perso API",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "transcript-tools": {
+    "value": "yes",
+    "quote": "Change the words, the speaker or the voice of one line",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "subtitle-files": {
+    "value": "yes",
+    "quote": "The translated `.srt` comes with the video",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "subtitles-on-video": {
+    "value": "yes",
+    "quote": "Put a subtitle file on a video in the look you choose.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "video-link-downloads": {
+    "value": "yes",
+    "quote": "Drop in a video or an audio file, or paste a link.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "timeline-editor": {
+    "value": "yes",
+    "quote": "Cut on the timeline, or tell the Dub Agent what to fix.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "stem-separation": {
+    "value": "yes",
+    "quote": "Mel-Band RoFormer or Demucs",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "video-or-image-tools": {
+    "value": "yes",
+    "quote": "Box the subtitles, press **Erase**, and dub the clean video.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "ai-assisted-editing": {
+    "value": "yes",
+    "quote": "tell the **Dub Agent** \"make line 2 fit\". Only that line is remade.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "cloud-service-integrations": {
+    "value": "yes",
+    "quote": "To dub with the Perso API instead, save a free [Perso API key]",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "Download for [macOS] or [Windows]",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "17 GB on a Windows PC with an NVIDIA GPU, 9 GB without one.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "17 GB on a Windows PC with an NVIDIA GPU, 9 GB without one.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   },
+   "automatic-app-updates": {
+    "value": "yes",
+    "quote": "From 0.8.5 on, PersoDub updates itself.",
+    "source": "https://github.com/stronghamjji/PersoDub/blob/51c9d8b7eb03374f65c1918c739dca6b6aa80eb9/README.md"
+   }
+  },
+  "allmybusinessorg/Freeelevenlabs": {
+   "voice-cloning": {
+    "value": "yes",
+    "quote": "Clone any human voice with continuous acoustic pitch fidelity using just a 3-second reference audio sample.",
+    "source": "https://github.com/allmybusinessorg/Freeelevenlabs/blob/651940343fe73485ecd44b74649a34204835c0a3/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "unlimited, 100% offline AI voice cloning and continuous speech generation for Windows 10 & 11",
+    "source": "https://github.com/allmybusinessorg/Freeelevenlabs/blob/651940343fe73485ecd44b74649a34204835c0a3/README.md"
+   },
+   "voice-design-from-text": {
+    "value": "yes",
+    "quote": "Describe voice emotion, accent, age, pitch, and speech tempo in plain natural text.",
+    "source": "https://github.com/allmybusinessorg/Freeelevenlabs/blob/651940343fe73485ecd44b74649a34204835c0a3/README.md"
+   },
+   "delivery-style-controls": {
+    "value": "yes",
+    "quote": "Describe voice emotion, accent, age, pitch, and speech tempo in plain natural text.",
+    "source": "https://github.com/allmybusinessorg/Freeelevenlabs/blob/651940343fe73485ecd44b74649a34204835c0a3/README.md"
+   },
+   "runs-locally": {
+    "value": "yes",
+    "quote": "Your voice recordings, text prompts, and generated audio files never leave your computer.",
+    "source": "https://github.com/allmybusinessorg/Freeelevenlabs/blob/651940343fe73485ecd44b74649a34204835c0a3/README.md"
+   },
+   "desktop-apps": {
+    "value": "yes",
+    "quote": "open-source desktop application engineered to provide unlimited, 100% offline AI voice cloning",
+    "source": "https://github.com/allmybusinessorg/Freeelevenlabs/blob/651940343fe73485ecd44b74649a34204835c0a3/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Generates 10 seconds of audio in 1 to 3 seconds on consumer NVIDIA GeForce RTX GPUs",
+    "source": "https://github.com/allmybusinessorg/Freeelevenlabs/blob/651940343fe73485ecd44b74649a34204835c0a3/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "CPU Execution Supported",
+    "source": "https://github.com/allmybusinessorg/Freeelevenlabs/blob/651940343fe73485ecd44b74649a34204835c0a3/README.md"
+   }
+  },
+  "Pr1ncep5/echonic": {
+   "voice-cloning": {
+    "value": "yes",
+    "quote": "Upload an existing audio file or record yourself directly from your browser",
+    "source": "https://github.com/Pr1ncep5/echonic/blob/488bf0d080d3223c640e043579c0bd218f3018ba/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "Leverages the open-source _Chatterbox model_ to convert written text into natural audio.",
+    "source": "https://github.com/Pr1ncep5/echonic/blob/488bf0d080d3223c640e043579c0bd218f3018ba/README.md"
+   },
+   "built-in-voices": {
+    "value": "yes",
+    "quote": "Discover prebuilt system voices alongside custom, user-generated options.",
+    "source": "https://github.com/Pr1ncep5/echonic/blob/488bf0d080d3223c640e043579c0bd218f3018ba/README.md"
+   },
+   "delivery-style-controls": {
+    "value": "yes",
+    "quote": "You control the output with adjustable creativity and expression parameters",
+    "source": "https://github.com/Pr1ncep5/echonic/blob/488bf0d080d3223c640e043579c0bd218f3018ba/README.md"
+   },
+   "generation-parameter-settings": {
+    "value": "yes",
+    "quote": "You control the output with adjustable creativity and expression parameters",
+    "source": "https://github.com/Pr1ncep5/echonic/blob/488bf0d080d3223c640e043579c0bd218f3018ba/README.md"
+   },
+   "audio-export-formats": {
+    "value": "yes",
+    "quote": "seamlessly outputting standard formats for immediate playback or download",
+    "source": "https://github.com/Pr1ncep5/echonic/blob/488bf0d080d3223c640e043579c0bd218f3018ba/README.md"
+   },
+   "saved-voice-library": {
+    "value": "yes",
+    "quote": "Echonic instantly maps the frequency and tonality of the sample to create a reusable voice model.",
+    "source": "https://github.com/Pr1ncep5/echonic/blob/488bf0d080d3223c640e043579c0bd218f3018ba/README.md"
+   },
+   "in-app-voice-recording": {
+    "value": "yes",
+    "quote": "record yourself directly from your browser using the native audio capturing interface",
+    "source": "https://github.com/Pr1ncep5/echonic/blob/488bf0d080d3223c640e043579c0bd218f3018ba/README.md"
+   },
+   "generation-history": {
+    "value": "yes",
+    "quote": "You can also browse and replay past generations dynamically",
+    "source": "https://github.com/Pr1ncep5/echonic/blob/488bf0d080d3223c640e043579c0bd218f3018ba/README.md"
+   },
+   "self-hosted-server": {
+    "value": "yes",
+    "quote": "Echonic is designed to be completely self-hosted.",
+    "source": "https://github.com/Pr1ncep5/echonic/blob/488bf0d080d3223c640e043579c0bd218f3018ba/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "users can instantly generate lifelike audio, clone custom voices directly within their browser",
+    "source": "https://github.com/Pr1ncep5/echonic/blob/488bf0d080d3223c640e043579c0bd218f3018ba/README.md"
+   },
+   "accounts-access-control-or-billing": {
+    "value": "yes",
+    "quote": "Secure, usage-based B2B billing strictly tied to your organization using [Polar]",
+    "source": "https://github.com/Pr1ncep5/echonic/blob/488bf0d080d3223c640e043579c0bd218f3018ba/README.md"
+   },
+   "cloud-service-integrations": {
+    "value": "yes",
+    "quote": "Audio generations and custom voice samples are securely uploaded to and streamed directly from [Cloudflare R2]",
+    "source": "https://github.com/Pr1ncep5/echonic/blob/488bf0d080d3223c640e043579c0bd218f3018ba/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Echonic relies on a serverless GPU to generate speech and clone voices",
+    "source": "https://github.com/Pr1ncep5/echonic/blob/488bf0d080d3223c640e043579c0bd218f3018ba/README.md"
+   },
+   "works-without-an-account": {
+    "value": "no",
+    "quote": "Without an active Organization the request is rejected",
+    "source": "https://github.com/Pr1ncep5/echonic/blob/488bf0d080d3223c640e043579c0bd218f3018ba/README.md",
+    "second_check": true
+   }
+  },
+  "47thtechcorner/RayCodes_Ming3TTS": {
+   "voice-cloning": {
+    "value": "yes",
+    "quote": "it delivers studio zero-shot voice cloning, natural-language voice design",
+    "source": "https://github.com/47thtechcorner/RayCodes_Ming3TTS/blob/d8ba73f347a3f9113aa4fcc320b4a9352d3853b0/README.md"
+   },
+   "text-to-speech": {
+    "value": "yes",
+    "quote": "open-weight, MIT-licensed speech synthesis engine",
+    "source": "https://github.com/47thtechcorner/RayCodes_Ming3TTS/blob/d8ba73f347a3f9113aa4fcc320b4a9352d3853b0/README.md"
+   },
+   "voice-design-from-text": {
+    "value": "yes",
+    "quote": "Prompt-driven speaker synthesis without requiring reference audio files",
+    "source": "https://github.com/47thtechcorner/RayCodes_Ming3TTS/blob/d8ba73f347a3f9113aa4fcc320b4a9352d3853b0/README.md"
+   },
+   "expression-tags": {
+    "value": "yes",
+    "quote": "14 paralinguistic inline tags (`[laughter]`, `[sigh]`, `[breath]`)",
+    "source": "https://github.com/47thtechcorner/RayCodes_Ming3TTS/blob/d8ba73f347a3f9113aa4fcc320b4a9352d3853b0/README.md"
+   },
+   "runs-locally": {
+    "value": "yes",
+    "quote": "Deploy speech synthesis locally on edge devices or mini-PCs",
+    "source": "https://github.com/47thtechcorner/RayCodes_Ming3TTS/blob/d8ba73f347a3f9113aa4fcc320b4a9352d3853b0/README.md"
+   },
+   "audio-export-formats": {
+    "value": "yes",
+    "quote": "`outputs/task1_cloned_voice.wav`",
+    "source": "https://github.com/47thtechcorner/RayCodes_Ming3TTS/blob/d8ba73f347a3f9113aa4fcc320b4a9352d3853b0/README.md"
+   },
+   "multi-speaker-dialogue": {
+    "value": "no",
+    "quote": "Integrate the 7.9B Ling V3 MoE model for automated multi-speaker podcast generation.",
+    "source": "https://github.com/47thtechcorner/RayCodes_Ming3TTS/blob/d8ba73f347a3f9113aa4fcc320b4a9352d3853b0/README.md",
+    "second_check": true
+   },
+   "streaming-speech": {
+    "value": "no",
+    "quote": "Enable chunk-based streaming generation directly over WebSocket for interactive voice bots.",
+    "source": "https://github.com/47thtechcorner/RayCodes_Ming3TTS/blob/d8ba73f347a3f9113aa4fcc320b4a9352d3853b0/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

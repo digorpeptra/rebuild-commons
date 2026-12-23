@@ -1,0 +1,1586 @@
+{
+ "software": "PM2",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "reads-pm2-ecosystem-files",
+   "name": "Reads PM2 ecosystem files",
+   "group": "Configuration and migration"
+  },
+  {
+   "id": "migrates-from-pm2",
+   "name": "Migrates from PM2",
+   "group": "Configuration and migration"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "runs-on-linux-or-macos",
+   "name": "Runs on Linux or macOS",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "runs-apps-in-any-language",
+   "name": "Runs apps in any language",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "works-without-node-js",
+   "name": "Works without Node.js",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "starts-apps-at-boot",
+   "name": "Starts apps at boot",
+   "group": "Restarts and reliability"
+  },
+  {
+   "id": "persistent-process-list",
+   "name": "Persistent process list",
+   "group": "Restarts and reliability"
+  },
+  {
+   "id": "controls-processes-from-command-line",
+   "name": "Controls processes from command line",
+   "group": "Process control"
+  },
+  {
+   "id": "restarts-crashed-apps",
+   "name": "Restarts crashed apps",
+   "group": "Restarts and reliability"
+  },
+  {
+   "id": "restart-backoff-or-crash-limits",
+   "name": "Restart backoff or crash limits",
+   "group": "Restarts and reliability"
+  },
+  {
+   "id": "cluster-mode",
+   "name": "Cluster mode",
+   "group": "Process control"
+  },
+  {
+   "id": "zero-downtime-reload",
+   "name": "Zero-downtime reload",
+   "group": "Process control"
+  },
+  {
+   "id": "scales-instance-count",
+   "name": "Scales instance count",
+   "group": "Process control"
+  },
+  {
+   "id": "restarts-on-memory-limit",
+   "name": "Restarts on memory limit",
+   "group": "Restarts and reliability"
+  },
+  {
+   "id": "restarts-on-file-changes",
+   "name": "Restarts on file changes",
+   "group": "Restarts and reliability"
+  },
+  {
+   "id": "scheduled-cron-runs-or-restarts",
+   "name": "Scheduled cron runs or restarts",
+   "group": "Restarts and reliability"
+  },
+  {
+   "id": "health-checks",
+   "name": "Health checks",
+   "group": "Restarts and reliability"
+  },
+  {
+   "id": "waits-for-app-readiness",
+   "name": "Waits for app readiness",
+   "group": "Restarts and reliability"
+  },
+  {
+   "id": "custom-stop-signals-or-messages",
+   "name": "Custom stop signals or messages",
+   "group": "Process control"
+  },
+  {
+   "id": "kills-entire-process-trees",
+   "name": "Kills entire process trees",
+   "group": "Process control"
+  },
+  {
+   "id": "apps-survive-daemon-restarts",
+   "name": "Apps survive daemon restarts",
+   "group": "Restarts and reliability"
+  },
+  {
+   "id": "runs-as-background-daemon",
+   "name": "Runs as background daemon",
+   "group": "Restarts and reliability"
+  },
+  {
+   "id": "tolerates-disk-or-config-faults",
+   "name": "Tolerates disk or config faults",
+   "group": "Restarts and reliability"
+  },
+  {
+   "id": "log-capture-or-viewing",
+   "name": "Log capture or viewing",
+   "group": "Logs and monitoring"
+  },
+  {
+   "id": "built-in-log-rotation",
+   "name": "Built-in log rotation",
+   "group": "Logs and monitoring"
+  },
+  {
+   "id": "clears-log-files",
+   "name": "Clears log files",
+   "group": "Logs and monitoring"
+  },
+  {
+   "id": "custom-log-or-data-paths",
+   "name": "Custom log or data paths",
+   "group": "Configuration and migration"
+  },
+  {
+   "id": "lists-status-with-resource-use",
+   "name": "Lists status with resource use",
+   "group": "Logs and monitoring"
+  },
+  {
+   "id": "shows-process-details",
+   "name": "Shows process details",
+   "group": "Logs and monitoring"
+  },
+  {
+   "id": "terminal-dashboard",
+   "name": "Terminal dashboard",
+   "group": "Logs and monitoring"
+  },
+  {
+   "id": "web-dashboard",
+   "name": "Web dashboard",
+   "group": "Logs and monitoring"
+  },
+  {
+   "id": "resource-charts-or-history",
+   "name": "Resource charts or history",
+   "group": "Logs and monitoring"
+  },
+  {
+   "id": "prometheus-metrics",
+   "name": "Prometheus metrics",
+   "group": "Logs and monitoring"
+  },
+  {
+   "id": "alerts-or-chat-notifications",
+   "name": "Alerts or chat notifications",
+   "group": "Logs and monitoring"
+  },
+  {
+   "id": "config-files-for-apps",
+   "name": "Config files for apps",
+   "group": "Configuration and migration"
+  },
+  {
+   "id": "environment-profiles-or-monorepos",
+   "name": "Environment profiles or monorepos",
+   "group": "Configuration and migration"
+  },
+  {
+   "id": "manages-app-environment-variables",
+   "name": "Manages app environment variables",
+   "group": "Configuration and migration"
+  },
+  {
+   "id": "checks-for-setup-problems",
+   "name": "Checks for setup problems",
+   "group": "Configuration and migration"
+  },
+  {
+   "id": "manages-app-ports",
+   "name": "Manages app ports",
+   "group": "Process control"
+  },
+  {
+   "id": "detects-or-selects-interpreters",
+   "name": "Detects or selects interpreters",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "runs-inside-containers",
+   "name": "Runs inside containers",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "manages-docker-or-podman-containers",
+   "name": "Manages Docker or Podman containers",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "git-based-deployments",
+   "name": "Git-based deployments",
+   "group": "Process control"
+  },
+  {
+   "id": "http-api-or-remote-control",
+   "name": "HTTP API or remote control",
+   "group": "Integrations and security"
+  },
+  {
+   "id": "live-event-or-websocket-stream",
+   "name": "Live event or WebSocket stream",
+   "group": "Integrations and security"
+  },
+  {
+   "id": "json-output",
+   "name": "JSON output",
+   "group": "Integrations and security"
+  },
+  {
+   "id": "client-libraries-or-extensions",
+   "name": "Client libraries or extensions",
+   "group": "Integrations and security"
+  },
+  {
+   "id": "ai-agent-access",
+   "name": "AI agent access",
+   "group": "Integrations and security"
+  },
+  {
+   "id": "password-or-token-login",
+   "name": "Password or token login",
+   "group": "Integrations and security"
+  },
+  {
+   "id": "read-only-monitoring-mode",
+   "name": "Read-only monitoring mode",
+   "group": "Integrations and security"
+  },
+  {
+   "id": "protects-local-files-or-socket",
+   "name": "Protects local files or socket",
+   "group": "Integrations and security"
+  },
+  {
+   "id": "hides-environment-values",
+   "name": "Hides environment values",
+   "group": "Integrations and security"
+  },
+  {
+   "id": "secrets-or-key-value-store",
+   "name": "Secrets or key-value store",
+   "group": "Integrations and security"
+  },
+  {
+   "id": "sandbox-or-separate-user",
+   "name": "Sandbox or separate user",
+   "group": "Integrations and security"
+  },
+  {
+   "id": "cpu-or-memory-quotas",
+   "name": "CPU or memory quotas",
+   "group": "Process control"
+  }
+ ],
+ "answers": {
+  "Vladimir-Urik/OxMgr": {
+   "reads-pm2-ecosystem-files": {
+    "value": "yes",
+    "quote": "existing PM2 `ecosystem.config.*` files work as they are.",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "migrates-from-pm2": {
+    "value": "yes",
+    "quote": "so existing PM2 setups move over without being rewritten on day one.",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "in any language on Linux, macOS and > Windows.",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "runs-on-linux-or-macos": {
+    "value": "yes",
+    "quote": "in any language on Linux, macOS and > Windows.",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "runs-apps-in-any-language": {
+    "value": "yes",
+    "quote": "Node.js, Python, Go, Rust binaries and plain shell commands are all managed the same way",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "starts-apps-at-boot": {
+    "value": "yes",
+    "quote": "`oxmgr service` for `systemd`, `launchd` and Windows Task Scheduler",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "persistent-process-list": {
+    "value": "yes",
+    "quote": "It persists process definitions to `state.json` with atomic replace",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "controls-processes-from-command-line": {
+    "value": "yes",
+    "quote": "Start, stop, restart, reload and delete processes by name, id or `all`",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "restarts-crashed-apps": {
+    "value": "yes",
+    "quote": "`always`, `on-failure`, `never`, with restart delays, exponential backoff and crash-loop protection",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "restart-backoff-or-crash-limits": {
+    "value": "yes",
+    "quote": "with restart delays, exponential backoff and crash-loop protection",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "cluster-mode": {
+    "value": "yes",
+    "quote": "`SO_REUSEPORT` handoff and Node.js cluster mode",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "zero-downtime-reload": {
+    "value": "yes",
+    "quote": "**Zero-downtime reloads** | `SO_REUSEPORT` handoff and Node.js cluster mode",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "restarts-on-file-changes": {
+    "value": "yes",
+    "quote": "Restart on change with ignore patterns and debounce",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "scheduled-cron-runs-or-restarts": {
+    "value": "yes",
+    "quote": "runs a command at each cron occurrence, with run history and failure alerts",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "health-checks": {
+    "value": "yes",
+    "quote": "Command-based checks with automatic restart on repeated failures and readiness-aware reloads",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "waits-for-app-readiness": {
+    "value": "yes",
+    "quote": "Report online only after the health check passes",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "kills-entire-process-trees": {
+    "value": "yes",
+    "quote": "Job Objects reap whole process trees; no event socket",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "apps-survive-daemon-restarts": {
+    "value": "yes",
+    "quote": "so a daemon restart recovers every service whose desired state is `running`, after revalidating PIDs.",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "runs-as-background-daemon": {
+    "value": "yes",
+    "quote": "A small per-user daemon starts processes, restarts them by policy",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "log-capture-or-viewing": {
+    "value": "yes",
+    "quote": "Per-process stdout and stderr files, rotation by size, count and age",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "built-in-log-rotation": {
+    "value": "yes",
+    "quote": "Per-process stdout and stderr files, rotation by size, count and age",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "custom-log-or-data-paths": {
+    "value": "yes",
+    "quote": "State[(\"OXMGR_HOME state.json, logs/, history.jsonl\")]",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "lists-status-with-resource-use": {
+    "value": "yes",
+    "quote": "All processes with status, PID, uptime, restarts, CPU, RAM, health",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "shows-process-details": {
+    "value": "yes",
+    "quote": "Detailed view of one process",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "terminal-dashboard": {
+    "value": "yes",
+    "quote": "`oxmgr ui` with live search, status filters and CPU, RAM and restart sorting",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Optional browser dashboard with live status, logs, history, alerts and actions",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "CPU and memory per process, Prometheus endpoint on `/metrics`",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "alerts-or-chat-notifications": {
+    "value": "yes",
+    "quote": "failing health checks and failed jobs to Slack, Discord, Telegram, ntfy and webhooks",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "config-files-for-apps": {
+    "value": "yes",
+    "quote": "`oxmgr apply` reconciles an `oxfile.toml` idempotently",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "environment-profiles-or-monorepos": {
+    "value": "yes",
+    "quote": "covers every field, profiles and monorepos",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "manages-app-environment-variables": {
+    "value": "yes",
+    "quote": "`--cwd ` / `--env KEY=VALUE` | current directory / none | Working directory and environment",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "checks-for-setup-problems": {
+    "value": "yes",
+    "quote": "`oxmgr doctor` checks the local installation and environment",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "runs-inside-containers": {
+    "value": "yes",
+    "quote": "`oxmgr runtime` runs in the foreground like `pm2-runtime` for Docker and Kubernetes",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "git-based-deployments": {
+    "value": "yes",
+    "quote": "`oxmgr pull` and authenticated pull webhooks; PM2-style `oxmgr deploy`",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "http-api-or-remote-control": {
+    "value": "yes",
+    "quote": "HTTP API (Prometheus metrics, dashboard, pull webhooks)",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "live-event-or-websocket-stream": {
+    "value": "yes",
+    "quote": "Live lifecycle, log, health and job events on a Unix socket",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "`oxmgr list [--json]` | All processes with status",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "client-libraries-or-extensions": {
+    "value": "yes",
+    "quote": "Typed async client: every command, the live event stream",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "password-or-token-login": {
+    "value": "yes",
+    "quote": "Binding it to another interface requires `OXMGR_DASHBOARD_USER` and `OXMGR_DASHBOARD_PASS`.",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "protects-local-files-or-socket": {
+    "value": "yes",
+    "quote": "both sides prove knowledge of ` /daemon.key` with HMAC-SHA256",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "hides-environment-values": {
+    "value": "yes",
+    "quote": "Process records sent to clients never contain environment variables or webhook secrets.",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   },
+   "cpu-or-memory-quotas": {
+    "value": "yes",
+    "quote": "Memory and CPU limits, optional cgroup v2 enforcement",
+    "source": "https://github.com/Vladimir-Urik/OxMgr/blob/e384b101cd9557c073de03156eb123368c7a4471/README.md"
+   }
+  },
+  "eas4ai/pmdaemon": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "PMDaemon runs natively on **Linux, Windows, and macOS**",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "runs-on-linux-or-macos": {
+    "value": "yes",
+    "quote": "PMDaemon runs natively on **Linux, Windows, and macOS**",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "runs-apps-in-any-language": {
+    "value": "yes",
+    "quote": "\"name\": \"api-service\", \"script\": \"python\", \"args\": [\"api.py\"],",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "persistent-process-list": {
+    "value": "yes",
+    "quote": "Process configs saved and restored between sessions",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "controls-processes-from-command-line": {
+    "value": "yes",
+    "quote": "Start, stop, restart, reload, and enhanced delete operations",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "restarts-crashed-apps": {
+    "value": "yes",
+    "quote": "Automatic restart on crashes with configurable limits",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "restart-backoff-or-crash-limits": {
+    "value": "yes",
+    "quote": "Automatic restart on crashes with configurable limits",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "cluster-mode": {
+    "value": "yes",
+    "quote": "Run multiple instances with automatic load balancing",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "scales-instance-count": {
+    "value": "yes",
+    "quote": "pmdaemon start server.js --instances 4 --port 4000-4003",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "restarts-on-memory-limit": {
+    "value": "yes",
+    "quote": "Automatic restart when processes exceed memory limits",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "health-checks": {
+    "value": "yes",
+    "quote": "Monitor process health via HTTP endpoints with configurable timeouts",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "waits-for-app-readiness": {
+    "value": "yes",
+    "quote": "Wait for processes to be healthy before returning from start command",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "custom-stop-signals-or-messages": {
+    "value": "yes",
+    "quote": "Graceful shutdown with SIGTERM/SIGINT and custom signals",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "log-capture-or-viewing": {
+    "value": "yes",
+    "quote": "Separate stdout/stderr files with viewing and following",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "custom-log-or-data-paths": {
+    "value": "yes",
+    "quote": "--log-file /var/log/app.log",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "lists-status-with-resource-use": {
+    "value": "yes",
+    "quote": "CPU, memory, uptime tracking with system metrics",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "shows-process-details": {
+    "value": "yes",
+    "quote": "| `info` | Process details | `pmdaemon info myapp` |",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "config-files-for-apps": {
+    "value": "yes",
+    "quote": "Manage multiple applications with JSON, YAML, or TOML config files",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "manages-app-environment-variables": {
+    "value": "yes",
+    "quote": "--env NODE_ENV=production",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "manages-app-ports": {
+    "value": "yes",
+    "quote": "Automatically distribute consecutive ports to cluster instances",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "http-api-or-remote-control": {
+    "value": "yes",
+    "quote": "Full process management via HTTP with PM2-compatible responses",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "live-event-or-websocket-stream": {
+    "value": "yes",
+    "quote": "Live process status and system metrics streaming",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   },
+   "password-or-token-login": {
+    "value": "yes",
+    "quote": "**API Key Authentication** - Secure your API with keys",
+    "source": "https://github.com/eas4ai/pmdaemon/blob/c75d068bb56250c14d55caaa8f98f3f567c0e8d5/README.md"
+   }
+  },
+  "dunstorm/pm2-go": {
+   "migrates-from-pm2": {
+    "value": "yes",
+    "quote": "Most PM2 commands and JSON ecosystem configs work with minimal or zero changes.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "runs-on-linux-or-macos": {
+    "value": "yes",
+    "quote": "**Supported OSes**: Linux and macOS",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "runs-apps-in-any-language": {
+    "value": "yes",
+    "quote": "supervise Python, Go, Rust, Ruby, Node.js, or raw binaries without installing Node.js.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "works-without-node-js": {
+    "value": "yes",
+    "quote": "*Zero Node.js runtime. ~15 MB daemon RAM.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "starts-apps-at-boot": {
+    "value": "yes",
+    "quote": "Generate a Linux `systemd` unit or macOS `launchd` plist.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "persistent-process-list": {
+    "value": "yes",
+    "quote": "Automatically persisted online processes restored on daemon start.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "controls-processes-from-command-line": {
+    "value": "yes",
+    "quote": "supports `start`, `ls`, `describe`, `logs`, `restart`, `reload`, `stop`, `delete`",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "restarts-crashed-apps": {
+    "value": "yes",
+    "quote": "Restart the process when it exits unexpectedly.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "restart-backoff-or-crash-limits": {
+    "value": "yes",
+    "quote": "auto-restart, crash-loop limits (`max_restarts`, `min_uptime`, exponential backoff)",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "restarts-on-memory-limit": {
+    "value": "yes",
+    "quote": "RSS limit in bytes or size string (`256M`, `1G`) before auto-restarting.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "restarts-on-file-changes": {
+    "value": "yes",
+    "quote": "Restart the process when watched paths change.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "scheduled-cron-runs-or-restarts": {
+    "value": "yes",
+    "quote": "Five-field cron expression for scheduled restarts.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "health-checks": {
+    "value": "yes",
+    "quote": "Optional HTTP endpoint checked while running.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "custom-stop-signals-or-messages": {
+    "value": "yes",
+    "quote": "`pm2-go reload [--signal SIGTERM] [--kill-timeout 1600] `",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "runs-as-background-daemon": {
+    "value": "yes",
+    "quote": "Starting any process spawns the local daemon automatically.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "log-capture-or-viewing": {
+    "value": "yes",
+    "quote": "Tail stdout and stderr logs.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "built-in-log-rotation": {
+    "value": "yes",
+    "quote": "Enable built-in log rotation (no external module needed)",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "clears-log-files": {
+    "value": "yes",
+    "quote": "Truncate process log files.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "custom-log-or-data-paths": {
+    "value": "yes",
+    "quote": "Set `PM2_GO_HOME` to isolate environments or run side-by-side migrations.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "lists-status-with-resource-use": {
+    "value": "yes",
+    "quote": "│ # │ name │ pid │ ppid │ status │ uptime │ ↺ │ cpu │ memory │",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "shows-process-details": {
+    "value": "yes",
+    "quote": "Show process details, policy config, and log paths.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "PM2-GO includes a full-featured, self-hosted web dashboard",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "resource-charts-or-history": {
+    "value": "yes",
+    "quote": "lifecycle actions, and last-hour CPU/RAM trend charts",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "config-files-for-apps": {
+    "value": "yes",
+    "quote": "PM2-GO accepts either a raw JSON array or an object with an `apps` array.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "environment-profiles-or-monorepos": {
+    "value": "yes",
+    "quote": "Environment profile selected with `--env `; overrides `env`.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "manages-app-environment-variables": {
+    "value": "yes",
+    "quote": "Environment variables added to the spawned process.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "detects-or-selects-interpreters": {
+    "value": "yes",
+    "quote": "Optional interpreter for `script` (e.g. `python3`, `node`, or `none`).",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "http-api-or-remote-control": {
+    "value": "yes",
+    "quote": "Refuses non-loopback hosts unless `--allow-remote` is explicitly passed.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "`pm2-go ls [--json]` | List managed processes.",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "password-or-token-login": {
+    "value": "yes",
+    "quote": "Requires token-backed login (generates an ephemeral token at startup",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "read-only-monitoring-mode": {
+    "value": "yes",
+    "quote": "Supports `--read-only` for monitoring-only dashboards",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "hides-environment-values": {
+    "value": "yes",
+    "quote": "Redacts environment variable values from all web API responses",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md"
+   },
+   "reads-pm2-ecosystem-files": {
+    "value": "partial",
+    "quote": "JavaScript `ecosystem.config.js` files are not evaluated (convert to JSON).",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md",
+    "second_check": true
+   },
+   "runs-on-windows": {
+    "value": "no",
+    "quote": "Linux and macOS (Windows is not currently supported).",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md",
+    "second_check": true
+   },
+   "cluster-mode": {
+    "value": "no",
+    "quote": "**No Node.js cluster load balancer**: Run multiple instances behind Caddy/Nginx",
+    "source": "https://github.com/dunstorm/pm2-go/blob/1c6ef16222c603efeed71ff1ab5c74f690541399/README.md",
+    "second_check": true
+   }
+  },
+  "shep-pm/shep": {
+   "migrates-from-pm2": {
+    "value": "yes",
+    "quote": "`shep import pm2` turns whatever `pm2 save` last wrote into a Flockfile.",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "macOS, Linux and Windows. The Windows tier is the newest",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "runs-on-linux-or-macos": {
+    "value": "yes",
+    "quote": "macOS, Linux and Windows.",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "persistent-process-list": {
+    "value": "yes",
+    "quote": "The shepherd writes that down on its own",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "controls-processes-from-command-line": {
+    "value": "yes",
+    "quote": "The day-to-day loop works: `start`, `stop`, `restart`, `reload`, `flock`",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "restarts-crashed-apps": {
+    "value": "yes",
+    "quote": "keeps a flock of your long-running processes alive, restarts them when they die",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "waits-for-app-readiness": {
+    "value": "yes",
+    "quote": "shep spawns, waits for readiness, drains, then reaps.",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "custom-stop-signals-or-messages": {
+    "value": "yes",
+    "quote": "Set `shutdown_with_message = true` and read the channel if your app needs a clean shutdown.",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "kills-entire-process-trees": {
+    "value": "yes",
+    "quote": "the job object that holds a sheep and its lambs",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "runs-as-background-daemon": {
+    "value": "yes",
+    "quote": "One binary runs a daemon called the shepherd",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "log-capture-or-viewing": {
+    "value": "yes",
+    "quote": "captures what they print",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "lists-status-with-resource-use": {
+    "value": "yes",
+    "quote": "│ ID │ NAME │ STATUS │ PID │ RESTARTS │ EXIT │ CPU │ MEM │ UPTIME",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "shows-process-details": {
+    "value": "yes",
+    "quote": "| `describe_sheep` | no | | always |",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "terminal-dashboard": {
+    "value": "yes",
+    "quote": "Four panes over the same selection. `j`/`k` moves, `/` filters, `q` quits.",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "config-files-for-apps": {
+    "value": "yes",
+    "quote": "A Flockfile describes what should be running:",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "manages-app-environment-variables": {
+    "value": "yes",
+    "quote": "puts each key it holds, or the narrower set `--only` names, into one sheep's env",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "git-based-deployments": {
+    "value": "yes",
+    "quote": "[shep-deploy] redeploys a sheep when a watched git branch moves.",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "client-libraries-or-extensions": {
+    "value": "yes",
+    "quote": "A dog is a plugin process the shepherd supervises alongside your flock.",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "ai-agent-access": {
+    "value": "yes",
+    "quote": "`shep whistle` speaks the Model Context Protocol over stdio",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "read-only-monitoring-mode": {
+    "value": "yes",
+    "quote": "Read-only unless you pass `--allow-control`",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "secrets-or-key-value-store": {
+    "value": "yes",
+    "quote": "the ones you name into the secrets store.",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "sandbox-or-separate-user": {
+    "value": "yes",
+    "quote": "[shep-sandbox] runs a sheep inside a crabpot sandbox.",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md"
+   },
+   "zero-downtime-reload": {
+    "value": "partial",
+    "quote": "That overlap is not zero-downtime on its own, and `reload --help` says so.",
+    "source": "https://github.com/shep-pm/shep/blob/f909c16cf80656e6d80e7166b861c9c8f7b37a25/README.md",
+    "second_check": true
+   }
+  },
+  "gauravgitgithub/vexor": {
+   "reads-pm2-ecosystem-files": {
+    "value": "yes",
+    "quote": "Runs your PM2 ecosystem files as they are",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "migrates-from-pm2": {
+    "value": "yes",
+    "quote": "`vexor migrate --from-pm2` plans the move, backs up PM2's state, moves apps one at a time",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "runs-on-linux-or-macos": {
+    "value": "yes",
+    "quote": "Prebuilt for Linux x64 and arm64 (static, any distribution) and macOS arm64",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "works-without-node-js": {
+    "value": "yes",
+    "quote": "the supervisor itself needs no Node at all.",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "starts-apps-at-boot": {
+    "value": "yes",
+    "quote": "vexor startup # start at boot (systemd, launchd)",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "persistent-process-list": {
+    "value": "yes",
+    "quote": "`save`/`resurrect`, `startup` for systemd and launchd",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "controls-processes-from-command-line": {
+    "value": "yes",
+    "quote": "the same commands (`start`, `stop`, `restart`, `reload`, `logs`, `save`, `startup`)",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "restarts-crashed-apps": {
+    "value": "yes",
+    "quote": "it starts your apps, keeps them running, restarts them when they crash",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "restart-backoff-or-crash-limits": {
+    "value": "yes",
+    "quote": "restart with backoff and crash-loop limit",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "cluster-mode": {
+    "value": "yes",
+    "quote": "runs them in cluster mode across CPU cores",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "zero-downtime-reload": {
+    "value": "yes",
+    "quote": "**Zero-downtime reloads.** New processes start and must be healthy before",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "scales-instance-count": {
+    "value": "yes",
+    "quote": "vexor scale app +2 # PM2 scale: only the difference starts or stops",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "restarts-on-memory-limit": {
+    "value": "yes",
+    "quote": "HTTP/TCP health checks, `max_memory_restart`, `cron_restart`, `watch`",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "restarts-on-file-changes": {
+    "value": "yes",
+    "quote": "| Restart on memory limit / cron / file change | ✓ / ✓ / ✓",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "scheduled-cron-runs-or-restarts": {
+    "value": "yes",
+    "quote": "`max_memory_restart`, `cron_restart`, `watch`",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "health-checks": {
+    "value": "yes",
+    "quote": "**Built-in health checks** (HTTP or TCP)",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "waits-for-app-readiness": {
+    "value": "yes",
+    "quote": "`wait_ready` (`process.send('ready')`), HTTP/TCP health checks",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "custom-stop-signals-or-messages": {
+    "value": "yes",
+    "quote": "graceful stop with `kill_timeout` and a configurable signal",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "kills-entire-process-trees": {
+    "value": "yes",
+    "quote": "orphaned descendants cleaned up",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "apps-survive-daemon-restarts": {
+    "value": "yes",
+    "quote": "apps keep running and stay managed even if the main daemon crashes or is upgraded.",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "runs-as-background-daemon": {
+    "value": "yes",
+    "quote": "Kill the Vexor daemon with `kill -9` and your apps keep serving",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "log-capture-or-viewing": {
+    "value": "yes",
+    "quote": "`vexor logs` merges every app's output by time",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "built-in-log-rotation": {
+    "value": "yes",
+    "quote": "built-in rotation (10 MiB × 5 by default)",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "lists-status-with-resource-use": {
+    "value": "yes",
+    "quote": "vexor ls # status, CPU, memory, uptime, restarts",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "shows-process-details": {
+    "value": "yes",
+    "quote": "vexor describe app # configuration, status, recent events",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "terminal-dashboard": {
+    "value": "yes",
+    "quote": "vexor monit # live view: CPU, memory, health, alerts, logs",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "resource-charts-or-history": {
+    "value": "yes",
+    "quote": "vexor metrics app --since 6h # CPU, memory, restarts over time",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "| Prometheus `/metrics` | ✓ |",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "alerts-or-chat-notifications": {
+    "value": "yes",
+    "quote": "Delivered by email or signed webhook (Slack format included)",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "config-files-for-apps": {
+    "value": "yes",
+    "quote": "ecosystem files (`.js`, `.cjs`, `.mjs`, `.json`)",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "manages-app-environment-variables": {
+    "value": "yes",
+    "quote": "apps get an allowlisted environment unless you ask for the whole shell's",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "checks-for-setup-problems": {
+    "value": "yes",
+    "quote": "vexor doctor # what's wrong with the setup, and how to fix it",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "`events` history, `--json` everywhere",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "protects-local-files-or-socket": {
+    "value": "yes",
+    "quote": "State and logs are private to your user (0600)",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "hides-environment-values": {
+    "value": "yes",
+    "quote": "`describe` hides environment values",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "sandbox-or-separate-user": {
+    "value": "yes",
+    "quote": "`uid`/`gid` need Vexor running as root, as in PM2",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md"
+   },
+   "runs-on-windows": {
+    "value": "no",
+    "quote": "PM2, OxMgr and forever run on Windows; Vexor doesn't yet.",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md",
+    "second_check": true
+   },
+   "git-based-deployments": {
+    "value": "no",
+    "quote": "| Git-based deploy | ✗ | `deploy` |",
+    "source": "https://github.com/gauravgitgithub/vexor/blob/48084b99be18bedc5ae70337599d704e8410c1ba/README.md",
+    "second_check": true
+   }
+  },
+  "consensus-designer/pmc": {
+   "runs-on-linux-or-macos": {
+    "value": "yes",
+    "quote": "#### macOS (Apple Silicon)",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "persistent-process-list": {
+    "value": "yes",
+    "quote": "Save and restore process lists across daemon restarts",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "controls-processes-from-command-line": {
+    "value": "yes",
+    "quote": "It provides a CLI, HTTP API, and WebUI to start, stop, restart, and manage processes",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "restarts-crashed-apps": {
+    "value": "yes",
+    "quote": "Auto-restart on crash with configurable limits",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "restart-backoff-or-crash-limits": {
+    "value": "yes",
+    "quote": "Auto-restart on crash with configurable limits",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "restarts-on-file-changes": {
+    "value": "yes",
+    "quote": "File watching for auto-reload on changes",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "runs-as-background-daemon": {
+    "value": "yes",
+    "quote": "# Start/restart daemon (aliases: daemon agent, daemon bgd)",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "log-capture-or-viewing": {
+    "value": "yes",
+    "quote": "Process log management with real-time streaming",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "clears-log-files": {
+    "value": "yes",
+    "quote": "# Flush process logs (aliases: clean, log_rotate)",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "custom-log-or-data-paths": {
+    "value": "yes",
+    "quote": "`config.toml` - Main configuration (shell, log paths, daemon settings)",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "lists-status-with-resource-use": {
+    "value": "yes",
+    "quote": "List and monitor running processes with CPU/memory usage",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "shows-process-details": {
+    "value": "yes",
+    "quote": "# Get detailed process info (alias: info)",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Optional WebUI and Prometheus metrics",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "prometheus-metrics": {
+    "value": "yes",
+    "quote": "Optional WebUI and Prometheus metrics",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "config-files-for-apps": {
+    "value": "yes",
+    "quote": "Import/export process configurations (HCL format)",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "http-api-or-remote-control": {
+    "value": "yes",
+    "quote": "HTTP API with WebSocket support",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "live-event-or-websocket-stream": {
+    "value": "yes",
+    "quote": "HTTP API with WebSocket support",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "password-or-token-login": {
+    "value": "yes",
+    "quote": "Token-based API authentication",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md"
+   },
+   "runs-on-windows": {
+    "value": "no",
+    "quote": "PMC does not support native Windows.",
+    "source": "https://github.com/consensus-designer/pmc/blob/388734f5068d97e14379847ec22fbb3ba7c4c903/README.md",
+    "second_check": true
+   }
+  },
+  "iddar/pm3": {
+   "runs-inside-containers": {
+    "value": "yes",
+    "quote": "# run app image docker run --rm -it pm3",
+    "source": "https://github.com/iddar/pm3/blob/ae637ebf51a92be2c7261914804b4f6ce3751362/README.md"
+   }
+  },
+  "HorizonCode/ferrite": {
+   "reads-pm2-ecosystem-files": {
+    "value": "yes",
+    "quote": "survives reboots and speaks PM2's ecosystem-file format.",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "migrates-from-pm2": {
+    "value": "yes",
+    "quote": "fe setup # one-time: migrate PM2 or containers",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "macOS, Linux, FreeBSD and Windows 11 (no Node or Bun wrapper features)",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "runs-on-linux-or-macos": {
+    "value": "yes",
+    "quote": "macOS, Linux, FreeBSD and Windows 11",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "runs-apps-in-any-language": {
+    "value": "yes",
+    "quote": "Ferrite keeps long-running processes of any language alive",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "works-without-node-js": {
+    "value": "yes",
+    "quote": "no Node.js required for Ferrite itself",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "starts-apps-at-boot": {
+    "value": "yes",
+    "quote": "collects CPU/memory metrics, survives reboots",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "controls-processes-from-command-line": {
+    "value": "yes",
+    "quote": "Any target that PM2 accepts works here: an id (`fe restart 3`), a name",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "restarts-crashed-apps": {
+    "value": "yes",
+    "quote": "restarts them on failure",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "restarts-on-memory-limit": {
+    "value": "yes",
+    "quote": "fe start ./app.py --max-memory-restart 300M",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "runs-as-background-daemon": {
+    "value": "yes",
+    "quote": "`fe`, plus the `fe-daemon` supervisor",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "log-capture-or-viewing": {
+    "value": "yes",
+    "quote": "captures and rotates logs",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "built-in-log-rotation": {
+    "value": "yes",
+    "quote": "captures and rotates logs",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "custom-log-or-data-paths": {
+    "value": "yes",
+    "quote": "`~/.ferrite` (`FERRITE_HOME`, falls back to `PM2_HOME`)",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "lists-status-with-resource-use": {
+    "value": "yes",
+    "quote": "collects CPU/memory metrics",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "shows-process-details": {
+    "value": "yes",
+    "quote": "fe describe api # everything about an app",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "terminal-dashboard": {
+    "value": "yes",
+    "quote": "fe monit # interactive dashboard",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "fe web # print the dashboard URL + token",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "config-files-for-apps": {
+    "value": "yes",
+    "quote": "or an ecosystem file (`fe restart ecosystem.config.json`).",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "runs-inside-containers": {
+    "value": "yes",
+    "quote": "`fe-runtime`; manage Docker/Podman containers",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "manages-docker-or-podman-containers": {
+    "value": "yes",
+    "quote": "manage Docker/Podman containers, groups and Compose files as apps",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "client-libraries-or-extensions": {
+    "value": "yes",
+    "quote": "[JavaScript and Python clients]",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   },
+   "password-or-token-login": {
+    "value": "yes",
+    "quote": "fe web # print the dashboard URL + token",
+    "source": "https://github.com/HorizonCode/ferrite/blob/43fb47897353b8f50182ce39841bbb9adc9ecf4c/README.md"
+   }
+  },
+  "Tushar-CodeSpace/rpm2": {
+   "reads-pm2-ecosystem-files": {
+    "value": "yes",
+    "quote": "`startup`, and `ecosystem.config.{json,js}`.",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "runs-on-linux-or-macos": {
+    "value": "yes",
+    "quote": "A lightweight, PM2-compatible Linux process manager written in Rust",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "runs-apps-in-any-language": {
+    "value": "yes",
+    "quote": "# Start Node.js, Python, or arbitrary Linux binaries",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "works-without-node-js": {
+    "value": "yes",
+    "quote": "no Node.js or Python required to run the supervisor",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "starts-apps-at-boot": {
+    "value": "yes",
+    "quote": "# Persist dump and configure systemd boot resurrection",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "persistent-process-list": {
+    "value": "yes",
+    "quote": "Stores process specs and per-instance environment variables in `~/.rpm/rpm.db`",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "controls-processes-from-command-line": {
+    "value": "yes",
+    "quote": "Familiar `start`, `stop`, `restart`, `reload`, `scale`, `delete`",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "restarts-crashed-apps": {
+    "value": "yes",
+    "quote": "plus exponential backoff, `--watch`, and `--max-memory-restart`.",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "restart-backoff-or-crash-limits": {
+    "value": "yes",
+    "quote": "plus exponential backoff",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "zero-downtime-reload": {
+    "value": "yes",
+    "quote": "`instances`, `scale`, rolling `reload` (independent OS processes)",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "scales-instance-count": {
+    "value": "yes",
+    "quote": "`instances`, `scale`, rolling `reload` (independent OS processes)",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "restarts-on-memory-limit": {
+    "value": "yes",
+    "quote": "Built-in (`--max-memory-restart`)",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "restarts-on-file-changes": {
+    "value": "yes",
+    "quote": "Built-in (`--watch`, debounced inotify)",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "kills-entire-process-trees": {
+    "value": "yes",
+    "quote": "cleans entire process trees without leaking orphan workers",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "runs-as-background-daemon": {
+    "value": "yes",
+    "quote": "Short-lived CLI auto-spawns and talks to the background `rpm __daemon`",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "log-capture-or-viewing": {
+    "value": "yes",
+    "quote": "streaming searchable logs",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "built-in-log-rotation": {
+    "value": "yes",
+    "quote": "Rotates stdout/stderr logs at `10 MB` and daily UTC rollover",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "clears-log-files": {
+    "value": "yes",
+    "quote": "`describe`, `logs`, `flush`, `save`, `resurrect`",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "lists-status-with-resource-use": {
+    "value": "yes",
+    "quote": "│ id │ name │ namespace │ mode │ pid │ uptime │ ↺ │ status │ cpu │ mem │",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "shows-process-details": {
+    "value": "yes",
+    "quote": "`list`/`ls`, `describe`, `logs`, `flush`",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "terminal-dashboard": {
+    "value": "yes",
+    "quote": "Mouse-and-keyboard `ratatui` dashboard with live CPU/memory sparklines",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "resource-charts-or-history": {
+    "value": "yes",
+    "quote": "dashboard with live CPU/memory sparklines, host RAM/load telemetry",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "config-files-for-apps": {
+    "value": "yes",
+    "quote": "rpm start ecosystem.config.json --env production",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "environment-profiles-or-monorepos": {
+    "value": "yes",
+    "quote": "rpm start ecosystem.config.json --env production",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "manages-app-environment-variables": {
+    "value": "yes",
+    "quote": "SQLite-backed per-instance environment management",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "detects-or-selects-interpreters": {
+    "value": "yes",
+    "quote": "`rpm start main.py` automatically detects `$VIRTUAL_ENV`, `.venv/`, or `venv/`",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   },
+   "protects-local-files-or-socket": {
+    "value": "yes",
+    "quote": "over a `0600` Unix Domain Socket (`~/.rpm/rpm.sock`)",
+    "source": "https://github.com/Tushar-CodeSpace/rpm2/blob/f25266236c6b6697ca06c2ee1a1f08e4b76fef55/README.md"
+   }
+  },
+  "funtoy/pmr": {
+   "runs-on-linux-or-macos": {
+    "value": "yes",
+    "quote": "目标平台为 **Ubuntu**（systemd）。",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "runs-apps-in-any-language": {
+    "value": "yes",
+    "quote": "pmr start --name web python3 app.py --port 8080",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "works-without-node-js": {
+    "value": "yes",
+    "quote": "单个二进制文件（release 构建约 1.4 MB），无运行时依赖。",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "starts-apps-at-boot": {
+    "value": "yes",
+    "quote": "如果已执行过 `pmr install`，重启系统后这些进程会被自动拉起。",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "persistent-process-list": {
+    "value": "yes",
+    "quote": "启动一个进程并写入配置文件（~/.pmr/processes.json）。",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "controls-processes-from-command-line": {
+    "value": "yes",
+    "quote": "# 停止进程（保留在列表中，开机不再拉起） pmr stop",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "restarts-crashed-apps": {
+    "value": "yes",
+    "quote": "**崩溃自动重启**（沿用 pm2 的策略）：进程退出且未被手动停止时自动重启",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "restart-backoff-or-crash-limits": {
+    "value": "yes",
+    "quote": "连续 16 次后标记为 `errored` 并停止重启。",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "kills-entire-process-trees": {
+    "value": "yes",
+    "quote": "`stop`/`restart`/`remove` 先遍历进程表找出全部后代（包括自己 `setsid` 出去的）",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "runs-as-background-daemon": {
+    "value": "yes",
+    "quote": "第一条需要守护进程的命令会自动把它拉起（detach 到独立 session",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "tolerates-disk-or-config-faults": {
+    "value": "yes",
+    "quote": "**磁盘写满不会拖垮任何东西**：守护进程自身日志写失败只是丢弃该行",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "log-capture-or-viewing": {
+    "value": "yes",
+    "quote": "# 打印日志（默认全部进程，每个日志文件最后 20 行），随后实时跟随新日志",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "custom-log-or-data-paths": {
+    "value": "yes",
+    "quote": "文件布局（`~/.pmr/`，可用环境变量 `PMR_HOME` 覆盖）",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "shows-process-details": {
+    "value": "yes",
+    "quote": "# 查看进程详细信息 pmr info",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "manages-app-environment-variables": {
+    "value": "yes",
+    "quote": "执行 pmr start 时调用者的环境变量会被完整捕获并保存",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "protects-local-files-or-socket": {
+    "value": "yes",
+    "quote": "目录为 0700、文件为 0600，与 umask 无关",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md"
+   },
+   "runs-on-windows": {
+    "value": "no",
+    "quote": "仅支持 Ubuntu/systemd，不支持其他 init 系统。",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md",
+    "second_check": true
+   },
+   "cluster-mode": {
+    "value": "no",
+    "quote": "仅支持 fork 模式单实例进程；不包含 cluster 模式",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md",
+    "second_check": true
+   },
+   "scales-instance-count": {
+    "value": "no",
+    "quote": "仅支持 fork 模式单实例进程",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md",
+    "second_check": true
+   },
+   "restarts-on-memory-limit": {
+    "value": "no",
+    "quote": "不包含 cluster 模式、watch 文件重启、max-memory 重启",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md",
+    "second_check": true
+   },
+   "restarts-on-file-changes": {
+    "value": "no",
+    "quote": "不包含 cluster 模式、watch 文件重启",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md",
+    "second_check": true
+   },
+   "scheduled-cron-runs-or-restarts": {
+    "value": "no",
+    "quote": "max-memory 重启、 cron 重启、模块系统等功能。",
+    "source": "https://github.com/funtoy/pmr/blob/c9e655d1f3aee5ae1e5cb1255b8b7bec681119a1/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

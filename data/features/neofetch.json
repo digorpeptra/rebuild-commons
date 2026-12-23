@@ -1,0 +1,1141 @@
+{
+ "software": "neofetch",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-on-macos",
+   "name": "Runs on macOS",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-on-bsd",
+   "name": "Runs on BSD",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-on-android",
+   "name": "Runs on Android",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-on-jailbroken-ios",
+   "name": "Runs on jailbroken iOS",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-on-niche-unix",
+   "name": "Runs on niche Unix",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-on-dos",
+   "name": "Runs on DOS",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-on-classic-mac",
+   "name": "Runs on Classic Mac",
+   "group": "Platforms"
+  },
+  {
+   "id": "works-without-bash",
+   "name": "Works without Bash",
+   "group": "Platforms"
+  },
+  {
+   "id": "few-runtime-dependencies",
+   "name": "Few runtime dependencies",
+   "group": "Platforms"
+  },
+  {
+   "id": "shows-system-information",
+   "name": "Shows system information",
+   "group": "Information shown"
+  },
+  {
+   "id": "shows-software-details",
+   "name": "Shows software details",
+   "group": "Information shown"
+  },
+  {
+   "id": "shows-hardware-details",
+   "name": "Shows hardware details",
+   "group": "Information shown"
+  },
+  {
+   "id": "counts-installed-packages",
+   "name": "Counts installed packages",
+   "group": "Information shown"
+  },
+  {
+   "id": "shows-desktop-details",
+   "name": "Shows desktop details",
+   "group": "Information shown"
+  },
+  {
+   "id": "shows-battery-status",
+   "name": "Shows battery status",
+   "group": "Information shown"
+  },
+  {
+   "id": "shows-network-details",
+   "name": "Shows network details",
+   "group": "Information shown"
+  },
+  {
+   "id": "public-ip-lookup",
+   "name": "Public IP lookup",
+   "group": "Information shown"
+  },
+  {
+   "id": "shows-ascii-art",
+   "name": "Shows ASCII art",
+   "group": "Logo"
+  },
+  {
+   "id": "choice-of-built-in-logos",
+   "name": "Choice of built-in logos",
+   "group": "Logo"
+  },
+  {
+   "id": "custom-ascii-logo",
+   "name": "Custom ASCII logo",
+   "group": "Logo"
+  },
+  {
+   "id": "custom-logo-colors",
+   "name": "Custom logo colors",
+   "group": "Logo"
+  },
+  {
+   "id": "image-file-logos",
+   "name": "Image file logos",
+   "group": "Logo"
+  },
+  {
+   "id": "sixel-image-support",
+   "name": "Sixel image support",
+   "group": "Logo"
+  },
+  {
+   "id": "iterm-image-support",
+   "name": "iTerm image support",
+   "group": "Logo"
+  },
+  {
+   "id": "can-hide-logo",
+   "name": "Can hide logo",
+   "group": "Logo"
+  },
+  {
+   "id": "small-logo-option",
+   "name": "Small logo option",
+   "group": "Logo"
+  },
+  {
+   "id": "logo-only-output",
+   "name": "Logo-only output",
+   "group": "Logo"
+  },
+  {
+   "id": "colored-output",
+   "name": "Colored output",
+   "group": "Display"
+  },
+  {
+   "id": "can-force-color",
+   "name": "Can force color",
+   "group": "Display"
+  },
+  {
+   "id": "can-turn-color-off",
+   "name": "Can turn color off",
+   "group": "Display"
+  },
+  {
+   "id": "custom-text-colors",
+   "name": "Custom text colors",
+   "group": "Display"
+  },
+  {
+   "id": "distro-matched-colors",
+   "name": "Distro-matched colors",
+   "group": "Display"
+  },
+  {
+   "id": "color-palette-blocks",
+   "name": "Color palette blocks",
+   "group": "Display"
+  },
+  {
+   "id": "choice-of-shown-fields",
+   "name": "Choice of shown fields",
+   "group": "Display"
+  },
+  {
+   "id": "reorderable-fields",
+   "name": "Reorderable fields",
+   "group": "Display"
+  },
+  {
+   "id": "custom-field-format",
+   "name": "Custom field format",
+   "group": "Display"
+  },
+  {
+   "id": "can-hide-field-labels",
+   "name": "Can hide field labels",
+   "group": "Display"
+  },
+  {
+   "id": "layout-spacing-lines",
+   "name": "Layout spacing lines",
+   "group": "Display"
+  },
+  {
+   "id": "adapts-to-terminal-width",
+   "name": "Adapts to terminal width",
+   "group": "Display"
+  },
+  {
+   "id": "clickable-links",
+   "name": "Clickable links",
+   "group": "Display"
+  },
+  {
+   "id": "configuration-file",
+   "name": "Configuration file",
+   "group": "Configuration"
+  },
+  {
+   "id": "jsonc-configuration",
+   "name": "JSONC configuration",
+   "group": "Configuration"
+  },
+  {
+   "id": "toml-configuration",
+   "name": "TOML configuration",
+   "group": "Configuration"
+  },
+  {
+   "id": "lua-configuration",
+   "name": "Lua configuration",
+   "group": "Configuration"
+  },
+  {
+   "id": "creates-starter-config",
+   "name": "Creates starter config",
+   "group": "Configuration"
+  },
+  {
+   "id": "online-config-generator",
+   "name": "Online config generator",
+   "group": "Configuration"
+  },
+  {
+   "id": "premade-presets",
+   "name": "Premade presets",
+   "group": "Configuration"
+  },
+  {
+   "id": "works-without-config",
+   "name": "Works without config",
+   "group": "Configuration"
+  },
+  {
+   "id": "documented-config-options",
+   "name": "Documented config options",
+   "group": "Configuration"
+  },
+  {
+   "id": "custom-config-path",
+   "name": "Custom config path",
+   "group": "Configuration"
+  },
+  {
+   "id": "custom-command-output",
+   "name": "Custom command output",
+   "group": "Configuration"
+  },
+  {
+   "id": "can-block-command-execution",
+   "name": "Can block command execution",
+   "group": "Configuration"
+  },
+  {
+   "id": "neofetch-like-experience",
+   "name": "Neofetch-like experience",
+   "group": "Command line"
+  },
+  {
+   "id": "json-output",
+   "name": "JSON output",
+   "group": "Command line"
+  },
+  {
+   "id": "built-in-help",
+   "name": "Built-in help",
+   "group": "Command line"
+  },
+  {
+   "id": "version-option",
+   "name": "Version option",
+   "group": "Command line"
+  },
+  {
+   "id": "runs-at-shell-startup",
+   "name": "Runs at shell startup",
+   "group": "Command line"
+  }
+ ],
+ "answers": {
+  "fastfetch-cli/fastfetch": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Currently, it supports Linux, macOS, Windows 8.1+, Android",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Currently, it supports Linux, macOS, Windows 8.1+",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Currently, it supports Linux, macOS, Windows 8.1+",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "runs-on-bsd": {
+    "value": "yes",
+    "quote": "FreeBSD, OpenBSD, NetBSD, DragonFly, Haiku and SunOS",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "runs-on-android": {
+    "value": "yes",
+    "quote": "### Android (Termux) * `pkg install fastfetch`",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "runs-on-jailbroken-ios": {
+    "value": "yes",
+    "quote": "iOS / iPadOS / tvOS (jailbroken)",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "runs-on-niche-unix": {
+    "value": "yes",
+    "quote": "Haiku and SunOS (illumos, Solaris)",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "shows-system-information": {
+    "value": "yes",
+    "quote": "tool for fetching system information and displaying it in a visually appealing way",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "shows-software-details": {
+    "value": "yes",
+    "quote": "We only accept hardware or system-level software feature requests.",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "shows-hardware-details": {
+    "value": "yes",
+    "quote": "to make the `GPU` module show only the GPU name",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "counts-installed-packages": {
+    "value": "yes",
+    "quote": "Fastfetch shows fewer dpkg packages than neofetch.",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "shows-network-details": {
+    "value": "yes",
+    "quote": "Fastfetch shows my local IP address.",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "shows-ascii-art": {
+    "value": "yes",
+    "quote": "How can I change the colors of my ASCII logo?",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "custom-ascii-logo": {
+    "value": "yes",
+    "quote": "I have my own ASCII art / image file. How can I show it with fastfetch?",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "custom-logo-colors": {
+    "value": "yes",
+    "quote": "Try `fastfetch --logo-color-[1-9] `, where `[1-9]` is the index of color placeholders.",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "image-file-logos": {
+    "value": "yes",
+    "quote": "I have my own ASCII art / image file. How can I show it with fastfetch?",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "sixel-image-support": {
+    "value": "yes",
+    "quote": "Windows Terminal supports the sixel image protocol only.",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "iterm-image-support": {
+    "value": "yes",
+    "quote": "Wezterm (nightly build only) support the iTerm image protocol on Windows.",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "can-hide-logo": {
+    "value": "yes",
+    "quote": "&& fastfetch -l none",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "colored-output": {
+    "value": "yes",
+    "quote": "force fastfetch to run in colorful mode",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "can-force-color": {
+    "value": "yes",
+    "quote": "You can always use `fastfetch --pipe false` to force fastfetch to run in colorful mode.",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "choice-of-shown-fields": {
+    "value": "yes",
+    "quote": "If you really don't like it, you can disable the `Local IP` module in `config.jsonc`.",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "custom-field-format": {
+    "value": "yes",
+    "quote": "Fastfetch uses `format` to generate output.",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "can-hide-field-labels": {
+    "value": "yes",
+    "quote": "### Q: How do I hide a key? Set the key to a white space.",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "configuration-file": {
+    "value": "yes",
+    "quote": "The config file will be saved in `~/.config/fastfetch/config.jsonc` by default.",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "jsonc-configuration": {
+    "value": "yes",
+    "quote": "Fastfetch uses JSONC (JSON with comments) for configuration.",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "creates-starter-config": {
+    "value": "yes",
+    "quote": "Generate a minimal config file: `fastfetch [-s [: ]] --gen-config [ ]`",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "online-config-generator": {
+    "value": "yes",
+    "quote": "Use [The online configuration generator] to generate a full config file",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "premade-presets": {
+    "value": "yes",
+    "quote": "There are some premade config files in the [`presets`] directory",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "works-without-config": {
+    "value": "yes",
+    "quote": "Run with default configuration: `fastfetch`",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "documented-config-options": {
+    "value": "yes",
+    "quote": "[Here is the documentation] . It is generated from the [JSON schema]",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "custom-config-path": {
+    "value": "yes",
+    "quote": "You can load them using `-c `.",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "custom-command-output": {
+    "value": "yes",
+    "quote": "Fastfetch supports a `Command` module that can run arbitrary shell commands.",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "neofetch-like-experience": {
+    "value": "yes",
+    "quote": "Fastfetch is a [neofetch] -like tool for fetching system information",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "View all data that fastfetch detects: `fastfetch -s [: ][: ] --format json`",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "built-in-help": {
+    "value": "yes",
+    "quote": "Display help messages: `fastfetch --help`",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   },
+   "runs-at-shell-startup": {
+    "value": "yes",
+    "quote": "With fastfetch running on shell startup, I never need to type `ip addr` manually.",
+    "source": "https://github.com/fastfetch-cli/fastfetch/blob/82f05750afccddf6deb9ae2c1b184c67955491dc/README.md"
+   }
+  },
+  "K4rakara/freshfetch": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "On Arch Linux, you can install one of three AUR packages",
+    "source": "https://github.com/K4rakara/freshfetch/blob/ace04ea8b0eb55d1deee6ad2daa3f45cc913f5ab/README.md"
+   },
+   "neofetch-like-experience": {
+    "value": "yes",
+    "quote": "Freshfetch is an alternative to [Neofetch]",
+    "source": "https://github.com/K4rakara/freshfetch/blob/ace04ea8b0eb55d1deee6ad2daa3f45cc913f5ab/README.md"
+   },
+   "image-file-logos": {
+    "value": "no",
+    "quote": "## Todo: - Optimizations galore - Documentation :sweat: - Support for images",
+    "source": "https://github.com/K4rakara/freshfetch/blob/ace04ea8b0eb55d1deee6ad2daa3f45cc913f5ab/README.md",
+    "second_check": true
+   },
+   "distro-matched-colors": {
+    "value": "partial",
+    "quote": "Add colorization for all distros (69/261 complete)",
+    "source": "https://github.com/K4rakara/freshfetch/blob/ace04ea8b0eb55d1deee6ad2daa3f45cc913f5ab/README.md",
+    "second_check": true
+   }
+  },
+  "nepnep39/neofetch-win": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "neofetch clone for Windows 10+ written in C++",
+    "source": "https://github.com/nepnep39/neofetch-win/blob/9f46173bebb574a40e2c5efa71123813bd0102bb/README.md"
+   },
+   "few-runtime-dependencies": {
+    "value": "yes",
+    "quote": "requires no dependencies other than the MS Visual C++ redists",
+    "source": "https://github.com/nepnep39/neofetch-win/blob/9f46173bebb574a40e2c5efa71123813bd0102bb/README.md"
+   },
+   "neofetch-like-experience": {
+    "value": "yes",
+    "quote": "Simple, ultra-lightweight neofetch clone for Windows 10+",
+    "source": "https://github.com/nepnep39/neofetch-win/blob/9f46173bebb574a40e2c5efa71123813bd0102bb/README.md"
+   }
+  },
+  "leahneukirchen/dosfetch": {
+   "runs-on-dos": {
+    "value": "yes",
+    "quote": "dosfetch, a neofetch clone for DOS",
+    "source": "https://github.com/leahneukirchen/dosfetch/blob/93ce61875f630bb383a5ffd7660e6829dbed70a5/README.md"
+   },
+   "neofetch-like-experience": {
+    "value": "yes",
+    "quote": "dosfetch, a neofetch clone for DOS",
+    "source": "https://github.com/leahneukirchen/dosfetch/blob/93ce61875f630bb383a5ffd7660e6829dbed70a5/README.md"
+   }
+  },
+  "M4cs/winfetch": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "A command-line system info tool written in Go for Windows",
+    "source": "https://github.com/M4cs/winfetch/blob/8c87b53c350dab6a40e345831987a48a9fd735b6/README.md"
+   },
+   "works-without-bash": {
+    "value": "yes",
+    "quote": "without needing to have any hacky bash fixes to run neofetch",
+    "source": "https://github.com/M4cs/winfetch/blob/8c87b53c350dab6a40e345831987a48a9fd735b6/README.md"
+   },
+   "shows-system-information": {
+    "value": "yes",
+    "quote": "It allows you to display system information through your command line",
+    "source": "https://github.com/M4cs/winfetch/blob/8c87b53c350dab6a40e345831987a48a9fd735b6/README.md"
+   },
+   "shows-ascii-art": {
+    "value": "yes",
+    "quote": "[neofetch] - Inspiration and ASCII Art",
+    "source": "https://github.com/M4cs/winfetch/blob/8c87b53c350dab6a40e345831987a48a9fd735b6/README.md"
+   },
+   "colored-output": {
+    "value": "yes",
+    "quote": "[xterm-256] - Color Printing To Terminal",
+    "source": "https://github.com/M4cs/winfetch/blob/8c87b53c350dab6a40e345831987a48a9fd735b6/README.md"
+   },
+   "neofetch-like-experience": {
+    "value": "yes",
+    "quote": "Winfetch is an alternative program for neofetch/screenfetch made for Windows!",
+    "source": "https://github.com/M4cs/winfetch/blob/8c87b53c350dab6a40e345831987a48a9fd735b6/README.md"
+   }
+  },
+  "gantoreno/macfetch": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Macfetch (as its name suggests) is **macOS-only**",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   },
+   "neofetch-like-experience": {
+    "value": "yes",
+    "quote": "A macOS [Neofetch] alternative, previously written in [C++] , now written in [Rust]",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   },
+   "shows-system-information": {
+    "value": "yes",
+    "quote": "| `os` | macOS version |",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   },
+   "shows-software-details": {
+    "value": "yes",
+    "quote": "| `shell` | Current shell |",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   },
+   "shows-hardware-details": {
+    "value": "yes",
+    "quote": "| `cpu` | Processor info | | `gpu` | Graphics card |",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   },
+   "counts-installed-packages": {
+    "value": "yes",
+    "quote": "| `packages` | Homebrew package count |",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   },
+   "shows-desktop-details": {
+    "value": "yes",
+    "quote": "| `de` | Desktop environment (Aqua) |",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   },
+   "shows-battery-status": {
+    "value": "yes",
+    "quote": "| `battery` | Battery percentage |",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   },
+   "color-palette-blocks": {
+    "value": "yes",
+    "quote": "| `dark_colors` | Dark color palette |",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   },
+   "choice-of-shown-fields": {
+    "value": "yes",
+    "quote": "You can control which segments are displayed and in what order",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   },
+   "reorderable-fields": {
+    "value": "yes",
+    "quote": "Only the segments listed will be rendered, in the order specified.",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   },
+   "layout-spacing-lines": {
+    "value": "yes",
+    "quote": "| `empty` | Blank line |",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   },
+   "configuration-file": {
+    "value": "yes",
+    "quote": "Macfetch can be customized via a TOML configuration file",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   },
+   "toml-configuration": {
+    "value": "yes",
+    "quote": "customized via a TOML configuration file located at `~/.config/macfetch/config.toml`",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   },
+   "works-without-config": {
+    "value": "yes",
+    "quote": "If no config file exists, Macfetch uses the default segment order.",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   },
+   "documented-config-options": {
+    "value": "yes",
+    "quote": "You can control which segments are displayed and in what order by specifying a `segments` list",
+    "source": "https://github.com/gantoreno/macfetch/blob/11630e8629ebfcfae57154cba6f04625af1d1a44/README.md"
+   }
+  },
+  "NTBBloodbath/lcfetch": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "apt install lua5.3 liblua5.3-dev libx11-dev libxrandr-dev libreadline-dev",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "runs-on-android": {
+    "value": "yes",
+    "quote": "##### Termux ```sh apt install xmake lua53 liblua53 libx11",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "shows-software-details": {
+    "value": "yes",
+    "quote": "Support for some missing essential fields (e.g. `Packages`, `WM`)",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "counts-installed-packages": {
+    "value": "yes",
+    "quote": "Support for some missing essential fields (e.g. `Packages`, `WM`)",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "shows-desktop-details": {
+    "value": "yes",
+    "quote": "Support for some missing essential fields (e.g. `Packages`, `WM`)",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "shows-ascii-art": {
+    "value": "yes",
+    "quote": "Stop hardcoding the ASCII distro logo and accent color",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "distro-matched-colors": {
+    "value": "yes",
+    "quote": "Stop hardcoding the ASCII distro logo and accent color",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "adapts-to-terminal-width": {
+    "value": "yes",
+    "quote": "Strip content on non-wide terminals if we need to (like neofetch)",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "configuration-file": {
+    "value": "yes",
+    "quote": "under the default configurations path for lcfetch (`~/.config/lcfetch/config.lua`)",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "lua-configuration": {
+    "value": "yes",
+    "quote": "lcfetch uses the [Lua scripting language] as its configuration language.",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "creates-starter-config": {
+    "value": "yes",
+    "quote": "we will automatically copy the default configurations under the default configurations path",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "documented-config-options": {
+    "value": "yes",
+    "quote": "All the configuration options are self-documented and easy to understand.",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "custom-config-path": {
+    "value": "yes",
+    "quote": "-c, --config /path/to/config Specify a path to a custom config file",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "neofetch-like-experience": {
+    "value": "yes",
+    "quote": "A fast and easy to configure alternative to [neofetch]",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "built-in-help": {
+    "value": "yes",
+    "quote": "-h, --help Print this message and exit",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "version-option": {
+    "value": "yes",
+    "quote": "-v, --version Show lcfetch version",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md"
+   },
+   "runs-on-macos": {
+    "value": "no",
+    "quote": "- [ ] Add support for MacOS (probably the last thing to be done?)",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md",
+    "second_check": true
+   },
+   "image-file-logos": {
+    "value": "no",
+    "quote": "- [ ] Add support for images (we can use icat, uberzug or kitty protocols)",
+    "source": "https://github.com/NTBBloodbath/lcfetch/blob/b7fffe6e558127197cff5c4831be8fd1930b6c91/README.md",
+    "second_check": true
+   }
+  },
+  "PowerMacTools/PowerFetch": {
+   "runs-on-classic-mac": {
+    "value": "yes",
+    "quote": "It can be run going back to System 4.0, on both PowerPC and 68k!",
+    "source": "https://github.com/PowerMacTools/PowerFetch/blob/82ef53f5a1dcd80f8d14f6573c6ca4a2e0da7d08/README.md"
+   },
+   "neofetch-like-experience": {
+    "value": "yes",
+    "quote": "Neofetch clone for Classic Mac based computers",
+    "source": "https://github.com/PowerMacTools/PowerFetch/blob/82ef53f5a1dcd80f8d14f6573c6ca4a2e0da7d08/README.md"
+   }
+  },
+  "Cycl0o0/hyperfetch": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Linux + macOS support (macOS uses targeted fallbacks)",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Linux + macOS support (macOS uses targeted fallbacks)",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "shows-system-information": {
+    "value": "yes",
+    "quote": "Wide system info coverage: OS, kernel, uptime, packages, shell, display",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "shows-software-details": {
+    "value": "yes",
+    "quote": "OS, kernel, uptime, packages, shell, display",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "shows-hardware-details": {
+    "value": "yes",
+    "quote": "display, CPU/GPU, memory, disks, network, battery, audio",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "counts-installed-packages": {
+    "value": "yes",
+    "quote": "Wide system info coverage: OS, kernel, uptime, packages, shell",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "shows-desktop-details": {
+    "value": "yes",
+    "quote": "resolution = true de = true wm = true theme = true icons = true",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "shows-battery-status": {
+    "value": "yes",
+    "quote": "Multi‑battery aggregation (combined percent + time)",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "shows-network-details": {
+    "value": "yes",
+    "quote": "CPU/GPU, memory, disks, network, battery, audio, locale",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "public-ip-lookup": {
+    "value": "yes",
+    "quote": "`--public-ip`: Fetch and display public IP with geolocation",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "shows-ascii-art": {
+    "value": "yes",
+    "quote": "It prints a neofetch‑style summary with ASCII art",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "choice-of-built-in-logos": {
+    "value": "yes",
+    "quote": "`-a, --ascii `: Use specific distro ASCII art",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "custom-ascii-logo": {
+    "value": "yes",
+    "quote": "ASCII logos loaded from the repo’s `src/ascii` folder (or a custom folder)",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "custom-logo-colors": {
+    "value": "yes",
+    "quote": "ASCII assets support neofetch‑style `$1..$9` and `$R` color tokens.",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "can-hide-logo": {
+    "value": "yes",
+    "quote": "`--no-ascii`: Disable ASCII art",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "small-logo-option": {
+    "value": "yes",
+    "quote": "`-s, --small`: Use small ASCII art",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "logo-only-output": {
+    "value": "yes",
+    "quote": "`-l, --logo-only`: Print only the ASCII logo",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "colored-output": {
+    "value": "yes",
+    "quote": "Distro‑aware palette (e.g. Gentoo purple, macOS yellow)",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "can-turn-color-off": {
+    "value": "yes",
+    "quote": "`--no-colors`: Disable colored output",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "custom-text-colors": {
+    "value": "yes",
+    "quote": "primary = \"auto\" secondary = \"white\"",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "distro-matched-colors": {
+    "value": "yes",
+    "quote": "Distro‑aware palette (e.g. Gentoo purple, macOS yellow)",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "choice-of-shown-fields": {
+    "value": "yes",
+    "quote": "[info] os = true kernel = true hostname = true uptime = true",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "configuration-file": {
+    "value": "yes",
+    "quote": "Linux: `~/.config/hyperfetch/config.toml`",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "toml-configuration": {
+    "value": "yes",
+    "quote": "Linux: `~/.config/hyperfetch/config.toml`",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "custom-config-path": {
+    "value": "yes",
+    "quote": "`-c, --config `: Use custom config file",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "neofetch-like-experience": {
+    "value": "yes",
+    "quote": "It prints a neofetch‑style summary with ASCII art",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   },
+   "json-output": {
+    "value": "yes",
+    "quote": "`-j, --json`: Output as JSON",
+    "source": "https://github.com/Cycl0o0/hyperfetch/blob/34512eabe9fa6b13bbc7c7b74d197dcdcc2e7410/README.md"
+   }
+  },
+  "evilprince2009/DotFetch": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "system information utility written in PowerShell for Windows",
+    "source": "https://github.com/evilprince2009/DotFetch/blob/cbcbd7ea5aacc95a6cc215bf772677b4ce872f1a/README.md"
+   },
+   "works-without-bash": {
+    "value": "yes",
+    "quote": "system information utility written in PowerShell for Windows",
+    "source": "https://github.com/evilprince2009/DotFetch/blob/cbcbd7ea5aacc95a6cc215bf772677b4ce872f1a/README.md"
+   },
+   "shows-system-information": {
+    "value": "yes",
+    "quote": "DotFetch displays information about your operating system, software and hardware",
+    "source": "https://github.com/evilprince2009/DotFetch/blob/cbcbd7ea5aacc95a6cc215bf772677b4ce872f1a/README.md"
+   },
+   "shows-software-details": {
+    "value": "yes",
+    "quote": "displays information about your operating system, software and hardware",
+    "source": "https://github.com/evilprince2009/DotFetch/blob/cbcbd7ea5aacc95a6cc215bf772677b4ce872f1a/README.md"
+   },
+   "shows-hardware-details": {
+    "value": "yes",
+    "quote": "displays information about your operating system, software and hardware",
+    "source": "https://github.com/evilprince2009/DotFetch/blob/cbcbd7ea5aacc95a6cc215bf772677b4ce872f1a/README.md"
+   },
+   "neofetch-like-experience": {
+    "value": "yes",
+    "quote": "DotFetch is basically partial NeoFetch clone written from scratch with the same ideology",
+    "source": "https://github.com/evilprince2009/DotFetch/blob/cbcbd7ea5aacc95a6cc215bf772677b4ce872f1a/README.md"
+   },
+   "runs-at-shell-startup": {
+    "value": "yes",
+    "quote": "type `notepad $profile` and hit **Enter**. - Put below line inside the file and save.",
+    "source": "https://github.com/evilprince2009/DotFetch/blob/cbcbd7ea5aacc95a6cc215bf772677b4ce872f1a/README.md"
+   }
+  },
+  "Linus-Shyu/StarFetch_Core": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Works on macOS, Linux, and Windows.",
+    "source": "https://github.com/Linus-Shyu/StarFetch_Core/blob/5a708d3ba1cf16e003021ccd6a81ddb1c09934f9/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Works on macOS, Linux, and Windows.",
+    "source": "https://github.com/Linus-Shyu/StarFetch_Core/blob/5a708d3ba1cf16e003021ccd6a81ddb1c09934f9/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Works on macOS, Linux, and Windows.",
+    "source": "https://github.com/Linus-Shyu/StarFetch_Core/blob/5a708d3ba1cf16e003021ccd6a81ddb1c09934f9/README.md"
+   },
+   "runs-on-bsd": {
+    "value": "yes",
+    "quote": "# Linux / macOS / BSD curl -fsSL https://raw.githubusercontent.com/Linus-Shyu/StarFetch_Core/master/install.sh | bash",
+    "source": "https://github.com/Linus-Shyu/StarFetch_Core/blob/5a708d3ba1cf16e003021ccd6a81ddb1c09934f9/README.md"
+   },
+   "shows-system-information": {
+    "value": "yes",
+    "quote": "Hostname, OS, kernel, uptime, CPU, memory, and packages.",
+    "source": "https://github.com/Linus-Shyu/StarFetch_Core/blob/5a708d3ba1cf16e003021ccd6a81ddb1c09934f9/README.md"
+   },
+   "shows-hardware-details": {
+    "value": "yes",
+    "quote": "Hostname, OS, kernel, uptime, CPU, memory, and packages.",
+    "source": "https://github.com/Linus-Shyu/StarFetch_Core/blob/5a708d3ba1cf16e003021ccd6a81ddb1c09934f9/README.md"
+   },
+   "counts-installed-packages": {
+    "value": "yes",
+    "quote": "Packages: 30 (brew)",
+    "source": "https://github.com/Linus-Shyu/StarFetch_Core/blob/5a708d3ba1cf16e003021ccd6a81ddb1c09934f9/README.md"
+   },
+   "shows-ascii-art": {
+    "value": "yes",
+    "quote": "StarFetch displays your system information with elegant ASCII art",
+    "source": "https://github.com/Linus-Shyu/StarFetch_Core/blob/5a708d3ba1cf16e003021ccd6a81ddb1c09934f9/README.md"
+   },
+   "colored-output": {
+    "value": "yes",
+    "quote": "ANSI color support for elegant terminal output.",
+    "source": "https://github.com/Linus-Shyu/StarFetch_Core/blob/5a708d3ba1cf16e003021ccd6a81ddb1c09934f9/README.md"
+   },
+   "adapts-to-terminal-width": {
+    "value": "yes",
+    "quote": "Automatically adjusts display based on terminal width.",
+    "source": "https://github.com/Linus-Shyu/StarFetch_Core/blob/5a708d3ba1cf16e003021ccd6a81ddb1c09934f9/README.md"
+   },
+   "clickable-links": {
+    "value": "yes",
+    "quote": "Clickable developer links with terminal detection.",
+    "source": "https://github.com/Linus-Shyu/StarFetch_Core/blob/5a708d3ba1cf16e003021ccd6a81ddb1c09934f9/README.md"
+   },
+   "neofetch-like-experience": {
+    "value": "yes",
+    "quote": "system information tool written in Rust, inspired by neofetch",
+    "source": "https://github.com/Linus-Shyu/StarFetch_Core/blob/5a708d3ba1cf16e003021ccd6a81ddb1c09934f9/README.md"
+   }
+  },
+  "paolobettelini/rtfetch": {
+   "shows-system-information": {
+    "value": "yes",
+    "quote": "\" Kernel : {kernel_version}\",",
+    "source": "https://github.com/paolobettelini/rtfetch/blob/129bb5c3cf3650865bb2309b96f1d4605a470101/README.md"
+   },
+   "shows-hardware-details": {
+    "value": "yes",
+    "quote": "\" Cores : {cores}\",",
+    "source": "https://github.com/paolobettelini/rtfetch/blob/129bb5c3cf3650865bb2309b96f1d4605a470101/README.md"
+   },
+   "counts-installed-packages": {
+    "value": "yes",
+    "quote": "\" Pacman : {bash(\\\"pacman -Qq | wc -l\\\")} packages\",",
+    "source": "https://github.com/paolobettelini/rtfetch/blob/129bb5c3cf3650865bb2309b96f1d4605a470101/README.md"
+   },
+   "choice-of-built-in-logos": {
+    "value": "yes",
+    "quote": "logo = \"arch_thick.logo\" # in src/assets.",
+    "source": "https://github.com/paolobettelini/rtfetch/blob/129bb5c3cf3650865bb2309b96f1d4605a470101/README.md"
+   },
+   "choice-of-shown-fields": {
+    "value": "yes",
+    "quote": "use the variables with the `{}` blocks in the info section.",
+    "source": "https://github.com/paolobettelini/rtfetch/blob/129bb5c3cf3650865bb2309b96f1d4605a470101/README.md"
+   },
+   "custom-field-format": {
+    "value": "yes",
+    "quote": "You can write arbitrary code in any `{}` block.",
+    "source": "https://github.com/paolobettelini/rtfetch/blob/129bb5c3cf3650865bb2309b96f1d4605a470101/README.md"
+   },
+   "configuration-file": {
+    "value": "yes",
+    "quote": "Recompile each time you change the [config file]",
+    "source": "https://github.com/paolobettelini/rtfetch/blob/129bb5c3cf3650865bb2309b96f1d4605a470101/README.md"
+   },
+   "toml-configuration": {
+    "value": "yes",
+    "quote": "Example in the screenshot: ```toml logo = \"arch_thick.logo\"",
+    "source": "https://github.com/paolobettelini/rtfetch/blob/129bb5c3cf3650865bb2309b96f1d4605a470101/README.md"
+   },
+   "custom-command-output": {
+    "value": "yes",
+    "quote": "A function `bash(cmd)` is also available to quickly execute a `bash` command and get the stdout.",
+    "source": "https://github.com/paolobettelini/rtfetch/blob/129bb5c3cf3650865bb2309b96f1d4605a470101/README.md"
+   }
+  },
+  "shibedrill/oxidefetch": {},
+  "vars1ty/JustFetch": {
+   "shows-system-information": {
+    "value": "yes",
+    "quote": "Just fetching information about your system, while being easy to configure",
+    "source": "https://github.com/vars1ty/JustFetch/blob/93d18521e127862c57eea072eb051eb3f989f951/README.md"
+   },
+   "shows-software-details": {
+    "value": "yes",
+    "quote": "`[kernel]` - Currently active kernel",
+    "source": "https://github.com/vars1ty/JustFetch/blob/93d18521e127862c57eea072eb051eb3f989f951/README.md"
+   },
+   "shows-hardware-details": {
+    "value": "yes",
+    "quote": "`[total_mem]` - Total amount of installed memory",
+    "source": "https://github.com/vars1ty/JustFetch/blob/93d18521e127862c57eea072eb051eb3f989f951/README.md"
+   },
+   "colored-output": {
+    "value": "yes",
+    "quote": "You may use colors in your config by defining the text and then the RGB",
+    "source": "https://github.com/vars1ty/JustFetch/blob/93d18521e127862c57eea072eb051eb3f989f951/README.md"
+   },
+   "custom-text-colors": {
+    "value": "yes",
+    "quote": "You may use colors in your config by defining the text and then the RGB",
+    "source": "https://github.com/vars1ty/JustFetch/blob/93d18521e127862c57eea072eb051eb3f989f951/README.md"
+   },
+   "choice-of-shown-fields": {
+    "value": "yes",
+    "quote": "You may display text from shell commands with ease",
+    "source": "https://github.com/vars1ty/JustFetch/blob/93d18521e127862c57eea072eb051eb3f989f951/README.md"
+   },
+   "custom-field-format": {
+    "value": "yes",
+    "quote": "the config is a mix of bash and a custom format",
+    "source": "https://github.com/vars1ty/JustFetch/blob/93d18521e127862c57eea072eb051eb3f989f951/README.md"
+   },
+   "configuration-file": {
+    "value": "yes",
+    "quote": "A **very** simple config",
+    "source": "https://github.com/vars1ty/JustFetch/blob/93d18521e127862c57eea072eb051eb3f989f951/README.md"
+   },
+   "custom-command-output": {
+    "value": "yes",
+    "quote": "Support for specifying a custom shell-command to run and print out",
+    "source": "https://github.com/vars1ty/JustFetch/blob/93d18521e127862c57eea072eb051eb3f989f951/README.md"
+   },
+   "can-block-command-execution": {
+    "value": "yes",
+    "quote": "it's supported by default as long as you don't pass `--raw`",
+    "source": "https://github.com/vars1ty/JustFetch/blob/93d18521e127862c57eea072eb051eb3f989f951/README.md"
+   },
+   "neofetch-like-experience": {
+    "value": "yes",
+    "quote": "A simple minimal neofetch-like alternative",
+    "source": "https://github.com/vars1ty/JustFetch/blob/93d18521e127862c57eea072eb051eb3f989f951/README.md"
+   }
+  },
+  "Birdabo404/suifetch": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "system information display for Linux and macOS",
+    "source": "https://github.com/Birdabo404/suifetch/blob/7482ffbc7e8bfc72f915af2b3a07515ab886148f/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "system information display for Linux and macOS",
+    "source": "https://github.com/Birdabo404/suifetch/blob/7482ffbc7e8bfc72f915af2b3a07515ab886148f/README.md"
+   },
+   "few-runtime-dependencies": {
+    "value": "yes",
+    "quote": "A minimal and fast system information display for Linux and macOS, written in C.",
+    "source": "https://github.com/Birdabo404/suifetch/blob/7482ffbc7e8bfc72f915af2b3a07515ab886148f/README.md"
+   },
+   "shows-system-information": {
+    "value": "yes",
+    "quote": "A minimal and fast system information display",
+    "source": "https://github.com/Birdabo404/suifetch/blob/7482ffbc7e8bfc72f915af2b3a07515ab886148f/README.md"
+   },
+   "colored-output": {
+    "value": "yes",
+    "quote": "Colors are disabled automatically when output is redirected",
+    "source": "https://github.com/Birdabo404/suifetch/blob/7482ffbc7e8bfc72f915af2b3a07515ab886148f/README.md"
+   },
+   "can-turn-color-off": {
+    "value": "yes",
+    "quote": "Colors are disabled automatically when output is redirected or when `NO_COLOR` is set.",
+    "source": "https://github.com/Birdabo404/suifetch/blob/7482ffbc7e8bfc72f915af2b3a07515ab886148f/README.md"
+   },
+   "choice-of-shown-fields": {
+    "value": "yes",
+    "quote": "Set any `SHOW_*` value in `config.h` to `0` to hide that field.",
+    "source": "https://github.com/Birdabo404/suifetch/blob/7482ffbc7e8bfc72f915af2b3a07515ab886148f/README.md"
+   }
+  }
+ }
+}

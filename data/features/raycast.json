@@ -1,0 +1,1691 @@
+{
+ "software": "Raycast",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Platform and data"
+  },
+  {
+   "id": "runs-on-macos",
+   "name": "Runs on macOS",
+   "group": "Platform and data"
+  },
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Platform and data"
+  },
+  {
+   "id": "runs-raycast-extensions",
+   "name": "Runs Raycast extensions",
+   "group": "Extensions"
+  },
+  {
+   "id": "imports-raycast-data",
+   "name": "Imports Raycast data",
+   "group": "Platform and data"
+  },
+  {
+   "id": "extension-store",
+   "name": "Extension store",
+   "group": "Extensions"
+  },
+  {
+   "id": "custom-plugins",
+   "name": "Custom plugins",
+   "group": "Extensions"
+  },
+  {
+   "id": "sandboxed-extensions",
+   "name": "Sandboxed extensions",
+   "group": "Extensions"
+  },
+  {
+   "id": "script-commands",
+   "name": "Script commands",
+   "group": "Extensions"
+  },
+  {
+   "id": "app-launcher",
+   "name": "App launcher",
+   "group": "Search and launch"
+  },
+  {
+   "id": "file-search",
+   "name": "File search",
+   "group": "Search and launch"
+  },
+  {
+   "id": "clipboard-history",
+   "name": "Clipboard history",
+   "group": "Clipboard and writing"
+  },
+  {
+   "id": "text-snippets",
+   "name": "Text snippets",
+   "group": "Clipboard and writing"
+  },
+  {
+   "id": "window-management",
+   "name": "Window management",
+   "group": "Tools and system"
+  },
+  {
+   "id": "quicklinks",
+   "name": "Quicklinks",
+   "group": "Search and launch"
+  },
+  {
+   "id": "ai-chat",
+   "name": "AI chat",
+   "group": "AI"
+  },
+  {
+   "id": "global-hotkey",
+   "name": "Global hotkey",
+   "group": "Look and controls"
+  },
+  {
+   "id": "per-command-hotkeys",
+   "name": "Per-command hotkeys",
+   "group": "Look and controls"
+  },
+  {
+   "id": "calculator",
+   "name": "Calculator",
+   "group": "Search and launch"
+  },
+  {
+   "id": "unit-conversion",
+   "name": "Unit conversion",
+   "group": "Search and launch"
+  },
+  {
+   "id": "currency-conversion",
+   "name": "Currency conversion",
+   "group": "Search and launch"
+  },
+  {
+   "id": "date-calculations",
+   "name": "Date calculations",
+   "group": "Search and launch"
+  },
+  {
+   "id": "web-search",
+   "name": "Web search",
+   "group": "Search and launch"
+  },
+  {
+   "id": "emoji-picker",
+   "name": "Emoji picker",
+   "group": "Clipboard and writing"
+  },
+  {
+   "id": "ai-text-actions",
+   "name": "AI text actions",
+   "group": "AI"
+  },
+  {
+   "id": "bring-your-own-ai",
+   "name": "Bring your own AI",
+   "group": "AI"
+  },
+  {
+   "id": "local-ai-models",
+   "name": "Local AI models",
+   "group": "AI"
+  },
+  {
+   "id": "ai-agents",
+   "name": "AI agents",
+   "group": "AI"
+  },
+  {
+   "id": "voice-features",
+   "name": "Voice features",
+   "group": "AI"
+  },
+  {
+   "id": "window-switcher",
+   "name": "Window switcher",
+   "group": "Tools and system"
+  },
+  {
+   "id": "system-commands",
+   "name": "System commands",
+   "group": "Tools and system"
+  },
+  {
+   "id": "calendar-events",
+   "name": "Calendar events",
+   "group": "Tools and system"
+  },
+  {
+   "id": "notes",
+   "name": "Notes",
+   "group": "Clipboard and writing"
+  },
+  {
+   "id": "browser-integration",
+   "name": "Browser integration",
+   "group": "Search and launch"
+  },
+  {
+   "id": "service-integrations",
+   "name": "Service integrations",
+   "group": "Extensions"
+  },
+  {
+   "id": "fuzzy-search",
+   "name": "Fuzzy search",
+   "group": "Search and launch"
+  },
+  {
+   "id": "usage-based-ranking",
+   "name": "Usage-based ranking",
+   "group": "Search and launch"
+  },
+  {
+   "id": "search-aliases",
+   "name": "Search aliases",
+   "group": "Search and launch"
+  },
+  {
+   "id": "search-history",
+   "name": "Search history",
+   "group": "Search and launch"
+  },
+  {
+   "id": "sensitive-clipboard-filtering",
+   "name": "Sensitive clipboard filtering",
+   "group": "Clipboard and writing"
+  },
+  {
+   "id": "clipboard-entry-tools",
+   "name": "Clipboard entry tools",
+   "group": "Clipboard and writing"
+  },
+  {
+   "id": "keyboard-navigation",
+   "name": "Keyboard navigation",
+   "group": "Look and controls"
+  },
+  {
+   "id": "custom-themes",
+   "name": "Custom themes",
+   "group": "Look and controls"
+  },
+  {
+   "id": "appearance-settings",
+   "name": "Appearance settings",
+   "group": "Look and controls"
+  },
+  {
+   "id": "window-layout-options",
+   "name": "Window layout options",
+   "group": "Look and controls"
+  },
+  {
+   "id": "result-previews",
+   "name": "Result previews",
+   "group": "Look and controls"
+  },
+  {
+   "id": "multiple-languages",
+   "name": "Multiple languages",
+   "group": "Look and controls"
+  },
+  {
+   "id": "local-only-data",
+   "name": "Local-only data",
+   "group": "Platform and data"
+  },
+  {
+   "id": "encrypted-local-data",
+   "name": "Encrypted local data",
+   "group": "Platform and data"
+  },
+  {
+   "id": "data-backup",
+   "name": "Data backup",
+   "group": "Platform and data"
+  },
+  {
+   "id": "configurable-settings",
+   "name": "Configurable settings",
+   "group": "Platform and data"
+  },
+  {
+   "id": "automatic-updates",
+   "name": "Automatic updates",
+   "group": "Platform and data"
+  },
+  {
+   "id": "portable-version",
+   "name": "Portable version",
+   "group": "Platform and data"
+  },
+  {
+   "id": "tray-presence",
+   "name": "Tray presence",
+   "group": "Look and controls"
+  },
+  {
+   "id": "live-status-updates",
+   "name": "Live status updates",
+   "group": "Tools and system"
+  },
+  {
+   "id": "deep-links",
+   "name": "Deep links",
+   "group": "Extensions"
+  },
+  {
+   "id": "file-actions",
+   "name": "File actions",
+   "group": "Tools and system"
+  },
+  {
+   "id": "system-information",
+   "name": "System information",
+   "group": "Tools and system"
+  },
+  {
+   "id": "screen-tools",
+   "name": "Screen tools",
+   "group": "Tools and system"
+  },
+  {
+   "id": "developer-utilities",
+   "name": "Developer utilities",
+   "group": "Tools and system"
+  }
+ ],
+ "answers": {
+  "Flow-Launcher/Flow.Launcher": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "A quick file search and app launcher for Windows with community-made plugins.",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "extension-store": {
+    "value": "yes",
+    "quote": "You can view the full plugin list or quickly install a plugin via the Plugin Store menu",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "custom-plugins": {
+    "value": "yes",
+    "quote": "Publish your own plugin to Flow!",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "script-commands": {
+    "value": "yes",
+    "quote": "Run batch and PowerShell commands as Administrator or a different user.",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "app-launcher": {
+    "value": "yes",
+    "quote": "A quick file search and app launcher for Windows",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "Search for apps, files or file contents.",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "global-hotkey": {
+    "value": "yes",
+    "quote": "Alt + Space | Open search window (default and configurable)",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "calculator": {
+    "value": "yes",
+    "quote": "Do mathematical calculations and copy the result to clipboard.",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "Search everything from applications, files, bookmarks, YouTube, Twitter and more.",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "system-commands": {
+    "value": "yes",
+    "quote": "Provides system related commands. shutdown, lock, settings, etc.",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "browser-integration": {
+    "value": "yes",
+    "quote": "### Browser Bookmarks",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "search-history": {
+    "value": "yes",
+    "quote": "Ctrl + H | Open search history",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "keyboard-navigation": {
+    "value": "yes",
+    "quote": "↑ / ↓ , Shift + Tab / Tab | Previous / Next result",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "There are various themes and you also can make your own.",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "appearance-settings": {
+    "value": "yes",
+    "quote": "Color Scheme (aka Dark Mode)",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "window-layout-options": {
+    "value": "yes",
+    "quote": "adjust search window width and height quickly if the preview area is too narrow.",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "result-previews": {
+    "value": "yes",
+    "quote": "Results can preview media files as large images, show an icon and description",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "Supports languages from Chinese to Italian and more.",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "Ctrl + I | Open Flow's settings",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "Fully portable.",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   },
+   "file-actions": {
+    "value": "yes",
+    "quote": "Drag a file/folder to File Explorer, or even Discord.",
+    "source": "https://github.com/Flow-Launcher/Flow.Launcher/blob/68c71d2190de1c2f37fb3515048c2df95b300270/README.md"
+   }
+  },
+  "vicinaehq/vicinae": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "allowing us to ship SoulverCore as a calculator backend option on macOS.",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "[dmenu style menu creation] , the linux minimalist way!",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   },
+   "runs-raycast-extensions": {
+    "value": "yes",
+    "quote": "[React/Typescript extensions] , compatible with the Raycast ecosystem.",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   },
+   "extension-store": {
+    "value": "yes",
+    "quote": "In-app integration with the [Vicinae store] and the [Raycast store] .",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   },
+   "custom-plugins": {
+    "value": "yes",
+    "quote": "Vicinae can be extended in several ways",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   },
+   "script-commands": {
+    "value": "yes",
+    "quote": "[Script commands] , also compatible with the Raycast feature of the same name",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   },
+   "app-launcher": {
+    "value": "yes",
+    "quote": "- app search",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "- [file search]",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   },
+   "clipboard-history": {
+    "value": "yes",
+    "quote": "- [clipboard history]",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   },
+   "text-snippets": {
+    "value": "yes",
+    "quote": "- [text expander (snippets)]",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   },
+   "ai-chat": {
+    "value": "yes",
+    "quote": "- [AI chat]",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   },
+   "calculator": {
+    "value": "yes",
+    "quote": "- [calculator]",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   },
+   "emoji-picker": {
+    "value": "yes",
+    "quote": "- [emoji picker]",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   },
+   "voice-features": {
+    "value": "yes",
+    "quote": "- [Dictation]",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   },
+   "window-switcher": {
+    "value": "yes",
+    "quote": "- [window/workspace switcher]",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   },
+   "browser-integration": {
+    "value": "yes",
+    "quote": "- [browser tab switcher]",
+    "source": "https://github.com/vicinaehq/vicinae/blob/157b02d34e804629dcebce57a88b93a912298559/README.md"
+   }
+  },
+  "albertlauncher/albert": {
+   "custom-plugins": {
+    "value": "yes",
+    "quote": "Albert is a plugin-based, desktop-agnostic C++/Qt keyboard launcher.",
+    "source": "https://github.com/albertlauncher/albert/blob/c703546832dd8e7c961b74895d43b8d0cdadf7c8/README.md"
+   },
+   "keyboard-navigation": {
+    "value": "yes",
+    "quote": "desktop-agnostic C++/Qt keyboard launcher.",
+    "source": "https://github.com/albertlauncher/albert/blob/c703546832dd8e7c961b74895d43b8d0cdadf7c8/README.md"
+   }
+  },
+  "ospfranco/sol": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Sol keeps its macOS 14.0 minimum",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "app-launcher": {
+    "value": "yes",
+    "quote": "Sol is an open source app launcher",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "script-commands": {
+    "value": "yes",
+    "quote": "- Custom AppleScript commands",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "clipboard-history": {
+    "value": "yes",
+    "quote": "- Clipboard manager - Notes Scratchpad",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "window-management": {
+    "value": "yes",
+    "quote": "- Imports browser bookmarks - Window Manager",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "quicklinks": {
+    "value": "yes",
+    "quote": "- Custom links - Imports browser bookmarks",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "global-hotkey": {
+    "value": "yes",
+    "quote": "- App search - Custom shortcuts",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "calculator": {
+    "value": "yes",
+    "quote": "Quickly evaluate math operations",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "emoji-picker": {
+    "value": "yes",
+    "quote": "Emoji picker with emoji through [Emoji 17.0]",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "system-commands": {
+    "value": "yes",
+    "quote": "- Switch OS theme - Process killer",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "calendar-events": {
+    "value": "yes",
+    "quote": "Show upcoming appointement in Menu Bar",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "notes": {
+    "value": "yes",
+    "quote": "- Notes Scratchpad",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "browser-integration": {
+    "value": "yes",
+    "quote": "- Imports browser bookmarks",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "service-integrations": {
+    "value": "yes",
+    "quote": "Forward media keys to Spotify/Apple Music",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "Set the preferred skin tone under Settings → General → Emoji Skin Tone.",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "tray-presence": {
+    "value": "yes",
+    "quote": "Show upcoming appointement in Menu Bar",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "system-information": {
+    "value": "yes",
+    "quote": "- Retrieve Wi-Fi password - Show IP address",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   },
+   "developer-utilities": {
+    "value": "yes",
+    "quote": "- Generate UUID - Generate lorem ipsum - Format and paste JSON",
+    "source": "https://github.com/ospfranco/sol/blob/6b8ebd5dc89ead0b40eec6c11a1bc0efeaf4bba5/README.md"
+   }
+  },
+  "SuperCmdLabs/SuperCmd": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Open-source launcher for macOS with Raycast-compatible extensions",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "runs-raycast-extensions": {
+    "value": "yes",
+    "quote": "so existing Raycast extensions work without modification.",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "imports-raycast-data": {
+    "value": "yes",
+    "quote": "import encrypted `.rayconfig` backups with settings, hotkeys, extensions, scripts, quicklinks, snippets, notes",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "extension-store": {
+    "value": "yes",
+    "quote": "install extensions directly from the Raycast store",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "custom-plugins": {
+    "value": "yes",
+    "quote": "SuperCmd gives you Raycast-style extension workflows",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "script-commands": {
+    "value": "yes",
+    "quote": "run custom shell/Python/Ruby scripts from the launcher",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "app-launcher": {
+    "value": "yes",
+    "quote": "App/extension/script discovery; `getAvailableCommands()` with cache",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "fast indexed file search with protected-roots support",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "clipboard-history": {
+    "value": "yes",
+    "quote": "full clipboard manager with Cmd+1–9 quick-paste shortcuts",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "text-snippets": {
+    "value": "yes",
+    "quote": "create and trigger text snippets with keyboard shortcuts",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "window-management": {
+    "value": "yes",
+    "quote": "24 window placement commands (halves, thirds, quarters, center, fill, 10px nudge/resize)",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "quicklinks": {
+    "value": "yes",
+    "quote": "bookmark URLs and launch them from the launcher",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "ai-chat": {
+    "value": "yes",
+    "quote": "chat with configurable providers (OpenAI / Anthropic / Ollama / Gemini / OpenAI-compatible)",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "global-hotkey": {
+    "value": "yes",
+    "quote": "all from a single keyboard shortcut.",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "per-command-hotkeys": {
+    "value": "yes",
+    "quote": "- the global launcher hotkey - command hotkeys",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "ai-text-actions": {
+    "value": "yes",
+    "quote": "inline AI suggestions at your cursor position across any app",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "bring-your-own-ai": {
+    "value": "yes",
+    "quote": "Pick your default provider and add the required key(s).",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "local-ai-models": {
+    "value": "yes",
+    "quote": "Default `http://localhost:11434` — local models",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "voice-features": {
+    "value": "yes",
+    "quote": "Wispr Flow-style voice input; hold hotkey, speak, release to type",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "system-commands": {
+    "value": "yes",
+    "quote": "Sleep, Restart, Lock Screen, Log Out, Close All Apps, Empty Trash",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "calendar-events": {
+    "value": "yes",
+    "quote": "view today's events from EventKit",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "notes": {
+    "value": "yes",
+    "quote": "lightweight in-launcher note-taking",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "service-integrations": {
+    "value": "yes",
+    "quote": "**Memory-aware AI** — Supermemory integration",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "appearance-settings": {
+    "value": "yes",
+    "quote": "liquid-glass morphism with custom background image, blur, and opacity controls",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "English, Chinese (Simplified/Traditional), Japanese, Korean, French, German, Spanish, Russian",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "Configure everything from the app UI",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "built-in updater via GitHub Releases; check manually or install on next launch",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "screen-tools": {
+    "value": "yes",
+    "quote": "| `color-picker` | System color picker |",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md"
+   },
+   "runs-on-windows": {
+    "value": "no",
+    "quote": "native Swift modules won't compile on Linux/Windows",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md",
+    "second_check": true
+   },
+   "runs-on-linux": {
+    "value": "no",
+    "quote": "native Swift modules won't compile on Linux/Windows",
+    "source": "https://github.com/SuperCmdLabs/SuperCmd/blob/2da7b9e5dec0199a972a59cece402c85f729d5d7/README.md",
+    "second_check": true
+   }
+  },
+  "quicksilver/Quicksilver": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Quicksilver is a fast and free macOS productivity application",
+    "source": "https://github.com/quicksilver/Quicksilver/blob/8f05776c87c26348c82de27991f32d60f1f96c9e/README.md"
+   },
+   "usage-based-ranking": {
+    "value": "yes",
+    "quote": "Quicksilver learns your habits, making your everyday chores simple and efficient.",
+    "source": "https://github.com/quicksilver/Quicksilver/blob/8f05776c87c26348c82de27991f32d60f1f96c9e/README.md"
+   }
+  },
+  "kunkunsh/kunkun": {},
+  "Xoshbin/asyar": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "A fast, native Rust & Tauri launcher for macOS, Windows, and Linux.",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "A fast, native Rust & Tauri launcher for macOS, Windows, and Linux.",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "A fast, native Rust & Tauri launcher for macOS, Windows, and Linux.",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "imports-raycast-data": {
+    "value": "yes",
+    "quote": "I built an instant importer directly into Asyar so you can carry over your setup",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "extension-store": {
+    "value": "yes",
+    "quote": "**Extension Store** — Browse and install extensions from [asyar.org]",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "custom-plugins": {
+    "value": "yes",
+    "quote": "Scaffold a new extension from a template without leaving the launcher",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "sandboxed-extensions": {
+    "value": "yes",
+    "quote": "Extensions run in sandboxed iframes",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "script-commands": {
+    "value": "yes",
+    "quote": "**Scripts** — Run shell scripts from the launcher.",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "app-launcher": {
+    "value": "yes",
+    "quote": "**Application Launcher** — Find and launch any installed application instantly",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "**File Search** — Find any file across your home folder instantly",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "clipboard-history": {
+    "value": "yes",
+    "quote": "**Clipboard History** — Search and reuse anything you've copied",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "text-snippets": {
+    "value": "yes",
+    "quote": "**Snippets** — Text snippet expansion, including background text expansion without opening the launcher",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "window-management": {
+    "value": "yes",
+    "quote": "**Window Management** — 17 built-in layout presets (halves, quarters, thirds, maximize, center)",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "quicklinks": {
+    "value": "yes",
+    "quote": "Quicklinks (mapped directly to Portals with `{query}` support)",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "ai-chat": {
+    "value": "yes",
+    "quote": "**Asyar Assistant** is built in — press `Tab` from the empty launcher to summon it.",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "global-hotkey": {
+    "value": "yes",
+    "quote": "**Keyboard-First** — Global hotkey (`Cmd+K` / `Ctrl+K`) to summon from anywhere",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "calculator": {
+    "value": "yes",
+    "quote": "**Calculator** — Instant math evaluation with currency conversion, directly in the search bar",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "currency-conversion": {
+    "value": "yes",
+    "quote": "Instant math evaluation with currency conversion, directly in the search bar",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "ai-text-actions": {
+    "value": "yes",
+    "quote": "have the response **replace the text in place** in whatever app you were typing in",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "bring-your-own-ai": {
+    "value": "yes",
+    "quote": "backed by your choice of provider (OpenAI, Anthropic, Google, Ollama, OpenRouter, or any OpenAI-compatible endpoint)",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "local-ai-models": {
+    "value": "yes",
+    "quote": "**Free BYOK AI** (Claude, OpenAI, Gemini, Ollama, OpenRouter)",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "Build custom AI agents with persistent threads and tool calling",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "window-switcher": {
+    "value": "yes",
+    "quote": "**Active Window Switcher** (fast fuzzy window search)",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "browser-integration": {
+    "value": "yes",
+    "quote": "| **Extensions** | **Browser integration** |",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "fuzzy-search": {
+    "value": "yes",
+    "quote": "| **Fast fuzzy search** | **AI agents with tool calling** |",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "search-aliases": {
+    "value": "yes",
+    "quote": "Quicklinks (mapped directly to Portals with `{query}` support), and App Hotkeys/Aliases.",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "sensitive-clipboard-filtering": {
+    "value": "yes",
+    "quote": "Clipboard items the OS or source app marks private",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "clipboard-entry-tools": {
+    "value": "yes",
+    "quote": "to select several items, then Enter merges them into a single paste",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "keyboard-navigation": {
+    "value": "yes",
+    "quote": "**Keyboard-First** — Global hotkey",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "Customize the launcher's appearance with built-in themes or create your own",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "result-previews": {
+    "value": "yes",
+    "quote": "with real image thumbnails and (on macOS) Quick Look-style previews for documents, videos, and archives",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "The launcher interface follows your system language and is available in:",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "local-only-data": {
+    "value": "yes",
+    "quote": "**100% Offline & Local-First** (data never leaves device)",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "encrypted-local-data": {
+    "value": "yes",
+    "quote": "Local encryption at rest with OS-keychain key",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "data-backup": {
+    "value": "yes",
+    "quote": "**Backup & Restore** — Export and import your data locally",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "tray-presence": {
+    "value": "yes",
+    "quote": "Extensions can show real-time status in your system tray",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "live-status-updates": {
+    "value": "yes",
+    "quote": "Extensions push real-time data into search result subtitles without re-running a search",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "deep-links": {
+    "value": "yes",
+    "quote": "Trigger any extension command from a browser, terminal, or script via `asyar://extensions/{extensionId}/{commandId}?param=value` URLs",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   },
+   "screen-tools": {
+    "value": "yes",
+    "quote": "**Screen OCR** (local Apple Vision text recognition)",
+    "source": "https://github.com/Xoshbin/asyar/blob/0cd05d966bbb68bb477b54521f3f48a96e44aa80/README.md"
+   }
+  },
+  "MystikoLab/rustcast": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Application autoloading and search (installed macOS apps)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "script-commands": {
+    "value": "yes",
+    "quote": "Custom shell command execution (with variable passing, hotkey bindable)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "app-launcher": {
+    "value": "yes",
+    "quote": "Application autoloading and search (installed macOS apps)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "File search (via `mdfind`, batched results, configurable search dirs)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "clipboard-history": {
+    "value": "yes",
+    "quote": "Clipboard history (persistent, SQLite-backed, up to 300 items)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "window-management": {
+    "value": "yes",
+    "quote": "Window tiling (12 positions via Accessibility API)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "global-hotkey": {
+    "value": "yes",
+    "quote": "Global hotkey registration (via `global-hotkey` crate)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "per-command-hotkeys": {
+    "value": "yes",
+    "quote": "Custom shell commands with icon, alias, and per-command hotkey",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "calculator": {
+    "value": "yes",
+    "quote": "Calculator (`evalexpr`-based, evaluates math expressions inline)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "unit-conversion": {
+    "value": "yes",
+    "quote": "Unit conversions (length, mass, temperature, etc.)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "Google search via `?` suffix at end of query",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "emoji-picker": {
+    "value": "yes",
+    "quote": "Emoji searching (by name, grid layout, copies to clipboard)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "system-commands": {
+    "value": "yes",
+    "quote": "Quit all apps / quit specific app by name",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "calendar-events": {
+    "value": "yes",
+    "quote": "Calendar event display (via EventKit, upcoming events as search results)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "service-integrations": {
+    "value": "yes",
+    "quote": "Spotify control - Ability to control spotify via the app",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/README.md"
+   },
+   "usage-based-ranking": {
+    "value": "yes",
+    "quote": "Favourites (♥️ toggle per result) and frequently used ranking",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "search-aliases": {
+    "value": "yes",
+    "quote": "Search aliases (map a shortcut to a longer query)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "keyboard-navigation": {
+    "value": "yes",
+    "quote": "Vim-style Ctrl+N / Ctrl+P",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "Fully customizable theme via config",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "appearance-settings": {
+    "value": "yes",
+    "quote": "Dark / Light / Follow-system theme modes",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "window-layout-options": {
+    "value": "yes",
+    "quote": "Custom launcher window positioning (9 screen positions: corners, edges, center)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "Settings panel (separate window, GUI for common config options)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "Auto-update (checks GitHub releases, downloads & applies updates)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "tray-presence": {
+    "value": "yes",
+    "quote": "Menubar/tray icon with context menu (show/hide, settings, quit, etc.)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "deep-links": {
+    "value": "yes",
+    "quote": "URL scheme handler (`rustcast://` for deep linking)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/FEATURES.md"
+   },
+   "runs-on-linux": {
+    "value": "no",
+    "quote": "Cross platform support Cancelled for now, as not within my ability to",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/README.md",
+    "second_check": true
+   },
+   "custom-plugins": {
+    "value": "partial",
+    "quote": "Plugin Support (Partially implemented on 15/12/2025)",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/README.md",
+    "second_check": true
+   },
+   "notes": {
+    "value": "no",
+    "quote": "- [ ] Popup note-taking",
+    "source": "https://github.com/MystikoLab/rustcast/blob/6f5d1aabb7d1b7081b588bbd0d85f88245b5df54/README.md",
+    "second_check": true
+   }
+  },
+  "ParthJadhav/Verve": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "you will find the latest version of the app available for download in the form of a DMG file",
+    "source": "https://github.com/ParthJadhav/Verve/blob/5b9a559465fa3f725565ba1ae44317868ca55b0b/README.md"
+   },
+   "app-launcher": {
+    "value": "yes",
+    "quote": "blazingly fast launcher for accessing and opening applications, files and documents",
+    "source": "https://github.com/ParthJadhav/Verve/blob/5b9a559465fa3f725565ba1ae44317868ca55b0b/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "launcher for accessing and opening applications, files and documents",
+    "source": "https://github.com/ParthJadhav/Verve/blob/5b9a559465fa3f725565ba1ae44317868ca55b0b/README.md"
+   },
+   "global-hotkey": {
+    "value": "yes",
+    "quote": "the default shortcut for opening Verve is `CMD + Shift + G`",
+    "source": "https://github.com/ParthJadhav/Verve/blob/5b9a559465fa3f725565ba1ae44317868ca55b0b/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "Editing the theme file will change the theme of the app.",
+    "source": "https://github.com/ParthJadhav/Verve/blob/5b9a559465fa3f725565ba1ae44317868ca55b0b/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "this can be changed from the preferences section within the app",
+    "source": "https://github.com/ParthJadhav/Verve/blob/5b9a559465fa3f725565ba1ae44317868ca55b0b/README.md"
+   },
+   "custom-plugins": {
+    "value": "no",
+    "quote": "Upcoming Features - Extension support",
+    "source": "https://github.com/ParthJadhav/Verve/blob/5b9a559465fa3f725565ba1ae44317868ca55b0b/README.md",
+    "second_check": true
+   },
+   "calculator": {
+    "value": "no",
+    "quote": "Add a calculator feature that allows users to perform calculations and conversions",
+    "source": "https://github.com/ParthJadhav/Verve/blob/5b9a559465fa3f725565ba1ae44317868ca55b0b/README.md",
+    "second_check": true
+   },
+   "unit-conversion": {
+    "value": "no",
+    "quote": "perform calculations and conversions using natural language input",
+    "source": "https://github.com/ParthJadhav/Verve/blob/5b9a559465fa3f725565ba1ae44317868ca55b0b/README.md",
+    "second_check": true
+   }
+  },
+  "project-gauntlet/gauntlet": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "##### Official - Linux X11 - macOS M1",
+    "source": "https://github.com/project-gauntlet/gauntlet/blob/ca066da5c9d56bd53a739c0dda1572fccc5019a8/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "##### Official - Linux X11",
+    "source": "https://github.com/project-gauntlet/gauntlet/blob/ca066da5c9d56bd53a739c0dda1572fccc5019a8/README.md"
+   },
+   "custom-plugins": {
+    "value": "yes",
+    "quote": "Plugins are written in TypeScript",
+    "source": "https://github.com/project-gauntlet/gauntlet/blob/ca066da5c9d56bd53a739c0dda1572fccc5019a8/README.md"
+   },
+   "sandboxed-extensions": {
+    "value": "yes",
+    "quote": "Deno allows to sandbox JavaScript plugin code for better security",
+    "source": "https://github.com/project-gauntlet/gauntlet/blob/ca066da5c9d56bd53a739c0dda1572fccc5019a8/README.md"
+   },
+   "app-launcher": {
+    "value": "yes",
+    "quote": "Applications: shows applications installed on the system in search results",
+    "source": "https://github.com/project-gauntlet/gauntlet/blob/ca066da5c9d56bd53a739c0dda1572fccc5019a8/README.md"
+   },
+   "global-hotkey": {
+    "value": "yes",
+    "quote": "Main window can be opened using global shortcut or CLI command",
+    "source": "https://github.com/project-gauntlet/gauntlet/blob/ca066da5c9d56bd53a739c0dda1572fccc5019a8/README.md"
+   },
+   "per-command-hotkeys": {
+    "value": "yes",
+    "quote": "Commands and Views can be run/opened using custom global shortcuts",
+    "source": "https://github.com/project-gauntlet/gauntlet/blob/ca066da5c9d56bd53a739c0dda1572fccc5019a8/README.md"
+   },
+   "search-aliases": {
+    "value": "yes",
+    "quote": "Custom search alias can be assigned to Commands or Views",
+    "source": "https://github.com/project-gauntlet/gauntlet/blob/ca066da5c9d56bd53a739c0dda1572fccc5019a8/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "Custom theme support",
+    "source": "https://github.com/project-gauntlet/gauntlet/blob/ca066da5c9d56bd53a739c0dda1572fccc5019a8/README.md"
+   },
+   "calculator": {
+    "value": "yes",
+    "quote": "Calculator: shows result of mathematical operations directly under main search bar",
+    "source": "https://github.com/project-gauntlet/gauntlet/blob/ca066da5c9d56bd53a739c0dda1572fccc5019a8/README.md"
+   },
+   "currency-conversion": {
+    "value": "yes",
+    "quote": "Includes converting currency using exchange rates",
+    "source": "https://github.com/project-gauntlet/gauntlet/blob/ca066da5c9d56bd53a739c0dda1572fccc5019a8/README.md"
+   },
+   "usage-based-ranking": {
+    "value": "yes",
+    "quote": "Frecency-based search result ordering",
+    "source": "https://github.com/project-gauntlet/gauntlet/blob/ca066da5c9d56bd53a739c0dda1572fccc5019a8/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "Global Shortcut (can be changed in Settings)",
+    "source": "https://github.com/project-gauntlet/gauntlet/blob/ca066da5c9d56bd53a739c0dda1572fccc5019a8/README.md"
+   },
+   "runs-on-windows": {
+    "value": "partial",
+    "quote": "##### Best-effort - Linux Wayland - Windows",
+    "source": "https://github.com/project-gauntlet/gauntlet/blob/ca066da5c9d56bd53a739c0dda1572fccc5019a8/README.md",
+    "second_check": true
+   }
+  },
+  "typecraft-dev/oma-cast": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "omacast adds what Raycast users miss on Linux",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "script-commands": {
+    "value": "yes",
+    "quote": "Executable scripts in `~/.config/omacast/script-commands/` become commands",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "app-launcher": {
+    "value": "yes",
+    "quote": "It only launches the app when no window is open.",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "clipboard-history": {
+    "value": "yes",
+    "quote": "omacast records text, links, colours, files and images you copy",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "global-hotkey": {
+    "value": "yes",
+    "quote": "Press **Alt+Space**. Super+Space stays the Omarchy menu.",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "per-command-hotkeys": {
+    "value": "yes",
+    "quote": "Clipboard History, Emoji & Symbols, Switch Theme and Calculator History, each with an optional hotkey of its own.",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "calculator": {
+    "value": "yes",
+    "quote": "Type math straight into the search bar; the answer shows in a **Calculator** card",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "unit-conversion": {
+    "value": "yes",
+    "quote": "~250 units, including mixed units",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "currency-conversion": {
+    "value": "yes",
+    "quote": "Currency rates are ECB reference rates",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "date-calculations": {
+    "value": "yes",
+    "quote": "`3 days from now`, `days until christmas`",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "**Search Google** and **Search DuckDuckGo** (alias `ddg`) take a query",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "emoji-picker": {
+    "value": "yes",
+    "quote": "An 8-column grid of every Unicode 17 emoji",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "system-commands": {
+    "value": "yes",
+    "quote": "Shut Down, Restart, Log Out and Delete All Entries ask first",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "usage-based-ranking": {
+    "value": "yes",
+    "quote": "Results are ranked with a port of Raycast's root-search algorithm, plus frecency",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "search-aliases": {
+    "value": "yes",
+    "quote": "Give anything an alias, pin favorites, and hide the commands you never touch.",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "search-history": {
+    "value": "yes",
+    "quote": "`↑` on an empty search | Search history",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "sensitive-clipboard-filtering": {
+    "value": "yes",
+    "quote": "Copies from password managers are never recorded",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "clipboard-entry-tools": {
+    "value": "yes",
+    "quote": "`Ctrl+Shift+P` pins, `Ctrl+D` deletes an entry",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "keyboard-navigation": {
+    "value": "yes",
+    "quote": "**Keyboard-first.** A Ctrl+K action panel, Ctrl+1–9 quick picks",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "**Switch Theme** lists your Omarchy themes, your own and Omarchy's",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "appearance-settings": {
+    "value": "yes",
+    "quote": "`uiZoom` | A number like `1.1`",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "window-layout-options": {
+    "value": "yes",
+    "quote": "`expanded`, or `compact` (only the search bar until you type)",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "result-previews": {
+    "value": "yes",
+    "quote": "The list is on the left and a preview with its details is on the right",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "Create it and add only what you want to change.",
+    "source": "https://github.com/typecraft-dev/oma-cast/blob/2c388c71e8d40ff6a4f1f9dcfb642ac2215df81a/README.md"
+   }
+  },
+  "ainto-labs/ainto-app": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "A lightweight, open-source macOS launcher with built-in AI commands.",
+    "source": "https://github.com/ainto-labs/ainto-app/blob/a7f26a56d97bfcfeed372813c66f20602aec7b1d/README.md"
+   },
+   "app-launcher": {
+    "value": "yes",
+    "quote": "Fuzzy search and launch macOS apps instantly",
+    "source": "https://github.com/ainto-labs/ainto-app/blob/a7f26a56d97bfcfeed372813c66f20602aec7b1d/README.md"
+   },
+   "clipboard-history": {
+    "value": "yes",
+    "quote": "Persistent history with text, image, and file support",
+    "source": "https://github.com/ainto-labs/ainto-app/blob/a7f26a56d97bfcfeed372813c66f20602aec7b1d/README.md"
+   },
+   "text-snippets": {
+    "value": "yes",
+    "quote": "Text expansion in any app with dynamic placeholders",
+    "source": "https://github.com/ainto-labs/ainto-app/blob/a7f26a56d97bfcfeed372813c66f20602aec7b1d/README.md"
+   },
+   "ai-chat": {
+    "value": "yes",
+    "quote": "Press Tab to chat, or select text → run & replace",
+    "source": "https://github.com/ainto-labs/ainto-app/blob/a7f26a56d97bfcfeed372813c66f20602aec7b1d/README.md"
+   },
+   "global-hotkey": {
+    "value": "yes",
+    "quote": "The global hotkey is a registered system hotkey",
+    "source": "https://github.com/ainto-labs/ainto-app/blob/a7f26a56d97bfcfeed372813c66f20602aec7b1d/README.md"
+   },
+   "ai-text-actions": {
+    "value": "yes",
+    "quote": "select text → run & replace (Fix Grammar, Translate, Summarize, or your own)",
+    "source": "https://github.com/ainto-labs/ainto-app/blob/a7f26a56d97bfcfeed372813c66f20602aec7b1d/README.md"
+   },
+   "bring-your-own-ai": {
+    "value": "yes",
+    "quote": "AI usage is billed to your own Claude account",
+    "source": "https://github.com/ainto-labs/ainto-app/blob/a7f26a56d97bfcfeed372813c66f20602aec7b1d/README.md"
+   },
+   "fuzzy-search": {
+    "value": "yes",
+    "quote": "Fuzzy search and launch macOS apps instantly",
+    "source": "https://github.com/ainto-labs/ainto-app/blob/a7f26a56d97bfcfeed372813c66f20602aec7b1d/README.md"
+   },
+   "usage-based-ranking": {
+    "value": "yes",
+    "quote": "ordered by a frecency model (recency × frequency) so your most-used apps surface first",
+    "source": "https://github.com/ainto-labs/ainto-app/blob/a7f26a56d97bfcfeed372813c66f20602aec7b1d/README.md"
+   },
+   "local-only-data": {
+    "value": "yes",
+    "quote": "Everything lives under `~/.config/ainto/` — SQLite for clipboard history, TOML for config",
+    "source": "https://github.com/ainto-labs/ainto-app/blob/a7f26a56d97bfcfeed372813c66f20602aec7b1d/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "Builds are signed, notarized, and delivered over [Sparkle]",
+    "source": "https://github.com/ainto-labs/ainto-app/blob/a7f26a56d97bfcfeed372813c66f20602aec7b1d/README.md"
+   }
+  },
+  "hyeon1035298/Bloom": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Runs on 64-bit Windows 10 and 11.",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "custom-plugins": {
+    "value": "yes",
+    "quote": "Place your own add-on in `%LOCALAPPDATA%\\Bloom\\user-addons` and restart Bloom",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "script-commands": {
+    "value": "yes",
+    "quote": "you can bind frequently used scripts, text snippets, or chained commands",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "app-launcher": {
+    "value": "yes",
+    "quote": "Quickly find installed apps, Windows settings, and Bloom commands.",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "Find files by name right away.",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "clipboard-history": {
+    "value": "yes",
+    "quote": "Clipboard history (Ctrl+Alt+V) keeps track of text, images, and files you've copied",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "text-snippets": {
+    "value": "yes",
+    "quote": "bind frequently used scripts, text snippets, or chained commands",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "window-management": {
+    "value": "yes",
+    "quote": "Type commands like `left half`, `maximize`, or `next screen` to snap the active window",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "quicklinks": {
+    "value": "yes",
+    "quote": "search websites directly with a prefix like `yt cats`",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "ai-chat": {
+    "value": "yes",
+    "quote": "Open the dedicated AI chat window (Ctrl+Alt+C)",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "global-hotkey": {
+    "value": "yes",
+    "quote": "`Win` or `Alt+Space` | Open Bloom",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "per-command-hotkeys": {
+    "value": "yes",
+    "quote": "assign your own global keyboard shortcut to any frequently used app, folder, website, or window layout",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "calculator": {
+    "value": "yes",
+    "quote": "Type math expressions, unit conversions, or currencies",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "unit-conversion": {
+    "value": "yes",
+    "quote": "Type math expressions, unit conversions, or currencies",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "currency-conversion": {
+    "value": "yes",
+    "quote": "Type math expressions, unit conversions, or currencies",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "date-calculations": {
+    "value": "yes",
+    "quote": "Calculate dates and check world times by typing phrases like `in 100 days`",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "search websites directly with a prefix like `yt cats`",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "emoji-picker": {
+    "value": "yes",
+    "quote": "Find emoji by name with `:heart`",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "ai-text-actions": {
+    "value": "yes",
+    "quote": "press AI actions (Ctrl+Alt+A) to summarize, translate, or polish the writing",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "bring-your-own-ai": {
+    "value": "yes",
+    "quote": "Claude Code or Codex account already signed in on this PC, or with your own API key",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "ai-agents": {
+    "value": "yes",
+    "quote": "You can also ask AI to handle PC tasks like organizing files.",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "window-switcher": {
+    "value": "yes",
+    "quote": "pressing Alt+Tab opens the window switcher on the monitor where your mouse cursor is",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "calendar-events": {
+    "value": "yes",
+    "quote": "Say something like \"a meeting tomorrow at 3pm\" and Bloom adds it to its calendar.",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "notes": {
+    "value": "yes",
+    "quote": "Notes support Markdown, and you can also jot one down without opening the window",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "service-integrations": {
+    "value": "yes",
+    "quote": "Type `install vlc` to search winget and the Microsoft Store",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "keyboard-navigation": {
+    "value": "yes",
+    "quote": "Press Ctrl+K on any search result to see all the actions you can take",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "appearance-settings": {
+    "value": "yes",
+    "quote": "Pick any accent color you like and preview how readable text looks against it",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "window-layout-options": {
+    "value": "yes",
+    "quote": "use Ctrl+= / Ctrl+- to scale the launcher size between 80% and 150%",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "Choose your interface language from English, 한국어, 日本語, and 简体中文.",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "data-backup": {
+    "value": "yes",
+    "quote": "delete specific items, or export them as a backup",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "just type a setting's name in the search line to jump straight to that page",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "automatic-updates": {
+    "value": "yes",
+    "quote": "Bloom checks once for a newer version and applies the update the next time you start",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "live-status-updates": {
+    "value": "yes",
+    "quote": "Work notifications pop up a card when a background Claude Code or Codex task finishes",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "file-actions": {
+    "value": "yes",
+    "quote": "pick large unneeded files from the list to send them straight to the Recycle Bin",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "system-information": {
+    "value": "yes",
+    "quote": "A RAM module next to the taskbar clock shows memory use.",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   },
+   "screen-tools": {
+    "value": "yes",
+    "quote": "Use the color picker to sample any pixel on screen",
+    "source": "https://github.com/hyeon1035298/Bloom/blob/ccc64a6b7c438b8d33eae5757a426a64fb36ad07/README.md"
+   }
+  },
+  "krishkalaria12/beam": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "An open-source command launcher for Linux and Windows.",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "An open-source command launcher for Linux and Windows.",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "runs-raycast-extensions": {
+    "value": "yes",
+    "quote": "Raycast-compatible extension runtime with a built-in store",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "extension-store": {
+    "value": "yes",
+    "quote": "Raycast-compatible extension runtime with a built-in store",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "app-launcher": {
+    "value": "yes",
+    "quote": "Fuzzy search across apps, files, commands, and custom entries",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "file-search": {
+    "value": "yes",
+    "quote": "Real-time indexed file search",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "clipboard-history": {
+    "value": "yes",
+    "quote": "Encrypted, searchable clipboard history",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "text-snippets": {
+    "value": "yes",
+    "quote": "Text expansion with configurable triggers",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "ai-chat": {
+    "value": "yes",
+    "quote": "Multi-provider support (OpenAI, Anthropic, Gemini, OpenRouter)",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "global-hotkey": {
+    "value": "yes",
+    "quote": "To toggle the launcher from your window manager, bind a shortcut to",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "calculator": {
+    "value": "yes",
+    "quote": "Natural language math, conversions, and live rates",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "fuzzy-search": {
+    "value": "yes",
+    "quote": "Fuzzy search across apps, files, commands, and custom entries",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "keyboard-navigation": {
+    "value": "yes",
+    "quote": "Beam is a keyboard-first command launcher",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "Full CSS theming support with light/dark mode sync",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "appearance-settings": {
+    "value": "yes",
+    "quote": "Full CSS theming support with light/dark mode sync",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "encrypted-local-data": {
+    "value": "yes",
+    "quote": "Encrypted, searchable clipboard history",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "deep-links": {
+    "value": "yes",
+    "quote": "Both register the `beam://` deep-link scheme automatically.",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   },
+   "browser-integration": {
+    "value": "yes",
+    "quote": "website blocking requires the Beam browser extension to be installed and connected",
+    "source": "https://github.com/krishkalaria12/beam/blob/9d830baaadc34aaf5621fdf6f6140164ac911068/README.md"
+   }
+  }
+ }
+}

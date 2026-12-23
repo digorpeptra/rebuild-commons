@@ -1,0 +1,843 @@
+{
+ "software": "xv6",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "tcp-ip-networking",
+   "name": "TCP/IP networking",
+   "group": "Networking"
+  },
+  {
+   "id": "socket-api",
+   "name": "Socket API",
+   "group": "Networking"
+  },
+  {
+   "id": "ipv4-stack-with-udp",
+   "name": "IPv4 stack with UDP",
+   "group": "Networking"
+  },
+  {
+   "id": "copy-on-write-fork",
+   "name": "Copy-on-write fork",
+   "group": "Memory"
+  },
+  {
+   "id": "lazy-page-allocation",
+   "name": "Lazy page allocation",
+   "group": "Memory"
+  },
+  {
+   "id": "memory-mapped-files",
+   "name": "Memory-mapped files",
+   "group": "Memory"
+  },
+  {
+   "id": "user-threads",
+   "name": "User threads",
+   "group": "Processes and kernel"
+  },
+  {
+   "id": "hybrid-c-and-rust-kernel",
+   "name": "Hybrid C and Rust kernel",
+   "group": "Project and boot"
+  },
+  {
+   "id": "background-shell-jobs",
+   "name": "Background shell jobs",
+   "group": "Shell and userspace"
+  },
+  {
+   "id": "multi-core-support",
+   "name": "Multi-core support",
+   "group": "Processes and kernel"
+  },
+  {
+   "id": "preemptive-multitasking",
+   "name": "Preemptive multitasking",
+   "group": "Processes and kernel"
+  },
+  {
+   "id": "round-robin-scheduler",
+   "name": "Round-robin scheduler",
+   "group": "Processes and kernel"
+  },
+  {
+   "id": "fifo-scheduler",
+   "name": "FIFO scheduler",
+   "group": "Processes and kernel"
+  },
+  {
+   "id": "virtual-memory",
+   "name": "Virtual memory",
+   "group": "Memory"
+  },
+  {
+   "id": "buddy-memory-allocator",
+   "name": "Buddy memory allocator",
+   "group": "Memory"
+  },
+  {
+   "id": "user-heap-allocation",
+   "name": "User heap allocation",
+   "group": "Memory"
+  },
+  {
+   "id": "file-system",
+   "name": "File system",
+   "group": "Storage"
+  },
+  {
+   "id": "crash-recovery-logging",
+   "name": "Crash recovery logging",
+   "group": "Storage"
+  },
+  {
+   "id": "kernel-debugging-with-gdb",
+   "name": "Kernel debugging with GDB",
+   "group": "Debugging and testing"
+  },
+  {
+   "id": "automated-tests",
+   "name": "Automated tests",
+   "group": "Debugging and testing"
+  },
+  {
+   "id": "design-documentation",
+   "name": "Design documentation",
+   "group": "Project and boot"
+  },
+  {
+   "id": "interactive-shell",
+   "name": "Interactive shell",
+   "group": "Shell and userspace"
+  },
+  {
+   "id": "shell-pipes",
+   "name": "Shell pipes",
+   "group": "Shell and userspace"
+  },
+  {
+   "id": "shell-redirection",
+   "name": "Shell redirection",
+   "group": "Shell and userspace"
+  },
+  {
+   "id": "basic-unix-commands",
+   "name": "Basic Unix commands",
+   "group": "Shell and userspace"
+  },
+  {
+   "id": "custom-c-user-programs",
+   "name": "Custom C user programs",
+   "group": "Shell and userspace"
+  },
+  {
+   "id": "system-calls",
+   "name": "System calls",
+   "group": "Processes and kernel"
+  },
+  {
+   "id": "process-management-calls",
+   "name": "Process management calls",
+   "group": "Processes and kernel"
+  },
+  {
+   "id": "kernel-threads",
+   "name": "Kernel threads",
+   "group": "Processes and kernel"
+  },
+  {
+   "id": "loads-elf-programs",
+   "name": "Loads ELF programs",
+   "group": "Processes and kernel"
+  },
+  {
+   "id": "file-system-calls",
+   "name": "File system calls",
+   "group": "Storage"
+  },
+  {
+   "id": "hard-links",
+   "name": "Hard links",
+   "group": "Storage"
+  },
+  {
+   "id": "device-special-files",
+   "name": "Device special files",
+   "group": "Storage"
+  },
+  {
+   "id": "disk-block-caching",
+   "name": "Disk block caching",
+   "group": "Storage"
+  },
+  {
+   "id": "virtio-disk-driver",
+   "name": "VirtIO disk driver",
+   "group": "Storage"
+  },
+  {
+   "id": "filesystem-image-builder",
+   "name": "Filesystem image builder",
+   "group": "Storage"
+  },
+  {
+   "id": "network-card-driver",
+   "name": "Network card driver",
+   "group": "Networking"
+  },
+  {
+   "id": "dhcp-address-setup",
+   "name": "DHCP address setup",
+   "group": "Networking"
+  },
+  {
+   "id": "dns-name-lookup",
+   "name": "DNS name lookup",
+   "group": "Networking"
+  },
+  {
+   "id": "ping-support",
+   "name": "Ping support",
+   "group": "Networking"
+  },
+  {
+   "id": "loopback-network-device",
+   "name": "Loopback network device",
+   "group": "Networking"
+  },
+  {
+   "id": "editable-routing-table",
+   "name": "Editable routing table",
+   "group": "Networking"
+  },
+  {
+   "id": "serial-uart-console",
+   "name": "Serial UART console",
+   "group": "Processes and kernel"
+  },
+  {
+   "id": "hardware-device-drivers",
+   "name": "Hardware device drivers",
+   "group": "Processes and kernel"
+  },
+  {
+   "id": "debugs-user-programs-with-symbols",
+   "name": "Debugs user programs with symbols",
+   "group": "Debugging and testing"
+  },
+  {
+   "id": "debug-logging-option",
+   "name": "Debug logging option",
+   "group": "Debugging and testing"
+  },
+  {
+   "id": "emulator-monitor-or-quit-command",
+   "name": "Emulator monitor or quit command",
+   "group": "Debugging and testing"
+  },
+  {
+   "id": "kernel-disassembly-output",
+   "name": "Kernel disassembly output",
+   "group": "Debugging and testing"
+  },
+  {
+   "id": "runs-in-qemu",
+   "name": "Runs in QEMU",
+   "group": "Project and boot"
+  },
+  {
+   "id": "boots-through-separate-firmware",
+   "name": "Boots through separate firmware",
+   "group": "Project and boot"
+  },
+  {
+   "id": "builds-bootable-images",
+   "name": "Builds bootable images",
+   "group": "Project and boot"
+  },
+  {
+   "id": "prints-hello-world-on-boot",
+   "name": "Prints Hello World on boot",
+   "group": "Project and boot"
+  },
+  {
+   "id": "teaching-operating-system",
+   "name": "Teaching operating system",
+   "group": "Project and boot"
+  },
+  {
+   "id": "unix-like-design",
+   "name": "Unix-like design",
+   "group": "Project and boot"
+  }
+ ],
+ "answers": {
+  "Ko-oK-OS/xv6-rust": {
+   "user-threads": {
+    "value": "yes",
+    "quote": "User threads with shared address spaces and process resources",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "multi-core-support": {
+    "value": "yes",
+    "quote": "Multi-core RV64 kernel running on QEMU `virt`",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "fifo-scheduler": {
+    "value": "yes",
+    "quote": "FIFO scheduler run queue backed by `VecDeque`",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "virtual-memory": {
+    "value": "yes",
+    "quote": "Virtual memory, traps, timer interrupts, and system calls",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "buddy-memory-allocator": {
+    "value": "yes",
+    "quote": "Buddy-system kernel allocator",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "file-system": {
+    "value": "yes",
+    "quote": "xv6-style filesystem backed by a VirtIO block device",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "kernel-debugging-with-gdb": {
+    "value": "yes",
+    "quote": "`make -C kernel debug` starts QEMU and GDB in a tmux session.",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "automated-tests": {
+    "value": "yes",
+    "quote": "The integration harness rebuilds the guest, copies `fs.img` to a temporary",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "design-documentation": {
+    "value": "yes",
+    "quote": "`docs/` | Design notes and project documentation",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "interactive-shell": {
+    "value": "yes",
+    "quote": "At the `xv6 Rust >>>` prompt, try `ls`, `cat README.md`, `threadtest`",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "basic-unix-commands": {
+    "value": "yes",
+    "quote": "try `ls`, `cat README.md`, `threadtest`, or",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "custom-c-user-programs": {
+    "value": "yes",
+    "quote": "C userspace and syscall wrappers (submodule)",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "system-calls": {
+    "value": "yes",
+    "quote": "Virtual memory, traps, timer interrupts, and system calls",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "process-management-calls": {
+    "value": "yes",
+    "quote": "protects the run-queue invariants across `fork`, user-thread",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "kernel-threads": {
+    "value": "yes",
+    "quote": "Scheduler-managed system threads",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "virtio-disk-driver": {
+    "value": "yes",
+    "quote": "xv6-style filesystem backed by a VirtIO block device",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "filesystem-image-builder": {
+    "value": "yes",
+    "quote": "Host-side filesystem image builder (submodule)",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "serial-uart-console": {
+    "value": "yes",
+    "quote": "UART console plus PCI/E1000 initialization",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "hardware-device-drivers": {
+    "value": "yes",
+    "quote": "UART console plus PCI/E1000 initialization",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "emulator-monitor-or-quit-command": {
+    "value": "yes",
+    "quote": "Userspace `quit` command for cleanly leaving QEMU",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "kernel-disassembly-output": {
+    "value": "yes",
+    "quote": "make asm # write the kernel disassembly to kernel.S",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "runs-in-qemu": {
+    "value": "yes",
+    "quote": "It boots on QEMU's `virt` machine",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "builds-bootable-images": {
+    "value": "yes",
+    "quote": "Clone all submodules, build the filesystem image and kernel, then start QEMU",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "teaching-operating-system": {
+    "value": "yes",
+    "quote": "An xv6-inspired teaching operating system written in Rust for 64-bit RISC-V.",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md"
+   },
+   "tcp-ip-networking": {
+    "value": "no",
+    "quote": "completing the E1000 data path and adding a network stack",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md",
+    "second_check": true
+   },
+   "network-card-driver": {
+    "value": "partial",
+    "quote": "completing the E1000 data path and adding a network stack",
+    "source": "https://github.com/Ko-oK-OS/xv6-rust/blob/0e61a5ed206f50d8b5956f7773fc0434128e19c7/README.md",
+    "second_check": true
+   }
+  },
+  "yodalee/rrxv6": {
+   "kernel-debugging-with-gdb": {
+    "value": "yes",
+    "quote": "riscv64-elf-gdb -q target/riscv64imac-unknown-none-elf/debug/rrxv6",
+    "source": "https://github.com/yodalee/rrxv6/blob/12d40c07c3119c5b965d34eab2eff6805e3bef7c/README.md"
+   },
+   "runs-in-qemu": {
+    "value": "yes",
+    "quote": "Install qemu-system-riscv.",
+    "source": "https://github.com/yodalee/rrxv6/blob/12d40c07c3119c5b965d34eab2eff6805e3bef7c/README.md"
+   },
+   "prints-hello-world-on-boot": {
+    "value": "yes",
+    "quote": "You should see output `Hello World`",
+    "source": "https://github.com/yodalee/rrxv6/blob/12d40c07c3119c5b965d34eab2eff6805e3bef7c/README.md"
+   }
+  },
+  "tiqwab/xv6-rust": {
+   "debug-logging-option": {
+    "value": "yes",
+    "quote": "### run OS with debug log $ make DEBUG=1 qemu",
+    "source": "https://github.com/tiqwab/xv6-rust/blob/525899393df10855a274ce0a9d4e5841aa032aeb/README.md"
+   },
+   "kernel-debugging-with-gdb": {
+    "value": "yes",
+    "quote": "### debug OS with GDB $ make qemu-gdb",
+    "source": "https://github.com/tiqwab/xv6-rust/blob/525899393df10855a274ce0a9d4e5841aa032aeb/README.md"
+   },
+   "debugs-user-programs-with-symbols": {
+    "value": "yes",
+    "quote": "# (if required) reset symbol-file to debug user library",
+    "source": "https://github.com/tiqwab/xv6-rust/blob/525899393df10855a274ce0a9d4e5841aa032aeb/README.md"
+   },
+   "emulator-monitor-or-quit-command": {
+    "value": "yes",
+    "quote": "### QEMU monitor (at the same console executing qemu)",
+    "source": "https://github.com/tiqwab/xv6-rust/blob/525899393df10855a274ce0a9d4e5841aa032aeb/README.md"
+   },
+   "interactive-shell": {
+    "value": "yes",
+    "quote": "A simple shell supports redirect and pipe.",
+    "source": "https://github.com/tiqwab/xv6-rust/blob/525899393df10855a274ce0a9d4e5841aa032aeb/README.md"
+   },
+   "shell-pipes": {
+    "value": "yes",
+    "quote": "A simple shell supports redirect and pipe.",
+    "source": "https://github.com/tiqwab/xv6-rust/blob/525899393df10855a274ce0a9d4e5841aa032aeb/README.md"
+   },
+   "shell-redirection": {
+    "value": "yes",
+    "quote": "A simple shell supports redirect and pipe.",
+    "source": "https://github.com/tiqwab/xv6-rust/blob/525899393df10855a274ce0a9d4e5841aa032aeb/README.md"
+   },
+   "basic-unix-commands": {
+    "value": "yes",
+    "quote": "$ ls > one.txt $ cat one.txt",
+    "source": "https://github.com/tiqwab/xv6-rust/blob/525899393df10855a274ce0a9d4e5841aa032aeb/README.md"
+   },
+   "runs-in-qemu": {
+    "value": "yes",
+    "quote": "### run OS $ make qemu",
+    "source": "https://github.com/tiqwab/xv6-rust/blob/525899393df10855a274ce0a9d4e5841aa032aeb/README.md"
+   }
+  },
+  "boranseckin/octopos": {
+   "socket-api": {
+    "value": "yes",
+    "quote": "socket(), send(), receive() — UDP, ping and raw packet sockets with fan-out",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "ipv4-stack-with-udp": {
+    "value": "yes",
+    "quote": "small IPv4 stack (ARP, ICMP, UDP, routing) let it get an address over DHCP",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "copy-on-write-fork": {
+    "value": "yes",
+    "quote": "Memory management includes lazy page allocation and copy-on-write fork.",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "lazy-page-allocation": {
+    "value": "yes",
+    "quote": "Lazy page allocation — sbrk() pages are allocated on first access via the page fault handler",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "background-shell-jobs": {
+    "value": "yes",
+    "quote": "shell with pipes, redirections, background jobs, and an interactive line editor with history",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "multi-core-support": {
+    "value": "yes",
+    "quote": "Multi-hart scheduling",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "round-robin-scheduler": {
+    "value": "yes",
+    "quote": "Scheduler — round-robin scheduling with sleep/wakeup",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "virtual-memory": {
+    "value": "yes",
+    "quote": "Sv39 page tables — 3-level page table walk, map, unmap",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "buddy-memory-allocator": {
+    "value": "yes",
+    "quote": "Physical memory allocator — buddy allocator (`buddy-alloc` crate)",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "user-heap-allocation": {
+    "value": "yes",
+    "quote": "sbrk() — grow/shrink process heap",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "file-system": {
+    "value": "yes",
+    "quote": "Inode layer — on-disk inode structure, read/write",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "crash-recovery-logging": {
+    "value": "yes",
+    "quote": "Logging layer — write-ahead logging for crash recovery",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "kernel-debugging-with-gdb": {
+    "value": "yes",
+    "quote": "The QEMU runner in `.cargo/config.toml` includes `-s`, which always opens a GDB server",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "automated-tests": {
+    "value": "yes",
+    "quote": "Run the test suite with `./test.sh`.",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "interactive-shell": {
+    "value": "yes",
+    "quote": "runs a full userspace environment including a",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "shell-pipes": {
+    "value": "yes",
+    "quote": "Shell — pipes, redirections, background jobs, built-ins (cd, exit)",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "shell-redirection": {
+    "value": "yes",
+    "quote": "Shell — pipes, redirections, background jobs, built-ins (cd, exit)",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "system-calls": {
+    "value": "yes",
+    "quote": "Syscall dispatcher — parse a7 register for syscall number",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "process-management-calls": {
+    "value": "yes",
+    "quote": "fork() — clone process, copy memory",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "loads-elf-programs": {
+    "value": "yes",
+    "quote": "exec() syscall — load ELF binary, set up new address space",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "file-system-calls": {
+    "value": "yes",
+    "quote": "open(), close() — open a file by path, release a file descriptor",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "hard-links": {
+    "value": "yes",
+    "quote": "link(), unlink() — create/remove a directory entry for an inode",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "device-special-files": {
+    "value": "yes",
+    "quote": "mknod() — create a special file bound to a device major/minor number",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "disk-block-caching": {
+    "value": "yes",
+    "quote": "Buffer cache — block caching layer",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "virtio-disk-driver": {
+    "value": "yes",
+    "quote": "VirtIO disk driver",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "filesystem-image-builder": {
+    "value": "yes",
+    "quote": "# Create and populate the filesystem image",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "network-card-driver": {
+    "value": "yes",
+    "quote": "PCI enumeration and e1000 driver — find the network card, set up descriptor rings and interrupts",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "dhcp-address-setup": {
+    "value": "yes",
+    "quote": "DHCP client — user-space `dhcpc` as a background task for each interface",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "dns-name-lookup": {
+    "value": "yes",
+    "quote": "DNS — user-space stub resolver, `host`, and `ping",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "ping-support": {
+    "value": "yes",
+    "quote": "resolve names over DNS,",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "loopback-network-device": {
+    "value": "yes",
+    "quote": "interface registry, address assignments, and loopback device",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "editable-routing-table": {
+    "value": "yes",
+    "quote": "route() — editable routing table and the `ip` tool",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "serial-uart-console": {
+    "value": "yes",
+    "quote": "Console/UART driver — polling TX/RX; UART hardware configured for interrupts",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "hardware-device-drivers": {
+    "value": "yes",
+    "quote": "PLIC interrupt controller — external interrupt routing and claim/complete",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "runs-in-qemu": {
+    "value": "yes",
+    "quote": "# Run in QEMU",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   },
+   "unix-like-design": {
+    "value": "yes",
+    "quote": "xv6 for RISC-V in Rust",
+    "source": "https://github.com/boranseckin/octopos/blob/203f236c08aad8961f57609b8b1c8d321a21b214/README.md"
+   }
+  },
+  "kazukousen/xv6rs": {
+   "socket-api": {
+    "value": "yes",
+    "quote": "Network operations: socket, bind, connect",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "lazy-page-allocation": {
+    "value": "yes",
+    "quote": "Maps files or devices into memory using lazy loading",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "memory-mapped-files": {
+    "value": "yes",
+    "quote": "Maps files or devices into memory using lazy loading",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "background-shell-jobs": {
+    "value": "yes",
+    "quote": "Running commands in the background with `&`",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "multi-core-support": {
+    "value": "yes",
+    "quote": "Support for multiple CPU cores (harts)",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "user-heap-allocation": {
+    "value": "yes",
+    "quote": "Allocates memory for userland programs, enabling heap allocation",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "file-system": {
+    "value": "yes",
+    "quote": "File system (fs.rs, file.rs)",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "automated-tests": {
+    "value": "yes",
+    "quote": "Built-in testing for both kernel and user programs",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "interactive-shell": {
+    "value": "yes",
+    "quote": "The shell (`sh.rs`) is implemented with the following features:",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "shell-pipes": {
+    "value": "yes",
+    "quote": "Support for command piping with the `|` operator",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "shell-redirection": {
+    "value": "yes",
+    "quote": "$ echo hello > file.txt # Write to a file",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "basic-unix-commands": {
+    "value": "yes",
+    "quote": "Basic Unix commands (cat, echo, ls, etc.)",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "system-calls": {
+    "value": "yes",
+    "quote": "The OS implements standard Unix system calls:",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "process-management-calls": {
+    "value": "yes",
+    "quote": "Process management: fork, exit, wait, exec",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "file-system-calls": {
+    "value": "yes",
+    "quote": "File operations: open, read, write, close, unlink, mkdir, chdir, fstat",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "virtio-disk-driver": {
+    "value": "yes",
+    "quote": "Device drivers (uart.rs, e1000.rs, virtio.rs)",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "filesystem-image-builder": {
+    "value": "yes",
+    "quote": "Tool to create the filesystem image",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "network-card-driver": {
+    "value": "yes",
+    "quote": "Device drivers (uart.rs, e1000.rs, virtio.rs)",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "serial-uart-console": {
+    "value": "yes",
+    "quote": "Device drivers (uart.rs, e1000.rs, virtio.rs)",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "hardware-device-drivers": {
+    "value": "yes",
+    "quote": "Device drivers (uart.rs, e1000.rs, virtio.rs)",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "runs-in-qemu": {
+    "value": "yes",
+    "quote": "Runs QEMU with the test filesystem image",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   },
+   "unix-like-design": {
+    "value": "yes",
+    "quote": "how to implement a Unix-like operating system using Rust's safety features",
+    "source": "https://github.com/kazukousen/xv6rs/blob/3da9904b60b3f053152d51e344bce5aa685c09d5/README.md"
+   }
+  },
+  "garentyler/xv6-riscv": {
+   "hybrid-c-and-rust-kernel": {
+    "value": "yes",
+    "quote": "the linker includes the static library into the final binary to result",
+    "source": "https://github.com/garentyler/xv6-riscv/blob/6ef3df917762197800e6676c0a98d07e5bc04e7e/README.md"
+   },
+   "multi-core-support": {
+    "value": "yes",
+    "quote": "- [x] Multi-core processing",
+    "source": "https://github.com/garentyler/xv6-riscv/blob/6ef3df917762197800e6676c0a98d07e5bc04e7e/README.md"
+   },
+   "preemptive-multitasking": {
+    "value": "yes",
+    "quote": "- [x] Pre-emptive multitasking",
+    "source": "https://github.com/garentyler/xv6-riscv/blob/6ef3df917762197800e6676c0a98d07e5bc04e7e/README.md"
+   },
+   "virtual-memory": {
+    "value": "yes",
+    "quote": "- [x] Paging",
+    "source": "https://github.com/garentyler/xv6-riscv/blob/6ef3df917762197800e6676c0a98d07e5bc04e7e/README.md"
+   },
+   "file-system": {
+    "value": "yes",
+    "quote": "- [x] File system",
+    "source": "https://github.com/garentyler/xv6-riscv/blob/6ef3df917762197800e6676c0a98d07e5bc04e7e/README.md"
+   },
+   "filesystem-image-builder": {
+    "value": "yes",
+    "quote": "`make mkfs` builds `mkfs`, the tool to help create the file system image.",
+    "source": "https://github.com/garentyler/xv6-riscv/blob/6ef3df917762197800e6676c0a98d07e5bc04e7e/README.md"
+   },
+   "runs-in-qemu": {
+    "value": "yes",
+    "quote": "`make qemu` builds the kernel and file system, and then runs it in QEMU.",
+    "source": "https://github.com/garentyler/xv6-riscv/blob/6ef3df917762197800e6676c0a98d07e5bc04e7e/README.md"
+   },
+   "unix-like-design": {
+    "value": "yes",
+    "quote": "xv6 is a re-implementation of Dennis Ritchie's and Ken Thompson's Unix",
+    "source": "https://github.com/garentyler/xv6-riscv/blob/6ef3df917762197800e6676c0a98d07e5bc04e7e/README.md"
+   },
+   "tcp-ip-networking": {
+    "value": "no",
+    "quote": "- [ ] Networking",
+    "source": "https://github.com/garentyler/xv6-riscv/blob/6ef3df917762197800e6676c0a98d07e5bc04e7e/README.md",
+    "second_check": true
+   },
+   "round-robin-scheduler": {
+    "value": "no",
+    "quote": "- [ ] [Round-robin scheduling]",
+    "source": "https://github.com/garentyler/xv6-riscv/blob/6ef3df917762197800e6676c0a98d07e5bc04e7e/README.md",
+    "second_check": true
+   }
+  },
+  "sueken5/rabbit": {
+   "runs-in-qemu": {
+    "value": "yes",
+    "quote": "qemu-system-x86_64 -hda bootimage.bin -d int -s",
+    "source": "https://github.com/sueken5/rabbit/blob/315fab83013e9ed43a0af203f66f573027b0c22a/README.md"
+   },
+   "builds-bootable-images": {
+    "value": "yes",
+    "quote": "objcopy -O binary -S target/x86_64-bootloader/release/bootloader bootimage.bin",
+    "source": "https://github.com/sueken5/rabbit/blob/315fab83013e9ed43a0af203f66f573027b0c22a/README.md"
+   }
+  },
+  "algon-320/ruxv6": {
+   "runs-in-qemu": {
+    "value": "yes",
+    "quote": "You can try this OS on QEMU by following command.",
+    "source": "https://github.com/algon-320/ruxv6/blob/01d684cabd66f332b9f08551667b3b8164bc330f/README.md"
+   }
+  }
+ }
+}

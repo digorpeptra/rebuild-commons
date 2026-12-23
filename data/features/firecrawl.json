@@ -1,0 +1,1852 @@
+{
+ "software": "Firecrawl",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "firecrawl-compatible-api",
+   "name": "Firecrawl-compatible API",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "self-hostable",
+   "name": "Self-hostable",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "no-account-needed",
+   "name": "No account needed",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "single-binary-install",
+   "name": "Single binary install",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "runs-in-docker",
+   "name": "Runs in Docker",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "managed-cloud-service",
+   "name": "Managed cloud service",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "markdown-output",
+   "name": "Markdown output",
+   "group": "Content and extraction"
+  },
+  {
+   "id": "crawls-whole-sites",
+   "name": "Crawls whole sites",
+   "group": "Scraping and search"
+  },
+  {
+   "id": "scrapes-many-urls-at-once",
+   "name": "Scrapes many URLs at once",
+   "group": "Scraping and search"
+  },
+  {
+   "id": "maps-site-urls",
+   "name": "Maps site URLs",
+   "group": "Scraping and search"
+  },
+  {
+   "id": "web-search",
+   "name": "Web search",
+   "group": "Scraping and search"
+  },
+  {
+   "id": "structured-json-extraction",
+   "name": "Structured JSON extraction",
+   "group": "Content and extraction"
+  },
+  {
+   "id": "extracts-without-an-llm",
+   "name": "Extracts without an LLM",
+   "group": "Content and extraction"
+  },
+  {
+   "id": "choice-of-llm",
+   "name": "Choice of LLM",
+   "group": "Content and extraction"
+  },
+  {
+   "id": "renders-javascript",
+   "name": "Renders JavaScript",
+   "group": "Browser and access"
+  },
+  {
+   "id": "gets-past-bot-blocking",
+   "name": "Gets past bot blocking",
+   "group": "Browser and access"
+  },
+  {
+   "id": "solves-captchas",
+   "name": "Solves captchas",
+   "group": "Browser and access"
+  },
+  {
+   "id": "proxy-support",
+   "name": "Proxy support",
+   "group": "Browser and access"
+  },
+  {
+   "id": "page-interactions",
+   "name": "Page interactions",
+   "group": "Browser and access"
+  },
+  {
+   "id": "remote-browser-control",
+   "name": "Remote browser control",
+   "group": "Browser and access"
+  },
+  {
+   "id": "reads-logged-in-pages",
+   "name": "Reads logged-in pages",
+   "group": "Browser and access"
+  },
+  {
+   "id": "browser-request-settings",
+   "name": "Browser request settings",
+   "group": "Browser and access"
+  },
+  {
+   "id": "mcp-server",
+   "name": "MCP server",
+   "group": "Interfaces and integrations"
+  },
+  {
+   "id": "rest-api",
+   "name": "REST API",
+   "group": "Interfaces and integrations"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command-line interface",
+   "group": "Interfaces and integrations"
+  },
+  {
+   "id": "code-libraries",
+   "name": "Code libraries",
+   "group": "Interfaces and integrations"
+  },
+  {
+   "id": "agent-skill-or-plugin",
+   "name": "Agent skill or plugin",
+   "group": "Interfaces and integrations"
+  },
+  {
+   "id": "auto-configures-ai-tools",
+   "name": "Auto-configures AI tools",
+   "group": "Interfaces and integrations"
+  },
+  {
+   "id": "third-party-integrations",
+   "name": "Third-party integrations",
+   "group": "Interfaces and integrations"
+  },
+  {
+   "id": "parses-documents",
+   "name": "Parses documents",
+   "group": "Content and extraction"
+  },
+  {
+   "id": "ocr",
+   "name": "OCR",
+   "group": "Content and extraction"
+  },
+  {
+   "id": "screenshots",
+   "name": "Screenshots",
+   "group": "Content and extraction"
+  },
+  {
+   "id": "html-or-link-output",
+   "name": "HTML or link output",
+   "group": "Content and extraction"
+  },
+  {
+   "id": "main-content-only",
+   "name": "Main content only",
+   "group": "Content and extraction"
+  },
+  {
+   "id": "exports-to-files",
+   "name": "Exports to files",
+   "group": "Content and extraction"
+  },
+  {
+   "id": "rag-ready-output",
+   "name": "RAG-ready output",
+   "group": "Content and extraction"
+  },
+  {
+   "id": "change-monitoring",
+   "name": "Change monitoring",
+   "group": "Scraping and search"
+  },
+  {
+   "id": "research-agent",
+   "name": "Research agent",
+   "group": "Scraping and search"
+  },
+  {
+   "id": "cited-or-verified-answers",
+   "name": "Cited or verified answers",
+   "group": "Scraping and search"
+  },
+  {
+   "id": "searches-collected-content",
+   "name": "Searches collected content",
+   "group": "Scraping and search"
+  },
+  {
+   "id": "reads-social-media",
+   "name": "Reads social media",
+   "group": "Scraping and search"
+  },
+  {
+   "id": "video-or-podcast-transcripts",
+   "name": "Video or podcast transcripts",
+   "group": "Scraping and search"
+  },
+  {
+   "id": "seo-audits",
+   "name": "SEO audits",
+   "group": "Scraping and search"
+  },
+  {
+   "id": "business-lead-tools",
+   "name": "Business lead tools",
+   "group": "Scraping and search"
+  },
+  {
+   "id": "crawl-scope-controls",
+   "name": "Crawl scope controls",
+   "group": "Scraping and search"
+  },
+  {
+   "id": "respects-robots-txt",
+   "name": "Respects robots.txt",
+   "group": "Operations and safety"
+  },
+  {
+   "id": "request-throttling",
+   "name": "Request throttling",
+   "group": "Operations and safety"
+  },
+  {
+   "id": "job-management",
+   "name": "Job management",
+   "group": "Operations and safety"
+  },
+  {
+   "id": "webhooks",
+   "name": "Webhooks",
+   "group": "Operations and safety"
+  },
+  {
+   "id": "api-authentication",
+   "name": "API authentication",
+   "group": "Operations and safety"
+  },
+  {
+   "id": "network-security-protections",
+   "name": "Network security protections",
+   "group": "Operations and safety"
+  },
+  {
+   "id": "data-stays-private",
+   "name": "Data stays private",
+   "group": "Operations and safety"
+  },
+  {
+   "id": "reports-blocks-or-errors",
+   "name": "Reports blocks or errors",
+   "group": "Operations and safety"
+  },
+  {
+   "id": "health-or-usage-monitoring",
+   "name": "Health or usage monitoring",
+   "group": "Operations and safety"
+  },
+  {
+   "id": "response-caching",
+   "name": "Response caching",
+   "group": "Operations and safety"
+  },
+  {
+   "id": "scales-across-many-workers",
+   "name": "Scales across many workers",
+   "group": "Operations and safety"
+  },
+  {
+   "id": "web-dashboard",
+   "name": "Web dashboard",
+   "group": "Interfaces and integrations"
+  },
+  {
+   "id": "interactive-api-docs",
+   "name": "Interactive API docs",
+   "group": "Interfaces and integrations"
+  },
+  {
+   "id": "configuration-files",
+   "name": "Configuration files",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Setup and hosting"
+  },
+  {
+   "id": "built-in-fallback-scraper",
+   "name": "Built-in fallback scraper",
+   "group": "Browser and access"
+  }
+ ],
+ "answers": {
+  "fastcrw/crw": {
+   "firecrawl-compatible-api": {
+    "value": "yes",
+    "quote": "[Firecrawl migration]",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Run it locally as a small Rust binary or use the managed API.",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "no-account-needed": {
+    "value": "yes",
+    "quote": "Runs local and free, no account needed.",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "Run it locally as a small Rust binary",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "managed-cloud-service": {
+    "value": "yes",
+    "quote": "Run it locally as a small Rust binary or use the managed API.",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "markdown-output": {
+    "value": "yes",
+    "quote": "Turn URLs into clean markdown or structured",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "crawls-whole-sites": {
+    "value": "yes",
+    "quote": "Follow a bounded site crawl and collect its pages",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "scrapes-many-urls-at-once": {
+    "value": "yes",
+    "quote": "Produce structured fields from one or many URLs",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "maps-site-urls": {
+    "value": "yes",
+    "quote": "Discover URLs without scraping every page",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "Search the web and optionally scrape selected results",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "structured-json-extraction": {
+    "value": "yes",
+    "quote": "One URL to markdown, HTML, links, screenshots, or schema JSON",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "renders-javascript": {
+    "value": "yes",
+    "quote": "Managed proxies, JS rendering and search,",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "proxy-support": {
+    "value": "yes",
+    "quote": "You choose renderers, search, auth, proxies, and capacity",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "Installs the CRW skill and MCP server in your detected AI tools.",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "rest-api": {
+    "value": "yes",
+    "quote": "[REST API →]",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "crw https://example.com # scrape, works right after install",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "code-libraries": {
+    "value": "yes",
+    "quote": "Python and TypeScript SDKs: MIT.",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "agent-skill-or-plugin": {
+    "value": "yes",
+    "quote": "Installs the CRW skill and MCP server in your detected AI tools.",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "auto-configures-ai-tools": {
+    "value": "yes",
+    "quote": "registers the MCP server with the AI coding tools you already have",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "screenshots": {
+    "value": "yes",
+    "quote": "One URL to markdown, HTML, links, screenshots, or schema JSON",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "html-or-link-output": {
+    "value": "yes",
+    "quote": "One URL to markdown, HTML, links, screenshots, or schema JSON",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "crawl-scope-controls": {
+    "value": "yes",
+    "quote": "Follow a bounded site crawl and collect its pages",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "respects-robots-txt": {
+    "value": "yes",
+    "quote": "Crawl and map follow `robots.txt` by default.",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "key stays in `~/.config/crw/config.toml`",
+    "source": "https://github.com/fastcrw/crw/blob/5624f0ee7b45d71251627804b7fb2fdb2425d7b7/README.md"
+   }
+  },
+  "YOLOW92/pagesift": {
+   "firecrawl-compatible-api": {
+    "value": "yes",
+    "quote": "Firecrawl v1/v2 & Jina Reader HTTP APIs",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "One self-hosted Rust binary with a CLI",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "One self-hosted Rust binary with a CLI",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "docker run -p 3002:3002 ghcr.io/yolow92/pagesift:1.8.1",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "markdown-output": {
+    "value": "yes",
+    "quote": "into clean Markdown, schema-validated JSON",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "crawls-whole-sites": {
+    "value": "yes",
+    "quote": "pagesift crawl https://docs.rs --limit 500 --out ./data/ # Crawl to disk",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "scrapes-many-urls-at-once": {
+    "value": "yes",
+    "quote": "`pagesift_scrape`, `pagesift_batch_scrape`, `pagesift_crawl`",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "maps-site-urls": {
+    "value": "yes",
+    "quote": "`pagesift_cancel_job`, `pagesift_map`, `pagesift_interact`",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "Jina Reader (`/r/`, `/s/`)",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "structured-json-extraction": {
+    "value": "yes",
+    "quote": "pagesift extract --schema schema.json https://example.com # Schema JSON with CSS selector relocation",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "extracts-without-an-llm": {
+    "value": "yes",
+    "quote": "selector-memory schema extraction with automatic DOM relocation",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "renders-javascript": {
+    "value": "yes",
+    "quote": "local or remote CDP browsers",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "proxy-support": {
+    "value": "yes",
+    "quote": "sponsors pagesift: residential, ISP and datacenter proxy IPs",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "page-interactions": {
+    "value": "yes",
+    "quote": "Windows Win32 Job Object process-tree cleanup) + `/interact` sessions",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "remote-browser-control": {
+    "value": "yes",
+    "quote": "// Connect to a remote CDP endpoint",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "an MCP server, a C ABI, and native Python / Node.js packages",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "rest-api": {
+    "value": "yes",
+    "quote": "Firecrawl v1/v2 & Jina Reader HTTP APIs",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "One self-hosted Rust binary with a CLI",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "code-libraries": {
+    "value": "yes",
+    "quote": "native Python / Node.js packages",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "LangChain & LlamaIndex",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "parses-documents": {
+    "value": "yes",
+    "quote": "Office & OpenDocument, RTF/WordPerfect/HWP, e-books, emails, archives",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "ocr": {
+    "value": "yes",
+    "quote": "pagesift --ocr scrape scan.pdf # OCR scanned PDF pages or uploaded images",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "html-or-link-output": {
+    "value": "yes",
+    "quote": "Markdown, HTML, raw HTML, links, images/attachments, RAG chunks",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "exports-to-files": {
+    "value": "yes",
+    "quote": "Crawl to disk (add --graph for graph.jsonl)",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "rag-ready-output": {
+    "value": "yes",
+    "quote": "images/attachments, RAG chunks, schema JSON",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "change-monitoring": {
+    "value": "yes",
+    "quote": "Persistent `pagesift sync` / `/v2/sources` sources with anti-aliased periodic detection",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "research-agent": {
+    "value": "yes",
+    "quote": "model-planned `/v2/agent` research verified against archived page evidence",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "cited-or-verified-answers": {
+    "value": "yes",
+    "quote": "model-planned `/v2/agent` research verified against archived page evidence",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "searches-collected-content": {
+    "value": "yes",
+    "quote": "two-hop `hybrid_retrieval` + lexical/symbol/temporal/lineage `Search`",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "crawl-scope-controls": {
+    "value": "yes",
+    "quote": "pagesift crawl https://docs.rs --limit 500",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "respects-robots-txt": {
+    "value": "yes",
+    "quote": "`robots.txt` & per-host rate limits",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "request-throttling": {
+    "value": "yes",
+    "quote": "`robots.txt` & per-host rate limits",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "job-management": {
+    "value": "yes",
+    "quote": "`pagesift_poll_job`, `pagesift_cancel_job`",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "and `/v2/monitor` webhooks",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "api-authentication": {
+    "value": "yes",
+    "quote": "-e PAGESIFT_API_KEYS=sk-test",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "network-security-protections": {
+    "value": "yes",
+    "quote": "SSRF & DNS-rebinding guards",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "reports-blocks-or-errors": {
+    "value": "yes",
+    "quote": "plus structured warnings on partial captures",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "response-caching": {
+    "value": "yes",
+    "quote": "Conditional HTTP (`ETag`/`Last-Modified`)",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "scales-across-many-workers": {
+    "value": "yes",
+    "quote": "`--mode standalone|server` heterogeneous scheduling (`NodeCapabilities` + Docker Swarm)",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "local & remote CDP across Linux, macOS, and Windows",
+    "source": "https://github.com/YOLOW92/pagesift/blob/c15a7ab45425c1cf2b002787dd9b4ff3919aa293/README.md"
+   }
+  },
+  "ai-naymul/BrowserPilot": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "| Self-hosted & free | **Yes** |",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "### Docker (recommended)",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "markdown-output": {
+    "value": "yes",
+    "quote": "**Output formats:** JSON, CSV, PDF, HTML, Markdown, plain text",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "scrapes-many-urls-at-once": {
+    "value": "yes",
+    "quote": "a production bulk engine that scrapes hundreds of pages concurrently",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "structured-json-extraction": {
+    "value": "yes",
+    "quote": "AI navigates any website → get structured data back.",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "renders-javascript": {
+    "value": "yes",
+    "quote": "scraped 191 rows of La Liga stats in seconds. JS-rendered data",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "gets-past-bot-blocking": {
+    "value": "yes",
+    "quote": "10 protected sites in 60 seconds** — DataDome, Akamai, Cloudflare, PerimeterX. Zero blocks.",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "proxy-support": {
+    "value": "yes",
+    "quote": "# Optional — proxies for heavy scraping",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "page-interactions": {
+    "value": "yes",
+    "quote": "Decides: click search, type query, scroll, extract data",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "reads-logged-in-pages": {
+    "value": "yes",
+    "quote": "BrowserPilot handles login walls and infinite scroll.",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "rest-api": {
+    "value": "yes",
+    "quote": "curl -X POST http://localhost:8000/bulk",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "screenshots": {
+    "value": "yes",
+    "quote": "saves a screenshot + page text for each to `outputs/benchmark/`",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "html-or-link-output": {
+    "value": "yes",
+    "quote": "**Output formats:** JSON, CSV, PDF, HTML, Markdown, plain text",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "exports-to-files": {
+    "value": "yes",
+    "quote": "Export as CSV for analysis.",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "business-lead-tools": {
+    "value": "yes",
+    "quote": "**Lead generation** — Extract company data from LinkedIn, G2, Crunchbase.",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "request-throttling": {
+    "value": "yes",
+    "quote": "Backs off on 429s, speeds up on success",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "job-management": {
+    "value": "yes",
+    "quote": "Crash? Resume from where you stopped",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Build the dashboard the app serves",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md"
+   },
+   "crawls-whole-sites": {
+    "value": "no",
+    "quote": "| v1.3 | Crawl Anything — pagination, sitemaps, full-site crawl | Planned |",
+    "source": "https://github.com/ai-naymul/BrowserPilot/blob/e9c68c68cd7dbdd6c323ad4b6c58465e3b04ee73/README.md",
+    "second_check": true
+   }
+  },
+  "groktopus/groktocrawl": {
+   "firecrawl-compatible-api": {
+    "value": "yes",
+    "quote": "self-hosted, MIT-licensed web data platform compatible with the Firecrawl v2 API surface",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "GroktoCrawl is a self-hosted, MIT-licensed web data platform",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "no-account-needed": {
+    "value": "yes",
+    "quote": "The fastest end-to-end smoke test, with no external credentials.",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "an MCP server in one Docker deployment",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "markdown-output": {
+    "value": "yes",
+    "quote": "prints example.com rendered as markdown",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "crawls-whole-sites": {
+    "value": "yes",
+    "quote": "omit it for an unlimited crawl",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "scrapes-many-urls-at-once": {
+    "value": "yes",
+    "quote": "Scrape, batch scrape, map, crawl, parse, browser sessions",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "maps-site-urls": {
+    "value": "yes",
+    "quote": "Scrape, batch scrape, map, crawl, parse, browser sessions",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "SlopSearX search (DuckDuckGo engine falls back to its lite endpoint",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "structured-json-extraction": {
+    "value": "yes",
+    "quote": "search, structured extraction, browser automation, monitors",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "choice-of-llm": {
+    "value": "yes",
+    "quote": "an OpenAI-compatible LLM provider (`LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL`)",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "proxy-support": {
+    "value": "yes",
+    "quote": "review outbound proxy and robots/politeness settings before production use",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "remote-browser-control": {
+    "value": "yes",
+    "quote": "Supporting services provide browser sessions, document parsing, the portal",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "an autonomous research agent, and an MCP server in one Docker deployment",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "rest-api": {
+    "value": "yes",
+    "quote": "`agent-svc` is the public API and coordinator.",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "[CLI guide] — commands, global flags, and streaming/JSON output.",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "send scheduled reports and extracted pages to LightRAG",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "parses-documents": {
+    "value": "yes",
+    "quote": "Supporting services provide browser sessions, document parsing, the portal",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "exports-to-files": {
+    "value": "yes",
+    "quote": "download the saved answer and evidence as a ZIP",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "change-monitoring": {
+    "value": "yes",
+    "quote": "browser automation, monitors, semantic retrieval",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "research-agent": {
+    "value": "yes",
+    "quote": "an autonomous research agent",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "cited-or-verified-answers": {
+    "value": "yes",
+    "quote": "Grounded answers, streaming agent research, plans, sessions, citations",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "searches-collected-content": {
+    "value": "yes",
+    "quote": "rich/deep research modes, semantic index, and similarity search",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "reads-social-media": {
+    "value": "yes",
+    "quote": "Supported categories include GitHub, YouTube, Bluesky, Substack",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "crawl-scope-controls": {
+    "value": "yes",
+    "quote": "`limit` is honored as a page cap (must be ≥ 1)",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "respects-robots-txt": {
+    "value": "yes",
+    "quote": "review outbound proxy and robots/politeness settings before production use",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "request-throttling": {
+    "value": "yes",
+    "quote": "health probes, Prometheus metrics, cache controls, and politeness controls",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "the webhook fires a `crawl.started` event before scraping",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "api-authentication": {
+    "value": "yes",
+    "quote": "Set `API_KEY` for authentication, restrict network exposure",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "reports-blocks-or-errors": {
+    "value": "yes",
+    "quote": "detects bot-challenge pages (e.g. Fastly JS challenges) so barrier content is never served",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "health-or-usage-monitoring": {
+    "value": "yes",
+    "quote": "Monitors, webhooks, health probes, Prometheus metrics, cache controls",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "response-caching": {
+    "value": "yes",
+    "quote": "Prometheus metrics, cache controls, and politeness controls",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Open the portal on port 8082.",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "interactive-api-docs": {
+    "value": "yes",
+    "quote": "FastAPI publishes the canonical request/response schema at [Swagger UI]",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "copy `.env.sample` to `.env`",
+    "source": "https://github.com/groktopus/groktocrawl/blob/b1c9262a278ed5ae6041ba6a8f3cc0f57665cd74/README.md"
+   }
+  },
+  "aldemaroc/forage": {
+   "firecrawl-compatible-api": {
+    "value": "yes",
+    "quote": "Forage implements the Firecrawl client API on the same port",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "behind one self-hosted HTTP service",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "no-account-needed": {
+    "value": "yes",
+    "quote": "with no search API keys to manage",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "It runs as a single container with no queue, database or broker",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "markdown-output": {
+    "value": "yes",
+    "quote": "extraction returns clean markdown from web pages and documents",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "built-in SERP engines (Google, Bing, DuckDuckGo, Yahoo, Brave)",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "renders-javascript": {
+    "value": "yes",
+    "quote": "browser fallback when a page needs JavaScript",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "gets-past-bot-blocking": {
+    "value": "yes",
+    "quote": "browser fallback when a page needs JavaScript or sits behind anti-bot protection",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "serves an MCP endpoint",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "rest-api": {
+    "value": "yes",
+    "quote": "native REST, MCP over HTTP or stdio",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "agent-skill-or-plugin": {
+    "value": "yes",
+    "quote": "For Hermes Agent, Forage ships its plugin in this repo.",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "Search and extract inside Hermes Agent | the bundled plugin",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "parses-documents": {
+    "value": "yes",
+    "quote": "web pages plus PDF, DOCX, XLSX, PPTX and RTF documents",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "main-content-only": {
+    "value": "yes",
+    "quote": "for pages where main-content extraction drops comments or other blocks",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "api-authentication": {
+    "value": "yes",
+    "quote": "TTL cache, request log, Prometheus metrics and optional API key auth",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "reports-blocks-or-errors": {
+    "value": "yes",
+    "quote": "documented error behavior for agents to branch on",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "health-or-usage-monitoring": {
+    "value": "yes",
+    "quote": "TTL cache, request log, Prometheus metrics",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "response-caching": {
+    "value": "yes",
+    "quote": "small JSON envelopes, per-request cache state",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "All behavior lives in `config.yaml`, bind-mounted read-only",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   },
+   "built-in-fallback-scraper": {
+    "value": "yes",
+    "quote": "plain HTTP first for speed, browser fallback when a page needs JavaScript",
+    "source": "https://github.com/aldemaroc/forage/blob/52a543779b259bfc77f2a94cacd0128a7f0d12aa/README.md"
+   }
+  },
+  "ioi-labs/molx": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Molx is a self-hosted, open-source alternative to Firecrawl.",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "The easiest way to run the server is with the published container image.",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "markdown-output": {
+    "value": "yes",
+    "quote": "turns any page into clean markdown, HTML, text, links, or structured JSON",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "scrapes-many-urls-at-once": {
+    "value": "yes",
+    "quote": "Batch scrape** — process many URLs in the background and poll for results.",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "query Brave, DuckDuckGo, and Startpage natively",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "structured-json-extraction": {
+    "value": "yes",
+    "quote": "extract structured JSON using a JSON Schema",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "choice-of-llm": {
+    "value": "yes",
+    "quote": "Any provider with an OpenAI-compatible chat completions API",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "renders-javascript": {
+    "value": "yes",
+    "quote": "fetches web pages through a headless browser",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "proxy-support": {
+    "value": "yes",
+    "quote": "Optional proxy for search and scrape",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "rest-api": {
+    "value": "yes",
+    "quote": "It is a simple HTTP service that fetches web pages",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "html-or-link-output": {
+    "value": "yes",
+    "quote": "returns it as markdown, HTML, plain text, links, or metadata",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "main-content-only": {
+    "value": "yes",
+    "quote": "\"onlyMainContent\": true",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "job-management": {
+    "value": "yes",
+    "quote": "The response includes a job URL. Poll it to get the results.",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "api-authentication": {
+    "value": "yes",
+    "quote": "lock the API with a bearer token",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "data-stays-private": {
+    "value": "yes",
+    "quote": "Your data never leaves your infrastructure",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "health-or-usage-monitoring": {
+    "value": "yes",
+    "quote": "send traces to any OTLP-compatible backend (optional)",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "interactive-api-docs": {
+    "value": "yes",
+    "quote": "open `http://localhost:8080/reference` for the interactive API docs",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md"
+   },
+   "response-caching": {
+    "value": "no",
+    "quote": "Optional Redis cache** — cache scrape results and job status",
+    "source": "https://github.com/ioi-labs/molx/blob/149a126e767e106e43efab0d5c8826881a0c9c4a/README.md",
+    "second_check": true
+   }
+  },
+  "yinnho/diting": {
+   "firecrawl-compatible-api": {
+    "value": "yes",
+    "quote": "HTTP, CDP, Firecrawl v1/v2 & native WebMCP on :8089",
+    "source": "https://github.com/yinnho/diting/blob/fd00bc548a62db3a8c3d491596296134f31d8d2b/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "unlimited default self-hosted session/domain budgets",
+    "source": "https://github.com/yinnho/diting/blob/fd00bc548a62db3a8c3d491596296134f31d8d2b/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "One Rust binary, zero Chromium, zero Docker.",
+    "source": "https://github.com/yinnho/diting/blob/fd00bc548a62db3a8c3d491596296134f31d8d2b/README.md"
+   },
+   "renders-javascript": {
+    "value": "yes",
+    "quote": "hydrated SPA extraction",
+    "source": "https://github.com/yinnho/diting/blob/fd00bc548a62db3a8c3d491596296134f31d8d2b/README.md"
+   },
+   "proxy-support": {
+    "value": "yes",
+    "quote": "unifies `DITING_PROXY` + standard `HTTPS_PROXY`/`HTTP_PROXY`/`ALL_PROXY` routing",
+    "source": "https://github.com/yinnho/diting/blob/fd00bc548a62db3a8c3d491596296134f31d8d2b/README.md"
+   },
+   "page-interactions": {
+    "value": "yes",
+    "quote": "multi-control flight booking (` ` + text + submit)",
+    "source": "https://github.com/yinnho/diting/blob/fd00bc548a62db3a8c3d491596296134f31d8d2b/README.md"
+   },
+   "remote-browser-control": {
+    "value": "yes",
+    "quote": "HTTP, CDP, Firecrawl v1/v2 & native WebMCP on :8089",
+    "source": "https://github.com/yinnho/diting/blob/fd00bc548a62db3a8c3d491596296134f31d8d2b/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "built-in MCP JSON-RPC 2.0 stdio server (15 tools, zero Node.js)",
+    "source": "https://github.com/yinnho/diting/blob/fd00bc548a62db3a8c3d491596296134f31d8d2b/README.md"
+   },
+   "rest-api": {
+    "value": "yes",
+    "quote": "HTTP, CDP, Firecrawl v1/v2 & native WebMCP on :8089",
+    "source": "https://github.com/yinnho/diting/blob/fd00bc548a62db3a8c3d491596296134f31d8d2b/README.md"
+   },
+   "screenshots": {
+    "value": "yes",
+    "quote": "Diting runs full CSS/layout/CPU-paint + 10 isolated contexts",
+    "source": "https://github.com/yinnho/diting/blob/fd00bc548a62db3a8c3d491596296134f31d8d2b/README.md"
+   },
+   "html-or-link-output": {
+    "value": "yes",
+    "quote": "in `format=\"html\"` so DOM walkers and HTML5 consumers both observe inline frame content",
+    "source": "https://github.com/yinnho/diting/blob/fd00bc548a62db3a8c3d491596296134f31d8d2b/README.md"
+   },
+   "main-content-only": {
+    "value": "yes",
+    "quote": "short-page landmark boilerplate pruning",
+    "source": "https://github.com/yinnho/diting/blob/fd00bc548a62db3a8c3d491596296134f31d8d2b/README.md"
+   },
+   "network-security-protections": {
+    "value": "yes",
+    "quote": "CDP/iframe/worker/SSRF isolation",
+    "source": "https://github.com/yinnho/diting/blob/fd00bc548a62db3a8c3d491596296134f31d8d2b/README.md"
+   },
+   "response-caching": {
+    "value": "yes",
+    "quote": "per-session 8 MiB `HttpCache` for interactive account/anonymous sessions",
+    "source": "https://github.com/yinnho/diting/blob/fd00bc548a62db3a8c3d491596296134f31d8d2b/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "`v3` on Linux & Windows",
+    "source": "https://github.com/yinnho/diting/blob/fd00bc548a62db3a8c3d491596296134f31d8d2b/README.md"
+   }
+  },
+  "illien-dev/svipall": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Svipall is one program on your own computer.",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "no-account-needed": {
+    "value": "yes",
+    "quote": "There is no account to create and no key to paste.",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "Homebrew, Scoop, npm and a container image are in [docs/install.md]",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "markdown-output": {
+    "value": "yes",
+    "quote": "converts a website to Markdown for LLM apps",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "crawls-whole-sites": {
+    "value": "yes",
+    "quote": "It does the same jobs (search, read a page, crawl a site, hand back Markdown)",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "it asks several search engines at once and keeps what they agree on.",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "renders-javascript": {
+    "value": "yes",
+    "quote": "A hidden browser,** for pages that need JavaScript to show anything.",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "gets-past-bot-blocking": {
+    "value": "yes",
+    "quote": "gets past the \"checking your browser\" screens that stop the app's built-in search",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "solves-captchas": {
+    "value": "yes",
+    "quote": "It is its own captcha solver for AI agents: puzzles are answered on your computer, or by you.",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "proxy-support": {
+    "value": "yes",
+    "quote": "It visits from your own internet connection unless you set up your own.",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "reads-logged-in-pages": {
+    "value": "yes",
+    "quote": "You can sign in to a site once yourself, and Svipall keeps that login for later visits.",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "a local web scraping and web search MCP for your AI app",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "It asks whether you want CLI + Skill",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "agent-skill-or-plugin": {
+    "value": "yes",
+    "quote": "/plugin install svipall@svipall",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "auto-configures-ai-tools": {
+    "value": "yes",
+    "quote": "Paste this into the app's chat and let it do the setup.",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "parses-documents": {
+    "value": "yes",
+    "quote": "PDF, Word, Excel, PowerPoint and EPUB come back as text",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "ocr": {
+    "value": "yes",
+    "quote": "A scanned PDF is read page by page once the text reader is installed, up to 30 pages.",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "exports-to-files": {
+    "value": "yes",
+    "quote": "A product listing or a table becomes a spreadsheet you can save.",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "change-monitoring": {
+    "value": "yes",
+    "quote": "Website change monitoring for a whole page or one part of it",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "reads-social-media": {
+    "value": "yes",
+    "quote": "It also reads TikTok, YouTube, Reddit and PDFs.",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "video-or-podcast-transcripts": {
+    "value": "yes",
+    "quote": "`web_video` gives the TikTok transcript from its captions or its speech.",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "data-stays-private": {
+    "value": "yes",
+    "quote": "no Svipall server sits in between, and nothing about you or your pages is collected.",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "reports-blocks-or-errors": {
+    "value": "yes",
+    "quote": "When a site still says no, your AI is told so",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "It runs on Windows, macOS and Linux, on Intel and Apple processors.",
+    "source": "https://github.com/illien-dev/svipall/blob/a9a020ca342c0946ac508bf2a6dff06d1a87c109/README.md"
+   }
+  },
+  "Chelik22/ObsCrawl": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "**Local.** No account, no API key, no cloud. MIT license.",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "no-account-needed": {
+    "value": "yes",
+    "quote": "No account, no API key, no cloud.",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "markdown-output": {
+    "value": "yes",
+    "quote": "Turn websites into clean Markdown for LLMs, locally, without Chromium.",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "crawls-whole-sites": {
+    "value": "yes",
+    "quote": "Breadth-first site crawl to `.md` files + `index.json`",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "scrapes-many-urls-at-once": {
+    "value": "yes",
+    "quote": "`scrape ...` | Many URLs in parallel",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "maps-site-urls": {
+    "value": "yes",
+    "quote": "List URLs from sitemaps and homepage links",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "renders-javascript": {
+    "value": "yes",
+    "quote": "Obscura renders the JavaScript",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "proxy-support": {
+    "value": "yes",
+    "quote": "`--stealth`, `--proxy `, `--user-agent `",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "page-interactions": {
+    "value": "yes",
+    "quote": "Click / scroll / wait / eval in one page session",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "browser-request-settings": {
+    "value": "yes",
+    "quote": "`--proxy `, `--user-agent `, `--timezone `",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "ObsCrawl is a crawling CLI and MCP server",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "rest-api": {
+    "value": "yes",
+    "quote": "`obscrawl serve` gives the same tools over its own HTTP API.",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "ObsCrawl is a crawling CLI and MCP server",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "agent-skill-or-plugin": {
+    "value": "yes",
+    "quote": "There is also an [Agent Skill]",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "screenshots": {
+    "value": "yes",
+    "quote": "`screenshot ` | Full-page PNG",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "html-or-link-output": {
+    "value": "yes",
+    "quote": "`--format markdown\\|html\\|text\\|links\\|assets\\|original\\|firecrawl-json`",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "main-content-only": {
+    "value": "yes",
+    "quote": "# Only the article body, as Firecrawl-v1-shaped JSON",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "exports-to-files": {
+    "value": "yes",
+    "quote": "docs-md/*.md (one file per page) + index.json",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "rag-ready-output": {
+    "value": "yes",
+    "quote": "Zip a crawl output for RAG ingestion",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "change-monitoring": {
+    "value": "yes",
+    "quote": "crawl queue, `robots.txt`, sitemaps, Markdown output, change tracking",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "business-lead-tools": {
+    "value": "yes",
+    "quote": "`--extract contacts`",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "crawl-scope-controls": {
+    "value": "yes",
+    "quote": "`--limit 100`, `--max-depth 3`, `--concurrency 6`, `--delay 250`, `--include/--exclude `",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "respects-robots-txt": {
+    "value": "yes",
+    "quote": "robots.txt respected | ✅ (default; `--ignore-robots`)",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/FEATURES.md"
+   },
+   "request-throttling": {
+    "value": "yes",
+    "quote": "Politeness delay between same-host fetches",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/FEATURES.md"
+   },
+   "network-security-protections": {
+    "value": "yes",
+    "quote": "engine blocks private ranges by default",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/FEATURES.md"
+   },
+   "data-stays-private": {
+    "value": "yes",
+    "quote": "nothing leaves the machine",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/FEATURES.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "| Windows | [obscrawl-windows-x64.zip] |",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md"
+   },
+   "firecrawl-compatible-api": {
+    "value": "partial",
+    "quote": "`--format firecrawl-json` returns the Firecrawl v1 response shape",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md",
+    "second_check": true
+   },
+   "single-binary-install": {
+    "value": "partial",
+    "quote": "Each holds `obscrawl` (~3 MB) and the Obscura engine (~80 MB).",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md",
+    "second_check": true
+   },
+   "managed-cloud-service": {
+    "value": "no",
+    "quote": "No account, no API key, no cloud.",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md",
+    "second_check": true
+   },
+   "web-search": {
+    "value": "no",
+    "quote": "No keyless web search (public backends throttle it); a self-hosted SearXNG backend is planned.",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md",
+    "second_check": true
+   },
+   "gets-past-bot-blocking": {
+    "value": "partial",
+    "quote": "Hard bot walls need your own proxy",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md",
+    "second_check": true
+   },
+   "solves-captchas": {
+    "value": "no",
+    "quote": "No captcha solving and no built-in proxy pool.",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/README.md",
+    "second_check": true
+   },
+   "webhooks": {
+    "value": "no",
+    "quote": "Deliberately not planned: web search",
+    "source": "https://github.com/Chelik22/ObsCrawl/blob/62e7401b92a763f2abd7e64435f6a15ac688f744/FEATURES.md",
+    "second_check": true
+   }
+  },
+  "lucasmartins-ai/lookacrawler": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "It runs on your machine and plugs into any LLM through MCP.",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "single-binary-install": {
+    "value": "yes",
+    "quote": "Tagged releases also ship single binaries (`lookacrawler-darwin-arm64`, `lookacrawler-linux-x64`, with `SHA256SUMS`).",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "markdown-output": {
+    "value": "yes",
+    "quote": "Clean Markdown from any page",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "crawls-whole-sites": {
+    "value": "yes",
+    "quote": "URL discovery and recursive crawl of one domain",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "scrapes-many-urls-at-once": {
+    "value": "yes",
+    "quote": "Page to Markdown, one URL or many",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "maps-site-urls": {
+    "value": "yes",
+    "quote": "`map` reads `robots.txt`, sitemaps and home-page links.",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "structured-json-extraction": {
+    "value": "yes",
+    "quote": "Metadata and CSS-selector fields as JSON",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "extracts-without-an-llm": {
+    "value": "yes",
+    "quote": "Metadata and CSS-selector fields as JSON",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "renders-javascript": {
+    "value": "yes",
+    "quote": "`deep` renders the page in headless Chrome through Playwright",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "page-interactions": {
+    "value": "yes",
+    "quote": "can click, scroll, type and wait before it reads the page",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "reads-logged-in-pages": {
+    "value": "yes",
+    "quote": "read from the rendered page in the logged-in Chrome tab of the local bridge",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "Every command is also an MCP tool",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "`bun run cli.ts --help` lists every command and option.",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "auto-configures-ai-tools": {
+    "value": "yes",
+    "quote": "`lookacrawler init` adds the MCP server to Claude Code",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "main-content-only": {
+    "value": "yes",
+    "quote": "Extraction drops scripts, styles, inline SVGs, tracking tags, navigation, footers",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "exports-to-files": {
+    "value": "yes",
+    "quote": "`places` writes CSV with formula-injection guards.",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "reads-social-media": {
+    "value": "yes",
+    "quote": "Instagram, Threads, Facebook and X are read from the rendered page",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "seo-audits": {
+    "value": "yes",
+    "quote": "Crawl your site for broken links, redirect chains, duplicate titles",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "business-lead-tools": {
+    "value": "yes",
+    "quote": "# Contacts and local businesses",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "crawl-scope-controls": {
+    "value": "yes",
+    "quote": "`crawl` walks one domain breadth-first with depth, page and URL-pattern limits",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "respects-robots-txt": {
+    "value": "yes",
+    "quote": "`map`, `crawl` and `seo audit` obey `Disallow`/`Allow`",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "data-stays-private": {
+    "value": "yes",
+    "quote": "No paid API, no telemetry.",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "reports-blocks-or-errors": {
+    "value": "yes",
+    "quote": "Challenge pages (CAPTCHA, bot checks) come back as reported failures",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "health-or-usage-monitoring": {
+    "value": "yes",
+    "quote": "It also exposes resources (`crawler://metrics`, `crawler://cache/stats`)",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "response-caching": {
+    "value": "yes",
+    "quote": "Extracted Markdown lands in a local SQLite file (`crawler_cache.sqlite`, 24 h TTL)",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "built-in-fallback-scraper": {
+    "value": "yes",
+    "quote": "When a bot wall blocks `fast`, the CLI retries in the browser",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md"
+   },
+   "gets-past-bot-blocking": {
+    "value": "partial",
+    "quote": "When a bot wall blocks `fast`, the CLI retries in the browser",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md",
+    "second_check": true
+   },
+   "solves-captchas": {
+    "value": "no",
+    "quote": "Challenge pages (CAPTCHA, bot checks) come back as reported failures; nothing solves them.",
+    "source": "https://github.com/lucasmartins-ai/lookacrawler/blob/2cc67ce2a38e05a75aee1c06a518966febf94d38/README.md",
+    "second_check": true
+   }
+  },
+  "haandol/claudecrawl": {
+   "structured-json-extraction": {
+    "value": "yes",
+    "quote": "Structured data output in JSONL format",
+    "source": "https://github.com/haandol/claudecrawl/blob/71fcf2cdf4d2acb26afbd23befdc5d9a98d7b007/README.md"
+   },
+   "renders-javascript": {
+    "value": "yes",
+    "quote": "A web content scraper utilizing [Playwright] and [Claude LLM]",
+    "source": "https://github.com/haandol/claudecrawl/blob/71fcf2cdf4d2acb26afbd23befdc5d9a98d7b007/README.md"
+   },
+   "exports-to-files": {
+    "value": "yes",
+    "quote": "Save the results in `output/output.jsonl`, unless you specify a different path.",
+    "source": "https://github.com/haandol/claudecrawl/blob/71fcf2cdf4d2acb26afbd23befdc5d9a98d7b007/README.md"
+   }
+  },
+  "cipher-rc5/fire_ctrl": {
+   "firecrawl-compatible-api": {
+    "value": "yes",
+    "quote": "Spec-compliant self-hosted Firecrawl in Rust",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Spec-compliant self-hosted Firecrawl in Rust",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "markdown-output": {
+    "value": "yes",
+    "quote": "Markdown scraping (`formats: [\"markdown\"]`)",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "crawls-whole-sites": {
+    "value": "yes",
+    "quote": "Crawl with robots.txt + sitemap support",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "scrapes-many-urls-at-once": {
+    "value": "yes",
+    "quote": "`/v2/scrape`, `/v2/crawl`, `/v2/batch/scrape`",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "maps-site-urls": {
+    "value": "yes",
+    "quote": "| POST | `/v2/map` |",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "| POST | `/v2/search` |",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "structured-json-extraction": {
+    "value": "yes",
+    "quote": "Structured JSON scraping (`formats: [\"json\"]`)",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "choice-of-llm": {
+    "value": "yes",
+    "quote": "LLM extraction via OpenAI-compatible APIs (OpenAI, Groq, Ollama, etc.)",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "rest-api": {
+    "value": "yes",
+    "quote": "API target: Firecrawl-style `/v2/*` endpoints only.",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "crawl-scope-controls": {
+    "value": "yes",
+    "quote": "`CRAWLER_MAX_DEPTH`, `CRAWLER_MAX_PAGES`",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "respects-robots-txt": {
+    "value": "yes",
+    "quote": "Crawl with robots.txt + sitemap support",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "job-management": {
+    "value": "yes",
+    "quote": "| DELETE | `/v2/crawl/:id` |",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "api-authentication": {
+    "value": "yes",
+    "quote": "`USE_DB_AUTHENTICATION`, `TEST_API_KEY`, `BULL_AUTH_KEY`",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "reports-blocks-or-errors": {
+    "value": "yes",
+    "quote": "Inline extraction warnings surfaced in `data.warning` for truncation or provider retries",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "health-or-usage-monitoring": {
+    "value": "yes",
+    "quote": "curl -sS http://localhost:3002/health | jq",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "Use `.env.example` as the source of truth.",
+    "source": "https://github.com/cipher-rc5/fire_ctrl/blob/e1f4d9efc8bf9bc343482f37f8e5ac427624fbe7/README.md"
+   }
+  },
+  "santiago96ml/firecrawl-hybrid": {
+   "firecrawl-compatible-api": {
+    "value": "yes",
+    "quote": "Ultra-lightweight, Firecrawl **v1/v2 API-compatible** web scraping, crawling, mapping, web search",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Designed as a drop-in replacement for self-hosted automation workflows",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "Minimal two-container deployment with hard memory limits",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "markdown-output": {
+    "value": "yes",
+    "quote": "Scrape a single URL to `markdown`, `html`, `rawHtml`, `links`, and metadata",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "crawls-whole-sites": {
+    "value": "yes",
+    "quote": "Start an asynchronous BFS crawl",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "maps-site-urls": {
+    "value": "yes",
+    "quote": "Discover site URLs via sitemap + page link extraction",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "DuckDuckGo metasearch (limit up to `25`) with optional full-page Markdown scraping",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "structured-json-extraction": {
+    "value": "yes",
+    "quote": "Prompt + JSON-schema structured extraction",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "extracts-without-an-llm": {
+    "value": "yes",
+    "quote": "falls back to deterministic heuristic extraction when unset",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "choice-of-llm": {
+    "value": "yes",
+    "quote": "(NVIDIA NIM default or any OpenAI-format API)",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "rest-api": {
+    "value": "yes",
+    "quote": "All Firecrawl-compatible endpoints are exposed under both **`/v1/...`** and **`/v2/...`**",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "html-or-link-output": {
+    "value": "yes",
+    "quote": "Scrape a single URL to `markdown`, `html`, `rawHtml`, `links`, and metadata",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "main-content-only": {
+    "value": "yes",
+    "quote": "goquery DOM noise stripping + GFM Markdown converter",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "rag-ready-output": {
+    "value": "yes",
+    "quote": "self-hosted automation workflows (n8n, AI agents, RAG pipelines, LLM tools)",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "research-agent": {
+    "value": "yes",
+    "quote": "Autonomous search + scrape + synthesis task with job status polling",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "crawl-scope-controls": {
+    "value": "yes",
+    "quote": "`maxDepth` default `3`, `0..10`; `includePaths`, `excludePaths`, `allowExternalLinks`",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "api-authentication": {
+    "value": "yes",
+    "quote": "Require `Authorization: Bearer ` on all API routes except `/` and `/health`",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "health-or-usage-monitoring": {
+    "value": "yes",
+    "quote": "Runtime health + Go heap `allocMB`, `sysMB`, and `numGoroutines`",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "Copy [`.env.example`] to `.env` in either the repository root or `rust-core/`",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Windows Portable Release (Zero Toolchain Required)",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "built-in-fallback-scraper": {
+    "value": "yes",
+    "quote": "Native Reqwest/Rustls fallback scraper",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md"
+   },
+   "renders-javascript": {
+    "value": "no",
+    "quote": "**No headless Chromium / Playwright:** Pages requiring client-side JavaScript execution",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md",
+    "second_check": true
+   },
+   "job-management": {
+    "value": "partial",
+    "quote": "job IDs are stored in memory (`DashMap`), not persisted",
+    "source": "https://github.com/santiago96ml/firecrawl-hybrid/blob/d1d8215836a293caeaffaa8c95a7bad9f0fe6743/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

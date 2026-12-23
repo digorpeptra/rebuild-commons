@@ -1,0 +1,2314 @@
+{
+ "software": "Internet Download Manager",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "browser-extension",
+   "name": "Browser extension",
+   "group": "Browser and media"
+  },
+  {
+   "id": "captures-browser-downloads",
+   "name": "Captures browser downloads",
+   "group": "Browser and media"
+  },
+  {
+   "id": "multiple-connections-per-file",
+   "name": "Multiple connections per file",
+   "group": "Downloading"
+  },
+  {
+   "id": "resumes-interrupted-downloads",
+   "name": "Resumes interrupted downloads",
+   "group": "Downloading"
+  },
+  {
+   "id": "refreshes-expired-links",
+   "name": "Refreshes expired links",
+   "group": "Downloading"
+  },
+  {
+   "id": "recovers-from-server-trouble",
+   "name": "Recovers from server trouble",
+   "group": "Downloading"
+  },
+  {
+   "id": "speed-limits",
+   "name": "Speed limits",
+   "group": "Downloading"
+  },
+  {
+   "id": "download-scheduling",
+   "name": "Download scheduling",
+   "group": "Organizing"
+  },
+  {
+   "id": "download-queues",
+   "name": "Download queues",
+   "group": "Organizing"
+  },
+  {
+   "id": "download-categories",
+   "name": "Download categories",
+   "group": "Organizing"
+  },
+  {
+   "id": "detects-videos-on-pages",
+   "name": "Detects videos on pages",
+   "group": "Browser and media"
+  },
+  {
+   "id": "downloads-from-video-sites",
+   "name": "Downloads from video sites",
+   "group": "Browser and media"
+  },
+  {
+   "id": "downloads-streaming-playlists",
+   "name": "Downloads streaming playlists",
+   "group": "Browser and media"
+  },
+  {
+   "id": "video-quality-choice",
+   "name": "Video quality choice",
+   "group": "Browser and media"
+  },
+  {
+   "id": "extracts-audio",
+   "name": "Extracts audio",
+   "group": "Browser and media"
+  },
+  {
+   "id": "downloads-subtitles",
+   "name": "Downloads subtitles",
+   "group": "Browser and media"
+  },
+  {
+   "id": "downloads-whole-playlists",
+   "name": "Downloads whole playlists",
+   "group": "Browser and media"
+  },
+  {
+   "id": "website-grabber",
+   "name": "Website grabber",
+   "group": "Browser and media"
+  },
+  {
+   "id": "batch-downloads",
+   "name": "Batch downloads",
+   "group": "Organizing"
+  },
+  {
+   "id": "adds-links-from-clipboard",
+   "name": "Adds links from clipboard",
+   "group": "Organizing"
+  },
+  {
+   "id": "downloads-torrents",
+   "name": "Downloads torrents",
+   "group": "Torrents"
+  },
+  {
+   "id": "selects-files-within-torrents",
+   "name": "Selects files within torrents",
+   "group": "Torrents"
+  },
+  {
+   "id": "sequential-torrent-downloading",
+   "name": "Sequential torrent downloading",
+   "group": "Torrents"
+  },
+  {
+   "id": "seeding-limits",
+   "name": "Seeding limits",
+   "group": "Torrents"
+  },
+  {
+   "id": "advanced-torrent-network-settings",
+   "name": "Advanced torrent network settings",
+   "group": "Torrents"
+  },
+  {
+   "id": "torrent-peer-details",
+   "name": "Torrent peer details",
+   "group": "Torrents"
+  },
+  {
+   "id": "torrent-privacy-filters",
+   "name": "Torrent privacy filters",
+   "group": "Torrents"
+  },
+  {
+   "id": "ed2k-links",
+   "name": "eD2K links",
+   "group": "Downloading"
+  },
+  {
+   "id": "ftp-downloads",
+   "name": "FTP downloads",
+   "group": "Downloading"
+  },
+  {
+   "id": "proxy-support",
+   "name": "Proxy support",
+   "group": "Downloading"
+  },
+  {
+   "id": "uses-website-login-details",
+   "name": "Uses website login details",
+   "group": "Downloading"
+  },
+  {
+   "id": "special-link-sources",
+   "name": "Special link sources",
+   "group": "Downloading"
+  },
+  {
+   "id": "checksum-verification",
+   "name": "Checksum verification",
+   "group": "Downloading"
+  },
+  {
+   "id": "antivirus-scanning",
+   "name": "Antivirus scanning",
+   "group": "Downloading"
+  },
+  {
+   "id": "opens-archives",
+   "name": "Opens archives",
+   "group": "Organizing"
+  },
+  {
+   "id": "previews-file-details",
+   "name": "Previews file details",
+   "group": "Downloading"
+  },
+  {
+   "id": "custom-save-options",
+   "name": "Custom save options",
+   "group": "Organizing"
+  },
+  {
+   "id": "download-list-actions",
+   "name": "Download list actions",
+   "group": "Organizing"
+  },
+  {
+   "id": "imports-download-lists",
+   "name": "Imports download lists",
+   "group": "Organizing"
+  },
+  {
+   "id": "actions-when-downloads-finish",
+   "name": "Actions when downloads finish",
+   "group": "Automation"
+  },
+  {
+   "id": "event-scripting",
+   "name": "Event scripting",
+   "group": "Automation"
+  },
+  {
+   "id": "api-for-other-programs",
+   "name": "API for other programs",
+   "group": "Automation"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command-line interface",
+   "group": "Automation"
+  },
+  {
+   "id": "mcp-server-for-ai",
+   "name": "MCP server for AI",
+   "group": "Automation"
+  },
+  {
+   "id": "plugin-support",
+   "name": "Plugin support",
+   "group": "Automation"
+  },
+  {
+   "id": "rss-feed-downloads",
+   "name": "RSS feed downloads",
+   "group": "Automation"
+  },
+  {
+   "id": "manages-media-helper-tools",
+   "name": "Manages media helper tools",
+   "group": "Browser and media"
+  },
+  {
+   "id": "remote-access",
+   "name": "Remote access",
+   "group": "Platforms and privacy"
+  },
+  {
+   "id": "headless-server-mode",
+   "name": "Headless server mode",
+   "group": "Platforms and privacy"
+  },
+  {
+   "id": "mobile-apps",
+   "name": "Mobile apps",
+   "group": "Platforms and privacy"
+  },
+  {
+   "id": "runs-on-desktop-systems",
+   "name": "Runs on desktop systems",
+   "group": "Platforms and privacy"
+  },
+  {
+   "id": "portable-version",
+   "name": "Portable version",
+   "group": "Platforms and privacy"
+  },
+  {
+   "id": "no-tracking",
+   "name": "No tracking",
+   "group": "Platforms and privacy"
+  },
+  {
+   "id": "app-update-tools",
+   "name": "App update tools",
+   "group": "Platforms and privacy"
+  },
+  {
+   "id": "theme-choices",
+   "name": "Theme choices",
+   "group": "Interface"
+  },
+  {
+   "id": "multiple-interface-languages",
+   "name": "Multiple interface languages",
+   "group": "Interface"
+  },
+  {
+   "id": "detailed-progress-display",
+   "name": "Detailed progress display",
+   "group": "Interface"
+  },
+  {
+   "id": "background-running",
+   "name": "Background running",
+   "group": "Interface"
+  },
+  {
+   "id": "completion-notifications",
+   "name": "Completion notifications",
+   "group": "Interface"
+  },
+  {
+   "id": "built-in-help-features",
+   "name": "Built-in help features",
+   "group": "Interface"
+  }
+ ],
+ "answers": {
+  "agalwood/Motrix": {
+   "browser-extension": {
+    "value": "yes",
+    "quote": "[Motrix Extension] for Chrome, Edge, and Firefox hands browser downloads off to Motrix",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "captures-browser-downloads": {
+    "value": "yes",
+    "quote": "Intercepts downloads in Chrome, Edge, and Firefox (Manifest V3), hands them off to Motrix",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "resumes-interrupted-downloads": {
+    "value": "yes",
+    "quote": "SQLite-backed sessions that restore downloads after a restart",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "speed-limits": {
+    "value": "yes",
+    "quote": "Upload and download limits with multiple speed-limit profiles",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "detects-videos-on-pages": {
+    "value": "yes",
+    "quote": "an in-page grab overlay that detects videos playing on a page",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "downloads-from-video-sites": {
+    "value": "yes",
+    "quote": "Extensible URL Resolver plugins for extracting media from supported sites",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "website-grabber": {
+    "value": "yes",
+    "quote": "**Page Scraper** for extracting direct file links from HTML pages",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "downloads-torrents": {
+    "value": "yes",
+    "quote": "desktop download manager for HTTP, FTP, BitTorrent, magnet links, and more",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "selects-files-within-torrents": {
+    "value": "yes",
+    "quote": "BitTorrent downloads with per-file selection, plus magnet link support",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "advanced-torrent-network-settings": {
+    "value": "yes",
+    "quote": "Built-in tracker list management with automatic updates and health checks",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "ftp-downloads": {
+    "value": "yes",
+    "quote": "desktop download manager for HTTP, FTP, BitTorrent, magnet links",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "custom-save-options": {
+    "value": "yes",
+    "quote": "**Filename Template** for renaming files from a template before they are saved",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "actions-when-downloads-finish": {
+    "value": "yes",
+    "quote": "to start with an `afterComplete` notification plugin instead",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "event-scripting": {
+    "value": "yes",
+    "quote": "Plugins can hook into `beforeCreate`, `beforeFinalize`, `afterComplete`, and `onError`",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "api-for-other-programs": {
+    "value": "yes",
+    "quote": "an open protocol built on JSON-RPC 2.0",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Official `@motrix/cli` client for everyday shell use and AI agents",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "QuickJS-based plugin sandboxing, fine-grained permissions, and an in-app marketplace",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "remote-access": {
+    "value": "yes",
+    "quote": "secure device-code pairing for remote CLI and agent clients",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "headless-server-mode": {
+    "value": "yes",
+    "quote": "**Headless server:** Runs without a desktop environment, either directly on Node.js or in Docker",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "runs-on-desktop-systems": {
+    "value": "yes",
+    "quote": "**Desktop app:** Runs on macOS, Windows, and Linux",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "Use the portable `.AppImage` on any distribution",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "Clean, intuitive interface with dark mode",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Simplified Chinese and English UI, with more languages planned",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "detailed-progress-display": {
+    "value": "yes",
+    "quote": "Customizable Dashboard with transfer stats, live activity, and task tiles",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "background-running": {
+    "value": "yes",
+    "quote": "System tray integration and launch at startup",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   },
+   "completion-notifications": {
+    "value": "yes",
+    "quote": "System notifications when downloads finish, plus an in-app notification center",
+    "source": "https://github.com/agalwood/Motrix/blob/8c33f39ccba0537f453cffba03ea6341fc6f49b0/README.md"
+   }
+  },
+  "GopeedLab/gopeed": {
+   "browser-extension": {
+    "value": "yes",
+    "quote": "Use the Gopeed browser extension to send downloads from Chrome, Edge, Firefox",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "captures-browser-downloads": {
+    "value": "yes",
+    "quote": "send downloads from Chrome, Edge, Firefox, and other compatible browsers directly to Gopeed",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "multiple-connections-per-file": {
+    "value": "yes",
+    "quote": "combine concurrent tasks, multi-connection HTTP transfers, and peer-to-peer BitTorrent downloads",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "resumes-interrupted-downloads": {
+    "value": "yes",
+    "quote": "pause, resume, retry, run batch operations",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "download-categories": {
+    "value": "yes",
+    "quote": "organize with categories, and recover tasks after a restart",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "downloads-from-video-sites": {
+    "value": "yes",
+    "quote": "add support for video platforms, AI model hubs, cloud storage services",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "downloads-streaming-playlists": {
+    "value": "yes",
+    "quote": "HLS downloads merge on-demand `.m3u8` segments into a single playable file.",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "downloads-subtitles": {
+    "value": "yes",
+    "quote": "a YouTube extension can return separate video and subtitle resources",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "batch-downloads": {
+    "value": "yes",
+    "quote": "submit selected independent files together through `POST /api/v1/tasks/batch`",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "downloads-torrents": {
+    "value": "yes",
+    "quote": "support for **HTTP, FTP, HLS, BitTorrent files, magnet links, and ed2k**",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "selects-files-within-torrents": {
+    "value": "yes",
+    "quote": "Web Seeds, selective file downloads, tracker management",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "seeding-limits": {
+    "value": "yes",
+    "quote": "ratio- or time-based seeding limits",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "advanced-torrent-network-settings": {
+    "value": "yes",
+    "quote": "use DHT peer discovery, uTP transport, Web Seeds",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "torrent-peer-details": {
+    "value": "yes",
+    "quote": "tracker management (including WebTorrent trackers), peer and piece statistics",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "ed2k-links": {
+    "value": "yes",
+    "quote": "BitTorrent files, magnet links, and ed2k",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "ftp-downloads": {
+    "value": "yes",
+    "quote": "FTP supports files and directories.",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "proxy-support": {
+    "value": "yes",
+    "quote": "use proxies and GitHub mirrors, receive notifications",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "special-link-sources": {
+    "value": "yes",
+    "quote": "add support for video platforms, AI model hubs, cloud storage services, and other download sources",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "opens-archives": {
+    "value": "yes",
+    "quote": "receive notifications, and extract archives automatically",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "previews-file-details": {
+    "value": "yes",
+    "quote": "Use `resolve` to preview filenames and sizes.",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "download-list-actions": {
+    "value": "yes",
+    "quote": "run batch operations, search, filter by status",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "actions-when-downloads-finish": {
+    "value": "yes",
+    "quote": "authenticated web UI, webhooks, and post-download scripts",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "event-scripting": {
+    "value": "yes",
+    "quote": "REST API, CLI, authenticated web UI, webhooks, and post-download scripts",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "api-for-other-programs": {
+    "value": "yes",
+    "quote": "integrate with Gopeed through its REST API, CLI",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Download `gopeed-cli-v - - .zip` for your platform and run `gopeed`",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "mcp-server-for-ai": {
+    "value": "yes",
+    "quote": "use Gopeed's MCP endpoint to connect compatible AI agents",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "**JavaScript extensions** — add support for video platforms",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "manages-media-helper-tools": {
+    "value": "yes",
+    "quote": "JavaScript extensions can use the bundled WebAssembly runtime to merge separate video and audio tracks",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "remote-access": {
+    "value": "yes",
+    "quote": "REST API, CLI, authenticated web UI, webhooks",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "headless-server-mode": {
+    "value": "yes",
+    "quote": "and the web, with Docker and QNAP deployment options",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "available for Windows, macOS, Linux, Android, iOS, and the web",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "runs-on-desktop-systems": {
+    "value": "yes",
+    "quote": "available for Windows, macOS, Linux, Android, iOS",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "follow your system theme or choose light or dark mode, with eight accent colors",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "**Available in 20+ languages** — including English, Simplified and Traditional Chinese",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "detailed-progress-display": {
+    "value": "yes",
+    "quote": "Get lightweight runtime status and per-file progress for one task.",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   },
+   "completion-notifications": {
+    "value": "yes",
+    "quote": "use proxies and GitHub mirrors, receive notifications",
+    "source": "https://github.com/GopeedLab/gopeed/blob/b4d984fedf8f207ee6b24ca003ad0a1110e1c4bf/README.md"
+   }
+  },
+  "amir1376/ab-download-manager": {
+   "browser-extension": {
+    "value": "yes",
+    "quote": "You can download the browser extension to integrate the app with your browser.",
+    "source": "https://github.com/amir1376/ab-download-manager/blob/7d7c936248930637f304193ccf2af14e39d4ee31/README.md"
+   },
+   "download-scheduling": {
+    "value": "yes",
+    "quote": "⏰ Queues and Schedulers",
+    "source": "https://github.com/amir1376/ab-download-manager/blob/7d7c936248930637f304193ccf2af14e39d4ee31/README.md"
+   },
+   "download-queues": {
+    "value": "yes",
+    "quote": "⏰ Queues and Schedulers",
+    "source": "https://github.com/amir1376/ab-download-manager/blob/7d7c936248930637f304193ccf2af14e39d4ee31/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "Multiplatform (Android / Windows / Linux / Mac)",
+    "source": "https://github.com/amir1376/ab-download-manager/blob/7d7c936248930637f304193ccf2af14e39d4ee31/README.md"
+   },
+   "runs-on-desktop-systems": {
+    "value": "yes",
+    "quote": "Multiplatform (Android / Windows / Linux / Mac)",
+    "source": "https://github.com/amir1376/ab-download-manager/blob/7d7c936248930637f304193ccf2af14e39d4ee31/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "Multiple Themes (Dark/Light/Black and more) with modern UI",
+    "source": "https://github.com/amir1376/ab-download-manager/blob/7d7c936248930637f304193ccf2af14e39d4ee31/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "help translate AB Download Manager into another language, or improve existing translations",
+    "source": "https://github.com/amir1376/ab-download-manager/blob/7d7c936248930637f304193ccf2af14e39d4ee31/README.md"
+   }
+  },
+  "subhra74/xdm": {
+   "browser-extension": {
+    "value": "yes",
+    "quote": "A companion browser extension hands downloads and detected videos straight to the app",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "captures-browser-downloads": {
+    "value": "yes",
+    "quote": "XDM takes over downloads from the browser automatically",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "multiple-connections-per-file": {
+    "value": "yes",
+    "quote": "Multi-connection segmented downloading to make the most of your bandwidth.",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "resumes-interrupted-downloads": {
+    "value": "yes",
+    "quote": "Recovers downloads interrupted by network drops, crashes or power loss",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "refreshes-expired-links": {
+    "value": "yes",
+    "quote": "refresh expired links without starting over.",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "speed-limits": {
+    "value": "yes",
+    "quote": "port forwarding (UPnP/NAT-PMP), encryption, speed limits and extra trackers.",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "download-scheduling": {
+    "value": "yes",
+    "quote": "Start and stop downloads on a schedule, limit parallel downloads",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "download-queues": {
+    "value": "yes",
+    "quote": "**Scheduler & queues** | Start and stop downloads on a schedule, limit parallel downloads",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "download-categories": {
+    "value": "yes",
+    "quote": "rules sort each download into a category and folder.",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "detects-videos-on-pages": {
+    "value": "yes",
+    "quote": "Detects and saves videos from streaming sites",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "downloads-from-video-sites": {
+    "value": "yes",
+    "quote": "Detects and saves videos from streaming sites",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "downloads-streaming-playlists": {
+    "value": "yes",
+    "quote": "including `HLS` (`.m3u8`) and `MPEG-DASH` (`.mpd`) streams, muxed to MP4",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "video-quality-choice": {
+    "value": "yes",
+    "quote": "a choice of quality and audio track",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "extracts-audio": {
+    "value": "yes",
+    "quote": "with a quality pick (`-q best|720p|audio`)",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "downloads-subtitles": {
+    "value": "yes",
+    "quote": "You can also grab subtitles as `.srt`, timed to match the video.",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "batch-downloads": {
+    "value": "yes",
+    "quote": "Grab every PDF on a page or a whole gallery of HD wallpapers at once",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "adds-links-from-clipboard": {
+    "value": "yes",
+    "quote": "Add one link or a whole list of links straight from the clipboard.",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "downloads-torrents": {
+    "value": "yes",
+    "quote": "Download from `.torrent` files, torrent links and magnet links",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "selects-files-within-torrents": {
+    "value": "yes",
+    "quote": "pick the files you want and",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "sequential-torrent-downloading": {
+    "value": "yes",
+    "quote": "download them in order if you like.",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "seeding-limits": {
+    "value": "yes",
+    "quote": "XDM keeps seeding until a ratio or time limit",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "advanced-torrent-network-settings": {
+    "value": "yes",
+    "quote": "cover DHT, peer exchange, port forwarding (UPnP/NAT-PMP), encryption",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "torrent-peer-details": {
+    "value": "yes",
+    "quote": "follow peers, trackers and progress per torrent",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "proxy-support": {
+    "value": "yes",
+    "quote": "HTTP and SOCKS proxies, and server/proxy authentication.",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "uses-website-login-details": {
+    "value": "yes",
+    "quote": "HTTP and SOCKS proxies, and server/proxy authentication.",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "checksum-verification": {
+    "value": "yes",
+    "quote": "check a finished file's hash from the download-complete window",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "antivirus-scanning": {
+    "value": "yes",
+    "quote": "Optionally scan finished downloads with your antivirus.",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "custom-save-options": {
+    "value": "yes",
+    "quote": "You can change the folder or",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "download-list-actions": {
+    "value": "yes",
+    "quote": "restart a download from the list.",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "actions-when-downloads-finish": {
+    "value": "yes",
+    "quote": "limit parallel downloads, shut down when done.",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "downloads HTTP, HLS, DASH and torrents (magnet links,",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "the modules shared with the Android app and the Android app itself",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "runs-on-desktop-systems": {
+    "value": "yes",
+    "quote": "Native-feeling app on Windows, macOS and Linux",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "no-tracking": {
+    "value": "yes",
+    "quote": "XDM has no accounts, analytics or tracking, and keeps your data on your computer.",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "with light and dark themes.",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Want XDM in your language? Translations are welcome.",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   },
+   "detailed-progress-display": {
+    "value": "yes",
+    "quote": "follow peers, trackers and progress per torrent",
+    "source": "https://github.com/subhra74/xdm/blob/15253218db74c99d2b7f13b8b73be8065ad39380/README.md"
+   }
+  },
+  "persepolisdm/persepolis": {
+   "browser-extension": {
+    "value": "yes",
+    "quote": "**Jafar Akhondali:** Browsers add-ons support",
+    "source": "https://github.com/persepolisdm/persepolis/blob/109e95261fa2827bf7bf1b24173328d90235a53e/README.md"
+   },
+   "multiple-connections-per-file": {
+    "value": "yes",
+    "quote": "Multi-segment downloading (64 connections)",
+    "source": "https://github.com/persepolisdm/persepolis/blob/109e95261fa2827bf7bf1b24173328d90235a53e/README.md"
+   },
+   "download-scheduling": {
+    "value": "yes",
+    "quote": "Scheduling downloads",
+    "source": "https://github.com/persepolisdm/persepolis/blob/109e95261fa2827bf7bf1b24173328d90235a53e/README.md"
+   },
+   "download-queues": {
+    "value": "yes",
+    "quote": "Download queuing",
+    "source": "https://github.com/persepolisdm/persepolis/blob/109e95261fa2827bf7bf1b24173328d90235a53e/README.md"
+   },
+   "downloads-from-video-sites": {
+    "value": "yes",
+    "quote": "Downloading videos from Youtube and ...",
+    "source": "https://github.com/persepolisdm/persepolis/blob/109e95261fa2827bf7bf1b24173328d90235a53e/README.md"
+   },
+   "runs-on-desktop-systems": {
+    "value": "yes",
+    "quote": "developed for GNU/Linux distributions, BSDs, macOS, and Microsoft Windows.",
+    "source": "https://github.com/persepolisdm/persepolis/blob/109e95261fa2827bf7bf1b24173328d90235a53e/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "UI translation, Fedora & OpenSuse support",
+    "source": "https://github.com/persepolisdm/persepolis/blob/109e95261fa2827bf7bf1b24173328d90235a53e/README.md"
+   }
+  },
+  "zerx-lab/FluxDown": {
+   "browser-extension": {
+    "value": "yes",
+    "quote": "Chrome / Edge / Firefox extension with a 3-layer interception engine",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "captures-browser-downloads": {
+    "value": "yes",
+    "quote": "Install the extension so FluxDown takes over browser downloads automatically",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "multiple-connections-per-file": {
+    "value": "yes",
+    "quote": "Segments split dynamically at runtime; idle workers take over slow segments",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "resumes-interrupted-downloads": {
+    "value": "yes",
+    "quote": "recover downloads from persisted state",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "speed-limits": {
+    "value": "yes",
+    "quote": "Named queues, scheduling and token-bucket global rate limiting",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "download-scheduling": {
+    "value": "yes",
+    "quote": "Named queues, scheduling and token-bucket global rate limiting",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "download-queues": {
+    "value": "yes",
+    "quote": "Named queues, scheduling and token-bucket global rate limiting",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "detects-videos-on-pages": {
+    "value": "yes",
+    "quote": "Download interception, streaming media sniffing",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "downloads-streaming-playlists": {
+    "value": "yes",
+    "quote": "HLS (AES-decrypt) and DASH",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "video-quality-choice": {
+    "value": "yes",
+    "quote": "Send `taskId` and `requestId` with an `optionIndex` for HLS or variants",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "batch-downloads": {
+    "value": "yes",
+    "quote": "New-download batches use explicit `out=` names first",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "downloads-torrents": {
+    "value": "yes",
+    "quote": "BitTorrent (DHT/UPnP/magnet)",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "selects-files-within-torrents": {
+    "value": "yes",
+    "quote": "or `fileIndices` for BitTorrent (omit or pass `[]` for all files)",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "advanced-torrent-network-settings": {
+    "value": "yes",
+    "quote": "right-click a torrent to add a BEP 19 source",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "ed2k-links": {
+    "value": "yes",
+    "quote": "eD2K (server + Kad DHT source finding, MD4 verification)",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "ftp-downloads": {
+    "value": "yes",
+    "quote": "**Multi-protocol** — HTTP/HTTPS, FTP, BitTorrent, eD2K, HLS & DASH streaming",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "checksum-verification": {
+    "value": "yes",
+    "quote": "Compare a completed file with an expected digest",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "custom-save-options": {
+    "value": "yes",
+    "quote": "A manually entered or picked directory takes precedence.",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "download-list-actions": {
+    "value": "yes",
+    "quote": "Remove a task, optionally deleting downloaded files",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "event-scripting": {
+    "value": "yes",
+    "quote": "JavaScript plugins, managed FFmpeg/yt-dlp components and task-event webhooks",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "api-for-other-programs": {
+    "value": "yes",
+    "quote": "REST/OpenAPI, aria2-compatible JSON-RPC, MCP with 15 tools",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "a CLI for scripts or standalone downloads",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "mcp-server-for-ai": {
+    "value": "yes",
+    "quote": "built-in MCP (Model Context Protocol) server: let Claude, Cursor & other AI clients manage your downloads",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "RSS subscriptions, scheduled queues, webhooks, plugins",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "rss-feed-downloads": {
+    "value": "yes",
+    "quote": "Feed filters, unattended downloads",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "manages-media-helper-tools": {
+    "value": "yes",
+    "quote": "managed FFmpeg/yt-dlp components",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "remote-access": {
+    "value": "yes",
+    "quote": "Optional FluxCloud account, settings sync and remote task management",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "headless-server-mode": {
+    "value": "yes",
+    "quote": "The current headless service is **`fluxdown-agent --server` + `fluxdownd`**, with an embedded Web UI.",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "mobile-apps": {
+    "value": "yes",
+    "quote": "native GPUI desktop, Kotlin Android and SwiftUI iOS apps",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "runs-on-desktop-systems": {
+    "value": "yes",
+    "quote": "Windows / macOS / Linux / NAS / Android",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "`setup.exe` installer · portable `.zip`",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "light/dark themes, custom themes",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "The header row uses the app's current UI language",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "detailed-progress-display": {
+    "value": "yes",
+    "quote": "task details and segment visualization",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   },
+   "background-running": {
+    "value": "yes",
+    "quote": "desktop tray keeps the service available after the UI closes",
+    "source": "https://github.com/zerx-lab/FluxDown/blob/981a1be3c74b8048bf7b1a1458c13543ef029551/README.md"
+   }
+  },
+  "FortoGraphy/prism-download-manager": {
+   "browser-extension": {
+    "value": "yes",
+    "quote": "Chrome, Edge, Brave, Opera, Vivaldi and Firefox. Downloads jump into Prism",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "captures-browser-downloads": {
+    "value": "yes",
+    "quote": "Click a link in your browser and Prism takes over",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "multiple-connections-per-file": {
+    "value": "yes",
+    "quote": "Prism splits every download into up to **32 parallel connections**",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "resumes-interrupted-downloads": {
+    "value": "yes",
+    "quote": "Pause, close the laptop, lose power — Prism resumes exactly where it stopped",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "recovers-from-server-trouble": {
+    "value": "yes",
+    "quote": "Prism notices when a server refuses extra connections, settles on what it allows",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "speed-limits": {
+    "value": "yes",
+    "quote": "Categories, queues with schedules and speed limits",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "download-scheduling": {
+    "value": "yes",
+    "quote": "**Queues & scheduler** — download at night, then sleep",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "download-queues": {
+    "value": "yes",
+    "quote": "Categories, queues with schedules and speed limits",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "download-categories": {
+    "value": "yes",
+    "quote": "Categories, queues with schedules and speed limits",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "detects-videos-on-pages": {
+    "value": "yes",
+    "quote": "hover a video and grab it as **MP4 in the quality you want",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "downloads-from-video-sites": {
+    "value": "yes",
+    "quote": "YouTube and [1,800+ sites] : MP4 up to 8K/HDR or MP3 only",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "downloads-streaming-playlists": {
+    "value": "yes",
+    "quote": "HTTP(S), FTP/FTPS, HLS and DASH streams, BitTorrent and magnet links.",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "video-quality-choice": {
+    "value": "yes",
+    "quote": "grab it as **MP4 in the quality you want",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "extracts-audio": {
+    "value": "yes",
+    "quote": "MP4 up to 8K/HDR or MP3 only",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "downloads-subtitles": {
+    "value": "yes",
+    "quote": "MP3 only, with subtitles, chapters and SponsorBlock.",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "website-grabber": {
+    "value": "yes",
+    "quote": "\"shut down when done\", site grabber, batch downloads, clipboard monitor.",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "batch-downloads": {
+    "value": "yes",
+    "quote": "site grabber, batch downloads, clipboard monitor.",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "adds-links-from-clipboard": {
+    "value": "yes",
+    "quote": "site grabber, batch downloads, clipboard monitor.",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "downloads-torrents": {
+    "value": "yes",
+    "quote": "HLS and DASH streams, BitTorrent and magnet links.",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "ftp-downloads": {
+    "value": "yes",
+    "quote": "HTTP(S), FTP/FTPS, HLS and DASH streams",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "special-link-sources": {
+    "value": "yes",
+    "quote": "Download models from [Hugging Face] by name, link or search.",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "checksum-verification": {
+    "value": "yes",
+    "quote": "downloads them over many connections and checks each against its SHA-256.",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "actions-when-downloads-finish": {
+    "value": "yes",
+    "quote": "queues with schedules and speed limits, \"shut down when done\"",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "api-for-other-programs": {
+    "value": "yes",
+    "quote": "An MCP server and a command line: Claude, Cursor, VS Code and other agents",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "An MCP server and a command line",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "mcp-server-for-ai": {
+    "value": "yes",
+    "quote": "An MCP server and a command line: Claude, Cursor, VS Code and other agents",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "manages-media-helper-tools": {
+    "value": "yes",
+    "quote": "[yt-dlp] , which Prism installs and keeps up to date for you (together with ffmpeg)",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "runs-on-desktop-systems": {
+    "value": "yes",
+    "quote": "open-source download manager for Windows, macOS and Linux.",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "`…-windows-x64-portable.zip` for USB sticks",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "no-tracking": {
+    "value": "yes",
+    "quote": "Free, open source, no ads, no accounts, no telemetry.",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "dark & light themes, six accent colours, a mini window",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Prism follows your system's language, or pick one in Settings.",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   },
+   "built-in-help-features": {
+    "value": "yes",
+    "quote": "Prism also walks you through this on first start",
+    "source": "https://github.com/FortoGraphy/prism-download-manager/blob/4b8e92df3daed2f82da0f75762ba85e30c54cfb8/README.md"
+   }
+  },
+  "Th3Gold3nRainbow/OctoHeft": {
+   "browser-extension": {
+    "value": "yes",
+    "quote": "**Official Manifest V3 Chrome Web Store extension** (100% local Native Messaging)",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "captures-browser-downloads": {
+    "value": "yes",
+    "quote": "Intercepts matching file extensions",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "multiple-connections-per-file": {
+    "value": "yes",
+    "quote": "Adaptive Tokio parallel streaming (`1` to `32` connections)",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "recovers-from-server-trouble": {
+    "value": "yes",
+    "quote": "adaptive `429`/`503` rate-limit backoff",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "speed-limits": {
+    "value": "yes",
+    "quote": "global token-bucket speed limiter",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "download-scheduling": {
+    "value": "yes",
+    "quote": "scheduled queues with automatic power actions (Sleep, Shutdown, Exit)",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "download-queues": {
+    "value": "yes",
+    "quote": "scheduled queues with automatic power actions",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "downloads-from-video-sites": {
+    "value": "yes",
+    "quote": "Integrated 4K/1440p/1080p video and lossless audio extraction (`yt-dlp` + automatic `FFmpeg` muxing)",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "video-quality-choice": {
+    "value": "yes",
+    "quote": "Integrated 4K/1440p/1080p video and lossless audio extraction",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "extracts-audio": {
+    "value": "yes",
+    "quote": "4K/60fps video & lossless audio extraction with automatic FFmpeg muxing",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "batch-downloads": {
+    "value": "yes",
+    "quote": "Batch URL Pattern expander (`[001-100]`, `[a-z]`)",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "adds-links-from-clipboard": {
+    "value": "yes",
+    "quote": "with 1-click clipboard paste",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "checksum-verification": {
+    "value": "yes",
+    "quote": "On-demand **SHA-256 & MD5** checksum computation with instant live hash comparison",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "antivirus-scanning": {
+    "value": "yes",
+    "quote": "one-click **Windows Defender** file scanning",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "opens-archives": {
+    "value": "yes",
+    "quote": "to preview and selectively extract entries",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "previews-file-details": {
+    "value": "yes",
+    "quote": "Remote ZIP Inspector (reads the trailing 64 KB EOCD over HTTP Range to preview",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "download-list-actions": {
+    "value": "yes",
+    "quote": "floating multi-select glassmorphic dock, and keyboard-accelerated right-click context menu.",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "actions-when-downloads-finish": {
+    "value": "yes",
+    "quote": "scheduled queues with automatic power actions (Sleep, Shutdown, Exit).",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "runs-on-desktop-systems": {
+    "value": "yes",
+    "quote": "open-source, high-speed parallel download accelerator for Windows",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "installer or portable archive from [**GitHub Releases**]",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "no-tracking": {
+    "value": "yes",
+    "quote": "no analytics, no tracking, no ads, and no cloud relay servers",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "4 carefully tuned surfaces (**Windows 11 Light**, **Midnight**, **Graphite**",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "**7 languages** (EN, FR, ES, DE, RU, ZH, AR with full RTL)",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   },
+   "detailed-progress-display": {
+    "value": "yes",
+    "quote": "Table/Cards views, and live chunk telemetry",
+    "source": "https://github.com/Th3Gold3nRainbow/OctoHeft/blob/c3529b5dd198077c8e9aed59fa6f5cab6d1d3615/README.md"
+   }
+  },
+  "tazihad/bengal-download-manager": {
+   "browser-extension": {
+    "value": "yes",
+    "quote": "Native browser extensions for Google Chrome (Manifest V3) and Mozilla Firefox",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "captures-browser-downloads": {
+    "value": "yes",
+    "quote": "Automatically catches download links from Firefox, Chrome, Brave, and Edge",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/README.md"
+   },
+   "multiple-connections-per-file": {
+    "value": "yes",
+    "quote": "User-configurable split limits from 1 to 32 connections per file",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "resumes-interrupted-downloads": {
+    "value": "yes",
+    "quote": "Resuming reconnects each split connection directly at its next required byte offset",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "refreshes-expired-links": {
+    "value": "yes",
+    "quote": "Right-click any interrupted download and select **Refresh download address** to supply a fresh URL.",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "recovers-from-server-trouble": {
+    "value": "yes",
+    "quote": "Automatically attempts reconnections using an exponential backoff schedule",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "speed-limits": {
+    "value": "yes",
+    "quote": "Per-download and global speed throttling",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "download-scheduling": {
+    "value": "yes",
+    "quote": "**Specific Time Trigger**: Configure exact start times",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "download-queues": {
+    "value": "yes",
+    "quote": "Executes queued tasks once sequentially or up to $N$ concurrent downloads.",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "download-categories": {
+    "value": "yes",
+    "quote": "automatically sorting them into clear categories like *Documents*, *Videos*, *Music*",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/README.md"
+   },
+   "downloads-from-video-sites": {
+    "value": "yes",
+    "quote": "Built-in engine powered by `yt-dlp`, `ffmpeg`, `ffprobe`, `deno`, and `AtomicParsley`.",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "video-quality-choice": {
+    "value": "yes",
+    "quote": "Filter by FPS (e.g. 60 FPS), Video Codec",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "extracts-audio": {
+    "value": "yes",
+    "quote": "*Audio Only (Opus / MP3 / M4A)*",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "downloads-whole-playlists": {
+    "value": "yes",
+    "quote": "Analyzing a playlist URL switches the interface into **Playlist Batch Mode**.",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "website-grabber": {
+    "value": "yes",
+    "quote": "### Media Downloader & Batch Site Grabber",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/README.md"
+   },
+   "batch-downloads": {
+    "value": "yes",
+    "quote": "Global quality presets applied across all checked playlist items before batch dispatch",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "uses-website-login-details": {
+    "value": "yes",
+    "quote": "Extracts browser session cookies",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "special-link-sources": {
+    "value": "yes",
+    "quote": "SourceForge mirrors, and Google Drive virus-scan confirmation forms to retrieve direct download links.",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "custom-save-options": {
+    "value": "yes",
+    "quote": "modify directory destinations, create custom rules, or adjust extension lists.",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "download-list-actions": {
+    "value": "yes",
+    "quote": "**Open Folder**: Highlight the file in the file manager.",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "manages-media-helper-tools": {
+    "value": "yes",
+    "quote": "Automatically checks for missing or outdated media binaries and downloads/updates them",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "runs-on-desktop-systems": {
+    "value": "yes",
+    "quote": "high-performance download experience on Linux and Unix desktops",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "automatically adapts to your preferred light or dark desktop mode",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/README.md"
+   },
+   "detailed-progress-display": {
+    "value": "yes",
+    "quote": "Interactive **Speed Limiter** tab in the download progress dialog",
+    "source": "https://github.com/tazihad/bengal-download-manager/blob/3fdac86788671e33d1c17dfae12c17173d7730ba/docs/FEATURES.md"
+   }
+  },
+  "JasXTD/Download-Engine": {
+   "browser-extension": {
+    "value": "yes",
+    "quote": "send links and capture downloads from Chrome, Edge, Brave and Firefox",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "captures-browser-downloads": {
+    "value": "yes",
+    "quote": "send links and capture downloads from Chrome, Edge, Brave and Firefox",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "multiple-connections-per-file": {
+    "value": "yes",
+    "quote": "HTTP, HTTPS, FTP and FTPS, with parallel connections where the server supports them.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "resumes-interrupted-downloads": {
+    "value": "yes",
+    "quote": "lets you pause, resume, retry, recover unfinished downloads after a restart",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "refreshes-expired-links": {
+    "value": "yes",
+    "quote": "recover unfinished downloads after a restart, and replace an expired link.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "speed-limits": {
+    "value": "yes",
+    "quote": "named queues, one-time or recurring schedules, speed limits, data quotas and completion actions.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "download-scheduling": {
+    "value": "yes",
+    "quote": "named queues, one-time or recurring schedules, speed limits",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "download-queues": {
+    "value": "yes",
+    "quote": "named queues, one-time or recurring schedules, speed limits",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "detects-videos-on-pages": {
+    "value": "yes",
+    "quote": "find media on a page, or pick links from it.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "downloads-from-video-sites": {
+    "value": "yes",
+    "quote": "YouTube, TikTok, Bilibili, Twitch and compatible HLS and DASH streams",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "downloads-streaming-playlists": {
+    "value": "yes",
+    "quote": "Supported finished, unencrypted `.m3u8` streams, with quality/audio selection and supported track merging.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "video-quality-choice": {
+    "value": "yes",
+    "quote": "compatible HLS and DASH streams, with a choice of quality and audio.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "extracts-audio": {
+    "value": "yes",
+    "quote": "extracts the first audio track from supported files such as MP4, MKV, WebM",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "website-grabber": {
+    "value": "yes",
+    "quote": "find files on a website, save and schedule scans, or save a static website",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "batch-downloads": {
+    "value": "yes",
+    "quote": "Add batches, import and export lists, and use proxies or site logins.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "downloads-torrents": {
+    "value": "yes",
+    "quote": "v1, v2 and hybrid torrents; optional and off by default.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "selects-files-within-torrents": {
+    "value": "yes",
+    "quote": "The app asks first, then you choose the files to download.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "seeding-limits": {
+    "value": "yes",
+    "quote": "**Sharing** settings live in **Preferences → Torrents**: uploads, upload limits and DHT.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "advanced-torrent-network-settings": {
+    "value": "yes",
+    "quote": "choose Off, Prefer encryption (allows plaintext fallback), or Require encryption (refuses plaintext).",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "torrent-peer-details": {
+    "value": "yes",
+    "quote": "the Peers list shows actual TCP/uTP and encryption status.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "torrent-privacy-filters": {
+    "value": "yes",
+    "quote": "lets you block individual IPs, networks, IP ranges, or countries while downloading and seeding.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "ftp-downloads": {
+    "value": "yes",
+    "quote": "HTTP, HTTPS, FTP and FTPS, with parallel connections",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "proxy-support": {
+    "value": "yes",
+    "quote": "Add batches, import and export lists, and use proxies or site logins.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "uses-website-login-details": {
+    "value": "yes",
+    "quote": "Add batches, import and export lists, and use proxies or site logins.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "special-link-sources": {
+    "value": "yes",
+    "quote": "MEGA public files, public WeTransfer transfers, and exposed file links",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "checksum-verification": {
+    "value": "yes",
+    "quote": "include SHA-256 verification, optional antivirus scans and ZIP contents preview.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "antivirus-scanning": {
+    "value": "yes",
+    "quote": "include SHA-256 verification, optional antivirus scans and ZIP contents preview.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "previews-file-details": {
+    "value": "yes",
+    "quote": "lets you compare resolutions and file sizes in one window",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "custom-save-options": {
+    "value": "yes",
+    "quote": "choose the audio track, file name, folder and queue.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "imports-download-lists": {
+    "value": "yes",
+    "quote": "Add batches, import and export lists",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "actions-when-downloads-finish": {
+    "value": "yes",
+    "quote": "speed limits, data quotas and completion actions.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "event-scripting": {
+    "value": "yes",
+    "quote": "routing rules, Lua and PowerShell scripts, Lua site readers and download providers",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "shareable extensions, a JSON CLI and a local MCP server for AI clients.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "mcp-server-for-ai": {
+    "value": "yes",
+    "quote": "a JSON CLI and a local MCP server for AI clients.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "optional All Debrid, Real Debrid and Premiumize.me plugins generate download links",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "runs-on-desktop-systems": {
+    "value": "yes",
+    "quote": "A free, open-source download manager for Windows, macOS and Linux.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "For the Windows installer, portable ZIP, macOS previews or Linux archive",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "system, light, dark or custom themes, a customizable toolbar",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "19 interface languages and an offline guide on **F1**.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "detailed-progress-display": {
+    "value": "yes",
+    "quote": "review where it will be saved, and follow progress in a download list with queues.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   },
+   "built-in-help-features": {
+    "value": "yes",
+    "quote": "19 interface languages and an offline guide on **F1**.",
+    "source": "https://github.com/JasXTD/Download-Engine/blob/f648a0d67dd9940619dc630f5cff5862306cb484/README.md"
+   }
+  },
+  "ZIDAN44/downloadcraft": {
+   "multiple-connections-per-file": {
+    "value": "yes",
+    "quote": "A file is split into parts and fetched on up to 16 connections",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "resumes-interrupted-downloads": {
+    "value": "yes",
+    "quote": "Resume asks the server for only the missing bytes.",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "recovers-from-server-trouble": {
+    "value": "yes",
+    "quote": "A connection that stalls for 30 s, or a server that's briefly busy, is retried by itself.",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "download-queues": {
+    "value": "yes",
+    "quote": "Up to 3 downloads run at once by default (1–16 in Settings); the rest wait.",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "download-categories": {
+    "value": "yes",
+    "quote": "**Categories** (All, Downloading, Paused, Completed, Failed) with counts",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "downloads-from-video-sites": {
+    "value": "yes",
+    "quote": "**YouTube, Vimeo, Dailymotion, Twitch, TikTok, X and more**, through",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "video-quality-choice": {
+    "value": "yes",
+    "quote": "Pick a quality per video, each shown with its size",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "extracts-audio": {
+    "value": "yes",
+    "quote": "each shown with its size (1080p · 107 MB, 720p · 85 MB, Audio only).",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "downloads-subtitles": {
+    "value": "yes",
+    "quote": "**Subtitles** in the languages you set, inside the video.",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "downloads-whole-playlists": {
+    "value": "yes",
+    "quote": "the link lists its videos (up to 500), and all of them are added at one quality.",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "batch-downloads": {
+    "value": "yes",
+    "quote": "Paste several links at once : files, video pages, magnet links and torrents.",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "adds-links-from-clipboard": {
+    "value": "yes",
+    "quote": "Ctrl+V in the window opens Add link with what you copied, one link per line.",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "downloads-torrents": {
+    "value": "yes",
+    "quote": "Files, video pages, torrents and magnet links work today",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "selects-files-within-torrents": {
+    "value": "yes",
+    "quote": "Add link lists the files inside, all ticked; untick the ones you don't want",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "seeding-limits": {
+    "value": "yes",
+    "quote": "A finished torrent is shared while DownloadCraft is open until it has sent its own size",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "advanced-torrent-network-settings": {
+    "value": "yes",
+    "quote": "the port (or a random one), TCP or TCP and µTP, speed limits",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "torrent-peer-details": {
+    "value": "yes",
+    "quote": "the trackers and how many share it, the peers you're connected to",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "torrent-privacy-filters": {
+    "value": "yes",
+    "quote": "peers per torrent, a SOCKS5 proxy and an IP filter",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "previews-file-details": {
+    "value": "yes",
+    "quote": "Each pasted link is looked at for its name",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "download-list-actions": {
+    "value": "yes",
+    "quote": "Right-click a download for Resume, Pause, Open, Show in folder, Copy link and Remove.",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "`downloadcraft-cli get https://example.com/file.zip",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "manages-media-helper-tools": {
+    "value": "yes",
+    "quote": "DownloadCraft fetches each from its official GitHub release when you ask",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "runs-on-desktop-systems": {
+    "value": "yes",
+    "quote": "| Windows x64, x86, ARM64 | `.msi`",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "`.msi` (installs for you only; no administrator needed) or `-portable.zip`",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "no-tracking": {
+    "value": "yes",
+    "quote": "No ads, no bundled offers, no telemetry:",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "app-update-tools": {
+    "value": "yes",
+    "quote": "It downloads the next version in the background, checks its SHA-256, and installs it",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "**Light, dark or your system's theme.**",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "**Eight languages**: English, Deutsch, español, français, italiano",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "detailed-progress-display": {
+    "value": "yes",
+    "quote": "each file's progress, where you can pick files while it runs.",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md"
+   },
+   "ftp-downloads": {
+    "value": "no",
+    "quote": "MEGA and FTP are on the roadmap",
+    "source": "https://github.com/ZIDAN44/downloadcraft/blob/93a75655203f753cdfee6bd77d7811cc145f51ce/README.md",
+    "second_check": true
+   }
+  },
+  "ekremx25/linux-download-manager": {
+   "browser-extension": {
+    "value": "yes",
+    "quote": "Capture downloads and video streams from Chrome, Chromium, Edge, Brave, Vivaldi and Firefox.",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "captures-browser-downloads": {
+    "value": "yes",
+    "quote": "Capture downloads and video streams from Chrome, Chromium, Edge, Brave, Vivaldi and Firefox.",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "multiple-connections-per-file": {
+    "value": "yes",
+    "quote": "Automatic or 1–16 connections per file.",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "resumes-interrupted-downloads": {
+    "value": "yes",
+    "quote": "A paused download only continues if the file on the server is still the same.",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "speed-limits": {
+    "value": "yes",
+    "quote": "with the same pause, resume, schedule and speed limit as other downloads.",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "download-scheduling": {
+    "value": "yes",
+    "quote": "Add up to 100 URLs at once and schedule downloads.",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "download-categories": {
+    "value": "yes",
+    "quote": "sorted into Videos, Music, Images, Documents, Applications, Archives, ISO and Other.",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "detects-videos-on-pages": {
+    "value": "yes",
+    "quote": "play the video, then click **Download video · LDM** on the page.",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "downloads-from-video-sites": {
+    "value": "yes",
+    "quote": "Video and audio downloads with yt-dlp",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "downloads-streaming-playlists": {
+    "value": "yes",
+    "quote": "Supported HLS streams download fragments in parallel.",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "video-quality-choice": {
+    "value": "yes",
+    "quote": "to choose resolution, format or audio only each time.",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "extracts-audio": {
+    "value": "yes",
+    "quote": "Save as MP4, MKV, MOV or WebM, or extract MP3 / M4A audio.",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "batch-downloads": {
+    "value": "yes",
+    "quote": "click **Add URL** and paste a link, or one link per line for a batch.",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "downloads-torrents": {
+    "value": "yes",
+    "quote": "Add magnet links and `.torrent` files: paste them",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "checksum-verification": {
+    "value": "yes",
+    "quote": "Optionally verify a download against a SHA-256 checksum.",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "download-list-actions": {
+    "value": "yes",
+    "quote": "Search, sort and filter by category; remove entries or delete files.",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "manages-media-helper-tools": {
+    "value": "yes",
+    "quote": "On first start it downloads its helper tools (yt-dlp, Deno, FFmpeg)",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "runs-on-desktop-systems": {
+    "value": "yes",
+    "quote": "A fast download manager for Linux and macOS .",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "| **Linux** x86_64 | Portable AppImage (recommended) |",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "detailed-progress-display": {
+    "value": "yes",
+    "quote": "**Details:** double-click a download. Closing the details window does not stop it.",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   },
+   "background-running": {
+    "value": "yes",
+    "quote": "Closing the main window keeps LDM running in the tray",
+    "source": "https://github.com/ekremx25/linux-download-manager/blob/c0caef9667e3799cad74188694f350be9b67767a/README.md"
+   }
+  },
+  "Ninka-Rex/Stellar": {
+   "browser-extension": {
+    "value": "yes",
+    "quote": "Browser extensions for Chrome and Firefox that sends downloads straight to Stellar",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "captures-browser-downloads": {
+    "value": "yes",
+    "quote": "Browser extensions for Chrome and Firefox that sends downloads straight to Stellar",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "multiple-connections-per-file": {
+    "value": "yes",
+    "quote": "Splits each download into multiple parts so it finishes faster",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "resumes-interrupted-downloads": {
+    "value": "yes",
+    "quote": "Pause and resume any download, including after a crash or power loss",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "speed-limits": {
+    "value": "yes",
+    "quote": "Speed limiter",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "download-scheduling": {
+    "value": "yes",
+    "quote": "Download queues with a scheduler (pick days and times)",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "download-queues": {
+    "value": "yes",
+    "quote": "Download queues with a scheduler (pick days and times)",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "download-categories": {
+    "value": "yes",
+    "quote": "Categories with custom save folders",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "downloads-from-video-sites": {
+    "value": "yes",
+    "quote": "Download videos and audio from YouTube and similar sites",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "video-quality-choice": {
+    "value": "yes",
+    "quote": "with a picker for quality and format",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "extracts-audio": {
+    "value": "yes",
+    "quote": "Download videos and audio from YouTube and similar sites",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "website-grabber": {
+    "value": "yes",
+    "quote": "Site grabber that walks a website and pulls every file matching the requirements",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "downloads-torrents": {
+    "value": "yes",
+    "quote": "Full-featured torrent client",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "torrent-peer-details": {
+    "value": "yes",
+    "quote": "World map showing where your torrent peers and trackers are located",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "special-link-sources": {
+    "value": "yes",
+    "quote": "`.torrent` files and `magnet:` URIs can also be passed directly as bare arguments",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "custom-save-options": {
+    "value": "yes",
+    "quote": "Categories with custom save folders",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Stellar accepts IDM-compatible flags. Both `/d` and `-d` style prefixes work.",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "plugin-support": {
+    "value": "yes",
+    "quote": "Built in torrent search engine (compatable with qBittorrent plugins)",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "runs-on-desktop-systems": {
+    "value": "yes",
+    "quote": "A clean-room reimplementation of Internet Download Manager for Windows and Linux",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Available in 77 languages",
+    "source": "https://github.com/Ninka-Rex/Stellar/blob/6b125fcb5bfef25fe57c95ca0f0452422c379e7a/README.md"
+   }
+  },
+  "eren-coder07/misterdownloadmanager-android": {
+   "browser-extension": {
+    "value": "yes",
+    "quote": "the extension is on Firefox Add-ons and the Chrome Web Store",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "captures-browser-downloads": {
+    "value": "yes",
+    "quote": "Catches downloads from Firefox, Chrome, Edge, Brave, Opera, Vivaldi and Helium",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "multiple-connections-per-file": {
+    "value": "yes",
+    "quote": "Speeds up every download** by fetching parts of the file at the same time",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "resumes-interrupted-downloads": {
+    "value": "yes",
+    "quote": "Resumes** after a crash, a restart or a dropped connection, without starting over.",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "speed-limits": {
+    "value": "yes",
+    "quote": "limit one download or all of them, only while you're at the computer",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "download-scheduling": {
+    "value": "yes",
+    "quote": "Downloads overnight** with queues and a scheduler that can wake the computer",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "download-queues": {
+    "value": "yes",
+    "quote": "Download overnight : queues that start and stop on their own.",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "download-categories": {
+    "value": "yes",
+    "quote": "the toolbar, the categories, the list of downloads, the progress window",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "detects-videos-on-pages": {
+    "value": "yes",
+    "quote": "Any video on any page : drag the button where you like",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "downloads-from-video-sites": {
+    "value": "yes",
+    "quote": "One click on YouTube : the Download video button appears over the video.",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "extracts-audio": {
+    "value": "yes",
+    "quote": "a button appears over the video; playlists, subtitles, the sound alone",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "downloads-subtitles": {
+    "value": "yes",
+    "quote": "a button appears over the video; playlists, subtitles,",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "downloads-whole-playlists": {
+    "value": "yes",
+    "quote": "a button appears over the video; playlists, subtitles,",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "batch-downloads": {
+    "value": "yes",
+    "quote": "Many links at once**: the Link grabber sorts them into packages",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "downloads-torrents": {
+    "value": "yes",
+    "quote": "magnet links, .torrent files, seeding",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "selects-files-within-torrents": {
+    "value": "yes",
+    "quote": "Torrents and magnet links : pick the files you want, skip the rest.",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "sequential-torrent-downloading": {
+    "value": "yes",
+    "quote": "(sequential order, RSS feeds, sharing limits)",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "seeding-limits": {
+    "value": "yes",
+    "quote": "(sequential order, RSS feeds, sharing limits)",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "torrent-peer-details": {
+    "value": "yes",
+    "quote": "A torrent's progress : its files, peers, trackers and pieces, in tabs.",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "special-link-sources": {
+    "value": "yes",
+    "quote": "It takes Click'n'Load from link sites, asking once per site.",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "opens-archives": {
+    "value": "yes",
+    "quote": "extracts the archives (zip, 7z, rar) when they're in",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "actions-when-downloads-finish": {
+    "value": "yes",
+    "quote": "a scheduler that can wake the computer, then shuts it down if you like",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "api-for-other-programs": {
+    "value": "yes",
+    "quote": "IDM's command-line switches, a command-line tool, and a local API for other programs",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "IDM's command-line switches, a command-line tool",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "mcp-server-for-ai": {
+    "value": "yes",
+    "quote": "an MCP server lets Claude, Cursor or VS Code list, add, pause and remove your downloads",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "rss-feed-downloads": {
+    "value": "yes",
+    "quote": "(sequential order, RSS feeds, sharing limits)",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "manages-media-helper-tools": {
+    "value": "yes",
+    "quote": "choose your own ffmpeg in **Helpers** for the best video qualities",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "remote-access": {
+    "value": "yes",
+    "quote": "control MDM from a phone on your home network",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "headless-server-mode": {
+    "value": "yes",
+    "quote": "run it without a window on a NAS (Docker, Unraid)",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "runs-on-desktop-systems": {
+    "value": "yes",
+    "quote": "Windows 10 and 11 (x64, ARM64, 32-bit) · Linux",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "portable-version": {
+    "value": "yes",
+    "quote": "You want MDM on a USB stick or without installing: unzip and run.",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "app-update-tools": {
+    "value": "yes",
+    "quote": "**Check for updates** keeps each copy on its own processor's files",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "theme-choices": {
+    "value": "yes",
+    "quote": "Day and dark mode, and themes**: Classic, Native, High contrast, Metro",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Every language Windows 11 offers, **86 in all**.",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "detailed-progress-display": {
+    "value": "yes",
+    "quote": "every connection's share of the file, live speed and time left",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   },
+   "background-running": {
+    "value": "yes",
+    "quote": "the tray, dark mode, browser integration",
+    "source": "https://github.com/eren-coder07/misterdownloadmanager-android/blob/e1b7d81ca6dccd234d0824bba4a1d75a2995ca93/README.md"
+   }
+  },
+  "ahmadfarooqofficial/Fast-Download-Manager": {
+   "browser-extension": {
+    "value": "yes",
+    "quote": "The extension is automatically registered and ready.",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "captures-browser-downloads": {
+    "value": "yes",
+    "quote": "Intercepts active CDN streams (`googlevideo.com/videoplayback`) directly from the browser",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "multiple-connections-per-file": {
+    "value": "yes",
+    "quote": "Splits files into dynamic parallel streams",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "resumes-interrupted-downloads": {
+    "value": "yes",
+    "quote": "Atomic transactional .fdm resume checkpointing",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "recovers-from-server-trouble": {
+    "value": "yes",
+    "quote": "Asynchronous connection pool & retry supervisor",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "download-queues": {
+    "value": "yes",
+    "quote": "Central download state manager, task queue & media engines",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "download-categories": {
+    "value": "yes",
+    "quote": "Organized under `Downloads\\FDM\\{Video, Music, Compressed, Programs, Documents, Other}`",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "detects-videos-on-pages": {
+    "value": "yes",
+    "quote": "In-browser media overlay on YouTube and web video players",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "downloads-from-video-sites": {
+    "value": "yes",
+    "quote": "In-browser media overlay on YouTube and web video players",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "video-quality-choice": {
+    "value": "yes",
+    "quote": "exact resolution detection (4K, 1440p, 1080p, 720p, 480p, 360p, and MP3 audio)",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "extracts-audio": {
+    "value": "yes",
+    "quote": "480p, 360p, and MP3 audio",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "uses-website-login-details": {
+    "value": "yes",
+    "quote": "Extracts direct CDN stream URL & user session headers",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "custom-save-options": {
+    "value": "yes",
+    "quote": "# Download to a specific directory without subfolder categorization",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "FDM includes a high-speed CLI tool (`fdm.exe`) for terminal usage",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "manages-media-helper-tools": {
+    "value": "yes",
+    "quote": "Bundles high-speed extraction engines (`yt-dlp.exe`, `deno.exe`, `ffmpeg.exe`)",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "runs-on-desktop-systems": {
+    "value": "yes",
+    "quote": "High-speed parallel download acceleration & media streaming manager for Windows.",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "no-tracking": {
+    "value": "yes",
+    "quote": "Free, open source, privacy-first, zero telemetry.",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   },
+   "detailed-progress-display": {
+    "value": "yes",
+    "quote": "segmented bars show every connection working at once",
+    "source": "https://github.com/ahmadfarooqofficial/Fast-Download-Manager/blob/354c55d9925820e9df56867d7f145920330fd75d/README.md"
+   }
+  }
+ }
+}

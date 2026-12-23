@@ -1,0 +1,895 @@
+{
+ "software": "Microsoft Windows",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "runs-windows-programs",
+   "name": "Runs Windows programs",
+   "group": "Windows apps"
+  },
+  {
+   "id": "behaves-like-windows",
+   "name": "Behaves like Windows",
+   "group": "Windows apps"
+  },
+  {
+   "id": "runs-directx-games",
+   "name": "Runs DirectX games",
+   "group": "Windows apps"
+  },
+  {
+   "id": "runs-microsoft-office",
+   "name": "Runs Microsoft Office",
+   "group": "Windows apps"
+  },
+  {
+   "id": "supports-windows-drivers",
+   "name": "Supports Windows drivers",
+   "group": "Hardware support"
+  },
+  {
+   "id": "needs-no-windows-copy",
+   "name": "Needs no Windows copy",
+   "group": "Windows apps"
+  },
+  {
+   "id": "live-boot-without-installing",
+   "name": "Live boot without installing",
+   "group": "Install and boot"
+  },
+  {
+   "id": "installs-to-a-disk",
+   "name": "Installs to a disk",
+   "group": "Install and boot"
+  },
+  {
+   "id": "runs-on-real-pcs",
+   "name": "Runs on real PCs",
+   "group": "Where it runs"
+  },
+  {
+   "id": "runs-in-virtual-machines",
+   "name": "Runs in virtual machines",
+   "group": "Where it runs"
+  },
+  {
+   "id": "boots-from-usb-drives",
+   "name": "Boots from USB drives",
+   "group": "Install and boot"
+  },
+  {
+   "id": "uefi-boot",
+   "name": "UEFI boot",
+   "group": "Install and boot"
+  },
+  {
+   "id": "graphics-card-drivers",
+   "name": "Graphics card drivers",
+   "group": "Hardware support"
+  },
+  {
+   "id": "internet-networking",
+   "name": "Internet networking",
+   "group": "Hardware support"
+  },
+  {
+   "id": "wireless-connections",
+   "name": "Wireless connections",
+   "group": "Hardware support"
+  },
+  {
+   "id": "sound-output",
+   "name": "Sound output",
+   "group": "Hardware support"
+  },
+  {
+   "id": "modern-storage-drives",
+   "name": "Modern storage drives",
+   "group": "Hardware support"
+  },
+  {
+   "id": "modern-pc-hardware",
+   "name": "Modern PC hardware",
+   "group": "Hardware support"
+  },
+  {
+   "id": "works-with-ntfs-drives",
+   "name": "Works with NTFS drives",
+   "group": "Files and storage"
+  },
+  {
+   "id": "works-with-exfat-drives",
+   "name": "Works with exFAT drives",
+   "group": "Files and storage"
+  },
+  {
+   "id": "no-telemetry",
+   "name": "No telemetry",
+   "group": "System and privacy"
+  },
+  {
+   "id": "safe-automatic-updates",
+   "name": "Safe automatic updates",
+   "group": "System and privacy"
+  },
+  {
+   "id": "user-security-controls",
+   "name": "User security controls",
+   "group": "System and privacy"
+  },
+  {
+   "id": "removes-windows-bloat",
+   "name": "Removes Windows bloat",
+   "group": "System and privacy"
+  },
+  {
+   "id": "low-memory-use",
+   "name": "Low memory use",
+   "group": "System and privacy"
+  },
+  {
+   "id": "runs-on-arm-processors",
+   "name": "Runs on ARM processors",
+   "group": "Where it runs"
+  },
+  {
+   "id": "runs-on-older-processors",
+   "name": "Runs on older processors",
+   "group": "Where it runs"
+  },
+  {
+   "id": "emulates-x86-processors",
+   "name": "Emulates x86 processors",
+   "group": "Windows apps"
+  },
+  {
+   "id": "runs-linux-programs",
+   "name": "Runs Linux programs",
+   "group": "Windows apps"
+  },
+  {
+   "id": "runs-16-bit-windows-programs",
+   "name": "Runs 16-bit Windows programs",
+   "group": "Windows apps"
+  },
+  {
+   "id": "runs-dos-programs",
+   "name": "Runs DOS programs",
+   "group": "Windows apps"
+  },
+  {
+   "id": "uses-real-windows-libraries",
+   "name": "Uses real Windows libraries",
+   "group": "Windows apps"
+  },
+  {
+   "id": "windows-registry-support",
+   "name": "Windows registry support",
+   "group": "Windows apps"
+  },
+  {
+   "id": "runs-in-a-web-browser",
+   "name": "Runs in a web browser",
+   "group": "Where it runs"
+  },
+  {
+   "id": "works-on-mobile-devices",
+   "name": "Works on mobile devices",
+   "group": "Where it runs"
+  },
+  {
+   "id": "runs-on-small-boards",
+   "name": "Runs on small boards",
+   "group": "Where it runs"
+  },
+  {
+   "id": "runs-on-top-of-dos",
+   "name": "Runs on top of DOS",
+   "group": "Where it runs"
+  },
+  {
+   "id": "ready-made-downloads",
+   "name": "Ready-made downloads",
+   "group": "Install and boot"
+  },
+  {
+   "id": "choice-of-file-system",
+   "name": "Choice of file system",
+   "group": "Install and boot"
+  },
+  {
+   "id": "optional-components",
+   "name": "Optional components",
+   "group": "Install and boot"
+  },
+  {
+   "id": "can-be-uninstalled",
+   "name": "Can be uninstalled",
+   "group": "Install and boot"
+  },
+  {
+   "id": "builds-custom-images",
+   "name": "Builds custom images",
+   "group": "Install and boot"
+  },
+  {
+   "id": "file-manager",
+   "name": "File manager",
+   "group": "Files and storage"
+  },
+  {
+   "id": "opens-disk-images",
+   "name": "Opens disk images",
+   "group": "Files and storage"
+  },
+  {
+   "id": "disk-space-analyzer",
+   "name": "Disk space analyzer",
+   "group": "Files and storage"
+  },
+  {
+   "id": "replacement-taskbar",
+   "name": "Replacement taskbar",
+   "group": "Desktop and tools"
+  },
+  {
+   "id": "task-manager",
+   "name": "Task manager",
+   "group": "Desktop and tools"
+  },
+  {
+   "id": "adjustable-settings",
+   "name": "Adjustable settings",
+   "group": "Desktop and tools"
+  },
+  {
+   "id": "sharp-display-scaling",
+   "name": "Sharp display scaling",
+   "group": "Desktop and tools"
+  },
+  {
+   "id": "bundled-accessories",
+   "name": "Bundled accessories",
+   "group": "Desktop and tools"
+  },
+  {
+   "id": "opens-old-windows-documents",
+   "name": "Opens old Windows documents",
+   "group": "Desktop and tools"
+  },
+  {
+   "id": "printing",
+   "name": "Printing",
+   "group": "Desktop and tools"
+  },
+  {
+   "id": "audio-playback-or-recording",
+   "name": "Audio playback or recording",
+   "group": "Desktop and tools"
+  },
+  {
+   "id": "screen-capture",
+   "name": "Screen capture",
+   "group": "Desktop and tools"
+  },
+  {
+   "id": "opens-your-own-files",
+   "name": "Opens your own files",
+   "group": "Desktop and tools"
+  },
+  {
+   "id": "command-line-use",
+   "name": "Command-line use",
+   "group": "Desktop and tools"
+  },
+  {
+   "id": "recreates-windows-3-1",
+   "name": "Recreates Windows 3.1",
+   "group": "Desktop and tools"
+  },
+  {
+   "id": "virtual-lan-multiplayer",
+   "name": "Virtual LAN multiplayer",
+   "group": "Desktop and tools"
+  },
+  {
+   "id": "ai-agent-control",
+   "name": "AI agent control",
+   "group": "Desktop and tools"
+  },
+  {
+   "id": "windows-style-kernel-services",
+   "name": "Windows-style kernel services",
+   "group": "System and privacy"
+  },
+  {
+   "id": "diagnostic-tools",
+   "name": "Diagnostic tools",
+   "group": "System and privacy"
+  }
+ ],
+ "answers": {
+  "reactos/reactos": {
+   "needs-no-windows-copy": {
+    "value": "yes",
+    "quote": "It is not another wrapper built on Linux, like WINE.",
+    "source": "https://github.com/reactos/reactos/blob/aef513f924a967f676dff4e312201b134fb89197/README.md"
+   },
+   "installs-to-a-disk": {
+    "value": "yes",
+    "quote": "By default, ReactOS currently can only be installed on a machine that has a FAT16 or FAT32 partition",
+    "source": "https://github.com/reactos/reactos/blob/aef513f924a967f676dff4e312201b134fb89197/README.md"
+   },
+   "runs-in-virtual-machines": {
+    "value": "yes",
+    "quote": "It is HIGHLY recommended to test ReactOS on a virtual machine",
+    "source": "https://github.com/reactos/reactos/blob/aef513f924a967f676dff4e312201b134fb89197/README.md"
+   },
+   "ready-made-downloads": {
+    "value": "yes",
+    "quote": "You can always download fresh binary builds of bootable images",
+    "source": "https://github.com/reactos/reactos/blob/aef513f924a967f676dff4e312201b134fb89197/README.md"
+   },
+   "choice-of-file-system": {
+    "value": "yes",
+    "quote": "Starting with 0.4.10, ReactOS can be installed using the BtrFS file system.",
+    "source": "https://github.com/reactos/reactos/blob/aef513f924a967f676dff4e312201b134fb89197/README.md"
+   },
+   "runs-windows-programs": {
+    "value": "partial",
+    "quote": "ReactOS is currently an Alpha quality operating system.",
+    "source": "https://github.com/reactos/reactos/blob/aef513f924a967f676dff4e312201b134fb89197/README.md",
+    "second_check": true
+   },
+   "supports-windows-drivers": {
+    "value": "partial",
+    "quote": "compatible with applications and drivers written for the Microsoft® Windows™ NT family of operating systems",
+    "source": "https://github.com/reactos/reactos/blob/aef513f924a967f676dff4e312201b134fb89197/README.md",
+    "second_check": true
+   },
+   "runs-on-real-pcs": {
+    "value": "partial",
+    "quote": "test ReactOS on a virtual machine or on a computer with no sensitive or critical data!",
+    "source": "https://github.com/reactos/reactos/blob/aef513f924a967f676dff4e312201b134fb89197/README.md",
+    "second_check": true
+   }
+  },
+  "otya128/winevdm": {
+   "runs-16-bit-windows-programs": {
+    "value": "yes",
+    "quote": "16-bit Windows (Windows 1.x, 2.x, 3.0, 3.1, etc.) on 64-bit Windows",
+    "source": "https://github.com/otya128/winevdm/blob/b88d7f8736d77baa5710eb0c35f81b489540c1a0/README.md"
+   },
+   "emulates-x86-processors": {
+    "value": "yes",
+    "quote": "This program contains the following items + CPU Emulator",
+    "source": "https://github.com/otya128/winevdm/blob/b88d7f8736d77baa5710eb0c35f81b489540c1a0/README.md"
+   },
+   "ready-made-downloads": {
+    "value": "yes",
+    "quote": "[Download stable version] [Download latest version (unstable)]",
+    "source": "https://github.com/otya128/winevdm/blob/b88d7f8736d77baa5710eb0c35f81b489540c1a0/README.md"
+   },
+   "can-be-uninstalled": {
+    "value": "yes",
+    "quote": "You can uninstall it by running uninstall.reg.",
+    "source": "https://github.com/otya128/winevdm/blob/b88d7f8736d77baa5710eb0c35f81b489540c1a0/README.md"
+   },
+   "adjustable-settings": {
+    "value": "yes",
+    "quote": "# Configuration See [otvdm.ini] .",
+    "source": "https://github.com/otya128/winevdm/blob/b88d7f8736d77baa5710eb0c35f81b489540c1a0/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "winevdm.exe [--app-name app.exe] command line",
+    "source": "https://github.com/otya128/winevdm/blob/b88d7f8736d77baa5710eb0c35f81b489540c1a0/README.md"
+   },
+   "runs-dos-programs": {
+    "value": "partial",
+    "quote": "DOS emulation is incomplete and it is recommended to use DOSBox",
+    "source": "https://github.com/otya128/winevdm/blob/b88d7f8736d77baa5710eb0c35f81b489540c1a0/README.md",
+    "second_check": true
+   }
+  },
+  "LiberNT/LiberNT": {
+   "needs-no-windows-copy": {
+    "value": "yes",
+    "quote": "LiberNT is a free operating system built on that architecture",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "live-boot-without-installing": {
+    "value": "yes",
+    "quote": "A CD image that runs LiberNT or starts LiberNT Setup",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "installs-to-a-disk": {
+    "value": "yes",
+    "quote": "installs LiberNT on NTFS with the EFI system partition it needs.",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "runs-in-virtual-machines": {
+    "value": "yes",
+    "quote": "Start it in a virtual machine such as **QEMU**, or use the VHD in **VirtualBox**",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "boots-from-usb-drives": {
+    "value": "yes",
+    "quote": "write `LiberNT.img` to a USB drive or an SD card and boot the machine from it.",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "uefi-boot": {
+    "value": "yes",
+    "quote": "Boots on UEFI firmware, with a GOP framebuffer and early display support.",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "internet-networking": {
+    "value": "yes",
+    "quote": "Kernel-mode drivers: buses, storage, file systems, network, input and more",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "modern-storage-drives": {
+    "value": "yes",
+    "quote": "PCIe, PCI, Plug and Play, USB with xHCI, SD/eMMC, and storage and bus drivers.",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "modern-pc-hardware": {
+    "value": "yes",
+    "quote": "LiberNT brings modern hardware and platforms to the NT architecture.",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "works-with-ntfs-drives": {
+    "value": "yes",
+    "quote": "installs LiberNT on NTFS with the EFI system partition it needs.",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "runs-on-arm-processors": {
+    "value": "yes",
+    "quote": "The kernel, HAL and FreeLoader run on amd64, arm64 and riscv64.",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "runs-on-older-processors": {
+    "value": "yes",
+    "quote": "| **i386** | ✓ | ✓ | 32-bit x86 |",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "windows-registry-support": {
+    "value": "yes",
+    "quote": "using each architecture's `Installed` registry flag in either registry view.",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "runs-on-small-boards": {
+    "value": "yes",
+    "quote": "Real boards, including the Raspberry Pi and its RP1 I/O controller.",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "ready-made-downloads": {
+    "value": "yes",
+    "quote": "Choose the setup CD or a preinstalled disk image for your architecture",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "optional-components": {
+    "value": "yes",
+    "quote": "Optional Components recognizes installed Visual C++ runtimes",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "builds-custom-images": {
+    "value": "yes",
+    "quote": "`menuconfig` lets you choose the target, compiler and build type, and switch features on or off.",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "windows-style-kernel-services": {
+    "value": "yes",
+    "quote": "**NT** is the architecture behind every modern version of Windows: its kernel, driver model and system services.",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md"
+   },
+   "runs-on-real-pcs": {
+    "value": "partial",
+    "quote": "pre-releases for testing: run them in a virtual machine or on spare hardware",
+    "source": "https://github.com/LiberNT/LiberNT/blob/1b9ff317855a2fdc93da88457bdc05a2902039e2/README.md",
+    "second_check": true
+   }
+  },
+  "elementary/os": {
+   "runs-in-virtual-machines": {
+    "value": "yes",
+    "quote": "Test it out in a VM, or create an [USB install drive]",
+    "source": "https://github.com/elementary/os/blob/bb03ae11347f53a68c36f01afd10a5a109198bd0/README.md"
+   },
+   "boots-from-usb-drives": {
+    "value": "yes",
+    "quote": "Test it out in a VM, or create an [USB install drive] (>= 8GB)",
+    "source": "https://github.com/elementary/os/blob/bb03ae11347f53a68c36f01afd10a5a109198bd0/README.md"
+   },
+   "installs-to-a-disk": {
+    "value": "yes",
+    "quote": "create an [USB install drive] (>= 8GB)",
+    "source": "https://github.com/elementary/os/blob/bb03ae11347f53a68c36f01afd10a5a109198bd0/README.md"
+   },
+   "builds-custom-images": {
+    "value": "yes",
+    "quote": "Mkosi configurations for building elementary OS images",
+    "source": "https://github.com/elementary/os/blob/bb03ae11347f53a68c36f01afd10a5a109198bd0/README.md"
+   }
+  },
+  "vgrichina/berrry-wine": {
+   "runs-windows-programs": {
+    "value": "yes",
+    "quote": "a **Windows 98 emulator for the browser** that runs the original, unmodified `.exe` files",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "needs-no-windows-copy": {
+    "value": "yes",
+    "quote": "so an app starts from its own files with no Windows image",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "works-on-mobile-devices": {
+    "value": "yes",
+    "quote": "all launch in a tab, on desktop and on a phone.",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "runs-in-virtual-machines": {
+    "value": "yes",
+    "quote": "a Pentium-class kernel (no SSE) that starts in QEMU and in DOSBox-X.",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "emulates-x86-processors": {
+    "value": "yes",
+    "quote": "an x86 interpreter and a reimplementation of the Win32 API are written directly in WebAssembly Text",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "runs-16-bit-windows-programs": {
+    "value": "yes",
+    "quote": "16-bit NE executables load into a segmented arena with selectors and ordinal imports",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "uses-real-windows-libraries": {
+    "value": "yes",
+    "quote": "msvcrt.dll, mfc42u.dll, comctl32.dll, RichEdit and other Win32 libraries load with relocations",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "windows-registry-support": {
+    "value": "yes",
+    "quote": "a WAT handler that implements the API: windows, messages, GDI, files, registry",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "virtual-lan-multiplayer": {
+    "value": "yes",
+    "quote": "a virtual LAN where two browser tabs, or two emulator processes, play Hearts and Liquid War",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "ai-agent-control": {
+    "value": "yes",
+    "quote": "hands the running game to an AI agent on another machine over WebRTC",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "screen-capture": {
+    "value": "yes",
+    "quote": "Start → Record Screen saves the game window as video",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "audio-playback-or-recording": {
+    "value": "yes",
+    "quote": "Sound Recorder with microphone capture, Volume Control",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "bundled-accessories": {
+    "value": "yes",
+    "quote": "**Windows 98 accessories:** Notepad, WordPad, Calculator (standard and scientific), Paint with all 16 tools",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "task-manager": {
+    "value": "yes",
+    "quote": "Volume Control, Task Manager, the WinHelp viewer",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "opens-your-own-files": {
+    "value": "yes",
+    "quote": "Drop a Win32 or Win16 executable, a ZIP, or a CD image onto the desktop.",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "opens-disk-images": {
+    "value": "yes",
+    "quote": "Drop a Win32 or Win16 executable, a ZIP, or a CD image onto the desktop.",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "node test/run.js --exe=test/binaries/entertainment-pack/freecell.exe # any PE",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "diagnostic-tools": {
+    "value": "yes",
+    "quote": "`--trace-api` logs every Win32 call, `--trace-gdi` every drawing primitive",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md"
+   },
+   "sound-output": {
+    "value": "partial",
+    "quote": "The kernel's Sound Blaster 16 and AC'97 drivers work, but the Windows programs' own sound is still silent.",
+    "source": "https://github.com/vgrichina/berrry-wine/blob/1a52b64c4011a479765a060b9d4b1f3703e3a7d6/README.md",
+    "second_check": true
+   }
+  },
+  "segin/w16": {
+   "recreates-windows-3-1": {
+    "value": "yes",
+    "quote": "a clean-room reimplementation of Microsoft's Windows 3.1 operating system environment",
+    "source": "https://github.com/segin/w16/blob/022c4b3633026da982881e4c285153dea95ff86b/README.md"
+   },
+   "runs-on-top-of-dos": {
+    "value": "yes",
+    "quote": "Copy this `w16` to an appropriate DOS system's drive root",
+    "source": "https://github.com/segin/w16/blob/022c4b3633026da982881e4c285153dea95ff86b/README.md"
+   }
+  },
+  "MicaNT-Kernel/MicaNT": {
+   "runs-windows-programs": {
+    "value": "yes",
+    "quote": "designed to execute native 64-bit Windows PE binaries",
+    "source": "https://github.com/MicaNT-Kernel/MicaNT/blob/7d0280665e63d0bbf768581b99e705aed0348489/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "execute native 64-bit Windows PE binaries with **zero telemetry**",
+    "source": "https://github.com/MicaNT-Kernel/MicaNT/blob/7d0280665e63d0bbf768581b99e705aed0348489/README.md"
+   },
+   "low-memory-use": {
+    "value": "yes",
+    "quote": "**sub-32 MB idle memory footprint**",
+    "source": "https://github.com/MicaNT-Kernel/MicaNT/blob/7d0280665e63d0bbf768581b99e705aed0348489/README.md"
+   },
+   "runs-on-arm-processors": {
+    "value": "yes",
+    "quote": "MicaNT is **exclusively 64-bit (`x86_64` and `ARM64`)**",
+    "source": "https://github.com/MicaNT-Kernel/MicaNT/blob/7d0280665e63d0bbf768581b99e705aed0348489/README.md"
+   },
+   "uefi-boot": {
+    "value": "yes",
+    "quote": "Bare-metal UEFI GOP Boot Splash",
+    "source": "https://github.com/MicaNT-Kernel/MicaNT/blob/7d0280665e63d0bbf768581b99e705aed0348489/README.md"
+   },
+   "windows-registry-support": {
+    "value": "yes",
+    "quote": "Configuration Manager handling on-disk and in-memory registry hive cell allocation.",
+    "source": "https://github.com/MicaNT-Kernel/MicaNT/blob/7d0280665e63d0bbf768581b99e705aed0348489/README.md"
+   },
+   "windows-style-kernel-services": {
+    "value": "yes",
+    "quote": "Unified kernel object manager, hierarchical namespace",
+    "source": "https://github.com/MicaNT-Kernel/MicaNT/blob/7d0280665e63d0bbf768581b99e705aed0348489/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "Right: Interactive ConHost Win32 Terminal Desktop.",
+    "source": "https://github.com/MicaNT-Kernel/MicaNT/blob/7d0280665e63d0bbf768581b99e705aed0348489/README.md"
+   },
+   "modern-storage-drives": {
+    "value": "yes",
+    "quote": "NVM Express (NVMe 1.0e–2.0d) controller, multi-namespace flash storage",
+    "source": "https://github.com/MicaNT-Kernel/MicaNT/blob/7d0280665e63d0bbf768581b99e705aed0348489/README.md"
+   },
+   "graphics-card-drivers": {
+    "value": "yes",
+    "quote": "multi-vendor graphics drivers (NVIDIA GeForce/RTX, AMD Radeon, Intel Arc, and PrismX)",
+    "source": "https://github.com/MicaNT-Kernel/MicaNT/blob/7d0280665e63d0bbf768581b99e705aed0348489/README.md"
+   },
+   "wireless-connections": {
+    "value": "yes",
+    "quote": "Windows Bluetooth 5.4 & LE Audio Kernel Port Driver Subsystem",
+    "source": "https://github.com/MicaNT-Kernel/MicaNT/blob/7d0280665e63d0bbf768581b99e705aed0348489/README.md"
+   },
+   "internet-networking": {
+    "value": "yes",
+    "quote": "Sovereign TCP/IP, NDIS miniport driver abstraction, and Winsock2 sockets",
+    "source": "https://github.com/MicaNT-Kernel/MicaNT/blob/7d0280665e63d0bbf768581b99e705aed0348489/README.md"
+   },
+   "sound-output": {
+    "value": "yes",
+    "quote": "Multi-stream PCM software audio mixer and low-latency frequency synthesizer.",
+    "source": "https://github.com/MicaNT-Kernel/MicaNT/blob/7d0280665e63d0bbf768581b99e705aed0348489/README.md"
+   },
+   "user-security-controls": {
+    "value": "yes",
+    "quote": "Local Security Authority (LSASS), Security Account Manager (SAM), and PBKDF2/SHA-256 authentication.",
+    "source": "https://github.com/MicaNT-Kernel/MicaNT/blob/7d0280665e63d0bbf768581b99e705aed0348489/README.md"
+   },
+   "runs-16-bit-windows-programs": {
+    "value": "no",
+    "quote": "discarding 16-bit real-mode shims, WOW16, and obsolete legacy hooks",
+    "source": "https://github.com/MicaNT-Kernel/MicaNT/blob/7d0280665e63d0bbf768581b99e705aed0348489/README.md",
+    "second_check": true
+   }
+  },
+  "admissble/Rustows": {
+   "file-manager": {
+    "value": "yes",
+    "quote": "Browse and manage files with a replacement desktop shell.",
+    "source": "https://github.com/admissble/Rustows/blob/798e92bcd15bfc8fe9001506079bdbea0be66732/README.md"
+   },
+   "replacement-taskbar": {
+    "value": "yes",
+    "quote": "Replace the taskbar and adjust its look, including transparency.",
+    "source": "https://github.com/admissble/Rustows/blob/798e92bcd15bfc8fe9001506079bdbea0be66732/README.md"
+   },
+   "task-manager": {
+    "value": "yes",
+    "quote": "Manage processes with grouping and memory-focused improvements.",
+    "source": "https://github.com/admissble/Rustows/blob/798e92bcd15bfc8fe9001506079bdbea0be66732/README.md"
+   },
+   "disk-space-analyzer": {
+    "value": "yes",
+    "quote": "See where your disk space goes.",
+    "source": "https://github.com/admissble/Rustows/blob/798e92bcd15bfc8fe9001506079bdbea0be66732/README.md"
+   },
+   "works-with-ntfs-drives": {
+    "value": "yes",
+    "quote": "Search files on NTFS drives.",
+    "source": "https://github.com/admissble/Rustows/blob/798e92bcd15bfc8fe9001506079bdbea0be66732/README.md"
+   },
+   "optional-components": {
+    "value": "yes",
+    "quote": "The custom installer lets you choose each component.",
+    "source": "https://github.com/admissble/Rustows/blob/798e92bcd15bfc8fe9001506079bdbea0be66732/README.md"
+   },
+   "removes-windows-bloat": {
+    "value": "yes",
+    "quote": "`debloat` changes selected Windows settings and services; `purge` removes bundled apps.",
+    "source": "https://github.com/admissble/Rustows/blob/798e92bcd15bfc8fe9001506079bdbea0be66732/README.md"
+   },
+   "bundled-accessories": {
+    "value": "yes",
+    "quote": "Edit text in a focused, lightweight app.",
+    "source": "https://github.com/admissble/Rustows/blob/798e92bcd15bfc8fe9001506079bdbea0be66732/README.md"
+   },
+   "adjustable-settings": {
+    "value": "yes",
+    "quote": "Access common Windows settings.",
+    "source": "https://github.com/admissble/Rustows/blob/798e92bcd15bfc8fe9001506079bdbea0be66732/README.md"
+   },
+   "ready-made-downloads": {
+    "value": "yes",
+    "quote": "Download the latest installer from [Releases]",
+    "source": "https://github.com/admissble/Rustows/blob/798e92bcd15bfc8fe9001506079bdbea0be66732/README.md"
+   },
+   "low-memory-use": {
+    "value": "yes",
+    "quote": "the seven WinRust Plus processes shown use **27.1 MB combined**",
+    "source": "https://github.com/admissble/Rustows/blob/798e92bcd15bfc8fe9001506079bdbea0be66732/README.md"
+   }
+  },
+  "MullionOS/mullion": {
+   "runs-16-bit-windows-programs": {
+    "value": "yes",
+    "quote": "Unmodified NE executables run natively.",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "recreates-windows-3-1": {
+    "value": "yes",
+    "quote": "The Windows 3.1 environment, rebuilt from scratch on a modern 64-bit kernel.",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "needs-no-windows-copy": {
+    "value": "yes",
+    "quote": "Every program, icon, cursor and font that ships with Mullion was written or drawn for this project.",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "live-boot-without-installing": {
+    "value": "yes",
+    "quote": "The **live image**: boot it, try it, change nothing.",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "runs-on-real-pcs": {
+    "value": "yes",
+    "quote": "It has been run on real hardware - Sandy Bridge and Skylake notebooks",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "runs-in-virtual-machines": {
+    "value": "yes",
+    "quote": "Mullion targets PCs from **2011 (Sandy Bridge) to the present**, and runs in virtual machines.",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "boots-from-usb-drives": {
+    "value": "yes",
+    "quote": "write either image to a USB stick",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "uefi-boot": {
+    "value": "yes",
+    "quote": "Both BIOS and UEFI are supported; Secure Boot must be off.",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "internet-networking": {
+    "value": "yes",
+    "quote": "Ethernet and Intel Wi-Fi (WPA2), DHCP, DNS, TCP",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "sound-output": {
+    "value": "yes",
+    "quote": "**Sound** on AC'97 and Intel HD Audio, mixed for Windows and DOS programs",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "modern-storage-drives": {
+    "value": "yes",
+    "quote": "AHCI, NVMe, ATA and USB sticks",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "works-with-exfat-drives": {
+    "value": "yes",
+    "quote": "FAT32 and exFAT read and write",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "**Mullion collects no telemetry, ever.**",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "safe-automatic-updates": {
+    "value": "yes",
+    "quote": "A release that does not reach the desktop is never confirmed, and the previous system boots again by itself.",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "runs-dos-programs": {
+    "value": "yes",
+    "quote": "**32-bit DOS games run natively**: Mullion is its own DOS/4GW",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "ready-made-downloads": {
+    "value": "yes",
+    "quote": "Both are attached to every release on [GitHub Releases]",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "file-manager": {
+    "value": "yes",
+    "quote": "a File Manager with a directory tree, drag and drop, copy, move, rename, search",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "opens-disk-images": {
+    "value": "yes",
+    "quote": "Floppy and CD images mount as drives.",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "sharp-display-scaling": {
+    "value": "yes",
+    "quote": "**Integer scaling** on modern panels, so a 1993 pixel becomes a crisp square block",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "bundled-accessories": {
+    "value": "yes",
+    "quote": "Notepad, Write, Paintbrush, Calculator, Clock, Cardfile",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "opens-old-windows-documents": {
+    "value": "yes",
+    "quote": "Write, reading and writing the .WRI format",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "printing": {
+    "value": "yes",
+    "quote": "**Printing** to a PDF file or to a network printer over IPP",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "adjustable-settings": {
+    "value": "yes",
+    "quote": "Control Panel with its applets.",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "diagnostic-tools": {
+    "value": "yes",
+    "quote": "runs more than fifty built-in checks",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md"
+   },
+   "graphics-card-drivers": {
+    "value": "partial",
+    "quote": "broader GPU, network and touchpad support are on the roadmap.",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md",
+    "second_check": true
+   },
+   "works-with-ntfs-drives": {
+    "value": "partial",
+    "quote": "NTFS read-only",
+    "source": "https://github.com/MullionOS/mullion/blob/99a85866e0fdd6d6e89fed6d356e59356d45d150/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

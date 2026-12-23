@@ -1,0 +1,2056 @@
+{
+ "software": "Otter.ai",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "records-without-a-bot",
+   "name": "Records without a bot",
+   "group": "Meeting capture"
+  },
+  {
+   "id": "transcribes-meetings",
+   "name": "Transcribes meetings",
+   "group": "Transcription"
+  },
+  {
+   "id": "live-transcription",
+   "name": "Live transcription",
+   "group": "Transcription"
+  },
+  {
+   "id": "speaker-identification",
+   "name": "Speaker identification",
+   "group": "Speakers"
+  },
+  {
+   "id": "ai-summaries",
+   "name": "AI summaries",
+   "group": "Summaries and AI"
+  },
+  {
+   "id": "imports-audio-files",
+   "name": "Imports audio files",
+   "group": "Meeting capture"
+  },
+  {
+   "id": "on-device-transcription",
+   "name": "On-device transcription",
+   "group": "Privacy and hosting"
+  },
+  {
+   "id": "captures-system-audio",
+   "name": "Captures system audio",
+   "group": "Meeting capture"
+  },
+  {
+   "id": "works-with-any-meeting-app",
+   "name": "Works with any meeting app",
+   "group": "Meeting capture"
+  },
+  {
+   "id": "auto-detects-meetings",
+   "name": "Auto-detects meetings",
+   "group": "Meeting capture"
+  },
+  {
+   "id": "calendar-connection",
+   "name": "Calendar connection",
+   "group": "Organizing and sharing"
+  },
+  {
+   "id": "names-speakers-automatically",
+   "name": "Names speakers automatically",
+   "group": "Speakers"
+  },
+  {
+   "id": "remembers-speaker-voices",
+   "name": "Remembers speaker voices",
+   "group": "Speakers"
+  },
+  {
+   "id": "asks-across-all-meetings",
+   "name": "Asks across all meetings",
+   "group": "Summaries and AI"
+  },
+  {
+   "id": "chats-with-one-transcript",
+   "name": "Chats with one transcript",
+   "group": "Summaries and AI"
+  },
+  {
+   "id": "searches-past-meetings",
+   "name": "Searches past meetings",
+   "group": "Organizing and sharing"
+  },
+  {
+   "id": "summary-templates",
+   "name": "Summary templates",
+   "group": "Summaries and AI"
+  },
+  {
+   "id": "extracts-action-items",
+   "name": "Extracts action items",
+   "group": "Summaries and AI"
+  },
+  {
+   "id": "includes-your-own-notes",
+   "name": "Includes your own notes",
+   "group": "Summaries and AI"
+  },
+  {
+   "id": "exports-documents",
+   "name": "Exports documents",
+   "group": "Organizing and sharing"
+  },
+  {
+   "id": "exports-subtitle-files",
+   "name": "Exports subtitle files",
+   "group": "Organizing and sharing"
+  },
+  {
+   "id": "share-links",
+   "name": "Share links",
+   "group": "Organizing and sharing"
+  },
+  {
+   "id": "transcribes-many-languages",
+   "name": "Transcribes many languages",
+   "group": "Transcription"
+  },
+  {
+   "id": "detects-spoken-language",
+   "name": "Detects spoken language",
+   "group": "Transcription"
+  },
+  {
+   "id": "custom-vocabulary",
+   "name": "Custom vocabulary",
+   "group": "Transcription"
+  },
+  {
+   "id": "editable-transcripts",
+   "name": "Editable transcripts",
+   "group": "Transcription"
+  },
+  {
+   "id": "synced-audio-playback",
+   "name": "Synced audio playback",
+   "group": "Transcription"
+  },
+  {
+   "id": "stores-data-locally",
+   "name": "Stores data locally",
+   "group": "Privacy and hosting"
+  },
+  {
+   "id": "works-offline",
+   "name": "Works offline",
+   "group": "Privacy and hosting"
+  },
+  {
+   "id": "no-account-needed",
+   "name": "No account needed",
+   "group": "Privacy and hosting"
+  },
+  {
+   "id": "self-hosted",
+   "name": "Self-hosted",
+   "group": "Privacy and hosting"
+  },
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Apps and platforms"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Apps and platforms"
+  },
+  {
+   "id": "web-or-mobile-access",
+   "name": "Web or mobile access",
+   "group": "Apps and platforms"
+  },
+  {
+   "id": "choice-of-ai-provider",
+   "name": "Choice of AI provider",
+   "group": "Models and hardware"
+  },
+  {
+   "id": "local-language-models",
+   "name": "Local language models",
+   "group": "Models and hardware"
+  },
+  {
+   "id": "openai-compatible-endpoints",
+   "name": "OpenAI-compatible endpoints",
+   "group": "Models and hardware"
+  },
+  {
+   "id": "choice-of-transcription-models",
+   "name": "Choice of transcription models",
+   "group": "Models and hardware"
+  },
+  {
+   "id": "picks-models-for-your-hardware",
+   "name": "Picks models for your hardware",
+   "group": "Models and hardware"
+  },
+  {
+   "id": "gpu-acceleration",
+   "name": "GPU acceleration",
+   "group": "Models and hardware"
+  },
+  {
+   "id": "runs-without-a-gpu",
+   "name": "Runs without a GPU",
+   "group": "Models and hardware"
+  },
+  {
+   "id": "custom-ai-prompts",
+   "name": "Custom AI prompts",
+   "group": "Summaries and AI"
+  },
+  {
+   "id": "choice-of-summary-language",
+   "name": "Choice of summary language",
+   "group": "Summaries and AI"
+  },
+  {
+   "id": "folders-or-tags",
+   "name": "Folders or tags",
+   "group": "Organizing and sharing"
+  },
+  {
+   "id": "mcp-server",
+   "name": "MCP server",
+   "group": "Apps and platforms"
+  },
+  {
+   "id": "api-access",
+   "name": "API access",
+   "group": "Apps and platforms"
+  },
+  {
+   "id": "sends-notes-to-other-apps",
+   "name": "Sends notes to other apps",
+   "group": "Apps and platforms"
+  },
+  {
+   "id": "team-administration",
+   "name": "Team administration",
+   "group": "Privacy and hosting"
+  },
+  {
+   "id": "no-telemetry",
+   "name": "No telemetry",
+   "group": "Privacy and hosting"
+  },
+  {
+   "id": "recording-controls",
+   "name": "Recording controls",
+   "group": "Meeting capture"
+  },
+  {
+   "id": "audio-cleanup",
+   "name": "Audio cleanup",
+   "group": "Meeting capture"
+  },
+  {
+   "id": "saves-audio-files",
+   "name": "Saves audio files",
+   "group": "Meeting capture"
+  },
+  {
+   "id": "bot-can-join-calls",
+   "name": "Bot can join calls",
+   "group": "Meeting capture"
+  },
+  {
+   "id": "screen-recording",
+   "name": "Screen recording",
+   "group": "Meeting capture"
+  },
+  {
+   "id": "live-meeting-assistant",
+   "name": "Live meeting assistant",
+   "group": "Summaries and AI"
+  },
+  {
+   "id": "hidden-from-screen-shares",
+   "name": "Hidden from screen shares",
+   "group": "Apps and platforms"
+  },
+  {
+   "id": "voice-dictation",
+   "name": "Voice dictation",
+   "group": "Transcription"
+  },
+  {
+   "id": "translated-interface",
+   "name": "Translated interface",
+   "group": "Apps and platforms"
+  },
+  {
+   "id": "dark-mode",
+   "name": "Dark mode",
+   "group": "Apps and platforms"
+  },
+  {
+   "id": "troubleshooting-aids",
+   "name": "Troubleshooting aids",
+   "group": "Apps and platforms"
+  }
+ ],
+ "answers": {
+  "Zackriya-Solutions/meetily": {
+   "transcribes-meetings": {
+    "value": "yes",
+    "quote": "captures, transcribes, and summarizes meetings entirely on your infrastructure",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "live-transcription": {
+    "value": "yes",
+    "quote": "Get a live transcript of your meeting as it happens.",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "speaker-identification": {
+    "value": "yes",
+    "quote": "Who said what, on your device, live and on imported audio",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "ai-summaries": {
+    "value": "yes",
+    "quote": "Generate summaries of your meetings using powerful language models.",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "on-device-transcription": {
+    "value": "yes",
+    "quote": "Transcribe meetings entirely on your device using **Whisper** or **Parakeet** models.",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "captures-system-audio": {
+    "value": "yes",
+    "quote": "Capture microphone and system audio simultaneously",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "works-with-any-meeting-app": {
+    "value": "yes",
+    "quote": "Works offline and supports multiple meeting platforms.",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "auto-detects-meetings": {
+    "value": "yes",
+    "quote": "Automatic meeting detection and joining",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "summary-templates": {
+    "value": "yes",
+    "quote": "Pro adds speaker identification (who said what), custom summary templates, PDF/DOCX export",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "exports-documents": {
+    "value": "yes",
+    "quote": "PDF, DOCX, and Markdown exports with formatting",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "Transcription models, recordings, and transcripts are stored locally.",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Works offline and supports multiple meeting platforms.",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Self-host and modify for your specific needs.",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Installers for Windows, macOS (Apple Silicon) and Linux",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Meetily is a single, self-contained application built with [Tauri]",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "choice-of-ai-provider": {
+    "value": "yes",
+    "quote": "Choose from Ollama (local), Claude, Groq, OpenRouter, or use your own OpenAI-compatible endpoint.",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "local-language-models": {
+    "value": "yes",
+    "quote": "generates summaries with a local model by default",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "Use your own OpenAI-compatible endpoint for AI summaries.",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "choice-of-transcription-models": {
+    "value": "yes",
+    "quote": "re-transcribe any recorded meeting with a different model or language",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Metal and CoreML are enabled automatically.",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "The `.deb` and AppImage use OpenBLAS (CPU acceleration).",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "AI assistant integrations (MCP, CLI, webhooks)",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "api-access": {
+    "value": "yes",
+    "quote": "users who need speaker identification, API, MCP and other integrations",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "sends-notes-to-other-apps": {
+    "value": "yes",
+    "quote": "Pro adds speaker identification (who said what), custom summary templates, PDF/DOCX export, and MCP, CLI and webhook integrations.",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "audio-cleanup": {
+    "value": "yes",
+    "quote": "with intelligent ducking and clipping prevention",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "saves-audio-files": {
+    "value": "yes",
+    "quote": "Transcription models, recordings, and transcripts are stored locally.",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md"
+   },
+   "imports-audio-files": {
+    "value": "partial",
+    "quote": "Import & Enhance `Beta` Import existing audio files to generate transcripts",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md",
+    "second_check": true
+   },
+   "calendar-connection": {
+    "value": "no",
+    "quote": "Seamless integration with your calendar *(Coming Soon)*",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md",
+    "second_check": true
+   },
+   "asks-across-all-meetings": {
+    "value": "no",
+    "quote": "AI-powered meeting insights and queries *(Coming Soon)*",
+    "source": "https://github.com/Zackriya-Solutions/meetily/blob/82e72c28362254831c2bdf3bf6f4af3111196ba8/README.md",
+    "second_check": true
+   }
+  },
+  "fastrepl/anarlog": {
+   "records-without-a-bot": {
+    "value": "yes",
+    "quote": "It takes notes in your meetings without sending a bot to join the call",
+    "source": "https://github.com/fastrepl/anarlog/blob/4f78cf83810dbf1e0696cdf1bac019ed459d214b/README.md"
+   },
+   "transcribes-meetings": {
+    "value": "yes",
+    "quote": "it listens to your device audio, can transcribe on your machine",
+    "source": "https://github.com/fastrepl/anarlog/blob/4f78cf83810dbf1e0696cdf1bac019ed459d214b/README.md"
+   },
+   "on-device-transcription": {
+    "value": "yes",
+    "quote": "Built-in Whisper models also transcribe on your device on Apple Silicon, Windows, and Linux",
+    "source": "https://github.com/fastrepl/anarlog/blob/4f78cf83810dbf1e0696cdf1bac019ed459d214b/README.md"
+   },
+   "captures-system-audio": {
+    "value": "yes",
+    "quote": "it listens to your device audio",
+    "source": "https://github.com/fastrepl/anarlog/blob/4f78cf83810dbf1e0696cdf1bac019ed459d214b/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "keeps your notes in a local SQLite database",
+    "source": "https://github.com/fastrepl/anarlog/blob/4f78cf83810dbf1e0696cdf1bac019ed459d214b/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "The [desktop installation guide] covers each option in more detail.",
+    "source": "https://github.com/fastrepl/anarlog/blob/4f78cf83810dbf1e0696cdf1bac019ed459d214b/README.md"
+   },
+   "choice-of-transcription-models": {
+    "value": "yes",
+    "quote": "use a local transcription server or a provider you choose",
+    "source": "https://github.com/fastrepl/anarlog/blob/4f78cf83810dbf1e0696cdf1bac019ed459d214b/README.md"
+   },
+   "runs-on-linux": {
+    "value": "partial",
+    "quote": "On Linux (beta), copy the commands for [Debian and Ubuntu]",
+    "source": "https://github.com/fastrepl/anarlog/blob/4f78cf83810dbf1e0696cdf1bac019ed459d214b/README.md",
+    "second_check": true
+   }
+  },
+  "FrigadeHQ/yogurt": {
+   "records-without-a-bot": {
+    "value": "yes",
+    "quote": "No bot joins the call, so let the other people on the call know you’re recording.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "transcribes-meetings": {
+    "value": "yes",
+    "quote": "then transcribes and summarizes on your Mac, Windows or Linux computer",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "live-transcription": {
+    "value": "yes",
+    "quote": "Yogurt records calls and turns speech into text as you talk.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "speaker-identification": {
+    "value": "yes",
+    "quote": "Yogurt tells people apart by their voices after the meeting (speaker diarization)",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "ai-summaries": {
+    "value": "yes",
+    "quote": "Yogurt writes up the conversation and any notes you add.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "imports-audio-files": {
+    "value": "yes",
+    "quote": "Use **Upload a file** to add an MP3, M4A or WAV recording.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "on-device-transcription": {
+    "value": "yes",
+    "quote": "Yogurt transcribes it on your computer and writes notes",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "captures-system-audio": {
+    "value": "yes",
+    "quote": "Yogurt captures your microphone and system audio",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "works-with-any-meeting-app": {
+    "value": "yes",
+    "quote": "You can record calls in any app because Yogurt captures your microphone and system audio.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "auto-detects-meetings": {
+    "value": "yes",
+    "quote": "Yogurt offers to record when a supported call starts.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "calendar-connection": {
+    "value": "yes",
+    "quote": "On Mac, allow Calendar access in Settings. Yogurt reads the calendars already on your computer",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "names-speakers-automatically": {
+    "value": "yes",
+    "quote": "Yogurt names speakers from Zoom, Teams and Meet on Mac, Windows and Linux.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "asks-across-all-meetings": {
+    "value": "yes",
+    "quote": "Use **Ask** to ask about one meeting, a folder, or all your meetings at once",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "chats-with-one-transcript": {
+    "value": "yes",
+    "quote": "Use **Ask** to ask about one meeting, a folder, or all your meetings at once",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "searches-past-meetings": {
+    "value": "yes",
+    "quote": "You can find meetings by folder, title, notes or transcript.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "includes-your-own-notes": {
+    "value": "yes",
+    "quote": "Yogurt writes up the conversation and any notes you add.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "exports-documents": {
+    "value": "yes",
+    "quote": "You can copy notes or transcripts, or save both as Markdown.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "share-links": {
+    "value": "yes",
+    "quote": "The one thing that can reach us is a share link you choose to create.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "transcribes-many-languages": {
+    "value": "yes",
+    "quote": "Pick any of 99 languages for meetings held in one",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "detects-spoken-language": {
+    "value": "yes",
+    "quote": "It starts on **Auto**, which hears the language for you",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "custom-vocabulary": {
+    "value": "yes",
+    "quote": "You can add names and words to a custom vocabulary so they're spelled right.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "Your audio, transcripts and AI processing stay on your computer.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "After a one-time download of the AI models, transcription and summaries run locally",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "no-account-needed": {
+    "value": "yes",
+    "quote": "You can use Yogurt without an account.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Yogurt is free for [Mac] , [Windows] and [Linux]",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "The app uses Electron and needs no account.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "local-language-models": {
+    "value": "yes",
+    "quote": "A local open-weight model runs through llama.cpp.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "picks-models-for-your-hardware": {
+    "value": "yes",
+    "quote": "Yogurt checks your computer during setup and picks the best transcription and notes models",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "You don’t need a graphics card: without one, Yogurt runs on the processor.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "choice-of-summary-language": {
+    "value": "yes",
+    "quote": "Summaries follow the meeting’s main language, or the one you pick",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "folders-or-tags": {
+    "value": "yes",
+    "quote": "You can find meetings by folder, title, notes or transcript.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "**Local MCP server.** When you turn this on, apps on your computer can read your notes",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "It goes online to download models and check for updates, and when you choose to share a note.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "recording-controls": {
+    "value": "yes",
+    "quote": "recording starts only when you choose to",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "saves-audio-files": {
+    "value": "yes",
+    "quote": "Audio is saved by default, and you can turn this off for future meetings",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "voice-dictation": {
+    "value": "yes",
+    "quote": "Press a shortcut, talk, then press again. Yogurt will type your words in any app.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "Settings also offers 32 app languages.",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md"
+   },
+   "remembers-speaker-voices": {
+    "value": "no",
+    "quote": "voices aren’t kept after the meeting",
+    "source": "https://github.com/FrigadeHQ/yogurt/blob/c5d0f77335c751e9ed55f93ce5dea1d4c781dc24/README.md",
+    "second_check": true
+   }
+  },
+  "murtaza-nasir/speakr": {
+   "speaker-identification": {
+    "value": "yes",
+    "quote": "**Speaker diarization** - automatic who-said-what labeling, with the connectors that return speaker labels",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "ai-summaries": {
+    "value": "yes",
+    "quote": "**Summaries** - generated automatically, with prompts you can fully customize per recording, tag, or folder",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "imports-audio-files": {
+    "value": "yes",
+    "quote": "or drag and drop existing files.",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "captures-system-audio": {
+    "value": "yes",
+    "quote": "record from your microphone, your computer's system or browser-tab audio, or both mixed together",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "remembers-speaker-voices": {
+    "value": "yes",
+    "quote": "**Voice profiles** - recognize the same person across different recordings via voice embeddings",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "asks-across-all-meetings": {
+    "value": "yes",
+    "quote": "semantic search and natural-language chat across your entire library at once.",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "chats-with-one-transcript": {
+    "value": "yes",
+    "quote": "ask questions about a single recording in a floating, dockable panel",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "searches-past-meetings": {
+    "value": "yes",
+    "quote": "semantic search and natural-language chat across your entire library at once.",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "summary-templates": {
+    "value": "yes",
+    "quote": "with prompts you can fully customize per recording, tag, or folder (including reusable prompt variables).",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "extracts-action-items": {
+    "value": "yes",
+    "quote": "**Event extraction** - surface action items and calendar-worthy events from a transcript.",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "exports-subtitle-files": {
+    "value": "yes",
+    "quote": "Create SRT subtitle templates from your audio recordings for podcasts or video content",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "share-links": {
+    "value": "yes",
+    "quote": "**Granular internal sharing** (view / edit / reshare) and admin-controlled, secure **share links**.",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "transcribes-many-languages": {
+    "value": "yes",
+    "quote": "automatic language detection plus the full Whisper language list (about one hundred languages)",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "detects-spoken-language": {
+    "value": "yes",
+    "quote": "**Language support** - automatic language detection plus the full Whisper language list",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "custom-vocabulary": {
+    "value": "yes",
+    "quote": "bias the transcriber toward names, jargon, and acronyms it would otherwise mishear",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "synced-audio-playback": {
+    "value": "yes",
+    "quote": "**Synced playback** - click any line to jump to that moment, follow-along highlighting during playback",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "it runs on your own infrastructure, so your recordings remain under your control.",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "web-or-mobile-access": {
+    "value": "yes",
+    "quote": "Speakr is also an installable Progressive Web App - mobile-first, with a phone share-target",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "choice-of-ai-provider": {
+    "value": "yes",
+    "quote": "For summaries, titles, and chat (OpenRouter or OpenAI; not needed for a local server without authentication)",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "local-language-models": {
+    "value": "yes",
+    "quote": "not needed for a local server without authentication",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "VibeVoice, or any OpenAI-compatible ASR webservice.",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "choice-of-transcription-models": {
+    "value": "yes",
+    "quote": "**Bring your own engine** - self-hosted WhisperX (recommended; it is what enables the speaker features below), OpenAI, Azure OpenAI",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "custom-ai-prompts": {
+    "value": "yes",
+    "quote": "generated automatically, with prompts you can fully customize per recording, tag, or folder",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "folders-or-tags": {
+    "value": "yes",
+    "quote": "**Folders with subfolders and bulk operations** to keep a large library tidy.",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "api-access": {
+    "value": "yes",
+    "quote": "**REST API v1** with a Swagger UI, for automation tools (n8n, Zapier, Make) and dashboards.",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "sends-notes-to-other-apps": {
+    "value": "yes",
+    "quote": "**Signed webhooks** - HMAC-signed, SSRF-guarded, retrying outbound notifications on recording lifecycle events.",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "team-administration": {
+    "value": "yes",
+    "quote": "**Multi-user** with **Single Sign-On** against any OIDC provider",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "a UI translated into eight languages.",
+    "source": "https://github.com/murtaza-nasir/speakr/blob/2b6ac05b1ea0f74d50b446b4838b60cfb1ea8358/README.md"
+   }
+  },
+  "Natively-AI-assistant/natively-cluely-ai-assistant": {
+   "records-without-a-bot": {
+    "value": "yes",
+    "quote": "so no bot joins Zoom, Google Meet or Teams and nobody sees an extra participant.",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "transcribes-meetings": {
+    "value": "yes",
+    "quote": "While you talk it writes a live transcript; when the call ends it writes the notes.",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "live-transcription": {
+    "value": "yes",
+    "quote": "Real-time transcription as the meeting happens",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "speaker-identification": {
+    "value": "yes",
+    "quote": "you and the other side are always kept apart, and names are read from the Zoom and Teams desktop apps",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "ai-summaries": {
+    "value": "yes",
+    "quote": "a summary, decisions and action items, split into yours and theirs.",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "on-device-transcription": {
+    "value": "yes",
+    "quote": "it can run entirely on your own computer with Ollama and on-device speech recognition.",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "captures-system-audio": {
+    "value": "yes",
+    "quote": "It records the call from your own computer (your microphone and the meeting's sound)",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "works-with-any-meeting-app": {
+    "value": "yes",
+    "quote": "It records the call from your own computer (your microphone and the meeting's sound), so no bot joins",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "calendar-connection": {
+    "value": "yes",
+    "quote": "**Meetings named from your calendar:** Google Calendar, Outlook, Apple Calendar on Mac, or any calendar link.",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "names-speakers-automatically": {
+    "value": "yes",
+    "quote": "names are read from the Zoom and Teams desktop apps and from Google Meet.",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "asks-across-all-meetings": {
+    "value": "yes",
+    "quote": "ask questions across past meetings, export to Markdown, PDF, HTML, text or JSON",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "searches-past-meetings": {
+    "value": "yes",
+    "quote": "**Every meeting kept and searchable on your computer:**",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "summary-templates": {
+    "value": "yes",
+    "quote": "general notes are free; 29 templates (sales calls, 1:1s, standups, lectures, interviews and more) come with Pro.",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "extracts-action-items": {
+    "value": "yes",
+    "quote": "a summary, decisions and action items, split into yours and theirs.",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "includes-your-own-notes": {
+    "value": "yes",
+    "quote": "Type your own notes in the notepad during the call and they are worked into the result.",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "exports-documents": {
+    "value": "yes",
+    "quote": "export to Markdown, PDF, HTML, text or JSON, or share the notes as a link.",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "share-links": {
+    "value": "yes",
+    "quote": "export to Markdown, PDF, HTML, text or JSON, or share the notes as a link.",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "Either way your meetings and notes are stored on your device",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "no-account-needed": {
+    "value": "yes",
+    "quote": "a 30-minute free trial starts with your first meeting, no API keys needed",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "**Natively is a desktop AI interview assistant",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "choice-of-ai-provider": {
+    "value": "yes",
+    "quote": "Switch to your own keys or local models whenever you like.",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "local-language-models": {
+    "value": "yes",
+    "quote": "Your own API keys, or local models with Ollama",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "sends-notes-to-other-apps": {
+    "value": "yes",
+    "quote": "**Send notes where you work:** Gmail, Slack, Notion, HubSpot, Salesforce, Attio, Pipedrive, Affinity, Zapier and webhooks (Pro).",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "live-meeting-assistant": {
+    "value": "yes",
+    "quote": "Instant generation of what to say next",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   },
+   "hidden-from-screen-shares": {
+    "value": "yes",
+    "quote": "**Invisible in screen shares and recordings.** Every Natively window is marked private",
+    "source": "https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/blob/fefa9fcdd35d3e6eb5cc5269a46784d6e5ae4f13/README.md"
+   }
+  },
+  "rishikanthc/Scriberr": {
+   "speaker-identification": {
+    "value": "yes",
+    "quote": "Scriberr automatically detects different speakers (Diarization) and labels exactly who said what.",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "ai-summaries": {
+    "value": "yes",
+    "quote": "You can generate summaries, ask questions, or have a full conversation with your transcripts",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "on-device-transcription": {
+    "value": "yes",
+    "quote": "Scriberr allows you to transcribe audio and video locally on your machine",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "chats-with-one-transcript": {
+    "value": "yes",
+    "quote": "have a full conversation with your transcripts right inside the app.",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "synced-audio-playback": {
+    "value": "yes",
+    "quote": "Transcript reader with playback follow‑along and seek‑from‑text.",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "ensuring no data is ever sent to a third-party cloud provider.",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "open-source, and completely offline audio transcription application",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "designed for self-hosters who value privacy and performance.",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Install with Homebrew (macOS & Linux)",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "web-or-mobile-access": {
+    "value": "yes",
+    "quote": "Scriberr supports PWA (Progressive Web App) installation, giving you a native app experience",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "choice-of-ai-provider": {
+    "value": "yes",
+    "quote": "Connect seamlessly with Ollama or OpenAI API compatible providers.",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "local-language-models": {
+    "value": "yes",
+    "quote": "Chat with your transcripts using local LLMs or OpenAI.",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "Connect seamlessly with Ollama or OpenAI API compatible providers.",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "choice-of-transcription-models": {
+    "value": "yes",
+    "quote": "such as **NVIDIA Parakeet**, and **Canary**) or the older more popular **Whisper** models",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "this configuration enables hardware acceleration for significantly faster transcription.",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "Use this configuration for running Scriberr on any machine without a dedicated NVIDIA GPU.",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "api-access": {
+    "value": "yes",
+    "quote": "With extensive APIs and Folder Watcher that automatically processes new files in a folder",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "dark-mode": {
+    "value": "yes",
+    "quote": "Homepage in Dark Mode.",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   },
+   "troubleshooting-aids": {
+    "value": "yes",
+    "quote": "If you see an \"out of memory (14)\" error from SQLite",
+    "source": "https://github.com/rishikanthc/Scriberr/blob/a353078fd96b8aca4002681813524b7397c90df1/README.md"
+   }
+  },
+  "pasrom/meeting-transcriber": {
+   "transcribes-meetings": {
+    "value": "yes",
+    "quote": "Records Teams, Zoom, and Webex calls, transcribes them on-device with Whisper / Parakeet",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "live-transcription": {
+    "value": "yes",
+    "quote": "optionally writes the live captions of a recording to a JSON Lines file as they appear",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "speaker-identification": {
+    "value": "yes",
+    "quote": "App and mic tracks diarized separately for clean speaker separation without echo interference",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "ai-summaries": {
+    "value": "yes",
+    "quote": "**AI meeting notes generation** — Structured Markdown via",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "imports-audio-files": {
+    "value": "yes",
+    "quote": "Supports WAV, MP3, M4A, MP4, FLAC, plus the phone and messenger voice formats",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "on-device-transcription": {
+    "value": "yes",
+    "quote": "transcribes them on-device with Whisper / Parakeet",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "captures-system-audio": {
+    "value": "yes",
+    "quote": "App audio capture (the meeting app's own audio)",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "auto-detects-meetings": {
+    "value": "yes",
+    "quote": "**Automatic meeting detection** — Recognizes Teams, Zoom, and Webex meetings",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "names-speakers-automatically": {
+    "value": "yes",
+    "quote": "Voice embeddings stored across meetings, matched via cosine similarity",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "remembers-speaker-voices": {
+    "value": "yes",
+    "quote": "Voice embeddings stored across meetings, matched via cosine similarity",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "summary-templates": {
+    "value": "yes",
+    "quote": "**Meeting notes templates** — Named prompts as Markdown files",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "extracts-action-items": {
+    "value": "yes",
+    "quote": "Markdown Meeting Notes Summary · Decisions · Tasks · Transcript",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "transcribes-many-languages": {
+    "value": "yes",
+    "quote": "99+ languages, ~1 GB model",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "custom-vocabulary": {
+    "value": "yes",
+    "quote": "One shared vocabulary file boosts recognition of names/jargon on Parakeet",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "runs the entire pipeline (recording, transcription, speaker diarization, summarization) on your Mac",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "| Works offline | No | **Yes** |",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "no-account-needed": {
+    "value": "yes",
+    "quote": "No account, no upload, no monthly bill.",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "The app lives in your menu bar",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "choice-of-ai-provider": {
+    "value": "yes",
+    "quote": "**Claude · Ollama · LM Studio · any OpenAI API**",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "local-language-models": {
+    "value": "yes",
+    "quote": "using your own Claude CLI or any local LLM",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "OpenAI-compatible APIs (Ollama, LM Studio, etc.)",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "choice-of-transcription-models": {
+    "value": "yes",
+    "quote": "**On-device transcription** — Two engines, selectable in Settings",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Transcription Engine CoreML / ANE",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "custom-ai-prompts": {
+    "value": "yes",
+    "quote": "**Meeting notes templates** — Named prompts as Markdown files",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "api-access": {
+    "value": "yes",
+    "quote": "drive the pipeline headlessly over localhost HTTP. POST an audio file, get a diarized transcript back.",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "sends-notes-to-other-apps": {
+    "value": "yes",
+    "quote": "optionally exports generated meeting notes to a Notion database in the background",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "recording-controls": {
+    "value": "yes",
+    "quote": "mute and unmute your microphone track from the menu bar or an optional global shortcut",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "audio-cleanup": {
+    "value": "yes",
+    "quote": "acoustic echo cancellation removes the bleed from the microphone audio itself",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "saves-audio-files": {
+    "value": "yes",
+    "quote": "drop dual-source recordings + a metadata sidecar into the output folder",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   },
+   "troubleshooting-aids": {
+    "value": "yes",
+    "quote": "A red exclamation mark in the bottom-right corner is overlaid on top of the current icon",
+    "source": "https://github.com/pasrom/meeting-transcriber/blob/aa56cd1129e6363f4ad36ca8aefe44af84924f31/README.md"
+   }
+  },
+  "lynote-ai/local-ai-note-taker": {
+   "records-without-a-bot": {
+    "value": "yes",
+    "quote": "No bot joins the call. Free and open source.",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "transcribes-meetings": {
+    "value": "yes",
+    "quote": "writes the transcript with whisper.cpp",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "ai-summaries": {
+    "value": "yes",
+    "quote": "writes a Summary with a model running on your computer through llama.cpp",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "on-device-transcription": {
+    "value": "yes",
+    "quote": "| Speech to text | whisper.cpp, with voice detection, in the language you picked | Your computer |",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "captures-system-audio": {
+    "value": "yes",
+    "quote": "records your microphone and the sound of the call",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "asks-across-all-meetings": {
+    "value": "yes",
+    "quote": "The same model, over one meeting or across all of them, naming the meetings it drew on",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "chats-with-one-transcript": {
+    "value": "yes",
+    "quote": "The same model, over one meeting or across all of them",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "searches-past-meetings": {
+    "value": "yes",
+    "quote": "SQLite with full-text search; recordings as files beside it",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "summary-templates": {
+    "value": "yes",
+    "quote": "Templates for a team meeting, a one-on-one, a customer call and an interview",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "extracts-action-items": {
+    "value": "yes",
+    "quote": "next steps at the top if you want them there",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "includes-your-own-notes": {
+    "value": "yes",
+    "quote": "What the model may use stays the same: only what was said, or what you typed.",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "transcribes-many-languages": {
+    "value": "yes",
+    "quote": "English, 中文, 日本語, 한국어, Español, Français, Deutsch, Português, Русский or Multi-language",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "| Recordings | Nowhere | Never |",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "**Linux** (x64 AppImage, Ubuntu 22.04 or similar): get the installer from",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "**Windows** (10 version 2004 or later, x64) and **Linux** (x64 AppImage",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "choice-of-ai-provider": {
+    "value": "yes",
+    "quote": "Optional Cloud AI: a service you choose writes the notes.",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "local-language-models": {
+    "value": "yes",
+    "quote": "A Gemma, Qwen or gpt-oss model through llama.cpp",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "It works with any service that speaks the OpenAI chat format",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "picks-models-for-your-hardware": {
+    "value": "yes",
+    "quote": "the best one your computer can run",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "custom-ai-prompts": {
+    "value": "yes",
+    "quote": "one line of your own instructions",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "choice-of-summary-language": {
+    "value": "yes",
+    "quote": "**The language of the notes.** The meeting's, or one you set.",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "A read-only MCP helper, off until you turn it on",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "There is no telemetry.",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "saves-audio-files": {
+    "value": "yes",
+    "quote": "recordings as files beside it",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   },
+   "translated-interface": {
+    "value": "yes",
+    "quote": "The app itself comes in English and 31 other languages.",
+    "source": "https://github.com/lynote-ai/local-ai-note-taker/blob/d9e497a047286d07cba0bf1680d73c5513620332/README.md"
+   }
+  },
+  "estebanstifli/Meet2Notes": {
+   "transcribes-meetings": {
+    "value": "yes",
+    "quote": "Record, transcribe, identify speakers, and create structured meeting summaries on your own computer.",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "live-transcription": {
+    "value": "yes",
+    "quote": "creates live or high-quality final transcripts",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "speaker-identification": {
+    "value": "yes",
+    "quote": "separates and recognizes speakers",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "ai-summaries": {
+    "value": "yes",
+    "quote": "create structured meeting summaries on your own computer",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "imports-audio-files": {
+    "value": "yes",
+    "quote": "It captures microphone and system audio, imports recordings",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "on-device-transcription": {
+    "value": "yes",
+    "quote": "Private AI meeting notes, local transcription, and speaker diarization.",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "captures-system-audio": {
+    "value": "yes",
+    "quote": "It captures microphone and system audio",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "names-speakers-automatically": {
+    "value": "yes",
+    "quote": "The latest ITV matching check recognized 8/8 speakers",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "remembers-speaker-voices": {
+    "value": "yes",
+    "quote": "persist embeddings for saved voices and meeting speakers",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "asks-across-all-meetings": {
+    "value": "yes",
+    "quote": "retrieve grounded evidence across the meeting library",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "chats-with-one-transcript": {
+    "value": "yes",
+    "quote": "Ask follow-up questions about a long recording",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "searches-past-meetings": {
+    "value": "yes",
+    "quote": "Search titles, descriptions, or spoken words in completed active transcripts.",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "extracts-action-items": {
+    "value": "yes",
+    "quote": "extract next steps, or prepare a status brief",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "synced-audio-playback": {
+    "value": "yes",
+    "quote": "Transcript and speaker playback use the normalized WAV when available",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "recordings, transcripts, model files, and application data remain under the user's control",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "Meet2Notes is an open-source, self-hosted AI meeting assistant",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "self-hosted AI meeting assistant for Windows, macOS, and Linux",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "choice-of-ai-provider": {
+    "value": "yes",
+    "quote": "**OpenAI, Claude and Gemini presets** in both AI Engine and Live Assistant",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "local-language-models": {
+    "value": "yes",
+    "quote": "Ask follow-up questions about a long recording with **Bonsai 27B 1-bit running locally**",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "alongside Custom model IDs and endpoints",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "choice-of-transcription-models": {
+    "value": "yes",
+    "quote": "Transcription, diarization, saved-voice matching, and analysis are independent stages with their own model selection",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "picks-models-for-your-hardware": {
+    "value": "yes",
+    "quote": "Fresh installations select **Bonsai 1-bit for compatible 8–15 GB NVIDIA GPUs**",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Small/Turbo for validated NVIDIA CUDA",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "Auto mode falls back to CPU/int8 when CUDA is unavailable.",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "custom-ai-prompts": {
+    "value": "yes",
+    "quote": "save, edit, and delete your own reusable actions locally",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "folders-or-tags": {
+    "value": "yes",
+    "quote": "Create persistent meeting tags, apply several to a meeting",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "Its local **Model Context Protocol (MCP)** server connects",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "recording-controls": {
+    "value": "yes",
+    "quote": "Each input has its own device selector and live meter",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "saves-audio-files": {
+    "value": "yes",
+    "quote": "the mixed audio feeds both live transcription and the final WAV",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "live-meeting-assistant": {
+    "value": "yes",
+    "quote": "separate controls for Meeting Assistant and Live Assistant",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   },
+   "troubleshooting-aids": {
+    "value": "yes",
+    "quote": "Settings offers diagnostics and an explicit repair action",
+    "source": "https://github.com/estebanstifli/Meet2Notes/blob/7459b2b98f6870c774f83b26117590237fb6da69/README.md"
+   }
+  },
+  "ObscureAintSecure/TalkTrack": {
+   "records-without-a-bot": {
+    "value": "yes",
+    "quote": "TalkTrack is a Windows desktop app for **recording and transcribing Microsoft Teams calls, Zoom meetings, Google Meet sessions**",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "transcribes-meetings": {
+    "value": "yes",
+    "quote": "Record, transcribe, and identify speakers from your calls — all locally on your machine.",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "speaker-identification": {
+    "value": "yes",
+    "quote": "[pyannote.audio] for speaker identification",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "ai-summaries": {
+    "value": "yes",
+    "quote": "optional AI-powered meeting summaries, action items, and transcript chat",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "on-device-transcription": {
+    "value": "yes",
+    "quote": "**Local transcription** — Faster Whisper (OpenAI Whisper), no internet required",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "captures-system-audio": {
+    "value": "yes",
+    "quote": "**System audio capture** (Windows 10+) — WASAPI loopback for all system audio",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "works-with-any-meeting-app": {
+    "value": "yes",
+    "quote": "**Works with any app** — Microsoft Teams, Zoom, Google Meet, Discord, Slack huddles, WebEx, or any app that plays audio",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "auto-detects-meetings": {
+    "value": "yes",
+    "quote": "**Auto-start recording** — optionally start recording when a selected app joins a call",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "chats-with-one-transcript": {
+    "value": "yes",
+    "quote": "optional AI-powered meeting summaries, action items, and transcript chat",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "extracts-action-items": {
+    "value": "yes",
+    "quote": "TalkTrack integrates with AI providers to generate meeting summaries, extract action items",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "includes-your-own-notes": {
+    "value": "yes",
+    "quote": "**Notes in AI context** — call notes are included in AI summary and action item generation",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "exports-documents": {
+    "value": "yes",
+    "quote": "**Export** to TXT, SRT (subtitles), or JSON",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "exports-subtitle-files": {
+    "value": "yes",
+    "quote": "**Export** to TXT, SRT (subtitles), or JSON",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "transcribes-many-languages": {
+    "value": "yes",
+    "quote": "You can set a specific language in Settings > Transcription > Language (e.g., `en`, `es`, `de`)",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "detects-spoken-language": {
+    "value": "yes",
+    "quote": "By default, Whisper auto-detects the spoken language.",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "editable-transcripts": {
+    "value": "yes",
+    "quote": "click any segment to replay its audio, edit text inline, assign speaker names",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "synced-audio-playback": {
+    "value": "yes",
+    "quote": "**Play All** — sequential playback of the full transcript with real-time line highlighting and auto-scroll",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "your meeting recordings and transcripts stay on your machine",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Everything runs offline — no cloud services, no subscriptions, no data leaves your PC.",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "TalkTrack is a Windows desktop app",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "choice-of-ai-provider": {
+    "value": "yes",
+    "quote": "supports Claude, OpenAI, Grok, Gemini, Mistral, Groq, or local models",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "local-language-models": {
+    "value": "yes",
+    "quote": "| **Local** | Any GGUF model via llama-cpp-python |",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "choice-of-transcription-models": {
+    "value": "yes",
+    "quote": "Choose a model in **Settings > Transcription** based on your speed/accuracy needs",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "install the CUDA build of PyTorch for much faster transcription and diarization",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "**CPU** (`int8` quantization) — works on any machine, no extra setup.",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "recording-controls": {
+    "value": "yes",
+    "quote": "**Record calls** with Record / Pause / Resume / Stop controls, live timer, and level meters",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "saves-audio-files": {
+    "value": "yes",
+    "quote": "Both are saved as WAV files alongside a `combined_audio.wav` used for transcription.",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "dark-mode": {
+    "value": "yes",
+    "quote": "**Dark theme** UI (Catppuccin Mocha palette)",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   },
+   "troubleshooting-aids": {
+    "value": "yes",
+    "quote": "**File logging** — all errors logged to `~/.talktrack/talktrack.log` with crash dialog",
+    "source": "https://github.com/ObscureAintSecure/TalkTrack/blob/a4e6d4dc589bd76195f26efbc26b641d20945eb7/README.md"
+   }
+  },
+  "afeef/zabt-ai": {
+   "transcribes-meetings": {
+    "value": "yes",
+    "quote": "zabt.ai transcribes, diarizes, and summarizes",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "speaker-identification": {
+    "value": "yes",
+    "quote": "pyannote for diarization (\"who said what\").",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "ai-summaries": {
+    "value": "yes",
+    "quote": "Audio/video upload → transcription → diarization → LLM summary",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "imports-audio-files": {
+    "value": "yes",
+    "quote": "Audio/video upload → transcription → diarization → LLM summary",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "on-device-transcription": {
+    "value": "yes",
+    "quote": "The GPU worker runs locally by default",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "summary-templates": {
+    "value": "yes",
+    "quote": "Customizable summary templates",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "exports-documents": {
+    "value": "yes",
+    "quote": "Server-side PDF export of transcripts and summaries",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "editable-transcripts": {
+    "value": "yes",
+    "quote": "Speaker-labeled, timestamped transcripts with an in-app viewer and editor",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "Audio, transcripts, and summaries live on your own hardware or",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "self-hosted": {
+    "value": "yes",
+    "quote": "**Self-hosted AI meeting intelligence.**",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "web-or-mobile-access": {
+    "value": "yes",
+    "quote": "Bundled Postgres, object storage, transcription worker, and web UI.",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "choice-of-ai-provider": {
+    "value": "yes",
+    "quote": "Any OpenAI-compatible LLM endpoint (OpenRouter, Ollama, vLLM,",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "local-language-models": {
+    "value": "yes",
+    "quote": "Any OpenAI-compatible LLM endpoint (OpenRouter, Ollama, vLLM, LM Studio, OpenAI).",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "**Bring your own models.** Any OpenAI-compatible LLM endpoint",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "choice-of-transcription-models": {
+    "value": "yes",
+    "quote": "Whisper model size is your call.",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "For GPU transcription: an NVIDIA GPU with the",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "No NVIDIA GPU? Run transcription on CPU (slow — use a smaller `WHISPER_MODEL` like `base`)",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "api-access": {
+    "value": "yes",
+    "quote": "API → http://localhost:8000",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "sends-notes-to-other-apps": {
+    "value": "yes",
+    "quote": "Email + Telegram notifications *(optional)*",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   },
+   "bot-can-join-calls": {
+    "value": "yes",
+    "quote": "Microsoft Teams meeting bot (joins and records) *(optional)*",
+    "source": "https://github.com/afeef/zabt-ai/blob/3ef63ce16bfb743b6e8cc2ab05f64b196f592868/README.md"
+   }
+  },
+  "Dallenlol/debrief": {
+   "records-without-a-bot": {
+    "value": "yes",
+    "quote": "It never records on its own unless you turn on auto-start, and no bot joins your meeting.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "transcribes-meetings": {
+    "value": "yes",
+    "quote": "Get live captions, a speaker-labelled transcript, AI meeting notes",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "live-transcription": {
+    "value": "yes",
+    "quote": "**Live captions** while the call runs, finalised within about two seconds of each sentence",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "speaker-identification": {
+    "value": "yes",
+    "quote": "**Speaker diarization** (who spoke when) that remembers voices.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "ai-summaries": {
+    "value": "yes",
+    "quote": "writes the summary with a local language model",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "imports-audio-files": {
+    "value": "yes",
+    "quote": "**Imports** existing audio and video files: phone voice memos, old Zoom recordings.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "on-device-transcription": {
+    "value": "yes",
+    "quote": "all AI runs on it unless you turn on Cloud AI with your own key",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "captures-system-audio": {
+    "value": "yes",
+    "quote": "It captures your mic plus the meeting app's audio",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "works-with-any-meeting-app": {
+    "value": "yes",
+    "quote": "Yes, and with any other app, because it records the app's audio rather than joining as a bot.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "auto-detects-meetings": {
+    "value": "yes",
+    "quote": "It notices when you're in a call and offers a **Record** button.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "calendar-connection": {
+    "value": "yes",
+    "quote": "**Home screen** with today's meetings from your calendar",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "names-speakers-automatically": {
+    "value": "yes",
+    "quote": "Names can also come from your calendar, from the name labels on video tiles",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "remembers-speaker-voices": {
+    "value": "yes",
+    "quote": "Name someone once and Debrief suggests them next time.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "asks-across-all-meetings": {
+    "value": "yes",
+    "quote": "**Ask Debrief:** ask about one meeting or your whole library",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "chats-with-one-transcript": {
+    "value": "yes",
+    "quote": "**Ask Debrief:** ask about one meeting or your whole library",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "searches-past-meetings": {
+    "value": "yes",
+    "quote": "jump to any meeting, any line of any transcript, or any action",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "summary-templates": {
+    "value": "yes",
+    "quote": "**Summaries** from editable templates: general, sales call, client discovery, 1:1, standup, interview.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "extracts-action-items": {
+    "value": "yes",
+    "quote": "**open action items** from every summary (tick them off)",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "exports-documents": {
+    "value": "yes",
+    "quote": "Export transcripts as **.txt, .srt subtitles or Markdown**, and audio as **MP3**.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "exports-subtitle-files": {
+    "value": "yes",
+    "quote": "Export transcripts as **.txt, .srt subtitles or Markdown**",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "share-links": {
+    "value": "yes",
+    "quote": "Share with links on your local network, `.debrief` bundles, or a standalone web page.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "transcribes-many-languages": {
+    "value": "yes",
+    "quote": "in 29 languages (or auto-detect)",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "detects-spoken-language": {
+    "value": "yes",
+    "quote": "in 29 languages (or auto-detect)",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "Recordings, transcripts, summaries and chat history stay in one folder on your computer",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Yes, completely, once the models are downloaded.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "no-account-needed": {
+    "value": "yes",
+    "quote": "No account, no subscription, and nothing uploaded unless you add a cloud AI key.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Debrief is a desktop app for Windows and macOS.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "choice-of-ai-provider": {
+    "value": "yes",
+    "quote": "or your own Claude, OpenAI or OpenRouter key",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "local-language-models": {
+    "value": "yes",
+    "quote": "writes the summary with a local language model",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "picks-models-for-your-hardware": {
+    "value": "yes",
+    "quote": "**Sized for your hardware.** It picks model sizes for your machine",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "On Apple Silicon the AI runs on the GPU through Metal.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "the CUDA build if you have an NVIDIA graphics card (several times faster), the CPU build otherwise",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "folders-or-tags": {
+    "value": "yes",
+    "quote": "Folders, tags, highlights, clips and talk-time stats.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "sends-notes-to-other-apps": {
+    "value": "yes",
+    "quote": "An opt-in **webhook** sends finished meetings to Zapier, n8n, Make or your own script.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "recording-controls": {
+    "value": "yes",
+    "quote": "A floating record bar shows the timer, audio levels and captions over any app.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "saves-audio-files": {
+    "value": "yes",
+    "quote": "Audio is written to disk as it's captured.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "screen-recording": {
+    "value": "yes",
+    "quote": "**Optional screen recording**, encoded on the graphics hardware",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "live-meeting-assistant": {
+    "value": "yes",
+    "quote": "plus running notes (topics, decisions, action items) that update every minute or two",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   },
+   "troubleshooting-aids": {
+    "value": "yes",
+    "quote": "Logs: `%LOCALAPPDATA%\\app.hark.desktop\\logs\\Debrief.log` on Windows.",
+    "source": "https://github.com/Dallenlol/debrief/blob/e30cb4a92437f2225f74207f0a3699276237db8e/README.md"
+   }
+  },
+  "JeswinJestin/AuraScribe": {
+   "records-without-a-bot": {
+    "value": "yes",
+    "quote": "Unlike Otter.ai, Fireflies, or Fathom, no bot joins the meeting",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "transcribes-meetings": {
+    "value": "yes",
+    "quote": "records, transcribes, and summarises your calls entirely on your machine",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "live-transcription": {
+    "value": "yes",
+    "quote": "Optional word-by-word live transcript** — watch the text form in real time",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "speaker-identification": {
+    "value": "yes",
+    "quote": "labels **who's speaking** (mic = *You*; call voices split into Speaker 1/2/3",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "on-device-transcription": {
+    "value": "yes",
+    "quote": "four speech engines run locally via sherpa-onnx",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "names-speakers-automatically": {
+    "value": "yes",
+    "quote": "**auto-detects real names** from the conversation — live, and all on-device",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "includes-your-own-notes": {
+    "value": "yes",
+    "quote": "A floating theme-matched panel, editable transcript + notes + a local summary",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "transcribes-many-languages": {
+    "value": "yes",
+    "quote": "**NVIDIA Parakeet** (25 European languages), **Dolphin** (~40 Asian languages)",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "detects-spoken-language": {
+    "value": "yes",
+    "quote": "25 European langs (auto-detect)",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "editable-transcripts": {
+    "value": "yes",
+    "quote": "editable transcript, notes, and a local summary",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "stores-data-locally": {
+    "value": "yes",
+    "quote": "keeps every recording and transcript local",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "After the model is downloaded, dictation works fully offline",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "no-account-needed": {
+    "value": "yes",
+    "quote": "No account, no subscription, no cloud.",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Cross-platform** — Windows, macOS (Apple Silicon), and Linux (Debian/Ubuntu), from one codebase.",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "choice-of-transcription-models": {
+    "value": "yes",
+    "quote": "Drop any sherpa-onnx transducer bundle (encoder/decoder/joiner + tokens)",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "runs-without-a-gpu": {
+    "value": "yes",
+    "quote": "All of these run faster than real time on a CPU",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "No telemetry, no analytics, no crash reporting.",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "saves-audio-files": {
+    "value": "yes",
+    "quote": "keeps every recording and transcript local",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "voice-dictation": {
+    "value": "yes",
+    "quote": "Press a hotkey, speak, and clean punctuated text appears at your cursor in any app.",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "troubleshooting-aids": {
+    "value": "yes",
+    "quote": "if not, `aurascribe.log` names the exact library involved",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md"
+   },
+   "ai-summaries": {
+    "value": "partial",
+    "quote": "the built-in summary is extractive key points rather than a fluent written narrative",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md",
+    "second_check": true
+   },
+   "runs-on-linux": {
+    "value": "partial",
+    "quote": "**macOS (Apple Silicon) and Linux (.deb)** > are previews for dictation",
+    "source": "https://github.com/JeswinJestin/AuraScribe/blob/fcfbba86895b74eef605dba1c83cb757ceee62a3/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

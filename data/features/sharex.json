@@ -1,0 +1,1610 @@
+{
+ "software": "ShareX",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Platform and setup"
+  },
+  {
+   "id": "region-capture",
+   "name": "Region capture",
+   "group": "Capture"
+  },
+  {
+   "id": "global-hotkeys",
+   "name": "Global hotkeys",
+   "group": "Capture"
+  },
+  {
+   "id": "annotation-editor",
+   "name": "Annotation editor",
+   "group": "Editing"
+  },
+  {
+   "id": "uploads-to-online-hosts",
+   "name": "Uploads to online hosts",
+   "group": "Sharing"
+  },
+  {
+   "id": "custom-upload-services",
+   "name": "Custom upload services",
+   "group": "Sharing"
+  },
+  {
+   "id": "eases-switching-from-sharex",
+   "name": "Eases switching from ShareX",
+   "group": "Platform and setup"
+  },
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Platform and setup"
+  },
+  {
+   "id": "works-on-wayland",
+   "name": "Works on Wayland",
+   "group": "Platform and setup"
+  },
+  {
+   "id": "runs-on-macos",
+   "name": "Runs on macOS",
+   "group": "Platform and setup"
+  },
+  {
+   "id": "window-capture",
+   "name": "Window capture",
+   "group": "Capture"
+  },
+  {
+   "id": "full-screen-capture",
+   "name": "Full-screen capture",
+   "group": "Capture"
+  },
+  {
+   "id": "scrolling-capture",
+   "name": "Scrolling capture",
+   "group": "Capture"
+  },
+  {
+   "id": "records-screen-video",
+   "name": "Records screen video",
+   "group": "Recording"
+  },
+  {
+   "id": "records-gifs",
+   "name": "Records GIFs",
+   "group": "Recording"
+  },
+  {
+   "id": "records-audio",
+   "name": "Records audio",
+   "group": "Recording"
+  },
+  {
+   "id": "copies-upload-link",
+   "name": "Copies upload link",
+   "group": "Sharing"
+  },
+  {
+   "id": "copies-capture-to-clipboard",
+   "name": "Copies capture to clipboard",
+   "group": "Capture"
+  },
+  {
+   "id": "saves-to-local-folder",
+   "name": "Saves to local folder",
+   "group": "Capture"
+  },
+  {
+   "id": "text-recognition",
+   "name": "Text recognition",
+   "group": "Tools"
+  },
+  {
+   "id": "blurs-or-erases-areas",
+   "name": "Blurs or erases areas",
+   "group": "Editing"
+  },
+  {
+   "id": "step-number-markers",
+   "name": "Step number markers",
+   "group": "Editing"
+  },
+  {
+   "id": "crop-rotate-or-resize-tools",
+   "name": "Crop, rotate or resize tools",
+   "group": "Editing"
+  },
+  {
+   "id": "automated-capture-workflows",
+   "name": "Automated capture workflows",
+   "group": "Workflow"
+  },
+  {
+   "id": "delayed-or-timed-capture",
+   "name": "Delayed or timed capture",
+   "group": "Capture"
+  },
+  {
+   "id": "precise-selection-aids",
+   "name": "Precise selection aids",
+   "group": "Capture"
+  },
+  {
+   "id": "pins-captures-on-screen",
+   "name": "Pins captures on screen",
+   "group": "Capture"
+  },
+  {
+   "id": "draws-while-selecting",
+   "name": "Draws while selecting",
+   "group": "Capture"
+  },
+  {
+   "id": "upload-from-clipboard",
+   "name": "Upload from clipboard",
+   "group": "Sharing"
+  },
+  {
+   "id": "uploads-to-imgur",
+   "name": "Uploads to Imgur",
+   "group": "Sharing"
+  },
+  {
+   "id": "ftp-or-sftp-uploads",
+   "name": "FTP or SFTP uploads",
+   "group": "Sharing"
+  },
+  {
+   "id": "uploads-to-cloud-storage",
+   "name": "Uploads to cloud storage",
+   "group": "Sharing"
+  },
+  {
+   "id": "url-shortening",
+   "name": "URL shortening",
+   "group": "Sharing"
+  },
+  {
+   "id": "capture-history",
+   "name": "Capture history",
+   "group": "Workflow"
+  },
+  {
+   "id": "capture-or-upload-notifications",
+   "name": "Capture or upload notifications",
+   "group": "Workflow"
+  },
+  {
+   "id": "system-tray-icon",
+   "name": "System tray icon",
+   "group": "Workflow"
+  },
+  {
+   "id": "file-naming-patterns",
+   "name": "File naming patterns",
+   "group": "Capture"
+  },
+  {
+   "id": "image-effects",
+   "name": "Image effects",
+   "group": "Editing"
+  },
+  {
+   "id": "stickers-or-inserted-images",
+   "name": "Stickers or inserted images",
+   "group": "Editing"
+  },
+  {
+   "id": "color-picker-or-ruler",
+   "name": "Color picker or ruler",
+   "group": "Tools"
+  },
+  {
+   "id": "qr-code-tools",
+   "name": "QR code tools",
+   "group": "Tools"
+  },
+  {
+   "id": "video-editor",
+   "name": "Video editor",
+   "group": "Recording"
+  },
+  {
+   "id": "webcam-or-cursor-effects",
+   "name": "Webcam or cursor effects",
+   "group": "Recording"
+  },
+  {
+   "id": "video-encoding-options",
+   "name": "Video encoding options",
+   "group": "Recording"
+  },
+  {
+   "id": "portable-or-no-admin-install",
+   "name": "Portable or no-admin install",
+   "group": "Platform and setup"
+  },
+  {
+   "id": "command-line-control",
+   "name": "Command-line control",
+   "group": "Workflow"
+  },
+  {
+   "id": "works-with-external-programs",
+   "name": "Works with external programs",
+   "group": "Workflow"
+  },
+  {
+   "id": "watch-folders",
+   "name": "Watch folders",
+   "group": "Workflow"
+  },
+  {
+   "id": "multiple-interface-languages",
+   "name": "Multiple interface languages",
+   "group": "Platform and setup"
+  },
+  {
+   "id": "verified-automatic-updates",
+   "name": "Verified automatic updates",
+   "group": "Platform and setup"
+  },
+  {
+   "id": "keeps-data-private",
+   "name": "Keeps data private",
+   "group": "Platform and setup"
+  },
+  {
+   "id": "posts-to-social-networks",
+   "name": "Posts to social networks",
+   "group": "Sharing"
+  },
+  {
+   "id": "video-or-gif-conversion",
+   "name": "Video or GIF conversion",
+   "group": "Recording"
+  },
+  {
+   "id": "re-editable-project-files",
+   "name": "Re-editable project files",
+   "group": "Editing"
+  },
+  {
+   "id": "ai-image-tools",
+   "name": "AI image tools",
+   "group": "Tools"
+  },
+  {
+   "id": "file-utility-tools",
+   "name": "File utility tools",
+   "group": "Tools"
+  },
+  {
+   "id": "combines-or-splits-images",
+   "name": "Combines or splits images",
+   "group": "Tools"
+  },
+  {
+   "id": "action-search-or-menus",
+   "name": "Action search or menus",
+   "group": "Workflow"
+  },
+  {
+   "id": "instant-replay-recording",
+   "name": "Instant replay recording",
+   "group": "Recording"
+  }
+ ],
+ "answers": {
+  "Francesco149/sharenix": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "ShareNix is a ShareX clone for Linux and FreeBSD.",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "region-capture": {
+    "value": "yes",
+    "quote": "* Screen region selection - done, uses external tools",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "uploads-to-online-hosts": {
+    "value": "yes",
+    "quote": "and file uploading to almost any file/image sharing service that has an",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "custom-upload-services": {
+    "value": "yes",
+    "quote": "API thanks to the easily customizable json configuration.",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "eases-switching-from-sharex": {
+    "value": "yes",
+    "quote": "If you're a ShareX user, you can easily import your settings by pasting",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "window-capture": {
+    "value": "yes",
+    "quote": "* ```sharenix-window``` to screenshot a window and upload it",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "full-screen-capture": {
+    "value": "yes",
+    "quote": "* Full-screen screenshot - done (./sharenix -m=fs)",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "copies-upload-link": {
+    "value": "yes",
+    "quote": "to make sure that a clipboard manager can have a chance to grab",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "saves-to-local-folder": {
+    "value": "yes",
+    "quote": "* Archiving clipboard and screenshot uploads to a local folder - done",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "upload-from-clipboard": {
+    "value": "yes",
+    "quote": "* Upload files and images from clipboard - done (./sharenix -m=c)",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "uploads-to-imgur": {
+    "value": "yes",
+    "quote": "Example: Upload to your personal imgur account",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "uploads-to-cloud-storage": {
+    "value": "yes",
+    "quote": "Example: upload to OwnCloud webdav",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "url-shortening": {
+    "value": "yes",
+    "quote": "* URL shortening - done",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "capture-history": {
+    "value": "yes",
+    "quote": "* Basic upload history csv file - done (./sharenix -history)",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "capture-or-upload-notifications": {
+    "value": "yes",
+    "quote": "Using the -n flag will enable notifications for uploads in the bottom right",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "file-naming-patterns": {
+    "value": "yes",
+    "quote": "https://demo.owncloud.org/remote.php/webdav/$Y$-$M$-$D$_$h$-$m$-$s$_$n$$extension$",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "command-line-control": {
+    "value": "yes",
+    "quote": "* ```sharenix -h``` for a list of available options",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "works-with-external-programs": {
+    "value": "yes",
+    "quote": "Sharenix has a very early form of plugins as of 0.3.0a.",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   },
+   "posts-to-social-networks": {
+    "value": "yes",
+    "quote": "* [gweet: Upload to twitter]",
+    "source": "https://github.com/Francesco149/sharenix/blob/8c9e08c1fd982d9db51998cfde83861fd9a46cf9/README.md"
+   }
+  },
+  "anthonysworks/capshot": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "**Screenshots, screen recordings and GIFs for Windows.**",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "region-capture": {
+    "value": "yes",
+    "quote": "Press **Print Screen**, select an area, and choose what happens",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "global-hotkeys": {
+    "value": "yes",
+    "quote": "Press a key, drag over what you want, and it is on your clipboard.",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "annotation-editor": {
+    "value": "yes",
+    "quote": "Screenshots open in an editor with arrows, shapes, a highlighter, text",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "records-screen-video": {
+    "value": "yes",
+    "quote": "**Shift + Print Screen** starts a recording of an area or a whole screen.",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "records-gifs": {
+    "value": "yes",
+    "quote": "Prefer a GIF? Record as one directly",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "records-audio": {
+    "value": "yes",
+    "quote": "up to 240 fps, with system audio and microphone.",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "copies-capture-to-clipboard": {
+    "value": "yes",
+    "quote": "Press a key, drag over what you want, and it is on your clipboard.",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "saves-to-local-folder": {
+    "value": "yes",
+    "quote": "On first launch a short setup picks your shortcuts and folders.",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "text-recognition": {
+    "value": "yes",
+    "quote": "copy the text it contains, or read a QR code",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "blurs-or-erases-areas": {
+    "value": "yes",
+    "quote": "numbered steps, blur, crop, turning and flipping.",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "step-number-markers": {
+    "value": "yes",
+    "quote": "text, numbered steps, blur, crop",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "crop-rotate-or-resize-tools": {
+    "value": "yes",
+    "quote": "numbered steps, blur, crop, turning and flipping.",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "pins-captures-on-screen": {
+    "value": "yes",
+    "quote": "save, open the editor, pin it above your windows",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "capture-history": {
+    "value": "yes",
+    "quote": "Recent captures in the tray menu",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "system-tray-icon": {
+    "value": "yes",
+    "quote": "Capshot lives in the tray and stays out of the way.",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "image-effects": {
+    "value": "yes",
+    "quote": "put the result on a background or a device frame.",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "stickers-or-inserted-images": {
+    "value": "yes",
+    "quote": "Add your own pictures (from a file, the clipboard or a drop) and emoji",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "qr-code-tools": {
+    "value": "yes",
+    "quote": "copy the text it contains, or read a QR code",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "video-editor": {
+    "value": "yes",
+    "quote": "Recordings open in a video editor with a timeline, trimming, a camera zoom",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "webcam-or-cursor-effects": {
+    "value": "yes",
+    "quote": "a camera zoom, cursor and click effects, backgrounds and window frames.",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "video-encoding-options": {
+    "value": "yes",
+    "quote": "MP4 with H.264, HEVC or AV1, up to 240 fps",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "portable-or-no-admin-install": {
+    "value": "yes",
+    "quote": "It installs for the current user, no administrator rights needed.",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "keeps-data-private": {
+    "value": "yes",
+    "quote": "Screenshots and recordings never leave your computer unless you copy or move them yourself.",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "video-or-gif-conversion": {
+    "value": "yes",
+    "quote": "convert any video afterwards by dropping it on the settings window.",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md"
+   },
+   "uploads-to-online-hosts": {
+    "value": "no",
+    "quote": "ShareX offers many features Capshot does not (uploaders and automation workflows, for a start).",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md",
+    "second_check": true
+   },
+   "automated-capture-workflows": {
+    "value": "no",
+    "quote": "ShareX offers many features Capshot does not (uploaders and automation workflows, for a start).",
+    "source": "https://github.com/anthonysworks/capshot/blob/1bab26ff423ec6627f7ad80e0caa913f87220eaa/README.md",
+    "second_check": true
+   }
+  },
+  "ShareXin/ShareXin": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "* Linux or BSD",
+    "source": "https://github.com/ShareXin/ShareXin/blob/1e27e3c039de44eefbf704d70bce10d93159d188/README.md"
+   },
+   "uploads-to-online-hosts": {
+    "value": "yes",
+    "quote": "* Uploads to Twitter, Mastodon, and Imgur",
+    "source": "https://github.com/ShareXin/ShareXin/blob/1e27e3c039de44eefbf704d70bce10d93159d188/README.md"
+   },
+   "saves-to-local-folder": {
+    "value": "yes",
+    "quote": "* Saves screenshots to your Pictures",
+    "source": "https://github.com/ShareXin/ShareXin/blob/1e27e3c039de44eefbf704d70bce10d93159d188/README.md"
+   },
+   "capture-or-upload-notifications": {
+    "value": "yes",
+    "quote": "Notifications for a sent image or status tweet/toot or Imgur post only last 2 seconds",
+    "source": "https://github.com/ShareXin/ShareXin/blob/1e27e3c039de44eefbf704d70bce10d93159d188/README.md"
+   },
+   "uploads-to-imgur": {
+    "value": "yes",
+    "quote": "ShareXin uses its own API and App to upload to Imgur",
+    "source": "https://github.com/ShareXin/ShareXin/blob/1e27e3c039de44eefbf704d70bce10d93159d188/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "* Français (French) by [@Eleoryth]",
+    "source": "https://github.com/ShareXin/ShareXin/blob/1e27e3c039de44eefbf704d70bce10d93159d188/README.md"
+   },
+   "posts-to-social-networks": {
+    "value": "yes",
+    "quote": "* GTK Dialog for entering a message with a tweet or toot",
+    "source": "https://github.com/ShareXin/ShareXin/blob/1e27e3c039de44eefbf704d70bce10d93159d188/README.md"
+   },
+   "command-line-control": {
+    "value": "yes",
+    "quote": "`$ sharexin tweet auth`",
+    "source": "https://github.com/ShareXin/ShareXin/blob/1e27e3c039de44eefbf704d70bce10d93159d188/README.md"
+   },
+   "works-with-external-programs": {
+    "value": "yes",
+    "quote": "ShareXin uses the **Ruby** Twitter tool `t` for sending Tweets.",
+    "source": "https://github.com/ShareXin/ShareXin/blob/1e27e3c039de44eefbf704d70bce10d93159d188/README.md"
+   },
+   "runs-on-macos": {
+    "value": "no",
+    "quote": "Removed macOS support (how many people even used it?)",
+    "source": "https://github.com/ShareXin/ShareXin/blob/1e27e3c039de44eefbf704d70bce10d93159d188/README.md",
+    "second_check": true
+   },
+   "copies-capture-to-clipboard": {
+    "value": "no",
+    "quote": "Removed Clipboard functionality (doesn't work under Wayland)",
+    "source": "https://github.com/ShareXin/ShareXin/blob/1e27e3c039de44eefbf704d70bce10d93159d188/README.md",
+    "second_check": true
+   },
+   "system-tray-icon": {
+    "value": "no",
+    "quote": "Removed tray icon support (unneeded and unusable, GNOME doesn't even support it anymore)",
+    "source": "https://github.com/ShareXin/ShareXin/blob/1e27e3c039de44eefbf704d70bce10d93159d188/README.md",
+    "second_check": true
+   }
+  },
+  "Etherll/laqta": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "works on Windows, on Linux",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "region-capture": {
+    "value": "yes",
+    "quote": "region, window, monitor, full screen, last region, scrolling capture",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "global-hotkeys": {
+    "value": "yes",
+    "quote": "Shortcuts : global keys that work in every app",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "annotation-editor": {
+    "value": "yes",
+    "quote": "An annotation editor with shapes, arrows, text, callouts, numbered steps",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "uploads-to-online-hosts": {
+    "value": "yes",
+    "quote": "uploads them wherever you want, starting from one shortcut",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "custom-upload-services": {
+    "value": "yes",
+    "quote": "Custom uploaders with the complete `.sxcu` format",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "eases-switching-from-sharex": {
+    "value": "yes",
+    "quote": "Laqta is built to replace it, and it brings your setup along",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "works on Windows, on Linux",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "works-on-wayland": {
+    "value": "yes",
+    "quote": "Native screen capture on Wayland through PipeWire, including KDE window recording.",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "window-capture": {
+    "value": "yes",
+    "quote": "region, window, monitor, full screen, last region",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "full-screen-capture": {
+    "value": "yes",
+    "quote": "PrtSc the whole screen",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "scrolling-capture": {
+    "value": "yes",
+    "quote": "last region, scrolling capture, and auto",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "records-screen-video": {
+    "value": "yes",
+    "quote": "Video or GIF of a region, a window or the whole screen",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "records-gifs": {
+    "value": "yes",
+    "quote": "Video or GIF of a region, a window or the whole screen",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "records-audio": {
+    "value": "yes",
+    "quote": "with system audio and microphone",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "copies-upload-link": {
+    "value": "yes",
+    "quote": "ShowAfterUploadWindow, UseURLShortener, ShareURL, CopyURLToClipboard",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/docs/FEATURES.md"
+   },
+   "copies-capture-to-clipboard": {
+    "value": "yes",
+    "quote": "AnnotateImage, OpenInPhotoEditor, CopyImageToClipboard, PinToScreen",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/docs/FEATURES.md"
+   },
+   "saves-to-local-folder": {
+    "value": "yes",
+    "quote": "a toolbar next to it copies, saves, pins, uploads, edits",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "text-recognition": {
+    "value": "yes",
+    "quote": "**Text recognition (OCR)** for a region or an image. It runs offline",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "blurs-or-erases-areas": {
+    "value": "yes",
+    "quote": "highlighter, blur, pixelate, magnifier",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "step-number-markers": {
+    "value": "yes",
+    "quote": "shapes, arrows, text, callouts, numbered steps",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "crop-rotate-or-resize-tools": {
+    "value": "yes",
+    "quote": "magnifier, emoji and crop, with full undo and redo",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "automated-capture-workflows": {
+    "value": "yes",
+    "quote": "**Workflows:** chain after-capture and after-upload steps, per hotkey.",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "delayed-or-timed-capture": {
+    "value": "yes",
+    "quote": "Capture delay, cursor, transparent window (DWM), HDR",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/docs/FEATURES.md"
+   },
+   "precise-selection-aids": {
+    "value": "yes",
+    "quote": "Magnifier, crosshair, pixel info and an optional mode bar",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "pins-captures-on-screen": {
+    "value": "yes",
+    "quote": "Pin to screen, colour picker, ruler, QR codes",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "draws-while-selecting": {
+    "value": "yes",
+    "quote": "You can also draw on the selection before you capture it.",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "upload-from-clipboard": {
+    "value": "yes",
+    "quote": "Clipboard, drag-and-drop, text, URL (download then reupload), folder upload",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/docs/FEATURES.md"
+   },
+   "uploads-to-imgur": {
+    "value": "yes",
+    "quote": "Imgur, Dropbox, Google Drive, OneDrive, Amazon S3",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "ftp-or-sftp-uploads": {
+    "value": "yes",
+    "quote": "Backblaze B2, FTP, FTPS, SFTP and dozens more",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "uploads-to-cloud-storage": {
+    "value": "yes",
+    "quote": "Imgur, Dropbox, Google Drive, OneDrive, Amazon S3 and S3-compatible storage",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "url-shortening": {
+    "value": "yes",
+    "quote": "Custom uploaders with the complete `.sxcu` format, URL shorteners and sharing services.",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "capture-history": {
+    "value": "yes",
+    "quote": "Searchable history with tags",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "capture-or-upload-notifications": {
+    "value": "yes",
+    "quote": "Toast options (duration, fade, placement, size, click actions), per-event sounds",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/docs/FEATURES.md"
+   },
+   "system-tray-icon": {
+    "value": "yes",
+    "quote": "Laqta sits in the tray (menu bar on macOS).",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "file-naming-patterns": {
+    "value": "yes",
+    "quote": "Name patterns (37 tokens) and upload-info templates",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/docs/FEATURES.md"
+   },
+   "image-effects": {
+    "value": "yes",
+    "quote": "About **300 image effects**, effect presets and an image beautifier.",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "stickers-or-inserted-images": {
+    "value": "yes",
+    "quote": "Freehand, Text, SpeechBalloon, Step, Image, Clone, Emoji, Cursor",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/docs/FEATURES.md"
+   },
+   "color-picker-or-ruler": {
+    "value": "yes",
+    "quote": "Pin to screen, colour picker, ruler, QR codes",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "qr-code-tools": {
+    "value": "yes",
+    "quote": "colour picker, ruler, QR codes, image and video converters",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "webcam-or-cursor-effects": {
+    "value": "yes",
+    "quote": "Pause, timer, fixed length, camera overlay and a mouse highlighter.",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "video-encoding-options": {
+    "value": "yes",
+    "quote": "FFmpeg encoders: x264, x265, VP9, AV1, NVENC, AMF, QSV, VAAPI and VideoToolbox",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "portable-or-no-admin-install": {
+    "value": "yes",
+    "quote": "The portable `.exe` runs from anywhere (a USB stick too)",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "command-line-control": {
+    "value": "yes",
+    "quote": "Running `laqta` again passes its arguments to the copy that's already running",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "works-with-external-programs": {
+    "value": "yes",
+    "quote": "Actions (run external program with arguments)",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/docs/FEATURES.md"
+   },
+   "watch-folders": {
+    "value": "yes",
+    "quote": "| Watch folders | Integration | done |",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/docs/FEATURES.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "about 30 languages, light and dark themes",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "posts-to-social-networks": {
+    "value": "yes",
+    "quote": "Email, Pushbullet, Facebook, Reddit, Pinterest, Tumblr, LinkedIn, VK",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/docs/FEATURES.md"
+   },
+   "video-or-gif-conversion": {
+    "value": "yes",
+    "quote": "image and video converters, hash checker",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "ai-image-tools": {
+    "value": "yes",
+    "quote": "**Background removal** and an **object eraser** with local ONNX models.",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "file-utility-tools": {
+    "value": "yes",
+    "quote": "image and video converters, hash checker, metadata stripper and more",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md"
+   },
+   "runs-on-macos": {
+    "value": "partial",
+    "quote": "It passes CI but nobody has tried it on a real Mac yet",
+    "source": "https://github.com/Etherll/laqta/blob/d175a44ffc47685bcce6ba61deded794e2ec25c1/README.md",
+    "second_check": true
+   }
+  },
+  "WebFreak001/ShareX-Lite": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Supported platforms for sure: Linux",
+    "source": "https://github.com/WebFreak001/ShareX-Lite/blob/3b20afca0c6df3bf79d119677f3f344d7283113c/README.md"
+   },
+   "works-with-external-programs": {
+    "value": "yes",
+    "quote": "runWait(\"gimp \" .. path)",
+    "source": "https://github.com/WebFreak001/ShareX-Lite/blob/3b20afca0c6df3bf79d119677f3f344d7283113c/README.md"
+   }
+  },
+  "emiralisevik/BTShareX": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Screenshots, recordings and uploads for Windows.",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "region-capture": {
+    "value": "yes",
+    "quote": "Region, window, monitor, full screen, last region",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "global-hotkeys": {
+    "value": "yes",
+    "quote": "Most of the time you never open the window: press a key, capture, done.",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "annotation-editor": {
+    "value": "yes",
+    "quote": "Full editor: shapes, arrows, outlined text, speech balloons, steps",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "uploads-to-online-hosts": {
+    "value": "yes",
+    "quote": "40+ destinations: Imgur, Catbox, Litterbox, Uguu",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "custom-upload-services": {
+    "value": "yes",
+    "quote": "ShareX custom uploaders (`.sxcu`) import directly",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "eases-switching-from-sharex": {
+    "value": "yes",
+    "quote": "ShareX custom uploaders (`.sxcu`) import directly",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "window-capture": {
+    "value": "yes",
+    "quote": "Capture the active window",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "full-screen-capture": {
+    "value": "yes",
+    "quote": "Capture the entire screen",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "scrolling-capture": {
+    "value": "yes",
+    "quote": "Scrolling capture that stitches long pages",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "records-screen-video": {
+    "value": "yes",
+    "quote": "MP4 (H.264 + AAC) through the encoder built into Windows",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "records-gifs": {
+    "value": "yes",
+    "quote": "GIF with per-frame palettes and frame differencing for small files",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "records-audio": {
+    "value": "yes",
+    "quote": "System audio and microphone, mixed and kept in sync",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "copies-capture-to-clipboard": {
+    "value": "yes",
+    "quote": "Notifications show a preview with one-click Copy, Edit, Pin, Upload",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "saves-to-local-folder": {
+    "value": "yes",
+    "quote": "Settings and captures stay next to the exe.",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "text-recognition": {
+    "value": "yes",
+    "quote": "select an area and the text is recognised offline (Windows OCR) and copied",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "blurs-or-erases-areas": {
+    "value": "yes",
+    "quote": "smart eraser, blur, pixelate, highlight, spotlight",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "step-number-markers": {
+    "value": "yes",
+    "quote": "rectangle, arrow, line, pen, text, numbered steps, marker",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "crop-rotate-or-resize-tools": {
+    "value": "yes",
+    "quote": "spotlight, crop, cut out, rotate, resize",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "automated-capture-workflows": {
+    "value": "yes",
+    "quote": "each hotkey can carry its own workflow: what to do after capture, where to upload",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "delayed-or-timed-capture": {
+    "value": "yes",
+    "quote": "timed auto capture, delayed capture",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "precise-selection-aids": {
+    "value": "yes",
+    "quote": "window and control detection, pixel magnifier",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "pins-captures-on-screen": {
+    "value": "yes",
+    "quote": "Pin part of the screen on top",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "draws-while-selecting": {
+    "value": "yes",
+    "quote": "Draw while selecting: rectangle, arrow, line, pen, text",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "upload-from-clipboard": {
+    "value": "yes",
+    "quote": "watch folders, clipboard upload, drag and drop",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "uploads-to-imgur": {
+    "value": "yes",
+    "quote": "40+ destinations: Imgur, Catbox",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "ftp-or-sftp-uploads": {
+    "value": "yes",
+    "quote": "FTP, SFTP, Nextcloud, Seafile, Pushbullet and more",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "uploads-to-cloud-storage": {
+    "value": "yes",
+    "quote": "Azure Blob, Google Drive, Dropbox, OneDrive, Box",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "url-shortening": {
+    "value": "yes",
+    "quote": "URL shorteners, share links, QR codes",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "capture-history": {
+    "value": "yes",
+    "quote": "Every capture in one searchable list",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "capture-or-upload-notifications": {
+    "value": "yes",
+    "quote": "Notifications show a preview with one-click Copy, Edit, Pin, Upload",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "system-tray-icon": {
+    "value": "yes",
+    "quote": "BTShareX.exe -silent start in the tray",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "image-effects": {
+    "value": "yes",
+    "quote": "50+ image effects with presets, and a beautifier",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "stickers-or-inserted-images": {
+    "value": "yes",
+    "quote": "magnifier, image and sticker layers",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "color-picker-or-ruler": {
+    "value": "yes",
+    "quote": "Color picker, ruler, pin to screen",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "qr-code-tools": {
+    "value": "yes",
+    "quote": "QR encode and decode, hash checker",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "video-encoding-options": {
+    "value": "yes",
+    "quote": "Optional FFmpeg codecs (x264, x265, VP9, AV1, NVENC, AMF, Quick Sync), WebM, MKV",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "portable-or-no-admin-install": {
+    "value": "yes",
+    "quote": "Installer, about 8 MB. No admin rights needed.",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "command-line-control": {
+    "value": "yes",
+    "quote": "BTShareX.exe -RectangleRegion run any action by name",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "watch-folders": {
+    "value": "yes",
+    "quote": "URL shorteners, share links, QR codes, watch folders",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "24 languages plus LOLCAT, with right-to-left text",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "keeps-data-private": {
+    "value": "yes",
+    "quote": "BTShareX is free, with no ads and no tracking",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "video-or-gif-conversion": {
+    "value": "yes",
+    "quote": "image combiner, splitter, thumbnailer and converter, video converter",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "ai-image-tools": {
+    "value": "yes",
+    "quote": "AI image description (OpenAI, Gemini, OpenRouter, Ollama)",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "file-utility-tools": {
+    "value": "yes",
+    "quote": "hash checker, metadata viewer and stripper",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "combines-or-splits-images": {
+    "value": "yes",
+    "quote": "image combiner, splitter, thumbnailer and converter",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "action-search-or-menus": {
+    "value": "yes",
+    "quote": "Ctrl K runs any of 80+ actions by name",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   },
+   "instant-replay-recording": {
+    "value": "yes",
+    "quote": "Instant replay: keep the last N seconds in memory and save them after the fact",
+    "source": "https://github.com/emiralisevik/BTShareX/blob/9c147ed6251ba99d64a154b9dde0b337ad27d5d4/README.md"
+   }
+  },
+  "CubityFirst/sharexrs": {
+   "annotation-editor": {
+    "value": "yes",
+    "quote": "Capturing, annotating, saving and uploading work",
+    "source": "https://github.com/CubityFirst/sharexrs/blob/9c8d6be3f784d6360c7d5e2bda11369ec41954b6/README.md"
+   },
+   "uploads-to-online-hosts": {
+    "value": "yes",
+    "quote": "Capturing, annotating, saving and uploading work",
+    "source": "https://github.com/CubityFirst/sharexrs/blob/9c8d6be3f784d6360c7d5e2bda11369ec41954b6/README.md"
+   },
+   "saves-to-local-folder": {
+    "value": "yes",
+    "quote": "Capturing, annotating, saving and uploading work",
+    "source": "https://github.com/CubityFirst/sharexrs/blob/9c8d6be3f784d6360c7d5e2bda11369ec41954b6/README.md"
+   }
+  },
+  "GrigorescuNicolae/Sxr": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "reimplementation of the **classic ShareX image editor** for Linux",
+    "source": "https://github.com/GrigorescuNicolae/Sxr/blob/e00f9dc86f3d168bc0ede8bc3cb083d75d005336/README.md"
+   },
+   "works-on-wayland": {
+    "value": "yes",
+    "quote": "a Wayland compositor that speaks `zwlr_layer_shell_v1` for the",
+    "source": "https://github.com/GrigorescuNicolae/Sxr/blob/e00f9dc86f3d168bc0ede8bc3cb083d75d005336/README.md"
+   },
+   "region-capture": {
+    "value": "yes",
+    "quote": "**Region capture** through a selector of our own",
+    "source": "https://github.com/GrigorescuNicolae/Sxr/blob/e00f9dc86f3d168bc0ede8bc3cb083d75d005336/README.md"
+   },
+   "annotation-editor": {
+    "value": "yes",
+    "quote": "rectangle, ellipse, freehand, freehand arrow, line, arrow, text with outline",
+    "source": "https://github.com/GrigorescuNicolae/Sxr/blob/e00f9dc86f3d168bc0ede8bc3cb083d75d005336/README.md"
+   },
+   "copies-capture-to-clipboard": {
+    "value": "yes",
+    "quote": "result is copied to the clipboard automatically right after the selection",
+    "source": "https://github.com/GrigorescuNicolae/Sxr/blob/e00f9dc86f3d168bc0ede8bc3cb083d75d005336/README.md"
+   },
+   "precise-selection-aids": {
+    "value": "yes",
+    "quote": "with crosshair guides and a live size readout",
+    "source": "https://github.com/GrigorescuNicolae/Sxr/blob/e00f9dc86f3d168bc0ede8bc3cb083d75d005336/README.md"
+   },
+   "blurs-or-erases-areas": {
+    "value": "yes",
+    "quote": "smart eraser, blur, pixelate",
+    "source": "https://github.com/GrigorescuNicolae/Sxr/blob/e00f9dc86f3d168bc0ede8bc3cb083d75d005336/README.md"
+   },
+   "step-number-markers": {
+    "value": "yes",
+    "quote": "speech balloon, step counter, magnifier",
+    "source": "https://github.com/GrigorescuNicolae/Sxr/blob/e00f9dc86f3d168bc0ede8bc3cb083d75d005336/README.md"
+   },
+   "crop-rotate-or-resize-tools": {
+    "value": "yes",
+    "quote": "image size, canvas size, crop, auto crop, rotate left and",
+    "source": "https://github.com/GrigorescuNicolae/Sxr/blob/e00f9dc86f3d168bc0ede8bc3cb083d75d005336/README.md"
+   },
+   "stickers-or-inserted-images": {
+    "value": "yes",
+    "quote": "**Sticker picker** like ShareX's: packs (subfolders)",
+    "source": "https://github.com/GrigorescuNicolae/Sxr/blob/e00f9dc86f3d168bc0ede8bc3cb083d75d005336/README.md"
+   },
+   "works-with-external-programs": {
+    "value": "yes",
+    "quote": "Region capture needs `spectacle` for the screen grab",
+    "source": "https://github.com/GrigorescuNicolae/Sxr/blob/e00f9dc86f3d168bc0ede8bc3cb083d75d005336/README.md"
+   },
+   "uploads-to-online-hosts": {
+    "value": "no",
+    "quote": "Not included: uploading to services, OCR, workflows, history, printing.",
+    "source": "https://github.com/GrigorescuNicolae/Sxr/blob/e00f9dc86f3d168bc0ede8bc3cb083d75d005336/README.md",
+    "second_check": true
+   },
+   "text-recognition": {
+    "value": "no",
+    "quote": "Not included: uploading to services, OCR, workflows, history, printing.",
+    "source": "https://github.com/GrigorescuNicolae/Sxr/blob/e00f9dc86f3d168bc0ede8bc3cb083d75d005336/README.md",
+    "second_check": true
+   },
+   "automated-capture-workflows": {
+    "value": "no",
+    "quote": "Not included: uploading to services, OCR, workflows, history, printing.",
+    "source": "https://github.com/GrigorescuNicolae/Sxr/blob/e00f9dc86f3d168bc0ede8bc3cb083d75d005336/README.md",
+    "second_check": true
+   },
+   "capture-history": {
+    "value": "no",
+    "quote": "Not included: uploading to services, OCR, workflows, history, printing.",
+    "source": "https://github.com/GrigorescuNicolae/Sxr/blob/e00f9dc86f3d168bc0ede8bc3cb083d75d005336/README.md",
+    "second_check": true
+   }
+  },
+  "SenorLawyer/LawyerX": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "**Status: 1.0, Windows only (macOS and Linux are planned).**",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "region-capture": {
+    "value": "yes",
+    "quote": "**Capture:** region (with window snapping and a magnifier)",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "window-capture": {
+    "value": "yes",
+    "quote": "active window, entire screen, any monitor or window",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "full-screen-capture": {
+    "value": "yes",
+    "quote": "active window, entire screen, any monitor or window",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "scrolling-capture": {
+    "value": "yes",
+    "quote": "last region, scrolling capture, auto capture, screenshot delay.",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "delayed-or-timed-capture": {
+    "value": "yes",
+    "quote": "scrolling capture, auto capture, screenshot delay.",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "precise-selection-aids": {
+    "value": "yes",
+    "quote": "region (with window snapping and a magnifier)",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "records-screen-video": {
+    "value": "yes",
+    "quote": "**Record:** MP4 with the hardware encoder",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "records-gifs": {
+    "value": "yes",
+    "quote": "GIF, or anything FFmpeg can make",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "records-audio": {
+    "value": "yes",
+    "quote": "system audio, microphone and camera optional",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "webcam-or-cursor-effects": {
+    "value": "yes",
+    "quote": "system audio, microphone and camera optional",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "video-encoding-options": {
+    "value": "yes",
+    "quote": "anything FFmpeg can make (two-pass encoding, custom commands)",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "global-hotkeys": {
+    "value": "yes",
+    "quote": "Default hotkeys: `PrintScreen` region, `Alt+PrintScreen` active window",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "annotation-editor": {
+    "value": "yes",
+    "quote": "**Image editor:** ShareX's tools, plus redact, find sensitive information",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "blurs-or-erases-areas": {
+    "value": "yes",
+    "quote": "ShareX's tools, plus redact, find sensitive information",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "crop-rotate-or-resize-tools": {
+    "value": "yes",
+    "quote": "copy text (OCR), rotate, flip, beautify.",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "uploads-to-online-hosts": {
+    "value": "yes",
+    "quote": "upload (ShareX `.sxcu` custom uploaders)",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "custom-upload-services": {
+    "value": "yes",
+    "quote": "upload (ShareX `.sxcu` custom uploaders)",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "eases-switching-from-sharex": {
+    "value": "yes",
+    "quote": "ShareX's settings files can be imported as they are.",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "automated-capture-workflows": {
+    "value": "yes",
+    "quote": "**After capture:** copy, save",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "copies-capture-to-clipboard": {
+    "value": "yes",
+    "quote": "the image is on the clipboard the moment you release the mouse",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "saves-to-local-folder": {
+    "value": "yes",
+    "quote": "save (PNG, JPEG, or JPEG only when the PNG is large",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "file-naming-patterns": {
+    "value": "yes",
+    "quote": "ShareX naming patterns",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "text-recognition": {
+    "value": "yes",
+    "quote": "Tools:** screen colour picker, ruler, OCR",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "color-picker-or-ruler": {
+    "value": "yes",
+    "quote": "screen colour picker, ruler, OCR",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "qr-code-tools": {
+    "value": "yes",
+    "quote": "QR code scan and create, pin to screen",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "pins-captures-on-screen": {
+    "value": "yes",
+    "quote": "QR code scan and create, pin to screen",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "upload-from-clipboard": {
+    "value": "yes",
+    "quote": "upload file or clipboard.",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "capture-history": {
+    "value": "yes",
+    "quote": "history searchable by the text inside captures",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "action-search-or-menus": {
+    "value": "yes",
+    "quote": "a command palette (`Alt+Shift+Space`)",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "system-tray-icon": {
+    "value": "yes",
+    "quote": "tray menu, hotkeys for every task, Explorer right-click entries",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "command-line-control": {
+    "value": "yes",
+    "quote": "`lx.exe` is a console companion for scripts.",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "works-with-external-programs": {
+    "value": "yes",
+    "quote": "GIF, or anything FFmpeg can make",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "portable-or-no-admin-install": {
+    "value": "yes",
+    "quote": "for your account only, no admin rights",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "verified-automatic-updates": {
+    "value": "yes",
+    "quote": "Every update is checked against the release's SHA-256 list before it replaces the program",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "keeps-data-private": {
+    "value": "yes",
+    "quote": "No telemetry, no account, no network unless you configure an upload.",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md"
+   },
+   "runs-on-macos": {
+    "value": "no",
+    "quote": "**Status: 1.0, Windows only (macOS and Linux are planned).**",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md",
+    "second_check": true
+   },
+   "runs-on-linux": {
+    "value": "no",
+    "quote": "**Status: 1.0, Windows only (macOS and Linux are planned).**",
+    "source": "https://github.com/SenorLawyer/LawyerX/blob/edfb2ad5f5f636b305aa989c5714220718bd2ef5/README.md",
+    "second_check": true
+   }
+  },
+  "Ciastekbatak/VoltShot": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Measured side-by-side on Windows 11 (`x86_64`) comparing **VoltShot v0.1.0",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "region-capture": {
+    "value": "yes",
+    "quote": "| `Ctrl + PrintScreen` | Multi-monitor region capture |",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "global-hotkeys": {
+    "value": "yes",
+    "quote": "optionally **Accessibility** for global hotkeys",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "annotation-editor": {
+    "value": "yes",
+    "quote": "**Pro Image Editor**: 18 tools including `SpeechBalloon`, redaction-safe `Magnifier`",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "uploads-to-online-hosts": {
+    "value": "yes",
+    "quote": "Imgur, Discord Webhooks, GitHub Gist, Pastebin, URL shorteners",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "custom-upload-services": {
+    "value": "yes",
+    "quote": "Full ShareX `.sxcu` custom uploader compatibility",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "### Linux (`x86_64` — X11 & Wayland)",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "works-on-wayland": {
+    "value": "yes",
+    "quote": "### Linux (`x86_64` — X11 & Wayland)",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "### macOS (`arm64` Apple Silicon & `x86_64` Intel)",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "window-capture": {
+    "value": "yes",
+    "quote": "| `Alt + PrintScreen` | Active window capture |",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "full-screen-capture": {
+    "value": "yes",
+    "quote": "| `PrintScreen` | Fullscreen capture |",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "records-screen-video": {
+    "value": "yes",
+    "quote": "**Hardware-Accelerated Screen Recording**: MP4 (`NVENC` / `QSV` / `AMF` / `libx264`)",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "records-gifs": {
+    "value": "yes",
+    "quote": "low-RAM two-pass palette GIF with optional audio capture",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "records-audio": {
+    "value": "yes",
+    "quote": "GIF with optional audio capture and an always-on-top Recording HUD.",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "text-recognition": {
+    "value": "yes",
+    "quote": "Built-in **Windows WinRT OCR** (zero install, automatic Tesseract CLI fallback)",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "blurs-or-erases-areas": {
+    "value": "yes",
+    "quote": "Draw arrows, rectangles, highlights, text, pixelate, and blur directly while selecting a region",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "crop-rotate-or-resize-tools": {
+    "value": "yes",
+    "quote": "corner resize handles, undoable canvas resize, and `.sxed` project files.",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "automated-capture-workflows": {
+    "value": "yes",
+    "quote": "per-hotkey Workflows, SQLite `#tag` history search, and Watch Folders.",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "precise-selection-aids": {
+    "value": "yes",
+    "quote": "instant window snapping (skips hidden/cloaked windows), 11×11 GPU pixel magnifier loupe",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "pins-captures-on-screen": {
+    "value": "yes",
+    "quote": "image combiner + Contact Sheet grid, and Pin-to-Screen floating windows.",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "draws-while-selecting": {
+    "value": "yes",
+    "quote": "Draw arrows, rectangles, highlights, text, pixelate, and blur directly while selecting a region",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "uploads-to-imgur": {
+    "value": "yes",
+    "quote": "**AWS S3 / Cloudflare R2 / Backblaze B2 / MinIO (SigV4)**, Imgur, Discord Webhooks",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "uploads-to-cloud-storage": {
+    "value": "yes",
+    "quote": "native **AWS S3 / Cloudflare R2 / Backblaze B2 / MinIO (SigV4)**",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "url-shortening": {
+    "value": "yes",
+    "quote": "URL shorteners (`is.gd`, `TinyURL`, `.sxcu`)",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "capture-history": {
+    "value": "yes",
+    "quote": "SQLite `#tag` history search",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "system-tray-icon": {
+    "value": "yes",
+    "quote": "starts silently in your system tray",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "image-effects": {
+    "value": "yes",
+    "quote": "13 pure-Rust filters (`DropShadow`, `Border`, `RoundedCorners`, `AutoCrop`, `WatermarkText`",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "stickers-or-inserted-images": {
+    "value": "yes",
+    "quote": "`SmartEraser`, PNG sticker stamps, corner resize handles",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "color-picker-or-ruler": {
+    "value": "yes",
+    "quote": "screen color picker (`HEX`/`RGB`/`HSL`/`CMYK`), pixel ruler",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "qr-code-tools": {
+    "value": "yes",
+    "quote": "QR code generator & decoder",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "video-encoding-options": {
+    "value": "yes",
+    "quote": "MP4 (`NVENC` / `QSV` / `AMF` / `libx264`), WebM (`VP9`)",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "portable-or-no-admin-install": {
+    "value": "yes",
+    "quote": "Run it — **no administrator prompt required**",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "works-with-external-programs": {
+    "value": "yes",
+    "quote": "Drag captures directly out of the gallery into Discord, Chrome, Slack, Figma, or Explorer",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "watch-folders": {
+    "value": "yes",
+    "quote": "SQLite `#tag` history search, and Watch Folders.",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Instant UI localization across 26 languages",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "re-editable-project-files": {
+    "value": "yes",
+    "quote": "undoable canvas resize, and `.sxed` project files.",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "file-utility-tools": {
+    "value": "yes",
+    "quote": "file hash checker, directory indexer, image combiner",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "combines-or-splits-images": {
+    "value": "yes",
+    "quote": "image combiner + Contact Sheet grid",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   },
+   "eases-switching-from-sharex": {
+    "value": "yes",
+    "quote": "Full ShareX `.sxcu` custom uploader compatibility",
+    "source": "https://github.com/Ciastekbatak/VoltShot/blob/aefd822e6d31c058ab7fad183b662782a17c9cee/README.md"
+   }
+  }
+ }
+}

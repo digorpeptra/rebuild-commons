@@ -1,0 +1,1779 @@
+{
+ "software": "Sentry",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "works-with-sentry-sdks",
+   "name": "Works with Sentry SDKs",
+   "group": "Error tracking"
+  },
+  {
+   "id": "error-tracking",
+   "name": "Error tracking",
+   "group": "Error tracking"
+  },
+  {
+   "id": "self-hosting",
+   "name": "Self-hosting",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "hosted-cloud-service",
+   "name": "Hosted cloud service",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "groups-similar-errors",
+   "name": "Groups similar errors",
+   "group": "Error tracking"
+  },
+  {
+   "id": "stack-traces",
+   "name": "Stack traces",
+   "group": "Error tracking"
+  },
+  {
+   "id": "error-context-details",
+   "name": "Error context details",
+   "group": "Error tracking"
+  },
+  {
+   "id": "source-maps",
+   "name": "Source maps",
+   "group": "Error tracking"
+  },
+  {
+   "id": "own-client-sdks",
+   "name": "Own client SDKs",
+   "group": "Error tracking"
+  },
+  {
+   "id": "issue-triage-actions",
+   "name": "Issue triage actions",
+   "group": "Error tracking"
+  },
+  {
+   "id": "release-tracking",
+   "name": "Release tracking",
+   "group": "Error tracking"
+  },
+  {
+   "id": "alert-rules",
+   "name": "Alert rules",
+   "group": "Alerts and integrations"
+  },
+  {
+   "id": "new-or-regressed-issue-alerts",
+   "name": "New or regressed issue alerts",
+   "group": "Alerts and integrations"
+  },
+  {
+   "id": "chat-app-alerts",
+   "name": "Chat app alerts",
+   "group": "Alerts and integrations"
+  },
+  {
+   "id": "email-alerts",
+   "name": "Email alerts",
+   "group": "Alerts and integrations"
+  },
+  {
+   "id": "webhook-alerts",
+   "name": "Webhook alerts",
+   "group": "Alerts and integrations"
+  },
+  {
+   "id": "issue-tracker-integrations",
+   "name": "Issue tracker integrations",
+   "group": "Alerts and integrations"
+  },
+  {
+   "id": "performance-tracing",
+   "name": "Performance tracing",
+   "group": "Monitoring"
+  },
+  {
+   "id": "log-collection",
+   "name": "Log collection",
+   "group": "Monitoring"
+  },
+  {
+   "id": "log-search",
+   "name": "Log search",
+   "group": "Monitoring"
+  },
+  {
+   "id": "links-between-telemetry-types",
+   "name": "Links between telemetry types",
+   "group": "Monitoring"
+  },
+  {
+   "id": "session-replay",
+   "name": "Session replay",
+   "group": "Session replay"
+  },
+  {
+   "id": "replays-linked-to-errors",
+   "name": "Replays linked to errors",
+   "group": "Session replay"
+  },
+  {
+   "id": "replay-privacy-masking",
+   "name": "Replay privacy masking",
+   "group": "Session replay"
+  },
+  {
+   "id": "replay-sampling-controls",
+   "name": "Replay sampling controls",
+   "group": "Session replay"
+  },
+  {
+   "id": "replay-activity-timeline",
+   "name": "Replay activity timeline",
+   "group": "Session replay"
+  },
+  {
+   "id": "replay-search-or-export",
+   "name": "Replay search or export",
+   "group": "Session replay"
+  },
+  {
+   "id": "frustration-click-detection",
+   "name": "Frustration click detection",
+   "group": "Session replay"
+  },
+  {
+   "id": "docker-deployment",
+   "name": "Docker deployment",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "runs-without-external-database",
+   "name": "Runs without external database",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "external-database-support",
+   "name": "External database support",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "built-for-high-load",
+   "name": "Built for high load",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "guided-or-simple-setup",
+   "name": "Guided or simple setup",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "app-deployment-platform",
+   "name": "App deployment platform",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "uptime-monitoring",
+   "name": "Uptime monitoring",
+   "group": "Monitoring"
+  },
+  {
+   "id": "cron-job-monitoring",
+   "name": "Cron job monitoring",
+   "group": "Monitoring"
+  },
+  {
+   "id": "status-pages-or-incident-handling",
+   "name": "Status pages or incident handling",
+   "group": "Monitoring"
+  },
+  {
+   "id": "application-metrics",
+   "name": "Application metrics",
+   "group": "Monitoring"
+  },
+  {
+   "id": "real-user-or-web-analytics",
+   "name": "Real user or web analytics",
+   "group": "Monitoring"
+  },
+  {
+   "id": "release-health",
+   "name": "Release health",
+   "group": "Monitoring"
+  },
+  {
+   "id": "native-crash-symbolication",
+   "name": "Native crash symbolication",
+   "group": "Error tracking"
+  },
+  {
+   "id": "custom-error-grouping",
+   "name": "Custom error grouping",
+   "group": "Error tracking"
+  },
+  {
+   "id": "issue-occurrence-trends",
+   "name": "Issue occurrence trends",
+   "group": "Error tracking"
+  },
+  {
+   "id": "user-feedback-collection",
+   "name": "User feedback collection",
+   "group": "Error tracking"
+  },
+  {
+   "id": "team-comments",
+   "name": "Team comments",
+   "group": "Error tracking"
+  },
+  {
+   "id": "web-dashboard",
+   "name": "Web dashboard",
+   "group": "Hosting and setup"
+  },
+  {
+   "id": "mcp-server",
+   "name": "MCP server",
+   "group": "AI and developer tools"
+  },
+  {
+   "id": "coding-agent-workflows",
+   "name": "Coding agent workflows",
+   "group": "AI and developer tools"
+  },
+  {
+   "id": "ai-model-tracing",
+   "name": "AI model tracing",
+   "group": "AI and developer tools"
+  },
+  {
+   "id": "public-api",
+   "name": "Public API",
+   "group": "AI and developer tools"
+  },
+  {
+   "id": "command-line-tool",
+   "name": "Command-line tool",
+   "group": "AI and developer tools"
+  },
+  {
+   "id": "single-sign-on",
+   "name": "Single sign-on",
+   "group": "Access and data"
+  },
+  {
+   "id": "user-accounts",
+   "name": "User accounts",
+   "group": "Access and data"
+  },
+  {
+   "id": "role-based-access",
+   "name": "Role-based access",
+   "group": "Access and data"
+  },
+  {
+   "id": "multiple-projects",
+   "name": "Multiple projects",
+   "group": "Access and data"
+  },
+  {
+   "id": "access-tokens-or-ingest-keys",
+   "name": "Access tokens or ingest keys",
+   "group": "Access and data"
+  },
+  {
+   "id": "security-hardening-features",
+   "name": "Security hardening features",
+   "group": "Access and data"
+  },
+  {
+   "id": "data-retention-controls",
+   "name": "Data retention controls",
+   "group": "Access and data"
+  },
+  {
+   "id": "ingestion-rate-limits",
+   "name": "Ingestion rate limits",
+   "group": "Access and data"
+  },
+  {
+   "id": "no-mandatory-telemetry",
+   "name": "No mandatory telemetry",
+   "group": "Access and data"
+  }
+ ],
+ "answers": {
+  "highlight/highlight": {
+   "error-tracking": {
+    "value": "yes",
+    "quote": "Error Monitoring: Understand WHAT bugs are happening.",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Deploy a hobby instance in one line on Linux with Docker",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "signing up for free at [app.highlight.io]",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "groups-similar-errors": {
+    "value": "yes",
+    "quote": "Customize rules for grouping repeated errors",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "own-client-sdks": {
+    "value": "yes",
+    "quote": "All of our SDKs for highlight.io can be found in the `sdk` [directory]",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "alert-rules": {
+    "value": "yes",
+    "quote": "**Customizable Alerting Rules**: Customize how often, and where alerts are sent",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "performance-tracing": {
+    "value": "yes",
+    "quote": "Traces: Track the performance of operations on your server.",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "log-collection": {
+    "value": "yes",
+    "quote": "Logs: Dig deeper into what's happening on your server.",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "log-search": {
+    "value": "yes",
+    "quote": "Search across all your logs, with automatic property collection",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "links-between-telemetry-types": {
+    "value": "yes",
+    "quote": "See all of the sessions, errors, and logs associated to a trace.",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "session-replay": {
+    "value": "yes",
+    "quote": "highlight.io's feature set is: - [Session Replay]",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "replays-linked-to-errors": {
+    "value": "yes",
+    "quote": "**Embedded Session Replay**: See all of the sessions associated with any given error.",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "Deploy a hobby instance in one line on Linux with Docker",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "guided-or-simple-setup": {
+    "value": "yes",
+    "quote": "as easy to install as a few lines of code in any environment",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "custom-error-grouping": {
+    "value": "yes",
+    "quote": "**Customizable Error Grouping**: Customize rules for grouping repeated errors",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "team-comments": {
+    "value": "yes",
+    "quote": "Comment on errors to communicate with your team on user frustration, bugs, and more!",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "After making an account, getting started is as easy as installing",
+    "source": "https://github.com/highlight/highlight/blob/61b2287752997a54d2a48469f64b649883aa9f35/README.md"
+   }
+  },
+  "errbit/errbit": {
+   "error-tracking": {
+    "value": "yes",
+    "quote": "Errbit is a tool for collecting and managing errors from other applications.",
+    "source": "https://github.com/errbit/errbit/blob/51c72df5966d68971d91847900f3640ab36c6e63/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "The open source, self-hosted error catcher",
+    "source": "https://github.com/errbit/errbit/blob/51c72df5966d68971d91847900f3640ab36c6e63/README.md"
+   },
+   "groups-similar-errors": {
+    "value": "yes",
+    "quote": "The way Errbit arranges notices into error groups is configurable.",
+    "source": "https://github.com/errbit/errbit/blob/51c72df5966d68971d91847900f3640ab36c6e63/README.md"
+   },
+   "stack-traces": {
+    "value": "yes",
+    "quote": "Errbit uses the notice's error class, error message, complete backtrace",
+    "source": "https://github.com/errbit/errbit/blob/51c72df5966d68971d91847900f3640ab36c6e63/README.md"
+   },
+   "issue-tracker-integrations": {
+    "value": "yes",
+    "quote": "you will be able to create issues on GitHub",
+    "source": "https://github.com/errbit/errbit/blob/51c72df5966d68971d91847900f3640ab36c6e63/README.md"
+   },
+   "external-database-support": {
+    "value": "yes",
+    "quote": "* MongoDB >= 7.0",
+    "source": "https://github.com/errbit/errbit/blob/51c72df5966d68971d91847900f3640ab36c6e63/README.md"
+   },
+   "custom-error-grouping": {
+    "value": "yes",
+    "quote": "Changing the fingerprinter (under the \"Config\" menu) applies to all apps",
+    "source": "https://github.com/errbit/errbit/blob/51c72df5966d68971d91847900f3640ab36c6e63/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Notices with identical fingerprints appear in the UI as different occurrences of the same error",
+    "source": "https://github.com/errbit/errbit/blob/51c72df5966d68971d91847900f3640ab36c6e63/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "you should see the option to **Sign in with Google** on the Login page",
+    "source": "https://github.com/errbit/errbit/blob/51c72df5966d68971d91847900f3640ab36c6e63/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "You will also be able to link your GitHub profile to your user account",
+    "source": "https://github.com/errbit/errbit/blob/51c72df5966d68971d91847900f3640ab36c6e63/README.md"
+   },
+   "multiple-projects": {
+    "value": "yes",
+    "quote": "An Errbit app is a place to collect error notifications from your external application deployments.",
+    "source": "https://github.com/errbit/errbit/blob/51c72df5966d68971d91847900f3640ab36c6e63/README.md"
+   },
+   "runs-without-external-database": {
+    "value": "no",
+    "quote": "The list of requirements to install Errbit are: * Ruby 4.0 * MongoDB >= 7.0",
+    "source": "https://github.com/errbit/errbit/blob/51c72df5966d68971d91847900f3640ab36c6e63/README.md",
+    "second_check": true
+   }
+  },
+  "exceptionless/Exceptionless": {
+   "error-tracking": {
+    "value": "yes",
+    "quote": "[Exceptionless] provides real-time error reporting for your JavaScript, Node, .NET Core",
+    "source": "https://github.com/exceptionless/Exceptionless/blob/94ee2f2fb007e2b0828d4ae3e45c657f2c1ea6d8/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "For more complete setups, check out the [self hosting documentation]",
+    "source": "https://github.com/exceptionless/Exceptionless/blob/94ee2f2fb007e2b0828d4ae3e45c657f2c1ea6d8/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "We provide very reasonably priced hosting at [Exceptionless]",
+    "source": "https://github.com/exceptionless/Exceptionless/blob/94ee2f2fb007e2b0828d4ae3e45c657f2c1ea6d8/README.md"
+   },
+   "source-maps": {
+    "value": "yes",
+    "quote": "such as querying events, uploading source maps, and obtaining OAuth tokens",
+    "source": "https://github.com/exceptionless/Exceptionless/blob/94ee2f2fb007e2b0828d4ae3e45c657f2c1ea6d8/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "Exceptionless can easily be run locally using Docker",
+    "source": "https://github.com/exceptionless/Exceptionless/blob/94ee2f2fb007e2b0828d4ae3e45c657f2c1ea6d8/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "The Svelte 5 UI in `src/Exceptionless.Web/ClientApp` is the only application frontend",
+    "source": "https://github.com/exceptionless/Exceptionless/blob/94ee2f2fb007e2b0828d4ae3e45c657f2c1ea6d8/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "For a quick API walkthrough, start with [exceptionless.http]",
+    "source": "https://github.com/exceptionless/Exceptionless/blob/94ee2f2fb007e2b0828d4ae3e45c657f2c1ea6d8/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "Create an account. The first account in the system will automatically be an admin.",
+    "source": "https://github.com/exceptionless/Exceptionless/blob/94ee2f2fb007e2b0828d4ae3e45c657f2c1ea6d8/README.md"
+   }
+  },
+  "bugsink/bugsink": {
+   "works-with-sentry-sdks": {
+    "value": "yes",
+    "quote": "[Sentry-SDK compatible]",
+    "source": "https://github.com/bugsink/bugsink/blob/e4a4c6cb7807b982832b7a022f40a832cf67d3f1/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "Bugsink shows you when your code fails in production and why",
+    "source": "https://github.com/bugsink/bugsink/blob/e4a4c6cb7807b982832b7a022f40a832cf67d3f1/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "**[Self-Host] ** on infrastructure you control.",
+    "source": "https://github.com/bugsink/bugsink/blob/e4a4c6cb7807b982832b7a022f40a832cf67d3f1/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "**[Sign Up] ** and let us run Bugsink for you",
+    "source": "https://github.com/bugsink/bugsink/blob/e4a4c6cb7807b982832b7a022f40a832cf67d3f1/README.md"
+   },
+   "stack-traces": {
+    "value": "yes",
+    "quote": "with full stacktraces, local variables, and request",
+    "source": "https://github.com/bugsink/bugsink/blob/e4a4c6cb7807b982832b7a022f40a832cf67d3f1/README.md"
+   },
+   "error-context-details": {
+    "value": "yes",
+    "quote": "with full stacktraces, local variables, and request context.",
+    "source": "https://github.com/bugsink/bugsink/blob/e4a4c6cb7807b982832b7a022f40a832cf67d3f1/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "spin up a throw-away instance using Docker",
+    "source": "https://github.com/bugsink/bugsink/blob/e4a4c6cb7807b982832b7a022f40a832cf67d3f1/README.md"
+   },
+   "built-for-high-load": {
+    "value": "yes",
+    "quote": "[Scalable and reliable]",
+    "source": "https://github.com/bugsink/bugsink/blob/e4a4c6cb7807b982832b7a022f40a832cf67d3f1/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "where you'll see a login screen. The default username and password",
+    "source": "https://github.com/bugsink/bugsink/blob/e4a4c6cb7807b982832b7a022f40a832cf67d3f1/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Visit [http://localhost:8000/] , where you'll see a login screen.",
+    "source": "https://github.com/bugsink/bugsink/blob/e4a4c6cb7807b982832b7a022f40a832cf67d3f1/README.md"
+   },
+   "multiple-projects": {
+    "value": "yes",
+    "quote": "Now, you can [set up your first project] and start tracking errors.",
+    "source": "https://github.com/bugsink/bugsink/blob/e4a4c6cb7807b982832b7a022f40a832cf67d3f1/README.md"
+   }
+  },
+  "rustrak/rustrak": {
+   "works-with-sentry-sdks": {
+    "value": "yes",
+    "quote": "Any Sentry SDK works, in any language.",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "Rustrak is a self-hosted error tracker",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Rustrak is a self-hosted error tracker",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "groups-similar-errors": {
+    "value": "yes",
+    "quote": "Events are grouped into issues by a deterministic fingerprint",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "source-maps": {
+    "value": "yes",
+    "quote": "Upload source maps and a minified frame resolves back to the line you actually wrote.",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "issue-triage-actions": {
+    "value": "yes",
+    "quote": "From the list you can triage in bulk, filter by status",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "release-tracking": {
+    "value": "yes",
+    "quote": "Sessions are tracked with full Sentry SDK compatibility and aggregated per release",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "alert-rules": {
+    "value": "yes",
+    "quote": "Alert rules fire on three events, and each rule chooses its own destination",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "new-or-regressed-issue-alerts": {
+    "value": "yes",
+    "quote": "| `regression` | A resolved issue reappears |",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "chat-app-alerts": {
+    "value": "yes",
+    "quote": "Destinations are Slack (incoming webhook or bot token), SMTP email",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "email-alerts": {
+    "value": "yes",
+    "quote": "Destinations are Slack (incoming webhook or bot token), SMTP email",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "webhook-alerts": {
+    "value": "yes",
+    "quote": "SMTP email, or a plain JSON webhook.",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "performance-tracing": {
+    "value": "yes",
+    "quote": "Transactions and spans flow through a processor pipeline onto a performance dashboard",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "log-collection": {
+    "value": "yes",
+    "quote": "Rustrak stores structured logs as a first-class event type",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "links-between-telemetry-types": {
+    "value": "yes",
+    "quote": "A log emitted inside an active span carries the `trace_id`, so it links back",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "session-replay": {
+    "value": "yes",
+    "quote": "A replay shows what the user did before it broke.",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "replays-linked-to-errors": {
+    "value": "yes",
+    "quote": "Every error caught during a recording carries its replay",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "replay-privacy-masking": {
+    "value": "yes",
+    "quote": "The SDK masks all text and blocks media before anything leaves the browser",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "replay-sampling-controls": {
+    "value": "yes",
+    "quote": "replaysSessionSampleRate: 0, replaysOnErrorSampleRate: 1.0,",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "replay-activity-timeline": {
+    "value": "yes",
+    "quote": "Beside the player, the session is written down in order: clicks, typing, pages, console lines and requests",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "frustration-click-detection": {
+    "value": "yes",
+    "quote": "five of them on the same element are a **rage click**, and a rage click opens an issue.",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "This is the repository's `docker-compose.yml`",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "runs-without-external-database": {
+    "value": "yes",
+    "quote": "SQLite is the default, so this is the whole install. There is no database to provision",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "external-database-support": {
+    "value": "yes",
+    "quote": "`docker-compose.postgres.yml` runs the `:postgres` image next to a PostgreSQL service.",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "built-for-high-load": {
+    "value": "yes",
+    "quote": "a burst of 20,000 events is accepted at about 5k events per second",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "guided-or-simple-setup": {
+    "value": "yes",
+    "quote": "the whole install is one compose file and nothing to provision.",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "release-health": {
+    "value": "yes",
+    "quote": "**crash-free sessions** and **crash-free users**.",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "custom-error-grouping": {
+    "value": "yes",
+    "quote": "by a deterministic fingerprint: the one your SDK sent if it sent one",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "issue-occurrence-trends": {
+    "value": "yes",
+    "quote": "read each issue's 24-hour trend without opening anything.",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "**The dashboard is static files the server hands out**",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "the server has an MCP endpoint built in",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "coding-agent-workflows": {
+    "value": "yes",
+    "quote": "so an assistant can triage your instance in the same session it is writing the fix.",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "ai-model-tracing": {
+    "value": "yes",
+    "quote": "a per-trace waterfall of every LLM call, tool call and handoff in order.",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "The OpenAPI spec is browsable in the [API reference] .",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "Open and sign in with those credentials.",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "role-based-access": {
+    "value": "yes",
+    "quote": "Projects carry three roles, **Admin**, **Member** and **Viewer**",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "multiple-projects": {
+    "value": "yes",
+    "quote": "a contractor can be given one project and nothing else.",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "access-tokens-or-ingest-keys": {
+    "value": "yes",
+    "quote": "point Claude, Cursor or any MCP client at `https:// /mcp` with an API token",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "data-retention-controls": {
+    "value": "yes",
+    "quote": "enforces configurable retention, with manual cleanup and source-map garbage collection on demand.",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "no-mandatory-telemetry": {
+    "value": "yes",
+    "quote": "RUSTRAK_TELEMETRY=off # or DO_NOT_TRACK=1; either one is enough",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "no",
+    "quote": "Rustrak has no paid tier and no hosted plan.",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md",
+    "second_check": true
+   },
+   "real-user-or-web-analytics": {
+    "value": "partial",
+    "quote": "The first one is **Web Traffic**: who visits your site and where they come from",
+    "source": "https://github.com/rustrak/rustrak/blob/547926eb968b32c23ccc7d80598c6e487a5fc5c9/README.md",
+    "second_check": true
+   }
+  },
+  "gotempsh/temps": {
+   "works-with-sentry-sdks": {
+    "value": "yes",
+    "quote": "Sentry-compatible: point your existing Sentry SDK at Temps",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "databases, analytics, error tracking, traces, logs, uptime",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Temps is one self-hosted binary that deploys your apps",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "Rather not run a server? [Temps Cloud]",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "own-client-sdks": {
+    "value": "yes",
+    "quote": "[SDKs] — analytics, error tracking, KV and blob storage",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "alert-rules": {
+    "value": "yes",
+    "quote": "Health checks, status pages and alert rules.",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "performance-tracing": {
+    "value": "yes",
+    "quote": "OpenTelemetry ingest, with traces that follow one request across services",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "log-collection": {
+    "value": "yes",
+    "quote": "Container and request logs from every service in one searchable view",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "log-search": {
+    "value": "yes",
+    "quote": "Container and request logs from every service in one searchable view",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "session-replay": {
+    "value": "yes",
+    "quote": "Watch a visit as it happened, with form inputs masked by default.",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "replay-privacy-masking": {
+    "value": "yes",
+    "quote": "with form inputs masked by default.",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "guided-or-simple-setup": {
+    "value": "yes",
+    "quote": "curl -fsSL https://temps.sh/deploy.sh | bash",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "app-deployment-platform": {
+    "value": "yes",
+    "quote": "Temps is one self-hosted binary that deploys your apps",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "uptime-monitoring": {
+    "value": "yes",
+    "quote": "Uptime & alerts Health checks, status pages and alert rules.",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "status-pages-or-incident-handling": {
+    "value": "yes",
+    "quote": "Health checks, status pages and alert rules.",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "real-user-or-web-analytics": {
+    "value": "yes",
+    "quote": "Visitors, pages, sources, funnels and web performance, collected by your own server.",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "prints your console URL and admin password.",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "[Skills] · [CLI] · [MCP servers]",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "coding-agent-workflows": {
+    "value": "yes",
+    "quote": "point your existing Sentry SDK at Temps, then hand an issue to your coding agent.",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "run every console operation through the CLI.",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "prints your console URL and admin password.",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "multiple-projects": {
+    "value": "yes",
+    "quote": "Ask about a project and get answers from its own errors, logs and traces.",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "access-tokens-or-ingest-keys": {
+    "value": "yes",
+    "quote": "it creates a dedicated API key",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   },
+   "no-mandatory-telemetry": {
+    "value": "yes",
+    "quote": "Turn it off in **Settings › Telemetry**, or for a whole host with `TEMPS_TELEMETRY=0`.",
+    "source": "https://github.com/gotempsh/temps/blob/7fd070ab83e8e85091785644c3dd949a46b7261c/README.md"
+   }
+  },
+  "biosshot/metric": {
+   "works-with-sentry-sdks": {
+    "value": "yes",
+    "quote": "Keep the official Sentry SDKs already used by your applications.",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "**Errors and issues** — durable ingest, grouping, search, event details,",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Your telemetry stays on infrastructure you control.",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "groups-similar-errors": {
+    "value": "yes",
+    "quote": "Repeated events are grouped, while occurrence",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "stack-traces": {
+    "value": "yes",
+    "quote": "Stack traces, breadcrumbs, request data, releases,",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "error-context-details": {
+    "value": "yes",
+    "quote": "Stack traces, breadcrumbs, request data, releases, environments, users and tags arrive through the normal Sentry protocol.",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "source-maps": {
+    "value": "yes",
+    "quote": "JavaScript source maps and optional cold archives.",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "release-tracking": {
+    "value": "yes",
+    "quote": "**Releases** — deploy tracking, sessions and release health.",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "email-alerts": {
+    "value": "yes",
+    "quote": "**Alerts** — email, Telegram and signed webhook delivery with retry history.",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "chat-app-alerts": {
+    "value": "yes",
+    "quote": "**Alerts** — email, Telegram and signed webhook delivery",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "webhook-alerts": {
+    "value": "yes",
+    "quote": "email, Telegram and signed webhook delivery with retry history.",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "performance-tracing": {
+    "value": "yes",
+    "quote": "**Logs and traces** — structured logs, transactions, spans and trace views",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "log-collection": {
+    "value": "yes",
+    "quote": "**Logs and traces** — structured logs, transactions, spans and trace views",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "session-replay": {
+    "value": "yes",
+    "quote": "**Session Replay** — implemented and enabled explicitly per project after a",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "No repository clone for Docker installation.",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "external-database-support": {
+    "value": "yes",
+    "quote": "plus MongoDB or PostgreSQL",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "built-for-high-load": {
+    "value": "yes",
+    "quote": "The design envelope targets 100 million events per day",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "guided-or-simple-setup": {
+    "value": "yes",
+    "quote": "It selects a database, profile and HTTP port.",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "uptime-monitoring": {
+    "value": "yes",
+    "quote": "**Monitoring** — cron check-ins and active HTTP uptime monitors.",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "cron-job-monitoring": {
+    "value": "yes",
+    "quote": "**Monitoring** — cron check-ins and active HTTP uptime monitors.",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "application-metrics": {
+    "value": "yes",
+    "quote": "**Application metrics** — counters, gauges, distributions, dashboards and",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "release-health": {
+    "value": "yes",
+    "quote": "deploy tracking, sessions and release health.",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "issue-occurrence-trends": {
+    "value": "yes",
+    "quote": "counts, first/last seen times and trends remain visible.",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "user-feedback-collection": {
+    "value": "yes",
+    "quote": "**User evidence** — feedback, screenshots where attachments are enabled and",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "**Investigate in one web interface.**",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "Argon2id passwords, CSRF-protected sessions, scoped tokens, roles and audit",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "role-based-access": {
+    "value": "yes",
+    "quote": "scoped tokens, roles and audit",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "multiple-projects": {
+    "value": "yes",
+    "quote": "Session Replay is off for each new project.",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "access-tokens-or-ingest-keys": {
+    "value": "yes",
+    "quote": "CSRF-protected sessions, scoped tokens, roles and audit",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "security-hardening-features": {
+    "value": "yes",
+    "quote": "mandatory pre-storage scrubbing or pseudonymization,",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "data-retention-controls": {
+    "value": "yes",
+    "quote": "Every supplied profile defines memory ceilings, queues, upload limits and retention",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md"
+   },
+   "runs-without-external-database": {
+    "value": "no",
+    "quote": "one Metric process and one MongoDB or PostgreSQL server;",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md",
+    "second_check": true
+   },
+   "single-sign-on": {
+    "value": "no",
+    "quote": "Profiling, SSO, SCIM, MFA and passkeys are not available.",
+    "source": "https://github.com/biosshot/metric/blob/5207689d7e8191e7f7bd51f39a3a5d907dd7dd15/README.md",
+    "second_check": true
+   }
+  },
+  "TheHoltz/errex": {
+   "works-with-sentry-sdks": {
+    "value": "yes",
+    "quote": "Drop any Sentry SDK into your app, point it at errex",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "errex is a small self-hostable error tracker",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "**Self-hosted error tracking in 7 MB of RAM.",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "groups-similar-errors": {
+    "value": "yes",
+    "quote": "you get grouped exceptions, stack traces, occurrence counts",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "stack-traces": {
+    "value": "yes",
+    "quote": "you get grouped exceptions, stack traces, occurrence counts",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "issue-triage-actions": {
+    "value": "yes",
+    "quote": "Resolve / mute / ignore / regression detection",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "new-or-regressed-issue-alerts": {
+    "value": "yes",
+    "quote": "dispatches a webhook to Slack / Discord / Teams when the issue is new or has regressed.",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "chat-app-alerts": {
+    "value": "yes",
+    "quote": "regression detection, and Slack / Discord / Teams alerts.",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "docker run -d --name errex",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "runs-without-external-database": {
+    "value": "yes",
+    "quote": "Persistence is a single SQLite file (no Postgres, no Redis).",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "guided-or-simple-setup": {
+    "value": "yes",
+    "quote": "paste the admin token from the env, finish the wizard.",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "The whole thing is one Rust binary with a SvelteKit dashboard embedded.",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "The full env / CLI reference is in [docs/CONFIGURATION.md]",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "multiple-projects": {
+    "value": "yes",
+    "quote": "DSN auth, retention, per-project rate limits",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "access-tokens-or-ingest-keys": {
+    "value": "yes",
+    "quote": "DSN auth, retention, per-project rate limits",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "data-retention-controls": {
+    "value": "yes",
+    "quote": "DSN auth, retention, per-project rate limits",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "ingestion-rate-limits": {
+    "value": "yes",
+    "quote": "DSN auth, retention, per-project rate limits",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md"
+   },
+   "source-maps": {
+    "value": "no",
+    "quote": "Source maps and multi-tenant orgs aren't shipped yet",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md",
+    "second_check": true
+   },
+   "native-crash-symbolication": {
+    "value": "no",
+    "quote": "| ❌ | Source maps / symbolication |",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md",
+    "second_check": true
+   },
+   "mcp-server": {
+    "value": "partial",
+    "quote": "MCP server (stub — for AI triage agents)",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md",
+    "second_check": true
+   },
+   "coding-agent-workflows": {
+    "value": "partial",
+    "quote": "an AI agent can plug straight into the daemon to triage issues",
+    "source": "https://github.com/TheHoltz/errex/blob/641acd4f5148ad6a8ce193d78fc2cfccd9c85512/README.md",
+    "second_check": true
+   }
+  },
+  "epure-sh/epure": {
+   "works-with-sentry-sdks": {
+    "value": "yes",
+    "quote": "**Keep your Sentry SDK.** Change the DSN to Epure",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "Calm error tracking for SaaS built by one or two developers.",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "**Pricing.** Self-hosting is free.",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "hosted-cloud-service": {
+    "value": "yes",
+    "quote": "Cloud Pro is $29 a month, Scale $89, monthly, unlimited seats",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "groups-similar-errors": {
+    "value": "yes",
+    "quote": "Grouped issues and readable stack traces",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "stack-traces": {
+    "value": "yes",
+    "quote": "Grouped issues and readable stack traces",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "source-maps": {
+    "value": "yes",
+    "quote": "* JS/TS sourcemaps",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "issue-triage-actions": {
+    "value": "yes",
+    "quote": "* Keyboard triage",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "release-tracking": {
+    "value": "yes",
+    "quote": "* Releases and regressions",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "new-or-regressed-issue-alerts": {
+    "value": "yes",
+    "quote": "alerts fire only on a new issue, a regression or a spike",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "webhook-alerts": {
+    "value": "yes",
+    "quote": "* Alerts and webhooks",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "docker compose up -d",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "external-database-support": {
+    "value": "yes",
+    "quote": "ingest returns 202 and a worker writes Postgres.",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "guided-or-simple-setup": {
+    "value": "yes",
+    "quote": "and the in-app **Setup** wizard shows it.",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "The dashboard is the same binary.",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "or the hosted server at `https://app.epure.sh/mcp`.",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "coding-agent-workflows": {
+    "value": "yes",
+    "quote": "**Your coding agent reads the issue.**",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "command-line-tool": {
+    "value": "yes",
+    "quote": "The `@epure-sh/cli` and `@epure-sh/mcp` clients are Apache-2.0.",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "Register, create a project, copy the DSN.",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "role-based-access": {
+    "value": "yes",
+    "quote": "* RBAC and PostgreSQL RLS",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "multiple-projects": {
+    "value": "yes",
+    "quote": "* Multi-project orgs and DSN rotation",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "access-tokens-or-ingest-keys": {
+    "value": "yes",
+    "quote": "* Multi-project orgs and DSN rotation",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "security-hardening-features": {
+    "value": "yes",
+    "quote": "* RBAC and PostgreSQL RLS",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "ingestion-rate-limits": {
+    "value": "yes",
+    "quote": "100 stored per minute per identical error, 150 per throw site",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md"
+   },
+   "performance-tracing": {
+    "value": "no",
+    "quote": "Epure does not store distributed traces, session replay, continuous profiling",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md",
+    "second_check": true
+   },
+   "log-collection": {
+    "value": "no",
+    "quote": "continuous profiling, generic logs, or infrastructure metrics.",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md",
+    "second_check": true
+   },
+   "session-replay": {
+    "value": "no",
+    "quote": "Epure does not store distributed traces, session replay",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md",
+    "second_check": true
+   },
+   "runs-without-external-database": {
+    "value": "no",
+    "quote": "**Epure plus Postgres 16.**",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md",
+    "second_check": true
+   },
+   "native-crash-symbolication": {
+    "value": "no",
+    "quote": "It does not symbolicate iOS/Android.",
+    "source": "https://github.com/epure-sh/epure/blob/7f25328b19701aa5923528ce00d4360db8bb4c98/README.md",
+    "second_check": true
+   }
+  },
+  "dotnetdreamer/pocketbase-replay": {
+   "error-tracking": {
+    "value": "yes",
+    "quote": "Capture exceptions, group repeated errors into issues, and resolve or ignore",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Self-hosted session replay for web and Flutter apps, error tracking and logs",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "groups-similar-errors": {
+    "value": "yes",
+    "quote": "Capture exceptions, group repeated errors into issues",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "stack-traces": {
+    "value": "yes",
+    "quote": "Inspect occurrences, stack traces with original code through source maps",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "error-context-details": {
+    "value": "yes",
+    "quote": "stack traces with original code through source maps, and device context",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "source-maps": {
+    "value": "yes",
+    "quote": "Upload each build's source maps with `npx pb-replay-sourcemaps`",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "own-client-sdks": {
+    "value": "yes",
+    "quote": "Use a framework-independent client in web and Electron apps",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "issue-triage-actions": {
+    "value": "yes",
+    "quote": "group repeated errors into issues, and resolve or ignore issues",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "new-or-regressed-issue-alerts": {
+    "value": "yes",
+    "quote": "Alerts flag new issues and failures that return after being resolved",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "chat-app-alerts": {
+    "value": "yes",
+    "quote": "alerts in the dashboard and to a Slack, Discord or other webhook",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "webhook-alerts": {
+    "value": "yes",
+    "quote": "to a Slack, Discord or other webhook when an issue appears or returns",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "log-collection": {
+    "value": "yes",
+    "quote": "Ingest structured logs, search by message, severity, service, account",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "log-search": {
+    "value": "yes",
+    "quote": "Search messages and filter by severity, service, account, device or session",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "links-between-telemetry-types": {
+    "value": "yes",
+    "quote": "jump to the linked replay, and resolve or ignore an issue",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "session-replay": {
+    "value": "yes",
+    "quote": "Self-hosted session replay for web and Flutter apps",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "replays-linked-to-errors": {
+    "value": "yes",
+    "quote": "stack traces with original code through source maps, and device context, jump to the linked replay",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "replay-privacy-masking": {
+    "value": "yes",
+    "quote": "Input values and editable text are masked by default",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "replay-sampling-controls": {
+    "value": "yes",
+    "quote": "Select sessions with percentage sampling or verified account allowlists",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "replay-activity-timeline": {
+    "value": "yes",
+    "quote": "an activity panel synced with playback, with errors and failed requests marked",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "replay-search-or-export": {
+    "value": "yes",
+    "quote": "Find recordings by app, account, device, date or room",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "[dedicated replay server with Docker]",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "runs-without-external-database": {
+    "value": "yes",
+    "quote": "PocketBase Replay runs in one PocketBase process with SQLite",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Open `/dash/replay` on your PocketBase server to browse recordings",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "debug from production data over MCP, at one URL on your own server",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "coding-agent-workflows": {
+    "value": "yes",
+    "quote": "Let AI coding agents such as Claude Code, Cursor and VS Code debug",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "Dashboard access requires a PocketBase superuser",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "multiple-projects": {
+    "value": "yes",
+    "quote": "Find recordings by app, account, device, date or room",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "access-tokens-or-ingest-keys": {
+    "value": "yes",
+    "quote": "Optionally require revocable ingestion keys, verified accounts, or both",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "data-retention-controls": {
+    "value": "yes",
+    "quote": "Control masking, retention and storage limits from the dashboard",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   },
+   "ingestion-rate-limits": {
+    "value": "yes",
+    "quote": "Expand **Rate limits** in **Security** to adjust replay and error/log traffic separately",
+    "source": "https://github.com/dotnetdreamer/pocketbase-replay/blob/c67d352843c60c20cb8356a6d101ed933ca6a988/README.md"
+   }
+  },
+  "penpalabs/rampart": {
+   "works-with-sentry-sdks": {
+    "value": "yes",
+    "quote": "**Sentry SDKs** (point the DSN at Rampart — no Rampart SDK)",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "DSN-keyed event ingest, group-by-fingerprint into issues",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Self-hosted uptime monitoring **and** observability you can actually trust.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "groups-similar-errors": {
+    "value": "yes",
+    "quote": "group-by-fingerprint into issues",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "stack-traces": {
+    "value": "yes",
+    "quote": "new/regressed alerts, stack traces, **affected-users**",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "alert-rules": {
+    "value": "yes",
+    "quote": "Threshold rules over the tiers — error-rate, trace p95 latency, trace error-rate, log volume",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "new-or-regressed-issue-alerts": {
+    "value": "yes",
+    "quote": "group-by-fingerprint into issues, new/regressed alerts",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "chat-app-alerts": {
+    "value": "yes",
+    "quote": "Slack · Discord · Microsoft Teams · Mattermost",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "email-alerts": {
+    "value": "yes",
+    "quote": "Generic SMTP · SendGrid · Resend · Brevo · Mailgun",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "webhook-alerts": {
+    "value": "yes",
+    "quote": "HMAC-signed Generic Webhooks, and tag-based auto-routing",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "issue-tracker-integrations": {
+    "value": "yes",
+    "quote": "Linear · ClickUp · Trello · GitHub Issues · GitLab Issues",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "performance-tracing": {
+    "value": "yes",
+    "quote": "Span ingest, a proper call-tree **waterfall**",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "log-collection": {
+    "value": "yes",
+    "quote": "**OpenTelemetry** OTLP logs",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "log-search": {
+    "value": "yes",
+    "quote": "Severity + service filtering, full-text body search",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "links-between-telemetry-types": {
+    "value": "yes",
+    "quote": "a trace links to the logs emitted under its `trace_id`",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "docker compose up -d",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "external-database-support": {
+    "value": "yes",
+    "quote": "Postgres (default, every feature). MySQL/MariaDB and single-file SQLite are in beta",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "guided-or-simple-setup": {
+    "value": "yes",
+    "quote": "Get up and running in under 60 seconds.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "uptime-monitoring": {
+    "value": "yes",
+    "quote": "Self-hosted uptime monitoring **and** observability",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "cron-job-monitoring": {
+    "value": "yes",
+    "quote": "Push (anything POSTing to `/push/:token`)",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "status-pages-or-incident-handling": {
+    "value": "yes",
+    "quote": "Public, no-login pages at `/#/s/:slug`.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "application-metrics": {
+    "value": "yes",
+    "quote": "Prometheus-text metric ingest + threshold alerts on any series.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "real-user-or-web-analytics": {
+    "value": "yes",
+    "quote": "Browser snippet → Core Web Vitals (p75 LCP/INP/CLS)",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "issue-occurrence-trends": {
+    "value": "yes",
+    "quote": "**affected-users** + 7-day volume histogram",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Frontend embedded via `rust-embed`.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "API keys (`rmp_…`), multi-user RBAC",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "**SSO via OIDC** (Google/Okta/Keycloak/Authentik…)",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "create the admin account with the one-time setup token",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "role-based-access": {
+    "value": "yes",
+    "quote": "Organizations with per-org RBAC, an org switcher",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "multiple-projects": {
+    "value": "yes",
+    "quote": "Organizations with per-org RBAC, an org switcher, and OIDC→org mapping.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "access-tokens-or-ingest-keys": {
+    "value": "yes",
+    "quote": "Optional shared token gating the OTLP + RUM endpoints",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "security-hardening-features": {
+    "value": "yes",
+    "quote": "**SSRF guard** on every outbound probe",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "data-retention-controls": {
+    "value": "yes",
+    "quote": "Hourly prune loop for heartbeats + audit log. Windows configurable in the admin UI.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "ingestion-rate-limits": {
+    "value": "yes",
+    "quote": "rate-limited + optionally-authenticated ingest",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   },
+   "no-mandatory-telemetry": {
+    "value": "yes",
+    "quote": "Nothing phones home.",
+    "source": "https://github.com/penpalabs/rampart/blob/4766f3a19f82ca67da269b2cc509853625bb325a/README.md"
+   }
+  },
+  "edde746/bugs": {
+   "works-with-sentry-sdks": {
+    "value": "yes",
+    "quote": "self-hosted error tracking system compatible with Sentry SDKs",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "error-tracking": {
+    "value": "yes",
+    "quote": "Bugs receives, processes, and visualizes application errors",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "A lightweight, self-hosted error tracking system",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "stack-traces": {
+    "value": "yes",
+    "quote": "read full event payloads (stack traces, breadcrumbs, variables)",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "error-context-details": {
+    "value": "yes",
+    "quote": "read full event payloads (stack traces, breadcrumbs, variables)",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "source-maps": {
+    "value": "yes",
+    "quote": "application errors with source map support, release management, and alerting",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "issue-triage-actions": {
+    "value": "yes",
+    "quote": "full-text search, resolve/ignore issues, and leave comments",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "release-tracking": {
+    "value": "yes",
+    "quote": "| **Releases & deploys** | ✓ |",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "performance-tracing": {
+    "value": "yes",
+    "quote": "| **Performance monitoring** | ✓ |",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "docker run -p 9000:9000 -v bugs-data:/data ghcr.io/edde746/bugs:latest",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "runs-without-external-database": {
+    "value": "yes",
+    "quote": "all backed by SQLite in a single binary",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "native-crash-symbolication": {
+    "value": "yes",
+    "quote": "Crashpad minidumps are stackwalked with the CFI of their modules' uploaded debug files",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "user-feedback-collection": {
+    "value": "yes",
+    "quote": "| **User feedback** | ✓ |",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "The UI is available at `http://localhost:9000`.",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "mcp-server": {
+    "value": "yes",
+    "quote": "Set `BUGS_MCP__ENABLED=true` to expose an [MCP] server",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "coding-agent-workflows": {
+    "value": "yes",
+    "quote": "letting LLM agents query and triage your instance",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "Set `BUGS_AUTH__ADMIN_TOKEN` to secure the management API and web UI.",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "multiple-projects": {
+    "value": "yes",
+    "quote": "Create a project in the UI to get a DSN",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "access-tokens-or-ingest-keys": {
+    "value": "yes",
+    "quote": "Ingest endpoints authenticate via Sentry DSN keys.",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "data-retention-controls": {
+    "value": "yes",
+    "quote": "| `BUGS_RETENTION_DAYS` | `retention_days` | `90` | Days to keep events |",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md"
+   },
+   "uptime-monitoring": {
+    "value": "no",
+    "quote": "| **Uptime monitoring** | ✗ | ✗ | ✗ | ✓ |",
+    "source": "https://github.com/edde746/bugs/blob/1ed1ad64015eb6c0bc3159266f8afcc0ae7383e7/README.md",
+    "second_check": true
+   }
+  },
+  "HarryET/custodi": {
+   "error-tracking": {
+    "value": "yes",
+    "quote": "The open source Sentry alternative",
+    "source": "https://github.com/HarryET/custodi/blob/9ee242739b8bb50dec8ef8f3f23076faf3e822f8/README.md"
+   },
+   "external-database-support": {
+    "value": "yes",
+    "quote": "We also used Supabase for auth, storing user profile photos, and storing events.",
+    "source": "https://github.com/HarryET/custodi/blob/9ee242739b8bb50dec8ef8f3f23076faf3e822f8/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "We also used Supabase for auth, storing user profile photos",
+    "source": "https://github.com/HarryET/custodi/blob/9ee242739b8bb50dec8ef8f3f23076faf3e822f8/README.md"
+   }
+  }
+ }
+}

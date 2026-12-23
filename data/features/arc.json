@@ -1,0 +1,1592 @@
+{
+ "software": "Arc",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "imports-from-arc",
+   "name": "Imports from Arc",
+   "group": "Moving your data"
+  },
+  {
+   "id": "sidebar-tabs-or-spaces",
+   "name": "Sidebar tabs or Spaces",
+   "group": "Tabs and Spaces"
+  },
+  {
+   "id": "separate-profiles-per-space",
+   "name": "Separate profiles per Space",
+   "group": "Tabs and Spaces"
+  },
+  {
+   "id": "pinned-grouped-or-foldered-tabs",
+   "name": "Pinned, grouped or foldered tabs",
+   "group": "Tabs and Spaces"
+  },
+  {
+   "id": "auto-archives-idle-tabs",
+   "name": "Auto-archives idle tabs",
+   "group": "Tabs and Spaces"
+  },
+  {
+   "id": "split-view",
+   "name": "Split view",
+   "group": "Tabs and Spaces"
+  },
+  {
+   "id": "command-bar",
+   "name": "Command bar",
+   "group": "Navigation and windows"
+  },
+  {
+   "id": "chrome-extensions",
+   "name": "Chrome extensions",
+   "group": "Customisation"
+  },
+  {
+   "id": "restyles-websites-with-boosts",
+   "name": "Restyles websites with Boosts",
+   "group": "Customisation"
+  },
+  {
+   "id": "peek-link-previews",
+   "name": "Peek link previews",
+   "group": "Navigation and windows"
+  },
+  {
+   "id": "little-window-for-links",
+   "name": "Little window for links",
+   "group": "Navigation and windows"
+  },
+  {
+   "id": "routes-links-to-spaces",
+   "name": "Routes links to Spaces",
+   "group": "Navigation and windows"
+  },
+  {
+   "id": "runs-on-macos",
+   "name": "Runs on macOS",
+   "group": "Platforms and project"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Platforms and project"
+  },
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Platforms and project"
+  },
+  {
+   "id": "runs-on-apple-mobile-devices",
+   "name": "Runs on Apple mobile devices",
+   "group": "Platforms and project"
+  },
+  {
+   "id": "syncs-with-end-to-end-encryption",
+   "name": "Syncs with end-to-end encryption",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "imports-from-other-browsers",
+   "name": "Imports from other browsers",
+   "group": "Moving your data"
+  },
+  {
+   "id": "password-manager",
+   "name": "Password manager",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "built-in-ad-blocker",
+   "name": "Built-in ad blocker",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "no-account-or-telemetry",
+   "name": "No account or telemetry",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "built-on-chromium",
+   "name": "Built on Chromium",
+   "group": "Platforms and project"
+  },
+  {
+   "id": "built-on-firefox",
+   "name": "Built on Firefox",
+   "group": "Platforms and project"
+  },
+  {
+   "id": "built-on-webkit",
+   "name": "Built on WebKit",
+   "group": "Platforms and project"
+  },
+  {
+   "id": "custom-keyboard-shortcuts",
+   "name": "Custom keyboard shortcuts",
+   "group": "Customisation"
+  },
+  {
+   "id": "custom-themes",
+   "name": "Custom themes",
+   "group": "Customisation"
+  },
+  {
+   "id": "appearance-choices",
+   "name": "Appearance choices",
+   "group": "Customisation"
+  },
+  {
+   "id": "adjustable-sidebar",
+   "name": "Adjustable sidebar",
+   "group": "Customisation"
+  },
+  {
+   "id": "multiple-windows",
+   "name": "Multiple windows",
+   "group": "Navigation and windows"
+  },
+  {
+   "id": "tab-switcher-or-overview",
+   "name": "Tab switcher or overview",
+   "group": "Navigation and windows"
+  },
+  {
+   "id": "mouse-swipe-or-trackpad-features",
+   "name": "Mouse, swipe or trackpad features",
+   "group": "Navigation and windows"
+  },
+  {
+   "id": "custom-search-options",
+   "name": "Custom search options",
+   "group": "Navigation and windows"
+  },
+  {
+   "id": "command-bar-launcher-tools",
+   "name": "Command bar launcher tools",
+   "group": "Navigation and windows"
+  },
+  {
+   "id": "live-folders",
+   "name": "Live folders",
+   "group": "Tabs and Spaces"
+  },
+  {
+   "id": "puts-inactive-tabs-to-sleep",
+   "name": "Puts inactive tabs to sleep",
+   "group": "Tabs and Spaces"
+  },
+  {
+   "id": "private-browsing",
+   "name": "Private browsing",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "per-site-controls",
+   "name": "Per-site controls",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "safe-browsing-protection",
+   "name": "Safe browsing protection",
+   "group": "Privacy and security"
+  },
+  {
+   "id": "picture-in-picture",
+   "name": "Picture in picture",
+   "group": "Page tools"
+  },
+  {
+   "id": "download-or-library-tools",
+   "name": "Download or library tools",
+   "group": "Page tools"
+  },
+  {
+   "id": "canvas-capture-or-note-tools",
+   "name": "Canvas, capture or note tools",
+   "group": "Page tools"
+  },
+  {
+   "id": "reader-mode",
+   "name": "Reader mode",
+   "group": "Page tools"
+  },
+  {
+   "id": "page-translation",
+   "name": "Page translation",
+   "group": "Page tools"
+  },
+  {
+   "id": "find-in-page-or-zoom",
+   "name": "Find in page or zoom",
+   "group": "Page tools"
+  },
+  {
+   "id": "copies-url-as-markdown",
+   "name": "Copies URL as Markdown",
+   "group": "Page tools"
+  },
+  {
+   "id": "developer-tools",
+   "name": "Developer tools",
+   "group": "Page tools"
+  },
+  {
+   "id": "ai-tab-organising-or-search",
+   "name": "AI tab organising or search",
+   "group": "AI and agents"
+  },
+  {
+   "id": "ai-answers-about-pages",
+   "name": "AI answers about pages",
+   "group": "AI and agents"
+  },
+  {
+   "id": "bring-your-own-ai",
+   "name": "Bring your own AI",
+   "group": "AI and agents"
+  },
+  {
+   "id": "lets-ai-agents-access-browser",
+   "name": "Lets AI agents access browser",
+   "group": "AI and agents"
+  },
+  {
+   "id": "coding-agent-workspace",
+   "name": "Coding agent workspace",
+   "group": "AI and agents"
+  },
+  {
+   "id": "agent-safety-controls",
+   "name": "Agent safety controls",
+   "group": "AI and agents"
+  },
+  {
+   "id": "exports-your-data",
+   "name": "Exports your data",
+   "group": "Moving your data"
+  },
+  {
+   "id": "imports-data-files",
+   "name": "Imports data files",
+   "group": "Moving your data"
+  },
+  {
+   "id": "updates-or-verified-releases",
+   "name": "Updates or verified releases",
+   "group": "Platforms and project"
+  },
+  {
+   "id": "interface-in-several-languages",
+   "name": "Interface in several languages",
+   "group": "Platforms and project"
+  },
+  {
+   "id": "help-or-bug-reporting",
+   "name": "Help or bug reporting",
+   "group": "Platforms and project"
+  },
+  {
+   "id": "can-be-default-browser",
+   "name": "Can be default browser",
+   "group": "Platforms and project"
+  },
+  {
+   "id": "macos-system-integrations",
+   "name": "macOS system integrations",
+   "group": "Platforms and project"
+  },
+  {
+   "id": "site-compatibility-aids",
+   "name": "Site compatibility aids",
+   "group": "Page tools"
+  }
+ ],
+ "answers": {
+  "zen-browser/desktop": {
+   "built-on-firefox": {
+    "value": "yes",
+    "quote": "Zen is a firefox-based browser",
+    "source": "https://github.com/zen-browser/desktop/blob/5118d152708c8d49c849cd1fd97ecfa3a3d384d8/README.md"
+   },
+   "help-or-bug-reporting": {
+    "value": "yes",
+    "quote": "If you'd like to report a bug, please do so on our [GitHub Issues page]",
+    "source": "https://github.com/zen-browser/desktop/blob/5118d152708c8d49c849cd1fd97ecfa3a3d384d8/README.md"
+   }
+  },
+  "brave/brave-browser": {
+   "interface-in-several-languages": {
+    "value": "yes",
+    "quote": "Help us translate Brave to your language by submitting translations",
+    "source": "https://github.com/brave/brave-browser/blob/7e68858e011568fff33f64b0a5113054fb144157/README.md"
+   },
+   "help-or-bug-reporting": {
+    "value": "yes",
+    "quote": "[Issues] : Bug reports and feature requests for the Brave Browser.",
+    "source": "https://github.com/brave/brave-browser/blob/7e68858e011568fff33f64b0a5113054fb144157/README.md"
+   }
+  },
+  "BrowserWorks/waterfox": {
+   "built-on-firefox": {
+    "value": "yes",
+    "quote": "Waterfox is a customisable browser based on Mozilla Firefox.",
+    "source": "https://github.com/BrowserWorks/waterfox/blob/f1026ba6f4daf15fe9d0957861506bedce263bac/README.md"
+   }
+  },
+  "doorhinge-apps/Aura-Browser": {
+   "runs-on-apple-mobile-devices": {
+    "value": "yes",
+    "quote": "This version works iOS 17, 18, and 26 as of the most recent testing.",
+    "source": "https://github.com/doorhinge-apps/Aura-Browser/blob/9e1b26946c47020dc9b49c4c3b05b230b298f852/README.md"
+   },
+   "built-on-webkit": {
+    "value": "yes",
+    "quote": "It is built with SwiftUI and used WebKit for displaying webpages.",
+    "source": "https://github.com/doorhinge-apps/Aura-Browser/blob/9e1b26946c47020dc9b49c4c3b05b230b298f852/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "### Aura on macOS (Catalyst)",
+    "source": "https://github.com/doorhinge-apps/Aura-Browser/blob/9e1b26946c47020dc9b49c4c3b05b230b298f852/README.md"
+   },
+   "help-or-bug-reporting": {
+    "value": "yes",
+    "quote": "send an email to aura@doorhingeapps.com or create a post with the Feedback flair on the subreddit.",
+    "source": "https://github.com/doorhinge-apps/Aura-Browser/blob/9e1b26946c47020dc9b49c4c3b05b230b298f852/README.md"
+   }
+  },
+  "Undermove/meridian-browser": {
+   "imports-from-arc": {
+    "value": "yes",
+    "quote": "Spaces with their colours and icons, pinned tabs, folders, Favorites and Today, your **logins**",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "sidebar-tabs-or-spaces": {
+    "value": "yes",
+    "quote": "the sidebar, Spaces and Boosts, with your whole setup brought over in one click.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "separate-profiles-per-space": {
+    "value": "yes",
+    "quote": "Spaces with their own colour, icon and profile : separate cookies and logins for work and personal.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "pinned-grouped-or-foldered-tabs": {
+    "value": "yes",
+    "quote": "**Pinned tabs and folders** that remember their home page",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "auto-archives-idle-tabs": {
+    "value": "yes",
+    "quote": "a **Today** list that archives itself after 12 hours.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "split-view": {
+    "value": "yes",
+    "quote": "Split view ( ⌃⇧= ) with a draggable divider.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "command-bar": {
+    "value": "yes",
+    "quote": "⌘T command bar : open tabs in every space, history, the archive, commands and the web in one list.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "chrome-extensions": {
+    "value": "yes",
+    "quote": "sites, Google sign-in, passkeys and extensions work like in Chrome.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "restyles-websites-with-boosts": {
+    "value": "yes",
+    "quote": "Boosts , as in Arc: a site your way (colour, dark mode, font, Zap to hide elements",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "peek-link-previews": {
+    "value": "yes",
+    "quote": "**Peek**: links from pinned tabs open in an overlay; expand to a tab or a split.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "little-window-for-links": {
+    "value": "yes",
+    "quote": "**Little window**: links from other apps open in a small window",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "routes-links-to-spaces": {
+    "value": "yes",
+    "quote": "send links from other apps to the right space by domain or pattern.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "**macOS** (Apple silicon)",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "**Windows 10 and 11** (x64)",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "imports-from-other-browsers": {
+    "value": "yes",
+    "quote": "File › Import from Chrome…: a space per Chrome profile, its bookmarks as pinned tabs and folders",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "built-in-ad-blocker": {
+    "value": "yes",
+    "quote": "built-in ad and tracker blocking",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "no-account-or-telemetry": {
+    "value": "yes",
+    "quote": "No account, no server, no telemetry.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "built-on-chromium": {
+    "value": "yes",
+    "quote": "It's free, open source and built on Chromium",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "custom-keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "a hideable sidebar on either side, every shortcut configurable.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "a theme editor per space",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "adjustable-sidebar": {
+    "value": "yes",
+    "quote": "a hideable sidebar on either side",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "private-browsing": {
+    "value": "yes",
+    "quote": "Also: private windows, a theme editor per space",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "download-or-library-tools": {
+    "value": "yes",
+    "quote": "| Archive / downloads | `⌥⌘A` / `⇧⌘J` |",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "page-translation": {
+    "value": "yes",
+    "quote": "reading pages, clicks, typing, screenshots, split view, Boosts, translation",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "developer-tools": {
+    "value": "yes",
+    "quote": "a browser tab with a file tree, the Monaco editor and real terminals.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "ai-tab-organising-or-search": {
+    "value": "yes",
+    "quote": "**Bring your own AI** for ⌘J, Tidy and link previews",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "ai-answers-about-pages": {
+    "value": "yes",
+    "quote": "Ask a question right there and the answer streams under it.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "bring-your-own-ai": {
+    "value": "yes",
+    "quote": "a Claude API key, GitHub Copilot, or a free local model in Ollama or LM Studio.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "lets-ai-agents-access-browser": {
+    "value": "yes",
+    "quote": "Claude Code, Claude Desktop, Codex or any MCP client can read and drive your browser",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "coding-agent-workspace": {
+    "value": "yes",
+    "quote": "One-click launchers for Claude Code, Codex, Gemini CLI, Copilot, OpenCode and more.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "agent-safety-controls": {
+    "value": "yes",
+    "quote": "Everything, but every navigate / click / type / tab change waits for your OK.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "updates-or-verified-releases": {
+    "value": "yes",
+    "quote": "**Updates** come by themselves: Meridian checks every 20 minutes",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "help-or-bug-reporting": {
+    "value": "yes",
+    "quote": "Found a vulnerability? Please report it privately, as [SECURITY.md] describes.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md"
+   },
+   "runs-on-linux": {
+    "value": "no",
+    "quote": "Linux and Intel Macs aren't supported by the current version.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md",
+    "second_check": true
+   },
+   "syncs-with-end-to-end-encryption": {
+    "value": "no",
+    "quote": "No password manager or sync of its own yet.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md",
+    "second_check": true
+   },
+   "password-manager": {
+    "value": "no",
+    "quote": "No password manager or sync of its own yet.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md",
+    "second_check": true
+   },
+   "live-folders": {
+    "value": "no",
+    "quote": "Live folders with your GitHub pull requests and recent Google Docs.",
+    "source": "https://github.com/Undermove/meridian-browser/blob/5d2bad9dd9a335baca196796d250a909a7e655d0/README.md",
+    "second_check": true
+   }
+  },
+  "cyang2020/brk": {
+   "imports-from-arc": {
+    "value": "yes",
+    "quote": "Spaces, pinned tabs, Today, folders, split views and Favorites, one to one, plus history, passwords and site logins",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "sidebar-tabs-or-spaces": {
+    "value": "yes",
+    "quote": "Everything you know from Arc is here: the sidebar, Spaces, Favorites, Pinned tabs",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "pinned-grouped-or-foldered-tabs": {
+    "value": "yes",
+    "quote": "the sidebar, Spaces, Favorites, Pinned tabs, split view",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "split-view": {
+    "value": "yes",
+    "quote": "Favorites, Pinned tabs, split view, Little Arc, Peek, Boosts",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "command-bar": {
+    "value": "yes",
+    "quote": "Inspired by Raycast, the command bar does much more than open pages.",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "chrome-extensions": {
+    "value": "yes",
+    "quote": "Extensions install from the Chrome Web Store and appear in site controls",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "restyles-websites-with-boosts": {
+    "value": "yes",
+    "quote": "Little Arc, Peek, Boosts, the Library, the command bar and the shortcuts.",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "peek-link-previews": {
+    "value": "yes",
+    "quote": "split view, Little Arc, Peek, Boosts, the Library",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "little-window-for-links": {
+    "value": "yes",
+    "quote": "Pinned tabs, split view, Little Arc, Peek, Boosts",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "routes-links-to-spaces": {
+    "value": "yes",
+    "quote": "Links sent from other apps open and are routed by Air Traffic Control",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Needs macOS 14 Sonoma or later.",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "imports-from-other-browsers": {
+    "value": "yes",
+    "quote": "**Chrome, Brave, Edge, Vivaldi, Opera, Opera GX**",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "password-manager": {
+    "value": "yes",
+    "quote": "Passwords go into Brk's own Chromium password store, so login forms fill in by themselves",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "built-in-ad-blocker": {
+    "value": "yes",
+    "quote": "your bookmarks, Favorites, a theme, the ad blocker, Max and the default browser.",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "no-account-or-telemetry": {
+    "value": "yes",
+    "quote": "There is no Brk account.",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "built-on-chromium": {
+    "value": "yes",
+    "quote": "Passwords go into Brk's own Chromium password store",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "your bookmarks, Favorites, a theme, the ad blocker",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "multiple-windows": {
+    "value": "yes",
+    "quote": "its menu has New Window and New Incognito Window.",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "mouse-swipe-or-trackpad-features": {
+    "value": "yes",
+    "quote": "Back and forward buttons and mouse-driver swipes go back and forward over a page",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "custom-search-options": {
+    "value": "yes",
+    "quote": "| A site's name + Tab | Search inside that site. |",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "command-bar-launcher-tools": {
+    "value": "yes",
+    "quote": "Currency, unit and time-zone conversions.",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "puts-inactive-tabs-to-sleep": {
+    "value": "yes",
+    "quote": "The keep-alive, picture-in-picture and suspension rules work",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "private-browsing": {
+    "value": "yes",
+    "quote": "its menu has New Window and New Incognito Window.",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "per-site-controls": {
+    "value": "yes",
+    "quote": "The keep-alive, picture-in-picture and suspension rules work",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "download-or-library-tools": {
+    "value": "yes",
+    "quote": "Rest the pointer on the button to see your four newest downloads and captures",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "page-translation": {
+    "value": "yes",
+    "quote": "Translate text, or the whole page.",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "find-in-page-or-zoom": {
+    "value": "yes",
+    "quote": "⌘F only finds text",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "ai-tab-organising-or-search": {
+    "value": "yes",
+    "quote": "Naming tabs and groups, tidying Today into groups and spotting duplicate tabs",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "ai-answers-about-pages": {
+    "value": "yes",
+    "quote": "Ask about the page you are on, or summarise it.",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "bring-your-own-ai": {
+    "value": "yes",
+    "quote": "To use your own Anthropic or OpenAI API key instead, add it under Settings",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "lets-ai-agents-access-browser": {
+    "value": "yes",
+    "quote": "The agent reads them, compares them, and can open, close, group, move and split tabs for you.",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "agent-safety-controls": {
+    "value": "yes",
+    "quote": "every tool the agent wants to run waits for your OK.",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "imports-data-files": {
+    "value": "yes",
+    "quote": "An exported HTML, JSON or CSV file",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "updates-or-verified-releases": {
+    "value": "yes",
+    "quote": "Brk checks for signed updates and shows a button above the sidebar's Spaces dock",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "help-or-bug-reporting": {
+    "value": "yes",
+    "quote": "Help › **Report a Bug…** or **Send Feedback…** opens a GitHub issue",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "macos-system-integrations": {
+    "value": "yes",
+    "quote": "The Dock icon shows download progress, and its menu has New Window and New Incognito Window.",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md"
+   },
+   "can-be-default-browser": {
+    "value": "partial",
+    "quote": "the default-browser status is read only once, when Settings opens, and a failure to become the default is not reported.",
+    "source": "https://github.com/cyang2020/brk/blob/3af312e171ddf6f19fa4ae9ca349aa44626945a5/README.md",
+    "second_check": true
+   }
+  },
+  "amsultan2010/radian-browser": {
+   "imports-from-arc": {
+    "value": "yes",
+    "quote": "Import from Arc… brings over Spaces, pinned tabs, folders, favorites and profiles.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "sidebar-tabs-or-spaces": {
+    "value": "yes",
+    "quote": "Spaces with their own icon, theme and profile, switched with ⌃1–⌃9",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "separate-profiles-per-space": {
+    "value": "yes",
+    "quote": "Profiles keep cookies, logins and favorites apart.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "pinned-grouped-or-foldered-tabs": {
+    "value": "yes",
+    "quote": "Favorites tiles, pinned tabs, folders and Today tabs, with drag and drop",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "auto-archives-idle-tabs": {
+    "value": "yes",
+    "quote": "Idle Today tabs archive themselves after 12 hours",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "split-view": {
+    "value": "yes",
+    "quote": "Split View holds up to four panes",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "command-bar": {
+    "value": "yes",
+    "quote": "⌘T and ⌘L open one bar for addresses, search, open tabs, history, actions",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "chrome-extensions": {
+    "value": "yes",
+    "quote": "Install from the Chrome Web Store, with signatures checked.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "restyles-websites-with-boosts": {
+    "value": "yes",
+    "quote": "Boosts restyle a site with your own CSS, and Zap hides an element.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "peek-link-previews": {
+    "value": "yes",
+    "quote": "Links leaving a pinned tab, or ⇧-clicked links, open in Peek over the page",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "little-window-for-links": {
+    "value": "yes",
+    "quote": "Little Radian (⌥⌘N) opens a small command bar, then a small window",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Radian needs macOS 13 Ventura or later on a Mac with Apple Silicon.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "imports-from-other-browsers": {
+    "value": "yes",
+    "quote": "Bookmarks import from Chrome, Brave, Edge, Vivaldi, Opera, Firefox and Safari.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "password-manager": {
+    "value": "yes",
+    "quote": "A password manager encrypted with the macOS keychain, with CSV import and export.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "built-in-ad-blocker": {
+    "value": "yes",
+    "quote": "A built-in ad and tracker blocker (about 24,000 domains) with per-site exceptions.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "built-on-chromium": {
+    "value": "yes",
+    "quote": "Radian is a Chromium browser for the Mac",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "custom-keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "you can change them in *Settings → Keyboard shortcuts*.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "A gradient theme per Space: one to three colours picked on a colour field",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "appearance-choices": {
+    "value": "yes",
+    "quote": "light, dark or automatic, and pages of ready-made swatches",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "adjustable-sidebar": {
+    "value": "yes",
+    "quote": "Resizable, hidden with ⌘S and revealed by hovering the left edge.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "multiple-windows": {
+    "value": "yes",
+    "quote": "Several windows share the same sidebar, and all of them come back on relaunch.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "tab-switcher-or-overview": {
+    "value": "yes",
+    "quote": "⌃Tab switches between recent tabs",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "mouse-swipe-or-trackpad-features": {
+    "value": "yes",
+    "quote": "The trackpad taps as a dragged tab finds its place, on drops and on page swipes",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "custom-search-options": {
+    "value": "yes",
+    "quote": "you can add your own Site Search shortcuts.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "command-bar-launcher-tools": {
+    "value": "yes",
+    "quote": "history, actions (with their shortcuts) and search suggestions",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "puts-inactive-tabs-to-sleep": {
+    "value": "yes",
+    "quote": "old tabs are put to sleep, as are background tabs that keep burning CPU",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "private-browsing": {
+    "value": "yes",
+    "quote": "Incognito windows with ⇧⌘N.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "per-site-controls": {
+    "value": "yes",
+    "quote": "Copied URLs lose their tracking parameters. Per-site permissions.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "picture-in-picture": {
+    "value": "yes",
+    "quote": "a mini media player in the sidebar and automatic Picture in Picture.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "download-or-library-tools": {
+    "value": "yes",
+    "quote": "The Library takes the sidebar's place, as in Arc, with media, downloads",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "canvas-capture-or-note-tools": {
+    "value": "yes",
+    "quote": "Easels (⌃⇧E) are infinite canvases for text, images, shapes, arrows and sticky notes",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "copies-url-as-markdown": {
+    "value": "yes",
+    "quote": "| Copy URL / as Markdown | ⇧⌘C / ⌥⇧⌘C |",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "exports-your-data": {
+    "value": "yes",
+    "quote": "A password manager encrypted with the macOS keychain, with CSV import and export.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "imports-data-files": {
+    "value": "yes",
+    "quote": "A password manager encrypted with the macOS keychain, with CSV import and export.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "updates-or-verified-releases": {
+    "value": "yes",
+    "quote": "Radian checks GitHub Releases for a new version at most once a day",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "interface-in-several-languages": {
+    "value": "yes",
+    "quote": "Arc's wording in English, French, Spanish, Portuguese, German, Dutch and Italian",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "help-or-bug-reporting": {
+    "value": "yes",
+    "quote": "The full list is in *Help → Essential Keyboard Shortcuts*",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "macos-system-integrations": {
+    "value": "yes",
+    "quote": "A password manager encrypted with the macOS keychain",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "site-compatibility-aids": {
+    "value": "yes",
+    "quote": "**Protected video (Widevine):** `ORBE_DRM=1 npm start` uses the castLabs build of Electron",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md"
+   },
+   "runs-on-windows": {
+    "value": "no",
+    "quote": "there is no Windows or Linux version.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md",
+    "second_check": true
+   },
+   "runs-on-linux": {
+    "value": "no",
+    "quote": "there is no Windows or Linux version.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md",
+    "second_check": true
+   },
+   "syncs-with-end-to-end-encryption": {
+    "value": "no",
+    "quote": "No AI features, no account and no sync for now.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md",
+    "second_check": true
+   },
+   "ai-tab-organising-or-search": {
+    "value": "no",
+    "quote": "Not planned for now: accounts, sync, AI features.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md",
+    "second_check": true
+   },
+   "ai-answers-about-pages": {
+    "value": "no",
+    "quote": "It is just a browser. No AI features, no account and no sync for now.",
+    "source": "https://github.com/amsultan2010/radian-browser/blob/dbb8c115f3405378b4b5fc471ee027b68e1df505/README.md",
+    "second_check": true
+   }
+  },
+  "yenebeb/yarc": {
+   "imports-from-arc": {
+    "value": "yes",
+    "quote": "Import your Arc spaces, tabs and history into YARC in one step.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "sidebar-tabs-or-spaces": {
+    "value": "yes",
+    "quote": "YARC keeps its vertical-tab sidebar, Spaces, the command bar and split view",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "separate-profiles-per-space": {
+    "value": "yes",
+    "quote": "its own profile with separate logins, history and extensions.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "pinned-grouped-or-foldered-tabs": {
+    "value": "yes",
+    "quote": "**Pinned tabs** remember their page; `⌘W` only unloads them.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "auto-archives-idle-tabs": {
+    "value": "yes",
+    "quote": "**Today tabs** archive themselves after 12 hours",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "split-view": {
+    "value": "yes",
+    "quote": "Up to four tabs, side by side or stacked.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "command-bar": {
+    "value": "yes",
+    "quote": "⌘T opens a tab, searches, switches to an open tab or runs a command.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "chrome-extensions": {
+    "value": "yes",
+    "quote": "**Chrome extensions** from the Chrome Web Store, per profile",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "restyles-websites-with-boosts": {
+    "value": "yes",
+    "quote": "**Bends** change a site for good: zap parts of it, restyle it",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "peek-link-previews": {
+    "value": "yes",
+    "quote": "Links from pinned tabs and favorites to other sites open in a card over the page.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "little-window-for-links": {
+    "value": "yes",
+    "quote": "**Little Window:** links from other apps open in a small window.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "| macOS 13+, Apple silicon | `YARC- -arm64.dmg` |",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "| Windows 10 / 11 | `YARC-Setup- -x64.exe`",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "| Linux | `YARC- -x86_64.AppImage`, or `YARC- -amd64.deb` for Debian and Ubuntu |",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "syncs-with-end-to-end-encryption": {
+    "value": "yes",
+    "quote": "End-to-end encrypted, through Google Drive, OneDrive, Dropbox, iCloud Drive, your own server",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "imports-from-other-browsers": {
+    "value": "yes",
+    "quote": "**Import** from Arc, Zen, Chrome, Edge and Brave",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "built-in-ad-blocker": {
+    "value": "yes",
+    "quote": "**Ads and trackers** are blocked out of the box.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "no-account-or-telemetry": {
+    "value": "yes",
+    "quote": "No telemetry, no account, no YARC servers.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "built-on-chromium": {
+    "value": "yes",
+    "quote": "A free, open-source, Chromium-based browser for people who loved Arc.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "custom-keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "where you can change them: click one and press the new keys.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "Each space has its own color",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "appearance-choices": {
+    "value": "yes",
+    "quote": "the Library, light and dark themes",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "multiple-windows": {
+    "value": "yes",
+    "quote": "**Several windows**, all with the same sidebar.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "tab-switcher-or-overview": {
+    "value": "yes",
+    "quote": "Find in page, a `Ctrl+Tab` switcher, the Library",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "mouse-swipe-or-trackpad-features": {
+    "value": "yes",
+    "quote": "Swipe on the sidebar, or press Ctrl+1–9",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "command-bar-launcher-tools": {
+    "value": "yes",
+    "quote": "switches to an open tab or runs a command.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "live-folders": {
+    "value": "yes",
+    "quote": "**Live folders** fill themselves with your GitHub pull requests or any RSS feed",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "picture-in-picture": {
+    "value": "yes",
+    "quote": "it keeps going in a small player in front of all your apps.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "download-or-library-tools": {
+    "value": "yes",
+    "quote": "| Library | `⌘⇧L` | `Ctrl+Shift+L` |",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "canvas-capture-or-note-tools": {
+    "value": "yes",
+    "quote": "⌘⇧2 captures part of a page onto a board in your sidebar",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "find-in-page-or-zoom": {
+    "value": "yes",
+    "quote": "Find in page, a `Ctrl+Tab` switcher",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "copies-url-as-markdown": {
+    "value": "yes",
+    "quote": "| Copy URL as Markdown | `⌘⇧⌥C` | `Ctrl+Shift+Alt+C` |",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "developer-tools": {
+    "value": "yes",
+    "quote": "| Developer tools | `⌘⌥I` / `F12` | `Ctrl+Shift+I` / `F12` |",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "bring-your-own-ai": {
+    "value": "yes",
+    "quote": "**AI apps** like Claude Code, Cursor and Codex can read and use the tabs",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "lets-ai-agents-access-browser": {
+    "value": "yes",
+    "quote": "can read and use the tabs of the spaces you choose, and your Bends, over MCP",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "agent-safety-controls": {
+    "value": "yes",
+    "quote": "They ask before going to new sites after reading, typing passwords, or sending most forms",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "exports-your-data": {
+    "value": "yes",
+    "quote": "*Export Everything* takes it all with you if you leave.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "imports-data-files": {
+    "value": "yes",
+    "quote": "or a bookmarks file from any browser.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "updates-or-verified-releases": {
+    "value": "yes",
+    "quote": "Updates are signed and checked before they install.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "help-or-bug-reporting": {
+    "value": "yes",
+    "quote": "**Report a leak:** something is broken",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "can-be-default-browser": {
+    "value": "yes",
+    "quote": "To make YARC your default browser, run *Make YARC the Default Browser*",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "site-compatibility-aids": {
+    "value": "yes",
+    "quote": "*Open in Chrome* for the odd site that needs it.",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md"
+   },
+   "password-manager": {
+    "value": "no",
+    "quote": "YARC keeps no passwords, so there are none to export",
+    "source": "https://github.com/yenebeb/yarc/blob/5a28b4c84b4fbc7f8931edd57bbbec2a1c6769c7/README.md",
+    "second_check": true
+   }
+  },
+  "SailfishBrowser/iOS": {
+   "pinned-grouped-or-foldered-tabs": {
+    "value": "yes",
+    "quote": "Pinned tabs, private tabs, and tabs that archive themselves",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "auto-archives-idle-tabs": {
+    "value": "yes",
+    "quote": "tabs that archive themselves after anywhere from 12 hours to 30 days",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "runs-on-apple-mobile-devices": {
+    "value": "yes",
+    "quote": "Sail is Sailfish for iPhone: the same calm, fast browser, in your pocket.",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "built-in-ad-blocker": {
+    "value": "yes",
+    "quote": "Ads, trackers and cookie banners blocked from the start, each with its own switch",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "built-on-webkit": {
+    "value": "yes",
+    "quote": "WebKit tabs, content blocking and the page shield",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "tab-switcher-or-overview": {
+    "value": "yes",
+    "quote": "pinch in on a page at its smallest zoom to see every tab side by side",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "mouse-swipe-or-trackpad-features": {
+    "value": "yes",
+    "quote": "Swipe along the bottom bar to go from tab to tab",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "custom-search-options": {
+    "value": "yes",
+    "quote": "Search with Google, DuckDuckGo, Bing, Ecosia, Kagi or Perplexity",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "private-browsing": {
+    "value": "yes",
+    "quote": "Pinned tabs, private tabs, and tabs that archive themselves",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "per-site-controls": {
+    "value": "yes",
+    "quote": "each with its own switch, and per-site settings",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "download-or-library-tools": {
+    "value": "yes",
+    "quote": "find on page, page zoom, desktop sites and downloads",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "reader-mode": {
+    "value": "yes",
+    "quote": "Reader mode, page translation, find on page, page zoom",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "page-translation": {
+    "value": "yes",
+    "quote": "Reader mode, page translation, find on page, page zoom",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "find-in-page-or-zoom": {
+    "value": "yes",
+    "quote": "Reader mode, page translation, find on page, page zoom",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "exports-your-data": {
+    "value": "yes",
+    "quote": "Export your open tabs as a list of links and import them again",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "imports-data-files": {
+    "value": "yes",
+    "quote": "import them again, including the list Arc's Export Open Tabs makes",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "updates-or-verified-releases": {
+    "value": "yes",
+    "quote": "TestFlight installs it and keeps it up to date.",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   },
+   "site-compatibility-aids": {
+    "value": "yes",
+    "quote": "find on page, page zoom, desktop sites and downloads",
+    "source": "https://github.com/SailfishBrowser/iOS/blob/608e04a919f1685afe5420b29e9906ae7658abb2/README.md"
+   }
+  },
+  "JoSanson/velair": {
+   "imports-from-arc": {
+    "value": "yes",
+    "quote": "Imports your whole Arc sidebar in one click.",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "sidebar-tabs-or-spaces": {
+    "value": "yes",
+    "quote": "Sidebar, not tabs. Favorites → Pinned (nested folders) → Today.",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "separate-profiles-per-space": {
+    "value": "yes",
+    "quote": "Spaces with their own tabs, gradient theme (grain, light/dark, palette from an image, glass) and an optional isolated profile",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "pinned-grouped-or-foldered-tabs": {
+    "value": "yes",
+    "quote": "Pinned tabs and nested folders",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "auto-archives-idle-tabs": {
+    "value": "yes",
+    "quote": "Today tabs archive themselves after 12 h, 24 h, 7 or 30 days",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "split-view": {
+    "value": "yes",
+    "quote": "Split view with 2 to 4 panes",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "command-bar": {
+    "value": "yes",
+    "quote": "⌘T searches open tabs, favorites, history (full text), the archive and browser commands",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "restyles-websites-with-boosts": {
+    "value": "yes",
+    "quote": "Boosts (per-site CSS/JS and a Zap element picker)",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "peek-link-previews": {
+    "value": "yes",
+    "quote": "Peek for links from pinned tabs",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "little-window-for-links": {
+    "value": "yes",
+    "quote": "Little Velair windows for links opened from other apps",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "routes-links-to-spaces": {
+    "value": "yes",
+    "quote": "Air Traffic Control rules that route links to the right Space",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "macOS 12 or later, Apple silicon and Intel",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Windows 10 and 11 · updates itself",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "imports-from-other-browsers": {
+    "value": "yes",
+    "quote": "Chrome, Brave, Edge, Safari and Firefox imports are there too.",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "password-manager": {
+    "value": "yes",
+    "quote": "password manager (OS keychain, never leaves your machine)",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "built-in-ad-blocker": {
+    "value": "yes",
+    "quote": "Velair's built-in blocker does that job.",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "no-account-or-telemetry": {
+    "value": "yes",
+    "quote": "No telemetry, no account. Crash dumps stay on your disk.",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "built-on-chromium": {
+    "value": "yes",
+    "quote": "Lighter than Arc, and it keeps shipping.",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "custom-keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "`velair://shortcuts` lists everything and lets you rebind any of it.",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "gradient theme (grain, light/dark, palette from an image, glass)",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "appearance-choices": {
+    "value": "yes",
+    "quote": "gradient theme (grain, light/dark, palette from an image, glass)",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "multiple-windows": {
+    "value": "yes",
+    "quote": "multiple windows on the same Space",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "tab-switcher-or-overview": {
+    "value": "yes",
+    "quote": "| Switch to recent tab | `Ctrl+Tab` |",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "custom-search-options": {
+    "value": "yes",
+    "quote": "y ⇥ YouTube, gh ⇥ GitHub, your own keywords.",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "command-bar-launcher-tools": {
+    "value": "yes",
+    "quote": "the archive and browser commands in a few milliseconds",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "private-browsing": {
+    "value": "yes",
+    "quote": "private Spaces, safe browsing checked locally",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "safe-browsing-protection": {
+    "value": "yes",
+    "quote": "safe browsing checked locally",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "picture-in-picture": {
+    "value": "yes",
+    "quote": "auto picture-in-picture",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "reader-mode": {
+    "value": "yes",
+    "quote": "| Find in page / reader mode | `⌘F` / `⌘⌥R` |",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "find-in-page-or-zoom": {
+    "value": "yes",
+    "quote": "| Find in page / reader mode | `⌘F` / `⌘⌥R` |",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "copies-url-as-markdown": {
+    "value": "yes",
+    "quote": "| Copy URL / as Markdown | `⌘⇧C` / `⌘⇧⌥C` |",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "exports-your-data": {
+    "value": "yes",
+    "quote": "Velair can reuse it on the same computer and read earlier JSON exports.",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "imports-data-files": {
+    "value": "yes",
+    "quote": "Velair can reuse it on the same computer and read earlier JSON exports.",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "updates-or-verified-releases": {
+    "value": "yes",
+    "quote": "signed and notarized by Apple · Windows 10 and 11 · updates itself",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "interface-in-several-languages": {
+    "value": "yes",
+    "quote": "English and French UI.",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "help-or-bug-reporting": {
+    "value": "yes",
+    "quote": "Disagree with a number? Run it and open an issue.",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md"
+   },
+   "chrome-extensions": {
+    "value": "partial",
+    "quote": "Of the 20 most used, 16 work fully or with minor glitches today",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md",
+    "second_check": true
+   },
+   "runs-on-apple-mobile-devices": {
+    "value": "no",
+    "quote": "| Sync between devices, mobile app | ✅ | ❌ not yet |",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md",
+    "second_check": true
+   },
+   "syncs-with-end-to-end-encryption": {
+    "value": "no",
+    "quote": "| Sync between devices, mobile app | ✅ | ❌ not yet |",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md",
+    "second_check": true
+   },
+   "canvas-capture-or-note-tools": {
+    "value": "no",
+    "quote": "| Easels, Notes, AI features | ✅ | ❌ not yet |",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md",
+    "second_check": true
+   },
+   "ai-tab-organising-or-search": {
+    "value": "no",
+    "quote": "| Easels, Notes, AI features | ✅ | ❌ not yet |",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md",
+    "second_check": true
+   },
+   "ai-answers-about-pages": {
+    "value": "no",
+    "quote": "| Easels, Notes, AI features | ✅ | ❌ not yet |",
+    "source": "https://github.com/JoSanson/velair/blob/49c17bf8b3500b3a696477738364f76924615f03/README.md",
+    "second_check": true
+   }
+  },
+  "judioo/darni": {
+   "imports-from-arc": {
+    "value": "yes",
+    "quote": "imports your spaces, pinned tabs, favorites, bookmarks, history and extensions from Arc, Chrome or Brave",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "sidebar-tabs-or-spaces": {
+    "value": "yes",
+    "quote": "Sidebar with spaces, folders and pinned tabs",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "separate-profiles-per-space": {
+    "value": "yes",
+    "quote": "profiles, containers (a separate browsing session for one space inside its profile",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "pinned-grouped-or-foldered-tabs": {
+    "value": "yes",
+    "quote": "Sidebar with spaces, folders and pinned tabs",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "split-view": {
+    "value": "yes",
+    "quote": "command bar, split view, profiles",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "command-bar": {
+    "value": "yes",
+    "quote": "folders and pinned tabs, command bar, split view",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "chrome-extensions": {
+    "value": "yes",
+    "quote": "Extensions install in the background, one copy of each.",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "restyles-websites-with-boosts": {
+    "value": "yes",
+    "quote": "media and picture in picture, boosts, easels and capture",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "peek-link-previews": {
+    "value": "yes",
+    "quote": "Peek and Little Darni",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "little-window-for-links": {
+    "value": "yes",
+    "quote": "Peek and Little Darni",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Darni is an alpha for Apple silicon Macs on macOS 14 or later.",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "imports-from-other-browsers": {
+    "value": "yes",
+    "quote": "bookmarks, history and extensions from Arc, Chrome or Brave",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "built-on-chromium": {
+    "value": "yes",
+    "quote": "Swift/SwiftUI shell over a lightly patched Chromium",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "custom-themes": {
+    "value": "yes",
+    "quote": "themes, media and picture in picture, boosts",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "safe-browsing-protection": {
+    "value": "yes",
+    "quote": "**A Safe Browsing key.** Use a Google API key restricted to the Safe Browsing API",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "picture-in-picture": {
+    "value": "yes",
+    "quote": "media and picture in picture",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "canvas-capture-or-note-tools": {
+    "value": "yes",
+    "quote": "boosts, easels and capture",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "developer-tools": {
+    "value": "yes",
+    "quote": "developer tools docking",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   },
+   "updates-or-verified-releases": {
+    "value": "yes",
+    "quote": "It is Developer ID signed and notarized, and updates itself through Sparkle",
+    "source": "https://github.com/judioo/darni/blob/ee19eab9ea8b7bbefbf1580da60eb7b2b4209c1c/README.md"
+   }
+  }
+ }
+}

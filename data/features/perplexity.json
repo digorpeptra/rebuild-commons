@@ -1,0 +1,1457 @@
+{
+ "software": "Perplexity",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "cites-sources",
+   "name": "Cites sources",
+   "group": "Answers and research"
+  },
+  {
+   "id": "ai-web-answers",
+   "name": "AI web answers",
+   "group": "Answers and research"
+  },
+  {
+   "id": "deep-research",
+   "name": "Deep research",
+   "group": "Answers and research"
+  },
+  {
+   "id": "self-hostable",
+   "name": "Self-hostable",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "runs-local-models",
+   "name": "Runs local models",
+   "group": "Models"
+  },
+  {
+   "id": "many-ai-providers",
+   "name": "Many AI providers",
+   "group": "Models"
+  },
+  {
+   "id": "hosted-web-version",
+   "name": "Hosted web version",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "follow-up-questions",
+   "name": "Follow-up questions",
+   "group": "Answers and research"
+  },
+  {
+   "id": "file-uploads",
+   "name": "File uploads",
+   "group": "Files and memory"
+  },
+  {
+   "id": "saves-search-history",
+   "name": "Saves search history",
+   "group": "Files and memory"
+  },
+  {
+   "id": "search-depth-modes",
+   "name": "Search depth modes",
+   "group": "Answers and research"
+  },
+  {
+   "id": "targeted-search",
+   "name": "Targeted search",
+   "group": "Search sources"
+  },
+  {
+   "id": "academic-paper-search",
+   "name": "Academic paper search",
+   "group": "Search sources"
+  },
+  {
+   "id": "discussion-search",
+   "name": "Discussion search",
+   "group": "Search sources"
+  },
+  {
+   "id": "image-search",
+   "name": "Image search",
+   "group": "Search sources"
+  },
+  {
+   "id": "video-search",
+   "name": "Video search",
+   "group": "Search sources"
+  },
+  {
+   "id": "web-interface",
+   "name": "Web interface",
+   "group": "Interface and access"
+  },
+  {
+   "id": "android-app",
+   "name": "Android app",
+   "group": "Interface and access"
+  },
+  {
+   "id": "browser-search-engine",
+   "name": "Browser search engine",
+   "group": "Interface and access"
+  },
+  {
+   "id": "searxng-search",
+   "name": "SearXNG search",
+   "group": "Search sources"
+  },
+  {
+   "id": "multiple-search-providers",
+   "name": "Multiple search providers",
+   "group": "Search sources"
+  },
+  {
+   "id": "google-search",
+   "name": "Google search",
+   "group": "Search sources"
+  },
+  {
+   "id": "openai-models",
+   "name": "OpenAI models",
+   "group": "Models"
+  },
+  {
+   "id": "anthropic-models",
+   "name": "Anthropic models",
+   "group": "Models"
+  },
+  {
+   "id": "google-gemini-models",
+   "name": "Google Gemini models",
+   "group": "Models"
+  },
+  {
+   "id": "openai-compatible-endpoints",
+   "name": "OpenAI-compatible endpoints",
+   "group": "Models"
+  },
+  {
+   "id": "model-per-task",
+   "name": "Model per task",
+   "group": "Models"
+  },
+  {
+   "id": "custom-prompts",
+   "name": "Custom prompts",
+   "group": "Models"
+  },
+  {
+   "id": "chat-without-search",
+   "name": "Chat without search",
+   "group": "Answers and research"
+  },
+  {
+   "id": "suggests-queries",
+   "name": "Suggests queries",
+   "group": "Answers and research"
+  },
+  {
+   "id": "remembers-personal-context",
+   "name": "Remembers personal context",
+   "group": "Files and memory"
+  },
+  {
+   "id": "connects-cloud-drives",
+   "name": "Connects cloud drives",
+   "group": "Files and memory"
+  },
+  {
+   "id": "shares-or-exports-results",
+   "name": "Shares or exports results",
+   "group": "Files and memory"
+  },
+  {
+   "id": "reads-web-pages",
+   "name": "Reads web pages",
+   "group": "Search sources"
+  },
+  {
+   "id": "reranks-results",
+   "name": "Reranks results",
+   "group": "Search sources"
+  },
+  {
+   "id": "code-search",
+   "name": "Code search",
+   "group": "Search sources"
+  },
+  {
+   "id": "media-discovery",
+   "name": "Media discovery",
+   "group": "Search sources"
+  },
+  {
+   "id": "financial-data",
+   "name": "Financial data",
+   "group": "Built-in tools"
+  },
+  {
+   "id": "weather-forecasts",
+   "name": "Weather forecasts",
+   "group": "Built-in tools"
+  },
+  {
+   "id": "maps-or-travel",
+   "name": "Maps or travel",
+   "group": "Built-in tools"
+  },
+  {
+   "id": "runs-calculations",
+   "name": "Runs calculations",
+   "group": "Built-in tools"
+  },
+  {
+   "id": "translation",
+   "name": "Translation",
+   "group": "Built-in tools"
+  },
+  {
+   "id": "voice-features",
+   "name": "Voice features",
+   "group": "Built-in tools"
+  },
+  {
+   "id": "scheduled-research",
+   "name": "Scheduled research",
+   "group": "Answers and research"
+  },
+  {
+   "id": "knowledge-graph",
+   "name": "Knowledge graph",
+   "group": "Answers and research"
+  },
+  {
+   "id": "rich-answer-formatting",
+   "name": "Rich answer formatting",
+   "group": "Interface and access"
+  },
+  {
+   "id": "streaming-responses",
+   "name": "Streaming responses",
+   "group": "Interface and access"
+  },
+  {
+   "id": "multiple-interface-languages",
+   "name": "Multiple interface languages",
+   "group": "Interface and access"
+  },
+  {
+   "id": "command-line-use",
+   "name": "Command-line use",
+   "group": "Interface and access"
+  },
+  {
+   "id": "developer-api",
+   "name": "Developer API",
+   "group": "Interface and access"
+  },
+  {
+   "id": "works-with-ai-agents",
+   "name": "Works with AI agents",
+   "group": "Interface and access"
+  },
+  {
+   "id": "docker-support",
+   "name": "Docker support",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "user-accounts",
+   "name": "User accounts",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "guest-mode",
+   "name": "Guest mode",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "uses-your-api-keys",
+   "name": "Uses your API keys",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "configurable-settings",
+   "name": "Configurable settings",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "reports-usage-cost",
+   "name": "Reports usage cost",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "troubleshooting-help",
+   "name": "Troubleshooting help",
+   "group": "Setup and privacy"
+  },
+  {
+   "id": "evaluation-tools",
+   "name": "Evaluation tools",
+   "group": "Setup and privacy"
+  }
+ ],
+ "answers": {
+  "ItzCrazyKns/Vane": {
+   "cites-sources": {
+    "value": "yes",
+    "quote": "delivering accurate answers with **cited sources** while keeping your searches completely private.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "ai-web-answers": {
+    "value": "yes",
+    "quote": "Vane is a **privacy-focused AI answering engine** that runs entirely on your own hardware.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "deep-research": {
+    "value": "yes",
+    "quote": "or Quality Mode for deep research.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "runs entirely on your own hardware",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Use local LLMs through Ollama or connect to OpenAI",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "many-ai-providers": {
+    "value": "yes",
+    "quote": "**Support for all major AI providers** - Use local LLMs through Ollama or connect to OpenAI",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "file-uploads": {
+    "value": "yes",
+    "quote": "Upload documents and ask questions about them.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "saves-search-history": {
+    "value": "yes",
+    "quote": "Every search is saved locally so you can revisit your discoveries anytime.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "search-depth-modes": {
+    "value": "yes",
+    "quote": "Choose Speed Mode when you need quick answers, Balanced Mode for everyday searches, or Quality Mode",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "targeted-search": {
+    "value": "yes",
+    "quote": "Limit your search to specific websites when you know where to look.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "academic-paper-search": {
+    "value": "yes",
+    "quote": "Search the web, discussions, or academic papers.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "discussion-search": {
+    "value": "yes",
+    "quote": "Search the web, discussions, or academic papers.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "image-search": {
+    "value": "yes",
+    "quote": "**Image and video search** - Find visual content alongside text results.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "video-search": {
+    "value": "yes",
+    "quote": "**Image and video search** - Find visual content alongside text results.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "open your browser and navigate to http://localhost:3000.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "browser-search-engine": {
+    "value": "yes",
+    "quote": "Now, you can use Vane directly from your browser's search bar.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "searxng-search": {
+    "value": "yes",
+    "quote": "**Web search powered by SearxNG** - Access multiple search engines",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "connect to OpenAI, Anthropic Claude, Google Gemini, Groq, and more.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "anthropic-models": {
+    "value": "yes",
+    "quote": "connect to OpenAI, Anthropic Claude, Google Gemini, Groq, and more.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "google-gemini-models": {
+    "value": "yes",
+    "quote": "connect to OpenAI, Anthropic Claude, Google Gemini, Groq, and more.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "#### Local OpenAI-API-Compliant Servers",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "suggests-queries": {
+    "value": "yes",
+    "quote": "Get intelligent search suggestions as you type, helping you formulate better queries.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "media-discovery": {
+    "value": "yes",
+    "quote": "**Discover** - Browse interesting articles and trending content throughout the day.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "financial-data": {
+    "value": "yes",
+    "quote": "like weather, calculations, stock prices, and other quick lookups.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "weather-forecasts": {
+    "value": "yes",
+    "quote": "Helpful UI cards that show up when relevant, like weather, calculations, stock prices",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "runs-calculations": {
+    "value": "yes",
+    "quote": "like weather, calculations, stock prices, and other quick lookups.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "Vane also provides an API for developers looking to integrate its powerful search engine",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "Vane can be easily run using Docker.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "configure your settings (API keys, models, etc.) directly in the setup screen.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "configure your settings (API keys, models, etc.) directly in the setup screen.",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "troubleshooting-help": {
+    "value": "yes",
+    "quote": "If Vane tells you that you haven't configured any chat model providers, ensure that:",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md"
+   },
+   "user-accounts": {
+    "value": "no",
+    "quote": "- [ ] Adding authentication",
+    "source": "https://github.com/ItzCrazyKns/Vane/blob/81b04e803e4b286f5be6b4a937d4d5904542b298/README.md",
+    "second_check": true
+   }
+  },
+  "zaidmukaddam/scira": {
+   "cites-sources": {
+    "value": "yes",
+    "quote": "Receive a grounded answer with inline citations.",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "ai-web-answers": {
+    "value": "yes",
+    "quote": "Search the entire web with AI-powered analysis",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "deep-research": {
+    "value": "yes",
+    "quote": "Deep research with multiple sources and analysis",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Self-host, bring your own models, connect custom tools",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "many-ai-providers": {
+    "value": "yes",
+    "quote": "**xAI**: Grok 3, Grok 3 Mini, Grok 4, Grok 4 Fast",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "hosted-web-version": {
+    "value": "yes",
+    "quote": "**[Try Scira at scira.ai] **",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "file-uploads": {
+    "value": "yes",
+    "quote": "Semantic search over uploaded files (PDF, CSV, DOCX, Excel)",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "search-depth-modes": {
+    "value": "yes",
+    "quote": "Pick a mode or let Scira decide for you.",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "targeted-search": {
+    "value": "yes",
+    "quote": "Search X posts with date range filtering and handle inclusion/exclusion",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "academic-paper-search": {
+    "value": "yes",
+    "quote": "Search academic papers and research using Exa and Firecrawl",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "discussion-search": {
+    "value": "yes",
+    "quote": "Search Reddit with configurable time ranges using Parallel",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "video-search": {
+    "value": "yes",
+    "quote": "Search videos, channels, playlists with transcript extraction using Supadata",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "The application will be available at `http://localhost:3000`",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "browser-search-engine": {
+    "value": "yes",
+    "quote": "you should be able to use Scira as your default search engine in Chrome.",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "multiple-search-providers": {
+    "value": "yes",
+    "quote": "Multi-query parallel web search with deduplication using Exa, Firecrawl, Parallel, and Tavily",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "**OpenAI**: GPT 4.1 (Nano/Mini/Standard), GPT 5",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "anthropic-models": {
+    "value": "yes",
+    "quote": "**Anthropic**: Claude Haiku 4.5, Claude Sonnet 4.5",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "google-gemini-models": {
+    "value": "yes",
+    "quote": "**Google**: Gemini 2.5 Flash (Lite/Standard), Gemini 2.5 Pro",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "chat-without-search": {
+    "value": "yes",
+    "quote": "Talk to the model directly, no search",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "remembers-personal-context": {
+    "value": "yes",
+    "quote": "Save and search personal memories using Supermemory",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "connects-cloud-drives": {
+    "value": "yes",
+    "quote": "Search connected Google Drive, Notion, and OneDrive using Supermemory",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "reads-web-pages": {
+    "value": "yes",
+    "quote": "Extract content from any URL including tweets, YouTube, TikTok, and Instagram",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "reranks-results": {
+    "value": "yes",
+    "quote": "Query Polymarket and Kalshi data with Cohere reranking using Valyu",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "code-search": {
+    "value": "yes",
+    "quote": "Search repositories with structured metadata extraction using Firecrawl",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "media-discovery": {
+    "value": "yes",
+    "quote": "Today's trending movies from TMDB",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "financial-data": {
+    "value": "yes",
+    "quote": "Interactive stock charts with OHLC data, earnings, and news",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "weather-forecasts": {
+    "value": "yes",
+    "quote": "Current weather, 5-day forecast, air quality, and 16-day extended forecast",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "maps-or-travel": {
+    "value": "yes",
+    "quote": "Forward/reverse geocoding and nearby place discovery using Google Maps API",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "runs-calculations": {
+    "value": "yes",
+    "quote": "Write and execute Python code in a sandboxed Daytona environment",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "translation": {
+    "value": "yes",
+    "quote": "Translate text (and text within images) between languages using AI models",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "voice-features": {
+    "value": "yes",
+    "quote": "Conversational AI with real-time voice *(Pro)*",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "scheduled-research": {
+    "value": "yes",
+    "quote": "Schedule recurring research agents that monitor topics, track changes, and email you updates",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "The application can be run using Docker in two ways:",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "Create a `.env` file based on `.env.example` with your API keys",
+    "source": "https://github.com/zaidmukaddam/scira/blob/e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9/README.md"
+   }
+  },
+  "miurla/morphic": {
+   "cites-sources": {
+    "value": "yes",
+    "quote": "AI-powered search with grounded, cited answers",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "ai-web-answers": {
+    "value": "yes",
+    "quote": "An AI-powered search engine with a generative UI.",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "For what a self-hosted instance sends outbound, and what is off by default",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Model selector with dynamic provider detection (OpenAI, Anthropic, Google, Ollama",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "many-ai-providers": {
+    "value": "yes",
+    "quote": "(OpenAI, Anthropic, Google, Ollama, Vercel AI Gateway, OpenAI-compatible providers)",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "file-uploads": {
+    "value": "yes",
+    "quote": "- File upload support",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "saves-search-history": {
+    "value": "yes",
+    "quote": "Chat history stored in PostgreSQL",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "search-depth-modes": {
+    "value": "yes",
+    "quote": "Search modes: Quick and Adaptive",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Visit http://localhost:3000 and select your model from the model selector.",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "searxng-search": {
+    "value": "yes",
+    "quote": "Multiple search providers (Tavily, SearXNG, Brave, Exa)",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "multiple-search-providers": {
+    "value": "yes",
+    "quote": "Multiple search providers (Tavily, SearXNG, Brave, Exa)",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "dynamic provider detection (OpenAI, Anthropic, Google, Ollama",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "anthropic-models": {
+    "value": "yes",
+    "quote": "dynamic provider detection (OpenAI, Anthropic, Google, Ollama",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "google-gemini-models": {
+    "value": "yes",
+    "quote": "dynamic provider detection (OpenAI, Anthropic, Google, Ollama",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "Vercel AI Gateway, OpenAI-compatible providers",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "shares-or-exports-results": {
+    "value": "yes",
+    "quote": "Share search results with unique URLs",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "rich-answer-formatting": {
+    "value": "yes",
+    "quote": "answers render rich inline components (source-credited images, grids, headings)",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "streaming-responses": {
+    "value": "yes",
+    "quote": "live from a streamed JSON spec, beyond plain markdown",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "Docker deployment ready",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "User authentication with built-in accounts (Better Auth) or Supabase Auth",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "guest-mode": {
+    "value": "yes",
+    "quote": "Guest mode for anonymous usage",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "set at least one AI provider API key",
+    "source": "https://github.com/miurla/morphic/blob/b3428c8f443a2025b309e4e7a6a361a325ac9280/README.md"
+   }
+  },
+  "InternLM/MindSearch": {
+   "ai-web-answers": {
+    "value": "yes",
+    "quote": "MindSearch: Mimicking Human Minds Elicits Deep AI Searcher",
+    "source": "https://github.com/InternLM/MindSearch/blob/7952c5f8a956fe6a44228a6a7d528a35340e7c87/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "## ⚽️ Build Your Own MindSearch",
+    "source": "https://github.com/InternLM/MindSearch/blob/7952c5f8a956fe6a44228a6a7d528a35340e7c87/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "`internlm_server` for InternLM2.5-7b-chat with local server.",
+    "source": "https://github.com/InternLM/MindSearch/blob/7952c5f8a956fe6a44228a6a7d528a35340e7c87/README.md"
+   },
+   "hosted-web-version": {
+    "value": "yes",
+    "quote": "MindSearch is now deployed on Puyu! 👉 [Try it] 👈",
+    "source": "https://github.com/InternLM/MindSearch/blob/7952c5f8a956fe6a44228a6a7d528a35340e7c87/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Providing following frontend interfaces, - React",
+    "source": "https://github.com/InternLM/MindSearch/blob/7952c5f8a956fe6a44228a6a7d528a35340e7c87/README.md"
+   },
+   "multiple-search-providers": {
+    "value": "yes",
+    "quote": "Currently supported web search APIs include:",
+    "source": "https://github.com/InternLM/MindSearch/blob/7952c5f8a956fe6a44228a6a7d528a35340e7c87/README.md"
+   },
+   "google-search": {
+    "value": "yes",
+    "quote": "`GoogleSearch` for Google Serper web search api engine.",
+    "source": "https://github.com/InternLM/MindSearch/blob/7952c5f8a956fe6a44228a6a7d528a35340e7c87/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "`gpt4` for GPT4.",
+    "source": "https://github.com/InternLM/MindSearch/blob/7952c5f8a956fe6a44228a6a7d528a35340e7c87/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "`--lang`: language of the model, `en` for English and `cn` for Chinese.",
+    "source": "https://github.com/InternLM/MindSearch/blob/7952c5f8a956fe6a44228a6a7d528a35340e7c87/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "python -m mindsearch.terminal",
+    "source": "https://github.com/InternLM/MindSearch/blob/7952c5f8a956fe6a44228a6a7d528a35340e7c87/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "use the `backend_example.py` script. This script demonstrates how to send a query to the backend",
+    "source": "https://github.com/InternLM/MindSearch/blob/7952c5f8a956fe6a44228a6a7d528a35340e7c87/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "Please set your Web Search engine API key as the `WEB_SEARCH_API_KEY` environment variable",
+    "source": "https://github.com/InternLM/MindSearch/blob/7952c5f8a956fe6a44228a6a7d528a35340e7c87/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "modify the `searcher_type` attribute in the `searcher_cfg`",
+    "source": "https://github.com/InternLM/MindSearch/blob/7952c5f8a956fe6a44228a6a7d528a35340e7c87/README.md"
+   }
+  },
+  "ammaarreshi/Gemini-Search": {
+   "cites-sources": {
+    "value": "yes",
+    "quote": "Source citations and references for answers",
+    "source": "https://github.com/ammaarreshi/Gemini-Search/blob/4e0549029e6bbfeb938cbede6f5a61af780b01f7/README.md"
+   },
+   "ai-web-answers": {
+    "value": "yes",
+    "quote": "Get AI-powered answers to your questions with real-time web sources and citations.",
+    "source": "https://github.com/ammaarreshi/Gemini-Search/blob/4e0549029e6bbfeb938cbede6f5a61af780b01f7/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "`npm run start`: Run the production server",
+    "source": "https://github.com/ammaarreshi/Gemini-Search/blob/4e0549029e6bbfeb938cbede6f5a61af780b01f7/README.md"
+   },
+   "follow-up-questions": {
+    "value": "yes",
+    "quote": "Follow-up questions in the same chat session",
+    "source": "https://github.com/ammaarreshi/Gemini-Search/blob/4e0549029e6bbfeb938cbede6f5a61af780b01f7/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "Clean, modern UI inspired by Perplexity",
+    "source": "https://github.com/ammaarreshi/Gemini-Search/blob/4e0549029e6bbfeb938cbede6f5a61af780b01f7/README.md"
+   },
+   "google-search": {
+    "value": "yes",
+    "quote": "grounding through Google Search",
+    "source": "https://github.com/ammaarreshi/Gemini-Search/blob/4e0549029e6bbfeb938cbede6f5a61af780b01f7/README.md"
+   },
+   "google-gemini-models": {
+    "value": "yes",
+    "quote": "Powered by Google's latest Gemini 2.0 Flash model",
+    "source": "https://github.com/ammaarreshi/Gemini-Search/blob/4e0549029e6bbfeb938cbede6f5a61af780b01f7/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "`GOOGLE_API_KEY`: Your Google API key with access to Gemini API",
+    "source": "https://github.com/ammaarreshi/Gemini-Search/blob/4e0549029e6bbfeb938cbede6f5a61af780b01f7/README.md"
+   }
+  },
+  "supermemoryai/opensearch-ai": {
+   "ai-web-answers": {
+    "value": "yes",
+    "quote": "It's like a perplexity / searchGPT clone, but for _you_.",
+    "source": "https://github.com/supermemoryai/opensearch-ai/blob/3d8c34a914e7d435c956e22dae8e484debd19c4e/README.md"
+   },
+   "remembers-personal-context": {
+    "value": "yes",
+    "quote": "A personalised AI search engine that learns about you and your interests as you browse the web.",
+    "source": "https://github.com/supermemoryai/opensearch-ai/blob/3d8c34a914e7d435c956e22dae8e484debd19c4e/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "[GPT-4o-mini]",
+    "source": "https://github.com/supermemoryai/opensearch-ai/blob/3d8c34a914e7d435c956e22dae8e484debd19c4e/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "A platform for building and deploying web applications",
+    "source": "https://github.com/supermemoryai/opensearch-ai/blob/3d8c34a914e7d435c956e22dae8e484debd19c4e/README.md"
+   }
+  },
+  "edoigtrd/ubiquite": {
+   "ai-web-answers": {
+    "value": "yes",
+    "quote": "You are a helpful AI assistant with access to real-time web search, content retrieval",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Run the application using Docker Compose",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Supported providers are: - anthropic - groq - mistral - openai (+ any openai compatible endpoint such as xai, nous ...) - ollama",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "many-ai-providers": {
+    "value": "yes",
+    "quote": "Multiple LLM providers (OpenAI, Mistral, Groq, Nous, XAI)",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "follow-up-questions": {
+    "value": "yes",
+    "quote": "related: The model used to generate related questions.",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "saves-search-history": {
+    "value": "yes",
+    "quote": "title: The model used to generate titles for saved conversations.",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "targeted-search": {
+    "value": "yes",
+    "quote": "Focus mode lets you concentrate on a specific topic by adding custom conditions to SearX search queries.",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "discussion-search": {
+    "value": "yes",
+    "quote": "it is likely because they want to know users' opinions and get responses based on real experiences from online discussions.",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "image-search": {
+    "value": "yes",
+    "quote": "Image search is supported using the same SearX instance configured for web search.",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "video-search": {
+    "value": "yes",
+    "quote": "access to real-time web search, content retrieval, video search capabilities",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "The frontend: A React app that handles the user interface.",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "browser-search-engine": {
+    "value": "yes",
+    "quote": "Url query search. ie: http://localhost:6003/?q=What+is+the+capital+of+France",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "searxng-search": {
+    "value": "yes",
+    "quote": "In the SearX section you can configure the SearX instance you want to use.",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "Multiple LLM providers (OpenAI, Mistral, Groq, Nous, XAI)",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "anthropic-models": {
+    "value": "yes",
+    "quote": "Supported providers are: - anthropic",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "openai (+ any openai compatible endpoint such as xai, nous ...)",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "model-per-task": {
+    "value": "yes",
+    "quote": "You can easily switch between models for different use cases",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "custom-prompts": {
+    "value": "yes",
+    "quote": "Each prompt is configurable",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "suggests-queries": {
+    "value": "yes",
+    "quote": "related: The prompt used to generate related questions.",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "reads-web-pages": {
+    "value": "yes",
+    "quote": "access to real-time web search, content retrieval",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "reranks-results": {
+    "value": "yes",
+    "quote": "Then a reranker is used to reorder the results based on their relevance to the user query.",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "maps-or-travel": {
+    "value": "yes",
+    "quote": "allows the LLM to answer geolocation-related questions by generating a GeoJSON object that is then rendered as an interactive map.",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "rich-answer-formatting": {
+    "value": "yes",
+    "quote": "**KaTeX support**: Math rendering with KaTeX.",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "streaming-responses": {
+    "value": "yes",
+    "quote": "Streaming responses.",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "Run the application using Docker Compose",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "api_key = \"your_api_key\"",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "All configuration is done in a single file, with all the options available for each provider and model",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md"
+   },
+   "deep-research": {
+    "value": "no",
+    "quote": "- [ ] Deep research mode.",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md",
+    "second_check": true
+   },
+   "reports-usage-cost": {
+    "value": "no",
+    "quote": "- [ ] Token usage tracking, ability to generate invoices.",
+    "source": "https://github.com/edoigtrd/ubiquite/blob/9be5c632aedb12a00afdca48b2d050d9da0469d5/README.md",
+    "second_check": true
+   }
+  },
+  "jasonzliang/caesar-agent": {
+   "cites-sources": {
+    "value": "yes",
+    "quote": "Caesar writes a full artifact (abstract + body with citations)",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "ai-web-answers": {
+    "value": "yes",
+    "quote": "navigates the web, reasons over a dynamic knowledge graph, and synthesizes novel, grounded answers.",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "deep-research": {
+    "value": "yes",
+    "quote": "**Caesar** is an autonomous AI research agent that navigates the web",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Runs on your own keys and hardware",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "many-ai-providers": {
+    "value": "yes",
+    "quote": "OpenAI (GPT-5 family, o-series reasoning models), Anthropic (Claude 4.5 / 4.6), Google (Gemini 3.x)",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "search-depth-modes": {
+    "value": "yes",
+    "quote": "**Presets** — `nano` (fast, ~$0.80), `mini` (balanced, ~$2), `regular` (deep, ~$5–$10).",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "academic-paper-search": {
+    "value": "yes",
+    "quote": "traverse the Semantic Scholar citation graph of arXiv papers",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "is a FastAPI + Next.js GUI that submits runs, streams progress",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "multiple-search-providers": {
+    "value": "yes",
+    "quote": "`BRAVE_API_KEY` for better web search — without it, search falls back to DuckDuckGo.",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "`OPENAI_API_KEY` alone is enough to run.",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "anthropic-models": {
+    "value": "yes",
+    "quote": "`ANTHROPIC_API_KEY` or `GOOGLE_API_KEY` to reach Claude and Gemini models",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "google-gemini-models": {
+    "value": "yes",
+    "quote": "`ANTHROPIC_API_KEY` or `GOOGLE_API_KEY` to reach Claude and Gemini models",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "Google (Gemini 3.x), and any OpenAI-compatible endpoint.",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "model-per-task": {
+    "value": "yes",
+    "quote": "Model selection is per-subsystem (exploration, synthesis, judging) via YAML config.",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "shares-or-exports-results": {
+    "value": "yes",
+    "quote": "Serialized graph and JSON run log you keep",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "reads-web-pages": {
+    "value": "yes",
+    "quote": "A recursive **Perceive–Think–Act** loop performs topological traversal of information spaces.",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "knowledge-graph": {
+    "value": "yes",
+    "quote": "renders the live knowledge graph and final artifact.",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "Both install paths give you the same `caesar` console script",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "Runs on your own keys and hardware",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "**Custom configs** — drop a YAML in `~/.caesar/configs/` and call it by name",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "reports-usage-cost": {
+    "value": "yes",
+    "quote": "\"tokens_used\": 109873, \"token_cost\": 0.29,",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   },
+   "evaluation-tools": {
+    "value": "yes",
+    "quote": "Configs, judge rubrics, and evaluation scripts are in `caesar/config/` and `caesar/analysis/`.",
+    "source": "https://github.com/jasonzliang/caesar-agent/blob/293c2762a5786725e6dd475df2d1a2ad05833b0f/README.md"
+   }
+  },
+  "aphexcx/perplexity-ai-android": {
+   "cites-sources": {
+    "value": "yes",
+    "quote": "Display answers and sources with a visually appealing UI",
+    "source": "https://github.com/aphexcx/perplexity-ai-android/blob/3a0755e593d6ac418b5d8048c24e1f555a7e2c57/README.md"
+   },
+   "ai-web-answers": {
+    "value": "yes",
+    "quote": "answer user questions by searching the web, parsing relevant sources",
+    "source": "https://github.com/aphexcx/perplexity-ai-android/blob/3a0755e593d6ac418b5d8048c24e1f555a7e2c57/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "Perplexity is an Android application that uses OpenAI's GPT-3.5-turbo",
+    "source": "https://github.com/aphexcx/perplexity-ai-android/blob/3a0755e593d6ac418b5d8048c24e1f555a7e2c57/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "Generate answers using OpenAI's GPT-3.5-turbo API",
+    "source": "https://github.com/aphexcx/perplexity-ai-android/blob/3a0755e593d6ac418b5d8048c24e1f555a7e2c57/README.md"
+   },
+   "reads-web-pages": {
+    "value": "yes",
+    "quote": "Parse and filter website content using Kotlin",
+    "source": "https://github.com/aphexcx/perplexity-ai-android/blob/3a0755e593d6ac418b5d8048c24e1f555a7e2c57/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "Make sure to set up your OpenAI API key in the `local.properties` file",
+    "source": "https://github.com/aphexcx/perplexity-ai-android/blob/3a0755e593d6ac418b5d8048c24e1f555a7e2c57/README.md"
+   }
+  },
+  "hackice20/perplexity-clone": {
+   "ai-web-answers": {
+    "value": "yes",
+    "quote": "Get accurate, contextual answers powered by Llama-3.3 AI.",
+    "source": "https://github.com/hackice20/perplexity-clone/blob/b07b7b67ddb9270abbc9fb54b238da6e01be0afa/README.md"
+   },
+   "google-search": {
+    "value": "yes",
+    "quote": "Use Google Custom Search for retrieving reliable information.",
+    "source": "https://github.com/hackice20/perplexity-clone/blob/b07b7b67ddb9270abbc9fb54b238da6e01be0afa/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "A user-friendly and responsive interface built with modern frontend tools.",
+    "source": "https://github.com/hackice20/perplexity-clone/blob/b07b7b67ddb9270abbc9fb54b238da6e01be0afa/README.md"
+   }
+  },
+  "jamiemills/perplexity-cli": {
+   "cites-sources": {
+    "value": "yes",
+    "quote": "Get answers with source citations, structured JSON output, real-time streaming",
+    "source": "https://github.com/jamiemills/perplexity-cli/blob/e0fed2f81c4a7fef0842b0a111db29bd519068f6/README.md"
+   },
+   "ai-web-answers": {
+    "value": "yes",
+    "quote": "Query Perplexity.ai from your terminal. Get answers with source citations",
+    "source": "https://github.com/jamiemills/perplexity-cli/blob/e0fed2f81c4a7fef0842b0a111db29bd519068f6/README.md"
+   },
+   "deep-research": {
+    "value": "yes",
+    "quote": "`perplexity_deep_info`: Multi-step research, comparisons, timelines, and broader synthesis.",
+    "source": "https://github.com/jamiemills/perplexity-cli/blob/e0fed2f81c4a7fef0842b0a111db29bd519068f6/README.md"
+   },
+   "many-ai-providers": {
+    "value": "yes",
+    "quote": "pxcli query --model claude46sonnet \"Explain Docker\"",
+    "source": "https://github.com/jamiemills/perplexity-cli/blob/e0fed2f81c4a7fef0842b0a111db29bd519068f6/README.md"
+   },
+   "file-uploads": {
+    "value": "yes",
+    "quote": "Attach files to provide context for your query.",
+    "source": "https://github.com/jamiemills/perplexity-cli/blob/e0fed2f81c4a7fef0842b0a111db29bd519068f6/README.md"
+   },
+   "search-depth-modes": {
+    "value": "yes",
+    "quote": "Each tool returns a structured result with: `mode` (quick or deep)",
+    "source": "https://github.com/jamiemills/perplexity-cli/blob/e0fed2f81c4a7fef0842b0a111db29bd519068f6/README.md"
+   },
+   "anthropic-models": {
+    "value": "yes",
+    "quote": "pxcli query -m claude46sonnet \"Explain Docker\"",
+    "source": "https://github.com/jamiemills/perplexity-cli/blob/e0fed2f81c4a7fef0842b0a111db29bd519068f6/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "pxcli query --model gpt54 \"What is Python?\"",
+    "source": "https://github.com/jamiemills/perplexity-cli/blob/e0fed2f81c4a7fef0842b0a111db29bd519068f6/README.md"
+   },
+   "shares-or-exports-results": {
+    "value": "yes",
+    "quote": "real-time streaming, file attachments, and thread export",
+    "source": "https://github.com/jamiemills/perplexity-cli/blob/e0fed2f81c4a7fef0842b0a111db29bd519068f6/README.md"
+   },
+   "streaming-responses": {
+    "value": "yes",
+    "quote": "# Stream the response as it arrives",
+    "source": "https://github.com/jamiemills/perplexity-cli/blob/e0fed2f81c4a7fef0842b0a111db29bd519068f6/README.md"
+   },
+   "rich-answer-formatting": {
+    "value": "yes",
+    "quote": "Rich terminal output (default when interactive)",
+    "source": "https://github.com/jamiemills/perplexity-cli/blob/e0fed2f81c4a7fef0842b0a111db29bd519068f6/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "Query Perplexity.ai from your terminal.",
+    "source": "https://github.com/jamiemills/perplexity-cli/blob/e0fed2f81c4a7fef0842b0a111db29bd519068f6/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "`pxcli` can also run as an MCP server for coding agents.",
+    "source": "https://github.com/jamiemills/perplexity-cli/blob/e0fed2f81c4a7fef0842b0a111db29bd519068f6/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "| `config set` | `{key, value}` |",
+    "source": "https://github.com/jamiemills/perplexity-cli/blob/e0fed2f81c4a7fef0842b0a111db29bd519068f6/README.md"
+   },
+   "troubleshooting-help": {
+    "value": "yes",
+    "quote": "the envelope contains error details and a suggested fix",
+    "source": "https://github.com/jamiemills/perplexity-cli/blob/e0fed2f81c4a7fef0842b0a111db29bd519068f6/README.md"
+   }
+  },
+  "Mudasir345/PerplexityAI-Clone": {
+   "cites-sources": {
+    "value": "yes",
+    "quote": "refine results and provides clear answers with sources cited.",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "ai-web-answers": {
+    "value": "yes",
+    "quote": "an AI-powered search engine that goes deep into the internet to find answers",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "You can access PerplexityAI Clone at http://localhost:3000 in your web browser.",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "You can make use local LLMs such as Llama3 and Mixtral using Ollama.",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "many-ai-providers": {
+    "value": "yes",
+    "quote": "`GROQ`: Your Groq API key. **You only need to fill this if you wish",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "saves-search-history": {
+    "value": "yes",
+    "quote": "[x] History Saving features",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "targeted-search": {
+    "value": "yes",
+    "quote": "Special modes to better answer specific types of questions.",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "academic-paper-search": {
+    "value": "yes",
+    "quote": "Finds articles and papers, ideal for academic research.",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "discussion-search": {
+    "value": "yes",
+    "quote": "Searches Reddit for discussions and opinions related to the query.",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "image-search": {
+    "value": "yes",
+    "quote": "It has many more features like image and video search.",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "video-search": {
+    "value": "yes",
+    "quote": "Finds YouTube videos based on the search query.",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "access PerplexityAI Clone at http://localhost:3000 in your web browser.",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "browser-search-engine": {
+    "value": "yes",
+    "quote": "You can configure PerplexityAI Clone as your browser's default search engine.",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "searxng-search": {
+    "value": "yes",
+    "quote": "PerplexityAI Clone uses SearxNG, a metasearch engine to get the results",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "openai-models": {
+    "value": "yes",
+    "quote": "`OPENAI`: Your OpenAI API key.",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "anthropic-models": {
+    "value": "yes",
+    "quote": "You only need to fill this if you wish to use Anthropic models",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "chat-without-search": {
+    "value": "yes",
+    "quote": "Helpful for writing tasks that do not require searching the web.",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "reranks-results": {
+    "value": "yes",
+    "quote": "get the results and rerank and get the most relevant source out of it",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "runs-calculations": {
+    "value": "yes",
+    "quote": "Answers queries that need calculations or data analysis using Wolfram Alpha.",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "docker-support": {
+    "value": "yes",
+    "quote": "Getting Started with Docker (Recommended)",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "`OPENAI`: Your OpenAI API key.",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "configurable-settings": {
+    "value": "yes",
+    "quote": "You can change these after starting PerplexityAI Clone from the settings dialog.",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "troubleshooting-help": {
+    "value": "yes",
+    "quote": "If you're encountering an Ollama connection error, it is likely due to the backend",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md"
+   },
+   "search-depth-modes": {
+    "value": "partial",
+    "quote": "**Copilot Mode:** (In development) Boosts search by generating different queries",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md",
+    "second_check": true
+   },
+   "reads-web-pages": {
+    "value": "partial",
+    "quote": "it visits the top matches and tries to find relevant sources to the user's query",
+    "source": "https://github.com/Mudasir345/PerplexityAI-Clone/blob/66323275b72cf1337884bc4b85b5911251c8a1c7/README.md",
+    "second_check": true
+   }
+  },
+  "jhaanurag/Perplexity-Clone-CLI": {
+   "ai-web-answers": {
+    "value": "yes",
+    "quote": "fetches relevant web search results, extracts content from top pages, and generates AI-powered summaries",
+    "source": "https://github.com/jhaanurag/Perplexity-Clone-CLI/blob/9c086c2662ad29918ddfb37228299910843b5097/README.md"
+   },
+   "google-search": {
+    "value": "yes",
+    "quote": "`googlesearch-python` - Perform Google searches",
+    "source": "https://github.com/jhaanurag/Perplexity-Clone-CLI/blob/9c086c2662ad29918ddfb37228299910843b5097/README.md"
+   },
+   "google-gemini-models": {
+    "value": "yes",
+    "quote": "Uses Gemini AI to generate concise, well-structured responses.",
+    "source": "https://github.com/jhaanurag/Perplexity-Clone-CLI/blob/9c086c2662ad29918ddfb37228299910843b5097/README.md"
+   },
+   "remembers-personal-context": {
+    "value": "yes",
+    "quote": "The assistant will automatically save facts the model marks as important",
+    "source": "https://github.com/jhaanurag/Perplexity-Clone-CLI/blob/9c086c2662ad29918ddfb37228299910843b5097/README.md"
+   },
+   "reads-web-pages": {
+    "value": "yes",
+    "quote": "Retrieves and summarizes content from top sources.",
+    "source": "https://github.com/jhaanurag/Perplexity-Clone-CLI/blob/9c086c2662ad29918ddfb37228299910843b5097/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "A powerful command-line search and AI assistant inspired by Perplexity AI.",
+    "source": "https://github.com/jhaanurag/Perplexity-Clone-CLI/blob/9c086c2662ad29918ddfb37228299910843b5097/README.md"
+   },
+   "uses-your-api-keys": {
+    "value": "yes",
+    "quote": "Prompts for an API key instead of hardcoding it.",
+    "source": "https://github.com/jhaanurag/Perplexity-Clone-CLI/blob/9c086c2662ad29918ddfb37228299910843b5097/README.md"
+   },
+   "rich-answer-formatting": {
+    "value": "yes",
+    "quote": "Enjoy clean, structured Markdown output in your terminal!",
+    "source": "https://github.com/jhaanurag/Perplexity-Clone-CLI/blob/9c086c2662ad29918ddfb37228299910843b5097/README.md"
+   },
+   "many-ai-providers": {
+    "value": "no",
+    "quote": "## Todo - agentic back and forth behaviour - multiple gpt",
+    "source": "https://github.com/jhaanurag/Perplexity-Clone-CLI/blob/9c086c2662ad29918ddfb37228299910843b5097/README.md",
+    "second_check": true
+   },
+   "deep-research": {
+    "value": "no",
+    "quote": "## Todo - agentic back and forth behaviour - multiple gpt - deep research?",
+    "source": "https://github.com/jhaanurag/Perplexity-Clone-CLI/blob/9c086c2662ad29918ddfb37228299910843b5097/README.md",
+    "second_check": true
+   },
+   "web-interface": {
+    "value": "no",
+    "quote": "- deep research? - gui",
+    "source": "https://github.com/jhaanurag/Perplexity-Clone-CLI/blob/9c086c2662ad29918ddfb37228299910843b5097/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

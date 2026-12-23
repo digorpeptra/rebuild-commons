@@ -1,0 +1,935 @@
+{
+ "software": "Cheat Engine",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Platforms and targets"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Platforms and targets"
+  },
+  {
+   "id": "opens-cheat-engine-tables",
+   "name": "Opens Cheat Engine tables",
+   "group": "Tables and trainers"
+  },
+  {
+   "id": "graphical-interface",
+   "name": "Graphical interface",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "repeated-value-scans",
+   "name": "Repeated value scans",
+   "group": "Scanning"
+  },
+  {
+   "id": "many-value-types",
+   "name": "Many value types",
+   "group": "Scanning"
+  },
+  {
+   "id": "unknown-value-scans",
+   "name": "Unknown value scans",
+   "group": "Scanning"
+  },
+  {
+   "id": "freezes-values",
+   "name": "Freezes values",
+   "group": "Memory viewing and editing"
+  },
+  {
+   "id": "edits-memory-values",
+   "name": "Edits memory values",
+   "group": "Memory viewing and editing"
+  },
+  {
+   "id": "pointer-scanning",
+   "name": "Pointer scanning",
+   "group": "Scanning"
+  },
+  {
+   "id": "speedhack",
+   "name": "Speedhack",
+   "group": "Code and debugging"
+  },
+  {
+   "id": "saves-or-loads-tables",
+   "name": "Saves or loads tables",
+   "group": "Tables and trainers"
+  },
+  {
+   "id": "saved-address-list",
+   "name": "Saved address list",
+   "group": "Tables and trainers"
+  },
+  {
+   "id": "text-string-scans",
+   "name": "Text string scans",
+   "group": "Scanning"
+  },
+  {
+   "id": "byte-pattern-scans",
+   "name": "Byte pattern scans",
+   "group": "Scanning"
+  },
+  {
+   "id": "scan-range-or-precision-options",
+   "name": "Scan range or precision options",
+   "group": "Scanning"
+  },
+  {
+   "id": "undo-scans",
+   "name": "Undo scans",
+   "group": "Scanning"
+  },
+  {
+   "id": "memory-viewer",
+   "name": "Memory viewer",
+   "group": "Memory viewing and editing"
+  },
+  {
+   "id": "finds-what-accesses-an-address",
+   "name": "Finds what accesses an address",
+   "group": "Code and debugging"
+  },
+  {
+   "id": "breakpoints-or-stepping",
+   "name": "Breakpoints or stepping",
+   "group": "Code and debugging"
+  },
+  {
+   "id": "disassembler",
+   "name": "Disassembler",
+   "group": "Code and debugging"
+  },
+  {
+   "id": "assembles-or-injects-code",
+   "name": "Assembles or injects code",
+   "group": "Code and debugging"
+  },
+  {
+   "id": "lua-or-built-in-scripting",
+   "name": "Lua or built-in scripting",
+   "group": "Scripting and automation"
+  },
+  {
+   "id": "mono-or-unity-dissection",
+   "name": "Mono or Unity dissection",
+   "group": "Code and debugging"
+  },
+  {
+   "id": "structure-dissection",
+   "name": "Structure dissection",
+   "group": "Memory viewing and editing"
+  },
+  {
+   "id": "pointer-or-symbol-addresses",
+   "name": "Pointer or symbol addresses",
+   "group": "Memory viewing and editing"
+  },
+  {
+   "id": "module-relative-addresses",
+   "name": "Module-relative addresses",
+   "group": "Memory viewing and editing"
+  },
+  {
+   "id": "process-picker",
+   "name": "Process picker",
+   "group": "Platforms and targets"
+  },
+  {
+   "id": "community-cheat-tables",
+   "name": "Community cheat tables",
+   "group": "Tables and trainers"
+  },
+  {
+   "id": "hotkeys",
+   "name": "Hotkeys",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "makes-standalone-trainers",
+   "name": "Makes standalone trainers",
+   "group": "Tables and trainers"
+  },
+  {
+   "id": "restores-modified-code",
+   "name": "Restores modified code",
+   "group": "Code and debugging"
+  },
+  {
+   "id": "advanced-breakpoint-controls",
+   "name": "Advanced breakpoint controls",
+   "group": "Code and debugging"
+  },
+  {
+   "id": "tracing-or-call-stack",
+   "name": "Tracing or call stack",
+   "group": "Code and debugging"
+  },
+  {
+   "id": "edits-cpu-registers",
+   "name": "Edits CPU registers",
+   "group": "Code and debugging"
+  },
+  {
+   "id": "gdb-debugger-integration",
+   "name": "GDB debugger integration",
+   "group": "Code and debugging"
+  },
+  {
+   "id": "searches-code-or-symbols",
+   "name": "Searches code or symbols",
+   "group": "Code and debugging"
+  },
+  {
+   "id": "calls-target-functions",
+   "name": "Calls target functions",
+   "group": "Code and debugging"
+  },
+  {
+   "id": "injects-dll-or-so-files",
+   "name": "Injects DLL or SO files",
+   "group": "Code and debugging"
+  },
+  {
+   "id": "memory-region-map",
+   "name": "Memory region map",
+   "group": "Memory viewing and editing"
+  },
+  {
+   "id": "live-value-updates",
+   "name": "Live value updates",
+   "group": "Memory viewing and editing"
+  },
+  {
+   "id": "result-display-tools",
+   "name": "Result display tools",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "batch-editing",
+   "name": "Batch editing",
+   "group": "Memory viewing and editing"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command-line interface",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "terminal-user-interface",
+   "name": "Terminal user interface",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "runs-on-macos",
+   "name": "Runs on macOS",
+   "group": "Platforms and targets"
+  },
+  {
+   "id": "runs-on-android",
+   "name": "Runs on Android",
+   "group": "Platforms and targets"
+  },
+  {
+   "id": "remote-or-emulator-targets",
+   "name": "Remote or emulator targets",
+   "group": "Platforms and targets"
+  },
+  {
+   "id": "script-safety-safeguards",
+   "name": "Script safety safeguards",
+   "group": "Scripting and automation"
+  },
+  {
+   "id": "ai-assistant-support",
+   "name": "AI assistant support",
+   "group": "Scripting and automation"
+  },
+  {
+   "id": "developer-library-or-sdk",
+   "name": "Developer library or SDK",
+   "group": "Scripting and automation"
+  },
+  {
+   "id": "automation-friendly-tools",
+   "name": "Automation-friendly tools",
+   "group": "Scripting and automation"
+  },
+  {
+   "id": "memory-snapshots",
+   "name": "Memory snapshots",
+   "group": "Memory viewing and editing"
+  },
+  {
+   "id": "password-protected-tables",
+   "name": "Password-protected tables",
+   "group": "Tables and trainers"
+  },
+  {
+   "id": "practice-tutorial-games",
+   "name": "Practice tutorial games",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "permission-help",
+   "name": "Permission help",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "portable-or-verified-releases",
+   "name": "Portable or verified releases",
+   "group": "Interface and setup"
+  },
+  {
+   "id": "customisable-interface-settings",
+   "name": "Customisable interface settings",
+   "group": "Interface and setup"
+  }
+ ],
+ "answers": {
+  "korcankaraokcu/PINCE": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Our AppImage should run on any distro that is as new or newer than Ubuntu 22.04.",
+    "source": "https://github.com/korcankaraokcu/PINCE/blob/9357ba3d8d96477f9bb81e427a97c57f67725c74/README.md"
+   }
+  },
+  "scanmem/scanmem": {},
+  "wleeaf/cheat-engine-linux": {},
+  "rednik1337/CheatTurbine": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "_Cheat Engine alternative for linux_",
+    "source": "https://github.com/rednik1337/CheatTurbine/blob/cb46211d596de01512b06430ecfb02ace83fe9a7/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "Cheat Turbine uses [ImGui] as its gui library",
+    "source": "https://github.com/rednik1337/CheatTurbine/blob/cb46211d596de01512b06430ecfb02ace83fe9a7/README.md"
+   },
+   "edits-memory-values": {
+    "value": "yes",
+    "quote": "- Memory editor",
+    "source": "https://github.com/rednik1337/CheatTurbine/blob/cb46211d596de01512b06430ecfb02ace83fe9a7/README.md"
+   },
+   "structure-dissection": {
+    "value": "yes",
+    "quote": "- Structure dissector",
+    "source": "https://github.com/rednik1337/CheatTurbine/blob/cb46211d596de01512b06430ecfb02ace83fe9a7/README.md"
+   },
+   "memory-viewer": {
+    "value": "yes",
+    "quote": "- Memory editor",
+    "source": "https://github.com/rednik1337/CheatTurbine/blob/cb46211d596de01512b06430ecfb02ace83fe9a7/README.md"
+   },
+   "pointer-scanning": {
+    "value": "partial",
+    "quote": "Extremely unstable BFS pointer scanner",
+    "source": "https://github.com/rednik1337/CheatTurbine/blob/cb46211d596de01512b06430ecfb02ace83fe9a7/README.md",
+    "second_check": true
+   }
+  },
+  "var77/cheat-engine-rs": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "**Linux** (tested on Ubuntu 20.04)",
+    "source": "https://github.com/var77/cheat-engine-rs/blob/cd16a8573ad49477ce37e1ddf4896dbfdd9c33bf/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "**macOS** (tested on Apple Silicon with macOS Tahoe)",
+    "source": "https://github.com/var77/cheat-engine-rs/blob/cd16a8573ad49477ce37e1ddf4896dbfdd9c33bf/README.md"
+   },
+   "terminal-user-interface": {
+    "value": "yes",
+    "quote": "Terminal-based UI using keyboard shortcuts",
+    "source": "https://github.com/var77/cheat-engine-rs/blob/cd16a8573ad49477ce37e1ddf4896dbfdd9c33bf/README.md"
+   },
+   "repeated-value-scans": {
+    "value": "yes",
+    "quote": "Do a next scan with `n` to filter results",
+    "source": "https://github.com/var77/cheat-engine-rs/blob/cd16a8573ad49477ce37e1ddf4896dbfdd9c33bf/README.md"
+   },
+   "edits-memory-values": {
+    "value": "yes",
+    "quote": "lets you find and change values in running programs",
+    "source": "https://github.com/var77/cheat-engine-rs/blob/cd16a8573ad49477ce37e1ddf4896dbfdd9c33bf/README.md"
+   },
+   "text-string-scans": {
+    "value": "yes",
+    "quote": "String scanning with prefix matching - search by prefix and read a specified size",
+    "source": "https://github.com/var77/cheat-engine-rs/blob/cd16a8573ad49477ce37e1ddf4896dbfdd9c33bf/README.md"
+   },
+   "byte-pattern-scans": {
+    "value": "yes",
+    "quote": "Hex scanning - search for arbitrary byte sequences with configurable read size",
+    "source": "https://github.com/var77/cheat-engine-rs/blob/cd16a8573ad49477ce37e1ddf4896dbfdd9c33bf/README.md"
+   },
+   "scan-range-or-precision-options": {
+    "value": "yes",
+    "quote": "toggle R+W checkbox to include read-only memory regions in your scan",
+    "source": "https://github.com/var77/cheat-engine-rs/blob/cd16a8573ad49477ce37e1ddf4896dbfdd9c33bf/README.md"
+   },
+   "live-value-updates": {
+    "value": "yes",
+    "quote": "Watch memory addresses in real-time",
+    "source": "https://github.com/var77/cheat-engine-rs/blob/cd16a8573ad49477ce37e1ddf4896dbfdd9c33bf/README.md"
+   },
+   "process-picker": {
+    "value": "yes",
+    "quote": "Pick a process from the list",
+    "source": "https://github.com/var77/cheat-engine-rs/blob/cd16a8573ad49477ce37e1ddf4896dbfdd9c33bf/README.md"
+   },
+   "result-display-tools": {
+    "value": "yes",
+    "quote": "Copy result values to clipboard with a single key press",
+    "source": "https://github.com/var77/cheat-engine-rs/blob/cd16a8573ad49477ce37e1ddf4896dbfdd9c33bf/README.md"
+   },
+   "hotkeys": {
+    "value": "yes",
+    "quote": "Terminal-based UI using keyboard shortcuts",
+    "source": "https://github.com/var77/cheat-engine-rs/blob/cd16a8573ad49477ce37e1ddf4896dbfdd9c33bf/README.md"
+   },
+   "permission-help": {
+    "value": "yes",
+    "quote": "Operating systems don't let normal programs do this for security reasons. Running as root gives the needed permissions.",
+    "source": "https://github.com/var77/cheat-engine-rs/blob/cd16a8573ad49477ce37e1ddf4896dbfdd9c33bf/README.md"
+   },
+   "runs-on-windows": {
+    "value": "no",
+    "quote": "- [ ] Windows support",
+    "source": "https://github.com/var77/cheat-engine-rs/blob/cd16a8573ad49477ce37e1ddf4896dbfdd9c33bf/README.md",
+    "second_check": true
+   },
+   "many-value-types": {
+    "value": "partial",
+    "quote": "- [ ] More data types (floats, doubles)",
+    "source": "https://github.com/var77/cheat-engine-rs/blob/cd16a8573ad49477ce37e1ddf4896dbfdd9c33bf/README.md",
+    "second_check": true
+   }
+  },
+  "prototbh/0xFinder": {
+   "edits-memory-values": {
+    "value": "yes",
+    "quote": "a powerful choice for quick memory scans and edits",
+    "source": "https://github.com/prototbh/0xFinder/blob/3e59b3177468ed1401ada7e5aee7742c729c981f/README.md"
+   }
+  },
+  "techted89/AndroidGameEx": {
+   "runs-on-android": {
+    "value": "yes",
+    "quote": "GameEx is an open-source Android memory editor application designed for educational purposes.",
+    "source": "https://github.com/techted89/AndroidGameEx/blob/3f47ae9e46340783d1807a691bb3a859c744c73d/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "An interactive floating icon that expands into a dashboard, allowing you to use the tool while in-game.",
+    "source": "https://github.com/techted89/AndroidGameEx/blob/3f47ae9e46340783d1807a691bb3a859c744c73d/README.md"
+   },
+   "process-picker": {
+    "value": "yes",
+    "quote": "**Process Selection**: browse and select running processes to attach to.",
+    "source": "https://github.com/techted89/AndroidGameEx/blob/3f47ae9e46340783d1807a691bb3a859c744c73d/README.md"
+   },
+   "edits-memory-values": {
+    "value": "yes",
+    "quote": "**Memory Viewer**: Read and write memory of attached processes.",
+    "source": "https://github.com/techted89/AndroidGameEx/blob/3f47ae9e46340783d1807a691bb3a859c744c73d/README.md"
+   },
+   "memory-viewer": {
+    "value": "yes",
+    "quote": "**Memory Viewer**: Read and write memory of attached processes.",
+    "source": "https://github.com/techted89/AndroidGameEx/blob/3f47ae9e46340783d1807a691bb3a859c744c73d/README.md"
+   }
+  },
+  "Niedzwiedzw/betrayal_engine": {
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "cargo build && sudo ./target/debug/betrayal_engine # type the PID in a prompt",
+    "source": "https://github.com/Niedzwiedzw/betrayal_engine/blob/2a012e76fb9e276316ef5f1ae3b608d8d5cbcd8a/README.md"
+   }
+  },
+  "k-undurkhaan-2/Cheat-Engine-in-Rust": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Windows 10/11 x64 are the intended desktop platforms.",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "with a 64-bit CLI for x86 and x64 targets.",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "repeated-value-scans": {
+    "value": "yes",
+    "quote": "It provides typed memory scans and rescans, reads and writes, freezes",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "many-value-types": {
+    "value": "yes",
+    "quote": "Numeric types: `u8/i8/u16/i16/u32/i32/u64/i64/f32/f64`.",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "unknown-value-scans": {
+    "value": "yes",
+    "quote": "First-scan modes are `exact`, `range` (with `--upper`), `unknown`, `greater-than`, and `less-than`.",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "freezes-values": {
+    "value": "yes",
+    "quote": "Freezes last for the session; use interactive mode or a batch containing `wait ` when freezing values.",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "edits-memory-values": {
+    "value": "yes",
+    "quote": "It provides typed memory scans and rescans, reads and writes",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "pointer-scanning": {
+    "value": "yes",
+    "quote": "persistent pointer maps, and cross-session pointer rescans.",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "saves-or-loads-tables": {
+    "value": "yes",
+    "quote": "table save 'example.CT' table load 'example.CT'",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "saved-address-list": {
+    "value": "yes",
+    "quote": "table add Value i32 fixture_value table activate 1",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "text-string-scans": {
+    "value": "yes",
+    "quote": "Strings: `utf8` and `utf16`",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "byte-pattern-scans": {
+    "value": "yes",
+    "quote": "byte patterns: `bytes`, for example `scan bytes 'DE A? ?? EF'`.",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "scan-range-or-precision-options": {
+    "value": "yes",
+    "quote": "Scan filters include range, module, writable/executable status, Copy-on-Write, region kind, step alignment",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "memory-viewer": {
+    "value": "yes",
+    "quote": "connect scan addresses to hexadecimal/ASCII views and x86/x64 static instruction details.",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "disassembler": {
+    "value": "yes",
+    "quote": "cer --json memory disasm --file examples/memory/sample.bin --arch x64 --base 1000",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "lua-or-built-in-scripting": {
+    "value": "yes",
+    "quote": "One distribution includes vendored Lua 5.3.6 and 5.4.9, selected once at startup",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "pointer-or-symbol-addresses": {
+    "value": "yes",
+    "quote": "Supported forms include `module.exe+1234`, `\"module name.exe\"+20`, registered symbols, and nested dereferences",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "module-relative-addresses": {
+    "value": "yes",
+    "quote": "Supported forms include `module.exe+1234`, `\"module name.exe\"+20`",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "injects-dll-or-so-files": {
+    "value": "yes",
+    "quote": "Native x64 targets also gain tracked DLL loading",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "calls-target-functions": {
+    "value": "yes",
+    "quote": "Precompiled DLL calls and AA require no external compiler",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "restores-modified-code": {
+    "value": "yes",
+    "quote": "DISABLE runs its saved stop logic once, waits up to five seconds, and retains unfinished recovery resources.",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "memory-region-map": {
+    "value": "yes",
+    "quote": "**Read-only region queries:** `regions-query` through the existing CER V3 callback",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "result-display-tools": {
+    "value": "yes",
+    "quote": "Results are paginated and do not allocate a vector containing every matching address.",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "batch-editing": {
+    "value": "yes",
+    "quote": "freezes, Cheat Table hierarchy and batch editing",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "developer-library-or-sdk": {
+    "value": "yes",
+    "quote": "`sdk/cer.hpp` defines the versioned C++ ABI and typed helpers.",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "automation-friendly-tools": {
+    "value": "yes",
+    "quote": "For automation, use `cer --pid --json --commands workflow.txt`.",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "memory-snapshots": {
+    "value": "yes",
+    "quote": "Multi-frame snapshots capture exact-result pools, candidate windows or complete memory ranges",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "script-safety-safeguards": {
+    "value": "yes",
+    "quote": "inspect static structure, known unsupported constructs and file dependencies without attaching or executing scripts.",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   },
+   "portable-or-verified-releases": {
+    "value": "yes",
+    "quote": "Download the signed checksum manifest alongside the portable archive.",
+    "source": "https://github.com/k-undurkhaan-2/Cheat-Engine-in-Rust/blob/4c0b19f988e456cdd5eb56f9128473e5355eb9d9/README.md"
+   }
+  },
+  "Winkerc/ChEngine-RS": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "pour Linux et Windows (x86_64)",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "interface graphique façon Cheat Engine (egui).",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "repeated-value-scans": {
+    "value": "yes",
+    "quote": "retrouver une valeur par scans successifs",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "many-value-types": {
+    "value": "yes",
+    "quote": "Types : Byte, 2/4/8 Bytes, Float, Double",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "unknown-value-scans": {
+    "value": "yes",
+    "quote": "First scan / next scan : exact, plus grand, plus petit, entre, valeur inconnue",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "freezes-values": {
+    "value": "yes",
+    "quote": "Écriture d'une valeur, gel (freeze)",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "edits-memory-values": {
+    "value": "yes",
+    "quote": "lire et modifier la mémoire d'un process",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "pointer-scanning": {
+    "value": "yes",
+    "quote": "Pointer scan, et re-vérification après redémarrage du jeu",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "saves-or-loads-tables": {
+    "value": "yes",
+    "quote": "Tables `.CT` (format Cheat Engine) : ouvrir / enregistrer",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "saved-address-list": {
+    "value": "yes",
+    "quote": "Address list : description, changement de type, entrées pointeurs, ajout manuel",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "text-string-scans": {
+    "value": "yes",
+    "quote": "recherche de texte UTF-8 / UTF-16",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "byte-pattern-scans": {
+    "value": "yes",
+    "quote": "Scan AOB (« array of bytes », avec jokers `??`)",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "scan-range-or-precision-options": {
+    "value": "yes",
+    "quote": "Options de scan : plage d'adresses, mémoire en écriture seule, fast scan (aligné)",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "undo-scans": {
+    "value": "yes",
+    "quote": "**Undo scan** (nombre de niveaux réglable)",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "memory-viewer": {
+    "value": "yes",
+    "quote": "Visualiseur mémoire (désassemblage x86-64 + hex)",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "disassembler": {
+    "value": "yes",
+    "quote": "Visualiseur mémoire (désassemblage x86-64 + hex)",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "pointer-or-symbol-addresses": {
+    "value": "yes",
+    "quote": "retrouver un pointeur statique qui survit aux redémarrages.",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "module-relative-addresses": {
+    "value": "yes",
+    "quote": "adresses statiques en vert (`module+offset`)",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "process-picker": {
+    "value": "yes",
+    "quote": "**Select process**, taper `target` dans le filtre, cliquer sur le jeu.",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "memory-region-map": {
+    "value": "yes",
+    "quote": "regions | modules carte mémoire",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "result-display-tools": {
+    "value": "yes",
+    "quote": "Colonne « Previous », adresses statiques en vert (`module+offset`)",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "la même chose en ligne de commande interactive (`ce>`).",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "developer-library-or-sdk": {
+    "value": "yes",
+    "quote": "lib.rs bibliothèque ce_rs",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "practice-tutorial-games": {
+    "value": "yes",
+    "quote": "`examples/target.rs` est un petit « jeu »",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "permission-help": {
+    "value": "yes",
+    "quote": "Linux : autoriser la lecture de la mémoire des autres process",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "portable-or-verified-releases": {
+    "value": "yes",
+    "quote": "Aucune installation n'est nécessaire : on décompresse et on lance.",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "customisable-interface-settings": {
+    "value": "yes",
+    "quote": "Affichage hex / signé, réglages persistants",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md"
+   },
+   "runs-on-windows": {
+    "value": "partial",
+    "quote": "La version Windows compile mais n'a pas encore été testée sur une vraie machine Windows.",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md",
+    "second_check": true
+   },
+   "opens-cheat-engine-tables": {
+    "value": "partial",
+    "quote": "Tables `.CT` : seules les entrées numériques (simples et pointeurs) sont chargées",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md",
+    "second_check": true
+   },
+   "breakpoints-or-stepping": {
+    "value": "no",
+    "quote": "pas de hotkeys globales, pas de débogueur.",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md",
+    "second_check": true
+   },
+   "hotkeys": {
+    "value": "no",
+    "quote": "pas de hotkeys globales, pas de débogueur.",
+    "source": "https://github.com/Winkerc/ChEngine-RS/blob/82f096b33f8d0764184ece1a9ad867f7c2713ac0/README.md",
+    "second_check": true
+   }
+  },
+  "pleina1r/cers": {
+   "terminal-user-interface": {
+    "value": "yes",
+    "quote": "CERS is a TUI memory browser and editor",
+    "source": "https://github.com/pleina1r/cers/blob/2bea22bb2fcf42a53df62c26b69aaed9469c3268/README.md"
+   },
+   "memory-viewer": {
+    "value": "yes",
+    "quote": "CERS is a TUI memory browser and editor",
+    "source": "https://github.com/pleina1r/cers/blob/2bea22bb2fcf42a53df62c26b69aaed9469c3268/README.md"
+   },
+   "edits-memory-values": {
+    "value": "yes",
+    "quote": "CERS is a TUI memory browser and editor",
+    "source": "https://github.com/pleina1r/cers/blob/2bea22bb2fcf42a53df62c26b69aaed9469c3268/README.md"
+   },
+   "many-value-types": {
+    "value": "yes",
+    "quote": "- [x] Integer Scanning - [x] Float Scanning - [x] String Scanning",
+    "source": "https://github.com/pleina1r/cers/blob/2bea22bb2fcf42a53df62c26b69aaed9469c3268/README.md"
+   },
+   "text-string-scans": {
+    "value": "yes",
+    "quote": "- [x] String Scanning",
+    "source": "https://github.com/pleina1r/cers/blob/2bea22bb2fcf42a53df62c26b69aaed9469c3268/README.md"
+   }
+  },
+  "F3rNaNDEZ57/Ferrite": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Windows only, 64-bit targets",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "the desktop application",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "repeated-value-scans": {
+    "value": "yes",
+    "quote": "filter down through repeated scans",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "many-value-types": {
+    "value": "yes",
+    "quote": "Exact-value scanning (`i8`–`i64`, `f32`/`f64`)",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "freezes-values": {
+    "value": "yes",
+    "quote": "freeze/unfreeze (a background thread pins a value",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "edits-memory-values": {
+    "value": "yes",
+    "quote": "writing a new value to selected results",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "saves-or-loads-tables": {
+    "value": "yes",
+    "quote": "Save/load your own cheat table as plain JSON",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "saved-address-list": {
+    "value": "yes",
+    "quote": "A saved list separate from scan results",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "text-string-scans": {
+    "value": "yes",
+    "quote": "string scanning (`String` / `Unicode String`",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "byte-pattern-scans": {
+    "value": "yes",
+    "quote": "byte-pattern (AOB) scanning",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "pointer-or-symbol-addresses": {
+    "value": "yes",
+    "quote": "with an optional multi-level pointer chain",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "module-relative-addresses": {
+    "value": "yes",
+    "quote": "add an address manually (module-relative or absolute",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "process-picker": {
+    "value": "yes",
+    "quote": "Process attach/detach with a filterable process list",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "live-value-updates": {
+    "value": "yes",
+    "quote": "A virtualised, live-refreshing results table",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "result-display-tools": {
+    "value": "yes",
+    "quote": "address, current value, previous value and `module+offset`",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "batch-editing": {
+    "value": "yes",
+    "quote": "writing a new value to selected results",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "script-safety-safeguards": {
+    "value": "yes",
+    "quote": "Nothing runs without being read and agreed to first",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "developer-library-or-sdk": {
+    "value": "yes",
+    "quote": "GUI-free core: process attach, memory scanning, read/write primitives",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md"
+   },
+   "runs-on-linux": {
+    "value": "no",
+    "quote": "Known limitation: Windows-only, 64-bit targets only.",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md",
+    "second_check": true
+   },
+   "runs-on-macos": {
+    "value": "no",
+    "quote": "Known limitation: Windows-only, 64-bit targets only.",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md",
+    "second_check": true
+   },
+   "opens-cheat-engine-tables": {
+    "value": "partial",
+    "quote": "Entries Ferrite can't represent — bit-fields, custom Lua-converted types — are reported visibly",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md",
+    "second_check": true
+   },
+   "unknown-value-scans": {
+    "value": "no",
+    "quote": "**An unknown-initial-value scan** — needs a real storage decision",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md",
+    "second_check": true
+   },
+   "assembles-or-injects-code": {
+    "value": "no",
+    "quote": "Ferrite does neither.",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md",
+    "second_check": true
+   },
+   "lua-or-built-in-scripting": {
+    "value": "partial",
+    "quote": "**Data-only Lua scripts from a `.CT` file can be run**",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md",
+    "second_check": true
+   },
+   "calls-target-functions": {
+    "value": "no",
+    "quote": "it never injects or executes code in the process it is attached to.",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md",
+    "second_check": true
+   },
+   "injects-dll-or-so-files": {
+    "value": "no",
+    "quote": "it never injects or executes code in the process it is attached to.",
+    "source": "https://github.com/F3rNaNDEZ57/Ferrite/blob/189cb0558a07d2998ebd4e9a1158639dd89ed364/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

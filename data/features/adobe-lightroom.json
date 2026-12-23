@@ -1,0 +1,1894 @@
+{
+ "software": "Adobe Lightroom",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "imports-lightroom-catalogs",
+   "name": "Imports Lightroom catalogs",
+   "group": "Library"
+  },
+  {
+   "id": "opens-camera-raw-files",
+   "name": "Opens camera raw files",
+   "group": "File formats"
+  },
+  {
+   "id": "non-destructive-editing",
+   "name": "Non-destructive editing",
+   "group": "Editing"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-on-macos",
+   "name": "Runs on macOS",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Platforms"
+  },
+  {
+   "id": "works-without-account",
+   "name": "Works without account",
+   "group": "Platforms"
+  },
+  {
+   "id": "photo-library-catalog",
+   "name": "Photo library catalog",
+   "group": "Library"
+  },
+  {
+   "id": "albums",
+   "name": "Albums",
+   "group": "Library"
+  },
+  {
+   "id": "photo-ratings",
+   "name": "Photo ratings",
+   "group": "Library"
+  },
+  {
+   "id": "library-search",
+   "name": "Library search",
+   "group": "Library"
+  },
+  {
+   "id": "basic-tone-adjustments",
+   "name": "Basic tone adjustments",
+   "group": "Editing"
+  },
+  {
+   "id": "presets",
+   "name": "Presets",
+   "group": "Editing"
+  },
+  {
+   "id": "syncs-edits-across-photos",
+   "name": "Syncs edits across photos",
+   "group": "Editing"
+  },
+  {
+   "id": "ai-masks",
+   "name": "AI masks",
+   "group": "Masking and retouching"
+  },
+  {
+   "id": "brush-masks",
+   "name": "Brush masks",
+   "group": "Masking and retouching"
+  },
+  {
+   "id": "advanced-mask-controls",
+   "name": "Advanced mask controls",
+   "group": "Masking and retouching"
+  },
+  {
+   "id": "healing-tools",
+   "name": "Healing tools",
+   "group": "Masking and retouching"
+  },
+  {
+   "id": "detail-enhancement",
+   "name": "Detail enhancement",
+   "group": "Editing"
+  },
+  {
+   "id": "lens-corrections",
+   "name": "Lens corrections",
+   "group": "Editing"
+  },
+  {
+   "id": "crop-tools",
+   "name": "Crop tools",
+   "group": "Editing"
+  },
+  {
+   "id": "tone-curves",
+   "name": "Tone curves",
+   "group": "Editing"
+  },
+  {
+   "id": "color-mixing-tools",
+   "name": "Color mixing tools",
+   "group": "Editing"
+  },
+  {
+   "id": "presence-effects",
+   "name": "Presence effects",
+   "group": "Editing"
+  },
+  {
+   "id": "raw-processing-controls",
+   "name": "Raw processing controls",
+   "group": "Editing"
+  },
+  {
+   "id": "edit-history",
+   "name": "Edit history",
+   "group": "Editing"
+  },
+  {
+   "id": "before-and-after-view",
+   "name": "Before and after view",
+   "group": "Editing"
+  },
+  {
+   "id": "batch-export",
+   "name": "Batch export",
+   "group": "Export and output"
+  },
+  {
+   "id": "uses-xmp-sidecars",
+   "name": "Uses XMP sidecars",
+   "group": "Library"
+  },
+  {
+   "id": "metadata-management",
+   "name": "Metadata management",
+   "group": "Library"
+  },
+  {
+   "id": "culling-views",
+   "name": "Culling views",
+   "group": "Library"
+  },
+  {
+   "id": "automatic-culling",
+   "name": "Automatic culling",
+   "group": "Library"
+  },
+  {
+   "id": "face-recognition",
+   "name": "Face recognition",
+   "group": "Library"
+  },
+  {
+   "id": "virtual-copies",
+   "name": "Virtual copies",
+   "group": "Library"
+  },
+  {
+   "id": "import-tools",
+   "name": "Import tools",
+   "group": "Library"
+  },
+  {
+   "id": "opens-common-image-files",
+   "name": "Opens common image files",
+   "group": "File formats"
+  },
+  {
+   "id": "opens-heic-files",
+   "name": "Opens HEIC files",
+   "group": "File formats"
+  },
+  {
+   "id": "opens-psd-files",
+   "name": "Opens PSD files",
+   "group": "File formats"
+  },
+  {
+   "id": "extended-image-formats",
+   "name": "Extended image formats",
+   "group": "File formats"
+  },
+  {
+   "id": "photo-merging",
+   "name": "Photo merging",
+   "group": "Editing"
+  },
+  {
+   "id": "histogram",
+   "name": "Histogram",
+   "group": "Editing"
+  },
+  {
+   "id": "creative-film-looks",
+   "name": "Creative film looks",
+   "group": "Editing"
+  },
+  {
+   "id": "generative-fill",
+   "name": "Generative fill",
+   "group": "Masking and retouching"
+  },
+  {
+   "id": "gpu-acceleration",
+   "name": "GPU acceleration",
+   "group": "Platforms"
+  },
+  {
+   "id": "runs-in-web-browser",
+   "name": "Runs in web browser",
+   "group": "Platforms"
+  },
+  {
+   "id": "android-app",
+   "name": "Android app",
+   "group": "Platforms"
+  },
+  {
+   "id": "lightroom-like-controls",
+   "name": "Lightroom-like controls",
+   "group": "App and automation"
+  },
+  {
+   "id": "advanced-display-support",
+   "name": "Advanced display support",
+   "group": "App and automation"
+  },
+  {
+   "id": "watermarks",
+   "name": "Watermarks",
+   "group": "Export and output"
+  },
+  {
+   "id": "external-editor-handoff",
+   "name": "External editor handoff",
+   "group": "Export and output"
+  },
+  {
+   "id": "print-layouts",
+   "name": "Print layouts",
+   "group": "Export and output"
+  },
+  {
+   "id": "slideshows",
+   "name": "Slideshows",
+   "group": "Export and output"
+  },
+  {
+   "id": "web-publishing",
+   "name": "Web publishing",
+   "group": "Export and output"
+  },
+  {
+   "id": "tethered-shooting",
+   "name": "Tethered shooting",
+   "group": "Library"
+  },
+  {
+   "id": "immich-integration",
+   "name": "Immich integration",
+   "group": "Library"
+  },
+  {
+   "id": "video-editing",
+   "name": "Video editing",
+   "group": "Editing"
+  },
+  {
+   "id": "plug-in-support",
+   "name": "Plug-in support",
+   "group": "App and automation"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command line interface",
+   "group": "App and automation"
+  },
+  {
+   "id": "ai-agent-control",
+   "name": "AI agent control",
+   "group": "App and automation"
+  },
+  {
+   "id": "built-in-updater",
+   "name": "Built-in updater",
+   "group": "App and automation"
+  }
+ ],
+ "answers": {
+  "storytold/lightcraft": {
+   "opens-camera-raw-files": {
+    "value": "yes",
+    "quote": "Our own RAW decoders (DNG, Canon CR2/CR3, Sony ARW, Nikon NEF",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "non-destructive-editing": {
+    "value": "yes",
+    "quote": "Every adjustment is **non-destructive**, so your originals",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Native on macOS, Windows and Linux.",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Native on macOS, Windows and Linux.",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Native on macOS, Windows and Linux.",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "photo-library-catalog": {
+    "value": "yes",
+    "quote": "Photo library and raw development; an open-source, non-destructive photo library and raw developer",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "albums": {
+    "value": "yes",
+    "quote": "**Picks**, **By Date**, **Albums** nested in",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "photo-ratings": {
+    "value": "yes",
+    "quote": "Rate with 0 – 5 , flag with P / X /",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "library-search": {
+    "value": "yes",
+    "quote": "Search understands fields:",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "basic-tone-adjustments": {
+    "value": "yes",
+    "quote": "**Exposure, Contrast, Highlights, Shadows, Whites, Blacks**, with edge-aware local tone mapping",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "presets": {
+    "value": "yes",
+    "quote": "Forty-one hand-built presets ship in the box",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "syncs-edits-across-photos": {
+    "value": "yes",
+    "quote": "copy, paste or sync edits across a whole selection with exactly the groups you choose.",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "brush-masks": {
+    "value": "yes",
+    "quote": "Paint with a **Brush** (size, feather, flow, density, erase)",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "advanced-mask-controls": {
+    "value": "yes",
+    "quote": "with **Add / Subtract / Intersect**, invert any of them",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "detail-enhancement": {
+    "value": "yes",
+    "quote": "Moiré, Defringe), plus an overall Amount.",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "crop-tools": {
+    "value": "yes",
+    "quote": "Free or locked aspect ratios (1:1, 4:5, 5:7, 2:3, 4:3, 16:9, 16:10, original)",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "tone-curves": {
+    "value": "yes",
+    "quote": "Parametric region curve with movable splits **plus** point curves for RGB, Red, Green and Blue.",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "color-mixing-tools": {
+    "value": "yes",
+    "quote": "**Saturation**, an 8-band **Color Mixer**",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "presence-effects": {
+    "value": "yes",
+    "quote": "**Texture** for fine detail, **Clarity** for mid-tone punch, **Dehaze**",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "raw-processing-controls": {
+    "value": "yes",
+    "quote": "**White balance** by temperature and tint (Kelvin for raw, relative for JPEG)",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "before-and-after-view": {
+    "value": "yes",
+    "quote": "to toggle the Before view, Y for side by side",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "uses-xmp-sidecars": {
+    "value": "yes",
+    "quote": "cancellation and protects originals and XMP sidecars.",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "metadata-management": {
+    "value": "yes",
+    "quote": "The Info panel: file, dimensions, rating, title, caption, copyright and camera metadata.",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "face-recognition": {
+    "value": "yes",
+    "quote": "automatic detection and recognition use optional models installed through **Settings → Faces**",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "import-tools": {
+    "value": "yes",
+    "quote": "helpers for import, query, develop, render (returned as an image) and export.",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "opens-common-image-files": {
+    "value": "yes",
+    "quote": "JPEG, PNG, TIFF, WebP, PSD composites, JPEG XL, GIF (first frame) and BMP open today",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "extended-image-formats": {
+    "value": "yes",
+    "quote": "PSD composites, JPEG XL, GIF (first frame) and BMP open today",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "creative-film-looks": {
+    "value": "yes",
+    "quote": "resolution-independent film **Grain** with size and roughness.",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "The whole develop pipeline runs as wgpu compute kernels (Metal / Vulkan / DX12)",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "runs-in-web-browser": {
+    "value": "yes",
+    "quote": "In the browser via WebAssembly.",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "watermarks": {
+    "value": "yes",
+    "quote": "with the same font coverage as watermarks",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "print-layouts": {
+    "value": "yes",
+    "quote": "opens the Print module's layout editor: Single Image, Contact Sheet, Picture Package",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "slideshows": {
+    "value": "yes",
+    "quote": "**View → Slideshow** plays the photos in view full screen",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "**Scriptable CLI:** `lightcraft-cli run --import in.dng develop.set",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "ai-agent-control": {
+    "value": "yes",
+    "quote": "Drivable end to end by AI agents over MCP.",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md"
+   },
+   "ai-masks": {
+    "value": "partial",
+    "quote": "Subject, Sky and Background selections still use classical heuristics.",
+    "source": "https://github.com/storytold/lightcraft/blob/e2690b3e3b2ea9e62374c1d2d23edfe7aa10221e/README.md",
+    "second_check": true
+   }
+  },
+  "darktable-org/darktable": {
+   "opens-camera-raw-files": {
+    "value": "yes",
+    "quote": "enables you to develop raw images, enhance them and export them",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "non-destructive-editing": {
+    "value": "yes",
+    "quote": "open source photography workflow application and non-destructive raw developer",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "* Windows 10 and later",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Apple Silicon Macs running macOS 15 and later",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "we recommend darktable on Linux.",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "photo-library-catalog": {
+    "value": "yes",
+    "quote": "It manages your digital negatives in a database",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "ai-masks": {
+    "value": "yes",
+    "quote": "darktable includes optional AI features such as object masks, denoise and upscale.",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "healing-tools": {
+    "value": "yes",
+    "quote": "contrast equalizer, retouch or liquify to be slow beyond usable.",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "detail-enhancement": {
+    "value": "yes",
+    "quote": "optional AI features such as object masks, denoise and upscale.",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "lens-corrections": {
+    "value": "yes",
+    "quote": "Lensfun *(for automatic lens correction)*",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "edit-history": {
+    "value": "yes",
+    "quote": "containing the whole list of images known to darktable, with their editing history",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "uses-xmp-sidecars": {
+    "value": "yes",
+    "quote": "You will be able to import images with an XMP sidecar file",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "metadata-management": {
+    "value": "yes",
+    "quote": "apply AI-based facial recognition, manage tags and GPS data",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "face-recognition": {
+    "value": "yes",
+    "quote": "apply AI-based facial recognition, manage tags and GPS data",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "opens-common-image-files": {
+    "value": "yes",
+    "quote": "LibTIFF *(for TIFF import & export)*",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "opens-heic-files": {
+    "value": "yes",
+    "quote": "libheif 1.13.0 *(for HEIF import & export; also for AVIF import if no libavif)*",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "extended-image-formats": {
+    "value": "yes",
+    "quote": "OpenEXR *(for EXR import & export)*",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "photo-merging": {
+    "value": "yes",
+    "quote": "merge/stack/blend HDR, panoramas or focus bracketing",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "OpenCL 1.2 *(for GPU-accelerated computing)*",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "advanced-display-support": {
+    "value": "yes",
+    "quote": "libwayland-client 1.20 *(for wide gamut and HDR display on Wayland)*",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "print-layouts": {
+    "value": "yes",
+    "quote": "CUPS *(for print mode support)*",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "web-publishing": {
+    "value": "yes",
+    "quote": "These scripts allow exporting for various media and websites",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "tethered-shooting": {
+    "value": "yes",
+    "quote": "libgphoto2 2.5 *(for camera tethering)*",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   },
+   "plug-in-support": {
+    "value": "yes",
+    "quote": "darktable can be expanded through the Lua scripting language.",
+    "source": "https://github.com/darktable-org/darktable/blob/bc1c87af7a22fb3920799fa7f7a2e84f5dd9af70/README.md"
+   }
+  },
+  "CyberTimon/RapidRAW": {
+   "imports-lightroom-catalogs": {
+    "value": "yes",
+    "quote": "imported catalogs from Lightroom Classic, Capture One, darktable and digiKam",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "opens-camera-raw-files": {
+    "value": "yes",
+    "quote": "non-destructive, and GPU-accelerated RAW image editor",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "non-destructive-editing": {
+    "value": "yes",
+    "quote": "A beautiful, non-destructive, and GPU-accelerated RAW image editor",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "lightweight package for Windows, macOS, Linux, and Android.",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "lightweight package for Windows, macOS, Linux, and Android.",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "lightweight package for Windows, macOS, Linux, and Android.",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "photo-library-catalog": {
+    "value": "yes",
+    "quote": "Added the photo library with All photos, Browse by, albums, smart albums",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "albums": {
+    "value": "yes",
+    "quote": "Added the photo library with All photos, Browse by, albums, smart albums",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "library-search": {
+    "value": "yes",
+    "quote": "a keyword tree, advanced search, duplicate finding",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "basic-tone-adjustments": {
+    "value": "yes",
+    "quote": "reworked highlights, shadows, whites, blacks, clarity and structure with stronger highlight recovery",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "presets": {
+    "value": "yes",
+    "quote": "live preset previews on hover",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "ai-masks": {
+    "value": "yes",
+    "quote": "AI face and text masks, new sky and foreground models",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "brush-masks": {
+    "value": "yes",
+    "quote": "Added Match Brush mask with adaptive color, tone and texture matching",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "healing-tools": {
+    "value": "yes",
+    "quote": "reworked clone and heal with automatic source matching",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "detail-enhancement": {
+    "value": "yes",
+    "quote": "Rewrote noise reduction to keep detail and clean bokeh without halos",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "lens-corrections": {
+    "value": "yes",
+    "quote": "Reworked lens correction to match Lensfun exactly with per-image lens profiles",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "crop-tools": {
+    "value": "yes",
+    "quote": "added crop rotation by dragging around the frame",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "color-mixing-tools": {
+    "value": "yes",
+    "quote": "an expanded color mixer with targeted pipette",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "presence-effects": {
+    "value": "yes",
+    "quote": "Rewrote dehaze with edge-aware haze estimation",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "raw-processing-controls": {
+    "value": "yes",
+    "quote": "Moved demosaicing to the GPU with RCD for Bayer and Markesteijn for X-Trans",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "edit-history": {
+    "value": "yes",
+    "quote": "a saved edit history with snapshots",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "before-and-after-view": {
+    "value": "yes",
+    "quote": "Added split and side-by-side before/after compare modes",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "metadata-management": {
+    "value": "yes",
+    "quote": "added camera make and model to the metadata panel",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "culling-views": {
+    "value": "yes",
+    "quote": "Added elimination culling to compare up to 12 frames of a burst",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "automatic-culling": {
+    "value": "yes",
+    "quote": "Rebuilt Auto Cull with sensitivity levels and closed eyes detection",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "virtual-copies": {
+    "value": "yes",
+    "quote": "Bounded JPEG XL export memory, fixed virtual copy exports",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "import-tools": {
+    "value": "yes",
+    "quote": "named import date folders by the local capture time",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "opens-common-image-files": {
+    "value": "yes",
+    "quote": "convert embedded ICC profiles of non-RAW images to sRGB",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "opens-heic-files": {
+    "value": "yes",
+    "quote": "Added HEIC support on Windows and macOS",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "extended-image-formats": {
+    "value": "yes",
+    "quote": "added AVIF decoding, opened gain map, PQ and HLG photos as HDR",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "photo-merging": {
+    "value": "yes",
+    "quote": "Rewrote HDR merge and focus stacking on the new merge engine",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "creative-film-looks": {
+    "value": "yes",
+    "quote": "Added Black & White mode with film responses, lens filters, B&W mix and toning",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "generative-fill": {
+    "value": "yes",
+    "quote": "improved generative fill edges and cloud inpainting",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Added GPU acceleration for AI models via DirectML and CoreML",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "Get the latest release for Windows, macOS, Linux, and Android.",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "advanced-display-support": {
+    "value": "yes",
+    "quote": "Added monitor color management with automatic profile detection, an HDR preview button",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "watermarks": {
+    "value": "yes",
+    "quote": "text watermarks and AI on the GPU on Linux through WebGPU",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "external-editor-handoff": {
+    "value": "yes",
+    "quote": "and \"Edit In\" for external editors",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "immich-integration": {
+    "value": "yes",
+    "quote": "Added Immich integration thanks to @cl1x",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   },
+   "video-editing": {
+    "value": "yes",
+    "quote": "Added video editing with projects, a multi-track timeline, transitions, titles, keyframes",
+    "source": "https://github.com/CyberTimon/RapidRAW/blob/93df7e70b5412c575defabbb3910e2043b0ad8c5/README.md"
+   }
+  },
+  "RawTherapee/RawTherapee": {
+   "opens-camera-raw-files": {
+    "value": "yes",
+    "quote": "RawTherapee is designed for developing raw files from a broad range of digital cameras",
+    "source": "https://github.com/RawTherapee/RawTherapee/blob/ed85e6628fdc7a7ef305cb8c32c7075f70111abf/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Windows: https://rawpedia.rawtherapee.com/Windows",
+    "source": "https://github.com/RawTherapee/RawTherapee/blob/ed85e6628fdc7a7ef305cb8c32c7075f70111abf/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "macOS: https://rawpedia.rawtherapee.com/macOS",
+    "source": "https://github.com/RawTherapee/RawTherapee/blob/ed85e6628fdc7a7ef305cb8c32c7075f70111abf/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Linux: https://rawpedia.rawtherapee.com/Linux",
+    "source": "https://github.com/RawTherapee/RawTherapee/blob/ed85e6628fdc7a7ef305cb8c32c7075f70111abf/README.md"
+   },
+   "raw-processing-controls": {
+    "value": "yes",
+    "quote": "advanced control it gives the user over the demosaicing and development process",
+    "source": "https://github.com/RawTherapee/RawTherapee/blob/ed85e6628fdc7a7ef305cb8c32c7075f70111abf/README.md"
+   },
+   "opens-common-image-files": {
+    "value": "yes",
+    "quote": "non-raw image formats ([JPEG] , [TIFF] and [PNG] )",
+    "source": "https://github.com/RawTherapee/RawTherapee/blob/ed85e6628fdc7a7ef305cb8c32c7075f70111abf/README.md"
+   },
+   "extended-image-formats": {
+    "value": "yes",
+    "quote": "as well as [HDR DNG] files",
+    "source": "https://github.com/RawTherapee/RawTherapee/blob/ed85e6628fdc7a7ef305cb8c32c7075f70111abf/README.md"
+   },
+   "photo-library-catalog": {
+    "value": "no",
+    "quote": "will probably lack some peripheral features such as [Digital Asset Management]",
+    "source": "https://github.com/RawTherapee/RawTherapee/blob/ed85e6628fdc7a7ef305cb8c32c7075f70111abf/README.md",
+    "second_check": true
+   },
+   "print-layouts": {
+    "value": "no",
+    "quote": "will probably lack some peripheral features such as [Digital Asset Management] , printing, uploading",
+    "source": "https://github.com/RawTherapee/RawTherapee/blob/ed85e6628fdc7a7ef305cb8c32c7075f70111abf/README.md",
+    "second_check": true
+   },
+   "web-publishing": {
+    "value": "no",
+    "quote": "will probably lack some peripheral features such as [Digital Asset Management] , printing, uploading",
+    "source": "https://github.com/RawTherapee/RawTherapee/blob/ed85e6628fdc7a7ef305cb8c32c7075f70111abf/README.md",
+    "second_check": true
+   }
+  },
+  "pdcgomes/redlamp": {
+   "opens-camera-raw-files": {
+    "value": "yes",
+    "quote": "Decodes RAW files through LibRaw (unpacking only).",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "non-destructive-editing": {
+    "value": "yes",
+    "quote": "you can see and shape your photo freely, and the original is never harmed",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "The core RAW pipeline and the Develop workspace work today",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "photo-library-catalog": {
+    "value": "yes",
+    "quote": "folders on your disk stay the organisation, ratings, keywords and collections are saved with each photo",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "albums": {
+    "value": "yes",
+    "quote": "ratings, keywords and collections are saved with each photo",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "photo-ratings": {
+    "value": "yes",
+    "quote": "ratings, keywords and collections are saved with each photo",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "basic-tone-adjustments": {
+    "value": "yes",
+    "quote": "**Basic:** Exposure, Contrast, Highlights, Shadows, Whites, Blacks, Vibrance, and Saturation",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "presets": {
+    "value": "yes",
+    "quote": "a preset is a **Recipe**, which can set a Base Look",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "ai-masks": {
+    "value": "yes",
+    "quote": "Subject, Sky, Background, People and its parts, Objects, Landscape and Depth Range",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "brush-masks": {
+    "value": "yes",
+    "quote": "**masking** (gradients, brush, color and luminance range",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "advanced-mask-controls": {
+    "value": "yes",
+    "quote": "Lightroom's model of components combined by add, subtract, and intersect",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "healing-tools": {
+    "value": "yes",
+    "quote": "**healing and removal** (Heal, Clone, Remove, content-aware or generative, and Remove Dust)",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "detail-enhancement": {
+    "value": "yes",
+    "quote": "**Sharpening** (Detail panel): Amount, Radius, Detail and Masking",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "lens-corrections": {
+    "value": "yes",
+    "quote": "Detail (noise reduction and sharpening), Effects, lens corrections, crop and Upright",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "crop-tools": {
+    "value": "yes",
+    "quote": "lens corrections, crop and Upright",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "tone-curves": {
+    "value": "yes",
+    "quote": "**Tone Curve:** a parametric curve with split points, and a point curve with presets",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "color-mixing-tools": {
+    "value": "yes",
+    "quote": "**Color Mixer:** HSL (Hue, Saturation, Luminance, and All) and a per-color mode",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "presence-effects": {
+    "value": "yes",
+    "quote": "Basic (with Texture, Clarity and Dehaze)",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "raw-processing-controls": {
+    "value": "yes",
+    "quote": "**White balance:** Temp and Tint, the presets, Auto, and the eyedropper.",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "edit-history": {
+    "value": "yes",
+    "quote": "Navigator, Folders, Base Looks, Recipes, Snapshots and History on the left",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "metadata-management": {
+    "value": "yes",
+    "quote": "ratings, keywords and collections are saved with each photo",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "opens-common-image-files": {
+    "value": "yes",
+    "quote": "plus JPEG, HEIC, TIFF, and PNG",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "opens-heic-files": {
+    "value": "yes",
+    "quote": "plus JPEG, HEIC, TIFF, and PNG",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "photo-merging": {
+    "value": "yes",
+    "quote": "**Focus stacking in one click,** from detecting a bracketed sequence to an editable result",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "histogram": {
+    "value": "yes",
+    "quote": "the histogram, tool strip and every Develop and Masking panel on the right",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "creative-film-looks": {
+    "value": "yes",
+    "quote": "36 film looks from 30 stocks, built from the manufacturers' datasheets",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "generative-fill": {
+    "value": "yes",
+    "quote": "Remove, content-aware or generative, and Remove Dust",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Black levels, white balance, demosaicing, and color are all done by Redlamp on the GPU.",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   },
+   "lightroom-like-controls": {
+    "value": "yes",
+    "quote": "The Develop module's layout, panel order, slider names, ranges and defaults, and single-key shortcuts all carry over.",
+    "source": "https://github.com/pdcgomes/redlamp/blob/dfcd8f54f2ab6be0ec7b0b4e164ab6e740fc4b90/README.md"
+   }
+  },
+  "andrewyao/lightphotos": {
+   "opens-camera-raw-files": {
+    "value": "yes",
+    "quote": "JPEG, PNG, TIFF, HEIC and camera RAW are supported.",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "non-destructive-editing": {
+    "value": "yes",
+    "quote": "so the originals are never modified",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "It runs on macOS, Linux and Windows, and in the browser.",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "It runs on macOS, Linux and Windows, and in the browser.",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "It runs on macOS, Linux and Windows, and in the browser.",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "runs-in-web-browser": {
+    "value": "yes",
+    "quote": "It runs on macOS, Linux and Windows, and in the browser.",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "photo-ratings": {
+    "value": "yes",
+    "quote": "Open a folder to browse thumbnails in a Grid, rate and filter them",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "library-search": {
+    "value": "yes",
+    "quote": "browse thumbnails in a Grid, rate and filter them",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "culling-views": {
+    "value": "yes",
+    "quote": "LightPhotos is a fast, Lightroom-lite photo culling and develop tool",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "brush-masks": {
+    "value": "yes",
+    "quote": "go to the Masks page, turn on **Touch Up** (`Q`) with **+ Brush** lit",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "healing-tools": {
+    "value": "yes",
+    "quote": "LightPhotos can remove or replace part of a photo: paint over it",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "generative-fill": {
+    "value": "yes",
+    "quote": "paint over it, and an image model fills it in",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "crop-tools": {
+    "value": "yes",
+    "quote": "Commands marked `headless` (rate, flag, label, rotate, develop, crop)",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "batch-export": {
+    "value": "yes",
+    "quote": "an Auto Tone batch, a JPEG export batch",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "metadata-management": {
+    "value": "yes",
+    "quote": "`state` returns the view, the selection, and the current photo's rating, flag and label.",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "opens-common-image-files": {
+    "value": "yes",
+    "quote": "JPEG, PNG, TIFF, HEIC and camera RAW are supported.",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "lightroom-like-controls": {
+    "value": "yes",
+    "quote": "LightPhotos is a fast, Lightroom-lite photo culling and develop tool",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "immich-integration": {
+    "value": "yes",
+    "quote": "an Immich upload needs the form set to Immich",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Headless, it works on one folder with no app open.",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   },
+   "ai-agent-control": {
+    "value": "yes",
+    "quote": "`lightphotos-mcp` is an MCP server on stdio, so an agent such as Claude Code can cull, edit",
+    "source": "https://github.com/andrewyao/lightphotos/blob/61f468f2d2f82a07f5903be107adf43af41e39ff/README.md"
+   }
+  },
+  "geneing/lightcraft-classic": {
+   "imports-lightroom-catalogs": {
+    "value": "yes",
+    "quote": "Imports a Lightroom Classic `.lrcat`: collections, smart collections, folder stacks, History and snapshots",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "opens-camera-raw-files": {
+    "value": "yes",
+    "quote": "with its own raw decoders, a scene-referred GPU/CPU develop pipeline",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "non-destructive-editing": {
+    "value": "yes",
+    "quote": "Non-destructive: originals are never touched; edits live in the catalog",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Native on macOS, Windows and Linux, in the browser via WebAssembly",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Native on macOS, Windows and Linux, in the browser via WebAssembly",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Native on macOS, Windows and Linux, in the browser via WebAssembly",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "works-without-account": {
+    "value": "yes",
+    "quote": "Local-first: no account, no cloud, no telemetry, no subscription.",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "photo-library-catalog": {
+    "value": "yes",
+    "quote": "Chromaforge is one catalog and seven modules",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "albums": {
+    "value": "yes",
+    "quote": "Folders and Collections in sets, with smart collections.",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "photo-ratings": {
+    "value": "yes",
+    "quote": "Rate with 0 – 5 , flag with P / X /",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "library-search": {
+    "value": "yes",
+    "quote": "Search understands fields:",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "basic-tone-adjustments": {
+    "value": "yes",
+    "quote": "Exposure, Contrast, Highlights, Shadows, Whites, Blacks, with edge-aware local tone mapping",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "presets": {
+    "value": "yes",
+    "quote": "Eighteen hand-built presets",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "syncs-edits-across-photos": {
+    "value": "yes",
+    "quote": "copy, paste or sync exactly the groups you choose",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "ai-masks": {
+    "value": "yes",
+    "quote": "select by Luminance Range, Color Range, Sky, Subject, Background and Object.",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "brush-masks": {
+    "value": "yes",
+    "quote": "Paint with a Brush (size, feather, flow, density, erase)",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "advanced-mask-controls": {
+    "value": "yes",
+    "quote": "Combine components with Add / Subtract / Intersect, invert any of them",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "healing-tools": {
+    "value": "yes",
+    "quote": "Masks, spot removal, lens corrections and crop don't apply to video.",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "lens-corrections": {
+    "value": "yes",
+    "quote": "Masks, spot removal, lens corrections and crop don't apply to video.",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "crop-tools": {
+    "value": "yes",
+    "quote": "Free or locked aspect ratios, drag-to-rotate straightening that keeps the largest crop",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "tone-curves": {
+    "value": "yes",
+    "quote": "Parametric region curve with movable splits plus point curves for RGB",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "color-mixing-tools": {
+    "value": "yes",
+    "quote": "an 8-band Color Mixer and 3-way Color Grading",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "presence-effects": {
+    "value": "yes",
+    "quote": "Texture, Clarity, Dehaze (dark-channel prior with guided refinement",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "raw-processing-controls": {
+    "value": "yes",
+    "quote": "White balance by temperature and tint (Kelvin for raw, relative for JPEG)",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "edit-history": {
+    "value": "yes",
+    "quote": "History and snapshots (as Versions)",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "before-and-after-view": {
+    "value": "yes",
+    "quote": "Hold \\\\ for the original, Y side by side, Shift + Y split.",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "uses-xmp-sidecars": {
+    "value": "yes",
+    "quote": "edits live in the catalog and, if you like, in XMP sidecars",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "metadata-management": {
+    "value": "yes",
+    "quote": "two-way metadata and album sync",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "culling-views": {
+    "value": "yes",
+    "quote": "Compare ( C ): Select against Candidate, with synced zoom.",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "import-tools": {
+    "value": "yes",
+    "quote": "Import photos, a folder or the camera",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "opens-common-image-files": {
+    "value": "yes",
+    "quote": "Kelvin for raw, relative for JPEG",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "histogram": {
+    "value": "yes",
+    "quote": "The histogram stays pinned at the top of the Edit panel",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "creative-film-looks": {
+    "value": "yes",
+    "quote": "resolution-independent film Grain",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "a scene-referred GPU/CPU develop pipeline",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "runs-in-web-browser": {
+    "value": "yes",
+    "quote": "Runs in a modern browser; host it on any static server",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "lightroom-like-controls": {
+    "value": "yes",
+    "quote": "seven modules (Library, Develop, Map, Book, Slideshow, Print, Web) in the Lightroom",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "watermarks": {
+    "value": "yes",
+    "quote": "export presets, watermarks, HDR export, contact sheets",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "external-editor-handoff": {
+    "value": "yes",
+    "quote": "Edit In (copy with adjustments, TIFF / layered PSD)",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "print-layouts": {
+    "value": "yes",
+    "quote": "Single image, contact sheets and picture packages; colour-managed with printer profiles",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "slideshows": {
+    "value": "yes",
+    "quote": "Slideshow. Play full screen (silently for now), or export the show as PDF",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "web-publishing": {
+    "value": "yes",
+    "quote": "Static HTML galleries, previewed live and uploaded over SFTP.",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "tethered-shooting": {
+    "value": "yes",
+    "quote": "Studio capture (watched folder) and native PTP tethering over USB or Wi-Fi",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "immich-integration": {
+    "value": "yes",
+    "quote": "Connect one or more Immich (v3+) servers",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "video-editing": {
+    "value": "yes",
+    "quote": "The Light and Color controls (and presets that use only them) grade every frame.",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "plug-in-support": {
+    "value": "yes",
+    "quote": "WebAssembly plug-ins in a `wasmi` sandbox",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "`chromaforge-cli render clip.mov -o out.mp4 --trim 2,8` does the same from",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "ai-agent-control": {
+    "value": "yes",
+    "quote": "Drivable end to end by AI agents over MCP",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "built-in-updater": {
+    "value": "yes",
+    "quote": "A built-in updater checks this project's release feed, downloads and installs",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md"
+   },
+   "android-app": {
+    "value": "partial",
+    "quote": "early on Android",
+    "source": "https://github.com/geneing/lightcraft-classic/blob/cbdd6891af0db42c5a0b7340a459a1439fff95f3/README.md",
+    "second_check": true
+   }
+  },
+  "ShreyasT123/halation": {
+   "non-destructive-editing": {
+    "value": "yes",
+    "quote": "a photo library, a non-destructive develop workflow",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "A local-first photo editing desktop app, built with Rust for Windows.",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md"
+   },
+   "photo-library-catalog": {
+    "value": "yes",
+    "quote": "Import supported images into a local SQLite catalog.",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md"
+   },
+   "photo-ratings": {
+    "value": "yes",
+    "quote": "organize images with star ratings, color labels, and pick/reject flags",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md"
+   },
+   "basic-tone-adjustments": {
+    "value": "yes",
+    "quote": "Adjust exposure, contrast, highlights, shadows, whites, blacks, white balance",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md"
+   },
+   "tone-curves": {
+    "value": "yes",
+    "quote": "white balance, tone curves, and color grading",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md"
+   },
+   "color-mixing-tools": {
+    "value": "yes",
+    "quote": "white balance, tone curves, and color grading",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md"
+   },
+   "edit-history": {
+    "value": "yes",
+    "quote": "Undo and redo edits, browse history entries, and branch from an earlier edit.",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md"
+   },
+   "before-and-after-view": {
+    "value": "yes",
+    "quote": "compare the edit with the original",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md"
+   },
+   "batch-export": {
+    "value": "yes",
+    "quote": "Run background batch exports to JPEG, PNG, TIFF, or WebP.",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md"
+   },
+   "culling-views": {
+    "value": "yes",
+    "quote": "Review local sharpness and highlight-clipping metrics. Keep or filter to photos",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md"
+   },
+   "import-tools": {
+    "value": "yes",
+    "quote": "Import supported images into a local SQLite catalog.",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md"
+   },
+   "opens-common-image-files": {
+    "value": "yes",
+    "quote": "uses the `image` crate with JPEG, PNG, TIFF, and WebP support",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md"
+   },
+   "histogram": {
+    "value": "yes",
+    "quote": "View a histogram, compare the edit with the original",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "Halation can use its `wgpu` develop path when available",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md"
+   },
+   "opens-camera-raw-files": {
+    "value": "no",
+    "quote": "full RAW decoding and demosaicing are not implemented yet",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md",
+    "second_check": true
+   },
+   "runs-on-macos": {
+    "value": "no",
+    "quote": "The desktop binary explicitly rejects other operating systems.",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md",
+    "second_check": true
+   },
+   "runs-on-linux": {
+    "value": "no",
+    "quote": "The desktop binary explicitly rejects other operating systems.",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md",
+    "second_check": true
+   },
+   "ai-masks": {
+    "value": "partial",
+    "quote": "It is experimental and the model files are not included in the repository.",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md",
+    "second_check": true
+   },
+   "uses-xmp-sidecars": {
+    "value": "partial",
+    "quote": "Read and write a subset of common Adobe Camera Raw settings alongside an image.",
+    "source": "https://github.com/ShreyasT123/halation/blob/15fe0b398d4870997529a6cf51054cc1cec16ea3/README.md",
+    "second_check": true
+   }
+  },
+  "lightcraft-desktop-app/lightcraft": {
+   "opens-camera-raw-files": {
+    "value": "yes",
+    "quote": "Our own RAW decoders (DNG, Canon CR2/CR3, Sony ARW, Nikon NEF",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "non-destructive-editing": {
+    "value": "yes",
+    "quote": "Every adjustment is non-destructive, so your originals",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Native on macOS, Windows and Linux.",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Native on macOS, Windows and Linux.",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Native on macOS, Windows and Linux.",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "works-without-account": {
+    "value": "yes",
+    "quote": "Local-first. No account, no cloud, no telemetry, no subscription.",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "photo-library-catalog": {
+    "value": "yes",
+    "quote": "A library that stays out of your way: All Photos, Recently Added",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "albums": {
+    "value": "yes",
+    "quote": "Albums nested in",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "photo-ratings": {
+    "value": "yes",
+    "quote": "Rate with 0 – 5 , flag with P / X /",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "library-search": {
+    "value": "yes",
+    "quote": "Search understands fields:",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "basic-tone-adjustments": {
+    "value": "yes",
+    "quote": "Exposure, Contrast, Highlights, Shadows, Whites, Blacks, with edge-aware local tone mapping",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "presets": {
+    "value": "yes",
+    "quote": "Eighteen hand-built presets ship in the box",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "syncs-edits-across-photos": {
+    "value": "yes",
+    "quote": "copy, paste or sync edits across a whole selection",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "brush-masks": {
+    "value": "yes",
+    "quote": "Paint with a Brush (size, feather, flow, density, erase)",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "advanced-mask-controls": {
+    "value": "yes",
+    "quote": "with Add / Subtract / Intersect, invert any of them",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "healing-tools": {
+    "value": "yes",
+    "quote": "Remove / Heal / Clone spots (auto source), Visualize Spots, Red Eye and Pet Eye",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "detail-enhancement": {
+    "value": "yes",
+    "quote": "Detail: sharpening, luminance + colour noise reduction",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "lens-corrections": {
+    "value": "yes",
+    "quote": "Optics (distortion, vignetting, auto + manual CA, defringe, lens corrections embedded in DNG files",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "crop-tools": {
+    "value": "yes",
+    "quote": "Free or locked aspect ratios (1:1, 4:5, 5:7",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "tone-curves": {
+    "value": "yes",
+    "quote": "Parametric region curve with movable splits plus point curves for RGB",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "color-mixing-tools": {
+    "value": "yes",
+    "quote": "an 8-band Color Mixer",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "presence-effects": {
+    "value": "yes",
+    "quote": "Texture for fine detail, Clarity for mid-tone punch, Dehaze",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "raw-processing-controls": {
+    "value": "yes",
+    "quote": "White balance by temperature and tint (Kelvin for raw, relative for JPEG)",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "edit-history": {
+    "value": "yes",
+    "quote": "presets, versions, history, copy/paste/sync settings",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "before-and-after-view": {
+    "value": "yes",
+    "quote": "press Y for side by side, or Shift + Y for a",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "batch-export": {
+    "value": "yes",
+    "quote": "output sharpening, naming templates, batch, metadata policy",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "uses-xmp-sidecars": {
+    "value": "yes",
+    "quote": "XMP sidecars (read/write, auto-write), reading `crs:` develop settings",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "metadata-management": {
+    "value": "yes",
+    "quote": "The Info panel: file, dimensions, rating, title, caption, copyright and camera metadata.",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "culling-views": {
+    "value": "yes",
+    "quote": "Culling: Compare (synced zoom) and Survey views, auto-advance, instant previews",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "virtual-copies": {
+    "value": "yes",
+    "quote": "stacks (incl. auto-stack), virtual copies, ratings, flags",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "import-tools": {
+    "value": "yes",
+    "quote": "Import: Add in place / Copy / Move, rename and folder templates, devices, duplicate detection",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "opens-common-image-files": {
+    "value": "yes",
+    "quote": "JPEG, PNG, TIFF, WebP,",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "extended-image-formats": {
+    "value": "yes",
+    "quote": "PSD composites and JPEG XL open today",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "creative-film-looks": {
+    "value": "yes",
+    "quote": "resolution-independent film Grain with size and roughness",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "The whole develop pipeline runs as wgpu compute kernels (Metal / Vulkan / DX12)",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "runs-in-web-browser": {
+    "value": "yes",
+    "quote": "In the browser via WebAssembly.",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "lightroom-like-controls": {
+    "value": "yes",
+    "quote": "an open-source, clean-room reimplementation of Adobe Lightroom",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "watermarks": {
+    "value": "yes",
+    "quote": "batch, metadata policy, text or image watermark",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Scriptable CLI: `lightcraft-cli run --import in.dng develop.set",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "ai-agent-control": {
+    "value": "yes",
+    "quote": "Drivable end to end by AI agents over MCP.",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md"
+   },
+   "ai-masks": {
+    "value": "partial",
+    "quote": "AI masks and denoise: subject and sky selection are classical heuristics",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md",
+    "second_check": true
+   },
+   "print-layouts": {
+    "value": "no",
+    "quote": "HDR, video and the Classic Print / Book / Map modules.",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md",
+    "second_check": true
+   },
+   "video-editing": {
+    "value": "no",
+    "quote": "HDR, video and the Classic Print / Book / Map modules.",
+    "source": "https://github.com/lightcraft-desktop-app/lightcraft/blob/866975b9b2c26f7df17ce7449ce1412e5b215d74/README.md",
+    "second_check": true
+   }
+  },
+  "jaxman25/lightcraft": {
+   "opens-camera-raw-files": {
+    "value": "yes",
+    "quote": "Our own RAW decoders (DNG, Canon CR2/CR3, Sony ARW, Nikon NEF, Fujifilm RAF",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "non-destructive-editing": {
+    "value": "yes",
+    "quote": "Every adjustment is **non-destructive**, so your originals are never touched.",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Native on macOS, Windows and Linux.",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Native on macOS, Windows and Linux.",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Native on macOS, Windows and Linux.",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "works-without-account": {
+    "value": "yes",
+    "quote": "No account, no cloud, no telemetry, no subscription.",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "photo-library-catalog": {
+    "value": "yes",
+    "quote": "Your catalog is an append-only log of human-readable operations",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "albums": {
+    "value": "yes",
+    "quote": "**By Date**, **Albums** nested in **Folders**",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "photo-ratings": {
+    "value": "yes",
+    "quote": "Rate with 0 – 5 , flag with P / X / U",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "library-search": {
+    "value": "yes",
+    "quote": "Search understands fields: `rating:>3 flag:pick iso:>800 camera:x2 date:2026-04 keyword:mountains`.",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "basic-tone-adjustments": {
+    "value": "yes",
+    "quote": "**Exposure, Contrast, Highlights, Shadows, Whites, Blacks**, with edge-aware local tone mapping",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "presets": {
+    "value": "yes",
+    "quote": "Eighteen hand-built presets ship in the box",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "syncs-edits-across-photos": {
+    "value": "yes",
+    "quote": "copy, paste or sync edits across a whole selection with exactly the groups you choose.",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "brush-masks": {
+    "value": "yes",
+    "quote": "Paint with a **Brush** (size, feather, flow, density, erase)",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "advanced-mask-controls": {
+    "value": "yes",
+    "quote": "Combine components with **Add / Subtract / Intersect**, invert any of them",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "crop-tools": {
+    "value": "yes",
+    "quote": "Free or locked aspect ratios (1:1, 4:5, 5:7, 2:3, 4:3, 16:9, 16:10, original), drag-to-rotate straightening",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "tone-curves": {
+    "value": "yes",
+    "quote": "Parametric region curve with movable splits **plus** point curves for RGB, Red, Green and Blue.",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "color-mixing-tools": {
+    "value": "yes",
+    "quote": "an 8-band **Color Mixer** (hue / saturation / luminance) and 3-way **Color Grading** wheels",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "presence-effects": {
+    "value": "yes",
+    "quote": "**Texture** for fine detail, **Clarity** for mid-tone punch, **Dehaze**",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "raw-processing-controls": {
+    "value": "yes",
+    "quote": "**White balance** by temperature and tint (Kelvin for raw, relative for JPEG)",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "before-and-after-view": {
+    "value": "yes",
+    "quote": "Hold \\\\ to peek at the original, press Y for side by side",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "batch-export": {
+    "value": "yes",
+    "quote": "Batch exports render several photos side by side",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "uses-xmp-sidecars": {
+    "value": "yes",
+    "quote": "protects originals and XMP sidecars.",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "metadata-management": {
+    "value": "yes",
+    "quote": "The Info panel: file, dimensions, rating, title, caption, copyright and camera metadata.",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "culling-views": {
+    "value": "yes",
+    "quote": "Culling: Compare (synced zoom) and Survey views, auto-advance, instant previews",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "virtual-copies": {
+    "value": "yes",
+    "quote": "stacks (incl. auto-stack), virtual copies, ratings, flags",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "import-tools": {
+    "value": "yes",
+    "quote": "helpers for import, query, develop, mask, render (returned as an image) and export.",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "opens-common-image-files": {
+    "value": "yes",
+    "quote": "JPEG, PNG, TIFF, WebP, PSD composites and JPEG XL open today",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "extended-image-formats": {
+    "value": "yes",
+    "quote": "PSD composites and JPEG XL open today",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "creative-film-looks": {
+    "value": "yes",
+    "quote": "resolution-independent film **Grain** with size and roughness.",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "gpu-acceleration": {
+    "value": "yes",
+    "quote": "The whole develop pipeline runs as wgpu compute kernels (Metal / Vulkan / DX12)",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "runs-in-web-browser": {
+    "value": "yes",
+    "quote": "In the browser via WebAssembly.",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "lightroom-like-controls": {
+    "value": "yes",
+    "quote": "an open-source, clean-room reimplementation of Adobe Lightroom",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "watermarks": {
+    "value": "yes",
+    "quote": "captions are rasterized with the same font coverage as watermarks",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "**Scriptable CLI:** `lightcraft-cli run --import in.dng develop.set",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "ai-agent-control": {
+    "value": "yes",
+    "quote": "Drivable end to end by AI agents over MCP.",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md"
+   },
+   "ai-masks": {
+    "value": "partial",
+    "quote": "**AI masks and denoise:** subject and sky selection are classical heuristics;",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md",
+    "second_check": true
+   },
+   "print-layouts": {
+    "value": "partial",
+    "quote": "This is a contact-sheet workflow, not a printer-driver or custom picture-package layout editor.",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md",
+    "second_check": true
+   },
+   "video-editing": {
+    "value": "no",
+    "quote": "**on-screen HDR display, video and the Classic Print / Book / Map modules.**",
+    "source": "https://github.com/jaxman25/lightcraft/blob/c179ce08093a82ff23ab799837e36fab38accfbf/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

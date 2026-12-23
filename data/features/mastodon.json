@@ -1,0 +1,1129 @@
+{
+ "software": "Mastodon",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "works-with-mastodon-apps",
+   "name": "Works with Mastodon apps",
+   "group": "Apps and access"
+  },
+  {
+   "id": "uses-mastodon-database",
+   "name": "Uses Mastodon database",
+   "group": "Moving from Mastodon"
+  },
+  {
+   "id": "moves-accounts-over",
+   "name": "Moves accounts over",
+   "group": "Moving from Mastodon"
+  },
+  {
+   "id": "verified-mastodon-import",
+   "name": "Verified Mastodon import",
+   "group": "Moving from Mastodon"
+  },
+  {
+   "id": "can-switch-back",
+   "name": "Can switch back",
+   "group": "Moving from Mastodon"
+  },
+  {
+   "id": "federates-over-activitypub",
+   "name": "Federates over ActivityPub",
+   "group": "Federation and web"
+  },
+  {
+   "id": "built-in-web-interface",
+   "name": "Built-in web interface",
+   "group": "Apps and access"
+  },
+  {
+   "id": "publishes-posts",
+   "name": "Publishes posts",
+   "group": "Posting"
+  },
+  {
+   "id": "timelines",
+   "name": "Timelines",
+   "group": "Reading and social"
+  },
+  {
+   "id": "follows-accounts",
+   "name": "Follows accounts",
+   "group": "Reading and social"
+  },
+  {
+   "id": "media-uploads",
+   "name": "Media uploads",
+   "group": "Posting"
+  },
+  {
+   "id": "polls",
+   "name": "Polls",
+   "group": "Posting"
+  },
+  {
+   "id": "post-reactions",
+   "name": "Post reactions",
+   "group": "Reading and social"
+  },
+  {
+   "id": "notifications",
+   "name": "Notifications",
+   "group": "Reading and social"
+  },
+  {
+   "id": "direct-messages",
+   "name": "Direct messages",
+   "group": "Posting"
+  },
+  {
+   "id": "full-text-search",
+   "name": "Full-text search",
+   "group": "Reading and social"
+  },
+  {
+   "id": "blocking-tools",
+   "name": "Blocking tools",
+   "group": "Moderation and admin"
+  },
+  {
+   "id": "server-wide-moderation",
+   "name": "Server-wide moderation",
+   "group": "Moderation and admin"
+  },
+  {
+   "id": "admin-web-panel",
+   "name": "Admin web panel",
+   "group": "Moderation and admin"
+  },
+  {
+   "id": "content-filters",
+   "name": "Content filters",
+   "group": "Reading and social"
+  },
+  {
+   "id": "conversation-threads",
+   "name": "Conversation threads",
+   "group": "Reading and social"
+  },
+  {
+   "id": "discovery-tools",
+   "name": "Discovery tools",
+   "group": "Reading and social"
+  },
+  {
+   "id": "bookmarks",
+   "name": "Bookmarks",
+   "group": "Reading and social"
+  },
+  {
+   "id": "live-streaming-updates",
+   "name": "Live streaming updates",
+   "group": "Apps and access"
+  },
+  {
+   "id": "user-accounts",
+   "name": "User accounts",
+   "group": "Apps and access"
+  },
+  {
+   "id": "post-scheduling",
+   "name": "Post scheduling",
+   "group": "Posting"
+  },
+  {
+   "id": "quote-posts",
+   "name": "Quote posts",
+   "group": "Posting"
+  },
+  {
+   "id": "exports-account-data",
+   "name": "Exports account data",
+   "group": "Moving from Mastodon"
+  },
+  {
+   "id": "hosted-sign-up-available",
+   "name": "Hosted sign-up available",
+   "group": "Moving from Mastodon"
+  },
+  {
+   "id": "self-hostable-server",
+   "name": "Self-hostable server",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "docker-deployment",
+   "name": "Docker deployment",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "runs-without-docker",
+   "name": "Runs without Docker",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "low-resource-use",
+   "name": "Low resource use",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "runs-without-redis",
+   "name": "Runs without Redis",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "registration-controls",
+   "name": "Registration controls",
+   "group": "Moderation and admin"
+  },
+  {
+   "id": "multiple-languages",
+   "name": "Multiple languages",
+   "group": "Apps and access"
+  },
+  {
+   "id": "customisable-web-interface",
+   "name": "Customisable web interface",
+   "group": "Apps and access"
+  },
+  {
+   "id": "oauth-app-authorization",
+   "name": "OAuth app authorization",
+   "group": "Apps and access"
+  },
+  {
+   "id": "external-single-sign-on",
+   "name": "External single sign-on",
+   "group": "Apps and access"
+  },
+  {
+   "id": "sends-email",
+   "name": "Sends email",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "custom-emoji",
+   "name": "Custom emoji",
+   "group": "Posting"
+  },
+  {
+   "id": "rich-long-form-posts",
+   "name": "Rich long-form posts",
+   "group": "Posting"
+  },
+  {
+   "id": "local-only-posts",
+   "name": "Local-only posts",
+   "group": "Posting"
+  },
+  {
+   "id": "groups",
+   "name": "Groups",
+   "group": "Posting"
+  },
+  {
+   "id": "events",
+   "name": "Events",
+   "group": "Posting"
+  },
+  {
+   "id": "mirrors-posts-to-x",
+   "name": "Mirrors posts to X",
+   "group": "Posting"
+  },
+  {
+   "id": "open-web-publishing",
+   "name": "Open web publishing",
+   "group": "Federation and web"
+  },
+  {
+   "id": "federation-security-controls",
+   "name": "Federation security controls",
+   "group": "Federation and web"
+  },
+  {
+   "id": "federation-relays",
+   "name": "Federation relays",
+   "group": "Federation and web"
+  },
+  {
+   "id": "split-domain-handles",
+   "name": "Split-domain handles",
+   "group": "Federation and web"
+  },
+  {
+   "id": "documented-api",
+   "name": "Documented API",
+   "group": "Apps and access"
+  },
+  {
+   "id": "command-line-administration",
+   "name": "Command-line administration",
+   "group": "Moderation and admin"
+  },
+  {
+   "id": "uses-postgresql",
+   "name": "Uses PostgreSQL",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "object-storage-support",
+   "name": "Object storage support",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "multi-platform-support",
+   "name": "Multi-platform support",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "runs-on-cloudflare-workers",
+   "name": "Runs on Cloudflare Workers",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "environment-variable-configuration",
+   "name": "Environment variable configuration",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "health-monitoring",
+   "name": "Health monitoring",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "safe-database-upgrades",
+   "name": "Safe database upgrades",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "formally-verified-models",
+   "name": "Formally verified models",
+   "group": "Hosting and operations"
+  }
+ ],
+ "answers": {
+  "rustodon/rustodon": {
+   "publishes-posts": {
+    "value": "yes",
+    "quote": "We currently have authentication, users, profiles, statuses, content warnings",
+    "source": "https://github.com/rustodon/rustodon/blob/6d873c4e75948512630baa75482afa8d307f99b3/README.md"
+   },
+   "timelines": {
+    "value": "yes",
+    "quote": "actors and statuses published as both HTML and AS2, and timelines.",
+    "source": "https://github.com/rustodon/rustodon/blob/6d873c4e75948512630baa75482afa8d307f99b3/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "We currently have authentication, users, profiles, statuses",
+    "source": "https://github.com/rustodon/rustodon/blob/6d873c4e75948512630baa75482afa8d307f99b3/README.md"
+   },
+   "uses-postgresql": {
+    "value": "yes",
+    "quote": "export DATABASE_URL=postgres://rustodon:rustodon@localhost/rustodon",
+    "source": "https://github.com/rustodon/rustodon/blob/6d873c4e75948512630baa75482afa8d307f99b3/README.md"
+   },
+   "environment-variable-configuration": {
+    "value": "yes",
+    "quote": "this can be overriden by setting [certain environment variables]",
+    "source": "https://github.com/rustodon/rustodon/blob/6d873c4e75948512630baa75482afa8d307f99b3/README.md"
+   },
+   "federates-over-activitypub": {
+    "value": "partial",
+    "quote": "**You probably don't want to use this, yet**. Federation is WIP, etc.",
+    "source": "https://github.com/rustodon/rustodon/blob/6d873c4e75948512630baa75482afa8d307f99b3/README.md",
+    "second_check": true
+   },
+   "notifications": {
+    "value": "no",
+    "quote": "We **do not** have a job system, status delivery, inboxes, outboxes, notifcations",
+    "source": "https://github.com/rustodon/rustodon/blob/6d873c4e75948512630baa75482afa8d307f99b3/README.md",
+    "second_check": true
+   }
+  },
+  "TheEnbyperor/tafarn": {
+   "federates-over-activitypub": {
+    "value": "yes",
+    "quote": "An ActivityPub home server written in Rust",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md"
+   },
+   "publishes-posts": {
+    "value": "yes",
+    "quote": "- [x] POST /api/v1/statuses",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md"
+   },
+   "timelines": {
+    "value": "yes",
+    "quote": "- [x] GET /api/v1/timelines/home",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md"
+   },
+   "follows-accounts": {
+    "value": "yes",
+    "quote": "- [x] POST /api/v1/accounts/:id/follow",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md"
+   },
+   "post-reactions": {
+    "value": "yes",
+    "quote": "- [x] POST /api/v1/statuses/:id/favourite",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "- [x] GET /api/v1/notifications",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md"
+   },
+   "conversation-threads": {
+    "value": "yes",
+    "quote": "- [x] GET /api/v1/statuses/:id/context",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md"
+   },
+   "bookmarks": {
+    "value": "yes",
+    "quote": "- [x] POST /api/v1/statuses/:id/bookmark",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "On first login the display name will be set to the `name` claim",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md"
+   },
+   "self-hostable-server": {
+    "value": "yes",
+    "quote": "An ActivityPub home server written in Rust",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "Tafarn uses the Fluent localization system.",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md"
+   },
+   "oauth-app-authorization": {
+    "value": "yes",
+    "quote": "- [x] GET /oauth/authorize - [x] POST /oauth/token",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md"
+   },
+   "external-single-sign-on": {
+    "value": "yes",
+    "quote": "Tafarn does not have its own authentication system, instead it uses an external OIDC provider.",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md"
+   },
+   "uses-postgresql": {
+    "value": "yes",
+    "quote": "url = \"postgres://postgres@localhost/tafarn\"",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md"
+   },
+   "built-in-web-interface": {
+    "value": "no",
+    "quote": "At present no web UI is provided, the API is the only way to interact",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md",
+    "second_check": true
+   },
+   "media-uploads": {
+    "value": "partial",
+    "quote": "Only image uploads are currently supported, videos and audio will result in a HTTP 422",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md",
+    "second_check": true
+   },
+   "polls": {
+    "value": "no",
+    "quote": "- [ ] GET /api/v1/polls/:id - [ ] POST /api/v1/polls/:id/votes",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md",
+    "second_check": true
+   },
+   "full-text-search": {
+    "value": "no",
+    "quote": "Search currently only handles accounts, hashtags and statuses are always empty.",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md",
+    "second_check": true
+   },
+   "blocking-tools": {
+    "value": "no",
+    "quote": "- [ ] GET /api/v1/blocks - [ ] POST /api/v1/accounts/:id/block",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md",
+    "second_check": true
+   },
+   "admin-web-panel": {
+    "value": "no",
+    "quote": "At present no web UI is provided",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md",
+    "second_check": true
+   },
+   "content-filters": {
+    "value": "no",
+    "quote": "- [ ] GET /api/v2/filters - [ ] GET /api/v2/filters/:id",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md",
+    "second_check": true
+   },
+   "live-streaming-updates": {
+    "value": "no",
+    "quote": "- [ ] wss:// /api/v1/streaming",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md",
+    "second_check": true
+   },
+   "post-scheduling": {
+    "value": "no",
+    "quote": "- [ ] GET /api/v1/scheduled_statuses",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md",
+    "second_check": true
+   },
+   "custom-emoji": {
+    "value": "no",
+    "quote": "- [ ] GET /api/v1/custom_emojis",
+    "source": "https://github.com/TheEnbyperor/tafarn/blob/916398174296c28405d2ed256c3d4987f9ce1805/README.md",
+    "second_check": true
+   }
+  },
+  "CalmBit/capybara": {
+   "works-with-mastodon-apps": {
+    "value": "no",
+    "quote": "just barely getting started, so I have no advice or recommendations aside from \"this isn't even close to working.\"",
+    "source": "https://github.com/CalmBit/capybara/blob/c901fe9c4d108e024636d2165c29f023ce69dfee/README.md",
+    "second_check": true
+   },
+   "uses-mastodon-database": {
+    "value": "no",
+    "quote": "the underlying schema and interface (including the database layout and API route) will be",
+    "source": "https://github.com/CalmBit/capybara/blob/c901fe9c4d108e024636d2165c29f023ce69dfee/README.md",
+    "second_check": true
+   }
+  },
+  "blacklight/yonder": {
+   "works-with-mastodon-apps": {
+    "value": "yes",
+    "quote": "It speaks the Mastodon client API, so the apps you already use on your phone",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "moves-accounts-over": {
+    "value": "yes",
+    "quote": "moving an account *to* or *from* another server — followers, posts, media and all — is a first-class feature",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "federates-over-activitypub": {
+    "value": "yes",
+    "quote": "**Full ActivityPub federation** via [pubby-sdk]",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "built-in-web-interface": {
+    "value": "yes",
+    "quote": "the bundled web UI is just the default",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "publishes-posts": {
+    "value": "yes",
+    "quote": "**Rich posts** — plain text or Markdown, content warnings, polls",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "timelines": {
+    "value": "yes",
+    "quote": "home, local and federated feeds, hashtag timelines, user-defined lists",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "follows-accounts": {
+    "value": "yes",
+    "quote": "follower migration with retries and progress tracking",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "media-uploads": {
+    "value": "yes",
+    "quote": "media attachments with editable alt text",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "polls": {
+    "value": "yes",
+    "quote": "content warnings, polls with federated votes",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "post-reactions": {
+    "value": "yes",
+    "quote": "custom emoji reactions, on top of the usual replies, boosts and likes",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "real-time in-app notifications, Web Push, and email, with per-type preferences",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "direct-messages": {
+    "value": "yes",
+    "quote": "**Private conversations** — direct messages as conversations",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "full-text-search": {
+    "value": "yes",
+    "quote": "plug in a full-text search backend with sync and backfill jobs, and a Postgres fallback",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "blocking-tools": {
+    "value": "yes",
+    "quote": "mutes, blocks, reports (optionally forwarded to the remote instance via `Flag`)",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "server-wide-moderation": {
+    "value": "yes",
+    "quote": "**Instance-side tools** — user limiting and suspension, domain blocks",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "admin-web-panel": {
+    "value": "yes",
+    "quote": "an admin panel for users, emoji, settings and audit logs",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "content-filters": {
+    "value": "yes",
+    "quote": "server-side filters (`warn`/`hide`/`blur`) that work across every timeline",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "conversation-threads": {
+    "value": "yes",
+    "quote": "**Threads that complete themselves** — reply contexts are fetched on demand",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "discovery-tools": {
+    "value": "yes",
+    "quote": "trending tags, and server-side filters",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "bookmarks": {
+    "value": "yes",
+    "quote": "import posts, bookmarks, favourites, follows and more",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "live-streaming-updates": {
+    "value": "yes",
+    "quote": "with live WebSocket updates on chronological timelines",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "yonder user create --username alice --admin",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "post-scheduling": {
+    "value": "yes",
+    "quote": "scheduled posts, post editing and saved drafts",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "quote-posts": {
+    "value": "yes",
+    "quote": "quote posts with author authorization and custom emoji reactions",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "exports-account-data": {
+    "value": "yes",
+    "quote": "Mastodon-compatible export archives (posts, media, lists, bookmarks, follows, blocks…)",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "self-hostable-server": {
+    "value": "yes",
+    "quote": "Yonder is a self-hosted, Mastodon-compatible",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "docker compose run --rm yonder user create --username alice --admin",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "runs-without-docker": {
+    "value": "yes",
+    "quote": "# Cargo/binary install yonder user create --username alice --admin",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "registration-controls": {
+    "value": "yes",
+    "quote": "open, invite-only, approval-required or closed, plus invite management",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "the bundled web UI ships in five languages including full RTL support",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "customisable-web-interface": {
+    "value": "yes",
+    "quote": "alternative frontends can be installed alongside it",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "oauth-app-authorization": {
+    "value": "yes",
+    "quote": "**OAuth2 provider** — authorization-code + PKCE, device flow",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "sends-email": {
+    "value": "yes",
+    "quote": "real-time in-app notifications, Web Push, and email",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "custom-emoji": {
+    "value": "yes",
+    "quote": "**Custom emoji** — per-instance emoji and emoji packs",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "rich-long-form-posts": {
+    "value": "yes",
+    "quote": "**Articles** — FEP-b2b8 long-form article posts with title, summary and cover image",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "local-only-posts": {
+    "value": "yes",
+    "quote": "**Local-only posts** — a visibility level that never leaves the instance",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "groups": {
+    "value": "yes",
+    "quote": "**Groups & communities** — Threadiverse-style communities that federate with Lemmy and PieFed",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "events": {
+    "value": "yes",
+    "quote": "**Events** — first-class [FEP-8a8e] events: author them locally or ingest them",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "open-web-publishing": {
+    "value": "yes",
+    "quote": "RSS 2.0 and Atom feeds for profiles, tags and lists; oEmbed/embeddable status cards; Webmentions",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "federation-security-controls": {
+    "value": "yes",
+    "quote": "argon2id passwords, SSRF-guarded remote fetches, Redis-backed rate limits",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "federation-relays": {
+    "value": "yes",
+    "quote": "blocks with Mastodon-compatible import/export, federation relays",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "split-domain-handles": {
+    "value": "yes",
+    "quote": "For split-domain deployments — handles on one domain, ActivityPub on another",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "documented-api": {
+    "value": "yes",
+    "quote": "OpenAPI 3 spec at `/openapi.json` with bundled Swagger UI",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "command-line-administration": {
+    "value": "yes",
+    "quote": "users, domain blocks, relays, emoji, frontend installs, config overlays, migrations",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "uses-postgresql": {
+    "value": "yes",
+    "quote": "PostgreSQL + Redis are the only services",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "environment-variable-configuration": {
+    "value": "yes",
+    "quote": "**`YONDER_*` environment variables** — `__` is the nesting separator",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "health-monitoring": {
+    "value": "yes",
+    "quote": "curl https://your.instance/healthz",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md"
+   },
+   "runs-without-redis": {
+    "value": "no",
+    "quote": "PostgreSQL + Redis are the only services",
+    "source": "https://github.com/blacklight/yonder/blob/737b6866fa61fd233ecefe453d5f685334f48be6/README.md",
+    "second_check": true
+   }
+  },
+  "eunha-space/eunha": {
+   "works-with-mastodon-apps": {
+    "value": "yes",
+    "quote": "Any Mastodon app works with it",
+    "source": "https://github.com/eunha-space/eunha/blob/c1505c6a4ce1823fe9f3db27dd8cbe16c7c8a5ee/README.md"
+   },
+   "uses-mastodon-database": {
+    "value": "yes",
+    "quote": "Rust re-implementation of Mastodon, with drop-in database compatibility.",
+    "source": "https://github.com/eunha-space/eunha/blob/c1505c6a4ce1823fe9f3db27dd8cbe16c7c8a5ee/README.md"
+   },
+   "federates-over-activitypub": {
+    "value": "yes",
+    "quote": "it federates with the rest of the fediverse",
+    "source": "https://github.com/eunha-space/eunha/blob/c1505c6a4ce1823fe9f3db27dd8cbe16c7c8a5ee/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "sign up at social.eunha.social",
+    "source": "https://github.com/eunha-space/eunha/blob/c1505c6a4ce1823fe9f3db27dd8cbe16c7c8a5ee/README.md"
+   },
+   "hosted-sign-up-available": {
+    "value": "yes",
+    "quote": "The easiest way to try Eunha is to [sign up at social.eunha.social][signup]",
+    "source": "https://github.com/eunha-space/eunha/blob/c1505c6a4ce1823fe9f3db27dd8cbe16c7c8a5ee/README.md"
+   },
+   "self-hostable-server": {
+    "value": "yes",
+    "quote": "To run a trial instance of your own instead",
+    "source": "https://github.com/eunha-space/eunha/blob/c1505c6a4ce1823fe9f3db27dd8cbe16c7c8a5ee/README.md"
+   }
+  },
+  "wintermeyer/abuuba": {
+   "works-with-mastodon-apps": {
+    "value": "yes",
+    "quote": "and existing apps work unchanged",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "moves-accounts-over": {
+    "value": "yes",
+    "quote": "Accounts, their owners, signing keys and OAuth credentials come across keeping their ids",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "verified-mastodon-import": {
+    "value": "yes",
+    "quote": "`--verify` proves it against the old database afterwards.",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "federates-over-activitypub": {
+    "value": "yes",
+    "quote": "[ActivityPub] for federation",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "built-in-web-interface": {
+    "value": "yes",
+    "quote": "the browser code, which is the same story told in a third way: 453 lines of JavaScript",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "publishes-posts": {
+    "value": "yes",
+    "quote": "from follows and boosts through polls, media, edits, blocks",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "timelines": {
+    "value": "yes",
+    "quote": "| Home timeline p50 | 7.37 ms | 85.83 ms |",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "follows-accounts": {
+    "value": "yes",
+    "quote": "from follows and boosts through polls, media, edits",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "media-uploads": {
+    "value": "yes",
+    "quote": "Media processing wants **ffmpeg** on the path",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "polls": {
+    "value": "yes",
+    "quote": "from follows and boosts through polls, media, edits",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "blocking-tools": {
+    "value": "yes",
+    "quote": "blocks in both directions, reports and account migration",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "admin-web-panel": {
+    "value": "yes",
+    "quote": "an admin area, a Mastodon importer, a benchmark harness",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "user-accounts": {
+    "value": "yes",
+    "quote": "The first account registered on an empty database becomes an admin",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "self-hostable-server": {
+    "value": "yes",
+    "quote": "abuuba is a fediverse server written in [Elixir]",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "docker compose up -d",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "runs-without-docker": {
+    "value": "yes",
+    "quote": "Without Docker there is a release and a systemd unit in `rel/`.",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "low-resource-use": {
+    "value": "yes",
+    "quote": "But 725 MB fits on a Raspberry Pi too.",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "runs-without-redis": {
+    "value": "yes",
+    "quote": "No Redis, no worker process, no cron",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "oauth-app-authorization": {
+    "value": "yes",
+    "quote": "signing keys and OAuth credentials come across",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "sends-email": {
+    "value": "yes",
+    "quote": "nothing is emailed in development: everything the server would have sent lands in",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "uses-postgresql": {
+    "value": "yes",
+    "quote": "an abuuba instance is one application and one Postgres database and nothing else",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "multi-platform-support": {
+    "value": "yes",
+    "quote": "Images are published for amd64 and arm64.",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "environment-variable-configuration": {
+    "value": "yes",
+    "quote": "cp .env.example .env # three secrets to generate",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "health-monitoring": {
+    "value": "yes",
+    "quote": "Configuration, health endpoints, the zero-downtime migration order",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "safe-database-upgrades": {
+    "value": "yes",
+    "quote": "health endpoints, the zero-downtime migration order and what to back up",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md"
+   },
+   "can-switch-back": {
+    "value": "no",
+    "quote": "that run is not reversible, and the way back from an import that went wrong is a restore",
+    "source": "https://github.com/wintermeyer/abuuba/blob/4027044186824684528e265d1f875f9daeca30b5/README.md",
+    "second_check": true
+   }
+  },
+  "manji-0/cfwdon": {
+   "built-in-web-interface": {
+    "value": "yes",
+    "quote": "Web UI (`web-ui/`, React) at `/app` and admin UI",
+    "source": "https://github.com/manji-0/cfwdon/blob/9c7f50319b26c572dfff5922f60fd82a28f42edb/README.md"
+   },
+   "media-uploads": {
+    "value": "yes",
+    "quote": "R2 for media storage",
+    "source": "https://github.com/manji-0/cfwdon/blob/9c7f50319b26c572dfff5922f60fd82a28f42edb/README.md"
+   },
+   "admin-web-panel": {
+    "value": "yes",
+    "quote": "admin UI (`admin-ui/`, Svelte) at `/admin`, served as Workers static assets",
+    "source": "https://github.com/manji-0/cfwdon/blob/9c7f50319b26c572dfff5922f60fd82a28f42edb/README.md"
+   },
+   "live-streaming-updates": {
+    "value": "yes",
+    "quote": "a Durable Object for streaming fan-out",
+    "source": "https://github.com/manji-0/cfwdon/blob/9c7f50319b26c572dfff5922f60fd82a28f42edb/README.md"
+   },
+   "registration-controls": {
+    "value": "yes",
+    "quote": "models covering quote policy, quote approval, registration and its approval",
+    "source": "https://github.com/manji-0/cfwdon/blob/9c7f50319b26c572dfff5922f60fd82a28f42edb/README.md"
+   },
+   "external-single-sign-on": {
+    "value": "yes",
+    "quote": "Auth0 as the authentication boundary for protected API routes",
+    "source": "https://github.com/manji-0/cfwdon/blob/9c7f50319b26c572dfff5922f60fd82a28f42edb/README.md"
+   },
+   "mirrors-posts-to-x": {
+    "value": "yes",
+    "quote": "Optional misc Workers under [`workers/`] (Auth0 email helper, ActivityPub→X mirror)",
+    "source": "https://github.com/manji-0/cfwdon/blob/9c7f50319b26c572dfff5922f60fd82a28f42edb/README.md"
+   },
+   "federation-security-controls": {
+    "value": "yes",
+    "quote": "secure mode (authorized fetch), and federation request/DNS policy",
+    "source": "https://github.com/manji-0/cfwdon/blob/9c7f50319b26c572dfff5922f60fd82a28f42edb/README.md"
+   },
+   "self-hostable-server": {
+    "value": "yes",
+    "quote": "`cfwdon` is a Mastodon-compatible server for Cloudflare Workers.",
+    "source": "https://github.com/manji-0/cfwdon/blob/9c7f50319b26c572dfff5922f60fd82a28f42edb/README.md"
+   },
+   "object-storage-support": {
+    "value": "yes",
+    "quote": "R2 for media storage",
+    "source": "https://github.com/manji-0/cfwdon/blob/9c7f50319b26c572dfff5922f60fd82a28f42edb/README.md"
+   },
+   "runs-on-cloudflare-workers": {
+    "value": "yes",
+    "quote": "a Mastodon-compatible server for Cloudflare Workers",
+    "source": "https://github.com/manji-0/cfwdon/blob/9c7f50319b26c572dfff5922f60fd82a28f42edb/README.md"
+   },
+   "formally-verified-models": {
+    "value": "yes",
+    "quote": "`cfwdon` keeps finite-state models in [`crates/cfwdon-models`] and checks them with [Stateright]",
+    "source": "https://github.com/manji-0/cfwdon/blob/9c7f50319b26c572dfff5922f60fd82a28f42edb/README.md"
+   },
+   "works-with-mastodon-apps": {
+    "value": "partial",
+    "quote": "The project is still early software. The current focus is making the Mastodon API surface",
+    "source": "https://github.com/manji-0/cfwdon/blob/9c7f50319b26c572dfff5922f60fd82a28f42edb/README.md",
+    "second_check": true
+   }
+  },
+  "arkCyber/Rustodon": {
+   "full-text-search": {
+    "value": "yes",
+    "quote": "**Search**: Full-text search functionality",
+    "source": "https://github.com/arkCyber/Rustodon/blob/128f89c2cc9d786be2d97c16d67db6b897183ac0/README.md"
+   },
+   "oauth-app-authorization": {
+    "value": "yes",
+    "quote": "OAuth application registration",
+    "source": "https://github.com/arkCyber/Rustodon/blob/128f89c2cc9d786be2d97c16d67db6b897183ac0/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "# Run with docker-compose docker-compose up -d",
+    "source": "https://github.com/arkCyber/Rustodon/blob/128f89c2cc9d786be2d97c16d67db6b897183ac0/README.md"
+   },
+   "documented-api": {
+    "value": "yes",
+    "quote": "**API Documentation**: http://localhost:3000/api/v1/docs",
+    "source": "https://github.com/arkCyber/Rustodon/blob/128f89c2cc9d786be2d97c16d67db6b897183ac0/README.md"
+   },
+   "environment-variable-configuration": {
+    "value": "yes",
+    "quote": "Rustodon uses environment variables for configuration.",
+    "source": "https://github.com/arkCyber/Rustodon/blob/128f89c2cc9d786be2d97c16d67db6b897183ac0/README.md"
+   },
+   "health-monitoring": {
+    "value": "yes",
+    "quote": "`GET /api/v1/health` - Health check endpoint",
+    "source": "https://github.com/arkCyber/Rustodon/blob/128f89c2cc9d786be2d97c16d67db6b897183ac0/README.md"
+   },
+   "works-with-mastodon-apps": {
+    "value": "partial",
+    "quote": "Database Integration**: Mock responses (PostgreSQL integration in progress)",
+    "source": "https://github.com/arkCyber/Rustodon/blob/128f89c2cc9d786be2d97c16d67db6b897183ac0/README.md",
+    "second_check": true
+   },
+   "federates-over-activitypub": {
+    "value": "partial",
+    "quote": "ActivityPub Federation**: Protocol implementation in progress",
+    "source": "https://github.com/arkCyber/Rustodon/blob/128f89c2cc9d786be2d97c16d67db6b897183ac0/README.md",
+    "second_check": true
+   },
+   "built-in-web-interface": {
+    "value": "no",
+    "quote": "- [ ] Web interface development",
+    "source": "https://github.com/arkCyber/Rustodon/blob/128f89c2cc9d786be2d97c16d67db6b897183ac0/README.md",
+    "second_check": true
+   },
+   "media-uploads": {
+    "value": "partial",
+    "quote": "Media Processing**: Image and video handling",
+    "source": "https://github.com/arkCyber/Rustodon/blob/128f89c2cc9d786be2d97c16d67db6b897183ac0/README.md",
+    "second_check": true
+   },
+   "live-streaming-updates": {
+    "value": "partial",
+    "quote": "Real-time Streaming**: WebSocket implementation",
+    "source": "https://github.com/arkCyber/Rustodon/blob/128f89c2cc9d786be2d97c16d67db6b897183ac0/README.md",
+    "second_check": true
+   },
+   "uses-postgresql": {
+    "value": "partial",
+    "quote": "Mock responses (PostgreSQL integration in progress)",
+    "source": "https://github.com/arkCyber/Rustodon/blob/128f89c2cc9d786be2d97c16d67db6b897183ac0/README.md",
+    "second_check": true
+   }
+  },
+  "nodus-social/nodus-backend": {
+   "runs-without-redis": {
+    "value": "yes",
+    "quote": "A Redis-compatible Valkey is optional",
+    "source": "https://github.com/nodus-social/nodus-backend/blob/3b0a00eda34f1010b736df00daa8e59aba6d99f7/README.md"
+   },
+   "uses-postgresql": {
+    "value": "yes",
+    "quote": "Requires a Postgres 15+ database with `pg_trgm`.",
+    "source": "https://github.com/nodus-social/nodus-backend/blob/3b0a00eda34f1010b736df00daa8e59aba6d99f7/README.md"
+   },
+   "environment-variable-configuration": {
+    "value": "yes",
+    "quote": "set it to serve them from a cache shared by every replica",
+    "source": "https://github.com/nodus-social/nodus-backend/blob/3b0a00eda34f1010b736df00daa8e59aba6d99f7/README.md"
+   },
+   "federates-over-activitypub": {
+    "value": "no",
+    "quote": "Federation by ActivityPub follows in a later milestone",
+    "source": "https://github.com/nodus-social/nodus-backend/blob/3b0a00eda34f1010b736df00daa8e59aba6d99f7/README.md",
+    "second_check": true
+   },
+   "live-streaming-updates": {
+    "value": "partial",
+    "quote": "Live streaming events remain local to the replica the client connected to.",
+    "source": "https://github.com/nodus-social/nodus-backend/blob/3b0a00eda34f1010b736df00daa8e59aba6d99f7/README.md",
+    "second_check": true
+   },
+   "hosted-sign-up-available": {
+    "value": "no",
+    "quote": "it is not a hosting product",
+    "source": "https://github.com/nodus-social/nodus-backend/blob/3b0a00eda34f1010b736df00daa8e59aba6d99f7/README.md",
+    "second_check": true
+   }
+  },
+  "fastodon/fastodon": {
+   "works-with-mastodon-apps": {
+    "value": "yes",
+    "quote": "Every Mastodon app and server works with it.",
+    "source": "https://github.com/fastodon/fastodon/blob/468bdbf5dcecacaf59a591197e3aa3fcb385bee9/README.md"
+   },
+   "uses-mastodon-database": {
+    "value": "yes",
+    "quote": "runs on your Mastodon data as is.",
+    "source": "https://github.com/fastodon/fastodon/blob/468bdbf5dcecacaf59a591197e3aa3fcb385bee9/README.md"
+   },
+   "can-switch-back": {
+    "value": "yes",
+    "quote": "runs on your Mastodon data as is. Go back any time.",
+    "source": "https://github.com/fastodon/fastodon/blob/468bdbf5dcecacaf59a591197e3aa3fcb385bee9/README.md"
+   },
+   "federates-over-activitypub": {
+    "value": "yes",
+    "quote": "same API, web app and federation. Every Mastodon app and server works with it.",
+    "source": "https://github.com/fastodon/fastodon/blob/468bdbf5dcecacaf59a591197e3aa3fcb385bee9/README.md"
+   },
+   "built-in-web-interface": {
+    "value": "yes",
+    "quote": "same API, web app and federation.",
+    "source": "https://github.com/fastodon/fastodon/blob/468bdbf5dcecacaf59a591197e3aa3fcb385bee9/README.md"
+   },
+   "live-streaming-updates": {
+    "value": "yes",
+    "quote": "one binary runs the web, streaming and jobs",
+    "source": "https://github.com/fastodon/fastodon/blob/468bdbf5dcecacaf59a591197e3aa3fcb385bee9/README.md"
+   },
+   "self-hostable-server": {
+    "value": "yes",
+    "quote": "One binary, runs your server anywhere.",
+    "source": "https://github.com/fastodon/fastodon/blob/468bdbf5dcecacaf59a591197e3aa3fcb385bee9/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "Or Docker Compose.",
+    "source": "https://github.com/fastodon/fastodon/blob/468bdbf5dcecacaf59a591197e3aa3fcb385bee9/README.md"
+   },
+   "runs-without-docker": {
+    "value": "yes",
+    "quote": "one binary runs the web, streaming and jobs on Linux, macOS or Windows",
+    "source": "https://github.com/fastodon/fastodon/blob/468bdbf5dcecacaf59a591197e3aa3fcb385bee9/README.md"
+   },
+   "low-resource-use": {
+    "value": "yes",
+    "quote": "Runs in 128 MB of memory and 200 MB of disk.",
+    "source": "https://github.com/fastodon/fastodon/blob/468bdbf5dcecacaf59a591197e3aa3fcb385bee9/README.md"
+   },
+   "multi-platform-support": {
+    "value": "yes",
+    "quote": "on Linux, macOS or Windows, x86 or ARM.",
+    "source": "https://github.com/fastodon/fastodon/blob/468bdbf5dcecacaf59a591197e3aa3fcb385bee9/README.md"
+   }
+  }
+ }
+}

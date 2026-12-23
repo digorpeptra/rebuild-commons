@@ -1,0 +1,1659 @@
+{
+ "software": "Trello",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "imports-trello-boards",
+   "name": "Imports Trello boards",
+   "group": "Data and portability"
+  },
+  {
+   "id": "kanban-boards",
+   "name": "Kanban boards",
+   "group": "Boards and tasks"
+  },
+  {
+   "id": "hosted-cloud-version",
+   "name": "Hosted cloud version",
+   "group": "Hosting and administration"
+  },
+  {
+   "id": "self-hosting",
+   "name": "Self-hosting",
+   "group": "Hosting and administration"
+  },
+  {
+   "id": "android-app",
+   "name": "Android app",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "ios-app",
+   "name": "iOS app",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "checklists",
+   "name": "Checklists",
+   "group": "Boards and tasks"
+  },
+  {
+   "id": "due-dates",
+   "name": "Due dates",
+   "group": "Boards and tasks"
+  },
+  {
+   "id": "task-assignees",
+   "name": "Task assignees",
+   "group": "Boards and tasks"
+  },
+  {
+   "id": "labels",
+   "name": "Labels",
+   "group": "Boards and tasks"
+  },
+  {
+   "id": "file-attachments",
+   "name": "File attachments",
+   "group": "Boards and tasks"
+  },
+  {
+   "id": "comments",
+   "name": "Comments",
+   "group": "Collaboration and content"
+  },
+  {
+   "id": "automation-rules",
+   "name": "Automation rules",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "calendar-view",
+   "name": "Calendar view",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "timeline-or-gantt-view",
+   "name": "Timeline or Gantt view",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "table-or-list-view",
+   "name": "Table or list view",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "custom-fields",
+   "name": "Custom fields",
+   "group": "Boards and tasks"
+  },
+  {
+   "id": "custom-statuses",
+   "name": "Custom statuses",
+   "group": "Boards and tasks"
+  },
+  {
+   "id": "subtasks",
+   "name": "Subtasks",
+   "group": "Boards and tasks"
+  },
+  {
+   "id": "templates",
+   "name": "Templates",
+   "group": "Boards and tasks"
+  },
+  {
+   "id": "search-or-filtering",
+   "name": "Search or filtering",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "notifications",
+   "name": "Notifications",
+   "group": "Collaboration and content"
+  },
+  {
+   "id": "board-sharing",
+   "name": "Board sharing",
+   "group": "Collaboration and content"
+  },
+  {
+   "id": "real-time-collaboration",
+   "name": "Real-time collaboration",
+   "group": "Collaboration and content"
+  },
+  {
+   "id": "role-based-permissions",
+   "name": "Role-based permissions",
+   "group": "Hosting and administration"
+  },
+  {
+   "id": "task-priorities",
+   "name": "Task priorities",
+   "group": "Boards and tasks"
+  },
+  {
+   "id": "task-dependencies",
+   "name": "Task dependencies",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "recurring-tasks",
+   "name": "Recurring tasks",
+   "group": "Boards and tasks"
+  },
+  {
+   "id": "general-task-management",
+   "name": "General task management",
+   "group": "Boards and tasks"
+  },
+  {
+   "id": "drag-and-drop",
+   "name": "Drag and drop",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "web-browser-access",
+   "name": "Web browser access",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "works-offline",
+   "name": "Works offline",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "rich-text-or-markdown",
+   "name": "Rich text or Markdown",
+   "group": "Collaboration and content"
+  },
+  {
+   "id": "documents-or-notes",
+   "name": "Documents or notes",
+   "group": "Collaboration and content"
+  },
+  {
+   "id": "email-to-cards",
+   "name": "Email to cards",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "activity-history",
+   "name": "Activity history",
+   "group": "Collaboration and content"
+  },
+  {
+   "id": "sprint-planning",
+   "name": "Sprint planning",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "roadmap-planning",
+   "name": "Roadmap planning",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "advanced-board-controls",
+   "name": "Advanced board controls",
+   "group": "Boards and tasks"
+  },
+  {
+   "id": "dashboards-or-reports",
+   "name": "Dashboards or reports",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "time-tracking",
+   "name": "Time tracking",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "financial-tracking",
+   "name": "Financial tracking",
+   "group": "Planning and reporting"
+  },
+  {
+   "id": "data-export",
+   "name": "Data export",
+   "group": "Data and portability"
+  },
+  {
+   "id": "imports-other-data",
+   "name": "Imports other data",
+   "group": "Data and portability"
+  },
+  {
+   "id": "server-backups",
+   "name": "Server backups",
+   "group": "Data and portability"
+  },
+  {
+   "id": "choice-of-data-storage",
+   "name": "Choice of data storage",
+   "group": "Data and portability"
+  },
+  {
+   "id": "public-api",
+   "name": "Public API",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "webhooks",
+   "name": "Webhooks",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "code-repository-integration",
+   "name": "Code repository integration",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "other-app-integrations",
+   "name": "Other app integrations",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "ai-features",
+   "name": "AI features",
+   "group": "Automation and integrations"
+  },
+  {
+   "id": "single-sign-on",
+   "name": "Single sign-on",
+   "group": "Hosting and administration"
+  },
+  {
+   "id": "extra-sign-in-security",
+   "name": "Extra sign-in security",
+   "group": "Hosting and administration"
+  },
+  {
+   "id": "admin-panel",
+   "name": "Admin panel",
+   "group": "Hosting and administration"
+  },
+  {
+   "id": "docker-deployment",
+   "name": "Docker deployment",
+   "group": "Hosting and administration"
+  },
+  {
+   "id": "multiple-workspaces",
+   "name": "Multiple workspaces",
+   "group": "Hosting and administration"
+  },
+  {
+   "id": "multilingual-interface",
+   "name": "Multilingual interface",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "dark-mode-or-themes",
+   "name": "Dark mode or themes",
+   "group": "Apps and interface"
+  },
+  {
+   "id": "custom-colors-or-backgrounds",
+   "name": "Custom colors or backgrounds",
+   "group": "Apps and interface"
+  }
+ ],
+ "answers": {
+  "makeplane/plane": {
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "Sign up for a free account on [Plane Cloud]",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Install and run Plane on your own servers.",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "| Docker | [ ] | | Kubernetes | [ ] |",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "admin-panel": {
+    "value": "yes",
+    "quote": "`Instance admins` can configure instance settings with [God mode] .",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "general-task-management": {
+    "value": "yes",
+    "quote": "Efficiently create and manage tasks with a robust rich text editor",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "rich-text-or-markdown": {
+    "value": "yes",
+    "quote": "create and manage tasks with a robust rich text editor that supports file uploads",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "a robust rich text editor that supports file uploads",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "sprint-planning": {
+    "value": "yes",
+    "quote": "Maintain your team’s momentum with Cycles. Track progress effortlessly using burn-down charts",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "roadmap-planning": {
+    "value": "yes",
+    "quote": "track issues, run ~sprints~ cycles, and manage product roadmaps",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "search-or-filtering": {
+    "value": "yes",
+    "quote": "creating filters to display only the most relevant issues",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "documents-or-notes": {
+    "value": "yes",
+    "quote": "Capture and organize ideas using Plane Pages",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "ai-features": {
+    "value": "yes",
+    "quote": "Plane Pages, complete with AI capabilities and a rich text editor",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   },
+   "dashboards-or-reports": {
+    "value": "yes",
+    "quote": "Access real-time insights across all your Plane data. Visualize trends, remove blockers",
+    "source": "https://github.com/makeplane/plane/blob/ec269c954bc634f34acc49f3f95b673ec3e8662e/README.md"
+   }
+  },
+  "mattermost-community/focalboard": {
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Focalboard is an open source, multilingual, self-hosted project management tool",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "multilingual-interface": {
+    "value": "yes",
+    "quote": "Focalboard is an open source, multilingual, self-hosted project management tool",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "general-task-management": {
+    "value": "yes",
+    "quote": "It helps define, organize, track and manage work across individuals and teams.",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "A standalone, single-user [macOS] , [Windows] , or [Linux] desktop app",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "Then navigate your browser to [`http://localhost:8000`] to access your Focalboard server.",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "Boards API docs can be found over at",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "`docker run -it -p 80:8000 mattermost/focalboard`",
+    "source": "https://github.com/mattermost-community/focalboard/blob/a84bbb65e32edf972856b329417096ac413518e9/README.md"
+   }
+  },
+  "wekan/wekan": {
+   "imports-trello-boards": {
+    "value": "yes",
+    "quote": "Atlassian: Trello (JSON, and a .zip of many boards with their files), Jira",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "WeKan ® is a FLOSS collaborative kanban board application with MIT license.",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "[SaaS] : Free with App or Paid with Admin Panel",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "install Wekan on your own computer or server",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "checklists": {
+    "value": "yes",
+    "quote": "Drag drop reorder one or Multi-Selection: Swimlanes, Lists, Minicards, Checklists, Checklist Items",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "due-dates": {
+    "value": "yes",
+    "quote": "Dates (Created, Received, Start, Due, End), Description, Custom Fields",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "task-assignees": {
+    "value": "yes",
+    "quote": "People (Creator, Owner, Members, Assignees)",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "labels": {
+    "value": "yes",
+    "quote": "Select what to include: Card details, Board, Activities, Labels",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "Attachments viewer for PDF and Office documents, and a slideshow",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "comments": {
+    "value": "yes",
+    "quote": "Custom Fields, Checklists, Subtasks, Comments, Attachments, Voting",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "automation-rules": {
+    "value": "yes",
+    "quote": "Rules: like IFTTT like Trello Butler",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "calendar-view": {
+    "value": "yes",
+    "quote": "Calendar and time: Calendar, Calendar Mode, Multi Board Calendar",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "timeline-or-gantt-view": {
+    "value": "yes",
+    "quote": "Gantt, Frappe Gantt, DHTMLX Gantt, Roadmap",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "table-or-list-view": {
+    "value": "yes",
+    "quote": "Board: Swimlanes, Lists, Table, Group by Assignee",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "custom-fields": {
+    "value": "yes",
+    "quote": "Description, Custom Fields, Checklists, Subtasks",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "subtasks": {
+    "value": "yes",
+    "quote": "Custom Fields, Checklists, Subtasks, Comments, Attachments",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "templates": {
+    "value": "yes",
+    "quote": "Shared Templates: Boards, Lists, Cards",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "search-or-filtering": {
+    "value": "yes",
+    "quote": "[Search inside attachments] with Filter, Search and Search All Boards",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "Change color - override theme, Notifications Settings (Tray, Email, etc)",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "board-sharing": {
+    "value": "yes",
+    "quote": "which a public board can show at its own address instead of the kanban",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "real-time-collaboration": {
+    "value": "yes",
+    "quote": "Real-time user interface",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "role-based-permissions": {
+    "value": "yes",
+    "quote": "Locked Users, Roles, Shared Templates",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "task-priorities": {
+    "value": "yes",
+    "quote": "Kanban and Scrum flow fields: Blocked, Class of service, MoSCoW priority, WSJF score",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "task-dependencies": {
+    "value": "yes",
+    "quote": "Dependencies are for SAFe PI Plannings, drawing colored lines between cards",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "general-task-management": {
+    "value": "yes",
+    "quote": "Whether you’re maintaining a personal todo list, planning your holidays with some friends",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "drag-and-drop": {
+    "value": "yes",
+    "quote": "Drag drop reorder one or Multi-Selection: Swimlanes, Lists, Minicards",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "sets the default as a percentage of the browser window",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "activity-history": {
+    "value": "yes",
+    "quote": "Select what to include: Card details, Board, Activities, Labels",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "sprint-planning": {
+    "value": "yes",
+    "quote": "Scrum: Product Backlog, Sprints, Sprint Report, Velocity, Burndown",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "roadmap-planning": {
+    "value": "yes",
+    "quote": "Gantt, Frappe Gantt, DHTMLX Gantt, Roadmap",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "advanced-board-controls": {
+    "value": "yes",
+    "quote": "List policies, Definition of Ready, commitment point, WIP limit per person",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "dashboards-or-reports": {
+    "value": "yes",
+    "quote": "Overview: Statistics, Dashboard, Pulse, Workload, Distribution",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "time-tracking": {
+    "value": "yes",
+    "quote": "time by day and its approval, expenses, fixed fees and monthly retainers",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "financial-tracking": {
+    "value": "yes",
+    "quote": "rates and cost rates, budget against cost and forecast, margin and unbilled work",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "data-export": {
+    "value": "yes",
+    "quote": "WeKan: JSON with or without attachments, .zip with attachments; PDF, Excel, HTML",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "imports-other-data": {
+    "value": "yes",
+    "quote": "Kanban and project tools: Kanboard, Nextcloud Deck, OpenProject, Asana",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "server-backups": {
+    "value": "yes",
+    "quote": "Scheduled Backups, Continuous realtime backups, Move Attachments",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "choice-of-data-storage": {
+    "value": "yes",
+    "quote": "Storage: MongoDB GridFS, Filesystem, S3/MinIO, Azure Blob, Google Cloud",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "the Admin Panel and the admin REST API can be used from",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "[Webhooks] : every webhook, its board or Global, the user who added it",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "Login, SAML, LDAP, OAuth2 login providers, Passwordless login",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "admin-panel": {
+    "value": "yes",
+    "quote": "Overrides: 1 Admin Panel, 2 Board Settings, 3 Member Settings",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "image: ghcr.io/wekan/wekan:latest",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "multiple-workspaces": {
+    "value": "yes",
+    "quote": "Board icons to Workspaces at All Boards page",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "multilingual-interface": {
+    "value": "yes",
+    "quote": "Change Language (234 locale catalogs)",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "dark-mode-or-themes": {
+    "value": "yes",
+    "quote": "Change color theme, Change Background Image, Date settings",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   },
+   "custom-colors-or-backgrounds": {
+    "value": "yes",
+    "quote": "Change Color: Board theme and background image, Swimlane, List, Card",
+    "source": "https://github.com/wekan/wekan/blob/e4dc48d47da7dd630c00093ce784edc8356957f5/README.md"
+   }
+  },
+  "plankanban/planka": {
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "Collaborative Kanban Boards:** Create projects, boards, lists, cards, and manage tasks",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "For hosted plans and pricing, see our [website]",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Self-Hostable:** Deploy and host it anywhere",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "due-dates": {
+    "value": "yes",
+    "quote": "Stopwatch and due dates on cards",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "Markdown, attachments, comments, custom fields",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "comments": {
+    "value": "yes",
+    "quote": "Markdown, attachments, comments, custom fields",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "custom-fields": {
+    "value": "yes",
+    "quote": "Markdown, attachments, comments, custom fields",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "Get alerts through 100+ providers, fully customizable to your workflow",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "real-time-collaboration": {
+    "value": "yes",
+    "quote": "Instant syncing across all users, no refresh needed",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "general-task-management": {
+    "value": "yes",
+    "quote": "Create projects, boards, lists, cards, and manage tasks",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "drag-and-drop": {
+    "value": "yes",
+    "quote": "manage tasks with an intuitive drag-and-drop interface",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "rich-text-or-markdown": {
+    "value": "yes",
+    "quote": "Write beautifully formatted card descriptions with a powerful markdown editor",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "time-tracking": {
+    "value": "yes",
+    "quote": "Stopwatch and due dates on cards",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "Webhooks and a documented REST API",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "Webhooks and a documented REST API",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "extra-sign-in-security": {
+    "value": "yes",
+    "quote": "Two-factor authentication | ✓ | ✓",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   },
+   "multilingual-interface": {
+    "value": "yes",
+    "quote": "Full internationalization support for a global audience",
+    "source": "https://github.com/plankanban/planka/blob/b899c99ab4eba3c504ea020f2d1f5ec3673b275d/README.md"
+   }
+  },
+  "kanboard/kanboard": {
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "project management software that focuses on the Kanban methodology",
+    "source": "https://github.com/kanboard/kanboard/blob/a19bc1ee79ed54a2a805f6f67789594fa58d2a8f/README.md"
+   },
+   "general-task-management": {
+    "value": "yes",
+    "quote": "Kanboard is project management software",
+    "source": "https://github.com/kanboard/kanboard/blob/a19bc1ee79ed54a2a805f6f67789594fa58d2a8f/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "[Use Kanboard with Docker]",
+    "source": "https://github.com/kanboard/kanboard/blob/a19bc1ee79ed54a2a805f6f67789594fa58d2a8f/README.md"
+   }
+  },
+  "go-vikunja/vikunja": {
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "We're also offering [a hosted version of Vikunja]",
+    "source": "https://github.com/go-vikunja/vikunja/blob/b1f51f6b2cec42ea42b5e937100308a9895d682d/README.md"
+   },
+   "general-task-management": {
+    "value": "yes",
+    "quote": "The task manager you actually own.",
+    "source": "https://github.com/go-vikunja/vikunja/blob/b1f51f6b2cec42ea42b5e937100308a9895d682d/README.md"
+   }
+  },
+  "Paca-AI/paca": {
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "appear on the Scrumban board alongside human teammates",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "a **self-hosted project management platform** where AI agents and humans collaborate",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "due-dates": {
+    "value": "yes",
+    "quote": "including UTC cron schedules, due-date offsets, task-dependency gates",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "task-assignees": {
+    "value": "yes",
+    "quote": "set a task's assignee to **Auto** and Jev picks the best-matching member",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "labels": {
+    "value": "yes",
+    "quote": "(priority, type, story points, tags, epic, and select/boolean custom fields)",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "comments": {
+    "value": "yes",
+    "quote": "comment directly on an element of a running [environment] 's preview page",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "automation-rules": {
+    "value": "yes",
+    "quote": "Compose **Trigger → Condition → Action** flows on an interactive canvas",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "timeline-or-gantt-view": {
+    "value": "yes",
+    "quote": "the Roadmap view is now a full Gantt chart with task links and zoom",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "custom-fields": {
+    "value": "yes",
+    "quote": "workflows, statuses, field definitions, board layouts, sprint rules, and agent behavior",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "custom-statuses": {
+    "value": "yes",
+    "quote": "workflows, statuses, field definitions, board layouts, sprint rules, and agent behavior are all driven",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "subtasks": {
+    "value": "yes",
+    "quote": "Actions can **retarget linked tasks** (parent, children, blockers, or explicit picks)",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "real-time-collaboration": {
+    "value": "yes",
+    "quote": "several people (and agents) can edit the same document at once",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "role-based-permissions": {
+    "value": "yes",
+    "quote": "access in Paca is now controlled by **roles**: named JSON policies",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "task-priorities": {
+    "value": "yes",
+    "quote": "Jev fills in the fields left blank (priority, type, story points",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "task-dependencies": {
+    "value": "yes",
+    "quote": "a project-wide **Dependency Map** visualizes cross-task automation relationships",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "general-task-management": {
+    "value": "yes",
+    "quote": "**Pick up tasks** from the backlog and update their status in real time",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "drag-and-drop": {
+    "value": "yes",
+    "quote": "move documents and folders around in the sidebar",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "Reach a running environment through an in-browser terminal",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "rich-text-or-markdown": {
+    "value": "yes",
+    "quote": "work on your project docs as local Markdown files",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "documents-or-notes": {
+    "value": "yes",
+    "quote": "a new view type that holds a single document, so a board view can double as a notepad",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "activity-history": {
+    "value": "yes",
+    "quote": "leaves the task unassigned and says why in the activity feed",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "sprint-planning": {
+    "value": "yes",
+    "quote": "They join sprint planning, pick up tasks from the board",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "roadmap-planning": {
+    "value": "yes",
+    "quote": "the Roadmap view is now a full Gantt chart",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "inbound webhooks with secret-token auth",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "code-repository-integration": {
+    "value": "yes",
+    "quote": "connect a Git host and let AI agents work where your code lives",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "other-app-integrations": {
+    "value": "yes",
+    "quote": "connect any [Agent Client Protocol] coding CLI as a Paca AI agent",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "ai-features": {
+    "value": "yes",
+    "quote": "AI agents as first-class Scrum teammates",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "block password sign-in and restrict SSO access by IdP group or role",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "extra-sign-in-security": {
+    "value": "yes",
+    "quote": "require two-step verification for the whole workspace",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "admin-panel": {
+    "value": "yes",
+    "quote": "Admins can also restrict sign-in to IP allow-lists and reset an account's MFA",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "on both self-hosted Docker Compose and Kubernetes/Helm",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "dark-mode-or-themes": {
+    "value": "yes",
+    "quote": "each with matching light- and dark-mode variants applied automatically",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   },
+   "custom-colors-or-backgrounds": {
+    "value": "yes",
+    "quote": "customize your workspace's logo, favicon, and primary accent color",
+    "source": "https://github.com/Paca-AI/paca/blob/dd5e676d01fdc5c34cb95c6dc89dee4531e3f9cc/README.md"
+   }
+  },
+  "Gimanh/taskview-community": {
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "Custom Kanban boards and task statuses",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "View more screenshots TaskView Cloud",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Self-hosted project management for software teams.",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "use TaskView from the web, iOS, and Android.",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "ios-app": {
+    "value": "yes",
+    "quote": "use TaskView from the web, iOS, and Android.",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "due-dates": {
+    "value": "yes",
+    "quote": "Priorities, tags, deadlines, and assignees",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "task-assignees": {
+    "value": "yes",
+    "quote": "Priorities, tags, deadlines, and assignees",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "labels": {
+    "value": "yes",
+    "quote": "Priorities, tags, deadlines, and assignees",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "custom-statuses": {
+    "value": "yes",
+    "quote": "configure projects, statuses, boards, roles, and permissions.",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "subtasks": {
+    "value": "yes",
+    "quote": "Projects, lists, tasks, and nested subtasks",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "templates": {
+    "value": "yes",
+    "quote": "Reusable project workflows",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "search-or-filtering": {
+    "value": "yes",
+    "quote": "Search and filtering",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "Real-time updates * Notifications",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "real-time-collaboration": {
+    "value": "yes",
+    "quote": "Real-time updates",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "role-based-permissions": {
+    "value": "yes",
+    "quote": "configure projects, statuses, boards, roles, and permissions.",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "task-priorities": {
+    "value": "yes",
+    "quote": "Priorities, tags, deadlines, and assignees",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "task-dependencies": {
+    "value": "yes",
+    "quote": "Task dependency graph",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "recurring-tasks": {
+    "value": "yes",
+    "quote": "Sprints and recurring tasks",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "general-task-management": {
+    "value": "yes",
+    "quote": "TaskView is a source-available project and task management platform",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "use TaskView from the web, iOS, and Android.",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "rich-text-or-markdown": {
+    "value": "yes",
+    "quote": "Markdown content",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "activity-history": {
+    "value": "yes",
+    "quote": "Task history and activity tracking",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "sprint-planning": {
+    "value": "yes",
+    "quote": "Sprints and recurring tasks",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "dashboards-or-reports": {
+    "value": "yes",
+    "quote": "Project and team workload reports",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "time-tracking": {
+    "value": "yes",
+    "quote": "Built-in time tracking",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "financial-tracking": {
+    "value": "yes",
+    "quote": "Income and expense tracking",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "Public HTTP API",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "Signed webhooks",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "code-repository-integration": {
+    "value": "yes",
+    "quote": "GitHub integration * GitLab integration",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "other-app-integrations": {
+    "value": "yes",
+    "quote": "MCP server for AI assistants",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "ai-features": {
+    "value": "yes",
+    "quote": "allow MCP-compatible assistants to work with tasks and projects.",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "SAML 2.0 * OpenID Connect",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "The recommended way to run TaskView is with Docker Compose.",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "multiple-workspaces": {
+    "value": "yes",
+    "quote": "Multiple organizations and projects",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md"
+   },
+   "desktop-app": {
+    "value": "no",
+    "quote": "* [ ] Desktop application",
+    "source": "https://github.com/Gimanh/taskview-community/blob/7ae52329e7b2598e9a48fa85bd5db2a37ca3fa08/README.md",
+    "second_check": true
+   }
+  },
+  "nextcloud/deck": {
+   "imports-trello-boards": {
+    "value": "yes",
+    "quote": "[trello-to-deck] - Migrates cards from Trello",
+    "source": "https://github.com/nextcloud/deck/blob/891adab44dfba7c6664be3799c276d83be475a5d/README.md"
+   },
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "Deck is a kanban style organization tool",
+    "source": "https://github.com/nextcloud/deck/blob/891adab44dfba7c6664be3799c276d83be475a5d/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "[Nextcloud Deck app for Android] - It is available in [F-Droid]",
+    "source": "https://github.com/nextcloud/deck/blob/891adab44dfba7c6664be3799c276d83be475a5d/README.md"
+   },
+   "ios-app": {
+    "value": "yes",
+    "quote": "[Nextcloud Deck app for iOS] - It is available in [Apple App store]",
+    "source": "https://github.com/nextcloud/deck/blob/891adab44dfba7c6664be3799c276d83be475a5d/README.md"
+   },
+   "labels": {
+    "value": "yes",
+    "quote": "Assign labels for even better organization",
+    "source": "https://github.com/nextcloud/deck/blob/891adab44dfba7c6664be3799c276d83be475a5d/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "Attach files and embed them in your markdown description",
+    "source": "https://github.com/nextcloud/deck/blob/891adab44dfba7c6664be3799c276d83be475a5d/README.md"
+   },
+   "comments": {
+    "value": "yes",
+    "quote": "Discuss with your team using comments",
+    "source": "https://github.com/nextcloud/deck/blob/891adab44dfba7c6664be3799c276d83be475a5d/README.md"
+   },
+   "board-sharing": {
+    "value": "yes",
+    "quote": "Share with your team, friends or family",
+    "source": "https://github.com/nextcloud/deck/blob/891adab44dfba7c6664be3799c276d83be475a5d/README.md"
+   },
+   "general-task-management": {
+    "value": "yes",
+    "quote": "Add your tasks to cards and put them in order",
+    "source": "https://github.com/nextcloud/deck/blob/891adab44dfba7c6664be3799c276d83be475a5d/README.md"
+   },
+   "rich-text-or-markdown": {
+    "value": "yes",
+    "quote": "Write down additional notes in markdown",
+    "source": "https://github.com/nextcloud/deck/blob/891adab44dfba7c6664be3799c276d83be475a5d/README.md"
+   },
+   "email-to-cards": {
+    "value": "yes",
+    "quote": "[mail2deck] - Provides an \"email in\" solution",
+    "source": "https://github.com/nextcloud/deck/blob/891adab44dfba7c6664be3799c276d83be475a5d/README.md"
+   },
+   "activity-history": {
+    "value": "yes",
+    "quote": "Keep track of changes in the activity stream",
+    "source": "https://github.com/nextcloud/deck/blob/891adab44dfba7c6664be3799c276d83be475a5d/README.md"
+   },
+   "imports-other-data": {
+    "value": "yes",
+    "quote": "[trello-to-deck] - Migrates cards from Trello",
+    "source": "https://github.com/nextcloud/deck/blob/891adab44dfba7c6664be3799c276d83be475a5d/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "The documentation for our REST API can be found at",
+    "source": "https://github.com/nextcloud/deck/blob/891adab44dfba7c6664be3799c276d83be475a5d/README.md"
+   },
+   "other-app-integrations": {
+    "value": "yes",
+    "quote": "Integrates with the [Circles] app!",
+    "source": "https://github.com/nextcloud/deck/blob/891adab44dfba7c6664be3799c276d83be475a5d/README.md"
+   }
+  },
+  "knowankit/trello-clone": {
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "Ability to create/update/delete the board",
+    "source": "https://github.com/knowankit/trello-clone/blob/19e9d64a42116bae3deb242df091c4f2418c8d8f/README.md"
+   },
+   "labels": {
+    "value": "yes",
+    "quote": "Add labels to the card",
+    "source": "https://github.com/knowankit/trello-clone/blob/19e9d64a42116bae3deb242df091c4f2418c8d8f/README.md"
+   },
+   "task-assignees": {
+    "value": "yes",
+    "quote": "Assign a card to the user",
+    "source": "https://github.com/knowankit/trello-clone/blob/19e9d64a42116bae3deb242df091c4f2418c8d8f/README.md"
+   },
+   "board-sharing": {
+    "value": "yes",
+    "quote": "Invite user to the board",
+    "source": "https://github.com/knowankit/trello-clone/blob/19e9d64a42116bae3deb242df091c4f2418c8d8f/README.md"
+   },
+   "custom-colors-or-backgrounds": {
+    "value": "yes",
+    "quote": "Background image library for the board",
+    "source": "https://github.com/knowankit/trello-clone/blob/19e9d64a42116bae3deb242df091c4f2418c8d8f/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "If you want to run the project using docker",
+    "source": "https://github.com/knowankit/trello-clone/blob/19e9d64a42116bae3deb242df091c4f2418c8d8f/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Steps to run this on your local",
+    "source": "https://github.com/knowankit/trello-clone/blob/19e9d64a42116bae3deb242df091c4f2418c8d8f/README.md"
+   },
+   "comments": {
+    "value": "no",
+    "quote": "What's next 🚀 - Comment on the card",
+    "source": "https://github.com/knowankit/trello-clone/blob/19e9d64a42116bae3deb242df091c4f2418c8d8f/README.md",
+    "second_check": true
+   }
+  },
+  "Orangescrum/opensource-community-edition": {
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "List, Kanban board, calendar and overview views",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "yes",
+    "quote": "is in the paid Orangescrum Self-Hosted and Cloud editions",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Free and open-source self-hosted alternative to Jira",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "due-dates": {
+    "value": "yes",
+    "quote": "Tasks with priorities, due dates, assignees, labels and task types",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "task-assignees": {
+    "value": "yes",
+    "quote": "Tasks with priorities, due dates, assignees, labels and task types",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "labels": {
+    "value": "yes",
+    "quote": "Tasks with priorities, due dates, assignees, labels and task types",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "task-priorities": {
+    "value": "yes",
+    "quote": "Tasks with priorities, due dates, assignees, labels and task types",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "File attachments on tasks",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "comments": {
+    "value": "yes",
+    "quote": "Comments, mentions and activity feeds",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "activity-history": {
+    "value": "yes",
+    "quote": "Comments, mentions and activity feeds",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "calendar-view": {
+    "value": "yes",
+    "quote": "List, Kanban board, calendar and overview views",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "table-or-list-view": {
+    "value": "yes",
+    "quote": "List, Kanban board, calendar and overview views",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "custom-statuses": {
+    "value": "yes",
+    "quote": "Custom statuses and workflows per project",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "subtasks": {
+    "value": "yes",
+    "quote": "Subtasks and task groups (milestones)",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "Email notifications (SMTP)",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "role-based-permissions": {
+    "value": "yes",
+    "quote": "Five built-in roles (Owner, Admin, User, Client, Guest)",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "general-task-management": {
+    "value": "yes",
+    "quote": "helps teams plan, track and deliver work in one place",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "A Windows desktop client lives in [`desktop/`]",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "Then open **http://localhost:8080** and follow the setup wizard",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "dashboards-or-reports": {
+    "value": "yes",
+    "quote": "Reports and analytics dashboards",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "time-tracking": {
+    "value": "yes",
+    "quote": "Time logging and timesheets",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "data-export": {
+    "value": "yes",
+    "quote": "CSV and PDF export of the time log are all in the free edition",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "imports-other-data": {
+    "value": "yes",
+    "quote": "CSV import/export",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "server-backups": {
+    "value": "yes",
+    "quote": "Your data lives in Docker volumes and survives stop/start/update. To back it up:",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "`docker compose up -d --build` and the setup wizard",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md"
+   },
+   "timeline-or-gantt-view": {
+    "value": "no",
+    "quote": "Sprints and Gantt charts are not in the Community",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md",
+    "second_check": true
+   },
+   "sprint-planning": {
+    "value": "no",
+    "quote": "Sprints and Gantt charts are not in the Community",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md",
+    "second_check": true
+   },
+   "public-api": {
+    "value": "no",
+    "quote": "Not in the Community Edition. The paid Self-Hosted and Cloud editions have one",
+    "source": "https://github.com/Orangescrum/opensource-community-edition/blob/2df81833b6db6380aa00e1ba4d66626188764e4f/README.md",
+    "second_check": true
+   }
+  },
+  "vocso-com/workbase": {
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "Kanban — by stage, with drag and drop",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "drag-and-drop": {
+    "value": "yes",
+    "quote": "Kanban — by stage, with drag and drop",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "checklists": {
+    "value": "yes",
+    "quote": "a checklist you can keep adding sub-items to",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "due-dates": {
+    "value": "yes",
+    "quote": "Status, priority, size, due date, colour and tags",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "task-priorities": {
+    "value": "yes",
+    "quote": "Status, priority, size, due date, colour and tags",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "labels": {
+    "value": "yes",
+    "quote": "tags, sizes and due dates",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "file-attachments": {
+    "value": "yes",
+    "quote": "attachments; a checklist you can keep adding sub-items to",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "comments": {
+    "value": "yes",
+    "quote": "and a comment and activity trail",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "activity-history": {
+    "value": "yes",
+    "quote": "and a comment and activity trail",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "table-or-list-view": {
+    "value": "yes",
+    "quote": "One list, pulled from every project in the WorkBase",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "subtasks": {
+    "value": "yes",
+    "quote": "modules have tasks, tasks have subtasks",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "templates": {
+    "value": "yes",
+    "quote": "15 project templates",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "search-or-filtering": {
+    "value": "yes",
+    "quote": "full-text search",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "task-dependencies": {
+    "value": "yes",
+    "quote": "dependencies with blocked-state propagation",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "general-task-management": {
+    "value": "yes",
+    "quote": "A local-first, open source project manager",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "An offline desktop alternative to Trello, Asana and Monday",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "No account, no server, no telemetry, no network call.",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "data-export": {
+    "value": "yes",
+    "quote": "export to **PNG, PDF, Markdown, CSV and JSON**",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "imports-other-data": {
+    "value": "yes",
+    "quote": "or import a `.json`/`.csv` export",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "multiple-workspaces": {
+    "value": "yes",
+    "quote": "Keep client work, internal projects and personal things in separate WorkBases",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "dark-mode-or-themes": {
+    "value": "yes",
+    "quote": "light and dark themes",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md"
+   },
+   "hosted-cloud-version": {
+    "value": "no",
+    "quote": "no calendar view yet, no web version, no accounts",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md",
+    "second_check": true
+   },
+   "calendar-view": {
+    "value": "no",
+    "quote": "no calendar view yet",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md",
+    "second_check": true
+   },
+   "timeline-or-gantt-view": {
+    "value": "no",
+    "quote": "no Gantt charts (probably ever)",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md",
+    "second_check": true
+   },
+   "real-time-collaboration": {
+    "value": "no",
+    "quote": "Sync and collaboration are planned, and they will be paid.",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md",
+    "second_check": true
+   },
+   "web-browser-access": {
+    "value": "no",
+    "quote": "no calendar view yet, no web version, no accounts",
+    "source": "https://github.com/vocso-com/workbase/blob/716079a0086cd3ce7e6781064375b220eb0494d3/README.md",
+    "second_check": true
+   }
+  },
+  "untypequicode/looty": {
+   "kanban-boards": {
+    "value": "yes",
+    "quote": "**Boards and tasks**: kanban, list, timeline and calendar views",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Free, open source and self-hosted, with apps for Android, Linux and Windows",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "Native Kotlin app, no Google services (UnifiedPush), widget, share target, offline editing",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "due-dates": {
+    "value": "yes",
+    "quote": "assignees, labels, priorities, due dates, sub-tasks and per-person validation",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "task-assignees": {
+    "value": "yes",
+    "quote": "assignees, labels, priorities, due dates, sub-tasks and per-person validation",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "labels": {
+    "value": "yes",
+    "quote": "assignees, labels, priorities, due dates, sub-tasks and per-person validation",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "task-priorities": {
+    "value": "yes",
+    "quote": "assignees, labels, priorities, due dates, sub-tasks and per-person validation",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "subtasks": {
+    "value": "yes",
+    "quote": "assignees, labels, priorities, due dates, sub-tasks and per-person validation",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "calendar-view": {
+    "value": "yes",
+    "quote": "**Boards and tasks**: kanban, list, timeline and calendar views",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "timeline-or-gantt-view": {
+    "value": "yes",
+    "quote": "**Boards and tasks**: kanban, list, timeline and calendar views",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "table-or-list-view": {
+    "value": "yes",
+    "quote": "**Boards and tasks**: kanban, list, timeline and calendar views",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "single sign-on (OpenID Connect), activity feed, notifications",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "board-sharing": {
+    "value": "yes",
+    "quote": "**Teams**: fine-grained roles, read-only members, guests",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "real-time-collaboration": {
+    "value": "yes",
+    "quote": "**Documents**: collaborative editing with live cursors",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "role-based-permissions": {
+    "value": "yes",
+    "quote": "**Teams**: fine-grained roles, read-only members, guests",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "general-task-management": {
+    "value": "yes",
+    "quote": "Tasks, documents and calendar for your team, in one calm place.",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "with apps for Android, Linux and Windows that work offline",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "`frontend` (Nuxt web interface)",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "works-offline": {
+    "value": "yes",
+    "quote": "Android, Linux and Windows keep your data on the device, let you edit offline and sync back",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "rich-text-or-markdown": {
+    "value": "yes",
+    "quote": "formulas (LaTeX), diagrams, tables, code and embeds",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "documents-or-notes": {
+    "value": "yes",
+    "quote": "**Documents**: collaborative editing with live cursors",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "email-to-cards": {
+    "value": "yes",
+    "quote": "read your mailbox next to your work and turn a message into a task",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "activity-history": {
+    "value": "yes",
+    "quote": "single sign-on (OpenID Connect), activity feed, notifications",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "other-app-integrations": {
+    "value": "yes",
+    "quote": "connect Moodle to see deadlines, courses and messages beside your own tasks",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "single sign-on (OpenID Connect)",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "Looty is three small services plus PostgreSQL, shipped as Docker images",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "multilingual-interface": {
+    "value": "yes",
+    "quote": "English and French. Ten themes, each in light and dark",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "dark-mode-or-themes": {
+    "value": "yes",
+    "quote": "Ten themes, each in light and dark, and six accent colours",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   },
+   "custom-colors-or-backgrounds": {
+    "value": "yes",
+    "quote": "Ten themes, each in light and dark, and six accent colours",
+    "source": "https://github.com/untypequicode/looty/blob/f341156e064d0baf358f204e1450765b9148c47e/README.md"
+   }
+  }
+ }
+}

@@ -1,0 +1,1408 @@
+{
+ "software": "Docker Desktop",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "runs-on-macos",
+   "name": "Runs on macOS",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "includes-a-docker-engine",
+   "name": "Includes a Docker engine",
+   "group": "Engines and compatibility"
+  },
+  {
+   "id": "works-with-docker-cli",
+   "name": "Works with Docker CLI",
+   "group": "Engines and compatibility"
+  },
+  {
+   "id": "manages-compose-stacks",
+   "name": "Manages Compose stacks",
+   "group": "Compose and Kubernetes"
+  },
+  {
+   "id": "imports-existing-container-data",
+   "name": "Imports existing container data",
+   "group": "Engines and compatibility"
+  },
+  {
+   "id": "graphical-interface",
+   "name": "Graphical interface",
+   "group": "Interface and monitoring"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command line interface",
+   "group": "Interface and monitoring"
+  },
+  {
+   "id": "shares-host-folders",
+   "name": "Shares host folders",
+   "group": "VM and networking"
+  },
+  {
+   "id": "forwards-ports-automatically",
+   "name": "Forwards ports automatically",
+   "group": "VM and networking"
+  },
+  {
+   "id": "manages-containers",
+   "name": "Manages containers",
+   "group": "Containers and images"
+  },
+  {
+   "id": "builds-container-images",
+   "name": "Builds container images",
+   "group": "Containers and images"
+  },
+  {
+   "id": "manages-images",
+   "name": "Manages images",
+   "group": "Containers and images"
+  },
+  {
+   "id": "local-kubernetes-cluster",
+   "name": "Local Kubernetes cluster",
+   "group": "Compose and Kubernetes"
+  },
+  {
+   "id": "adjustable-vm-resources",
+   "name": "Adjustable VM resources",
+   "group": "VM and networking"
+  },
+  {
+   "id": "runs-other-cpu-architectures",
+   "name": "Runs other CPU architectures",
+   "group": "Engines and compatibility"
+  },
+  {
+   "id": "native-arm-support",
+   "name": "Native ARM support",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "podman-engine",
+   "name": "Podman engine",
+   "group": "Engines and compatibility"
+  },
+  {
+   "id": "containerd-with-nerdctl",
+   "name": "containerd with nerdctl",
+   "group": "Engines and compatibility"
+  },
+  {
+   "id": "switches-between-container-engines",
+   "name": "Switches between container engines",
+   "group": "Engines and compatibility"
+  },
+  {
+   "id": "container-log-viewer",
+   "name": "Container log viewer",
+   "group": "Interface and monitoring"
+  },
+  {
+   "id": "shell-inside-containers",
+   "name": "Shell inside containers",
+   "group": "Containers and images"
+  },
+  {
+   "id": "manages-volumes",
+   "name": "Manages volumes",
+   "group": "Containers and images"
+  },
+  {
+   "id": "cleans-up-unused-resources",
+   "name": "Cleans up unused resources",
+   "group": "Containers and images"
+  },
+  {
+   "id": "live-resource-monitoring",
+   "name": "Live resource monitoring",
+   "group": "Interface and monitoring"
+  },
+  {
+   "id": "inspects-container-details",
+   "name": "Inspects container details",
+   "group": "Containers and images"
+  },
+  {
+   "id": "creates-containers-from-gui",
+   "name": "Creates containers from GUI",
+   "group": "Containers and images"
+  },
+  {
+   "id": "converts-run-commands",
+   "name": "Converts run commands",
+   "group": "Containers and images"
+  },
+  {
+   "id": "browses-container-files",
+   "name": "Browses container files",
+   "group": "Containers and images"
+  },
+  {
+   "id": "automatic-local-domain-names",
+   "name": "Automatic local domain names",
+   "group": "VM and networking"
+  },
+  {
+   "id": "trusted-local-https",
+   "name": "Trusted local HTTPS",
+   "group": "VM and networking"
+  },
+  {
+   "id": "reachable-container-ip-addresses",
+   "name": "Reachable container IP addresses",
+   "group": "VM and networking"
+  },
+  {
+   "id": "configurable-network-settings",
+   "name": "Configurable network settings",
+   "group": "VM and networking"
+  },
+  {
+   "id": "frees-idle-resources",
+   "name": "Frees idle resources",
+   "group": "VM and networking"
+  },
+  {
+   "id": "system-tray-controls",
+   "name": "System tray controls",
+   "group": "Interface and monitoring"
+  },
+  {
+   "id": "starts-automatically",
+   "name": "Starts automatically",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "editable-configuration-files",
+   "name": "Editable configuration files",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "backup-or-restore-tools",
+   "name": "Backup or restore tools",
+   "group": "Containers and images"
+  },
+  {
+   "id": "signs-in-to-registries",
+   "name": "Signs in to registries",
+   "group": "Containers and images"
+  },
+  {
+   "id": "scans-for-vulnerabilities",
+   "name": "Scans for vulnerabilities",
+   "group": "Containers and images"
+  },
+  {
+   "id": "inspects-image-layers",
+   "name": "Inspects image layers",
+   "group": "Containers and images"
+  },
+  {
+   "id": "manages-kubernetes-resources",
+   "name": "Manages Kubernetes resources",
+   "group": "Compose and Kubernetes"
+  },
+  {
+   "id": "runs-linux-virtual-machines",
+   "name": "Runs Linux virtual machines",
+   "group": "VM and networking"
+  },
+  {
+   "id": "vm-management-commands",
+   "name": "VM management commands",
+   "group": "VM and networking"
+  },
+  {
+   "id": "gpu-accelerated-containers",
+   "name": "GPU accelerated containers",
+   "group": "AI and extensibility"
+  },
+  {
+   "id": "runs-local-ai-models",
+   "name": "Runs local AI models",
+   "group": "AI and extensibility"
+  },
+  {
+   "id": "built-in-ai-assistant",
+   "name": "Built-in AI assistant",
+   "group": "AI and extensibility"
+  },
+  {
+   "id": "api-for-automation",
+   "name": "API for automation",
+   "group": "AI and extensibility"
+  },
+  {
+   "id": "supports-extensions",
+   "name": "Supports extensions",
+   "group": "AI and extensibility"
+  },
+  {
+   "id": "one-click-app-templates",
+   "name": "One-click app templates",
+   "group": "Compose and Kubernetes"
+  },
+  {
+   "id": "local-development-environments",
+   "name": "Local development environments",
+   "group": "Compose and Kubernetes"
+  },
+  {
+   "id": "editor-integration",
+   "name": "Editor integration",
+   "group": "Interface and monitoring"
+  },
+  {
+   "id": "built-in-host-terminal",
+   "name": "Built-in host terminal",
+   "group": "Interface and monitoring"
+  },
+  {
+   "id": "inspects-network-traffic",
+   "name": "Inspects network traffic",
+   "group": "Interface and monitoring"
+  },
+  {
+   "id": "views-system-diagnostics",
+   "name": "Views system diagnostics",
+   "group": "Interface and monitoring"
+  },
+  {
+   "id": "customizable-interface",
+   "name": "Customizable interface",
+   "group": "Interface and monitoring"
+  },
+  {
+   "id": "flexible-installation-options",
+   "name": "Flexible installation options",
+   "group": "Platforms and setup"
+  },
+  {
+   "id": "works-alongside-docker-desktop",
+   "name": "Works alongside Docker Desktop",
+   "group": "Engines and compatibility"
+  },
+  {
+   "id": "manages-native-os-containers",
+   "name": "Manages native OS containers",
+   "group": "Engines and compatibility"
+  }
+ ],
+ "answers": {
+  "abiosoft/colima": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "Support for Intel and Apple Silicon macOS, and Linux",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Support for Intel and Apple Silicon macOS, and Linux",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "includes-a-docker-engine": {
+    "value": "yes",
+    "quote": "On initial startup, Colima initiates with a user specified runtime that defaults to Docker.",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "works-with-docker-cli": {
+    "value": "yes",
+    "quote": "You can use the `docker` client on macOS after `colima start` with no additional setup.",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Simple CLI interface with sensible defaults",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "shares-host-folders": {
+    "value": "yes",
+    "quote": "Volume mounts",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "forwards-ports-automatically": {
+    "value": "yes",
+    "quote": "Automatic Port Forwarding",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "local-kubernetes-cluster": {
+    "value": "yes",
+    "quote": "To enable Kubernetes, start Colima with `--kubernetes` flag.",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "adjustable-vm-resources": {
+    "value": "yes",
+    "quote": "The VM can be customized either by passing additional flags to `colima start`.",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "runs-other-cpu-architectures": {
+    "value": "yes",
+    "quote": "create VM with Rosetta 2 emulation. Requires v0.5.3 and macOS >= 13 (Ventura) on Apple Silicon.",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "native-arm-support": {
+    "value": "yes",
+    "quote": "Support for Intel and Apple Silicon macOS, and Linux",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "containerd-with-nerdctl": {
+    "value": "yes",
+    "quote": "You can use `colima nerdctl` to interact with Containerd using [nerdctl]",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "switches-between-container-engines": {
+    "value": "yes",
+    "quote": "Support for multiple container runtimes",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "editable-configuration-files": {
+    "value": "yes",
+    "quote": "Or by editing the config file with `colima start --edit`.",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "runs-linux-virtual-machines": {
+    "value": "yes",
+    "quote": "[Incus] (containers and virtual machines)",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "gpu-accelerated-containers": {
+    "value": "yes",
+    "quote": "Colima supports GPU accelerated containers for AI workloads using the `krunkit` VM type.",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "runs-local-ai-models": {
+    "value": "yes",
+    "quote": "colima model run gemma3",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   },
+   "flexible-installation-options": {
+    "value": "yes",
+    "quote": "Colima is available on Homebrew, MacPorts, Nix and [Mise]",
+    "source": "https://github.com/abiosoft/colima/blob/49dfe87aecc1645905d0fb8a0e43ce29e12138f6/README.md"
+   }
+  },
+  "lima-vm/lima": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "to Mac users, but Lima can be used for non-container applications as well.",
+    "source": "https://github.com/lima-vm/lima/blob/097574db7fc85cfa172a458460d1f9b994e6e07b/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "If you are on Windows, Lima can be installed through PowerShell",
+    "source": "https://github.com/lima-vm/lima/blob/097574db7fc85cfa172a458460d1f9b994e6e07b/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "non-macOS hosts (Linux, NetBSD, etc.)",
+    "source": "https://github.com/lima-vm/lima/blob/097574db7fc85cfa172a458460d1f9b994e6e07b/README.md"
+   },
+   "includes-a-docker-engine": {
+    "value": "yes",
+    "quote": "To run containers with Docker: ```bash limactl start template:docker",
+    "source": "https://github.com/lima-vm/lima/blob/097574db7fc85cfa172a458460d1f9b994e6e07b/README.md"
+   },
+   "works-with-docker-cli": {
+    "value": "yes",
+    "quote": "export DOCKER_HOST=$(limactl list docker --format 'unix://{{.Dir}}/sock/docker.sock')",
+    "source": "https://github.com/lima-vm/lima/blob/097574db7fc85cfa172a458460d1f9b994e6e07b/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "brew install lima limactl start",
+    "source": "https://github.com/lima-vm/lima/blob/097574db7fc85cfa172a458460d1f9b994e6e07b/README.md"
+   },
+   "shares-host-folders": {
+    "value": "yes",
+    "quote": "launches Linux virtual machines with automatic file sharing and port forwarding",
+    "source": "https://github.com/lima-vm/lima/blob/097574db7fc85cfa172a458460d1f9b994e6e07b/README.md"
+   },
+   "forwards-ports-automatically": {
+    "value": "yes",
+    "quote": "launches Linux virtual machines with automatic file sharing and port forwarding",
+    "source": "https://github.com/lima-vm/lima/blob/097574db7fc85cfa172a458460d1f9b994e6e07b/README.md"
+   },
+   "local-kubernetes-cluster": {
+    "value": "yes",
+    "quote": "To run containers with Kubernetes: ```bash limactl start template:k8s",
+    "source": "https://github.com/lima-vm/lima/blob/097574db7fc85cfa172a458460d1f9b994e6e07b/README.md"
+   },
+   "podman-engine": {
+    "value": "yes",
+    "quote": "Lima also supports other container engines (Docker, Podman, Kubernetes, etc.)",
+    "source": "https://github.com/lima-vm/lima/blob/097574db7fc85cfa172a458460d1f9b994e6e07b/README.md"
+   },
+   "containerd-with-nerdctl": {
+    "value": "yes",
+    "quote": "lima nerdctl run --rm hello-world",
+    "source": "https://github.com/lima-vm/lima/blob/097574db7fc85cfa172a458460d1f9b994e6e07b/README.md"
+   },
+   "runs-linux-virtual-machines": {
+    "value": "yes",
+    "quote": "[Lima] launches Linux virtual machines",
+    "source": "https://github.com/lima-vm/lima/blob/097574db7fc85cfa172a458460d1f9b994e6e07b/README.md"
+   },
+   "vm-management-commands": {
+    "value": "yes",
+    "quote": "limactl start template:docker",
+    "source": "https://github.com/lima-vm/lima/blob/097574db7fc85cfa172a458460d1f9b994e6e07b/README.md"
+   }
+  },
+  "podman-desktop/podman-desktop": {
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "Podman Desktop is a graphical interface that enables application developers",
+    "source": "https://github.com/podman-desktop/podman-desktop/blob/5721cac1b4365d10f1c82f9b15c52a6ee86572ba/README.md"
+   },
+   "manages-containers": {
+    "value": "yes",
+    "quote": "Build, run, manage, and debug both containers and pods",
+    "source": "https://github.com/podman-desktop/podman-desktop/blob/5721cac1b4365d10f1c82f9b15c52a6ee86572ba/README.md"
+   },
+   "builds-container-images": {
+    "value": "yes",
+    "quote": "Build, run, manage, and debug both containers and pods",
+    "source": "https://github.com/podman-desktop/podman-desktop/blob/5721cac1b4365d10f1c82f9b15c52a6ee86572ba/README.md"
+   },
+   "manages-images": {
+    "value": "yes",
+    "quote": "provides a dashboard to interact with containers, images, pods, and volumes",
+    "source": "https://github.com/podman-desktop/podman-desktop/blob/5721cac1b4365d10f1c82f9b15c52a6ee86572ba/README.md"
+   },
+   "manages-volumes": {
+    "value": "yes",
+    "quote": "provides a dashboard to interact with containers, images, pods, and volumes",
+    "source": "https://github.com/podman-desktop/podman-desktop/blob/5721cac1b4365d10f1c82f9b15c52a6ee86572ba/README.md"
+   },
+   "podman-engine": {
+    "value": "yes",
+    "quote": "Podman Desktop installs, configures, and keeps Podman up to date on your local environment.",
+    "source": "https://github.com/podman-desktop/podman-desktop/blob/5721cac1b4365d10f1c82f9b15c52a6ee86572ba/README.md"
+   },
+   "switches-between-container-engines": {
+    "value": "yes",
+    "quote": "Manage multiple container engines",
+    "source": "https://github.com/podman-desktop/podman-desktop/blob/5721cac1b4365d10f1c82f9b15c52a6ee86572ba/README.md"
+   },
+   "system-tray-controls": {
+    "value": "yes",
+    "quote": "It provides a system tray, to check status and interact with your container engine",
+    "source": "https://github.com/podman-desktop/podman-desktop/blob/5721cac1b4365d10f1c82f9b15c52a6ee86572ba/README.md"
+   },
+   "signs-in-to-registries": {
+    "value": "yes",
+    "quote": "OCI Image registries management",
+    "source": "https://github.com/podman-desktop/podman-desktop/blob/5721cac1b4365d10f1c82f9b15c52a6ee86572ba/README.md"
+   },
+   "manages-kubernetes-resources": {
+    "value": "yes",
+    "quote": "Connect and deploy to both local or remote Kubernetes environments",
+    "source": "https://github.com/podman-desktop/podman-desktop/blob/5721cac1b4365d10f1c82f9b15c52a6ee86572ba/README.md"
+   },
+   "supports-extensions": {
+    "value": "yes",
+    "quote": "extends its capabilities through [extensions]",
+    "source": "https://github.com/podman-desktop/podman-desktop/blob/5721cac1b4365d10f1c82f9b15c52a6ee86572ba/README.md"
+   },
+   "configurable-network-settings": {
+    "value": "yes",
+    "quote": "configures your environment with your OCI registries and network settings",
+    "source": "https://github.com/podman-desktop/podman-desktop/blob/5721cac1b4365d10f1c82f9b15c52a6ee86572ba/README.md"
+   }
+  },
+  "rancher-sandbox/rancher-desktop": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "It runs on Windows, macOS and Linux.",
+    "source": "https://github.com/rancher-sandbox/rancher-desktop/blob/68ce91fc2fbca109c992c22cde73c9b04431b76a/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "It runs on Windows, macOS and Linux.",
+    "source": "https://github.com/rancher-sandbox/rancher-desktop/blob/68ce91fc2fbca109c992c22cde73c9b04431b76a/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "It runs on Windows, macOS and Linux.",
+    "source": "https://github.com/rancher-sandbox/rancher-desktop/blob/68ce91fc2fbca109c992c22cde73c9b04431b76a/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "It includes a command line tool, `rdctl`, which is written in Go.",
+    "source": "https://github.com/rancher-sandbox/rancher-desktop/blob/68ce91fc2fbca109c992c22cde73c9b04431b76a/README.md"
+   },
+   "manages-containers": {
+    "value": "yes",
+    "quote": "brings Kubernetes and container management to the desktop.",
+    "source": "https://github.com/rancher-sandbox/rancher-desktop/blob/68ce91fc2fbca109c992c22cde73c9b04431b76a/README.md"
+   },
+   "local-kubernetes-cluster": {
+    "value": "yes",
+    "quote": "open-source project that brings Kubernetes and container management to the desktop.",
+    "source": "https://github.com/rancher-sandbox/rancher-desktop/blob/68ce91fc2fbca109c992c22cde73c9b04431b76a/README.md"
+   },
+   "supports-extensions": {
+    "value": "yes",
+    "quote": "To remote debug an extension, follow the same process as remote debugging a build.",
+    "source": "https://github.com/rancher-sandbox/rancher-desktop/blob/68ce91fc2fbca109c992c22cde73c9b04431b76a/README.md"
+   },
+   "api-for-automation": {
+    "value": "partial",
+    "quote": "Rancher Desktop supports a limited HTTP-based API.",
+    "source": "https://github.com/rancher-sandbox/rancher-desktop/blob/68ce91fc2fbca109c992c22cde73c9b04431b76a/README.md",
+    "second_check": true
+   }
+  },
+  "sfx101/deck": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "It runs on **macOS, Windows & Ubuntu**",
+    "source": "https://github.com/sfx101/deck/blob/8d60f932ba977e94095d6e3fd75d18a84a9b0ca9/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "It runs on **macOS, Windows & Ubuntu**",
+    "source": "https://github.com/sfx101/deck/blob/8d60f932ba977e94095d6e3fd75d18a84a9b0ca9/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "It runs on **macOS, Windows & Ubuntu**",
+    "source": "https://github.com/sfx101/deck/blob/8d60f932ba977e94095d6e3fd75d18a84a9b0ca9/README.md"
+   },
+   "includes-a-docker-engine": {
+    "value": "yes",
+    "quote": "DECK has **NO** dependency on **Docker Desktop app** to run Docker containers.",
+    "source": "https://github.com/sfx101/deck/blob/8d60f932ba977e94095d6e3fd75d18a84a9b0ca9/README.md"
+   },
+   "manages-compose-stacks": {
+    "value": "yes",
+    "quote": "It is highly extensible by modifying **Docker & docker-compose** files",
+    "source": "https://github.com/sfx101/deck/blob/8d60f932ba977e94095d6e3fd75d18a84a9b0ca9/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "Seamless GUI to create & manage **multiple development environments**",
+    "source": "https://github.com/sfx101/deck/blob/8d60f932ba977e94095d6e3fd75d18a84a9b0ca9/README.md"
+   },
+   "trusted-local-https": {
+    "value": "yes",
+    "quote": "enables full HTTPS on localhost apps.",
+    "source": "https://github.com/sfx101/deck/blob/8d60f932ba977e94095d6e3fd75d18a84a9b0ca9/README.md"
+   },
+   "editable-configuration-files": {
+    "value": "yes",
+    "quote": "It is highly extensible by modifying **Docker & docker-compose** files",
+    "source": "https://github.com/sfx101/deck/blob/8d60f932ba977e94095d6e3fd75d18a84a9b0ca9/README.md"
+   },
+   "container-log-viewer": {
+    "value": "yes",
+    "quote": "See real-time logs from your projects, access terminal to run shell commands",
+    "source": "https://github.com/sfx101/deck/blob/8d60f932ba977e94095d6e3fd75d18a84a9b0ca9/README.md"
+   },
+   "shell-inside-containers": {
+    "value": "yes",
+    "quote": "access terminal to run shell commands, composer or npm",
+    "source": "https://github.com/sfx101/deck/blob/8d60f932ba977e94095d6e3fd75d18a84a9b0ca9/README.md"
+   },
+   "one-click-app-templates": {
+    "value": "yes",
+    "quote": "DECK's integrated marketplace lets you spin up stacks with just a click of a button.",
+    "source": "https://github.com/sfx101/deck/blob/8d60f932ba977e94095d6e3fd75d18a84a9b0ca9/README.md"
+   },
+   "local-development-environments": {
+    "value": "yes",
+    "quote": "A local web development studio to spin up almost any development environment effortlessly",
+    "source": "https://github.com/sfx101/deck/blob/8d60f932ba977e94095d6e3fd75d18a84a9b0ca9/README.md"
+   },
+   "works-alongside-docker-desktop": {
+    "value": "yes",
+    "quote": "Native support for Docker, doesn't require **Docker Desktop** app",
+    "source": "https://github.com/sfx101/deck/blob/8d60f932ba977e94095d6e3fd75d18a84a9b0ca9/README.md"
+   }
+  },
+  "stenh0use/docker-machine-for-mac": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "These Vagrant boxes are intended to replace Docker for Mac",
+    "source": "https://github.com/stenh0use/docker-machine-for-mac/blob/626e6fb5bd33bf9c48911acf953ad44bb4316307/README.md"
+   },
+   "includes-a-docker-engine": {
+    "value": "yes",
+    "quote": "This Vagrant profile installs [docker] using the [Ansible] provisioner",
+    "source": "https://github.com/stenh0use/docker-machine-for-mac/blob/626e6fb5bd33bf9c48911acf953ad44bb4316307/README.md"
+   },
+   "works-with-docker-cli": {
+    "value": "yes",
+    "quote": "you'll then need to [Download and install] the `docker-cli` binary",
+    "source": "https://github.com/stenh0use/docker-machine-for-mac/blob/626e6fb5bd33bf9c48911acf953ad44bb4316307/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "you can simply type in `make build`, and Vagrant will create a new VM",
+    "source": "https://github.com/stenh0use/docker-machine-for-mac/blob/626e6fb5bd33bf9c48911acf953ad44bb4316307/README.md"
+   },
+   "shares-host-folders": {
+    "value": "yes",
+    "quote": "The docker machine mounts the \"/Users\" folder in the docker VM",
+    "source": "https://github.com/stenh0use/docker-machine-for-mac/blob/626e6fb5bd33bf9c48911acf953ad44bb4316307/README.md"
+   },
+   "configurable-network-settings": {
+    "value": "yes",
+    "quote": "Other custom hostnames can be configured if required by adding the variable `dnsmasq_custom_hosts`",
+    "source": "https://github.com/stenh0use/docker-machine-for-mac/blob/626e6fb5bd33bf9c48911acf953ad44bb4316307/README.md"
+   },
+   "editable-configuration-files": {
+    "value": "yes",
+    "quote": "More locations can be added if required in the Vagrant file.",
+    "source": "https://github.com/stenh0use/docker-machine-for-mac/blob/626e6fb5bd33bf9c48911acf953ad44bb4316307/README.md"
+   },
+   "runs-linux-virtual-machines": {
+    "value": "yes",
+    "quote": "to provide a fully featured linux vm.",
+    "source": "https://github.com/stenh0use/docker-machine-for-mac/blob/626e6fb5bd33bf9c48911acf953ad44bb4316307/README.md"
+   },
+   "vm-management-commands": {
+    "value": "yes",
+    "quote": "`make down` | the same as `vagrant halt`, you can use this to shutdown your `docker-machine` vm.",
+    "source": "https://github.com/stenh0use/docker-machine-for-mac/blob/626e6fb5bd33bf9c48911acf953ad44bb4316307/README.md"
+   },
+   "forwards-ports-automatically": {
+    "value": "no",
+    "quote": "the docker host will have changed from localhost to the IP address on the VM.",
+    "source": "https://github.com/stenh0use/docker-machine-for-mac/blob/626e6fb5bd33bf9c48911acf953ad44bb4316307/README.md",
+    "second_check": true
+   }
+  },
+  "container-desktop/container-desktop": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "run Linux containers on Microsoft Windows",
+    "source": "https://github.com/container-desktop/container-desktop/blob/9737c3afd682645059c6c2f73d6d4dc0721e9b87/README.md"
+   },
+   "includes-a-docker-engine": {
+    "value": "yes",
+    "quote": "Run the Docker daemon in its own WSL2 distribution.",
+    "source": "https://github.com/container-desktop/container-desktop/blob/9737c3afd682645059c6c2f73d6d4dc0721e9b87/README.md"
+   },
+   "works-with-docker-cli": {
+    "value": "yes",
+    "quote": "Use `docker` and `docker-compose` on Windows and enabled WSL2 distributions to connect to the daemon.",
+    "source": "https://github.com/container-desktop/container-desktop/blob/9737c3afd682645059c6c2f73d6d4dc0721e9b87/README.md"
+   },
+   "manages-compose-stacks": {
+    "value": "yes",
+    "quote": "Container Desktop installs the Docker CLI and Docker Compose command-line tools.",
+    "source": "https://github.com/container-desktop/container-desktop/blob/9737c3afd682645059c6c2f73d6d4dc0721e9b87/README.md"
+   },
+   "shares-host-folders": {
+    "value": "yes",
+    "quote": "Use Windows paths as volumes — the Container Desktop Proxy translates them to WSL2 paths",
+    "source": "https://github.com/container-desktop/container-desktop/blob/9737c3afd682645059c6c2f73d6d4dc0721e9b87/README.md"
+   },
+   "builds-container-images": {
+    "value": "yes",
+    "quote": "It enables you to build, push, pull, and run Linux containers",
+    "source": "https://github.com/container-desktop/container-desktop/blob/9737c3afd682645059c6c2f73d6d4dc0721e9b87/README.md"
+   },
+   "system-tray-controls": {
+    "value": "yes",
+    "quote": "Start, stop, restart, and quit Container Desktop from the system tray icon.",
+    "source": "https://github.com/container-desktop/container-desktop/blob/9737c3afd682645059c6c2f73d6d4dc0721e9b87/README.md"
+   },
+   "configurable-network-settings": {
+    "value": "yes",
+    "quote": "Configure the DNS mode (WSL2 / Primary Network Adapter / Static).",
+    "source": "https://github.com/container-desktop/container-desktop/blob/9737c3afd682645059c6c2f73d6d4dc0721e9b87/README.md"
+   },
+   "manages-native-os-containers": {
+    "value": "no",
+    "quote": "Container Desktop does not support Windows Containers.",
+    "source": "https://github.com/container-desktop/container-desktop/blob/9737c3afd682645059c6c2f73d6d4dc0721e9b87/README.md",
+    "second_check": true
+   }
+  },
+  "ducheharsh/apple-container-desktop": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "managing Apple containers on macOS, designed specifically for Apple Silicon",
+    "source": "https://github.com/ducheharsh/apple-container-desktop/blob/e4b31ffb397a9ca320ded64b29cdfc298889c2ee/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "A modern desktop GUI application for Apple's container CLI tool",
+    "source": "https://github.com/ducheharsh/apple-container-desktop/blob/e4b31ffb397a9ca320ded64b29cdfc298889c2ee/README.md"
+   },
+   "shares-host-folders": {
+    "value": "yes",
+    "quote": "Add volume mounts for file sharing",
+    "source": "https://github.com/ducheharsh/apple-container-desktop/blob/e4b31ffb397a9ca320ded64b29cdfc298889c2ee/README.md"
+   },
+   "manages-containers": {
+    "value": "yes",
+    "quote": "user-friendly interface for managing Apple containers on macOS",
+    "source": "https://github.com/ducheharsh/apple-container-desktop/blob/e4b31ffb397a9ca320ded64b29cdfc298889c2ee/README.md"
+   },
+   "builds-container-images": {
+    "value": "yes",
+    "quote": "Build for ARM64 and AMD64 architectures simultaneously",
+    "source": "https://github.com/ducheharsh/apple-container-desktop/blob/e4b31ffb397a9ca320ded64b29cdfc298889c2ee/README.md"
+   },
+   "manages-images": {
+    "value": "yes",
+    "quote": "Detailed JSON inspection of containers and images",
+    "source": "https://github.com/ducheharsh/apple-container-desktop/blob/e4b31ffb397a9ca320ded64b29cdfc298889c2ee/README.md"
+   },
+   "adjustable-vm-resources": {
+    "value": "yes",
+    "quote": "Memory and CPU resource limits (`--memory`, `--cpus`)",
+    "source": "https://github.com/ducheharsh/apple-container-desktop/blob/e4b31ffb397a9ca320ded64b29cdfc298889c2ee/README.md"
+   },
+   "runs-other-cpu-architectures": {
+    "value": "yes",
+    "quote": "Architecture selection (ARM64, AMD64 with Rosetta)",
+    "source": "https://github.com/ducheharsh/apple-container-desktop/blob/e4b31ffb397a9ca320ded64b29cdfc298889c2ee/README.md"
+   },
+   "native-arm-support": {
+    "value": "yes",
+    "quote": "designed specifically for Apple Silicon",
+    "source": "https://github.com/ducheharsh/apple-container-desktop/blob/e4b31ffb397a9ca320ded64b29cdfc298889c2ee/README.md"
+   },
+   "container-log-viewer": {
+    "value": "yes",
+    "quote": "Real-time log streaming with follow mode",
+    "source": "https://github.com/ducheharsh/apple-container-desktop/blob/e4b31ffb397a9ca320ded64b29cdfc298889c2ee/README.md"
+   },
+   "inspects-container-details": {
+    "value": "yes",
+    "quote": "Detailed JSON inspection of containers and images",
+    "source": "https://github.com/ducheharsh/apple-container-desktop/blob/e4b31ffb397a9ca320ded64b29cdfc298889c2ee/README.md"
+   },
+   "creates-containers-from-gui": {
+    "value": "yes",
+    "quote": "Click **Run Container**",
+    "source": "https://github.com/ducheharsh/apple-container-desktop/blob/e4b31ffb397a9ca320ded64b29cdfc298889c2ee/README.md"
+   },
+   "reachable-container-ip-addresses": {
+    "value": "yes",
+    "quote": "Access containers directly via their IP address",
+    "source": "https://github.com/ducheharsh/apple-container-desktop/blob/e4b31ffb397a9ca320ded64b29cdfc298889c2ee/README.md"
+   },
+   "views-system-diagnostics": {
+    "value": "yes",
+    "quote": "Access system logs and information",
+    "source": "https://github.com/ducheharsh/apple-container-desktop/blob/e4b31ffb397a9ca320ded64b29cdfc298889c2ee/README.md"
+   }
+  },
+  "edvin/orca": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "**macOS**: `security add-trusted-cert` into System Keychain",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "**Windows**: `certutil -addstore` into ROOT store",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "**Linux**: copies to `/usr/local/share/ca-certificates/` and runs `update-ca-certificates`",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "manages-compose-stacks": {
+    "value": "yes",
+    "quote": "**Compose up / down / pull** — runs the actual `docker compose` CLI",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "Open source container management desktop app with built-in AI.",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "A full-featured command-line interface for scripting, automation, and team workflows.",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "manages-containers": {
+    "value": "yes",
+    "quote": "**Full lifecycle** — create, start, stop, restart, kill, remove, **rename** containers",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "builds-container-images": {
+    "value": "yes",
+    "quote": "**Build images** from Dockerfile with streaming output, build args, and Dockerfile selection",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "manages-images": {
+    "value": "yes",
+    "quote": "**Tag images** with custom repository and version",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "local-kubernetes-cluster": {
+    "value": "yes",
+    "quote": "**One-click k3s cluster** with Traefik ingress controller and progress dialog",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "container-log-viewer": {
+    "value": "yes",
+    "quote": "**Log viewer** with regex search, match highlighting, case sensitivity toggle, and download",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "shell-inside-containers": {
+    "value": "yes",
+    "quote": "**Exec terminal** — interactive shell inside containers",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "manages-volumes": {
+    "value": "yes",
+    "quote": "**Tools** for containers, images, compose, Kubernetes, volumes, networks",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "cleans-up-unused-resources": {
+    "value": "yes",
+    "quote": "**Prune** unused images with confirmation dialog and space reclaimed reporting",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "live-resource-monitoring": {
+    "value": "yes",
+    "quote": "**Per-container resource charts** — full-size CPU and memory time-series on the detail page",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "inspects-container-details": {
+    "value": "yes",
+    "quote": "AI can list containers, inspect, and manage resources",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "creates-containers-from-gui": {
+    "value": "yes",
+    "quote": "**Run containers** with ports, volumes, env vars, restart policies, CPU/memory limits",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "browses-container-files": {
+    "value": "yes",
+    "quote": "**Container file browser** — explore filesystem of running containers",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "automatic-local-domain-names": {
+    "value": "yes",
+    "quote": "**`.localhost` domains** — `webmail.localhost`, `grafana.localhost` etc. work in all browsers",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "trusted-local-https": {
+    "value": "yes",
+    "quote": "Download and install the CA cert once to trust all Orca-deployed services",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "editable-configuration-files": {
+    "value": "yes",
+    "quote": "`orca config set gateway.domain localhost` # update a specific setting",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "signs-in-to-registries": {
+    "value": "yes",
+    "quote": "**Registry authentication** for private registries (Docker Hub, GitHub, GitLab, AWS ECR)",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "scans-for-vulnerabilities": {
+    "value": "yes",
+    "quote": "**Vulnerability scanning** — one-click CVE scan powered by Trivy with severity badges",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "inspects-image-layers": {
+    "value": "yes",
+    "quote": "**Image layer visualization** — stacked bar chart with Dockerfile instructions",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "manages-kubernetes-resources": {
+    "value": "yes",
+    "quote": "**20+ resource types**: Pods, Deployments, DaemonSets, StatefulSets, ReplicaSets, Services, Ingresses",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "runs-local-ai-models": {
+    "value": "yes",
+    "quote": "**One-click Ollama setup** — local AI, no API keys needed",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "built-in-ai-assistant": {
+    "value": "yes",
+    "quote": "Open source container management desktop app with built-in AI.",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "api-for-automation": {
+    "value": "yes",
+    "quote": "The CLI talks to the Orca daemon API at `127.0.0.1:9477`",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "one-click-app-templates": {
+    "value": "yes",
+    "quote": "**One-click deployable apps** — databases, web servers, monitoring, AI, dev tools, and more",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "local-development-environments": {
+    "value": "yes",
+    "quote": "Orca is designed for teams where every developer runs the same stack locally.",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   },
+   "editor-integration": {
+    "value": "yes",
+    "quote": "open a stack's folder in your editor (VS Code, Cursor, Zed, Windsurf, IntelliJ IDEA, PhpStorm)",
+    "source": "https://github.com/edvin/orca/blob/49d70d57bf7d81f38d8d8a64ed0621bff78f5ce7/README.md"
+   }
+  },
+  "v94lere/solon": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "**Solon is a standalone container manager for Windows**",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "includes-a-docker-engine": {
+    "value": "yes",
+    "quote": "a complete Docker engine that boots in a few seconds inside a",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "works-with-docker-cli": {
+    "value": "yes",
+    "quote": "and any other Docker CLI works with a `docker context`.",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "manages-compose-stacks": {
+    "value": "yes",
+    "quote": "Compose projects: services, merged logs, Up / Down / Rebuild with live output",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "imports-existing-container-data": {
+    "value": "yes",
+    "quote": "Solon lists its volumes and images",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "The left menu has two groups: **Docker** (Projects, Containers, Volumes, Images, Networks)",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "**A `solon` command** next to `docker`: engine state and addresses, start and stop",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "shares-host-folders": {
+    "value": "yes",
+    "quote": "Shares your Windows folders on demand",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "forwards-ports-automatically": {
+    "value": "yes",
+    "quote": "Relays published ports to `localhost` with no configuration.",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "manages-containers": {
+    "value": "yes",
+    "quote": "**Solon is a standalone container manager for Windows**, in the spirit of OrbStack",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "builds-container-images": {
+    "value": "yes",
+    "quote": "Up / Down / Rebuild with live output, open in Explorer or VS Code.",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "manages-images": {
+    "value": "yes",
+    "quote": "Docker engine, Compose, images,",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "adjustable-vm-resources": {
+    "value": "yes",
+    "quote": "Solon gives the engine 2 GB by default, adjustable in Settings.",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "container-log-viewer": {
+    "value": "yes",
+    "quote": "Compose projects: services, merged logs",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "shell-inside-containers": {
+    "value": "yes",
+    "quote": "**Debug shell** into any container, including \"distroless\" images with no shell",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "manages-volumes": {
+    "value": "yes",
+    "quote": "**Files** tab for containers and volumes: browse, copy to Windows",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "live-resource-monitoring": {
+    "value": "yes",
+    "quote": "**Activity**: live CPU, memory, storage and network of the engine and of each container.",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "creates-containers-from-gui": {
+    "value": "yes",
+    "quote": "New stack… → n8n → Create and start",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "browses-container-files": {
+    "value": "yes",
+    "quote": "**Files** tab for containers and volumes: browse, copy to Windows",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "automatic-local-domain-names": {
+    "value": "yes",
+    "quote": "**Addresses that always work**: every running container is reachable at",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "trusted-local-https": {
+    "value": "yes",
+    "quote": "certificate your browser trusts (a local certificate authority created on first use)",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "reachable-container-ip-addresses": {
+    "value": "yes",
+    "quote": "(`10.90.x.y`) are reachable directly from Windows too.",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "frees-idle-resources": {
+    "value": "yes",
+    "quote": "a container reached through Solon that receives no traffic for ten minutes is paused",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "system-tray-controls": {
+    "value": "yes",
+    "quote": "The tray icon carries a green, orange, red or grey",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "starts-automatically": {
+    "value": "yes",
+    "quote": "| Projects restarted after a Windows restart or an update | yes |",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "backup-or-restore-tools": {
+    "value": "yes",
+    "quote": "| Project backup and restore, volumes included | yes |",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "api-for-automation": {
+    "value": "yes",
+    "quote": "Exposes the Docker API on `\\\\.\\pipe\\solon`",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "one-click-app-templates": {
+    "value": "yes",
+    "quote": "*A stack in one click: New stack… → n8n → Create and start",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "local-development-environments": {
+    "value": "yes",
+    "quote": "| One environment per Git branch, volumes copied | yes |",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "editor-integration": {
+    "value": "yes",
+    "quote": "| VS Code Dev Containers | yes, verified |",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "built-in-host-terminal": {
+    "value": "yes",
+    "quote": "**General** (Activity, Radiography, Terminal, Settings)",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "inspects-network-traffic": {
+    "value": "yes",
+    "quote": "**Radiography**: a live map of who calls whom inside your projects",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "views-system-diagnostics": {
+    "value": "yes",
+    "quote": "`solon why`, which reads the Radiography and says in plain words",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "flexible-installation-options": {
+    "value": "yes",
+    "quote": "Silent install: `Solon_ _x64-setup.exe /S`.",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "works-alongside-docker-desktop": {
+    "value": "yes",
+    "quote": "Solon coexists with WSL2 and Docker Desktop",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md"
+   },
+   "local-kubernetes-cluster": {
+    "value": "no",
+    "quote": "| Kubernetes built in | no |",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md",
+    "second_check": true
+   },
+   "supports-extensions": {
+    "value": "no",
+    "quote": "| Extensions marketplace | no |",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md",
+    "second_check": true
+   },
+   "manages-native-os-containers": {
+    "value": "no",
+    "quote": "| Windows containers | no |",
+    "source": "https://github.com/v94lere/solon/blob/597019eec5f1d8501278fe2e571f8e627e22534e/README.md",
+    "second_check": true
+   }
+  },
+  "ricardoborges/rcdesktop": {
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "A small Windows app for managing containers",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "manages-compose-stacks": {
+    "value": "yes",
+    "quote": "Lists containers, with compose projects grouped into stacks you can start/stop at once",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "`ui/` – Slint files: the main window, theme, components and one file per view",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "manages-containers": {
+    "value": "yes",
+    "quote": "Start, stop, restart and remove containers; view logs and `inspect` output",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "manages-images": {
+    "value": "yes",
+    "quote": "Lists, pulls and removes images",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "native-arm-support": {
+    "value": "yes",
+    "quote": "It works on x64 and ARM64",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "container-log-viewer": {
+    "value": "yes",
+    "quote": "Start, stop, restart and remove containers; view logs and `inspect` output",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "shell-inside-containers": {
+    "value": "yes",
+    "quote": "Opens a shell in a container through Windows Terminal",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "manages-volumes": {
+    "value": "yes",
+    "quote": "lists and deletes volumes and networks",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "cleans-up-unused-resources": {
+    "value": "yes",
+    "quote": "one-click cleanup (`container`/`image`/`network`/`volume prune`)",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "inspects-container-details": {
+    "value": "yes",
+    "quote": "view logs and `inspect` output",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "creates-containers-from-gui": {
+    "value": "yes",
+    "quote": "Deploys new containers, Portainer-style, in three ways",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "converts-run-commands": {
+    "value": "yes",
+    "quote": "paste a `docker run …` command and it's converted to `wslc run`",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "system-tray-controls": {
+    "value": "yes",
+    "quote": "Lives in the system tray: closing the window keeps it running there",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "starts-automatically": {
+    "value": "yes",
+    "quote": "Can start with Windows (straight to the tray)",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "editable-configuration-files": {
+    "value": "yes",
+    "quote": "a shortcut to the wslc settings file",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "views-system-diagnostics": {
+    "value": "yes",
+    "quote": "A WSLC page with the runtime versions and sessions (`wslc info`)",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   },
+   "flexible-installation-options": {
+    "value": "yes",
+    "quote": "Prefer no installer? The release also has `rcdesktop-x86_64-pc-windows-msvc.zip`",
+    "source": "https://github.com/ricardoborges/rcdesktop/blob/dc610fab43110a8e3c51564d1933d1f04e8868d7/README.md"
+   }
+  },
+  "Dipendra-creator/dockyard": {
+   "runs-on-macos": {
+    "value": "yes",
+    "quote": "| macOS, Apple Silicon | `Dockyard-macos-arm64.zip` |",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "| Windows x64 | `dockyard-windows-x86_64.zip` |",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "| Linux x64 | `dockyard-linux-x86_64.tar.gz` |",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "works-with-docker-cli": {
+    "value": "yes",
+    "quote": "`docker context use` switches your terminal too.",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "imports-existing-container-data": {
+    "value": "yes",
+    "quote": "Copies images, volumes, networks and containers between engines",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "graphical-interface": {
+    "value": "yes",
+    "quote": "A native desktop app for your containers, images and volumes.",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "manages-containers": {
+    "value": "yes",
+    "quote": "**Containers**: compose groups, live CPU and memory, charts, a column chooser and bulk actions.",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "manages-images": {
+    "value": "yes",
+    "quote": "**Images**: run, pull, layers, inspect and clean up.",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "native-arm-support": {
+    "value": "yes",
+    "quote": "| macOS, Apple Silicon | `Dockyard-macos-arm64.zip` |",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "podman-engine": {
+    "value": "yes",
+    "quote": "Install, start, stop and switch between Docker Desktop, Colima, OrbStack, Rancher Desktop and Podman.",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "switches-between-container-engines": {
+    "value": "yes",
+    "quote": "Install, start, stop and switch between Docker Desktop, Colima, OrbStack",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "container-log-viewer": {
+    "value": "yes",
+    "quote": "ANSI colors, error and warning detection with filters, search highlighting, timestamps",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "shell-inside-containers": {
+    "value": "yes",
+    "quote": "A fully interactive shell in the Exec tab",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "manages-volumes": {
+    "value": "yes",
+    "quote": "A native desktop app for your containers, images and volumes.",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "cleans-up-unused-resources": {
+    "value": "yes",
+    "quote": "See what's using space across images, containers, volumes and build cache, and reclaim it",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "live-resource-monitoring": {
+    "value": "yes",
+    "quote": "**Containers**: compose groups, live CPU and memory, charts",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "inspects-container-details": {
+    "value": "yes",
+    "quote": "Exit code, OOM, restarts, health checks, limits, IPs and env vars",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "creates-containers-from-gui": {
+    "value": "yes",
+    "quote": "**Images**: run, pull, layers, inspect and clean up.",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "browses-container-files": {
+    "value": "yes",
+    "quote": "Logs, Inspect, Bind mounts, Exec, Files and Stats tabs",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "inspects-image-layers": {
+    "value": "yes",
+    "quote": "**Images**: run, pull, layers, inspect and clean up.",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "built-in-ai-assistant": {
+    "value": "yes",
+    "quote": "Chat about your containers through your local Claude Code CLI.",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "views-system-diagnostics": {
+    "value": "yes",
+    "quote": "A live stream of engine events: starts, stops, pulls, health changes and deletes",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "customizable-interface": {
+    "value": "yes",
+    "quote": "Docker Dark and Light, Midnight, Nord and Solarized, with accent colors",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "works-alongside-docker-desktop": {
+    "value": "yes",
+    "quote": "works with Docker Desktop, Colima, OrbStack, Rancher Desktop, Podman or plain dockerd.",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md"
+   },
+   "includes-a-docker-engine": {
+    "value": "no",
+    "quote": "Dockyard replaces the **dashboard**, not the engine. You still need an engine",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md",
+    "second_check": true
+   },
+   "adjustable-vm-resources": {
+    "value": "partial",
+    "quote": "VM resource settings for engines other than Colima",
+    "source": "https://github.com/Dipendra-creator/dockyard/blob/50cf464601e4a260da91ced9050c714d3017b3ae/README.md",
+    "second_check": true
+   }
+  },
+  "Biscgit/docker_rash": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "A minimalistic version of Docker-Desktop for Linux running only in the terminal",
+    "source": "https://github.com/Biscgit/docker_rash/blob/829628cf2b1afe7977f1939a80254aeb41a093a9/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Docker-Desktop for Linux running only in the terminal written in Rust.",
+    "source": "https://github.com/Biscgit/docker_rash/blob/829628cf2b1afe7977f1939a80254aeb41a093a9/README.md"
+   },
+   "manages-compose-stacks": {
+    "value": "no",
+    "quote": "- [ ] Group Compose",
+    "source": "https://github.com/Biscgit/docker_rash/blob/829628cf2b1afe7977f1939a80254aeb41a093a9/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

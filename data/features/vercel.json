@@ -1,0 +1,1793 @@
+{
+ "software": "Vercel",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "deploys-on-git-push",
+   "name": "Deploys on Git push",
+   "group": "Deploying"
+  },
+  {
+   "id": "preview-deployments",
+   "name": "Preview deployments",
+   "group": "Deploying"
+  },
+  {
+   "id": "frontend-framework-presets",
+   "name": "Frontend framework presets",
+   "group": "Builds and runtime"
+  },
+  {
+   "id": "static-site-hosting",
+   "name": "Static site hosting",
+   "group": "Builds and runtime"
+  },
+  {
+   "id": "serverless-functions",
+   "name": "Serverless functions",
+   "group": "Builds and runtime"
+  },
+  {
+   "id": "managed-cloud-version",
+   "name": "Managed cloud version",
+   "group": "Hosting and servers"
+  },
+  {
+   "id": "self-hosting",
+   "name": "Self-hosting",
+   "group": "Hosting and servers"
+  },
+  {
+   "id": "imports-from-other-platforms",
+   "name": "Imports from other platforms",
+   "group": "Deploying"
+  },
+  {
+   "id": "custom-domains",
+   "name": "Custom domains",
+   "group": "Domains and traffic"
+  },
+  {
+   "id": "automatic-https-certificates",
+   "name": "Automatic HTTPS certificates",
+   "group": "Domains and traffic"
+  },
+  {
+   "id": "environment-variables",
+   "name": "Environment variables",
+   "group": "Deploying"
+  },
+  {
+   "id": "deployment-rollbacks",
+   "name": "Deployment rollbacks",
+   "group": "Deploying"
+  },
+  {
+   "id": "separate-environments",
+   "name": "Separate environments",
+   "group": "Deploying"
+  },
+  {
+   "id": "cdn-delivery",
+   "name": "CDN delivery",
+   "group": "Domains and traffic"
+  },
+  {
+   "id": "redirect-or-header-rules",
+   "name": "Redirect or header rules",
+   "group": "Domains and traffic"
+  },
+  {
+   "id": "password-protected-sites",
+   "name": "Password-protected sites",
+   "group": "Access and security"
+  },
+  {
+   "id": "managed-databases",
+   "name": "Managed databases",
+   "group": "Data and jobs"
+  },
+  {
+   "id": "database-backups",
+   "name": "Database backups",
+   "group": "Data and jobs"
+  },
+  {
+   "id": "scheduled-jobs",
+   "name": "Scheduled jobs",
+   "group": "Data and jobs"
+  },
+  {
+   "id": "application-logs",
+   "name": "Application logs",
+   "group": "Monitoring"
+  },
+  {
+   "id": "resource-metrics",
+   "name": "Resource metrics",
+   "group": "Monitoring"
+  },
+  {
+   "id": "spending-controls",
+   "name": "Spending controls",
+   "group": "Monitoring"
+  },
+  {
+   "id": "web-analytics",
+   "name": "Web analytics",
+   "group": "Monitoring"
+  },
+  {
+   "id": "error-tracing",
+   "name": "Error tracing",
+   "group": "Monitoring"
+  },
+  {
+   "id": "alert-notifications",
+   "name": "Alert notifications",
+   "group": "Monitoring"
+  },
+  {
+   "id": "firewall-rules",
+   "name": "Firewall rules",
+   "group": "Access and security"
+  },
+  {
+   "id": "team-roles",
+   "name": "Team roles",
+   "group": "Access and security"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command-line interface",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "web-dashboard",
+   "name": "Web dashboard",
+   "group": "Hosting and servers"
+  },
+  {
+   "id": "public-api",
+   "name": "Public API",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "dockerfile-builds",
+   "name": "Dockerfile builds",
+   "group": "Builds and runtime"
+  },
+  {
+   "id": "builds-without-a-dockerfile",
+   "name": "Builds without a Dockerfile",
+   "group": "Builds and runtime"
+  },
+  {
+   "id": "long-running-servers-in-many-languages",
+   "name": "Long-running servers in many languages",
+   "group": "Builds and runtime"
+  },
+  {
+   "id": "prebuilt-image-deploys",
+   "name": "Prebuilt image deploys",
+   "group": "Deploying"
+  },
+  {
+   "id": "docker-compose-support",
+   "name": "Docker Compose support",
+   "group": "Builds and runtime"
+  },
+  {
+   "id": "upload-deploys",
+   "name": "Upload deploys",
+   "group": "Deploying"
+  },
+  {
+   "id": "zero-downtime-deploys",
+   "name": "Zero-downtime deploys",
+   "group": "Deploying"
+  },
+  {
+   "id": "health-checks",
+   "name": "Health checks",
+   "group": "Monitoring"
+  },
+  {
+   "id": "app-scaling",
+   "name": "App scaling",
+   "group": "Builds and runtime"
+  },
+  {
+   "id": "persistent-storage-volumes",
+   "name": "Persistent storage volumes",
+   "group": "Data and jobs"
+  },
+  {
+   "id": "object-storage",
+   "name": "Object storage",
+   "group": "Data and jobs"
+  },
+  {
+   "id": "database-management-tools",
+   "name": "Database management tools",
+   "group": "Data and jobs"
+  },
+  {
+   "id": "one-click-app-templates",
+   "name": "One-click app templates",
+   "group": "Deploying"
+  },
+  {
+   "id": "multiple-servers",
+   "name": "Multiple servers",
+   "group": "Hosting and servers"
+  },
+  {
+   "id": "cloud-infrastructure-provisioning",
+   "name": "Cloud infrastructure provisioning",
+   "group": "Hosting and servers"
+  },
+  {
+   "id": "kubernetes-support",
+   "name": "Kubernetes support",
+   "group": "Hosting and servers"
+  },
+  {
+   "id": "apps-survive-platform-removal",
+   "name": "Apps survive platform removal",
+   "group": "Hosting and servers"
+  },
+  {
+   "id": "built-in-reverse-proxy",
+   "name": "Built-in reverse proxy",
+   "group": "Domains and traffic"
+  },
+  {
+   "id": "private-app-networking",
+   "name": "Private app networking",
+   "group": "Domains and traffic"
+  },
+  {
+   "id": "cpu-or-memory-limits",
+   "name": "CPU or memory limits",
+   "group": "Builds and runtime"
+  },
+  {
+   "id": "web-terminal",
+   "name": "Web terminal",
+   "group": "Monitoring"
+  },
+  {
+   "id": "ai-agent-access",
+   "name": "AI agent access",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "built-in-ai-tools",
+   "name": "Built-in AI tools",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "code-sandboxes",
+   "name": "Code sandboxes",
+   "group": "Automation and AI"
+  },
+  {
+   "id": "advanced-sign-in-options",
+   "name": "Advanced sign-in options",
+   "group": "Access and security"
+  },
+  {
+   "id": "audit-logs",
+   "name": "Audit logs",
+   "group": "Access and security"
+  },
+  {
+   "id": "security-hardening-tools",
+   "name": "Security hardening tools",
+   "group": "Access and security"
+  },
+  {
+   "id": "end-user-authentication",
+   "name": "End-user authentication",
+   "group": "Access and security"
+  },
+  {
+   "id": "email-sending",
+   "name": "Email sending",
+   "group": "Data and jobs"
+  },
+  {
+   "id": "custom-branding",
+   "name": "Custom branding",
+   "group": "Access and security"
+  }
+ ],
+ "answers": {
+  "coollabsio/coolify": {
+   "deploys-on-git-push": {
+    "value": "yes",
+    "quote": "via Railpack, Dockerfile or Compose, with auto-deploy, PR previews, webhooks",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "preview-deployments": {
+    "value": "yes",
+    "quote": "with auto-deploy, PR previews, webhooks, rolling updates & rollbacks",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "managed-cloud-version": {
+    "value": "yes",
+    "quote": "with an optional managed service, [Coolify Cloud]",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "open-source, self-hostable platform for deploying **any application, database, or service** on your own servers",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "custom-domains": {
+    "value": "yes",
+    "quote": "Domains: custom domains with automatic HTTPS",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "automatic-https-certificates": {
+    "value": "yes",
+    "quote": "Reverse proxy with automatic HTTPS, custom domains & isolated Docker networks",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "Scheduled backups & tasks, environment variables & secrets, notifications",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "deployment-rollbacks": {
+    "value": "yes",
+    "quote": "webhooks, rolling updates & rollbacks",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "managed-databases": {
+    "value": "yes",
+    "quote": "Deploy Postgres, MongoDB, Redis & more, plus 360+ one-click services",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "database-backups": {
+    "value": "yes",
+    "quote": "Scheduled backups & tasks, environment variables & secrets",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "scheduled-jobs": {
+    "value": "yes",
+    "quote": "Scheduled backups & tasks",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "application-logs": {
+    "value": "yes",
+    "quote": "Real-time metrics, logs, web terminal & health checks",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "resource-metrics": {
+    "value": "yes",
+    "quote": "Server metrics: real-time CPU and memory monitoring",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "alert-notifications": {
+    "value": "yes",
+    "quote": "Notifications: alerts via Discord, Telegram, Slack, and more",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "team-roles": {
+    "value": "yes",
+    "quote": "Teams with access control, plus a REST API, CLI & MCP server",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Teams with access control, plus a REST API, CLI & MCP server",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Dashboard: projects and servers at a glance",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "plus a REST API, CLI & MCP server",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "dockerfile-builds": {
+    "value": "yes",
+    "quote": "via Railpack, Dockerfile or Compose",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "builds-without-a-dockerfile": {
+    "value": "yes",
+    "quote": "via Railpack, Dockerfile or Compose",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "prebuilt-image-deploys": {
+    "value": "yes",
+    "quote": "Any stack from GitHub, GitLab, Bitbucket, Gitea or a Docker image",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "docker-compose-support": {
+    "value": "yes",
+    "quote": "via Railpack, Dockerfile or Compose",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "zero-downtime-deploys": {
+    "value": "yes",
+    "quote": "webhooks, rolling updates & rollbacks",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "health-checks": {
+    "value": "yes",
+    "quote": "Real-time metrics, logs, web terminal & health checks",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "one-click-app-templates": {
+    "value": "yes",
+    "quote": "plus 360+ one-click services",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "multiple-servers": {
+    "value": "yes",
+    "quote": "Manage unlimited servers over SSH",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "cloud-infrastructure-provisioning": {
+    "value": "yes",
+    "quote": "or provision new ones from hosting providers",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "apps-survive-platform-removal": {
+    "value": "yes",
+    "quote": "If you stop using Coolify, your running resources continue to work and remain manageable.",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "built-in-reverse-proxy": {
+    "value": "yes",
+    "quote": "Reverse proxy with automatic HTTPS, custom domains & isolated Docker networks",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "private-app-networking": {
+    "value": "yes",
+    "quote": "custom domains & isolated Docker networks",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "web-terminal": {
+    "value": "yes",
+    "quote": "Real-time metrics, logs, web terminal & health checks",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   },
+   "ai-agent-access": {
+    "value": "yes",
+    "quote": "plus a REST API, CLI & MCP server",
+    "source": "https://github.com/coollabsio/coolify/blob/28de2d2097845284b28138e28c0683b8d73a10cb/README.md"
+   }
+  },
+  "Dokploy/dokploy": {
+   "deploys-on-git-push": {
+    "value": "yes",
+    "quote": "a Docker image, or a drag-and-drop upload, with automatic deploys on push.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "preview-deployments": {
+    "value": "yes",
+    "quote": "Get an isolated preview deployment for every GitHub pull request.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "static-site-hosting": {
+    "value": "yes",
+    "quote": "Heroku or Paketo Buildpacks, a Dockerfile, or as a static site.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "managed-cloud-version": {
+    "value": "yes",
+    "quote": "Want to skip the installation process? [Try the Dokploy Cloud]",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Self-host Dokploy on your VPS.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "custom-domains": {
+    "value": "yes",
+    "quote": "Route traffic with Traefik, with automatic Let's Encrypt certificates, custom certificates",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "automatic-https-certificates": {
+    "value": "yes",
+    "quote": "with automatic Let's Encrypt certificates, custom certificates",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "Shared project and environment variables encrypted at rest",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "deployment-rollbacks": {
+    "value": "yes",
+    "quote": "Roll back an application to a previous deployment in one click.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "separate-environments": {
+    "value": "yes",
+    "quote": "Organize services into projects with separate environments (production, staging, etc.)",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "redirect-or-header-rules": {
+    "value": "yes",
+    "quote": "custom certificates, redirects, basic auth, and middlewares.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "password-protected-sites": {
+    "value": "yes",
+    "quote": "custom certificates, redirects, basic auth, and middlewares.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "managed-databases": {
+    "value": "yes",
+    "quote": "Create and manage databases with support for PostgreSQL, MySQL, MariaDB, MongoDB, Redis, and libSQL.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "database-backups": {
+    "value": "yes",
+    "quote": "Schedule backups of databases, Docker volumes, and Dokploy itself to S3-compatible destinations",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "scheduled-jobs": {
+    "value": "yes",
+    "quote": "Run cron jobs inside your applications, compose services, or directly on your servers.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "application-logs": {
+    "value": "yes",
+    "quote": "Ship container logs and host/container metrics to Grafana",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "resource-metrics": {
+    "value": "yes",
+    "quote": "Monitor CPU, memory, storage, and network usage for every resource",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "alert-notifications": {
+    "value": "yes",
+    "quote": "Get notified about deployments, backups, and server events via Slack, Discord, Telegram, Email",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "team-roles": {
+    "value": "yes",
+    "quote": "Invite your team to organizations with owner, admin, and member roles",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Manage everything from the [CLI] , the REST API",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Manage DNS records in Cloudflare, Route 53, OVH, Porkbun, and Infomaniak from the dashboard.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "the REST API (with OpenAPI docs and API keys)",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "dockerfile-builds": {
+    "value": "yes",
+    "quote": "Heroku or Paketo Buildpacks, a Dockerfile, or as a static site.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "builds-without-a-dockerfile": {
+    "value": "yes",
+    "quote": "using Nixpacks, Railpack, Heroku or Paketo Buildpacks",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "long-running-servers-in-many-languages": {
+    "value": "yes",
+    "quote": "Deploy any type of application (Node.js, PHP, Python, Go, Ruby, etc.)",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "prebuilt-image-deploys": {
+    "value": "yes",
+    "quote": "any Git repository, a Docker image, or a drag-and-drop upload",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "docker-compose-support": {
+    "value": "yes",
+    "quote": "Native support for Docker Compose and Docker Swarm stacks",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "upload-deploys": {
+    "value": "yes",
+    "quote": "a Docker image, or a drag-and-drop upload",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "app-scaling": {
+    "value": "yes",
+    "quote": "Scale applications across multiple nodes using Docker Swarm",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "persistent-storage-volumes": {
+    "value": "yes",
+    "quote": "Manage mounts, published ports, and custom Docker networks for every service.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "one-click-app-templates": {
+    "value": "yes",
+    "quote": "Deploy open-source templates (Plausible, Pocketbase, Calcom, etc.) with a single click",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "multiple-servers": {
+    "value": "yes",
+    "quote": "Deploy to remote servers, offload builds to dedicated build servers, move services between servers",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "built-in-reverse-proxy": {
+    "value": "yes",
+    "quote": "Route traffic with Traefik",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "private-app-networking": {
+    "value": "yes",
+    "quote": "custom Docker networks for every service.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "web-terminal": {
+    "value": "yes",
+    "quote": "browse their files, and open a web terminal into any container.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "ai-agent-access": {
+    "value": "yes",
+    "quote": "Let agents like Claude, Cursor, or Codex deploy and operate your infrastructure",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "built-in-ai-tools": {
+    "value": "yes",
+    "quote": "Describe what you want to run and get a ready-to-deploy setup, or let AI analyze your logs",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "code-sandboxes": {
+    "value": "yes",
+    "quote": "Launch ephemeral, isolated containers on demand through the API.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "advanced-sign-in-options": {
+    "value": "yes",
+    "quote": "Secure accounts with 2FA and passkeys, plus SSO (OIDC/SAML)",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "audit-logs": {
+    "value": "yes",
+    "quote": "Track every action in your organization and brand Dokploy as your own",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "security-hardening-tools": {
+    "value": "yes",
+    "quote": "harden them with Fail2ban and SSH settings.",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   },
+   "custom-branding": {
+    "value": "yes",
+    "quote": "brand Dokploy as your own (Enterprise).",
+    "source": "https://github.com/Dokploy/dokploy/blob/a03cbae69e5c3d4f856866232214682a65a183b4/README.md"
+   }
+  },
+  "dokku/dokku": {
+   "self-hosting": {
+    "value": "yes",
+    "quote": "A fresh VM running any of the following operating systems",
+    "source": "https://github.com/dokku/dokku/blob/37f662c0cbb3e66c2812cb92beff64fc7a558955/README.md"
+   },
+   "custom-domains": {
+    "value": "yes",
+    "quote": "configure your server domain (via `dokku domains:set-global`)",
+    "source": "https://github.com/dokku/dokku/blob/37f662c0cbb3e66c2812cb92beff64fc7a558955/README.md"
+   }
+  },
+  "caprover/caprover": {
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "CLI for automation and scripting",
+    "source": "https://github.com/caprover/caprover/blob/9cf1091030ff59ffd163cd64306353367386a3eb/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Web GUI for ease of access and convenience",
+    "source": "https://github.com/caprover/caprover/blob/9cf1091030ff59ffd163cd64306353367386a3eb/README.md"
+   },
+   "apps-survive-platform-removal": {
+    "value": "yes",
+    "quote": "No lock-in! Remove CapRover and your apps keep working!",
+    "source": "https://github.com/caprover/caprover/blob/9cf1091030ff59ffd163cd64306353367386a3eb/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "how much server/docker/linux knowledge is required to set up a CapRover server",
+    "source": "https://github.com/caprover/caprover/blob/9cf1091030ff59ffd163cd64306353367386a3eb/README.md"
+   },
+   "automatic-https-certificates": {
+    "value": "yes",
+    "quote": "Let's Encrypt under the hood for free SSL (HTTPS)",
+    "source": "https://github.com/caprover/caprover/blob/9cf1091030ff59ffd163cd64306353367386a3eb/README.md"
+   },
+   "built-in-reverse-proxy": {
+    "value": "yes",
+    "quote": "Nginx (fully customizable template) under the hood for load-balancing",
+    "source": "https://github.com/caprover/caprover/blob/9cf1091030ff59ffd163cd64306353367386a3eb/README.md"
+   },
+   "multiple-servers": {
+    "value": "yes",
+    "quote": "Docker Swarm under the hood for containerization and clustering",
+    "source": "https://github.com/caprover/caprover/blob/9cf1091030ff59ffd163cd64306353367386a3eb/README.md"
+   },
+   "managed-databases": {
+    "value": "yes",
+    "quote": "likes installing MariaDB, MySQL, MongoDB and etc on their server by selecting from a dropdown",
+    "source": "https://github.com/caprover/caprover/blob/9cf1091030ff59ffd163cd64306353367386a3eb/README.md"
+   },
+   "one-click-app-templates": {
+    "value": "yes",
+    "quote": "by selecting from a dropdown and clicking on install!",
+    "source": "https://github.com/caprover/caprover/blob/9cf1091030ff59ffd163cd64306353367386a3eb/README.md"
+   },
+   "long-running-servers-in-many-languages": {
+    "value": "yes",
+    "quote": "webserver package for your NodeJS, Python, PHP, Ruby, Go applications.",
+    "source": "https://github.com/caprover/caprover/blob/9cf1091030ff59ffd163cd64306353367386a3eb/README.md"
+   }
+  },
+  "kubero-dev/kubero": {
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Kubero [pronounced: Kube Hero] is a self-hosted PaaS",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "kubernetes-support": {
+    "value": "yes",
+    "quote": "allows any developer to deploy their application on Kubernetes without specialized knowledge",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "prebuilt-image-deploys": {
+    "value": "yes",
+    "quote": "It is possible to run apps based on existing containers or from source code.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "one-click-app-templates": {
+    "value": "yes",
+    "quote": "Deploy popular applications like WordPress and Grafana with ready-to-use [templates]",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "separate-environments": {
+    "value": "yes",
+    "quote": "Create unlimited pipelines with up to 4 separate staging environments",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "preview-deployments": {
+    "value": "yes",
+    "quote": "Automatically build, start, and clean up review apps when opening or closing pull requests.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "deploys-on-git-push": {
+    "value": "yes",
+    "quote": "Trigger app redeployments on pushes to branches or tags.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "managed-databases": {
+    "value": "yes",
+    "quote": "Seamlessly deploy add-ons such as PostgreSQL and Redis alongside your applications.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "**API & CLI** Integrate seamlessly with existing tools and CI/CD workflows.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Download and unpack the Kubero CLI",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "resource-metrics": {
+    "value": "yes",
+    "quote": "Access integrated metrics to monitor application health.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "alert-notifications": {
+    "value": "yes",
+    "quote": "Get build and deployment updates via Discord, Slack, or Webhooks.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "security-hardening-tools": {
+    "value": "yes",
+    "quote": "Perform scheduled or triggered scans for running applications.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "application-logs": {
+    "value": "yes",
+    "quote": "View logs directly from the web UI for easy monitoring.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "View logs directly from the web UI for easy monitoring.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "web-terminal": {
+    "value": "yes",
+    "quote": "Use the built-in container web console for direct access.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "scheduled-jobs": {
+    "value": "yes",
+    "quote": "Easily create and manage cronjobs.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "advanced-sign-in-options": {
+    "value": "yes",
+    "quote": "Authenticate securely with GitHub and OAuth2.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "password-protected-sites": {
+    "value": "yes",
+    "quote": "Configure Basic Auth for your applications with ease.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "custom-domains": {
+    "value": "yes",
+    "quote": "make it accessible via the configured domain.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "cloud-infrastructure-provisioning": {
+    "value": "yes",
+    "quote": "create one with the kubero install on one of the following providers",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "builds-without-a-dockerfile": {
+    "value": "yes",
+    "quote": "Kubero starts now building your app. Once the build is complete",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   },
+   "long-running-servers-in-many-languages": {
+    "value": "yes",
+    "quote": "Basically *everything* that can be packaged in a single container can be deployed by Kubero.",
+    "source": "https://github.com/kubero-dev/kubero/blob/11c5abf6bdb8d6147a63539d03f57a9b063ab55b/README.md"
+   }
+  },
+  "gotempsh/temps": {
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Temps is one self-hosted binary that deploys your apps",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "managed-cloud-version": {
+    "value": "yes",
+    "quote": "Rather not run a server? [Temps Cloud]",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "deploys-on-git-push": {
+    "value": "yes",
+    "quote": "Git push to deploy",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "preview-deployments": {
+    "value": "yes",
+    "quote": "Preview URLs and zero-downtime rollouts for any language",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "zero-downtime-deploys": {
+    "value": "yes",
+    "quote": "Preview URLs and zero-downtime rollouts for any language",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "dockerfile-builds": {
+    "value": "yes",
+    "quote": "auto-detected or from your Dockerfile or Docker Compose file.",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "builds-without-a-dockerfile": {
+    "value": "yes",
+    "quote": "for any language, auto-detected or from your Dockerfile",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "docker-compose-support": {
+    "value": "yes",
+    "quote": "auto-detected or from your Dockerfile or Docker Compose file.",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "managed-databases": {
+    "value": "yes",
+    "quote": "PostgreSQL, Redis, MongoDB, MariaDB and S3-compatible storage, with backups.",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "database-backups": {
+    "value": "yes",
+    "quote": "PostgreSQL, Redis, MongoDB, MariaDB and S3-compatible storage, with backups.",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "object-storage": {
+    "value": "yes",
+    "quote": "MariaDB and S3-compatible storage, with backups.",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "custom-domains": {
+    "value": "yes",
+    "quote": "Custom and wildcard domains with automatic Let's Encrypt certificates.",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "automatic-https-certificates": {
+    "value": "yes",
+    "quote": "Custom and wildcard domains with automatic Let's Encrypt certificates.",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "web-analytics": {
+    "value": "yes",
+    "quote": "Visitors, pages, sources, funnels and web performance, collected by your own server.",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "error-tracing": {
+    "value": "yes",
+    "quote": "Sentry-compatible: point your existing Sentry SDK at Temps",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "application-logs": {
+    "value": "yes",
+    "quote": "Container and request logs from every service in one searchable view",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "health-checks": {
+    "value": "yes",
+    "quote": "Health checks, status pages and alert rules.",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "alert-notifications": {
+    "value": "yes",
+    "quote": "Health checks, status pages and alert rules.",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "email-sending": {
+    "value": "yes",
+    "quote": "Send through SMTP or SES with DKIM, and see every message",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "code-sandboxes": {
+    "value": "yes",
+    "quote": "Isolated Docker or Firecracker sandboxes for running code",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "built-in-ai-tools": {
+    "value": "yes",
+    "quote": "Ask about a project and get answers from its own errors, logs and traces.",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "imports-from-other-platforms": {
+    "value": "yes",
+    "quote": "Bring apps, databases with their data, domains and environment variables from Kubernetes, Coolify, Dokploy",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "databases with their data, domains and environment variables from Kubernetes",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "ai-agent-access": {
+    "value": "yes",
+    "quote": "Temps ships skills that teach coding agents",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "run every console operation through the CLI.",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "prints your console URL and admin password.",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   },
+   "multiple-servers": {
+    "value": "yes",
+    "quote": "platforms and CPU architectures, worker and builder nodes, upgrades, backups",
+    "source": "https://github.com/gotempsh/temps/blob/79370514a73e2750b0dde464e5740922740ec2f2/README.md"
+   }
+  },
+  "rodyherrera/Quantum": {
+   "deploys-on-git-push": {
+    "value": "yes",
+    "quote": "Every push to the branch redeploys.",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Quantum is a self-hosted PaaS.",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "Repositories, template installs and compose services each have their own variables.",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "managed-databases": {
+    "value": "yes",
+    "quote": "**A database.** Postgres, MySQL, MariaDB, MongoDB or Redis, with backups and restore",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "database-backups": {
+    "value": "yes",
+    "quote": "with backups and restore from the dashboard.",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "application-logs": {
+    "value": "yes",
+    "quote": "Repositories and stacks have **Logs**, a **Shell** into the container",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "resource-metrics": {
+    "value": "yes",
+    "quote": "then its CPU, memory and network over the last 15 minutes, hour, 6 hours or 24 hours",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "alert-notifications": {
+    "value": "yes",
+    "quote": "Password resets and alert emails.",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "team-roles": {
+    "value": "yes",
+    "quote": "members are owners, admins, members or viewers.",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "From one dashboard you deploy GitHub repositories, databases,",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "dockerfile-builds": {
+    "value": "yes",
+    "quote": "builds and runs it: a Dockerfile in the repo, a prebuilt image",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "builds-without-a-dockerfile": {
+    "value": "yes",
+    "quote": "or your own install, build and start commands.",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "prebuilt-image-deploys": {
+    "value": "yes",
+    "quote": "a Dockerfile in the repo, a prebuilt image, or your own install",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "docker-compose-support": {
+    "value": "yes",
+    "quote": "**Deploy a stack**, under the arrow next to **New application**, takes a compose",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "zero-downtime-deploys": {
+    "value": "yes",
+    "quote": "A redeploy of a repository never takes the app down.",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "health-checks": {
+    "value": "yes",
+    "quote": "only takes the traffic once it answers on its port, or on a **Health check** path",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "persistent-storage-volumes": {
+    "value": "yes",
+    "quote": "Databases and templates persist on volumes by default.",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "one-click-app-templates": {
+    "value": "yes",
+    "quote": "**A template.** One click on anything in the catalogue: n8n, Directus, WordPress",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "built-in-reverse-proxy": {
+    "value": "yes",
+    "quote": "Each app sits behind a small proxy that holds its published port and its internal hostname",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "private-app-networking": {
+    "value": "yes",
+    "quote": "Every container Quantum runs also joins a network shared by the organization.",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   },
+   "web-terminal": {
+    "value": "yes",
+    "quote": "Repositories and stacks have **Logs**, a **Shell** into the container",
+    "source": "https://github.com/rodyherrera/Quantum/blob/425cf586fcec65117ddaea7ff00518c75adea790/README.md"
+   }
+  },
+  "biersoeckli/QuickStack": {
+   "frontend-framework-presets": {
+    "value": "yes",
+    "quote": "Deploy Next.js, React, Angular, Nuxt, Astro, and SvelteKit with preconfigured build commands",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Free, open-source, self-hosted PaaS alternative to Vercel, Netlify, Railway and Heroku.",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "custom-domains": {
+    "value": "yes",
+    "quote": "add unlimited custom domains with automatic Let's Encrypt SSL.",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "automatic-https-certificates": {
+    "value": "yes",
+    "quote": "add unlimited custom domains with automatic Let's Encrypt SSL.",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "configure health checks, environment variables, Dockerfile build arguments, and file mounts.",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "deployment-rollbacks": {
+    "value": "yes",
+    "quote": "roll back to a previous version in one click.",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "managed-databases": {
+    "value": "yes",
+    "quote": "Launch popular apps, PostgreSQL, MySQL, MariaDB, MongoDB, and Redis in seconds.",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "database-backups": {
+    "value": "yes",
+    "quote": "Schedule volume backups to S3-compatible storage, optionally run them before deployments, and create native database dumps.",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "application-logs": {
+    "value": "yes",
+    "quote": "Stream logs and monitor CPU, RAM, storage, and health in real time.",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "resource-metrics": {
+    "value": "yes",
+    "quote": "monitor CPU, RAM, storage, and health in real time.",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "team-roles": {
+    "value": "yes",
+    "quote": "Control project and app access with user groups, roles, OIDC SSO, 2FA",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "on your own VPS, Bare Metal or any other infrastructure through a clean web interface.",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "Deploy via webhook or REST API",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "dockerfile-builds": {
+    "value": "yes",
+    "quote": "using Railpack, guided framework builds, or your own Dockerfile.",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "builds-without-a-dockerfile": {
+    "value": "yes",
+    "quote": "Deploy from public or private Git repos and registries using Railpack",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "prebuilt-image-deploys": {
+    "value": "yes",
+    "quote": "Deploy from public or private Git repos and registries",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "health-checks": {
+    "value": "yes",
+    "quote": "configure health checks, environment variables",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "app-scaling": {
+    "value": "yes",
+    "quote": "Scale replicas, set CPU and memory resources",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "persistent-storage-volumes": {
+    "value": "yes",
+    "quote": "Add nodes and keep persistent data on replicated Longhorn volumes.",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "one-click-app-templates": {
+    "value": "yes",
+    "quote": "**One-click apps and databases:** Launch popular apps",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "multiple-servers": {
+    "value": "yes",
+    "quote": "**Multi-server support:** Add nodes and keep persistent data on replicated Longhorn volumes.",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "kubernetes-support": {
+    "value": "yes",
+    "quote": "QuickStack installs and manages [K3s] , a lightweight Kubernetes distribution",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "private-app-networking": {
+    "value": "yes",
+    "quote": "Isolate apps by default",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "cpu-or-memory-limits": {
+    "value": "yes",
+    "quote": "Scale replicas, set CPU and memory resources",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "advanced-sign-in-options": {
+    "value": "yes",
+    "quote": "user groups, roles, OIDC SSO, 2FA, and expiring API keys.",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md"
+   },
+   "ai-agent-access": {
+    "value": "partial",
+    "quote": "**MCP integration (canary):** Expose read-only or read-write Model Context Protocol access",
+    "source": "https://github.com/biersoeckli/QuickStack/blob/2ef38efa0c5f7bd2d8d6e8a184de4c6bb7380c46/README.md",
+    "second_check": true
+   }
+  },
+  "elitan/frost": {
+   "deploys-on-git-push": {
+    "value": "yes",
+    "quote": "Git push deploy workflow.",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "preview-deployments": {
+    "value": "yes",
+    "quote": "PR preview environments",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Your apps run on your server.",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "custom-domains": {
+    "value": "yes",
+    "quote": "Custom domains and redirects",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "automatic-https-certificates": {
+    "value": "yes",
+    "quote": "Automatic SSL (Let's Encrypt)",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "container for related services with shared env vars",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "deployment-rollbacks": {
+    "value": "yes",
+    "quote": "Zero-downtime deploys and instant rollbacks",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "redirect-or-header-rules": {
+    "value": "yes",
+    "quote": "custom domain attached to a service (proxy or redirect)",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "managed-databases": {
+    "value": "yes",
+    "quote": "idle services and Postgres databases sleep and wake on the next request or connection",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "database-backups": {
+    "value": "yes",
+    "quote": "If a Postgres backup S3 destination is enabled",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "application-logs": {
+    "value": "yes",
+    "quote": "immutable deploy record with logs and status",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "REST API",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "prebuilt-image-deploys": {
+    "value": "yes",
+    "quote": "deployable unit from repo or prebuilt image",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "zero-downtime-deploys": {
+    "value": "yes",
+    "quote": "Zero-downtime deploys and instant rollbacks",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "health-checks": {
+    "value": "yes",
+    "quote": "Health checks, resource limits, persistent volumes",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "persistent-storage-volumes": {
+    "value": "yes",
+    "quote": "Health checks, resource limits, persistent volumes",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "object-storage": {
+    "value": "yes",
+    "quote": "Managed object storage with S3-compatible buckets and access keys",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "private-app-networking": {
+    "value": "yes",
+    "quote": "Services in one project share a Docker network. Use service name as hostname.",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   },
+   "cpu-or-memory-limits": {
+    "value": "yes",
+    "quote": "Health checks, resource limits, persistent volumes",
+    "source": "https://github.com/elitan/frost/blob/1ecd05537748f88166562105719631b69fc12758/README.md"
+   }
+  },
+  "stormkit-io/stormkit-io": {
+   "deploys-on-git-push": {
+    "value": "yes",
+    "quote": "git push to deploy, a preview URL",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "preview-deployments": {
+    "value": "yes",
+    "quote": "a preview URL per branch",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "serverless-functions": {
+    "value": "yes",
+    "quote": "[serverless API routes and SSR]",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "managed-cloud-version": {
+    "value": "yes",
+    "quote": "[**Stormkit Cloud**] is the managed option",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "**Self-hosted** runs on your own infrastructure",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "custom-domains": {
+    "value": "yes",
+    "quote": "custom domains with automatic TLS",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "automatic-https-certificates": {
+    "value": "yes",
+    "quote": "custom domains with automatic TLS",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "separate-environments": {
+    "value": "yes",
+    "quote": "[environments] with their own config",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "redirect-or-header-rules": {
+    "value": "yes",
+    "quote": "[redirects and rewrites] , [custom headers]",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "managed-databases": {
+    "value": "yes",
+    "quote": "[PostgreSQL] attached to an environment, with migrations run on deploy",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "scheduled-jobs": {
+    "value": "yes",
+    "quote": "[Periodic triggers] , without a separate cron box",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "application-logs": {
+    "value": "yes",
+    "quote": "deploy, publish and read the logs when",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "web-analytics": {
+    "value": "yes",
+    "quote": "[Server-side analytics] that do not depend on client-side tracking",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "team-roles": {
+    "value": "yes",
+    "quote": "[teams and roles]",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "without you opening the dashboard",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "public-api": {
+    "value": "yes",
+    "quote": "Git push, UI, zip upload or API",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "long-running-servers-in-many-languages": {
+    "value": "yes",
+    "quote": "A [start command] runs a long-lived server in any language",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "upload-deploys": {
+    "value": "yes",
+    "quote": "Git push, UI, zip upload or API",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "persistent-storage-volumes": {
+    "value": "yes",
+    "quote": "| **Also** | [Volumes]",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "ai-agent-access": {
+    "value": "yes",
+    "quote": "Stormkit exposes the whole platform over [MCP]",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "end-user-authentication": {
+    "value": "yes",
+    "quote": "[Stormkit Auth] for your end users — email and password, magic links",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   },
+   "email-sending": {
+    "value": "yes",
+    "quote": "A [transactional mailer] wired to your SMTP provider",
+    "source": "https://github.com/stormkit-io/stormkit-io/blob/abc43db15b9912b354c7bd67a66351e5bdfd954d/README.md"
+   }
+  },
+  "ptah-sh/ptah-server": {
+   "self-hosting": {
+    "value": "yes",
+    "quote": "self-hosting deployment platform - alternative to Heroku/Vercel",
+    "source": "https://github.com/ptah-sh/ptah-server/blob/02cef3f7ece55a381c51c2a69aad76662b464d31/README.md"
+   },
+   "managed-databases": {
+    "value": "yes",
+    "quote": "Setting up stateful services (PostgreSQL, MongoDB, MySQL and others).",
+    "source": "https://github.com/ptah-sh/ptah-server/blob/02cef3f7ece55a381c51c2a69aad76662b464d31/README.md"
+   },
+   "database-backups": {
+    "value": "yes",
+    "quote": "Managing automated backups for critical data.",
+    "source": "https://github.com/ptah-sh/ptah-server/blob/02cef3f7ece55a381c51c2a69aad76662b464d31/README.md"
+   },
+   "app-scaling": {
+    "value": "yes",
+    "quote": "Scaling stateless services to an infinite number of nodes",
+    "source": "https://github.com/ptah-sh/ptah-server/blob/02cef3f7ece55a381c51c2a69aad76662b464d31/README.md"
+   },
+   "multiple-servers": {
+    "value": "yes",
+    "quote": "Scaling stateless services to an infinite number of nodes (servers",
+    "source": "https://github.com/ptah-sh/ptah-server/blob/02cef3f7ece55a381c51c2a69aad76662b464d31/README.md"
+   },
+   "automatic-https-certificates": {
+    "value": "yes",
+    "quote": "SSL auto-provisioning via Caddy Server",
+    "source": "https://github.com/ptah-sh/ptah-server/blob/02cef3f7ece55a381c51c2a69aad76662b464d31/README.md"
+   },
+   "built-in-reverse-proxy": {
+    "value": "yes",
+    "quote": "Load balancing of an incoming traffic and SSL auto-provisioning via Caddy Server.",
+    "source": "https://github.com/ptah-sh/ptah-server/blob/02cef3f7ece55a381c51c2a69aad76662b464d31/README.md"
+   },
+   "resource-metrics": {
+    "value": "yes",
+    "quote": "running the Caddy Server and providing metrics to the Ptah.sh Server",
+    "source": "https://github.com/ptah-sh/ptah-server/blob/02cef3f7ece55a381c51c2a69aad76662b464d31/README.md"
+   },
+   "one-click-app-templates": {
+    "value": "yes",
+    "quote": "containing the documentation, 1-Click Apps templates",
+    "source": "https://github.com/ptah-sh/ptah-server/blob/02cef3f7ece55a381c51c2a69aad76662b464d31/README.md"
+   },
+   "kubernetes-support": {
+    "value": "no",
+    "quote": "decision to move away from Docker Swarm and to use Kubernetes",
+    "source": "https://github.com/ptah-sh/ptah-server/blob/02cef3f7ece55a381c51c2a69aad76662b464d31/README.md",
+    "second_check": true
+   }
+  },
+  "forkrail/forkrail": {
+   "deploys-on-git-push": {
+    "value": "yes",
+    "quote": "Every push builds in your own account.",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "preview-deployments": {
+    "value": "yes",
+    "quote": "Every branch gets its own preview URL",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "frontend-framework-presets": {
+    "value": "yes",
+    "quote": "SvelteKit, Astro, Nuxt, TanStack Start, React Router, Remix, Vite and static sites.",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "static-site-hosting": {
+    "value": "yes",
+    "quote": "Remix, Vite and static sites.",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "serverless-functions": {
+    "value": "yes",
+    "quote": "Functions** are your app, packaged as AWS Lambda functions.",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "alternative that runs in your own AWS account",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "imports-from-other-platforms": {
+    "value": "yes",
+    "quote": "Projects that already run on Vercel move over as they are",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "custom-domains": {
+    "value": "yes",
+    "quote": "Add a domain and its certificate is issued and renewed for you.",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "automatic-https-certificates": {
+    "value": "yes",
+    "quote": "Add a domain and its certificate is issued and renewed for you.",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "encrypted environment variables per environment and branch",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "deployment-rollbacks": {
+    "value": "yes",
+    "quote": "Promote any of them, or roll production back, in about five seconds.",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "separate-environments": {
+    "value": "yes",
+    "quote": "encrypted environment variables per environment and branch",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "redirect-or-header-rules": {
+    "value": "yes",
+    "quote": "Redirects, wildcards and per-branch domains.",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "password-protected-sites": {
+    "value": "yes",
+    "quote": "password-protected previews",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "scheduled-jobs": {
+    "value": "yes",
+    "quote": "Cron jobs from `vercel.json`",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "application-logs": {
+    "value": "yes",
+    "quote": "Every request with everything your app printed for it.",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "resource-metrics": {
+    "value": "yes",
+    "quote": "Errors, durations and cold starts per route",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "spending-controls": {
+    "value": "yes",
+    "quote": "One monthly budget for the team and one per project.",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "web-analytics": {
+    "value": "yes",
+    "quote": "Cookieless page views and custom events.",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "alert-notifications": {
+    "value": "yes",
+    "quote": "Owners hear at 50%, 75% and 100%",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "firewall-rules": {
+    "value": "yes",
+    "quote": "Custom rules, rate limits, bot challenges, IP blocks and an attack mode.",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "The `forkrail` command, and the library the control function",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Open your dashboard at `https://dashboard.",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "upload-deploys": {
+    "value": "yes",
+    "quote": "`forkrail ~/code/other-app` deploys that folder",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   },
+   "cloud-infrastructure-provisioning": {
+    "value": "yes",
+    "quote": "The CloudFormation templates `forkrail install` applies",
+    "source": "https://github.com/forkrail/forkrail/blob/b4d22570ecbe5c2332eee51daa6cdc18c13efff9/README.md"
+   }
+  },
+  "kiaedev/kiae": {
+   "kubernetes-support": {
+    "value": "yes",
+    "quote": "Kiae is a cloud native application develop platform base on the Kubernetes and Istio.",
+    "source": "https://github.com/kiaedev/kiae/blob/e83ba8fbd8a9c1189b3d75788c25c026dc23542f/README.md"
+   },
+   "prebuilt-image-deploys": {
+    "value": "yes",
+    "quote": "Deploy any image to multiple environments and multiple clusters",
+    "source": "https://github.com/kiaedev/kiae/blob/e83ba8fbd8a9c1189b3d75788c25c026dc23542f/README.md"
+   },
+   "separate-environments": {
+    "value": "yes",
+    "quote": "Environments management for the multiple environments and multiple clusters",
+    "source": "https://github.com/kiaedev/kiae/blob/e83ba8fbd8a9c1189b3d75788c25c026dc23542f/README.md"
+   },
+   "multiple-servers": {
+    "value": "yes",
+    "quote": "Deploy any image to multiple environments and multiple clusters",
+    "source": "https://github.com/kiaedev/kiae/blob/e83ba8fbd8a9c1189b3d75788c25c026dc23542f/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Web UI which provides real-time view of application activity",
+    "source": "https://github.com/kiaedev/kiae/blob/e83ba8fbd8a9c1189b3d75788c25c026dc23542f/README.md"
+   },
+   "advanced-sign-in-options": {
+    "value": "yes",
+    "quote": "SSO Integration (OIDC, OAuth2, LDAP, SAML 2.0, GitHub, GitLab, Microsoft, LinkedIn)",
+    "source": "https://github.com/kiaedev/kiae/blob/e83ba8fbd8a9c1189b3d75788c25c026dc23542f/README.md"
+   }
+  },
+  "Krish120003/zercel": {
+   "cdn-delivery": {
+    "value": "yes",
+    "quote": "Global CDN Caching",
+    "source": "https://github.com/Krish120003/zercel/blob/f254abe7293dd9a0fc2933e8ad78a9ef71600f52/README.md"
+   },
+   "automatic-https-certificates": {
+    "value": "yes",
+    "quote": "Free dynamic SSL Certificates",
+    "source": "https://github.com/Krish120003/zercel/blob/f254abe7293dd9a0fc2933e8ad78a9ef71600f52/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "- Environment Variables",
+    "source": "https://github.com/Krish120003/zercel/blob/f254abe7293dd9a0fc2933e8ad78a9ef71600f52/README.md"
+   },
+   "serverless-functions": {
+    "value": "yes",
+    "quote": "Fluid Compute (Serverless Server Functions)",
+    "source": "https://github.com/Krish120003/zercel/blob/f254abe7293dd9a0fc2933e8ad78a9ef71600f52/README.md"
+   },
+   "static-site-hosting": {
+    "value": "yes",
+    "quote": "GCP Cloud Bucket (Static site builds)",
+    "source": "https://github.com/Krish120003/zercel/blob/f254abe7293dd9a0fc2933e8ad78a9ef71600f52/README.md"
+   },
+   "app-scaling": {
+    "value": "yes",
+    "quote": "Google Cloud Run configured with multiple concurrent requests with autoscaling",
+    "source": "https://github.com/Krish120003/zercel/blob/f254abe7293dd9a0fc2933e8ad78a9ef71600f52/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "web/ # Web interface",
+    "source": "https://github.com/Krish120003/zercel/blob/f254abe7293dd9a0fc2933e8ad78a9ef71600f52/README.md"
+   },
+   "deployment-rollbacks": {
+    "value": "no",
+    "quote": "_[Upcoming]_ Instant Rollback",
+    "source": "https://github.com/Krish120003/zercel/blob/f254abe7293dd9a0fc2933e8ad78a9ef71600f52/README.md",
+    "second_check": true
+   },
+   "preview-deployments": {
+    "value": "no",
+    "quote": "_[Upcoming]_ Preview URLs",
+    "source": "https://github.com/Krish120003/zercel/blob/f254abe7293dd9a0fc2933e8ad78a9ef71600f52/README.md",
+    "second_check": true
+   },
+   "application-logs": {
+    "value": "no",
+    "quote": "_[Upcoming]_ Server Logs",
+    "source": "https://github.com/Krish120003/zercel/blob/f254abe7293dd9a0fc2933e8ad78a9ef71600f52/README.md",
+    "second_check": true
+   }
+  },
+  "zeitlos/lucity": {
+   "deploys-on-git-push": {
+    "value": "yes",
+    "quote": "Push to deploy. Builds straight from your repo, no Dockerfile needed.",
+    "source": "https://github.com/zeitlos/lucity/blob/1d062edcc7a42c2a80b583d1c5aaf78bedd03020/README.md"
+   },
+   "builds-without-a-dockerfile": {
+    "value": "yes",
+    "quote": "Builds straight from your repo, no Dockerfile needed.",
+    "source": "https://github.com/zeitlos/lucity/blob/1d062edcc7a42c2a80b583d1c5aaf78bedd03020/README.md"
+   },
+   "managed-cloud-version": {
+    "value": "yes",
+    "quote": "is the managed version of Lucity.",
+    "source": "https://github.com/zeitlos/lucity/blob/1d062edcc7a42c2a80b583d1c5aaf78bedd03020/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "Don't want to run your own infrastructure?",
+    "source": "https://github.com/zeitlos/lucity/blob/1d062edcc7a42c2a80b583d1c5aaf78bedd03020/README.md"
+   },
+   "custom-domains": {
+    "value": "yes",
+    "quote": "with databases, domains, backups and scaling built in.",
+    "source": "https://github.com/zeitlos/lucity/blob/1d062edcc7a42c2a80b583d1c5aaf78bedd03020/README.md"
+   },
+   "environment-variables": {
+    "value": "yes",
+    "quote": "Reference database and bucket credentials instead of copying them. Variables",
+    "source": "https://github.com/zeitlos/lucity/blob/1d062edcc7a42c2a80b583d1c5aaf78bedd03020/README.md"
+   },
+   "managed-databases": {
+    "value": "yes",
+    "quote": "Managed PostgreSQL. Browse tables and run queries right in the dashboard.",
+    "source": "https://github.com/zeitlos/lucity/blob/1d062edcc7a42c2a80b583d1c5aaf78bedd03020/README.md"
+   },
+   "database-management-tools": {
+    "value": "yes",
+    "quote": "Browse tables and run queries right in the dashboard.",
+    "source": "https://github.com/zeitlos/lucity/blob/1d062edcc7a42c2a80b583d1c5aaf78bedd03020/README.md"
+   },
+   "database-backups": {
+    "value": "yes",
+    "quote": "Every write is archived, so you can rewind to any moment in the last 30 days.",
+    "source": "https://github.com/zeitlos/lucity/blob/1d062edcc7a42c2a80b583d1c5aaf78bedd03020/README.md"
+   },
+   "application-logs": {
+    "value": "yes",
+    "quote": "Metrics and logs built in.",
+    "source": "https://github.com/zeitlos/lucity/blob/1d062edcc7a42c2a80b583d1c5aaf78bedd03020/README.md"
+   },
+   "resource-metrics": {
+    "value": "yes",
+    "quote": "CPU, memory, storage and connections at a glance.",
+    "source": "https://github.com/zeitlos/lucity/blob/1d062edcc7a42c2a80b583d1c5aaf78bedd03020/README.md"
+   },
+   "app-scaling": {
+    "value": "yes",
+    "quote": "with databases, domains, backups and scaling built in.",
+    "source": "https://github.com/zeitlos/lucity/blob/1d062edcc7a42c2a80b583d1c5aaf78bedd03020/README.md"
+   },
+   "object-storage": {
+    "value": "yes",
+    "quote": "Reference database and bucket credentials instead of copying them.",
+    "source": "https://github.com/zeitlos/lucity/blob/1d062edcc7a42c2a80b583d1c5aaf78bedd03020/README.md"
+   },
+   "web-dashboard": {
+    "value": "yes",
+    "quote": "Browse tables and run queries right in the dashboard.",
+    "source": "https://github.com/zeitlos/lucity/blob/1d062edcc7a42c2a80b583d1c5aaf78bedd03020/README.md"
+   },
+   "apps-survive-platform-removal": {
+    "value": "yes",
+    "quote": "Download your project as a plain Helm chart and run it without Lucity.",
+    "source": "https://github.com/zeitlos/lucity/blob/1d062edcc7a42c2a80b583d1c5aaf78bedd03020/README.md"
+   }
+  }
+ }
+}

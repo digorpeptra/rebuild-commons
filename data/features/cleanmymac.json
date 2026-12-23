@@ -1,0 +1,2041 @@
+{
+ "software": "CleanMyMac",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "cleans-system-junk",
+   "name": "Cleans system junk",
+   "group": "Cleaning"
+  },
+  {
+   "id": "cleans-developer-caches",
+   "name": "Cleans developer caches",
+   "group": "Cleaning"
+  },
+  {
+   "id": "cleans-project-build-folders",
+   "name": "Cleans project build folders",
+   "group": "Cleaning"
+  },
+  {
+   "id": "cleans-xcode-junk",
+   "name": "Cleans Xcode junk",
+   "group": "Cleaning"
+  },
+  {
+   "id": "cleans-docker-data",
+   "name": "Cleans Docker data",
+   "group": "Cleaning"
+  },
+  {
+   "id": "cleans-browser-data",
+   "name": "Cleans browser data",
+   "group": "Cleaning"
+  },
+  {
+   "id": "uninstalls-apps",
+   "name": "Uninstalls apps",
+   "group": "Apps and startup"
+  },
+  {
+   "id": "finds-app-leftovers",
+   "name": "Finds app leftovers",
+   "group": "Apps and startup"
+  },
+  {
+   "id": "disk-usage-explorer",
+   "name": "Disk usage explorer",
+   "group": "Disk analysis"
+  },
+  {
+   "id": "visual-disk-map",
+   "name": "Visual disk map",
+   "group": "Disk analysis"
+  },
+  {
+   "id": "finds-large-or-old-files",
+   "name": "Finds large or old files",
+   "group": "Disk analysis"
+  },
+  {
+   "id": "finds-duplicate-files",
+   "name": "Finds duplicate files",
+   "group": "Disk analysis"
+  },
+  {
+   "id": "finds-similar-photos",
+   "name": "Finds similar photos",
+   "group": "Disk analysis"
+  },
+  {
+   "id": "dry-run-preview",
+   "name": "Dry-run preview",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "review-before-deleting",
+   "name": "Review before deleting",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "deletes-to-trash",
+   "name": "Deletes to Trash",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "restores-cleaned-files",
+   "name": "Restores cleaned files",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "protects-important-files",
+   "name": "Protects important files",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "exclusion-list",
+   "name": "Exclusion list",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "no-telemetry",
+   "name": "No telemetry",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "native-mac-app",
+   "name": "Native Mac app",
+   "group": "Interface and platforms"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command line interface",
+   "group": "Automation and access"
+  },
+  {
+   "id": "menu-bar-app",
+   "name": "Menu bar app",
+   "group": "Interface and platforms"
+  },
+  {
+   "id": "runs-beyond-macos",
+   "name": "Runs beyond macOS",
+   "group": "Interface and platforms"
+  },
+  {
+   "id": "scheduled-automatic-cleaning",
+   "name": "Scheduled automatic cleaning",
+   "group": "Automation and access"
+  },
+  {
+   "id": "one-click-cleanup",
+   "name": "One-click cleanup",
+   "group": "Cleaning"
+  },
+  {
+   "id": "empties-the-trash",
+   "name": "Empties the Trash",
+   "group": "Cleaning"
+  },
+  {
+   "id": "removes-old-downloads",
+   "name": "Removes old downloads",
+   "group": "Cleaning"
+  },
+  {
+   "id": "cleans-mail-attachments",
+   "name": "Cleans mail attachments",
+   "group": "Cleaning"
+  },
+  {
+   "id": "finds-device-backups",
+   "name": "Finds device backups",
+   "group": "Cleaning"
+  },
+  {
+   "id": "reclaims-hidden-system-storage",
+   "name": "Reclaims hidden system storage",
+   "group": "Cleaning"
+  },
+  {
+   "id": "cleans-ai-tool-data",
+   "name": "Cleans AI tool data",
+   "group": "Cleaning"
+  },
+  {
+   "id": "manages-local-ai-models",
+   "name": "Manages local AI models",
+   "group": "Cleaning"
+  },
+  {
+   "id": "slims-installed-apps",
+   "name": "Slims installed apps",
+   "group": "Cleaning"
+  },
+  {
+   "id": "shrinks-files-without-deleting",
+   "name": "Shrinks files without deleting",
+   "group": "Cleaning"
+  },
+  {
+   "id": "secure-file-shredding",
+   "name": "Secure file shredding",
+   "group": "Cleaning"
+  },
+  {
+   "id": "manages-startup-items",
+   "name": "Manages startup items",
+   "group": "Apps and startup"
+  },
+  {
+   "id": "updates-other-apps",
+   "name": "Updates other apps",
+   "group": "Apps and startup"
+  },
+  {
+   "id": "repairs-or-resets-apps",
+   "name": "Repairs or resets apps",
+   "group": "Apps and startup"
+  },
+  {
+   "id": "manages-plug-ins",
+   "name": "Manages plug-ins",
+   "group": "Apps and startup"
+  },
+  {
+   "id": "explains-item-safety",
+   "name": "Explains item safety",
+   "group": "Disk analysis"
+  },
+  {
+   "id": "accurate-size-measurement",
+   "name": "Accurate size measurement",
+   "group": "Disk analysis"
+  },
+  {
+   "id": "tracks-space-over-time",
+   "name": "Tracks space over time",
+   "group": "Disk analysis"
+  },
+  {
+   "id": "recommends-what-to-clean",
+   "name": "Recommends what to clean",
+   "group": "Disk analysis"
+  },
+  {
+   "id": "cleanup-history-log",
+   "name": "Cleanup history log",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "no-background-processes",
+   "name": "No background processes",
+   "group": "Safety and privacy"
+  },
+  {
+   "id": "live-system-monitor",
+   "name": "Live system monitor",
+   "group": "Monitoring and security"
+  },
+  {
+   "id": "low-space-alerts",
+   "name": "Low space alerts",
+   "group": "Monitoring and security"
+  },
+  {
+   "id": "security-checks",
+   "name": "Security checks",
+   "group": "Monitoring and security"
+  },
+  {
+   "id": "manages-privacy-settings",
+   "name": "Manages privacy settings",
+   "group": "Monitoring and security"
+  },
+  {
+   "id": "runs-maintenance-tasks",
+   "name": "Runs maintenance tasks",
+   "group": "Monitoring and security"
+  },
+  {
+   "id": "interactive-terminal-interface",
+   "name": "Interactive terminal interface",
+   "group": "Interface and platforms"
+  },
+  {
+   "id": "scriptable-output",
+   "name": "Scriptable output",
+   "group": "Automation and access"
+  },
+  {
+   "id": "works-with-ai-agents",
+   "name": "Works with AI agents",
+   "group": "Automation and access"
+  },
+  {
+   "id": "configurable-scanning",
+   "name": "Configurable scanning",
+   "group": "Automation and access"
+  },
+  {
+   "id": "multiple-interface-languages",
+   "name": "Multiple interface languages",
+   "group": "Interface and platforms"
+  },
+  {
+   "id": "visual-themes",
+   "name": "Visual themes",
+   "group": "Interface and platforms"
+  },
+  {
+   "id": "macos-shortcut-integration",
+   "name": "macOS shortcut integration",
+   "group": "Interface and platforms"
+  },
+  {
+   "id": "built-in-self-update",
+   "name": "Built-in self update",
+   "group": "Automation and access"
+  },
+  {
+   "id": "built-in-self-removal",
+   "name": "Built-in self removal",
+   "group": "Automation and access"
+  }
+ ],
+ "answers": {
+  "tw93/Mole": {
+   "cleans-system-junk": {
+    "value": "yes",
+    "quote": "Removes caches, logs, leftovers, and orphaned app data to reclaim disk space",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "cleans-developer-caches": {
+    "value": "yes",
+    "quote": "reviews known-safe caches, logs, temporary files, developer artifacts",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "cleans-project-build-folders": {
+    "value": "yes",
+    "quote": "mo purge # Clean project build artifacts",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "cleans-browser-data": {
+    "value": "yes",
+    "quote": "✓ Safari cache · 24 items, 642.1MB",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "uninstalls-apps": {
+    "value": "yes",
+    "quote": "Removes apps together with LaunchAgents, preferences, and leftovers",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "finds-app-leftovers": {
+    "value": "yes",
+    "quote": "leftovers from apps that are no longer installed",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "disk-usage-explorer": {
+    "value": "yes",
+    "quote": "`mo analyze` opens a terminal disk explorer.",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "visual-disk-map": {
+    "value": "yes",
+    "quote": "Visualizes disk usage with an interactive TUI",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "finds-large-or-old-files": {
+    "value": "yes",
+    "quote": "finds large files, and navigates directories",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "dry-run-preview": {
+    "value": "yes",
+    "quote": "review them with `--dry-run` first and add `--debug` when needed",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "review-before-deleting": {
+    "value": "yes",
+    "quote": "asks for confirmation when an action needs it",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "protects-important-files": {
+    "value": "yes",
+    "quote": "it validates paths, protects shared and system-owned locations",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "exclusion-list": {
+    "value": "yes",
+    "quote": "Protect caches with `mo clean --whitelist`, or maintenance items with `mo optimize --whitelist`",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "native-mac-app": {
+    "value": "yes",
+    "quote": "The native [Mole app for Mac and Windows] has more features, is easier to use",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "This repo is the free open-source CLI (`mo`)",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "runs-beyond-macos": {
+    "value": "yes",
+    "quote": "**On Linux** ([Linux CLI] )",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "empties-the-trash": {
+    "value": "yes",
+    "quote": "It empties `~/.Trash` by default",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "slims-installed-apps": {
+    "value": "yes",
+    "quote": "mo slim # Remove Intel code from universal apps",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "accurate-size-measurement": {
+    "value": "yes",
+    "quote": "File-by-file scans count APFS clones that share all blocks once",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "cleanup-history-log": {
+    "value": "yes",
+    "quote": "Cleanup activity is recorded in `~/Library/Logs/mole/operations.log`; review it with `mo history`",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "live-system-monitor": {
+    "value": "yes",
+    "quote": "Shows real-time CPU, memory, disk I/O, network traffic, and process stats",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "runs-maintenance-tasks": {
+    "value": "yes",
+    "quote": "Flushes DNS, refreshes QuickLook/icons, and optimizes system databases",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "interactive-terminal-interface": {
+    "value": "yes",
+    "quote": "mo # Interactive menu",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "scriptable-output": {
+    "value": "yes",
+    "quote": "`mo analyze --json /path` includes `scan_status` on the result and each entry",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "Claude Code, Codex, Cursor and other agents show every cleanup with `--dry-run`",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "configurable-scanning": {
+    "value": "yes",
+    "quote": "mo purge --paths # Configure project scan directories",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "built-in-self-update": {
+    "value": "yes",
+    "quote": "mo update # Update Mole",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "built-in-self-removal": {
+    "value": "yes",
+    "quote": "mo remove # Remove Mole from system",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "partial",
+    "quote": "route deletions to Trash by default after confirmation; `clean`, `purge`, and `installer` delete permanently",
+    "source": "https://github.com/tw93/Mole/blob/96c16f36e2ac05e9db9dd36f2b20caf12889a14a/README.md",
+    "second_check": true
+   }
+  },
+  "momenbasel/PureMac": {
+   "cleans-system-junk": {
+    "value": "yes",
+    "quote": "**System Junk** - system caches, logs, temp files",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "cleans-developer-caches": {
+    "value": "yes",
+    "quote": "**Node Cache** - npm, yarn classic, pnpm content-addressable store",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "cleans-project-build-folders": {
+    "value": "yes",
+    "quote": "Select individual cache paths, review project artifacts, or browse your storage by size.",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "cleans-xcode-junk": {
+    "value": "yes",
+    "quote": "**Xcode Junk** - DerivedData, Archives, simulator caches, downloaded simulator runtimes",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "cleans-docker-data": {
+    "value": "yes",
+    "quote": "**Docker Cache** - images, containers, build cache",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "uninstalls-apps": {
+    "value": "yes",
+    "quote": "### App Uninstaller Discovers everything in `/Applications` and `~/Applications`",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "finds-app-leftovers": {
+    "value": "yes",
+    "quote": "surfaces files left behind by apps that no longer exist on disk",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "disk-usage-explorer": {
+    "value": "yes",
+    "quote": "**Space Explorer** measures the allocated space inside a folder you choose.",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "finds-large-or-old-files": {
+    "value": "yes",
+    "quote": "**Large & Old Files** - >100 MB or older than 1 year",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "finds-duplicate-files": {
+    "value": "yes",
+    "quote": "groups nonempty files with matching sizes and SHA-256 content hashes",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "finds-similar-photos": {
+    "value": "yes",
+    "quote": "**Similar Photos** compares image thumbnails using perceptual hashes, color, and aspect ratio.",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "dry-run-preview": {
+    "value": "yes",
+    "quote": "Use `puremac clean dev --dry-run` for a preview",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "review-before-deleting": {
+    "value": "yes",
+    "quote": "duplicate removal, and local snapshot deletion require confirmation",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "restores-cleaned-files": {
+    "value": "yes",
+    "quote": "Choose **Put Back** on a supported Trash entry to restore it to its original folder.",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "protects-important-files": {
+    "value": "yes",
+    "quote": "Apple system apps are excluded from the uninstall list automatically.",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "exclusion-list": {
+    "value": "yes",
+    "quote": "Right-click a cleanup result to always exclude its path.",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "**No telemetry, ever.** No analytics, no crash reporting",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "native-mac-app": {
+    "value": "yes",
+    "quote": "| Native Mac GUI | **Yes** |",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Open `puremac` for a keyboard-driven workspace.",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "scheduled-automatic-cleaning": {
+    "value": "yes",
+    "quote": "Scheduled auto-clean remains unattended once enabled.",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "empties-the-trash": {
+    "value": "yes",
+    "quote": "**Trash Bins** - empties all bins, including external volumes",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "cleans-mail-attachments": {
+    "value": "yes",
+    "quote": "**Mail Files** - downloaded attachments, included in cleanup only when you select them individually",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "finds-device-backups": {
+    "value": "yes",
+    "quote": "Local iPhone and iPad backups have a separate manual review.",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "cleans-ai-tool-data": {
+    "value": "yes",
+    "quote": "**AI Apps** - Ollama and LM Studio logs, caches, opt-in history cleanup",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "accurate-size-measurement": {
+    "value": "yes",
+    "quote": "Hard links and fully shared APFS clones count once per scanned tree.",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "live-system-monitor": {
+    "value": "yes",
+    "quote": "collapsible CPU–Memory card with live app/process usage",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "security-checks": {
+    "value": "yes",
+    "quote": "**Protection** checks Gatekeeper, FileVault, the application firewall, System Integrity Protection",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "interactive-terminal-interface": {
+    "value": "yes",
+    "quote": "Open `puremac` for a keyboard-driven workspace.",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "scriptable-output": {
+    "value": "yes",
+    "quote": "for a preview or `--json` for scripts",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "English | العربية | Español | 日本語 | Português (Brasil)",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "macos-shortcut-integration": {
+    "value": "yes",
+    "quote": "right-click any app in Finder and choose **Services → Uninstall with PureMac**",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "partial",
+    "quote": "Dashboard/category cleanup, scheduled auto-clean, Trash emptying, Docker/Xcode runtime cleanup",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md",
+    "second_check": true
+   },
+   "updates-other-apps": {
+    "value": "partial",
+    "quote": "Apps installed outside Homebrew are not covered",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md",
+    "second_check": true
+   },
+   "manages-privacy-settings": {
+    "value": "partial",
+    "quote": "PureMac cannot reliably read or change these protected switches itself",
+    "source": "https://github.com/momenbasel/PureMac/blob/7b0442a7838596d734ca30a9a79e432a7517844b/README.md",
+    "second_check": true
+   }
+  },
+  "iliyami/MacSai": {
+   "cleans-system-junk": {
+    "value": "yes",
+    "quote": "16+ scan categories: user and system caches, logs, language files",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "cleans-developer-caches": {
+    "value": "yes",
+    "quote": "Xcode junk, package-manager / IDE / AI-tool caches",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "cleans-project-build-folders": {
+    "value": "yes",
+    "quote": "Finds regenerable build folders across your projects",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "cleans-xcode-junk": {
+    "value": "yes",
+    "quote": "deletes unavailable simulators and old simulator runtimes",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "cleans-docker-data": {
+    "value": "yes",
+    "quote": "Prunes stopped containers, dangling images, and dangling build cache",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "cleans-browser-data": {
+    "value": "yes",
+    "quote": "Cleans Safari, Chrome, and Firefox history, cookies, and cache",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "uninstalls-apps": {
+    "value": "yes",
+    "quote": "finds every associated file across 17+ Library subdirectories",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "finds-app-leftovers": {
+    "value": "yes",
+    "quote": "| **Uninstaller with leftover detection** | ✅ |",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "disk-usage-explorer": {
+    "value": "yes",
+    "quote": "visualization of disk usage with drill-down navigation",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "visual-disk-map": {
+    "value": "yes",
+    "quote": "Squarified-treemap visualization of disk usage",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "finds-large-or-old-files": {
+    "value": "yes",
+    "quote": "Finds files over 50 MB, sorted by size and last access date",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "finds-duplicate-files": {
+    "value": "yes",
+    "quote": "Progressive detection (size grouping, partial SHA-256, full hash, inode verification)",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "review-before-deleting": {
+    "value": "yes",
+    "quote": "Prunes stopped containers, dangling images, and dangling build cache (each behind a confirmation)",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "yes",
+    "quote": "**Safe by design.** Trash-first deletion, a protected-paths blocklist",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "restores-cleaned-files": {
+    "value": "yes",
+    "quote": "puts a whole clean back from the Trash in one click",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "protects-important-files": {
+    "value": "yes",
+    "quote": "a protected-paths blocklist, symlink and TOCTOU guards",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "**Zero telemetry.** No analytics, no crash reporter, no trackers",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "native-mac-app": {
+    "value": "yes",
+    "quote": "built with Swift 6 and SwiftUI",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "menu-bar-app": {
+    "value": "yes",
+    "quote": "A glassmorphism menu-bar widget that puts your Mac's vitals one click away.",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "one-click-cleanup": {
+    "value": "yes",
+    "quote": "One click runs cleanup, protection, and performance modules together with live progress",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "empties-the-trash": {
+    "value": "yes",
+    "quote": "Empties the Trash across every location, including external drives",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "cleans-mail-attachments": {
+    "value": "yes",
+    "quote": "Finds cached attachments from Apple Mail, Outlook, and Spark",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "finds-device-backups": {
+    "value": "yes",
+    "quote": "document versions, iOS backups, Xcode junk",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "reclaims-hidden-system-storage": {
+    "value": "yes",
+    "quote": "reindex Spotlight, flush DNS, thin Time Machine snapshots",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "cleans-ai-tool-data": {
+    "value": "yes",
+    "quote": "package-manager / IDE / AI-tool caches",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "slims-installed-apps": {
+    "value": "yes",
+    "quote": "rewrites them to your native arch via `lipo`",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "shrinks-files-without-deleting": {
+    "value": "yes",
+    "quote": "reclaims space with APFS copy-on-write clones without deleting a single copy",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "secure-file-shredding": {
+    "value": "yes",
+    "quote": "Secure file erasure with standard, permanent, and secure-overwrite modes",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "manages-startup-items": {
+    "value": "yes",
+    "quote": "Manage login items and launch agents with per-item enable/disable",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "repairs-or-resets-apps": {
+    "value": "yes",
+    "quote": "**Reset to Defaults** (wipe an app's caches and preferences while keeping the app)",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "manages-plug-ins": {
+    "value": "yes",
+    "quote": "Review third-party preference panes, Internet Plug-Ins, and Safari extensions.",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "recommends-what-to-clean": {
+    "value": "yes",
+    "quote": "actionable, dismissible tips (\"User caches grew to 2.52 GB, run System Junk\")",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "cleanup-history-log": {
+    "value": "yes",
+    "quote": "Lists your recent cleans (the last 30 days, up to 20)",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "live-system-monitor": {
+    "value": "yes",
+    "quote": "**Live stat rings**: CPU load, memory pressure, disk usage, and battery",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "low-space-alerts": {
+    "value": "yes",
+    "quote": "opt-in notifications when the disk runs critically low",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "security-checks": {
+    "value": "yes",
+    "quote": "Signature-based scanning at 3 depths (Quick / Balanced / Deep)",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "runs-maintenance-tasks": {
+    "value": "yes",
+    "quote": "System tasks: free RAM, run maintenance scripts, verify the startup disk",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "English, Simplified Chinese, and Russian cover the whole interface.",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md"
+   },
+   "updates-other-apps": {
+    "value": "partial",
+    "quote": "Checks installed apps for updates via their own Sparkle appcast feeds",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md",
+    "second_check": true
+   },
+   "manages-privacy-settings": {
+    "value": "partial",
+    "quote": "A read-only, by-app view of which privacy (TCC) grants each app holds",
+    "source": "https://github.com/iliyami/MacSai/blob/8f6b2852b094580e96ccc7394e0117bcc2667cc9/README.md",
+    "second_check": true
+   }
+  },
+  "guhcostan/mac-cleaner-cli": {
+   "cleans-system-junk": {
+    "value": "yes",
+    "quote": "Removes caches, logs, Homebrew leftovers, Xcode DerivedData, and junk files",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "cleans-developer-caches": {
+    "value": "yes",
+    "quote": "`dev-cache` | npm, yarn, pip, Xcode DerivedData, CocoaPods",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "cleans-project-build-folders": {
+    "value": "yes",
+    "quote": "`rust-artifacts` | `target` beside `Cargo.toml` (moderate)",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "cleans-xcode-junk": {
+    "value": "yes",
+    "quote": "Removes caches, logs, Homebrew leftovers, Xcode DerivedData, and junk files",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "cleans-docker-data": {
+    "value": "yes",
+    "quote": "`docker` | Unused images, stopped containers, build cache",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "cleans-browser-data": {
+    "value": "yes",
+    "quote": "`browser-cache` | Chrome, Safari, Firefox, Arc cache",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "uninstalls-apps": {
+    "value": "yes",
+    "quote": "Remove apps completely with all associated files",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "finds-large-or-old-files": {
+    "value": "yes",
+    "quote": "`large-files` | Files larger than 500MB",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "finds-duplicate-files": {
+    "value": "yes",
+    "quote": "`duplicates` | Duplicate files (keeps newest)",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "dry-run-preview": {
+    "value": "yes",
+    "quote": "Preview exactly what would be deleted with `--dry-run`",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "review-before-deleting": {
+    "value": "yes",
+    "quote": "**Let you select** exactly what to clean",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "restores-cleaned-files": {
+    "value": "yes",
+    "quote": "Move items to a backup folder instead of deleting, restore later",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "protects-important-files": {
+    "value": "yes",
+    "quote": "Git's current index and HEAD both protect tracked content",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "exclusion-list": {
+    "value": "yes",
+    "quote": "`--exclude ` repeats and adds to configured keep paths.",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "No subscription. No telemetry. No bloatware.",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Free up disk space on macOS with a single command.",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "menu-bar-app": {
+    "value": "yes",
+    "quote": "**Mac Cleaner** is a menu bar app built on the same scanners as the CLI.",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "runs-beyond-macos": {
+    "value": "yes",
+    "quote": "Also available for Windows: windows-cleaner-cli",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "scheduled-automatic-cleaning": {
+    "value": "yes",
+    "quote": "**Cleans automatically every day** at the time you pick",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "one-click-cleanup": {
+    "value": "yes",
+    "quote": "**Clean Now** from the menu bar whenever you want",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "empties-the-trash": {
+    "value": "yes",
+    "quote": "`trash` | Files in the Trash bin",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "removes-old-downloads": {
+    "value": "yes",
+    "quote": "`downloads` | Downloads older than 30 days",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "cleans-mail-attachments": {
+    "value": "yes",
+    "quote": "`mail-attachments` | Downloaded email attachments",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "finds-device-backups": {
+    "value": "yes",
+    "quote": "`ios-backups` | iPhone and iPad backup files",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "reclaims-hidden-system-storage": {
+    "value": "yes",
+    "quote": "Flush DNS cache, free purgeable space",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "slims-installed-apps": {
+    "value": "yes",
+    "quote": "`language-files` | Unused language localizations",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "cleanup-history-log": {
+    "value": "yes",
+    "quote": "**History** of every run with the space freed per category",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "runs-maintenance-tasks": {
+    "value": "yes",
+    "quote": "Flush DNS cache, free purgeable space",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "interactive-terminal-interface": {
+    "value": "yes",
+    "quote": "Select exactly what you want to clean with checkboxes",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "scriptable-output": {
+    "value": "yes",
+    "quote": "`scan --json` and `clean --categories … --yes` for cron and CI",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "configurable-scanning": {
+    "value": "yes",
+    "quote": "`extraPaths.projects` adds roots for all repository categories",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md"
+   },
+   "accurate-size-measurement": {
+    "value": "partial",
+    "quote": "Byte counts are **logical estimates**, including regular-file and symlink-entry sizes; they are not physical disk-block measurements.",
+    "source": "https://github.com/guhcostan/mac-cleaner-cli/blob/dc083f288c92bdbd1922e63d259b9f46c946f471/README.md",
+    "second_check": true
+   }
+  },
+  "AlexSergey/fresher": {
+   "cleans-system-junk": {
+    "value": "yes",
+    "quote": "the caches, logs and leftovers of apps you use or removed; old temporary files and crash reports",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "cleans-developer-caches": {
+    "value": "yes",
+    "quote": "the caches of npm, Yarn, Homebrew, Cargo, Gradle, CocoaPods, pip and Go",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "cleans-project-build-folders": {
+    "value": "yes",
+    "quote": "`target` or `build` of a project you have not changed in a year",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "cleans-xcode-junk": {
+    "value": "yes",
+    "quote": "Xcode's build data, previews and device files",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "cleans-browser-data": {
+    "value": "yes",
+    "quote": "Chrome's and Firefox's caches in `~/Library/Caches`",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "uninstalls-apps": {
+    "value": "yes",
+    "quote": "It can also remove an app you choose, after showing you what goes with it.",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "finds-app-leftovers": {
+    "value": "yes",
+    "quote": "the caches, logs and leftovers of apps you use or removed",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "disk-usage-explorer": {
+    "value": "yes",
+    "quote": "space it does not recognize is shown as its real folders",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "finds-large-or-old-files": {
+    "value": "yes",
+    "quote": "a file of 1 GB or more in `~/Downloads` untouched for 30 days",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "review-before-deleting": {
+    "value": "yes",
+    "quote": "Nothing is removed until you confirm the exact items, with their size and danger level",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "yes",
+    "quote": "Items go to the Trash, and the History screen puts them back.",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "restores-cleaned-files": {
+    "value": "yes",
+    "quote": "Items go to the Trash, and the History screen puts them back.",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "protects-important-files": {
+    "value": "yes",
+    "quote": "System folders, other users' files and your home's own folders are never removed",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "No network requests at all: no telemetry, no analytics, no crash reports",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "removes-old-downloads": {
+    "value": "yes",
+    "quote": "unfinished downloads and installers you no longer need",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "finds-device-backups": {
+    "value": "yes",
+    "quote": "[iPhone and iPad backups]",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "cleans-ai-tool-data": {
+    "value": "yes",
+    "quote": "[Old AI assistant sessions] | `~/.claude/projects/ / .jsonl`",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "manages-local-ai-models": {
+    "value": "yes",
+    "quote": "Rust and Node versions no project uses, and local AI models",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "explains-item-safety": {
+    "value": "yes",
+    "quote": "Every kind of file has a name, a page saying what it is and what happens if it goes, and a danger level",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "recommends-what-to-clean": {
+    "value": "yes",
+    "quote": "What it finds but will not tick for you (a recent download, a Photos library, the swap) is on Suggestions",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "cleanup-history-log": {
+    "value": "yes",
+    "quote": "Items go to the Trash, and the History screen puts them back.",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "no-background-processes": {
+    "value": "yes",
+    "quote": "**Nothing in the background.** No helper, no login item, no scheduled scans",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md"
+   },
+   "cleans-docker-data": {
+    "value": "no",
+    "quote": "It shows what Docker takes and the commands that free it, and never runs them.",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md",
+    "second_check": true
+   },
+   "scheduled-automatic-cleaning": {
+    "value": "no",
+    "quote": "No helper, no login item, no scheduled scans: it works only while it is open",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md",
+    "second_check": true
+   },
+   "empties-the-trash": {
+    "value": "no",
+    "quote": "Fresher never empties the Trash for you",
+    "source": "https://github.com/AlexSergey/fresher/blob/33a1668ae15975600997ca9d4e394b8ecc71db28/README.md",
+    "second_check": true
+   }
+  },
+  "DreamOfXM/diskwise": {
+   "cleans-system-junk": {
+    "value": "yes",
+    "quote": "a curated knowledge base (system caches, crash dumps, WeChat / DingTalk / WeCom / QQ …)",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "cleans-developer-caches": {
+    "value": "yes",
+    "quote": "Homebrew, npm / pnpm / yarn, Maven, Gradle, conda, uv, cargo, Ollama models",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "cleans-project-build-folders": {
+    "value": "yes",
+    "quote": "**node_modules** — project sweep grouped per project",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "cleans-xcode-junk": {
+    "value": "yes",
+    "quote": "Xcode archives, DerivedData and every simulator device listed one by one.",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "finds-app-leftovers": {
+    "value": "yes",
+    "quote": "**Leftovers** — data orphaned by apps you already uninstalled",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "disk-usage-explorer": {
+    "value": "yes",
+    "quote": "Click any row in that ledger — the folders under it unfold right there",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "visual-disk-map": {
+    "value": "yes",
+    "quote": "**Overview** — the volume drawn as one ring",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "finds-large-or-old-files": {
+    "value": "yes",
+    "quote": "**Large Files** — top N across the same roots",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "finds-duplicate-files": {
+    "value": "yes",
+    "quote": "**Duplicates** — size → partial hash → full hash, grouped",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "review-before-deleting": {
+    "value": "yes",
+    "quote": "The next screen repeats that list as a confirmation, and only its button moves anything",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "yes",
+    "quote": "Every removal goes to the Trash and stays undoable",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "restores-cleaned-files": {
+    "value": "yes",
+    "quote": "Batch undo works until you empty it.",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "protects-important-files": {
+    "value": "yes",
+    "quote": "Home itself, `~/Library`, and friends can never be removed wholesale.",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "8 MB · native SwiftUI · 10 UI languages · no telemetry",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "native-mac-app": {
+    "value": "yes",
+    "quote": "8 MB · native SwiftUI",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "The direct-download build ships a `diskwise` CLI",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "empties-the-trash": {
+    "value": "yes",
+    "quote": "an *Empty* button: outside the sandbox it asks Finder to do the emptying",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "explains-item-safety": {
+    "value": "yes",
+    "quote": "Every entry explains *what it is*, *what happens if you delete it*, and *how to get it back*",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "accurate-size-measurement": {
+    "value": "yes",
+    "quote": "**Physical size, not apparent size.** Allocation is measured in disk blocks.",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "tracks-space-over-time": {
+    "value": "yes",
+    "quote": "Every scan is diffed against the previous one.",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "recommends-what-to-clean": {
+    "value": "yes",
+    "quote": "v2.4 tells you what is big *and* no longer needed",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "no-background-processes": {
+    "value": "yes",
+    "quote": "A single `.app`. No Python, no port, no daemon.",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "Claude Code, Cursor, Codex, Qoder, OpenCode, Zed, ZCode and Claude Desktop can all reclaim disk space for you.",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "native SwiftUI · 10 UI languages",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "visual-themes": {
+    "value": "yes",
+    "quote": "**Skins** — 6 themes",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md"
+   },
+   "cleans-docker-data": {
+    "value": "no",
+    "quote": "Read-only: it points at where to prune, it never deletes for you.",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md",
+    "second_check": true
+   },
+   "scheduled-automatic-cleaning": {
+    "value": "no",
+    "quote": "Nothing runs on its own — no daemons, no timers.",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md",
+    "second_check": true
+   },
+   "built-in-self-update": {
+    "value": "no",
+    "quote": "None. No updater, no analytics, no ads.",
+    "source": "https://github.com/DreamOfXM/diskwise/blob/c37dae0d03464b26e585ce5dc09537a7f6ee6481/README.md",
+    "second_check": true
+   }
+  },
+  "piedol/kipimo": {
+   "cleans-system-junk": {
+    "value": "yes",
+    "quote": "app and macOS caches, logs and crash reports",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "cleans-developer-caches": {
+    "value": "yes",
+    "quote": "package manager caches (Homebrew, npm, Yarn, pnpm, Cargo, pip, Gradle, CocoaPods and Go)",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "cleans-xcode-junk": {
+    "value": "yes",
+    "quote": "Xcode build data, old device symbols and simulators",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "uninstalls-apps": {
+    "value": "yes",
+    "quote": "uninstall apps together with the files they leave behind",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "finds-app-leftovers": {
+    "value": "yes",
+    "quote": "Kipimo sends a notification about 30 seconds later listing the files the app left behind.",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "disk-usage-explorer": {
+    "value": "yes",
+    "quote": "Space shows what is using your disk, folder by folder, largest first.",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "finds-large-or-old-files": {
+    "value": "yes",
+    "quote": "open folders to go deeper, or switch to **Largest files**",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "review-before-deleting": {
+    "value": "yes",
+    "quote": "It acts only on the items you tick, and asks before it moves anything.",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "yes",
+    "quote": "Kipimo moves files to the Trash and never deletes them.",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "restores-cleaned-files": {
+    "value": "yes",
+    "quote": "Everything Kipimo removes goes to the Trash, where Finder's **Put Back** can restore it.",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "protects-important-files": {
+    "value": "yes",
+    "quote": "Kipimo won't move iCloud Drive's top-level folders, app containers, running apps or system folders.",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "Kipimo sends no analytics.",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "native-mac-app": {
+    "value": "yes",
+    "quote": "alternative to CleanMyMac for the Mac menu bar, written in Rust",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "menu-bar-app": {
+    "value": "yes",
+    "quote": "Click the menu bar icon to open the panel.",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "empties-the-trash": {
+    "value": "yes",
+    "quote": "**Empty Trash…** asks Finder to empty the Trash",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "cleans-mail-attachments": {
+    "value": "yes",
+    "quote": "Mail's copies of attachments you've opened",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "finds-device-backups": {
+    "value": "yes",
+    "quote": "iPhone and iPad backups older than 90 days",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "manages-startup-items": {
+    "value": "yes",
+    "quote": "Startup items lists everything set to start automatically",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "explains-item-safety": {
+    "value": "yes",
+    "quote": "Each category shows its size and a risk label",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "recommends-what-to-clean": {
+    "value": "yes",
+    "quote": "A suggestion, such as a cleanup or waiting app updates.",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "live-system-monitor": {
+    "value": "yes",
+    "quote": "shows free disk space, memory pressure, battery charge and power draw, CPU load and temperature, network speed",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "low-space-alerts": {
+    "value": "yes",
+    "quote": "the startup disk has less than 20 GB free",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "security-checks": {
+    "value": "yes",
+    "quote": "Whether XProtect, the malware protection built into macOS, is on, and when its definitions were updated",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Kipimo is in English, Simplified Chinese, Japanese, German, French, Spanish, Brazilian Portuguese and Korean",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "built-in-self-update": {
+    "value": "yes",
+    "quote": "Kipimo downloads the release from GitHub and installs it only if the download matches the checksum",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md"
+   },
+   "scheduled-automatic-cleaning": {
+    "value": "no",
+    "quote": "It acts only on the items you tick, and asks before it moves anything.",
+    "source": "https://github.com/piedol/kipimo/blob/93003c628e28604a48b8270ee18e8a5ba96ff478/README.md",
+    "second_check": true
+   }
+  },
+  "ege-arhan/ebb": {
+   "cleans-system-junk": {
+    "value": "yes",
+    "quote": "plus 60+ cache recipes for browsers, dev tools, creative apps and the system",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "cleans-developer-caches": {
+    "value": "yes",
+    "quote": "plus the tools' own cleanups (Docker, Homebrew, Xcode simulators, npm, pnpm, pip…)",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "cleans-project-build-folders": {
+    "value": "yes",
+    "quote": "Old `node_modules`, `target`, `.venv`, `Pods` in projects you haven't touched",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "cleans-xcode-junk": {
+    "value": "yes",
+    "quote": "the tools' own cleanups (Docker, Homebrew, Xcode simulators, npm, pnpm, pip…)",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "cleans-docker-data": {
+    "value": "yes",
+    "quote": "ebb prune # Docker, Homebrew, pnpm… own cleanups",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "cleans-browser-data": {
+    "value": "yes",
+    "quote": "plus 60+ cache recipes for browsers, dev tools, creative apps and the system",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "uninstalls-apps": {
+    "value": "yes",
+    "quote": "**Uninstall apps completely.**",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "finds-app-leftovers": {
+    "value": "yes",
+    "quote": "An app plus everything it left behind (support files, caches, preferences, containers) in one reviewed plan.",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "disk-usage-explorer": {
+    "value": "yes",
+    "quote": "ebb scan ~/Projects # where did the space go?",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "finds-large-or-old-files": {
+    "value": "yes",
+    "quote": "Large files you haven't opened in months, old installers in Downloads",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "finds-duplicate-files": {
+    "value": "yes",
+    "quote": "ebb dupes ~/Downloads # duplicate files",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "dry-run-preview": {
+    "value": "yes",
+    "quote": "Nothing moves until you confirm a plan you can read.",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "review-before-deleting": {
+    "value": "yes",
+    "quote": "Nothing moves until you confirm a plan you can read.",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "yes",
+    "quote": "Everything goes to the Trash and the journal remembers it for 90 days.",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "restores-cleaned-files": {
+    "value": "yes",
+    "quote": "ebb undo # restore a cleanup",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "protects-important-files": {
+    "value": "yes",
+    "quote": "System folders, your home root, key stores, cloud-sync folders and git repos with uncommitted changes are never touched.",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "**Free, with no limits and no telemetry.**",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "| Any, CLI only | `ebb-cli-*` archive |",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "menu-bar-app": {
+    "value": "yes",
+    "quote": "**Lives in your menu bar / tray.**",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "runs-beyond-macos": {
+    "value": "yes",
+    "quote": "Open source disk cleaner and AI-storage viewer for macOS, Windows and Linux.",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "scheduled-automatic-cleaning": {
+    "value": "yes",
+    "quote": "Schedule cleanups. By default Ebb only prepares a plan and tells you; automatic apply is opt-in per rule.",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "empties-the-trash": {
+    "value": "yes",
+    "quote": "restores its own items to where they came from, deletes selected items for good, or empties it",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "removes-old-downloads": {
+    "value": "yes",
+    "quote": "Large files you haven't opened in months, old installers in Downloads",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "cleans-ai-tool-data": {
+    "value": "yes",
+    "quote": "Claude Code, Codex, Cursor, Ollama, LM Studio, Hugging Face caches and more.",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "shrinks-files-without-deleting": {
+    "value": "yes",
+    "quote": "Duplicate copies become copy-on-write clones that share disk blocks",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "manages-startup-items": {
+    "value": "yes",
+    "quote": "the items that start with your computer (turn them off and on)",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "explains-item-safety": {
+    "value": "yes",
+    "quote": "Assistants can scan, explain and *plan*.",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "tracks-space-over-time": {
+    "value": "yes",
+    "quote": "A small chart shows how your free space changed over the last week or month.",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "recommends-what-to-clean": {
+    "value": "yes",
+    "quote": "One screen finds every kind of reclaimable space",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "cleanup-history-log": {
+    "value": "yes",
+    "quote": "Everything goes to the Trash and the journal remembers it for 90 days.",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "interactive-terminal-interface": {
+    "value": "yes",
+    "quote": "ebb clean # pick what to clean (interactive), moves to the Trash",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "scriptable-output": {
+    "value": "yes",
+    "quote": "Every command takes `--json`.",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "to a local MCP server in one step",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "the UI speaks English, Türkçe, Deutsch, Español and Français",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   },
+   "built-in-self-update": {
+    "value": "yes",
+    "quote": "**Auto-updates** from signed releases",
+    "source": "https://github.com/ege-arhan/ebb/blob/1f493715c8331914672a15cf7e0892c4c255cce3/README.md"
+   }
+  },
+  "coreyhaines31/diskforecast": {
+   "cleans-system-junk": {
+    "value": "yes",
+    "quote": "logs, Xcode leftovers, package manager caches",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "cleans-developer-caches": {
+    "value": "yes",
+    "quote": "logs, Xcode leftovers, package manager caches, what coding agents leave behind",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "cleans-project-build-folders": {
+    "value": "yes",
+    "quote": "build folders in old projects, build output that makes itself again on the next run",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "cleans-xcode-junk": {
+    "value": "yes",
+    "quote": "idle build output, Xcode DerivedData, or logs",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "cleans-docker-data": {
+    "value": "yes",
+    "quote": "simulators, Apple Intelligence and Siri models, and Docker. Each part you can clear has a fix",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "disk-usage-explorer": {
+    "value": "yes",
+    "quote": "it saves folder sizes, so it can show which folders grew since any day in the chart",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "finds-large-or-old-files": {
+    "value": "yes",
+    "quote": "Big downloads, disk images, VMs, local AI models",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "dry-run-preview": {
+    "value": "yes",
+    "quote": "diskforecast trash xcode-derived-data package-caches # shows what would move",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "review-before-deleting": {
+    "value": "yes",
+    "quote": "to the Trash, after a confirmation that lists what's included",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "yes",
+    "quote": "Files go to the Trash, where a cleanup can be undone",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "restores-cleaned-files": {
+    "value": "yes",
+    "quote": "diskforecast undo # puts back everything the last trash run moved",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "protects-important-files": {
+    "value": "yes",
+    "quote": "Anything a running app still has open is left alone",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "**Zero telemetry.** Checking for updates is the only time it goes online",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "The `diskforecast` command reads the forecast, what changed, and the cleanup list from Terminal",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "menu-bar-app": {
+    "value": "yes",
+    "quote": "A free menu bar app that forecasts when your disk will be full",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "scheduled-automatic-cleaning": {
+    "value": "yes",
+    "quote": "**Offers optional weekly maintenance.**",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "one-click-cleanup": {
+    "value": "yes",
+    "quote": "moves everything in the Safe to clear group to the Trash, after a confirmation",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "empties-the-trash": {
+    "value": "yes",
+    "quote": "emptying it from there works even on items Finder gives up on",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "reclaims-hidden-system-storage": {
+    "value": "yes",
+    "quote": "Local Time Machine snapshots, purgeable space, swap, the Spotlight index",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "cleans-ai-tool-data": {
+    "value": "yes",
+    "quote": "older Claude Code versions, and temp files from Claude Code sessions idle for 2 days",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "explains-item-safety": {
+    "value": "yes",
+    "quote": "what you can reclaim, with an ID and an explanation for each",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "accurate-size-measurement": {
+    "value": "yes",
+    "quote": "APFS clones and hard links are counted once",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "tracks-space-over-time": {
+    "value": "yes",
+    "quote": "Free space is checked every hour and saved once a day.",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "recommends-what-to-clean": {
+    "value": "yes",
+    "quote": "prepares a short list of rebuildable categories, starting with Trash",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "cleanup-history-log": {
+    "value": "yes",
+    "quote": "The last 30 runs stay in the cleanup plan's History, including skips.",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "low-space-alerts": {
+    "value": "yes",
+    "quote": "A notification when the forecast says full within a week, or space runs low",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "works-with-ai-agents": {
+    "value": "yes",
+    "quote": "gives you, or an AI agent, the forecast, what changed, and the cleanup list",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "configurable-scanning": {
+    "value": "yes",
+    "quote": "how long a project must be untouched before its build folders count as Safe to clear",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   },
+   "built-in-self-update": {
+    "value": "yes",
+    "quote": "It updates itself through [Sparkle]",
+    "source": "https://github.com/coreyhaines31/diskforecast/blob/e1ff924f9666c99718db43f004f3678e0baf0b26/README.md"
+   }
+  },
+  "alexkads/MAC-LIMPO": {
+   "cleans-system-junk": {
+    "value": "yes",
+    "quote": "**System** — logs, temporary files, `/var/folders`, app caches, Trash, System Data.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "cleans-developer-caches": {
+    "value": "yes",
+    "quote": "Cargo, Go, pnpm, Bun, npm/pip, NuGet, Dart/Flutter pub, Android SDK",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "cleans-project-build-folders": {
+    "value": "yes",
+    "quote": "`node_modules`, Rust `target/` and the Cargo build cache",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "cleans-xcode-junk": {
+    "value": "yes",
+    "quote": "Xcode DerivedData and archives, iOS simulators",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "cleans-docker-data": {
+    "value": "yes",
+    "quote": "Docker images/build cache",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "cleans-browser-data": {
+    "value": "yes",
+    "quote": "Safari/Chrome/Firefox caches",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "finds-app-leftovers": {
+    "value": "yes",
+    "quote": "creative apps, leftovers of uninstalled apps.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "disk-usage-explorer": {
+    "value": "yes",
+    "quote": "a treemap colored by file type, a folder tree, a file-type panel and the largest files.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "visual-disk-map": {
+    "value": "yes",
+    "quote": "a full map of the disk: every file read in seconds (millions of items), a treemap",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "finds-large-or-old-files": {
+    "value": "yes",
+    "quote": "a folder tree, a file-type panel and the largest files.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "dry-run-preview": {
+    "value": "yes",
+    "quote": "**Safe by default** — scan first, confirm before cleaning",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "review-before-deleting": {
+    "value": "yes",
+    "quote": "scan first, confirm before cleaning, Trash instead of delete where possible",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "yes",
+    "quote": "moving files to the Trash whenever possible so a cleanup can be undone.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "protects-important-files": {
+    "value": "yes",
+    "quote": "caches only (never your documents).",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "No telemetry, no account, no subscription.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "native-mac-app": {
+    "value": "yes",
+    "quote": "It is a native SwiftUI + AppKit app that lives in the menu bar",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "menu-bar-app": {
+    "value": "yes",
+    "quote": "a native menu bar cleaner for developers",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "empties-the-trash": {
+    "value": "yes",
+    "quote": "logs, temporary files, `/var/folders`, app caches, Trash, System Data.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "cleans-mail-attachments": {
+    "value": "yes",
+    "quote": "Slack, Messages and Mail attachments",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "reclaims-hidden-system-storage": {
+    "value": "yes",
+    "quote": "app caches, Trash, System Data.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "cleans-ai-tool-data": {
+    "value": "yes",
+    "quote": "Playwright, Cypress, Expo, local AI models.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "explains-item-safety": {
+    "value": "yes",
+    "quote": "See [what it cleans and why it is safe]",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "recommends-what-to-clean": {
+    "value": "yes",
+    "quote": "Apple Intelligence can write an on-device storage recommendation",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "**English and Portuguese** — the app follows your Mac's language",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "visual-themes": {
+    "value": "yes",
+    "quote": "Classic, Cyberpunk and Matrix themes are one click away.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "macos-shortcut-integration": {
+    "value": "yes",
+    "quote": "App Intents expose cleaning to Shortcuts and Siri.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "built-in-self-removal": {
+    "value": "yes",
+    "quote": "# Options: build a branch, choose the folder, preview, or uninstall",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md"
+   },
+   "restores-cleaned-files": {
+    "value": "partial",
+    "quote": "moving files to the Trash whenever possible so a cleanup can be undone.",
+    "source": "https://github.com/alexkads/MAC-LIMPO/blob/b6033ddca32d5d0866ee484dfc64f096d02b7ce8/README.md",
+    "second_check": true
+   }
+  },
+  "fernandevdaza/HealthyMac": {
+   "cleans-system-junk": {
+    "value": "yes",
+    "quote": "Caches, logs, leftovers from uninstalled apps, large files, duplicates, old installers",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "cleans-developer-caches": {
+    "value": "yes",
+    "quote": "package caches (npm, pnpm, Yarn, Bun, Cargo, Go, Gradle, Maven, pip, uv,",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "cleans-project-build-folders": {
+    "value": "yes",
+    "quote": "build artifacts in any project (`target`, `node_modules`, `.venv`, `.terraform`…)",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "cleans-xcode-junk": {
+    "value": "yes",
+    "quote": "Xcode (DerivedData, device support, simulators)",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "cleans-docker-data": {
+    "value": "yes",
+    "quote": "Cleanup commands run directly, without a shell or elevated privileges.",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "uninstalls-apps": {
+    "value": "yes",
+    "quote": "Size, leftovers and architecture of each app, an uninstaller",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "finds-app-leftovers": {
+    "value": "yes",
+    "quote": "Caches, logs, leftovers from uninstalled apps",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "disk-usage-explorer": {
+    "value": "yes",
+    "quote": "Disk map · click a folder to walk into it",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "visual-disk-map": {
+    "value": "yes",
+    "quote": "**Disk map and monitor.** A navigable treemap",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "finds-large-or-old-files": {
+    "value": "yes",
+    "quote": "leftovers from uninstalled apps, large files, duplicates, old installers",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "finds-duplicate-files": {
+    "value": "yes",
+    "quote": "leftovers from uninstalled apps, large files, duplicates, old installers",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "dry-run-preview": {
+    "value": "yes",
+    "quote": "Scan your Mac in simulation mode. Everything works, but nothing is deleted",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "review-before-deleting": {
+    "value": "yes",
+    "quote": "Review · what goes to the Trash, what is freed now and what stays",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "deletes-to-trash": {
+    "value": "yes",
+    "quote": "**Trash by default.** What goes there can be recovered.",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "protects-important-files": {
+    "value": "yes",
+    "quote": "It refuses credentials (`~/.ssh`, `~/.gnupg`, `~/.aws`…), synced folders, whole model stores",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "No account, no subscription, no telemetry.",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "**A command line.** `healthymac scan --json` and friends, for scripts.",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "finds-device-backups": {
+    "value": "yes",
+    "quote": "old installers, iOS backups and Time Machine snapshots.",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "reclaims-hidden-system-storage": {
+    "value": "yes",
+    "quote": "old installers, iOS backups and Time Machine snapshots.",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "cleans-ai-tool-data": {
+    "value": "yes",
+    "quote": "GGUF metadata, what fits in your unified memory according to Metal's real limit, abandoned downloads",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "manages-local-ai-models": {
+    "value": "yes",
+    "quote": "One inventory for LM Studio, Ollama, Hugging Face, MLX, oMLX, Whisper, llama.cpp",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "shrinks-files-without-deleting": {
+    "value": "yes",
+    "quote": "If two runtimes keep the same weights, it turns them into APFS clones.",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "manages-startup-items": {
+    "value": "yes",
+    "quote": "startup items with the orphaned ones flagged.",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "explains-item-safety": {
+    "value": "yes",
+    "quote": "who signed each startup item, and why one deserves a look",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "accurate-size-measurement": {
+    "value": "yes",
+    "quote": "HealthyMac asks APFS which blocks are exclusive, and separates what would be freed",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "cleanup-history-log": {
+    "value": "yes",
+    "quote": "**Everything is logged** in `~/Library/Logs/HealthyMac/history.jsonl`.",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "live-system-monitor": {
+    "value": "yes",
+    "quote": "live CPU, memory, network, temperature and battery",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "security-checks": {
+    "value": "yes",
+    "quote": "FileVault, SIP, Gatekeeper, the firewall, XProtect and pending updates",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "scriptable-output": {
+    "value": "yes",
+    "quote": "`healthymac scan --json` and friends, for scripts.",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Light or dark, English or Spanish: it follows macOS",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "visual-themes": {
+    "value": "yes",
+    "quote": "Light or dark, English or Spanish: it follows macOS",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "built-in-self-update": {
+    "value": "yes",
+    "quote": "the app updates itself from *Settings → Updates*",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md"
+   },
+   "restores-cleaned-files": {
+    "value": "partial",
+    "quote": "These are the exception to the Trash, and can't be undone",
+    "source": "https://github.com/fernandevdaza/HealthyMac/blob/6694338ca6375e6738a126a872b113da104defc5/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

@@ -1,0 +1,1861 @@
+{
+ "software": "Claude Cowork",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "works-on-local-files",
+   "name": "Works on local files",
+   "group": "Files and research"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Platforms and access"
+  },
+  {
+   "id": "creates-word-documents",
+   "name": "Creates Word documents",
+   "group": "Files and research"
+  },
+  {
+   "id": "creates-excel-spreadsheets",
+   "name": "Creates Excel spreadsheets",
+   "group": "Files and research"
+  },
+  {
+   "id": "creates-slide-presentations",
+   "name": "Creates slide presentations",
+   "group": "Files and research"
+  },
+  {
+   "id": "works-with-many-model-providers",
+   "name": "Works with many model providers",
+   "group": "Models and accounts"
+  },
+  {
+   "id": "accepts-your-own-api-key",
+   "name": "Accepts your own API key",
+   "group": "Models and accounts"
+  },
+  {
+   "id": "signs-in-with-existing-subscription",
+   "name": "Signs in with existing subscription",
+   "group": "Models and accounts"
+  },
+  {
+   "id": "runs-local-models",
+   "name": "Runs local models",
+   "group": "Models and accounts"
+  },
+  {
+   "id": "runs-on-linux",
+   "name": "Runs on Linux",
+   "group": "Platforms and access"
+  },
+  {
+   "id": "handles-multi-step-tasks",
+   "name": "Handles multi-step tasks",
+   "group": "Agent work"
+  },
+  {
+   "id": "asks-approval-before-actions",
+   "name": "Asks approval before actions",
+   "group": "Control and privacy"
+  },
+  {
+   "id": "adjustable-access-permissions",
+   "name": "Adjustable access permissions",
+   "group": "Control and privacy"
+  },
+  {
+   "id": "sandboxed-execution",
+   "name": "Sandboxed execution",
+   "group": "Control and privacy"
+  },
+  {
+   "id": "scheduled-tasks",
+   "name": "Scheduled tasks",
+   "group": "Agent work"
+  },
+  {
+   "id": "connects-mcp-tools",
+   "name": "Connects MCP tools",
+   "group": "Extensions and integrations"
+  },
+  {
+   "id": "custom-skills",
+   "name": "Custom skills",
+   "group": "Extensions and integrations"
+  },
+  {
+   "id": "installable-plugins",
+   "name": "Installable plugins",
+   "group": "Extensions and integrations"
+  },
+  {
+   "id": "imports-existing-setup",
+   "name": "Imports existing setup",
+   "group": "Extensions and integrations"
+  },
+  {
+   "id": "connects-to-business-apps",
+   "name": "Connects to business apps",
+   "group": "Extensions and integrations"
+  },
+  {
+   "id": "handles-pdf-files",
+   "name": "Handles PDF files",
+   "group": "Files and research"
+  },
+  {
+   "id": "organizes-files",
+   "name": "Organizes files",
+   "group": "Files and research"
+  },
+  {
+   "id": "previews-files-in-app",
+   "name": "Previews files in app",
+   "group": "Files and research"
+  },
+  {
+   "id": "shows-file-changes",
+   "name": "Shows file changes",
+   "group": "Files and research"
+  },
+  {
+   "id": "analyzes-data",
+   "name": "Analyzes data",
+   "group": "Files and research"
+  },
+  {
+   "id": "searches-the-web",
+   "name": "Searches the web",
+   "group": "Files and research"
+  },
+  {
+   "id": "writes-research-reports",
+   "name": "Writes research reports",
+   "group": "Files and research"
+  },
+  {
+   "id": "automates-a-web-browser",
+   "name": "Automates a web browser",
+   "group": "Agent work"
+  },
+  {
+   "id": "controls-desktop-apps",
+   "name": "Controls desktop apps",
+   "group": "Agent work"
+  },
+  {
+   "id": "runs-shell-commands",
+   "name": "Runs shell commands",
+   "group": "Agent work"
+  },
+  {
+   "id": "helps-with-coding",
+   "name": "Helps with coding",
+   "group": "Agent work"
+  },
+  {
+   "id": "shows-agent-activity",
+   "name": "Shows agent activity",
+   "group": "Control and privacy"
+  },
+  {
+   "id": "runs-agents-in-parallel",
+   "name": "Runs agents in parallel",
+   "group": "Agent work"
+  },
+  {
+   "id": "manages-running-tasks",
+   "name": "Manages running tasks",
+   "group": "Agent work"
+  },
+  {
+   "id": "resumes-interrupted-work",
+   "name": "Resumes interrupted work",
+   "group": "Agent work"
+  },
+  {
+   "id": "persistent-memory",
+   "name": "Persistent memory",
+   "group": "Agent work"
+  },
+  {
+   "id": "controls-spending",
+   "name": "Controls spending",
+   "group": "Control and privacy"
+  },
+  {
+   "id": "keeps-data-on-your-machine",
+   "name": "Keeps data on your machine",
+   "group": "Control and privacy"
+  },
+  {
+   "id": "no-telemetry",
+   "name": "No telemetry",
+   "group": "Control and privacy"
+  },
+  {
+   "id": "encrypts-sensitive-data",
+   "name": "Encrypts sensitive data",
+   "group": "Control and privacy"
+  },
+  {
+   "id": "works-without-an-account",
+   "name": "Works without an account",
+   "group": "Models and accounts"
+  },
+  {
+   "id": "connects-openai-compatible-endpoints",
+   "name": "Connects OpenAI-compatible endpoints",
+   "group": "Models and accounts"
+  },
+  {
+   "id": "setup-without-a-terminal",
+   "name": "Setup without a terminal",
+   "group": "Platforms and access"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command line interface",
+   "group": "Platforms and access"
+  },
+  {
+   "id": "web-browser-access",
+   "name": "Web browser access",
+   "group": "Platforms and access"
+  },
+  {
+   "id": "mobile-access",
+   "name": "Mobile access",
+   "group": "Platforms and access"
+  },
+  {
+   "id": "controlled-from-chat-apps",
+   "name": "Controlled from chat apps",
+   "group": "Platforms and access"
+  },
+  {
+   "id": "multiple-chat-sessions",
+   "name": "Multiple chat sessions",
+   "group": "Platforms and access"
+  },
+  {
+   "id": "voice-input",
+   "name": "Voice input",
+   "group": "Platforms and access"
+  },
+  {
+   "id": "sends-system-notifications",
+   "name": "Sends system notifications",
+   "group": "Platforms and access"
+  },
+  {
+   "id": "self-hostable",
+   "name": "Self-hostable",
+   "group": "Teams and deployment"
+  },
+  {
+   "id": "cloud-hosted-option",
+   "name": "Cloud hosted option",
+   "group": "Teams and deployment"
+  },
+  {
+   "id": "runs-headless",
+   "name": "Runs headless",
+   "group": "Teams and deployment"
+  },
+  {
+   "id": "connects-to-remote-computers",
+   "name": "Connects to remote computers",
+   "group": "Teams and deployment"
+  },
+  {
+   "id": "delegates-to-other-agents",
+   "name": "Delegates to other agents",
+   "group": "Extensions and integrations"
+  },
+  {
+   "id": "built-in-assistants",
+   "name": "Built-in assistants",
+   "group": "Extensions and integrations"
+  },
+  {
+   "id": "generates-images",
+   "name": "Generates images",
+   "group": "Files and research"
+  },
+  {
+   "id": "team-management",
+   "name": "Team management",
+   "group": "Teams and deployment"
+  },
+  {
+   "id": "organization-policy-controls",
+   "name": "Organization policy controls",
+   "group": "Teams and deployment"
+  },
+  {
+   "id": "developers-can-build-on-it",
+   "name": "Developers can build on it",
+   "group": "Teams and deployment"
+  }
+ ],
+ "answers": {
+  "aaif-goose/goose": {
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Use the native desktop app on macOS, Linux, or Windows",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "works-with-many-model-providers": {
+    "value": "yes",
+    "quote": "including Anthropic, OpenAI, Gemini, OpenRouter, and Amazon Bedrock.",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Load local models directly inside goose, without a separate model server",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "for macOS, Linux, and Windows.",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "connects-mcp-tools": {
+    "value": "yes",
+    "quote": "Connect tools and data through the [Model Context Protocol (MCP)]",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "analyzes-data": {
+    "value": "yes",
+    "quote": "general-purpose agent for coding, research, writing, automation, and data analysis.",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "helps-with-coding": {
+    "value": "yes",
+    "quote": "general-purpose agent for coding, research, writing, automation, and data analysis.",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "or work from the terminal with the CLI.",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "asks-approval-before-actions": {
+    "value": "yes",
+    "quote": "receives streamed responses, tool activity, and permission requests.",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   },
+   "developers-can-build-on-it": {
+    "value": "yes",
+    "quote": "make it the agent backend for your own application over ACP.",
+    "source": "https://github.com/aaif-goose/goose/blob/2c15ebd09365436b0e81a1d482f0e9bfef1708f8/README.md"
+   }
+  },
+  "iOfficeAI/AionUi": {
+   "works-on-local-files": {
+    "value": "yes",
+    "quote": "AI agents work alongside you on your computer — reading files, writing code",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "creates-word-documents": {
+    "value": "yes",
+    "quote": "**Output:** editable Word (`.docx`)",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "creates-excel-spreadsheets": {
+    "value": "yes",
+    "quote": "**Output:** usable Excel (`.xlsx/.xlsm/.csv`)",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "creates-slide-presentations": {
+    "value": "yes",
+    "quote": "**Output:** editable Morph PPT (`.pptx`)",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "works-with-many-model-providers": {
+    "value": "yes",
+    "quote": "AionUi supports **30+ AI platforms** including cloud services and local deployments.",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "accepts-your-own-api-key": {
+    "value": "yes",
+    "quote": "paste any API key to get started",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "**Local Models** — Ollama, LM Studio (via Custom platform with local API endpoint)",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "handles-multi-step-tasks": {
+    "value": "yes",
+    "quote": "**Yes — autonomous with your approval**",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "asks-approval-before-actions": {
+    "value": "yes",
+    "quote": "each agent has its own permission confirmation dialog; sidebar badge shows pending approvals",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "Set it up once, the AI agent runs automatically on schedule",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "connects-mcp-tools": {
+    "value": "yes",
+    "quote": "manage MCP (Model Context Protocol) tools in one place",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "custom-skills": {
+    "value": "yes",
+    "quote": "Import or create skills from **Settings → Skills**",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "installable-plugins": {
+    "value": "yes",
+    "quote": "Extension skills (contributed by third-party extensions)",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "handles-pdf-files": {
+    "value": "yes",
+    "quote": "Built-in skills include `pptx`, `docx`, `pdf`, `xlsx`, `mermaid`, and more.",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "organizes-files": {
+    "value": "yes",
+    "quote": "scheduled data aggregation, report generation, file organization, reminders",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "previews-files-in-app": {
+    "value": "yes",
+    "quote": "PDF, Word, Excel, PPT, code, Markdown, images, HTML, Diff — view everything without switching apps.",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "shows-file-changes": {
+    "value": "yes",
+    "quote": "automatically tracks file changes; supports live editing of Markdown, code, HTML",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "analyzes-data": {
+    "value": "yes",
+    "quote": "Generate/refresh spreadsheets with `xlsx` for analysis, auto-formatting, and charts",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "searches-the-web": {
+    "value": "yes",
+    "quote": "file read/write, web search, image generation, MCP (Model Context Protocol) tools",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "writes-research-reports": {
+    "value": "yes",
+    "quote": "**🎓 Academic Paper Writer** — Structured academic paper writing",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "automates-a-web-browser": {
+    "value": "yes",
+    "quote": "reading files, writing code, browsing the web, and automating tasks.",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "helps-with-coding": {
+    "value": "yes",
+    "quote": "reading files, writing code, browsing the web, and automating tasks.",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "shows-agent-activity": {
+    "value": "yes",
+    "quote": "You see everything the agent does, and you're always in control.",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "runs-agents-in-parallel": {
+    "value": "yes",
+    "quote": "run multiple agents simultaneously with independent context",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "manages-running-tasks": {
+    "value": "yes",
+    "quote": "Create, modify, enable/disable, delete, and view scheduled tasks anytime",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "File-based planning for complex tasks (Manus-style persistent markdown planning)",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "setup-without-a-terminal": {
+    "value": "yes",
+    "quote": "**No CLI tools to install** — the agent engine is built in",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "access via browser from phone, tablet, or any computer.",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "mobile-access": {
+    "value": "yes",
+    "quote": "access via browser from phone, tablet, or any computer.",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "controlled-from-chat-apps": {
+    "value": "yes",
+    "quote": "Cowork with your AI agent directly from Telegram",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "multiple-chat-sessions": {
+    "value": "yes",
+    "quote": "**Parallel Sessions** — run multiple agents simultaneously with independent context",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Supports LAN, cross-network, and server deployment.",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "delegates-to-other-agents": {
+    "value": "yes",
+    "quote": "breaks them into subtasks, and delegates to **Teammate** agents",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "built-in-assistants": {
+    "value": "yes",
+    "quote": "21 built-in professional assistants",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "generates-images": {
+    "value": "yes",
+    "quote": "file read/write, web search, image generation, tool use",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   },
+   "developers-can-build-on-it": {
+    "value": "yes",
+    "quote": "**extension** skills (loaded from the Extension SDK).",
+    "source": "https://github.com/iOfficeAI/AionUi/blob/e108b6b56b1a6eb99a00904878d0582f657b2908/readme.md"
+   }
+  },
+  "different-ai/openwork": {
+   "works-on-local-files": {
+    "value": "yes",
+    "quote": "where AI agents do real work on your own files.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "a desktop app for macOS, Windows, and Linux",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "works-with-many-model-providers": {
+    "value": "yes",
+    "quote": "works with any model (50+ providers and your own API keys)",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "accepts-your-own-api-key": {
+    "value": "yes",
+    "quote": "Bring your own API key, sign in with ChatGPT",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "signs-in-with-existing-subscription": {
+    "value": "yes",
+    "quote": "Bring your own API key, sign in with ChatGPT, or connect any OpenAI-compatible server.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "connects-openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "or connect any OpenAI-compatible server.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Runs on macOS, Windows, and Linux** as a desktop app.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "connects-mcp-tools": {
+    "value": "yes",
+    "quote": "lets teams share skills and MCP servers.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "custom-skills": {
+    "value": "yes",
+    "quote": "Publish skills and plugins through marketplaces",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "installable-plugins": {
+    "value": "yes",
+    "quote": "Import Agent Plugins or Anthropic-compatible plugins",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "imports-existing-setup": {
+    "value": "yes",
+    "quote": "Skills, Claude-compatible plugins, and MCP servers carry over.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "connects-to-business-apps": {
+    "value": "yes",
+    "quote": "MCP connections, Google Workspace, and Microsoft 365 capabilities into any compatible agent.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "Slack replies or scheduled summaries using connected apps",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Have Workbot operate Chrome or run shell commands",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "automates-a-web-browser": {
+    "value": "yes",
+    "quote": "Have Workbot operate Chrome or run shell commands",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "or use Differently for self-hosted sandboxes.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "no OpenWork account is required to use it.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "**Self-host** the team control plane on your own infrastructure.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "Add Workbot to Den, AI Gateway, and the headless runner",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "controlled-from-chat-apps": {
+    "value": "yes",
+    "quote": "Slack replies or scheduled summaries using connected apps",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "runs-headless": {
+    "value": "yes",
+    "quote": "Add Workbot to Den, AI Gateway, and the headless runner",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "team-management": {
+    "value": "yes",
+    "quote": "Invite teammates, create teams, and manage access from one place.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "organization-policy-controls": {
+    "value": "yes",
+    "quote": "Set desktop policies, and control which models and app versions your organization can use.",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   },
+   "developers-can-build-on-it": {
+    "value": "yes",
+    "quote": "Add one OpenWork MCP to Codex, Claude Code, Cursor, or another compatible agent",
+    "source": "https://github.com/different-ai/openwork/blob/be5afddab4c0c072f5b4416425baef7019481873/README.md"
+   }
+  },
+  "eigent-ai/eigent": {
+   "works-on-local-files": {
+    "value": "yes",
+    "quote": "Use a local folder as a Space and choose what agents can change.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "**Desktop app** — Electron",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "works-with-many-model-providers": {
+    "value": "yes",
+    "quote": "Use cloud-hosted models, bring your own key (BYOK), or run models locally",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "accepts-your-own-api-key": {
+    "value": "yes",
+    "quote": "Connect a hosted model with your API key or run a local model with Ollama.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Local model integration (vLLM, Ollama, LM Studio, etc.)",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "On macOS or Linux, run the command below and follow any PATH instructions.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "handles-multi-step-tasks": {
+    "value": "yes",
+    "quote": "Start building multi-agent workflows in minutes.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "adjustable-access-permissions": {
+    "value": "yes",
+    "quote": "Use a local folder as a Space and choose what agents can change.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "Schedule a weekly report or start a Task from a webhook.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "connects-mcp-tools": {
+    "value": "yes",
+    "quote": "✅ **MCP Integration**",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "custom-skills": {
+    "value": "yes",
+    "quote": "Save a workflow as a Skill and choose which agents can use it.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "organizes-files": {
+    "value": "yes",
+    "quote": "Organize desktop files",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "analyzes-data": {
+    "value": "yes",
+    "quote": "Workforce lets one agent gather sources while another analyzes data",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "searches-the-web": {
+    "value": "yes",
+    "quote": "Start with **Single Agent** to research a topic, edit files, or debug code.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "writes-research-reports": {
+    "value": "yes",
+    "quote": "then brings their findings together in a report.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "automates-a-web-browser": {
+    "value": "yes",
+    "quote": "✅ **Built-in Browser & Terminal Toolkits**",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "✅ **Built-in Browser & Terminal Toolkits**",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "helps-with-coding": {
+    "value": "yes",
+    "quote": "research a topic, edit files, or debug code.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "shows-agent-activity": {
+    "value": "yes",
+    "quote": "Eigent starts in the background and streams progress to the terminal.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "runs-agents-in-parallel": {
+    "value": "yes",
+    "quote": "Workforce lets one agent gather sources while another analyzes data",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "manages-running-tasks": {
+    "value": "yes",
+    "quote": "Run `eigent tasks` to list active Tasks, then `eigent follow TASK_ID` to watch one.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "keeps-data-on-your-machine": {
+    "value": "yes",
+    "quote": "fully standalone with complete control over your data, no cloud account required.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "fully standalone with complete control over your data, no cloud account required.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "setup-without-a-terminal": {
+    "value": "yes",
+    "quote": "✅ **Zero Setup** - No technical configuration required",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Run Tasks from your terminal, even when the desktop app is closed.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "[run it on your own infrastructure]",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "cloud-hosted-option": {
+    "value": "yes",
+    "quote": "For teams who prefer managed infrastructure, we also offer a cloud platform.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "runs-headless": {
+    "value": "yes",
+    "quote": "Run Tasks from your terminal, even when the desktop app is closed.",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   },
+   "organization-policy-controls": {
+    "value": "yes",
+    "quote": "**Identity and access** - SSO and access control",
+    "source": "https://github.com/eigent-ai/eigent/blob/aad2a191899caf9c2e65dcaa6d7011297981f72d/README.md"
+   }
+  },
+  "composio-community/open-claude-cowork": {
+   "desktop-app": {
+    "value": "yes",
+    "quote": "An open-source desktop chat application powered by Claude Agent SDK and Composio Tool Router.",
+    "source": "https://github.com/composio-community/open-claude-cowork/blob/52335ef50fd033cb5ce87068be0b5b546fa5b73d/README.md"
+   },
+   "works-with-many-model-providers": {
+    "value": "yes",
+    "quote": "**Multi-Provider Support** - Claude Agent SDK or Opencode for different models",
+    "source": "https://github.com/composio-community/open-claude-cowork/blob/52335ef50fd033cb5ce87068be0b5b546fa5b73d/README.md"
+   },
+   "accepts-your-own-api-key": {
+    "value": "yes",
+    "quote": "**Anthropic API key** from [console.anthropic.com]",
+    "source": "https://github.com/composio-community/open-claude-cowork/blob/52335ef50fd033cb5ce87068be0b5b546fa5b73d/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "macOS, Windows, Linux",
+    "source": "https://github.com/composio-community/open-claude-cowork/blob/52335ef50fd033cb5ce87068be0b5b546fa5b73d/README.md"
+   },
+   "handles-multi-step-tasks": {
+    "value": "yes",
+    "quote": "Automate your work end-to-end across desktop and all your work apps in one place.",
+    "source": "https://github.com/composio-community/open-claude-cowork/blob/52335ef50fd033cb5ce87068be0b5b546fa5b73d/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "**Scheduling** - Natural language reminders and cron jobs",
+    "source": "https://github.com/composio-community/open-claude-cowork/blob/52335ef50fd033cb5ce87068be0b5b546fa5b73d/README.md"
+   },
+   "connects-mcp-tools": {
+    "value": "yes",
+    "quote": "Composio Tool Router + MCP",
+    "source": "https://github.com/composio-community/open-claude-cowork/blob/52335ef50fd033cb5ce87068be0b5b546fa5b73d/README.md"
+   },
+   "custom-skills": {
+    "value": "yes",
+    "quote": "Extend Claude with custom skills by adding `SKILL.md` files to `.claude/skills/`",
+    "source": "https://github.com/composio-community/open-claude-cowork/blob/52335ef50fd033cb5ce87068be0b5b546fa5b73d/README.md"
+   },
+   "connects-to-business-apps": {
+    "value": "yes",
+    "quote": "**500+ app integrations** via Composio (Gmail, Slack, GitHub, Google Drive, and more).",
+    "source": "https://github.com/composio-community/open-claude-cowork/blob/52335ef50fd033cb5ce87068be0b5b546fa5b73d/README.md"
+   },
+   "automates-a-web-browser": {
+    "value": "yes",
+    "quote": "**Browser Automation** - Navigate, click, fill forms, screenshot",
+    "source": "https://github.com/composio-community/open-claude-cowork/blob/52335ef50fd033cb5ce87068be0b5b546fa5b73d/README.md"
+   },
+   "shows-agent-activity": {
+    "value": "yes",
+    "quote": "**Tool Visualization** - See tool inputs/outputs in the sidebar",
+    "source": "https://github.com/composio-community/open-claude-cowork/blob/52335ef50fd033cb5ce87068be0b5b546fa5b73d/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "**Persistent Memory** - Remembers facts, preferences, daily notes",
+    "source": "https://github.com/composio-community/open-claude-cowork/blob/52335ef50fd033cb5ce87068be0b5b546fa5b73d/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Select \"Terminal chat\" to test",
+    "source": "https://github.com/composio-community/open-claude-cowork/blob/52335ef50fd033cb5ce87068be0b5b546fa5b73d/README.md"
+   },
+   "controlled-from-chat-apps": {
+    "value": "yes",
+    "quote": "Personal AI assistant on messaging",
+    "source": "https://github.com/composio-community/open-claude-cowork/blob/52335ef50fd033cb5ce87068be0b5b546fa5b73d/README.md"
+   },
+   "multiple-chat-sessions": {
+    "value": "yes",
+    "quote": "Work automation, multi-chat sessions",
+    "source": "https://github.com/composio-community/open-claude-cowork/blob/52335ef50fd033cb5ce87068be0b5b546fa5b73d/README.md"
+   }
+  },
+  "kuse-ai/kuse_cowork": {
+   "works-on-local-files": {
+    "value": "yes",
+    "quote": "The agent will work within this folder context",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "Kuse Cowork is a lightweight, open-source desktop cowork agent",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "creates-slide-presentations": {
+    "value": "yes",
+    "quote": "Create slide decks from transcripts or rough outlines.",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "works-with-many-model-providers": {
+    "value": "yes",
+    "quote": "Works with Claude, GPT, local models, and more",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "accepts-your-own-api-key": {
+    "value": "yes",
+    "quote": "Use your own Anthropic, OpenAI, or local model APIs",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "**Local Models** - Configure Ollama/LM Studio endpoint",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "macOS (ARM & Intel), Windows, and Linux",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "handles-multi-step-tasks": {
+    "value": "yes",
+    "quote": "Review the plan and implementation steps",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "Uses Docker containers for secure command execution and complete isolation.",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "connects-mcp-tools": {
+    "value": "yes",
+    "quote": "Full support for Model Context Protocol (MCP) for seamless tool integration.",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "custom-skills": {
+    "value": "yes",
+    "quote": "Support for custom skills to extend agent capabilities.",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "handles-pdf-files": {
+    "value": "yes",
+    "quote": "Default skills are: docx, pdf, pptx, xlsx.",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "organizes-files": {
+    "value": "yes",
+    "quote": "Automatically extract metadata from large batches of documents.",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "analyzes-data": {
+    "value": "yes",
+    "quote": "Outlier detection, cross-tabulation, time-series insights.",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "writes-research-reports": {
+    "value": "yes",
+    "quote": "Combine articles, papers, notes, and web sources into coherent reports.",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Uses Docker containers to isolate all external command execution",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "shows-agent-activity": {
+    "value": "yes",
+    "quote": "Watch the AI agent work on your project",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "keeps-data-on-your-machine": {
+    "value": "yes",
+    "quote": "**Local storage** - all data stays on your machine",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "**No telemetry** - nothing is sent to our servers",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "connects-openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "Ollama, LM Studio, or any OpenAI-compatible endpoint",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md"
+   },
+   "creates-word-documents": {
+    "value": "partial",
+    "quote": "Kuse_cowork now supports basic operations on Docx with an integrated UI",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md",
+    "second_check": true
+   },
+   "creates-excel-spreadsheets": {
+    "value": "partial",
+    "quote": "Kuse_cowork now supports basic operations on Excel with an integrated UI.",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md",
+    "second_check": true
+   },
+   "setup-without-a-terminal": {
+    "value": "no",
+    "quote": "**🎯 Simplified Setup** - One-click installation for non-developers",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md",
+    "second_check": true
+   },
+   "mobile-access": {
+    "value": "no",
+    "quote": "**📱 Mobile Support** - Cross-platform mobile app support",
+    "source": "https://github.com/kuse-ai/kuse_cowork/blob/09c6ab05c661b5f3337eed503e988becc82b2af1/README.md",
+    "second_check": true
+   }
+  },
+  "CoWork-OS/CoWork-OS": {
+   "works-on-local-files": {
+    "value": "yes",
+    "quote": "does real work for you on your own computer, with files, documents, the browser",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "an AI agent desktop app for macOS and Windows",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "creates-word-documents": {
+    "value": "yes",
+    "quote": "Documents, spreadsheets, decks, web pages and PDFs open beside the agent, editable",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "creates-excel-spreadsheets": {
+    "value": "yes",
+    "quote": "the spreadsheet opens beside the chat, editable, and you can ask for changes in place",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "creates-slide-presentations": {
+    "value": "yes",
+    "quote": "Documents, spreadsheets, decks, web pages and PDFs open beside the agent, editable",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "works-with-many-model-providers": {
+    "value": "yes",
+    "quote": "Bring your own API key for OpenAI, Anthropic, Gemini, OpenRouter and other providers",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "accepts-your-own-api-key": {
+    "value": "yes",
+    "quote": "Bring your own API key for OpenAI, Anthropic, Gemini, OpenRouter",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "signs-in-with-existing-subscription": {
+    "value": "yes",
+    "quote": "sign in with ChatGPT, use a detected local Ollama model, or paste an API key",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "run local models through Ollama",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Linux servers: use the [packaged headless server]",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "handles-multi-step-tasks": {
+    "value": "yes",
+    "quote": "CoWork works through the steps, carries on after a restart",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "asks-approval-before-actions": {
+    "value": "yes",
+    "quote": "stops and asks before anything that leaves it: sending, network access, credentials, exports",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "adjustable-access-permissions": {
+    "value": "yes",
+    "quote": "Access profiles (Ask for approval, Approve for me, Full access, Custom) decide what waits for you",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "Approvals, sandbox, network and filesystem policy",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "Bots with their own memory, model and schedule",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "connects-mcp-tools": {
+    "value": "yes",
+    "quote": "for your coding tools' instructions, skills, MCP servers and allowed commands",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "custom-skills": {
+    "value": "yes",
+    "quote": "persona, memory, your own skills, model choice, chat bots",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "imports-existing-setup": {
+    "value": "yes",
+    "quote": "Bring your Hermes Agent or OpenClaw setup with you",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "connects-to-business-apps": {
+    "value": "yes",
+    "quote": "Updates to Salesforce, Jira, HubSpot, ServiceNow and Zendesk are previewed before you approve them",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "handles-pdf-files": {
+    "value": "yes",
+    "quote": "Documents, spreadsheets, decks, web pages and PDFs open beside the agent, editable",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "previews-files-in-app": {
+    "value": "yes",
+    "quote": "Results open beside the chat",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "shows-file-changes": {
+    "value": "yes",
+    "quote": "Real terminal tabs, diffs and test runs in the timeline",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "searches-the-web": {
+    "value": "yes",
+    "quote": "The agent browses in a visible window you can take over at any time",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "writes-research-reports": {
+    "value": "yes",
+    "quote": "hands back a report with its sources",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "automates-a-web-browser": {
+    "value": "yes",
+    "quote": "The agent browses in a visible window you can take over at any time",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "controls-desktop-apps": {
+    "value": "yes",
+    "quote": "The agent can read and operate an installed app's window without taking your pointer",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "Work on code with every command shown.",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "helps-with-coding": {
+    "value": "yes",
+    "quote": "Real terminal tabs, diffs and test runs in the timeline",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "shows-agent-activity": {
+    "value": "yes",
+    "quote": "The timeline shows each file read, command and edit as it happens.",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "resumes-interrupted-work": {
+    "value": "yes",
+    "quote": "CoWork works through the steps, carries on after a restart",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "What CoWork knows about you is plain markdown in a local git folder",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "keeps-data-on-your-machine": {
+    "value": "yes",
+    "quote": "Your workspace, memory, skills and history stay on your machine.",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "encrypts-sensitive-data": {
+    "value": "yes",
+    "quote": "Saved secrets are encrypted with AES-256",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "`cowork` opens the terminal UI and `cowork run \"who are you?\"` runs a one-shot task",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "controlled-from-chat-apps": {
+    "value": "yes",
+    "quote": "message it from WhatsApp, Telegram or Slack",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "voice-input": {
+    "value": "yes",
+    "quote": "Press a shortcut, say what you want, and CoWork does it in that app",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Linux server, Docker and remote access",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "runs-headless": {
+    "value": "yes",
+    "quote": "Linux servers: use the [packaged headless server]",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   },
+   "delegates-to-other-agents": {
+    "value": "yes",
+    "quote": "keep running your existing Hermes and hand tasks to it from CoWork over ACP",
+    "source": "https://github.com/CoWork-OS/CoWork-OS/blob/0530688913056209b97e614921f814d71f317678/README.md"
+   }
+  },
+  "AFK-surf/OpenBridge": {
+   "works-on-local-files": {
+    "value": "yes",
+    "quote": "Agent file edits happen in a sandbox first.",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "OpenBridge is a macOS-first local agent chat app",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "works-with-many-model-providers": {
+    "value": "yes",
+    "quote": "OpenBridge supports provider brands across subscription, direct API, OpenAI-compatible, Anthropic-compatible, and gateway routes",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "accepts-your-own-api-key": {
+    "value": "yes",
+    "quote": "Bring Your Own Key model providers",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "signs-in-with-existing-subscription": {
+    "value": "yes",
+    "quote": "OpenBridge can connect to third-party coding-agent subscriptions such as Codex and Claude Code",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "asks-approval-before-actions": {
+    "value": "yes",
+    "quote": "lets an agent inspect and operate local macOS apps after explicit approval",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "Agent file edits happen in a sandbox first.",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "Local memory, schedules, task status, title generation, and workspace preview flows.",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "custom-skills": {
+    "value": "yes",
+    "quote": "Skills are local capability packages with a `SKILL.md` entry point.",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "previews-files-in-app": {
+    "value": "yes",
+    "quote": "Workspace diff, preview, accept, and discard",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "shows-file-changes": {
+    "value": "yes",
+    "quote": "You can inspect every proposed change, accept only what you want",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "controls-desktop-apps": {
+    "value": "yes",
+    "quote": "Computer Use lets an agent inspect and operate local macOS apps",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "helps-with-coding": {
+    "value": "yes",
+    "quote": "for running coding and productivity agents on your own machine",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "shows-agent-activity": {
+    "value": "yes",
+    "quote": "with live status for active, waiting, and completed work",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "runs-agents-in-parallel": {
+    "value": "yes",
+    "quote": "Keep multiple agent runs visible at once through the macOS notch task UI",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "manages-running-tasks": {
+    "value": "yes",
+    "quote": "Keep multiple agent runs visible at once through the macOS notch task UI, with live status",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "Local memory, schedules, task status",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "keeps-data-on-your-machine": {
+    "value": "yes",
+    "quote": "Provider credentials are stored under the app's Application Support data, agent state is local",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "connects-openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "and custom OpenAI-compatible endpoints",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   },
+   "multiple-chat-sessions": {
+    "value": "yes",
+    "quote": "OpenBridge creates one local agent session per conversation.",
+    "source": "https://github.com/AFK-surf/OpenBridge/blob/a9ca905547309a7db9d6e9f246c554c4cc416a3c/README.md"
+   }
+  },
+  "Prof-Harita/terminaI": {
+   "works-on-local-files": {
+    "value": "yes",
+    "quote": "Review the largest files in my downloads folder, prioritizing the oldest first",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "works-with-many-model-providers": {
+    "value": "yes",
+    "quote": "using the models you already trust (Gemini, OpenAI, Local LLMs)",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "accepts-your-own-api-key": {
+    "value": "yes",
+    "quote": "export TERMINAI_API_KEY=\"your-gemini-key\"",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "Use free models on OpenRouter, run local LLMs",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Runs on Windows/Linux/macOS using the models you already trust",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "handles-multi-step-tasks": {
+    "value": "yes",
+    "quote": "TerminAI inspects your machine, proposes a plan, and executes it through **governed tools**",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "asks-approval-before-actions": {
+    "value": "yes",
+    "quote": "forces explicit human sign-off for mutating or destructive actions",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "using AppContainer (Windows) or MicroVMs to provide structural OS-level sandboxing",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "connects-mcp-tools": {
+    "value": "yes",
+    "quote": "first-class support for **MCP** (tool connectors)",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "A **real terminal operator** (true PTY): it can handle interactive sessions",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "helps-with-coding": {
+    "value": "yes",
+    "quote": "“Set up my machine for this repo.” “Fix my dev environment.”",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "Zero telemetry by design.",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "keeps-data-on-your-machine": {
+    "value": "yes",
+    "quote": "Nothing leaves your system, except for the > LLM provider you choose to use.",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "connects-openai-compatible-endpoints": {
+    "value": "yes",
+    "quote": "Connect to OpenAI Platform, OpenRouter, Ollama gateways, or any `/chat/completions` endpoint.",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "TerminAI is the CLI that operates your machine with permissions you control.",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "sends-system-notifications": {
+    "value": "yes",
+    "quote": "If it drops below $90,000, send > a system notification",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "runs-headless": {
+    "value": "yes",
+    "quote": "for developers, power users, and headless environments",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "connects-to-remote-computers": {
+    "value": "yes",
+    "quote": "Remotely control your servers",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md"
+   },
+   "desktop-app": {
+    "value": "partial",
+    "quote": "Desktop (preview):** a Tauri wrapper around the same engine",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md",
+    "second_check": true
+   },
+   "voice-input": {
+    "value": "partial",
+    "quote": "desktop/voice/remote features are optional previews",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md",
+    "second_check": true
+   },
+   "self-hostable": {
+    "value": "partial",
+    "quote": "Self-hosted relay server (optional/preview; not provided as a service)",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md",
+    "second_check": true
+   },
+   "cloud-hosted-option": {
+    "value": "no",
+    "quote": "This is not:** - A hosted service.",
+    "source": "https://github.com/Prof-Harita/terminaI/blob/4b816c7acc5a89afb692d512c046cdc61bf6186b/README.md",
+    "second_check": true
+   }
+  },
+  "Astro-Han/pawwork": {
+   "works-on-local-files": {
+    "value": "yes",
+    "quote": "It reads and writes documents, spreadsheets, PDFs, code projects, and generated output files on your machine.",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "A free, open-source desktop AI agent for macOS and Windows",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "creates-word-documents": {
+    "value": "yes",
+    "quote": "DSH's Word, PowerPoint and Excel skills run on a bundled Python 3.12",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "creates-excel-spreadsheets": {
+    "value": "yes",
+    "quote": "extract key fields from invoices into a reviewable spreadsheet",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "creates-slide-presentations": {
+    "value": "yes",
+    "quote": "Bundled `.docx` / `.xlsx` / `.pptx` / PDF skills with a bundled Python toolchain",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "works-with-many-model-providers": {
+    "value": "yes",
+    "quote": "Any provider the DSH model adapter supports will work.",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "accepts-your-own-api-key": {
+    "value": "yes",
+    "quote": "On first launch it asks you to choose a provider and paste an API key",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "handles-multi-step-tasks": {
+    "value": "yes",
+    "quote": "PawWork works with the files, tools, models, and search it needs.",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "yes",
+    "quote": "pinned set of first-party `@deepseek-ai/dsh-*` packages (sessions, tools, sandbox, compaction, web search, subagents)",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "scheduled-tasks": {
+    "value": "yes",
+    "quote": "Automations run a saved task on a cron schedule",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "custom-skills": {
+    "value": "yes",
+    "quote": "The PDF skill in [`skills/`] runs through a bundled [`uv`]",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "installable-plugins": {
+    "value": "yes",
+    "quote": "DSH plugins from the wider community install and run inside PawWork.",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "handles-pdf-files": {
+    "value": "yes",
+    "quote": "merge PDFs and organize the output files",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "organizes-files": {
+    "value": "yes",
+    "quote": "merge PDFs and organize the output files",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "analyzes-data": {
+    "value": "yes",
+    "quote": "summarize a CSV and write a short report",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "searches-the-web": {
+    "value": "yes",
+    "quote": "Web search is built in",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "writes-research-reports": {
+    "value": "yes",
+    "quote": "compare product pages and prepare a decision memo",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "helps-with-coding": {
+    "value": "yes",
+    "quote": "inspect a code project and explain what to change",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "shows-agent-activity": {
+    "value": "yes",
+    "quote": "Review the steps, outputs, and files before you use the result.",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "no terminal, no subscription. Bring your own model key.",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   },
+   "setup-without-a-terminal": {
+    "value": "yes",
+    "quote": "packaged as a finished product — no terminal, no subscription",
+    "source": "https://github.com/Astro-Han/pawwork/blob/90dc7d6578669f3a3c9d87bccb41be21ffaaddf0/README.md"
+   }
+  },
+  "imjszhang/Deepseek-Cowork": {
+   "works-on-local-files": {
+    "value": "yes",
+    "quote": "Browse, organize, and preview your workspace files",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "`npm start` launches the Electron desktop app.",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "npm run build:linux # Linux (AppImage, deb, rpm)",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "handles-multi-step-tasks": {
+    "value": "yes",
+    "quote": "Turn natural language requests into multi-step AI workflows",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "custom-skills": {
+    "value": "yes",
+    "quote": "Deploy custom skill from any path",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "installable-plugins": {
+    "value": "yes",
+    "quote": "Deploy custom module from any path",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "organizes-files": {
+    "value": "yes",
+    "quote": "Sort files in my downloads folder by type",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "previews-files-in-app": {
+    "value": "yes",
+    "quote": "Browse, organize, and preview your workspace files",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "persistent-memory": {
+    "value": "yes",
+    "quote": "AI remembers conversation context, understands your habits",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "no-telemetry": {
+    "value": "yes",
+    "quote": "Fully auditable code with no telemetry or tracking",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "encrypts-sensitive-data": {
+    "value": "yes",
+    "quote": "All messages are encrypted locally before transmission",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Manage LocalService directly from terminal",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "Use DeepSeek Cowork directly in your browser without installing the desktop app.",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "mobile-access": {
+    "value": "yes",
+    "quote": "Use the Happy App ([iOS] / [Android] ) to monitor and control AI tasks on the go",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "sends-system-notifications": {
+    "value": "yes",
+    "quote": "Get alerted when AI needs permission or encounters errors",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "✅ Supports private deployment",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   },
+   "asks-approval-before-actions": {
+    "value": "yes",
+    "quote": "Get alerted when AI needs permission or encounters errors",
+    "source": "https://github.com/imjszhang/Deepseek-Cowork/blob/8b18d23b931eaafca19b87688886fda73eea37bd/README.md"
+   }
+  },
+  "patrickjaja/claude-cowork-service": {
+   "runs-on-linux": {
+    "value": "yes",
+    "quote": "Native Linux backend for Claude Desktop's **Cowork** feature.",
+    "source": "https://github.com/patrickjaja/claude-cowork-service/blob/b7c9c9c9e18c2d6f8177795ecbfdf0cb5c7f6a9e/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "**Native** (default) - runs commands directly on the host, no VM overhead.",
+    "source": "https://github.com/patrickjaja/claude-cowork-service/blob/b7c9c9c9e18c2d6f8177795ecbfdf0cb5c7f6a9e/README.md"
+   },
+   "helps-with-coding": {
+    "value": "yes",
+    "quote": "The daemon spawns `claude` CLI instances for every coding task",
+    "source": "https://github.com/patrickjaja/claude-cowork-service/blob/b7c9c9c9e18c2d6f8177795ecbfdf0cb5c7f6a9e/README.md"
+   },
+   "delegates-to-other-agents": {
+    "value": "yes",
+    "quote": "delegate tasks to a sandboxed Claude Code instance",
+    "source": "https://github.com/patrickjaja/claude-cowork-service/blob/b7c9c9c9e18c2d6f8177795ecbfdf0cb5c7f6a9e/README.md"
+   },
+   "sandboxed-execution": {
+    "value": "partial",
+    "quote": "**KVM** (experimental) - runs sessions inside a QEMU/KVM virtual machine",
+    "source": "https://github.com/patrickjaja/claude-cowork-service/blob/b7c9c9c9e18c2d6f8177795ecbfdf0cb5c7f6a9e/README.md",
+    "second_check": true
+   }
+  },
+  "coasty-ai/open-cowork": {
+   "works-on-local-files": {
+    "value": "yes",
+    "quote": "_\"rename these files and email the report\"_ — and watch it execute",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "starts the backend and web UI, then opens the desktop app",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "works-with-many-model-providers": {
+    "value": "yes",
+    "quote": "Anthropic, OpenAI, Gemini, xAI, Mistral, Groq, OpenRouter, or a local model.",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "accepts-your-own-api-key": {
+    "value": "yes",
+    "quote": "The desktop detects the key, picks a vision-capable model, and tells you what it chose.",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "with **Ollama / LM Studio** for a model running entirely on your machine, no key and no cloud.",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "handles-multi-step-tasks": {
+    "value": "yes",
+    "quote": "and watch it execute step by step with a live screen view.",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "asks-approval-before-actions": {
+    "value": "yes",
+    "quote": "an explicit confirm-the-cost handshake before anything billable starts.",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "automates-a-web-browser": {
+    "value": "yes",
+    "quote": "An open-source agentic coworker that sees a screen and acts on it — your own desktop, a cloud VM, or a browser.",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "controls-desktop-apps": {
+    "value": "yes",
+    "quote": "Local control moves your **real** mouse and keyboard.",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "shows-agent-activity": {
+    "value": "yes",
+    "quote": "durable event timeline (SSE with replay); cancel, resume, or take over from web, desktop, or phone.",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "manages-running-tasks": {
+    "value": "yes",
+    "quote": "cancel, resume, or take over from web, desktop, or phone.",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "resumes-interrupted-work": {
+    "value": "yes",
+    "quote": "durable event timeline (SSE with replay); cancel, resume, or take over",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "controls-spending": {
+    "value": "yes",
+    "quote": "validation, cost estimates, and hard server-side budget caps.",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "encrypts-sensitive-data": {
+    "value": "yes",
+    "quote": "BYO LLM keys follow the same rule, encrypted with your OS keychain.",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "cancel, resume, or take over from web, desktop, or phone.",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "mobile-access": {
+    "value": "yes",
+    "quote": "apps/mobile Expo / React Native companion (monitor + approve)",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "sends-system-notifications": {
+    "value": "yes",
+    "quote": "when it pauses for approval, the banner pops on your phone.",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "cloud-hosted-option": {
+    "value": "yes",
+    "quote": "hand over a goal with no machine at all; Coasty provisions a fresh VM",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "connects-to-remote-computers": {
+    "value": "yes",
+    "quote": "provision cloud VMs, snapshot, stop, terminate, with live rates.",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "developers-can-build-on-it": {
+    "value": "yes",
+    "quote": "Recipes: cross-device approval, workflows, scripting the loop",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md"
+   },
+   "works-without-an-account": {
+    "value": "partial",
+    "quote": "With no key set it runs in **demo mode**: a bundled mock server and a throwaway sandbox key. No account",
+    "source": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md",
+    "second_check": true
+   }
+  },
+  "openinterpreter/interpreter-workstation": {
+   "works-on-local-files": {
+    "value": "yes",
+    "quote": "They read local files through the app's permissioned file boundary",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "The desktop app normally connects to the computer it runs on",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "works-with-many-model-providers": {
+    "value": "yes",
+    "quote": "use your choice of supported cloud provider or local model",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "runs-local-models": {
+    "value": "yes",
+    "quote": "use your choice of supported cloud provider or local model",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "handles-multi-step-tasks": {
+    "value": "yes",
+    "quote": "let a thread pursue a durable objective across long execution and context compaction.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "adjustable-access-permissions": {
+    "value": "yes",
+    "quote": "control which files and applications each agent may access.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "custom-skills": {
+    "value": "yes",
+    "quote": "preserves user and enterprise skills, and backs up local edits before replacing a managed skill.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "installable-plugins": {
+    "value": "yes",
+    "quote": "Configuration, sessions, plugins, and global skills therefore work across both surfaces.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "previews-files-in-app": {
+    "value": "yes",
+    "quote": "embedded read-only viewers for DOCX, XLSX, and PPTX files.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "controls-desktop-apps": {
+    "value": "yes",
+    "quote": "The browser extension and computer-use driver are pinned Git submodules",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "works-without-an-account": {
+    "value": "yes",
+    "quote": "it does not require an Interpreter account.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Terminal OIX uses an independently movable `current` selector",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "web-browser-access": {
+    "value": "yes",
+    "quote": "a static browser renderer for the complete Workstation shell",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "It is a self-hostable alternative to proprietary work agents",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "connects-to-remote-computers": {
+    "value": "yes",
+    "quote": "the same shell can also connect to a remote computer through its shared browser bridge.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "developers-can-build-on-it": {
+    "value": "yes",
+    "quote": "A custom read-only frontend can use the versioned [publication API]",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md"
+   },
+   "organization-policy-controls": {
+    "value": "partial",
+    "quote": "See [Enterprise deployment] for the current controls and the remaining production-hardening checklist.",
+    "source": "https://github.com/openinterpreter/interpreter-workstation/blob/0ec18b5f1a78ec1605e2c01abd61af4d4571d944/README.md",
+    "second_check": true
+   }
+  },
+  "opencowork-ai/opencowork": {
+   "desktop-app": {
+    "value": "no",
+    "quote": "- [ ] Desktop app",
+    "source": "https://github.com/opencowork-ai/opencowork/blob/b02fe7ef42857b64ba5c643de2e15ebb69024374/README.md",
+    "second_check": true
+   },
+   "sandboxed-execution": {
+    "value": "no",
+    "quote": "- [ ] Sandbox providers",
+    "source": "https://github.com/opencowork-ai/opencowork/blob/b02fe7ef42857b64ba5c643de2e15ebb69024374/README.md",
+    "second_check": true
+   }
+  }
+ }
+}

@@ -1,0 +1,1077 @@
+{
+ "software": "rsync",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "works-with-rsync-peers",
+   "name": "Works with rsync peers",
+   "group": "Connections"
+  },
+  {
+   "id": "accepts-rsync-options",
+   "name": "Accepts rsync options",
+   "group": "Usability and platforms"
+  },
+  {
+   "id": "syncs-over-ssh",
+   "name": "Syncs over SSH",
+   "group": "Connections"
+  },
+  {
+   "id": "delta-transfers",
+   "name": "Delta transfers",
+   "group": "Sync behavior"
+  },
+  {
+   "id": "skips-unchanged-files",
+   "name": "Skips unchanged files",
+   "group": "Sync behavior"
+  },
+  {
+   "id": "syncs-local-directories",
+   "name": "Syncs local directories",
+   "group": "Sync behavior"
+  },
+  {
+   "id": "deletes-extra-destination-files",
+   "name": "Deletes extra destination files",
+   "group": "Sync behavior"
+  },
+  {
+   "id": "dry-run-mode",
+   "name": "Dry run mode",
+   "group": "Safety and checks"
+  },
+  {
+   "id": "file-filtering",
+   "name": "File filtering",
+   "group": "Sync behavior"
+  },
+  {
+   "id": "preserves-file-metadata",
+   "name": "Preserves file metadata",
+   "group": "Files and metadata"
+  },
+  {
+   "id": "preserves-links",
+   "name": "Preserves links",
+   "group": "Files and metadata"
+  },
+  {
+   "id": "runs-on-windows",
+   "name": "Runs on Windows",
+   "group": "Usability and platforms"
+  },
+  {
+   "id": "two-way-sync",
+   "name": "Two-way sync",
+   "group": "Sync behavior"
+  },
+  {
+   "id": "verifies-files-by-checksum",
+   "name": "Verifies files by checksum",
+   "group": "Safety and checks"
+  },
+  {
+   "id": "parallel-transfers",
+   "name": "Parallel transfers",
+   "group": "Sync behavior"
+  },
+  {
+   "id": "compresses-data-in-transit",
+   "name": "Compresses data in transit",
+   "group": "Connections"
+  },
+  {
+   "id": "resumable-or-in-place-updates",
+   "name": "Resumable or in-place updates",
+   "group": "Sync behavior"
+  },
+  {
+   "id": "shows-transfer-progress",
+   "name": "Shows transfer progress",
+   "group": "Usability and platforms"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command-line interface",
+   "group": "Usability and platforms"
+  },
+  {
+   "id": "syncs-with-amazon-s3",
+   "name": "Syncs with Amazon S3",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "syncs-with-google-drive",
+   "name": "Syncs with Google Drive",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "syncs-with-onedrive",
+   "name": "Syncs with OneDrive",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "syncs-with-dropbox",
+   "name": "Syncs with Dropbox",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "syncs-over-sftp",
+   "name": "Syncs over SFTP",
+   "group": "Connections"
+  },
+  {
+   "id": "syncs-with-smb-shares",
+   "name": "Syncs with SMB shares",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "syncs-over-webdav",
+   "name": "Syncs over WebDAV",
+   "group": "Connections"
+  },
+  {
+   "id": "syncs-with-backblaze-b2",
+   "name": "Syncs with Backblaze B2",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "syncs-with-google-cloud-storage",
+   "name": "Syncs with Google Cloud Storage",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "syncs-with-azure-blob",
+   "name": "Syncs with Azure Blob",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "syncs-with-icloud-drive",
+   "name": "Syncs with iCloud Drive",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "syncs-with-google-photos",
+   "name": "Syncs with Google Photos",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "syncs-over-ftp",
+   "name": "Syncs over FTP",
+   "group": "Connections"
+  },
+  {
+   "id": "cloud-to-cloud-transfers",
+   "name": "Cloud-to-cloud transfers",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "encrypts-stored-files",
+   "name": "Encrypts stored files",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "mounts-storage-as-filesystem",
+   "name": "Mounts storage as filesystem",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "backs-up-replaced-files",
+   "name": "Backs up replaced files",
+   "group": "Safety and checks"
+  },
+  {
+   "id": "compares-against-reference-directories",
+   "name": "Compares against reference directories",
+   "group": "Sync behavior"
+  },
+  {
+   "id": "removes-source-after-transfer",
+   "name": "Removes source after transfer",
+   "group": "Sync behavior"
+  },
+  {
+   "id": "preserves-acls-or-extended-attributes",
+   "name": "Preserves ACLs or extended attributes",
+   "group": "Files and metadata"
+  },
+  {
+   "id": "handles-sparse-files",
+   "name": "Handles sparse files",
+   "group": "Files and metadata"
+  },
+  {
+   "id": "runs-as-a-server",
+   "name": "Runs as a server",
+   "group": "Server mode"
+  },
+  {
+   "id": "configurable-server-modules",
+   "name": "Configurable server modules",
+   "group": "Server mode"
+  },
+  {
+   "id": "confines-file-access",
+   "name": "Confines file access",
+   "group": "Safety and checks"
+  },
+  {
+   "id": "sandboxes-its-processes",
+   "name": "Sandboxes its processes",
+   "group": "Safety and checks"
+  },
+  {
+   "id": "custom-remote-shell",
+   "name": "Custom remote shell",
+   "group": "Connections"
+  },
+  {
+   "id": "built-in-ssh-client",
+   "name": "Built-in SSH client",
+   "group": "Connections"
+  },
+  {
+   "id": "detailed-logging",
+   "name": "Detailed logging",
+   "group": "Usability and platforms"
+  },
+  {
+   "id": "file-listing-or-indexing",
+   "name": "File listing or indexing",
+   "group": "Usability and platforms"
+  },
+  {
+   "id": "runs-on-openbsd",
+   "name": "Runs on OpenBSD",
+   "group": "Usability and platforms"
+  },
+  {
+   "id": "usable-as-a-library",
+   "name": "Usable as a library",
+   "group": "Usability and platforms"
+  },
+  {
+   "id": "combines-or-aliases-remotes",
+   "name": "Combines or aliases remotes",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "serves-files-to-other-apps",
+   "name": "Serves files to other apps",
+   "group": "Server mode"
+  },
+  {
+   "id": "splits-large-files",
+   "name": "Splits large files",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "compresses-stored-files",
+   "name": "Compresses stored files",
+   "group": "Cloud and storage"
+  },
+  {
+   "id": "reads-archive-files",
+   "name": "Reads archive files",
+   "group": "Files and metadata"
+  },
+  {
+   "id": "converts-filename-encodings",
+   "name": "Converts filename encodings",
+   "group": "Files and metadata"
+  },
+  {
+   "id": "replayable-batch-files",
+   "name": "Replayable batch files",
+   "group": "Sync behavior"
+  },
+  {
+   "id": "ipv6-or-international-hostnames",
+   "name": "IPv6 or international hostnames",
+   "group": "Connections"
+  },
+  {
+   "id": "quic-transport",
+   "name": "QUIC transport",
+   "group": "Connections"
+  },
+  {
+   "id": "kernel-accelerated-transfers",
+   "name": "Kernel-accelerated transfers",
+   "group": "Connections"
+  }
+ ],
+ "answers": {
+  "rclone/rclone": {
+   "skips-unchanged-files": {
+    "value": "yes",
+    "quote": "[Copy] mode to just copy new/changed files",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "syncs-local-directories": {
+    "value": "yes",
+    "quote": "The local filesystem [:page_facing_up:]",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "deletes-extra-destination-files": {
+    "value": "yes",
+    "quote": "[Sync] (one way) mode to make a directory identical",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "preserves-file-metadata": {
+    "value": "yes",
+    "quote": "Timestamps preserved on files",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "two-way-sync": {
+    "value": "yes",
+    "quote": "[Bisync] (two way) to keep two directories in sync bidirectionally",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "verifies-files-by-checksum": {
+    "value": "yes",
+    "quote": "MD5/SHA-1 hashes checked at all times for file integrity",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "parallel-transfers": {
+    "value": "yes",
+    "quote": "Multi-threaded downloads to local disk",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "is a command-line program to sync files and directories",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "syncs-with-amazon-s3": {
+    "value": "yes",
+    "quote": "Amazon S3 [:page_facing_up:]",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "syncs-with-google-drive": {
+    "value": "yes",
+    "quote": "Google Drive [:page_facing_up:]",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "syncs-with-onedrive": {
+    "value": "yes",
+    "quote": "Microsoft OneDrive [:page_facing_up:]",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "syncs-with-dropbox": {
+    "value": "yes",
+    "quote": "Dropbox [:page_facing_up:]",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "syncs-over-sftp": {
+    "value": "yes",
+    "quote": "SFTP [:page_facing_up:]",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "syncs-with-smb-shares": {
+    "value": "yes",
+    "quote": "SMB / CIFS [:page_facing_up:]",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "syncs-over-webdav": {
+    "value": "yes",
+    "quote": "WebDAV [:page_facing_up:]",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "syncs-with-backblaze-b2": {
+    "value": "yes",
+    "quote": "Backblaze B2 [:page_facing_up:]",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "syncs-with-google-cloud-storage": {
+    "value": "yes",
+    "quote": "Google Cloud Storage [:page_facing_up:]",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "syncs-with-azure-blob": {
+    "value": "yes",
+    "quote": "Microsoft Azure Blob Storage [:page_facing_up:]",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "syncs-with-icloud-drive": {
+    "value": "yes",
+    "quote": "iCloud Drive [:page_facing_up:]",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "syncs-with-google-photos": {
+    "value": "yes",
+    "quote": "Google Photos [:page_facing_up:]",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "syncs-over-ftp": {
+    "value": "yes",
+    "quote": "FTP [:page_facing_up:]",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "cloud-to-cloud-transfers": {
+    "value": "yes",
+    "quote": "Can sync to and from network, e.g. two different cloud accounts",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "encrypts-stored-files": {
+    "value": "yes",
+    "quote": "Crypt: encrypt files [:page_facing_up:]",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "mounts-storage-as-filesystem": {
+    "value": "yes",
+    "quote": "Optional FUSE mount ([rclone mount] )",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "combines-or-aliases-remotes": {
+    "value": "yes",
+    "quote": "Combine: combine multiple remotes into a directory tree",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "serves-files-to-other-apps": {
+    "value": "yes",
+    "quote": "Can [serve] local or remote files over HTTP/WebDAV/FTP/SFTP/DLNA",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "splits-large-files": {
+    "value": "yes",
+    "quote": "Chunker: split large files",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "compresses-stored-files": {
+    "value": "yes",
+    "quote": "Optional transparent compression ([Compress] )",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   },
+   "reads-archive-files": {
+    "value": "yes",
+    "quote": "Archive: read archive files",
+    "source": "https://github.com/rclone/rclone/blob/8c7410122f23cd2f6e4681e5b5a3891a264b9b0a/README.md"
+   }
+  },
+  "kristapsdz/openrsync": {
+   "works-with-rsync-peers": {
+    "value": "yes",
+    "quote": "It's compatible with a modern rsync (3.1.3 is used for testing",
+    "source": "https://github.com/kristapsdz/openrsync/blob/8235c68f11b4fad5e24849a01d04ea153c29ee28/README.md"
+   },
+   "syncs-over-ssh": {
+    "value": "yes",
+    "quote": "starts the server openrsync on the remote host over [ssh(1)]",
+    "source": "https://github.com/kristapsdz/openrsync/blob/8235c68f11b4fad5e24849a01d04ea153c29ee28/README.md"
+   },
+   "delta-transfers": {
+    "value": "yes",
+    "quote": "Otherwise, the receiver examines each file in blocks of a fixed size.",
+    "source": "https://github.com/kristapsdz/openrsync/blob/8235c68f11b4fad5e24849a01d04ea153c29ee28/README.md"
+   },
+   "skips-unchanged-files": {
+    "value": "yes",
+    "quote": "This happens if the file size and last modification time are the same.",
+    "source": "https://github.com/kristapsdz/openrsync/blob/8235c68f11b4fad5e24849a01d04ea153c29ee28/README.md"
+   },
+   "dry-run-mode": {
+    "value": "yes",
+    "quote": "write access to the disc---but only when not in dry-run mode (**-n**).",
+    "source": "https://github.com/kristapsdz/openrsync/blob/8235c68f11b4fad5e24849a01d04ea153c29ee28/README.md"
+   },
+   "preserves-links": {
+    "value": "yes",
+    "quote": "The symbolic link is updated to point to the correct target.",
+    "source": "https://github.com/kristapsdz/openrsync/blob/8235c68f11b4fad5e24849a01d04ea153c29ee28/README.md"
+   },
+   "verifies-files-by-checksum": {
+    "value": "yes",
+    "quote": "the whole file is hashed using an MD4 hash. These hashes are then compared",
+    "source": "https://github.com/kristapsdz/openrsync/blob/8235c68f11b4fad5e24849a01d04ea153c29ee28/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "The client openrsync process is executed by the user.",
+    "source": "https://github.com/kristapsdz/openrsync/blob/8235c68f11b4fad5e24849a01d04ea153c29ee28/README.md"
+   },
+   "runs-as-a-server": {
+    "value": "yes",
+    "quote": "on a remote host either on-demand over [ssh(1)] or as a persistent network daemon.",
+    "source": "https://github.com/kristapsdz/openrsync/blob/8235c68f11b4fad5e24849a01d04ea153c29ee28/README.md"
+   },
+   "confines-file-access": {
+    "value": "yes",
+    "quote": "[unveil(2)] , which limits access to the file-system.",
+    "source": "https://github.com/kristapsdz/openrsync/blob/8235c68f11b4fad5e24849a01d04ea153c29ee28/README.md"
+   },
+   "sandboxes-its-processes": {
+    "value": "yes",
+    "quote": "The system operations available to executing code are foremost limited by OpenBSD's [pledge(2)]",
+    "source": "https://github.com/kristapsdz/openrsync/blob/8235c68f11b4fad5e24849a01d04ea153c29ee28/README.md"
+   },
+   "runs-on-openbsd": {
+    "value": "yes",
+    "quote": "Its officially-supported operating system is OpenBSD",
+    "source": "https://github.com/kristapsdz/openrsync/blob/8235c68f11b4fad5e24849a01d04ea153c29ee28/README.md"
+   },
+   "accepts-rsync-options": {
+    "value": "partial",
+    "quote": "accepts only a subset of rsync's command-line arguments.",
+    "source": "https://github.com/kristapsdz/openrsync/blob/8235c68f11b4fad5e24849a01d04ea153c29ee28/README.md",
+    "second_check": true
+   }
+  },
+  "gokrazy/rsync": {
+   "works-with-rsync-peers": {
+    "value": "yes",
+    "quote": "gokrazy/rsync is (wire-)compatible with the original \"[tridge] \" Rsync.",
+    "source": "https://github.com/gokrazy/rsync/blob/8755bc8205b0fa88d09960c08063849ebb13fd2a/README.md"
+   },
+   "syncs-over-ssh": {
+    "value": "yes",
+    "quote": "uses SSH for both encryption and authentication.",
+    "source": "https://github.com/gokrazy/rsync/blob/8755bc8205b0fa88d09960c08063849ebb13fd2a/README.md"
+   },
+   "delta-transfers": {
+    "value": "yes",
+    "quote": "There is enough other functionality (delta transfers, file metadata, special files like symlinks",
+    "source": "https://github.com/gokrazy/rsync/blob/8755bc8205b0fa88d09960c08063849ebb13fd2a/README.md"
+   },
+   "preserves-file-metadata": {
+    "value": "yes",
+    "quote": "delta transfers, file metadata, special files like symlinks or devices",
+    "source": "https://github.com/gokrazy/rsync/blob/8755bc8205b0fa88d09960c08063849ebb13fd2a/README.md"
+   },
+   "preserves-links": {
+    "value": "yes",
+    "quote": "special files like symlinks or devices, directory structures",
+    "source": "https://github.com/gokrazy/rsync/blob/8755bc8205b0fa88d09960c08063849ebb13fd2a/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "unprivileged Linux, Mac or Windows",
+    "source": "https://github.com/gokrazy/rsync/blob/8755bc8205b0fa88d09960c08063849ebb13fd2a/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "The `gokr-rsync` command implements an rsync client and server",
+    "source": "https://github.com/gokrazy/rsync/blob/8755bc8205b0fa88d09960c08063849ebb13fd2a/README.md"
+   },
+   "runs-as-a-server": {
+    "value": "yes",
+    "quote": "You can set up a public or private rsync server, in daemon mode or via SSH",
+    "source": "https://github.com/gokrazy/rsync/blob/8755bc8205b0fa88d09960c08063849ebb13fd2a/README.md"
+   },
+   "configurable-server-modules": {
+    "value": "yes",
+    "quote": "Only configured rsync modules from the host file system are mounted",
+    "source": "https://github.com/gokrazy/rsync/blob/8755bc8205b0fa88d09960c08063849ebb13fd2a/README.md"
+   },
+   "confines-file-access": {
+    "value": "yes",
+    "quote": "APIs] to restrict all file access to the specified paths.",
+    "source": "https://github.com/gokrazy/rsync/blob/8755bc8205b0fa88d09960c08063849ebb13fd2a/README.md"
+   },
+   "sandboxes-its-processes": {
+    "value": "yes",
+    "quote": "File system access is restricted using the [Landlock] Linux kernel security module",
+    "source": "https://github.com/gokrazy/rsync/blob/8755bc8205b0fa88d09960c08063849ebb13fd2a/README.md"
+   },
+   "usable-as-a-library": {
+    "value": "yes",
+    "quote": "gokrazy/rsync is [an Rsync program and reusable library]",
+    "source": "https://github.com/gokrazy/rsync/blob/8755bc8205b0fa88d09960c08063849ebb13fd2a/README.md"
+   },
+   "preserves-acls-or-extended-attributes": {
+    "value": "no",
+    "quote": "xattrs (including acls) was introduced in rsync protocol 30, so is currently not supported.",
+    "source": "https://github.com/gokrazy/rsync/blob/8755bc8205b0fa88d09960c08063849ebb13fd2a/README.md",
+    "second_check": true
+   }
+  },
+  "wchang22/LuminS": {
+   "syncs-local-directories": {
+    "value": "yes",
+    "quote": "A fast and reliable alternative to rsync for synchronizing local files",
+    "source": "https://github.com/wchang22/LuminS/blob/9efedd6f20c74aa75261e51ac1c95ee883f7e65b/README.md"
+   },
+   "deletes-extra-destination-files": {
+    "value": "yes",
+    "quote": "-n, --nodelete Do not delete any destination files",
+    "source": "https://github.com/wchang22/LuminS/blob/9efedd6f20c74aa75261e51ac1c95ee883f7e65b/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "Supported on Unix-based platforms or Windows",
+    "source": "https://github.com/wchang22/LuminS/blob/9efedd6f20c74aa75261e51ac1c95ee883f7e65b/README.md"
+   },
+   "parallel-transfers": {
+    "value": "yes",
+    "quote": "Multithreaded copy, remove, and sync",
+    "source": "https://github.com/wchang22/LuminS/blob/9efedd6f20c74aa75261e51ac1c95ee883f7e65b/README.md"
+   },
+   "shows-transfer-progress": {
+    "value": "yes",
+    "quote": "A progress bar using indicatif",
+    "source": "https://github.com/wchang22/LuminS/blob/9efedd6f20c74aa75261e51ac1c95ee883f7e65b/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "lms [SUBCOMMAND]",
+    "source": "https://github.com/wchang22/LuminS/blob/9efedd6f20c74aa75261e51ac1c95ee883f7e65b/README.md"
+   },
+   "verifies-files-by-checksum": {
+    "value": "yes",
+    "quote": "Use a cryptographic hash function for hashing similar files",
+    "source": "https://github.com/wchang22/LuminS/blob/9efedd6f20c74aa75261e51ac1c95ee883f7e65b/README.md"
+   },
+   "detailed-logging": {
+    "value": "yes",
+    "quote": "-v, --verbose Verbose outputs",
+    "source": "https://github.com/wchang22/LuminS/blob/9efedd6f20c74aa75261e51ac1c95ee883f7e65b/README.md"
+   }
+  },
+  "oferchen/rsync": {
+   "works-with-rsync-peers": {
+    "value": "yes",
+    "quote": "oc-rsync speaks protocols 28 through 33 and aims to be a drop-in replacement.",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "accepts-rsync-options": {
+    "value": "yes",
+    "quote": "Works like `rsync`:",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "syncs-over-ssh": {
+    "value": "yes",
+    "quote": "All transfer modes (local, SSH, daemon), the delta algorithm, metadata preservation and compression are implemented",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "delta-transfers": {
+    "value": "yes",
+    "quote": "Rolling + strong checksums, block matching",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "syncs-local-directories": {
+    "value": "yes",
+    "quote": "# Local sync oc-rsync -av ./source/ ./dest/",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "deletes-extra-destination-files": {
+    "value": "yes",
+    "quote": "`--delete` (before/during/after/delay), `--delete-excluded`",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "file-filtering": {
+    "value": "yes",
+    "quote": "`--filter`, `--exclude`, `--include`, `.rsync-filter`, `--files-from`",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "preserves-file-metadata": {
+    "value": "yes",
+    "quote": "Permissions, timestamps, ownership, ACLs (`-A`), xattrs (`-X`)",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "preserves-links": {
+    "value": "yes",
+    "quote": "Sparse, hardlinks, symlinks, devices, FIFOs",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "| Windows (x86_64) | `.tar.gz`, `.zip` |",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "verifies-files-by-checksum": {
+    "value": "yes",
+    "quote": "# Compression, checksum-based sync with deletion",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "compresses-data-in-transit": {
+    "value": "yes",
+    "quote": "zlib, zstd, lz4 with level control and negotiation",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "resumable-or-in-place-updates": {
+    "value": "yes",
+    "quote": "`--delay-updates`, `--inplace`, `--partial`, `--iconv`, fuzzy matching",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "For all options: `oc-rsync --help`.",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "compares-against-reference-directories": {
+    "value": "yes",
+    "quote": "`--compare-dest`, `--link-dest`, `--copy-dest`",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "preserves-acls-or-extended-attributes": {
+    "value": "yes",
+    "quote": "Permissions, timestamps, ownership, ACLs (`-A`), xattrs (`-X`)",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "handles-sparse-files": {
+    "value": "yes",
+    "quote": "Sparse, hardlinks, symlinks, devices, FIFOs",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "runs-as-a-server": {
+    "value": "yes",
+    "quote": "oc-rsync --daemon --config=/etc/oc-rsync/oc-rsyncd.conf",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "configurable-server-modules": {
+    "value": "yes",
+    "quote": "Negotiation, auth, modules, chroot, syslog, pre/post-xfer exec",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "confines-file-access": {
+    "value": "yes",
+    "quote": "`--confine-root`, `--drop-D` / `--no-drop-D`, `--insecure-links`",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "custom-remote-shell": {
+    "value": "yes",
+    "quote": "`-e`/`--rsh` and `RSYNC_RSH` choose another remote shell.",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "built-in-ssh-client": {
+    "value": "yes",
+    "quote": "It uses an embedded client built on [`russh`] and spawns no subprocess.",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "detailed-logging": {
+    "value": "yes",
+    "quote": "Structured `tracing` instrumentation.",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "converts-filename-encodings": {
+    "value": "yes",
+    "quote": "Filename charset conversion (`--iconv`).",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "replayable-batch-files": {
+    "value": "yes",
+    "quote": "`--write-batch` / `--read-batch` round trip",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "ipv6-or-international-hostnames": {
+    "value": "yes",
+    "quote": "Internationalized host names converted to IDNA A-labels",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "quic-transport": {
+    "value": "yes",
+    "quote": "QUIC transport (see [QUIC transport] ).",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   },
+   "kernel-accelerated-transfers": {
+    "value": "yes",
+    "quote": "io_uring (Linux 5.6+), `copy_file_range`, `clonefile` (macOS), adaptive buffers",
+    "source": "https://github.com/oferchen/rsync/blob/c1300bcc128d9a70f9e961ad1a3e60ef87d4dbcb/README.md"
+   }
+  },
+  "remram44/syncfast": {
+   "syncs-over-ssh": {
+    "value": "yes",
+    "quote": "You can index and sync local folders, and sync over SSH.",
+    "source": "https://github.com/remram44/syncfast/blob/1914a26d4f1413466c66fbcdd1614779662feb9c/README.md"
+   },
+   "syncs-local-directories": {
+    "value": "yes",
+    "quote": "You can index and sync local folders, and sync over SSH.",
+    "source": "https://github.com/remram44/syncfast/blob/1914a26d4f1413466c66fbcdd1614779662feb9c/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "$ syncfast sync some/folder ssh://othermachine/home/folder",
+    "source": "https://github.com/remram44/syncfast/blob/1914a26d4f1413466c66fbcdd1614779662feb9c/README.md"
+   },
+   "file-listing-or-indexing": {
+    "value": "yes",
+    "quote": "You can index and sync local folders",
+    "source": "https://github.com/remram44/syncfast/blob/1914a26d4f1413466c66fbcdd1614779662feb9c/README.md"
+   },
+   "usable-as-a-library": {
+    "value": "no",
+    "quote": "It will also provide a library, allowing to use the functionality in your own programs.",
+    "source": "https://github.com/remram44/syncfast/blob/1914a26d4f1413466c66fbcdd1614779662feb9c/README.md",
+    "second_check": true
+   }
+  },
+  "sourcefrog/rsyn": {
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "`rsyn DIR` prints a recursive listing of the given local directory",
+    "source": "https://github.com/sourcefrog/rsyn/blob/5f6aee4114369c149262b1a64f8dae8dc62a213c/README.md"
+   },
+   "file-listing-or-indexing": {
+    "value": "yes",
+    "quote": "`rsyn DIR` prints a recursive listing of the given local directory",
+    "source": "https://github.com/sourcefrog/rsyn/blob/5f6aee4114369c149262b1a64f8dae8dc62a213c/README.md"
+   },
+   "works-with-rsync-peers": {
+    "value": "partial",
+    "quote": "`rsyn` reimplements part of the rsync network protocol in pure Rust.",
+    "source": "https://github.com/sourcefrog/rsyn/blob/5f6aee4114369c149262b1a64f8dae8dc62a213c/README.md",
+    "second_check": true
+   },
+   "delta-transfers": {
+    "value": "no",
+    "quote": "- [ ] Support incremental rolling-sum and checksum file transfers: the actual \"rsync algorithm\".",
+    "source": "https://github.com/sourcefrog/rsyn/blob/5f6aee4114369c149262b1a64f8dae8dc62a213c/README.md",
+    "second_check": true
+   },
+   "skips-unchanged-files": {
+    "value": "no",
+    "quote": "- [ ] Copy a directory from rsync into a local directory, skipping already up-to-date files",
+    "source": "https://github.com/sourcefrog/rsyn/blob/5f6aee4114369c149262b1a64f8dae8dc62a213c/README.md",
+    "second_check": true
+   },
+   "file-filtering": {
+    "value": "no",
+    "quote": "rsyn will support commonly-used rsync options and scenarios.",
+    "source": "https://github.com/sourcefrog/rsyn/blob/5f6aee4114369c149262b1a64f8dae8dc62a213c/README.md",
+    "second_check": true
+   },
+   "preserves-file-metadata": {
+    "value": "no",
+    "quote": "to transfer files recursively, with mtimes and permissions, with exclusion patterns.",
+    "source": "https://github.com/sourcefrog/rsyn/blob/5f6aee4114369c149262b1a64f8dae8dc62a213c/README.md",
+    "second_check": true
+   },
+   "runs-on-windows": {
+    "value": "no",
+    "quote": "rsyn will run on Linux, macOS, Windows, and other Unixes",
+    "source": "https://github.com/sourcefrog/rsyn/blob/5f6aee4114369c149262b1a64f8dae8dc62a213c/README.md",
+    "second_check": true
+   },
+   "runs-as-a-server": {
+    "value": "no",
+    "quote": "- [ ] Act as an `rsync://` daemon.",
+    "source": "https://github.com/sourcefrog/rsyn/blob/5f6aee4114369c149262b1a64f8dae8dc62a213c/README.md",
+    "second_check": true
+   },
+   "usable-as-a-library": {
+    "value": "no",
+    "quote": "rsyn will offer a clean public library Rust API",
+    "source": "https://github.com/sourcefrog/rsyn/blob/5f6aee4114369c149262b1a64f8dae8dc62a213c/README.md",
+    "second_check": true
+   }
+  },
+  "guillermomolina/plsync": {
+   "skips-unchanged-files": {
+    "value": "yes",
+    "quote": "files are only copied if: * destination is missing",
+    "source": "https://github.com/guillermomolina/plsync/blob/499bade21b0018a14e3db728d5d7159369e0b743/README.md"
+   },
+   "syncs-local-directories": {
+    "value": "yes",
+    "quote": "Parallel local only `rsync` implementation in Rust.",
+    "source": "https://github.com/guillermomolina/plsync/blob/499bade21b0018a14e3db728d5d7159369e0b743/README.md"
+   },
+   "dry-run-mode": {
+    "value": "yes",
+    "quote": "`--dry-run` perform a trial run with no changes made",
+    "source": "https://github.com/guillermomolina/plsync/blob/499bade21b0018a14e3db728d5d7159369e0b743/README.md"
+   },
+   "file-filtering": {
+    "value": "yes",
+    "quote": "`--exclude` exclude files matching EXCLUDE",
+    "source": "https://github.com/guillermomolina/plsync/blob/499bade21b0018a14e3db728d5d7159369e0b743/README.md"
+   },
+   "preserves-file-metadata": {
+    "value": "yes",
+    "quote": "`--no-perms` do not preserve permissions (no-op on Windows)",
+    "source": "https://github.com/guillermomolina/plsync/blob/499bade21b0018a14e3db728d5d7159369e0b743/README.md"
+   },
+   "runs-on-windows": {
+    "value": "yes",
+    "quote": "`--no-perms` do not preserve permissions (no-op on Windows)",
+    "source": "https://github.com/guillermomolina/plsync/blob/499bade21b0018a14e3db728d5d7159369e0b743/README.md"
+   },
+   "parallel-transfers": {
+    "value": "yes",
+    "quote": "`--parallelism` maximum number of sync jobs",
+    "source": "https://github.com/guillermomolina/plsync/blob/499bade21b0018a14e3db728d5d7159369e0b743/README.md"
+   },
+   "shows-transfer-progress": {
+    "value": "yes",
+    "quote": "`--progress` show progress during transfer",
+    "source": "https://github.com/guillermomolina/plsync/blob/499bade21b0018a14e3db728d5d7159369e0b743/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Easy to remember command line syntax.",
+    "source": "https://github.com/guillermomolina/plsync/blob/499bade21b0018a14e3db728d5d7159369e0b743/README.md"
+   },
+   "detailed-logging": {
+    "value": "yes",
+    "quote": "`--log-level` set the log level [default: error] [possible values: error, warn, info, debug, trace]",
+    "source": "https://github.com/guillermomolina/plsync/blob/499bade21b0018a14e3db728d5d7159369e0b743/README.md"
+   },
+   "works-with-rsync-peers": {
+    "value": "no",
+    "quote": "Parallel local only `rsync` implementation in Rust.",
+    "source": "https://github.com/guillermomolina/plsync/blob/499bade21b0018a14e3db728d5d7159369e0b743/README.md",
+    "second_check": true
+   },
+   "syncs-over-ssh": {
+    "value": "no",
+    "quote": "Parallel local only `rsync` implementation in Rust.",
+    "source": "https://github.com/guillermomolina/plsync/blob/499bade21b0018a14e3db728d5d7159369e0b743/README.md",
+    "second_check": true
+   }
+  },
+  "fokx/ssync": {
+   "works-with-rsync-peers": {
+    "value": "yes",
+    "quote": "Fully interoperable with upstream `rsync` over SSH or daemon mode",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "syncs-over-ssh": {
+    "value": "yes",
+    "quote": "### Remote Synchronization over SSH",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "delta-transfers": {
+    "value": "yes",
+    "quote": "Full implementation of the rsync delta-transfer algorithm",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "skips-unchanged-files": {
+    "value": "yes",
+    "quote": "`-u, --update`, `-I, --ignore-times`, `--size-only`, `--modify-window=N`",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "syncs-local-directories": {
+    "value": "yes",
+    "quote": "### Local Synchronization",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "deletes-extra-destination-files": {
+    "value": "yes",
+    "quote": "Itemized changes output (-i) with delete extraneous destination files",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "dry-run-mode": {
+    "value": "yes",
+    "quote": "`-n, --dry-run`, `-i, --itemize-changes`",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "file-filtering": {
+    "value": "yes",
+    "quote": "`-f, --filter=RULE`, `--exclude=PATTERN`, `--include=PATTERN`",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "preserves-file-metadata": {
+    "value": "yes",
+    "quote": "Basic recursive copy preserving metadata (archive mode)",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "preserves-links": {
+    "value": "yes",
+    "quote": "`-o, --owner`, `-g, --group`, `-H, --hard-links`",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "verifies-files-by-checksum": {
+    "value": "yes",
+    "quote": "**Heuristics & Checks**: `-c, --checksum`",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "compresses-data-in-transit": {
+    "value": "yes",
+    "quote": "`--server`, `--sender`, `-z, --compress`",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "resumable-or-in-place-updates": {
+    "value": "yes",
+    "quote": "**Delta Transfer**: `--inplace`, `--append`, `--append-verify`",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "shows-transfer-progress": {
+    "value": "yes",
+    "quote": "Basic recursive copy preserving metadata (archive mode) with verbose progress",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "CLI application binary, argument parser, and orchestrator",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "backs-up-replaced-files": {
+    "value": "yes",
+    "quote": "`-b, --backup`, `--backup-dir=DIR`, `--suffix=SUFFIX`",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "compares-against-reference-directories": {
+    "value": "yes",
+    "quote": "`--link-dest=DIR`, `--copy-dest=DIR`, `--compare-dest=DIR`",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "removes-source-after-transfer": {
+    "value": "yes",
+    "quote": "`-T, --temp-dir=DIR`, `--remove-source-files`",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "handles-sparse-files": {
+    "value": "yes",
+    "quote": "Sparse file hole-punching and detection avoid unnecessary I/O",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "runs-as-a-server": {
+    "value": "yes",
+    "quote": "`-s, --protect-args`, `--old-args`, `--server`, `--sender`",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "confines-file-access": {
+    "value": "yes",
+    "quote": "Directory confinement and symlink race mitigation using held directory file descriptors",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "custom-remote-shell": {
+    "value": "yes",
+    "quote": "# Custom remote shell or port",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "detailed-logging": {
+    "value": "yes",
+    "quote": "`-v, --verbose`, `-q, --quiet`, `-n, --dry-run`, `-i, --itemize-changes`, `--info=help`, `--debug=help`",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md"
+   },
+   "accepts-rsync-options": {
+    "value": "partial",
+    "quote": "Drop-in compatible CLI flag subset matching standard `rsync`",
+    "source": "https://github.com/fokx/ssync/blob/1c6aa23a441cbbd7ca61b81d345173f52d5b6fb7/README.md",
+    "second_check": true
+   }
+  },
+  "0C3L0T/rs-sync": {
+   "delta-transfers": {
+    "value": "yes",
+    "quote": "incremental updates through a custom delta-transfer protocol",
+    "source": "https://github.com/0C3L0T/rs-sync/blob/02530f3609bcc59ec04f98e16ed4b20459b28325/README.md"
+   },
+   "syncs-local-directories": {
+    "value": "yes",
+    "quote": "local copying of files in chunks with options for directories, permissions, and other metadata.",
+    "source": "https://github.com/0C3L0T/rs-sync/blob/02530f3609bcc59ec04f98e16ed4b20459b28325/README.md"
+   },
+   "preserves-file-metadata": {
+    "value": "yes",
+    "quote": "local copying of files in chunks with options for directories, permissions, and other metadata.",
+    "source": "https://github.com/0C3L0T/rs-sync/blob/02530f3609bcc59ec04f98e16ed4b20459b28325/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "for additional information, see the --help flag",
+    "source": "https://github.com/0C3L0T/rs-sync/blob/02530f3609bcc59ec04f98e16ed4b20459b28325/README.md"
+   },
+   "runs-as-a-server": {
+    "value": "yes",
+    "quote": "##### Start a server",
+    "source": "https://github.com/0C3L0T/rs-sync/blob/02530f3609bcc59ec04f98e16ed4b20459b28325/README.md"
+   }
+  }
+ }
+}

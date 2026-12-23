@@ -1,0 +1,1569 @@
+{
+ "software": "Auth0",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "self-hostable",
+   "name": "Self-hostable",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "managed-cloud-service",
+   "name": "Managed cloud service",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "works-with-auth0-sdks",
+   "name": "Works with Auth0 SDKs",
+   "group": "Developer tools"
+  },
+  {
+   "id": "migration-tools",
+   "name": "Migration tools",
+   "group": "Users and organizations"
+  },
+  {
+   "id": "social-login",
+   "name": "Social login",
+   "group": "Sign-in methods"
+  },
+  {
+   "id": "password-login",
+   "name": "Password login",
+   "group": "Sign-in methods"
+  },
+  {
+   "id": "passwordless-codes-or-links",
+   "name": "Passwordless codes or links",
+   "group": "Sign-in methods"
+  },
+  {
+   "id": "passkey-or-biometric-login",
+   "name": "Passkey or biometric login",
+   "group": "Sign-in methods"
+  },
+  {
+   "id": "multi-factor-authentication",
+   "name": "Multi-factor authentication",
+   "group": "Sign-in methods"
+  },
+  {
+   "id": "hosted-login-pages",
+   "name": "Hosted login pages",
+   "group": "Sign-in methods"
+  },
+  {
+   "id": "embeddable-login-components",
+   "name": "Embeddable login components",
+   "group": "Sign-in methods"
+  },
+  {
+   "id": "self-service-user-accounts",
+   "name": "Self-service user accounts",
+   "group": "Sign-in methods"
+  },
+  {
+   "id": "openid-connect-provider",
+   "name": "OpenID Connect provider",
+   "group": "Protocols and federation"
+  },
+  {
+   "id": "saml-support",
+   "name": "SAML support",
+   "group": "Protocols and federation"
+  },
+  {
+   "id": "acts-as-saml-provider",
+   "name": "Acts as SAML provider",
+   "group": "Protocols and federation"
+  },
+  {
+   "id": "single-sign-on",
+   "name": "Single sign-on",
+   "group": "Protocols and federation"
+  },
+  {
+   "id": "enterprise-sso-connections",
+   "name": "Enterprise SSO connections",
+   "group": "Protocols and federation"
+  },
+  {
+   "id": "external-identity-providers",
+   "name": "External identity providers",
+   "group": "Protocols and federation"
+  },
+  {
+   "id": "ldap-or-active-directory",
+   "name": "LDAP or Active Directory",
+   "group": "Protocols and federation"
+  },
+  {
+   "id": "legacy-sign-on-protocols",
+   "name": "Legacy sign-on protocols",
+   "group": "Protocols and federation"
+  },
+  {
+   "id": "machine-to-machine-authentication",
+   "name": "Machine-to-machine authentication",
+   "group": "Protocols and federation"
+  },
+  {
+   "id": "device-authorization-flow",
+   "name": "Device authorization flow",
+   "group": "Protocols and federation"
+  },
+  {
+   "id": "token-exchange",
+   "name": "Token exchange",
+   "group": "Protocols and federation"
+  },
+  {
+   "id": "advanced-oauth-extensions",
+   "name": "Advanced OAuth extensions",
+   "group": "Protocols and federation"
+  },
+  {
+   "id": "ai-agent-support",
+   "name": "AI agent support",
+   "group": "Protocols and federation"
+  },
+  {
+   "id": "user-management",
+   "name": "User management",
+   "group": "Users and organizations"
+  },
+  {
+   "id": "web-admin-console",
+   "name": "Web admin console",
+   "group": "Users and organizations"
+  },
+  {
+   "id": "multi-tenant-organizations",
+   "name": "Multi-tenant organizations",
+   "group": "Users and organizations"
+  },
+  {
+   "id": "b2b-self-service-administration",
+   "name": "B2B self-service administration",
+   "group": "Users and organizations"
+  },
+  {
+   "id": "automatic-user-provisioning",
+   "name": "Automatic user provisioning",
+   "group": "Users and organizations"
+  },
+  {
+   "id": "role-based-access-control",
+   "name": "Role-based access control",
+   "group": "Security and access"
+  },
+  {
+   "id": "fine-grained-permissions",
+   "name": "Fine-grained permissions",
+   "group": "Security and access"
+  },
+  {
+   "id": "session-management",
+   "name": "Session management",
+   "group": "Security and access"
+  },
+  {
+   "id": "bot-attack-protection",
+   "name": "Bot attack protection",
+   "group": "Security and access"
+  },
+  {
+   "id": "audit-logs",
+   "name": "Audit logs",
+   "group": "Security and access"
+  },
+  {
+   "id": "app-consent-screens",
+   "name": "App consent screens",
+   "group": "Security and access"
+  },
+  {
+   "id": "data-region-choice",
+   "name": "Data region choice",
+   "group": "Security and access"
+  },
+  {
+   "id": "sdks-or-code-examples",
+   "name": "SDKs or code examples",
+   "group": "Developer tools"
+  },
+  {
+   "id": "management-api",
+   "name": "Management API",
+   "group": "Developer tools"
+  },
+  {
+   "id": "apis-for-custom-frontends",
+   "name": "APIs for custom frontends",
+   "group": "Developer tools"
+  },
+  {
+   "id": "custom-login-logic",
+   "name": "Custom login logic",
+   "group": "Developer tools"
+  },
+  {
+   "id": "webhooks",
+   "name": "Webhooks",
+   "group": "Developer tools"
+  },
+  {
+   "id": "configuration-as-code",
+   "name": "Configuration as code",
+   "group": "Developer tools"
+  },
+  {
+   "id": "local-ci-test-stand-in",
+   "name": "Local CI test stand-in",
+   "group": "Developer tools"
+  },
+  {
+   "id": "third-party-integrations",
+   "name": "Third-party integrations",
+   "group": "Developer tools"
+  },
+  {
+   "id": "custom-login-branding",
+   "name": "Custom login branding",
+   "group": "Customization"
+  },
+  {
+   "id": "editable-message-templates",
+   "name": "Editable message templates",
+   "group": "Customization"
+  },
+  {
+   "id": "multiple-languages",
+   "name": "Multiple languages",
+   "group": "Customization"
+  },
+  {
+   "id": "runs-in-docker",
+   "name": "Runs in Docker",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "docker-compose-setup",
+   "name": "Docker Compose setup",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "kubernetes-deployment",
+   "name": "Kubernetes deployment",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "cloud-marketplace-templates",
+   "name": "Cloud marketplace templates",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "runs-without-containers",
+   "name": "Runs without containers",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "choice-of-database",
+   "name": "Choice of database",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "horizontal-scaling",
+   "name": "Horizontal scaling",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "zero-downtime-updates",
+   "name": "Zero-downtime updates",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "automatic-tls-certificates",
+   "name": "Automatic TLS certificates",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "components-usable-separately",
+   "name": "Components usable separately",
+   "group": "Hosting and operations"
+  },
+  {
+   "id": "monitoring-dashboard",
+   "name": "Monitoring dashboard",
+   "group": "Hosting and operations"
+  }
+ ],
+ "answers": {
+  "keycloak/keycloak": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "download the distribution from our [website] . Unzip and run",
+    "source": "https://github.com/keycloak/keycloak/blob/ce60841c614732531770409d53d214b48e085335/README.md"
+   },
+   "user-management": {
+    "value": "yes",
+    "quote": "Keycloak provides user federation, strong authentication, user management, fine-grained authorization",
+    "source": "https://github.com/keycloak/keycloak/blob/ce60841c614732531770409d53d214b48e085335/README.md"
+   },
+   "fine-grained-permissions": {
+    "value": "yes",
+    "quote": "strong authentication, user management, fine-grained authorization, and more.",
+    "source": "https://github.com/keycloak/keycloak/blob/ce60841c614732531770409d53d214b48e085335/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "Alternatively, you can use the Docker image by running",
+    "source": "https://github.com/keycloak/keycloak/blob/ce60841c614732531770409d53d214b48e085335/README.md"
+   },
+   "runs-without-containers": {
+    "value": "yes",
+    "quote": "download the distribution from our [website] . Unzip and run",
+    "source": "https://github.com/keycloak/keycloak/blob/ce60841c614732531770409d53d214b48e085335/README.md"
+   },
+   "sdks-or-code-examples": {
+    "value": "yes",
+    "quote": "[Keycloak Client] - Keycloak client libraries",
+    "source": "https://github.com/keycloak/keycloak/blob/ce60841c614732531770409d53d214b48e085335/README.md"
+   }
+  },
+  "goauthentik/authentik": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "designed for self-hosting from small labs to large production clusters.",
+    "source": "https://github.com/goauthentik/authentik/blob/17879f123eaf246daedb9a640d99d576e79808a0/README.md"
+   },
+   "openid-connect-provider": {
+    "value": "yes",
+    "quote": "open-source Identity Provider (IdP) for modern SSO. It supports SAML, OAuth2/OIDC",
+    "source": "https://github.com/goauthentik/authentik/blob/17879f123eaf246daedb9a640d99d576e79808a0/README.md"
+   },
+   "saml-support": {
+    "value": "yes",
+    "quote": "It supports SAML, OAuth2/OIDC, LDAP, RADIUS, and more",
+    "source": "https://github.com/goauthentik/authentik/blob/17879f123eaf246daedb9a640d99d576e79808a0/README.md"
+   },
+   "acts-as-saml-provider": {
+    "value": "yes",
+    "quote": "open-source Identity Provider (IdP) for modern SSO. It supports SAML",
+    "source": "https://github.com/goauthentik/authentik/blob/17879f123eaf246daedb9a640d99d576e79808a0/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "authentik is an open-source Identity Provider (IdP) for modern SSO.",
+    "source": "https://github.com/goauthentik/authentik/blob/17879f123eaf246daedb9a640d99d576e79808a0/README.md"
+   },
+   "ldap-or-active-directory": {
+    "value": "yes",
+    "quote": "It supports SAML, OAuth2/OIDC, LDAP, RADIUS, and more",
+    "source": "https://github.com/goauthentik/authentik/blob/17879f123eaf246daedb9a640d99d576e79808a0/README.md"
+   },
+   "legacy-sign-on-protocols": {
+    "value": "yes",
+    "quote": "It supports SAML, OAuth2/OIDC, LDAP, RADIUS, and more",
+    "source": "https://github.com/goauthentik/authentik/blob/17879f123eaf246daedb9a640d99d576e79808a0/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "Docker Compose: recommended for small/test setups.",
+    "source": "https://github.com/goauthentik/authentik/blob/17879f123eaf246daedb9a640d99d576e79808a0/README.md"
+   },
+   "docker-compose-setup": {
+    "value": "yes",
+    "quote": "Docker Compose: recommended for small/test setups.",
+    "source": "https://github.com/goauthentik/authentik/blob/17879f123eaf246daedb9a640d99d576e79808a0/README.md"
+   },
+   "kubernetes-deployment": {
+    "value": "yes",
+    "quote": "Kubernetes (Helm Chart): recommended for larger setups.",
+    "source": "https://github.com/goauthentik/authentik/blob/17879f123eaf246daedb9a640d99d576e79808a0/README.md"
+   },
+   "cloud-marketplace-templates": {
+    "value": "yes",
+    "quote": "AWS CloudFormation: deploy on AWS using our official templates.",
+    "source": "https://github.com/goauthentik/authentik/blob/17879f123eaf246daedb9a640d99d576e79808a0/README.md"
+   }
+  },
+  "zitadel/zitadel": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "ZITADEL Cloud and self-hosted ZITADEL run the same codebase.",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "managed-cloud-service": {
+    "value": "yes",
+    "quote": "### ZITADEL Cloud (SaaS) Start for free at [zitadel.com]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "social-login": {
+    "value": "yes",
+    "quote": "[Enterprise IdPs and social logins]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "password-login": {
+    "value": "yes",
+    "quote": "Single Sign On (SSO) · Username/Password",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "passkey-or-biometric-login": {
+    "value": "yes",
+    "quote": "Username/Password · [Passkeys (FIDO2 / WebAuthn)]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "multi-factor-authentication": {
+    "value": "yes",
+    "quote": "MFA: OTP, U2F, OTP Email, OTP SMS",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "hosted-login-pages": {
+    "value": "yes",
+    "quote": "[Hosted Login V2]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "self-service-user-accounts": {
+    "value": "yes",
+    "quote": "[Self-registration] with email/phone verification",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "openid-connect-provider": {
+    "value": "yes",
+    "quote": "[OpenID Connect certified] · [SAML 2.0]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "saml-support": {
+    "value": "yes",
+    "quote": "[OpenID Connect certified] · [SAML 2.0]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "Single Sign On (SSO) · Username/Password",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "enterprise-sso-connections": {
+    "value": "yes",
+    "quote": "[Enterprise IdPs and social logins]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "external-identity-providers": {
+    "value": "yes",
+    "quote": "[Identity brokering] with pre-built IdP templates",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "ldap-or-active-directory": {
+    "value": "yes",
+    "quote": "[LDAP] · [Enterprise IdPs and social logins]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "machine-to-machine-authentication": {
+    "value": "yes",
+    "quote": "[Machine-to-machine] : JWT Profile, PAT, Client Credentials",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "device-authorization-flow": {
+    "value": "yes",
+    "quote": "[SAML 2.0] · [Device authorization]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "token-exchange": {
+    "value": "yes",
+    "quote": "[Token exchange and impersonation]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "user-management": {
+    "value": "yes",
+    "quote": "Here's how to create a user with the V2 REST API",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "web-admin-console": {
+    "value": "yes",
+    "quote": "[Administration Console] for orgs and projects",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "multi-tenant-organizations": {
+    "value": "yes",
+    "quote": "**Strict multi-tenant hierarchy** — Identity System → Organizations → Projects",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "b2b-self-service-administration": {
+    "value": "yes",
+    "quote": "[Customizable B2B onboarding] with self-service for customers",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "automatic-user-provisioning": {
+    "value": "yes",
+    "quote": "[RBAC] · [SCIM 2.0 Server]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "[RBAC] · [SCIM 2.0 Server]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "audit-logs": {
+    "value": "yes",
+    "quote": "[Audit log and SOC/SIEM integration]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "data-region-choice": {
+    "value": "yes",
+    "quote": "Available in US · EU · AU · CH.",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "sdks-or-code-examples": {
+    "value": "yes",
+    "quote": "[SDKs and example apps]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "management-api": {
+    "value": "yes",
+    "quote": "every resource and action is available via [connectRPC, gRPC, and HTTP/JSON APIs]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "apis-for-custom-frontends": {
+    "value": "yes",
+    "quote": "[Custom sessions] for flows beyond OIDC/SAML",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "custom-login-logic": {
+    "value": "yes",
+    "quote": "[Actions] : webhooks, custom code, token enrichment",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "[Actions] : webhooks, custom code, token enrichment",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "[Audit log and SOC/SIEM integration]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "custom-login-branding": {
+    "value": "yes",
+    "quote": "[Custom branding] per organization",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "# Docker Compose — up and running in under 3 minutes",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "docker-compose-setup": {
+    "value": "yes",
+    "quote": "# Docker Compose — up and running in under 3 minutes",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "kubernetes-deployment": {
+    "value": "yes",
+    "quote": "Full deployment guides: - [Docker Compose] - [Kubernetes]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "horizontal-scaling": {
+    "value": "yes",
+    "quote": "[horizontal scalability] without external session stores",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   },
+   "zero-downtime-updates": {
+    "value": "yes",
+    "quote": "[PostgreSQL] (≥ 14) · [Zero-downtime updates] · [High scalability]",
+    "source": "https://github.com/zitadel/zitadel/blob/3ec2edf97e50f207444b6683eb12f51cd48cf41c/README.md"
+   }
+  },
+  "supertokens/supertokens-core": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "An on-premises deployment so that you control 100% of your user data, using your own database.",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "social-login": {
+    "value": "yes",
+    "quote": "* Social Login",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "password-login": {
+    "value": "yes",
+    "quote": "* Email Password Login",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "passwordless-codes-or-links": {
+    "value": "yes",
+    "quote": "* Passwordless Login",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "multi-factor-authentication": {
+    "value": "yes",
+    "quote": "* Multi-Factor Authentication",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "embeddable-login-components": {
+    "value": "yes",
+    "quote": "Frontend SDK: Manages session tokens and renders login UI widgets",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "Multi Tenancy / Organization Support (Enterprise SSO)",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "enterprise-sso-connections": {
+    "value": "yes",
+    "quote": "Multi Tenancy / Organization Support (Enterprise SSO)",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "user-management": {
+    "value": "yes",
+    "quote": "Manage users by modifying or deleting their sessions, metadata, roles and account info.",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "web-admin-console": {
+    "value": "yes",
+    "quote": "Oversee your users with the [SuperTokens User Management Dashboard]",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "multi-tenant-organizations": {
+    "value": "yes",
+    "quote": "Multi Tenancy / Organization Support",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "* User Roles",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "session-management": {
+    "value": "yes",
+    "quote": "Add **secure login and session management** to your apps.",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "sdks-or-code-examples": {
+    "value": "yes",
+    "quote": "for popular languages and front-end frameworks e.g. Node.js, Go, Python, React.js, React Native",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "apis-for-custom-frontends": {
+    "value": "yes",
+    "quote": "Provides APIs for sign-up, sign-in, signout, session refreshing, etc. Your Frontend will talk to these",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "we provide the JDK along with the binary/docker image when distributing it.",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "runs-without-containers": {
+    "value": "yes",
+    "quote": "we provide the JDK along with the binary/docker image when distributing it.",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   },
+   "components-usable-separately": {
+    "value": "yes",
+    "quote": "you can use SuperTokens for just login, or just session management, or both.",
+    "source": "https://github.com/supertokens/supertokens-core/blob/2a9528e899f18057aaa3fe45502542a17645509b/README.md"
+   }
+  },
+  "casdoor/casdoor": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "An open-source, self-hosted identity and access management platform",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "managed-cloud-service": {
+    "value": "yes",
+    "quote": "[Casdoor Cloud] runs a dedicated Casdoor instance and database for you",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "social-login": {
+    "value": "yes",
+    "quote": "**Social login** — Google, GitHub, Entra ID (Azure AD) and many more",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "password-login": {
+    "value": "yes",
+    "quote": "The sign-in page your users see: password, email/SMS code, WebAuthn and Face ID",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "passwordless-codes-or-links": {
+    "value": "yes",
+    "quote": "The sign-in page your users see: password, email/SMS code, WebAuthn and Face ID",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "passkey-or-biometric-login": {
+    "value": "yes",
+    "quote": "**WebAuthn / passkeys** — passwordless sign-in",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "multi-factor-authentication": {
+    "value": "yes",
+    "quote": "**TOTP / MFA** — multi-factor authentication, including email and SMS codes",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "hosted-login-pages": {
+    "value": "yes",
+    "quote": "The sign-in page your users see: password, email/SMS code, WebAuthn and Face ID",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "openid-connect-provider": {
+    "value": "yes",
+    "quote": "**OAuth 2.0 / OIDC** — full authorization server and OpenID Connect provider",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "saml-support": {
+    "value": "yes",
+    "quote": "**SAML 2.0** — enterprise SSO, as both IdP and SP",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "acts-as-saml-provider": {
+    "value": "yes",
+    "quote": "**SAML 2.0** — enterprise SSO, as both IdP and SP",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "Casdoor is a single sign-on (SSO) and authentication server with a web console.",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "enterprise-sso-connections": {
+    "value": "yes",
+    "quote": "**SAML 2.0** — enterprise SSO, as both IdP and SP",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "external-identity-providers": {
+    "value": "yes",
+    "quote": "connects to Google Workspace, Microsoft Entra ID (Azure AD), GitHub and many other identity providers.",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "ldap-or-active-directory": {
+    "value": "yes",
+    "quote": "**LDAP** — sync from a directory, or serve as one",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "legacy-sign-on-protocols": {
+    "value": "yes",
+    "quote": "**CAS** — Central Authentication Service for legacy applications",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "ai-agent-support": {
+    "value": "yes",
+    "quote": "**MCP gateway** — expose Model Context Protocol servers and control access to them",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "user-management": {
+    "value": "yes",
+    "quote": "It stores your users, issues the tokens, and gives you an admin console to manage all of it",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "web-admin-console": {
+    "value": "yes",
+    "quote": "Admin console. Users, tokens, organizations and providers at a glance.",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "multi-tenant-organizations": {
+    "value": "yes",
+    "quote": "**Multi-tenancy** — independent organizations, each with its own users and branding",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "automatic-user-provisioning": {
+    "value": "yes",
+    "quote": "**SCIM 2.0** — automated user provisioning and de-provisioning",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "**RBAC and beyond** — roles, permissions and Casbin policy models",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "fine-grained-permissions": {
+    "value": "yes",
+    "quote": "Access rules are expressed with [Casbin] — ACL, RBAC, ABAC and custom models",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "audit-logs": {
+    "value": "yes",
+    "quote": "**Audit logs** — a record of sign-ins and administrative changes",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "data-region-choice": {
+    "value": "yes",
+    "quote": "gives you a dedicated Casdoor instance in the region you choose",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "sdks-or-code-examples": {
+    "value": "yes",
+    "quote": "**SDKs** — Go, Java, Python, Node.js, .NET, PHP, Rust and more",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "management-api": {
+    "value": "yes",
+    "quote": "**REST API** — every console action is also an API call",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "custom-login-logic": {
+    "value": "yes",
+    "quote": "**Custom providers** — plug in your own identity, email, SMS, storage or payment backends",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "**Webhooks** — push user and sign-in events into your own systems",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "configuration-as-code": {
+    "value": "yes",
+    "quote": "Organizations, applications, users, providers, roles and permissions can be kept in Git",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "single sign-on for Grafana, GitLab, Nextcloud, Vaultwarden, Argo CD",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "custom-login-branding": {
+    "value": "yes",
+    "quote": "**Customizable UI** — theme the login page and console per organization",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "editable-message-templates": {
+    "value": "yes",
+    "quote": "sign-in methods, email and SMS templates, and login-page branding are configured in the web console",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "The other languages are translated on [Crowdin] and should not be edited by hand.",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "docker run -p 8000:8000 casbin/casdoor-all-in-one",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "docker-compose-setup": {
+    "value": "yes",
+    "quote": "[`docker-compose.yml`] starts Casdoor next to a MySQL 8 container.",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "kubernetes-deployment": {
+    "value": "yes",
+    "quote": "helm install casdoor oci://ghcr.io/casdoor/helm-charts/casdoor",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "runs-without-containers": {
+    "value": "yes",
+    "quote": "A single Go binary plus a database. No JVM, no operator, no cluster required.",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "choice-of-database": {
+    "value": "yes",
+    "quote": "**Database** — MySQL, PostgreSQL, SQLite, SQL Server and others",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   },
+   "horizontal-scaling": {
+    "value": "yes",
+    "quote": "Redis, optional; needed if you run more than one Casdoor replica",
+    "source": "https://github.com/casdoor/casdoor/blob/9842314ebd2817eb1623f32847d9b3d0b86c830b/README.md"
+   }
+  },
+  "logto-io/logto": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Start Logto OSS in seconds.",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "managed-cloud-service": {
+    "value": "yes",
+    "quote": "[**Logto Cloud**] : The fastest way to try Logto. Fully managed, zero setup.",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "social-login": {
+    "value": "yes",
+    "quote": "Sign-up, sign-in, social login, Google One Tap, MFA, SSO.",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "multi-factor-authentication": {
+    "value": "yes",
+    "quote": "Sign-up, sign-in, social login, Google One Tap, MFA, SSO.",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "openid-connect-provider": {
+    "value": "yes",
+    "quote": "**Full support for OIDC, OAuth 2.1, and SAML** without the protocol pain.",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "saml-support": {
+    "value": "yes",
+    "quote": "**Full support for OIDC, OAuth 2.1, and SAML** without the protocol pain.",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "Sign-up, sign-in, social login, Google One Tap, MFA, SSO.",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "enterprise-sso-connections": {
+    "value": "yes",
+    "quote": "**Multi-tenancy, enterprise SSO, and RBAC**: ready to use, no workarounds.",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "external-identity-providers": {
+    "value": "yes",
+    "quote": "**Connect to any IdP**: Google, Facebook, Azure AD, Okta, and more.",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "machine-to-machine-authentication": {
+    "value": "yes",
+    "quote": "SPAs, web apps, mobile apps, APIs, M2M, CLI tools.",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "ai-agent-support": {
+    "value": "yes",
+    "quote": "**Works out-of-the-box for Model Context Protocol and agent-based AI architectures**.",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "multi-tenant-organizations": {
+    "value": "yes",
+    "quote": "**Multi-tenancy & organizations**: Organization RBAC, member invites, just-in-time provisioning",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "automatic-user-provisioning": {
+    "value": "yes",
+    "quote": "Organization RBAC, member invites, just-in-time provisioning, and more.",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "**Multi-tenancy, enterprise SSO, and RBAC**: ready to use, no workarounds.",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "sdks-or-code-examples": {
+    "value": "yes",
+    "quote": "**SDKs for 30+ frameworks**: React, Next.js, Angular, Vue, Flutter, Go, Python, and more.",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "custom-login-branding": {
+    "value": "yes",
+    "quote": "**Pre-built sign-in flows**, customizable UIs, and SDKs for 30+ frameworks.",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "# Using Docker Compose(requires Docker Desktop)",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "docker-compose-setup": {
+    "value": "yes",
+    "quote": "docker compose -p logto -f - up",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "runs-without-containers": {
+    "value": "yes",
+    "quote": "# Using Node.js (requires PostgreSQL)",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md"
+   },
+   "kubernetes-deployment": {
+    "value": "partial",
+    "quote": "For Kubernetes, see the [experimental Helm chart] .",
+    "source": "https://github.com/logto-io/logto/blob/1b51f218a0ecae2a9e9be88fd50777584ee45e6c/README.md",
+    "second_check": true
+   }
+  },
+  "ory/kratos": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "As a self hosted service under your own control",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "managed-cloud-service": {
+    "value": "yes",
+    "quote": "As a managed service on the Ory Network",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "social-login": {
+    "value": "yes",
+    "quote": "social login, SSO, and multi factor authentication",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "passkey-or-biometric-login": {
+    "value": "yes",
+    "quote": "account management flows for passkeys, biometrics",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "multi-factor-authentication": {
+    "value": "yes",
+    "quote": "- Multi factor authentication",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "hosted-login-pages": {
+    "value": "yes",
+    "quote": "Prebuilt login, registration, and account management pages and components",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "embeddable-login-components": {
+    "value": "yes",
+    "quote": "Prebuilt login, registration, and account management pages and components",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "self-service-user-accounts": {
+    "value": "yes",
+    "quote": "- Self service login and registration",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "OAuth2 and OpenID Connect for single sign on, API access",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "machine-to-machine-authentication": {
+    "value": "yes",
+    "quote": "single sign on, API access, and machine to",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "user-management": {
+    "value": "yes",
+    "quote": "API first identity and user management system",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "web-admin-console": {
+    "value": "yes",
+    "quote": "Web based Ory Console and Ory CLI for administration and operations",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "fine-grained-permissions": {
+    "value": "yes",
+    "quote": "Low latency permission checks based on the Zanzibar model",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "management-api": {
+    "value": "yes",
+    "quote": "- Admin APIs for lifecycle management",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "apis-for-custom-frontends": {
+    "value": "yes",
+    "quote": "Work well with any UI framework through browser based and native app flows",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "Install Kratos on Linux, macOS, Windows, and Docker",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "kubernetes-deployment": {
+    "value": "yes",
+    "quote": "Deploy to Kubernetes and other orchestration systems",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "runs-without-containers": {
+    "value": "yes",
+    "quote": "Install Kratos on Linux, macOS, Windows, and Docker",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "choice-of-database": {
+    "value": "yes",
+    "quote": "Configure databases such as PostgreSQL, MySQL, and CockroachDB",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "horizontal-scaling": {
+    "value": "yes",
+    "quote": "Scale to large numbers of identities and devices",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   },
+   "components-usable-separately": {
+    "value": "yes",
+    "quote": "Integrate with the rest of the Ory stack for OAuth2, OpenID Connect",
+    "source": "https://github.com/ory/kratos/blob/b86338da04a040247a07f46100a86dcfb3875909/README.md"
+   }
+  },
+  "teamhanko/hanko": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Available for self-hosting and as a fully managed service",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "managed-cloud-service": {
+    "value": "yes",
+    "quote": "as a fully managed service on [Hanko Cloud]",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "social-login": {
+    "value": "yes",
+    "quote": "OAuth SSO (Sign in with Apple/Google/GitHub and more)",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "password-login": {
+    "value": "yes",
+    "quote": "Passwords, passcodes, passkeys",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "passwordless-codes-or-links": {
+    "value": "yes",
+    "quote": "authentication API for passwords, passkeys, email passcodes",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "passkey-or-biometric-login": {
+    "value": "yes",
+    "quote": "Passwords, passcodes, passkeys",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "multi-factor-authentication": {
+    "value": "yes",
+    "quote": "MFA (TOTP, security keys)",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "embeddable-login-components": {
+    "value": "yes",
+    "quote": "Easy integration with **Hanko Elements** web components",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "self-service-user-accounts": {
+    "value": "yes",
+    "quote": "Web components made for the Hanko API that provide onboarding, login, and user profile functionality",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "saml-support": {
+    "value": "yes",
+    "quote": "SAML Enterprise SSO",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "social logins, and SAML SSO",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "enterprise-sso-connections": {
+    "value": "yes",
+    "quote": "SAML Enterprise SSO",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "external-identity-providers": {
+    "value": "yes",
+    "quote": "Custom OIDC/OAuth connections",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "user-management": {
+    "value": "yes",
+    "quote": "open source authentication and user management solution",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "session-management": {
+    "value": "yes",
+    "quote": "Server-side sessions & remote session revocation",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "sdks-or-code-examples": {
+    "value": "yes",
+    "quote": "Example implementations for a number of frameworks",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "apis-for-custom-frontends": {
+    "value": "yes",
+    "quote": "enabling fast, reliable custom frontend implementations",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "|✅| Webhooks |",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "custom-login-branding": {
+    "value": "yes",
+    "quote": "user profile functionality and are customizable with CSS",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "i18n & custom translations",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "If you prefer to use [Docker] to run the project locally",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "runs-without-containers": {
+    "value": "yes",
+    "quote": "Bare metal:",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   },
+   "components-usable-separately": {
+    "value": "yes",
+    "quote": "If you want to use the Hanko backend API but prefer to build your own UI",
+    "source": "https://github.com/teamhanko/hanko/blob/6f4ba2eb6788a1c8a0955988b8cce509bc99b0dc/README.md"
+   }
+  },
+  "authgear/authgear-server": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Available for self-hosting and on [Authgear Cloud]",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "managed-cloud-service": {
+    "value": "yes",
+    "quote": "Available for self-hosting and on [Authgear Cloud]",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "social-login": {
+    "value": "yes",
+    "quote": "Let your user login with Google, Facebook, Apple, WeChat, Linkedin",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "password-login": {
+    "value": "yes",
+    "quote": "## Passwords, OTP, Passkeys, Biometric",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "passwordless-codes-or-links": {
+    "value": "yes",
+    "quote": "Passwordless login: Magic-link/OTP with Email, SMS, WhatsApp",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "passkey-or-biometric-login": {
+    "value": "yes",
+    "quote": "Biometric Login on iOS and Android",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "multi-factor-authentication": {
+    "value": "yes",
+    "quote": "2FA: TOTP (Google Authenticator, Authy), SMS, Email",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "hosted-login-pages": {
+    "value": "yes",
+    "quote": "Pre-built signup/login page",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "self-service-user-accounts": {
+    "value": "yes",
+    "quote": "Pre-built account settings component for your user to self-manage profile",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "openid-connect-provider": {
+    "value": "yes",
+    "quote": "Modern authentication and authorization protocols and SSO: OIDC/OAuth 2.0/SAML",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "saml-support": {
+    "value": "yes",
+    "quote": "Enable SSO with enterprise softwares using SAML protocol",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "single-sign-on": {
+    "value": "yes",
+    "quote": "Enable SSO with enterprise softwares using SAML protocol",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "enterprise-sso-connections": {
+    "value": "yes",
+    "quote": "B2B Enterprise Connections: ADFS, LDAP",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "external-identity-providers": {
+    "value": "yes",
+    "quote": "Let your user login with Google, Facebook, Apple, WeChat, Linkedin, ADFS",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "ldap-or-active-directory": {
+    "value": "yes",
+    "quote": "B2B Enterprise Connections: ADFS, LDAP",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "user-management": {
+    "value": "yes",
+    "quote": "GUI for managing user profile, session revocation, analytics",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "web-admin-console": {
+    "value": "yes",
+    "quote": "Web-interface for user management and setting up authentication/authorization configurations",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "using Roles and Groups",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "session-management": {
+    "value": "yes",
+    "quote": "GUI for managing user profile, session revocation",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "bot-attack-protection": {
+    "value": "yes",
+    "quote": "Audit logs, Bruteforce Protection, Bot Production, Rate Limits",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "audit-logs": {
+    "value": "yes",
+    "quote": "Enterprise Security: Audit logs",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "sdks-or-code-examples": {
+    "value": "yes",
+    "quote": "we provide SDKs that developers can use to integrate Authgear",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "management-api": {
+    "value": "yes",
+    "quote": "Powerful GraphQL API to manage resources and all things authentication",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "custom-login-logic": {
+    "value": "yes",
+    "quote": "Customize and extend Authgear's capabilities with custom logic.",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "webhooks": {
+    "value": "yes",
+    "quote": "## Webhook and TypeScript Hooks",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "third-party-integrations": {
+    "value": "yes",
+    "quote": "Integration with analytics, CDP, and drip campaigns",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "custom-login-branding": {
+    "value": "yes",
+    "quote": "Beautiful and customizable signup and login page ready to use",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "editable-message-templates": {
+    "value": "yes",
+    "quote": "customizable email/SMS templates for authentication flows",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "Localization for different languages",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "kubernetes-deployment": {
+    "value": "yes",
+    "quote": "[Helm Chart] is the recommended way to deploy Authgear on Kubernetes",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   },
+   "monitoring-dashboard": {
+    "value": "yes",
+    "quote": "session revocation, analytics, monitoring, logs",
+    "source": "https://github.com/authgear/authgear-server/blob/a12c5bcc1bd3d16bcd750bc7441efc13a7405b76/README.md"
+   }
+  },
+  "occupysaas/zeroauthy": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "An open-source, self-hostable identity server that speaks Auth0's",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "works-with-auth0-sdks": {
+    "value": "yes",
+    "quote": "zeroauthy tenant and it works with no code changes.",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "migration-tools": {
+    "value": "yes",
+    "quote": "[migrating from Auth0] to move a tenant.",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "social-login": {
+    "value": "yes",
+    "quote": "passwordless, social and enterprise connections, Actions, organizations",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "password-login": {
+    "value": "yes",
+    "quote": "Database**: password policy (complexity, history, dictionary, personal",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "passwordless-codes-or-links": {
+    "value": "yes",
+    "quote": "email and SMS codes, magic links.",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "passkey-or-biometric-login": {
+    "value": "yes",
+    "quote": "Identifier-first login, and passkey-first identifier login.",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "multi-factor-authentication": {
+    "value": "yes",
+    "quote": "MFA prompts: OTP, email, SMS, voice, recovery codes, security keys, device",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "hosted-login-pages": {
+    "value": "yes",
+    "quote": "Login, signup, password reset, email verification, consent and logout pages",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "openid-connect-provider": {
+    "value": "yes",
+    "quote": "**OpenID Certified**: Basic OP, Config OP and Form Post OP",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "saml-support": {
+    "value": "yes",
+    "quote": "SAML (`samlp`): Redirect and POST bindings, encrypted assertions, signed",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "acts-as-saml-provider": {
+    "value": "yes",
+    "quote": "zeroauthy acts as a SAML identity",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "enterprise-sso-connections": {
+    "value": "yes",
+    "quote": "OIDC and Okta: front and back channel, claim mapping, PAR, encrypted ID",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "external-identity-providers": {
+    "value": "yes",
+    "quote": "passwordless, social and enterprise connections, Actions, organizations",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "ldap-or-active-directory": {
+    "value": "yes",
+    "quote": "Active Directory and LDAP (`ad`) through Auth0's own AD/LDAP Connector,",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "legacy-sign-on-protocols": {
+    "value": "yes",
+    "quote": "ADFS and WS-Federation (`adfs`).",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "machine-to-machine-authentication": {
+    "value": "yes",
+    "quote": "- client credentials",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "device-authorization-flow": {
+    "value": "yes",
+    "quote": "**Device authorization flow**: `/oauth/device/code`, the `/activate` screens",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "token-exchange": {
+    "value": "yes",
+    "quote": "custom token exchange (`urn:ietf:params:oauth:grant-type:token-exchange`)",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "advanced-oauth-extensions": {
+    "value": "yes",
+    "quote": "**Pushed authorization requests**: `POST /oauth/par`, `request_uri`,",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "user-management": {
+    "value": "yes",
+    "quote": "Open **Users → Create user**.",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "web-admin-console": {
+    "value": "yes",
+    "quote": "signs you in to the admin console and creates a first tenant.",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "multi-tenant-organizations": {
+    "value": "yes",
+    "quote": "passwordless, social and enterprise connections, Actions, organizations",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "automatic-user-provisioning": {
+    "value": "yes",
+    "quote": "Google Workspace (`google-apps`), with directory provisioning.",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "token dialects; RBAC with `enforce_policies`.",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "session-management": {
+    "value": "yes",
+    "quote": "List and bulk revocation, revocation cascading from grants and sessions.",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "bot-attack-protection": {
+    "value": "yes",
+    "quote": "[attack protection] ,",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "app-consent-screens": {
+    "value": "yes",
+    "quote": "**Consent and third-party applications**: `prompt=consent`, scope",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "sdks-or-code-examples": {
+    "value": "yes",
+    "quote": "Its **Quick start** tab has SDK snippets.",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "management-api": {
+    "value": "yes",
+    "quote": "and the Management API all work.",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "apis-for-custom-frontends": {
+    "value": "yes",
+    "quote": "**Database endpoints**: `/dbconnections/signup` and",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "custom-login-logic": {
+    "value": "yes",
+    "quote": "passwordless, social and enterprise connections, Actions, organizations",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "configuration-as-code": {
+    "value": "yes",
+    "quote": "Tenants, applications, APIs and users can also come from a [seed file] .",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "local-ci-test-stand-in": {
+    "value": "yes",
+    "quote": "lets your test suite run real Auth0 logins locally and in CI",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "custom-login-branding": {
+    "value": "yes",
+    "quote": "Branding: themes, page templates (a restricted Liquid, HTML and CSS",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "multiple-languages": {
+    "value": "yes",
+    "quote": "**Languages**: `ui_locales`, `Accept-Language`, `enabled_locales`,",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/FEATURES.md"
+   },
+   "runs-in-docker": {
+    "value": "yes",
+    "quote": "Every `podman` command works the same with `docker`.",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "runs-without-containers": {
+    "value": "yes",
+    "quote": "Release binaries for linux/amd64, linux/arm64 and darwin/arm64 are on the",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "choice-of-database": {
+    "value": "yes",
+    "quote": "SQLite for one server, PostgreSQL or MySQL for several.",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "horizontal-scaling": {
+    "value": "yes",
+    "quote": "SQLite for one server, PostgreSQL or MySQL for several.",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "zero-downtime-updates": {
+    "value": "yes",
+    "quote": "[upgrading] for rolling upgrades and rollbacks.",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   },
+   "automatic-tls-certificates": {
+    "value": "yes",
+    "quote": "your own certificate, automatic ACME certificates, or a [reverse proxy] .",
+    "source": "https://github.com/occupysaas/zeroauthy/blob/11c5dd73f613260c68a43cf4209e426799792bd0/README.md"
+   }
+  }
+ }
+}

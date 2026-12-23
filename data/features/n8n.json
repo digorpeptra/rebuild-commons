@@ -1,0 +1,1803 @@
+{
+ "software": "n8n",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "runs-n8n-workflows",
+   "name": "Runs n8n workflows",
+   "group": "Workflow building"
+  },
+  {
+   "id": "self-hostable",
+   "name": "Self-hostable",
+   "group": "Hosting"
+  },
+  {
+   "id": "visual-workflow-editor",
+   "name": "Visual workflow editor",
+   "group": "Workflow building"
+  },
+  {
+   "id": "prebuilt-app-connectors",
+   "name": "Prebuilt app connectors",
+   "group": "Integrations"
+  },
+  {
+   "id": "docker-deployment",
+   "name": "Docker deployment",
+   "group": "Hosting"
+  },
+  {
+   "id": "webhook-endpoints",
+   "name": "Webhook endpoints",
+   "group": "Triggers"
+  },
+  {
+   "id": "scheduled-runs",
+   "name": "Scheduled runs",
+   "group": "Triggers"
+  },
+  {
+   "id": "event-source-triggers",
+   "name": "Event source triggers",
+   "group": "Triggers"
+  },
+  {
+   "id": "custom-code-steps",
+   "name": "Custom code steps",
+   "group": "Developer tools"
+  },
+  {
+   "id": "http-request-steps",
+   "name": "HTTP request steps",
+   "group": "Integrations"
+  },
+  {
+   "id": "ai-agent-steps",
+   "name": "AI agent steps",
+   "group": "AI"
+  },
+  {
+   "id": "multiple-llm-providers",
+   "name": "Multiple LLM providers",
+   "group": "AI"
+  },
+  {
+   "id": "database-connectors",
+   "name": "Database connectors",
+   "group": "Integrations"
+  },
+  {
+   "id": "messaging-app-integrations",
+   "name": "Messaging app integrations",
+   "group": "Integrations"
+  },
+  {
+   "id": "email-sending",
+   "name": "Email sending",
+   "group": "Integrations"
+  },
+  {
+   "id": "flow-control-logic",
+   "name": "Flow control logic",
+   "group": "Workflow building"
+  },
+  {
+   "id": "automatic-error-handling",
+   "name": "Automatic error handling",
+   "group": "Workflow building"
+  },
+  {
+   "id": "execution-history",
+   "name": "Execution history",
+   "group": "Workflow building"
+  },
+  {
+   "id": "encrypted-credential-storage",
+   "name": "Encrypted credential storage",
+   "group": "Security and teams"
+  },
+  {
+   "id": "multi-user-login",
+   "name": "Multi-user login",
+   "group": "Security and teams"
+  },
+  {
+   "id": "role-based-access-control",
+   "name": "Role-based access control",
+   "group": "Security and teams"
+  },
+  {
+   "id": "reusable-subworkflows",
+   "name": "Reusable subworkflows",
+   "group": "Workflow building"
+  },
+  {
+   "id": "human-approval-steps",
+   "name": "Human approval steps",
+   "group": "Workflow building"
+  },
+  {
+   "id": "data-transformation-steps",
+   "name": "Data transformation steps",
+   "group": "Integrations"
+  },
+  {
+   "id": "file-storage-connectors",
+   "name": "File storage connectors",
+   "group": "Integrations"
+  },
+  {
+   "id": "web-form-inputs",
+   "name": "Web form inputs",
+   "group": "Triggers"
+  },
+  {
+   "id": "ai-workflow-assistant",
+   "name": "AI workflow assistant",
+   "group": "AI"
+  },
+  {
+   "id": "acts-as-mcp-server",
+   "name": "Acts as MCP server",
+   "group": "AI"
+  },
+  {
+   "id": "agent-tool-calling",
+   "name": "Agent tool calling",
+   "group": "AI"
+  },
+  {
+   "id": "vector-store-retrieval",
+   "name": "Vector store retrieval",
+   "group": "AI"
+  },
+  {
+   "id": "local-ai-models",
+   "name": "Local AI models",
+   "group": "AI"
+  },
+  {
+   "id": "built-in-ai-processing",
+   "name": "Built-in AI processing",
+   "group": "AI"
+  },
+  {
+   "id": "ai-guardrails",
+   "name": "AI guardrails",
+   "group": "AI"
+  },
+  {
+   "id": "workflow-templates",
+   "name": "Workflow templates",
+   "group": "Workflow building"
+  },
+  {
+   "id": "workflow-version-history",
+   "name": "Workflow version history",
+   "group": "Workflow building"
+  },
+  {
+   "id": "workflows-as-files",
+   "name": "Workflows as files",
+   "group": "Developer tools"
+  },
+  {
+   "id": "git-sync",
+   "name": "Git sync",
+   "group": "Developer tools"
+  },
+  {
+   "id": "separate-deployment-environments",
+   "name": "Separate deployment environments",
+   "group": "Developer tools"
+  },
+  {
+   "id": "rest-management-api",
+   "name": "REST management API",
+   "group": "Developer tools"
+  },
+  {
+   "id": "command-line-interface",
+   "name": "Command-line interface",
+   "group": "Developer tools"
+  },
+  {
+   "id": "custom-plugins",
+   "name": "Custom plugins",
+   "group": "Developer tools"
+  },
+  {
+   "id": "code-editor-tooling",
+   "name": "Code editor tooling",
+   "group": "Developer tools"
+  },
+  {
+   "id": "builds-user-interfaces",
+   "name": "Builds user interfaces",
+   "group": "Developer tools"
+  },
+  {
+   "id": "resumes-interrupted-runs",
+   "name": "Resumes interrupted runs",
+   "group": "Workflow building"
+  },
+  {
+   "id": "scales-with-workers",
+   "name": "Scales with workers",
+   "group": "Hosting"
+  },
+  {
+   "id": "remote-workers",
+   "name": "Remote workers",
+   "group": "Hosting"
+  },
+  {
+   "id": "kubernetes-support",
+   "name": "Kubernetes support",
+   "group": "Hosting"
+  },
+  {
+   "id": "managed-cloud-hosting",
+   "name": "Managed cloud hosting",
+   "group": "Hosting"
+  },
+  {
+   "id": "choice-of-database",
+   "name": "Choice of database",
+   "group": "Hosting"
+  },
+  {
+   "id": "lightweight-standalone-install",
+   "name": "Lightweight standalone install",
+   "group": "Hosting"
+  },
+  {
+   "id": "works-air-gapped",
+   "name": "Works air-gapped",
+   "group": "Hosting"
+  },
+  {
+   "id": "sandboxed-code-execution",
+   "name": "Sandboxed code execution",
+   "group": "Security and teams"
+  },
+  {
+   "id": "outbound-request-restrictions",
+   "name": "Outbound request restrictions",
+   "group": "Security and teams"
+  },
+  {
+   "id": "audit-log",
+   "name": "Audit log",
+   "group": "Security and teams"
+  },
+  {
+   "id": "project-organization",
+   "name": "Project organization",
+   "group": "Security and teams"
+  },
+  {
+   "id": "embeds-in-your-product",
+   "name": "Embeds in your product",
+   "group": "Security and teams"
+  },
+  {
+   "id": "translatable-interface",
+   "name": "Translatable interface",
+   "group": "Security and teams"
+  },
+  {
+   "id": "built-in-data-tables",
+   "name": "Built-in data tables",
+   "group": "Integrations"
+  },
+  {
+   "id": "big-data-processing",
+   "name": "Big data processing",
+   "group": "Integrations"
+  },
+  {
+   "id": "website-monitoring-agents",
+   "name": "Website monitoring agents",
+   "group": "Integrations"
+  }
+ ],
+ "answers": {
+  "huginn/huginn": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Think of it as a hackable version of IFTTT or Zapier on your own server.",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "prebuilt-app-connectors": {
+    "value": "yes",
+    "quote": "Post to Slack, Telegram, Threads, Tumblr, Twitter, Weibo, Pushover, Pushbullet, and Jabber",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "The quickest way to check out Huginn is the official Docker image",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "webhook-endpoints": {
+    "value": "yes",
+    "quote": "Send and receive webhooks to connect Huginn with anything else",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "scheduled-runs": {
+    "value": "yes",
+    "quote": "Send digest emails with the things you care about at specific times of the day",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "event-source-triggers": {
+    "value": "yes",
+    "quote": "Watch RSS feeds, IMAP mailboxes, webhooks, and MQTT topics, and act on what arrives",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "custom-code-steps": {
+    "value": "yes",
+    "quote": "Write custom logic in JavaScript, Liquid templates, or jq",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "messaging-app-integrations": {
+    "value": "yes",
+    "quote": "Post to Slack, Telegram, Threads, Tumblr, Twitter, Weibo, Pushover, Pushbullet, and Jabber",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "email-sending": {
+    "value": "yes",
+    "quote": "Scrape websites and receive an email when they change",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "data-transformation-steps": {
+    "value": "yes",
+    "quote": "Fetch, transform, and store files on Dropbox, S3, FTP, and the local filesystem",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "file-storage-connectors": {
+    "value": "yes",
+    "quote": "Fetch, transform, and store files on Dropbox, S3, FTP, and the local filesystem",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "built-in-ai-processing": {
+    "value": "yes",
+    "quote": "Summarize, classify, and translate text, or generate images and speech, with OpenAI-compatible APIs",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "custom-plugins": {
+    "value": "yes",
+    "quote": "Huginn Agents can be written as external gems and added to your Huginn installation",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "managed-cloud-hosting": {
+    "value": "yes",
+    "quote": "Managed Huginn hosting offered by [sponsors] is listed there",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "choice-of-database": {
+    "value": "yes",
+    "quote": "Huginn runs as a web process plus a background worker, backed by MySQL or PostgreSQL.",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "outbound-request-restrictions": {
+    "value": "yes",
+    "quote": "for outbound request restrictions on shared instances",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "website-monitoring-agents": {
+    "value": "yes",
+    "quote": "Scrape websites and receive an email when they change",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md"
+   },
+   "translatable-interface": {
+    "value": "partial",
+    "quote": "Only UI text that already uses locale keys can be translated",
+    "source": "https://github.com/huginn/huginn/blob/8ae044da1c350515781e7fa0e992761bf4fdc485/README.md",
+    "second_check": true
+   }
+  },
+  "kestra-io/kestra": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Deploy Kestra on an Azure Virtual Machine with Azure Database for PostgreSQL",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "visual-workflow-editor": {
+    "value": "yes",
+    "quote": "Drag-and-Drop Interface:** add and rearrange tasks from the Topology Editor.",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "prebuilt-app-connectors": {
+    "value": "yes",
+    "quote": "hundreds of plugins built in to extract data from any database, cloud storage, or API",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "Make sure that Docker is running. Then, start Kestra in a single command",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "scheduled-runs": {
+    "value": "yes",
+    "quote": "automate both **scheduled** and **real-time** event-driven workflows via a simple `trigger` definition.",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "event-source-triggers": {
+    "value": "yes",
+    "quote": "React to events from external systems in real-time, such as file arrivals, new messages in message buses",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "custom-code-steps": {
+    "value": "yes",
+    "quote": "Write scripts in your preferred programming language. Kestra supports Python, Node.js, R, Go, Shell",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "http-request-steps": {
+    "value": "yes",
+    "quote": "make HTTP requests to interact with APIs",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "ai-agent-steps": {
+    "value": "yes",
+    "quote": "[AI Agents] and [RAG workflows] as first-class task types",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "multiple-llm-providers": {
+    "value": "yes",
+    "quote": "Call OpenAI, Anthropic, Google Gemini, Amazon Bedrock, Ollama, and other providers",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "database-connectors": {
+    "value": "yes",
+    "quote": "run SQL queries against various databases",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "messaging-app-integrations": {
+    "value": "yes",
+    "quote": "Send messages to Slack channels, email notifications, or trigger alerts in PagerDuty",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "email-sending": {
+    "value": "yes",
+    "quote": "Send messages to Slack channels, email notifications, or trigger alerts in PagerDuty",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "flow-control-logic": {
+    "value": "yes",
+    "quote": "**conditional branching**, **advanced scheduling**, **event triggers**, **backfills**, **dynamic tasks**, **sequential and parallel tasks**",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "automatic-error-handling": {
+    "value": "yes",
+    "quote": "**subflows**, **retries**, **timeout**, **error handling**",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "execution-history": {
+    "value": "yes",
+    "quote": "which shrinks the database and speeds up the execution list",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "**Enterprise Edition** also gains an action-based [RBAC model]",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "reusable-subworkflows": {
+    "value": "yes",
+    "quote": "The new [`subflow()`] function returns a subflow's outputs inline in an expression",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "file-storage-connectors": {
+    "value": "yes",
+    "quote": "Integrate with a variety of cloud services to interact with storage solutions",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "ai-workflow-assistant": {
+    "value": "yes",
+    "quote": "describe what you want in the **Ask**, **Edit**, or **Plan** sidebar and review the generated YAML",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "acts-as-mcp-server": {
+    "value": "yes",
+    "quote": "a built-in [MCP server] that exposes your flows as tools to any MCP-compatible agent",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "agent-tool-calling": {
+    "value": "yes",
+    "quote": "Build [AI agents] with tool calling",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "vector-store-retrieval": {
+    "value": "yes",
+    "quote": "[RAG pipelines] with document chunking and vector store ingestion",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "local-ai-models": {
+    "value": "yes",
+    "quote": "Call OpenAI, Anthropic, Google Gemini, Amazon Bedrock, Ollama, and other providers",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "built-in-ai-processing": {
+    "value": "yes",
+    "quote": "let you orchestrate LLM calls, vector stores, and chunking inside a flow",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "workflow-version-history": {
+    "value": "yes",
+    "quote": "iterate without disrupting the revision your triggers are running",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "workflows-as-files": {
+    "value": "yes",
+    "quote": "the orchestration logic is **always managed declaratively in code**",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "git-sync": {
+    "value": "yes",
+    "quote": "push them to your preferred Git branch directly from Kestra",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "separate-deployment-environments": {
+    "value": "yes",
+    "quote": "[Promote] for UI-driven cross-instance deployment",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "rest-management-api": {
+    "value": "yes",
+    "quote": "any time you make changes to a workflow from the UI or via an API call",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "[`kestractl`] covers flows, plugins, and IAM",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "custom-plugins": {
+    "value": "yes",
+    "quote": "Create custom plugins to extend Kestra's capabilities.",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "code-editor-tooling": {
+    "value": "yes",
+    "quote": "the [VS Code extension] can mount a namespace as a live folder",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "scales-with-workers": {
+    "value": "yes",
+    "quote": "designed to handle millions of workflows, with high availability and fault tolerance. Workers talk to the control plane",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "remote-workers": {
+    "value": "yes",
+    "quote": "so they can run in another region or inside a restricted network",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "kubernetes-support": {
+    "value": "yes",
+    "quote": "other deployment options (Docker Compose, Podman, Kubernetes, AWS, GCP, Azure, and more)",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "outbound-request-restrictions": {
+    "value": "yes",
+    "quote": "lets operators allow-list or deny-list the URLs HTTP tasks may reach",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "project-organization": {
+    "value": "yes",
+    "quote": "**Namespaces:** logical grouping of flows for organization and isolation.",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   },
+   "big-data-processing": {
+    "value": "yes",
+    "quote": "Run big data processing tasks using tools like Apache Spark",
+    "source": "https://github.com/kestra-io/kestra/blob/60d7f8611c806bc19fd9764e5bc91d8b210d7a81/README.md"
+   }
+  },
+  "activepieces/activepieces": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Self-hosted and network-gapped for maximum security and control over your data.",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "visual-workflow-editor": {
+    "value": "yes",
+    "quote": "anyone in the organization can use the no-code builder",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "prebuilt-app-connectors": {
+    "value": "yes",
+    "quote": "Activepieces supports integrations with Google Sheets, OpenAI, Discord, RSS, and over 200 other services.",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "custom-code-steps": {
+    "value": "yes",
+    "quote": "- [x] Code with **NPM**",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "http-request-steps": {
+    "value": "yes",
+    "quote": "- [x] Branches - [x] Auto Retries - [x] HTTP",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "ai-agent-steps": {
+    "value": "yes",
+    "quote": "create your own agents using our AI SDK to help you build flows",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "multiple-llm-providers": {
+    "value": "yes",
+    "quote": "Native AI pieces let you experiment with various providers",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "messaging-app-integrations": {
+    "value": "yes",
+    "quote": "integrations with Google Sheets, OpenAI, Discord, RSS",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "flow-control-logic": {
+    "value": "yes",
+    "quote": "- [x] Loops - [x] Branches",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "automatic-error-handling": {
+    "value": "yes",
+    "quote": "- [x] Auto Retries",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "human-approval-steps": {
+    "value": "yes",
+    "quote": "Delay execution for a period of time or require approval.",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "data-transformation-steps": {
+    "value": "yes",
+    "quote": "Non technical user can clean data without knowing to code",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "web-form-inputs": {
+    "value": "yes",
+    "quote": "Built-in support for human input triggers like \"Chat Interface\" 💬 and \"Form Interface\"",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "acts-as-mcp-server": {
+    "value": "yes",
+    "quote": "they become automatically available as MCP servers that you can use with LLMs",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "workflow-templates": {
+    "value": "yes",
+    "quote": "- [x] Customizable Templates",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "workflow-version-history": {
+    "value": "yes",
+    "quote": "Flows are fully versioned.",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "custom-plugins": {
+    "value": "yes",
+    "quote": "You can easily create your own integration using our TypeScript framework.",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "works-air-gapped": {
+    "value": "yes",
+    "quote": "Self-hosted and network-gapped for maximum security and control over your data.",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   },
+   "translatable-interface": {
+    "value": "yes",
+    "quote": "- [x] Languages Translations",
+    "source": "https://github.com/activepieces/activepieces/blob/80c4ea9af0208be9ddcf7a1ef66f127196130a73/README.md"
+   }
+  },
+  "windmill-labs/windmill": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Open-source, self-hostable code-first platform for workflows, apps and AI agents",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "visual-workflow-editor": {
+    "value": "yes",
+    "quote": "Flows can also be built in the visual [flow editor] or as YAML",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "Deploy Windmill with 3 files ([docker-compose.yml] , [Caddyfile] , [.env] )",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "webhook-endpoints": {
+    "value": "yes",
+    "quote": "Scripts and flows can be triggered by [schedules] , [webhooks] , [HTTP routes]",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "scheduled-runs": {
+    "value": "yes",
+    "quote": "Scripts and flows can be triggered by [schedules] , [webhooks]",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "event-source-triggers": {
+    "value": "yes",
+    "quote": "[HTTP routes] , [Kafka] , [WebSockets] , [emails] , and more.",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "custom-code-steps": {
+    "value": "yes",
+    "quote": "You can chain your scripts or scripts made by the community shared on [WindmillHub]",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "ai-agent-steps": {
+    "value": "yes",
+    "quote": "can be composed together into flows, data pipelines, AI agents",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "database-connectors": {
+    "value": "yes",
+    "quote": "[DuckDB] scripts query S3 and Azure Blob files (CSV, Parquet, JSON), data tables, Postgres, MySQL and BigQuery",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "encrypted-credential-storage": {
+    "value": "yes",
+    "quote": "One encryption key per workspace for credentials stored in Windmill's K/V store.",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "multi-user-login": {
+    "value": "yes",
+    "quote": "Configure OAuth and SSO (Google Workspace, Microsoft/Azure, Okta) directly from the superadmin UI.",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "[Workspace roles] decide what each team can author",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "human-approval-steps": {
+    "value": "yes",
+    "quote": "Each task runs as its own job with its own logs, and waiting for an approval releases the worker",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "file-storage-connectors": {
+    "value": "yes",
+    "quote": "[DuckDB] scripts query S3 and Azure Blob files (CSV, Parquet, JSON)",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "web-form-inputs": {
+    "value": "yes",
+    "quote": "Its typed arguments become a generated form, an HTTP endpoint and a CLI command",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "ai-workflow-assistant": {
+    "value": "yes",
+    "quote": "[AI sessions] build scripts, flows and apps with AI in a workspace fork",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "acts-as-mcp-server": {
+    "value": "yes",
+    "quote": "Let coding agents and AI clients run scripts, manage resources and monitor jobs in a workspace",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "workflows-as-files": {
+    "value": "yes",
+    "quote": "Sync a workspace with local files and Git, run scripts and flows from the command line.",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "git-sync": {
+    "value": "yes",
+    "quote": "Two-way sync between a workspace and your Git repository",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "separate-deployment-environments": {
+    "value": "yes",
+    "quote": "[Dev workspaces] keep their own credentials, and promote to prod through Compare & Deploy",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "rest-management-api": {
+    "value": "yes",
+    "quote": "The API clients and the OpenAPI spec are [Apache 2.0]",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Sync a workspace with local files and Git, run scripts and flows from the command line.",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "code-editor-tooling": {
+    "value": "yes",
+    "quote": "Edit and test scripts and flows from VS Code or Cursor with full IDE support",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "builds-user-interfaces": {
+    "value": "yes",
+    "quote": "Scripts are turned into sharable UIs, APIs and cron jobs automatically",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "scales-with-workers": {
+    "value": "yes",
+    "quote": "stateless API servers and workers pulling jobs from a Postgres queue",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "remote-workers": {
+    "value": "yes",
+    "quote": "remote agent workers go through the API servers instead",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "kubernetes-support": {
+    "value": "yes",
+    "quote": "### Kubernetes (Helm charts)",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "managed-cloud-hosting": {
+    "value": "yes",
+    "quote": "Windmill Labs offers dedicated instances and commercial support and licenses.",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "sandboxed-code-execution": {
+    "value": "yes",
+    "quote": "[nsjail] for filesystem/resource isolation, and PID namespace isolation (enabled by default)",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "project-organization": {
+    "value": "yes",
+    "quote": "[folders] scope the resources, skills and MCP servers its AI can reach.",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "built-in-data-tables": {
+    "value": "yes",
+    "quote": "[Data tables] give each workspace managed Postgres tables",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   },
+   "big-data-processing": {
+    "value": "yes",
+    "quote": "[DuckLake] stores large datasets as lakehouse tables in your workspace object storage",
+    "source": "https://github.com/windmill-labs/windmill/blob/dd4337e84394f3b81f2ad564f77cc2d00df3ca52/README.md"
+   }
+  },
+  "automatisch/automatisch": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "it allows you to store your data on your own servers",
+    "source": "https://github.com/automatisch/automatisch/blob/41f3c56a163103cae761bb44f03638cb84e859ee/README.md"
+   },
+   "prebuilt-app-connectors": {
+    "value": "yes",
+    "quote": "lets you connect different services like Twitter, Slack, and more",
+    "source": "https://github.com/automatisch/automatisch/blob/41f3c56a163103cae761bb44f03638cb84e859ee/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "# Start docker compose up",
+    "source": "https://github.com/automatisch/automatisch/blob/41f3c56a163103cae761bb44f03638cb84e859ee/README.md"
+   },
+   "messaging-app-integrations": {
+    "value": "yes",
+    "quote": "connect different services like Twitter, Slack, and more to automate your business processes",
+    "source": "https://github.com/automatisch/automatisch/blob/41f3c56a163103cae761bb44f03638cb84e859ee/README.md"
+   }
+  },
+  "bytechefhq/bytechef": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Self-host it, or embed it in your SaaS.",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "visual-workflow-editor": {
+    "value": "yes",
+    "quote": "**Visual editor** with JSON underneath, Git-friendly",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "prebuilt-app-connectors": {
+    "value": "yes",
+    "quote": "CRM · marketing · communication · e-commerce · cloud storage · databases · AI/ML · helpdesk · finance.",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "PostgreSQL, a pgvector database, Ollama and ByteChef start automatically.",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "webhook-endpoints": {
+    "value": "yes",
+    "quote": "**Triggers:** static & dynamic webhooks · polling · hybrid",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "scheduled-runs": {
+    "value": "yes",
+    "quote": "app-event listeners · callable, plus schedule and form components",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "event-source-triggers": {
+    "value": "yes",
+    "quote": "static & dynamic webhooks · polling · hybrid · app-event listeners",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "custom-code-steps": {
+    "value": "yes",
+    "quote": "**Polyglot code:** JavaScript · Python · Ruby on GraalVM",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "ai-agent-steps": {
+    "value": "yes",
+    "quote": "A drag-and-drop **AI Agent** component runs the full agent loop",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "multiple-llm-providers": {
+    "value": "yes",
+    "quote": "Connect any of the 13 LLM providers with an API key",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "database-connectors": {
+    "value": "yes",
+    "quote": "cloud storage · databases · AI/ML · helpdesk · finance. Every connector is",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "messaging-app-integrations": {
+    "value": "yes",
+    "quote": "**Human-in-the-loop:** pause on approval, route to Slack/email, resume on response",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "email-sending": {
+    "value": "yes",
+    "quote": "pause on approval, route to Slack/email, resume on response",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "flow-control-logic": {
+    "value": "yes",
+    "quote": "**Flow controls:** `condition` · `branch` · `loop` · `each` · `map` · `parallel`",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "automatic-error-handling": {
+    "value": "yes",
+    "quote": "A \"refund order\" workflow with retries and approvals becomes one tool",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "execution-history": {
+    "value": "yes",
+    "quote": "every task execution is persisted in Postgres",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "encrypted-credential-storage": {
+    "value": "yes",
+    "quote": "ByteChef generates the key that encrypts stored connection credentials",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "reusable-subworkflows": {
+    "value": "yes",
+    "quote": "`parallel` · `fork-join` · `subflow` · `on-error` · `terminate`",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "human-approval-steps": {
+    "value": "yes",
+    "quote": "plus human approvals with the `approval` component",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "file-storage-connectors": {
+    "value": "yes",
+    "quote": "communication · e-commerce · cloud storage · databases",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "web-form-inputs": {
+    "value": "yes",
+    "quote": "callable, plus schedule and form components",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "ai-workflow-assistant": {
+    "value": "yes",
+    "quote": "The Copilot generates workflows from a sentence, drops in configured agent steps",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "acts-as-mcp-server": {
+    "value": "yes",
+    "quote": "It also exposes your own workflows as an MCP server over an API-key-authenticated endpoint",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "agent-tool-calling": {
+    "value": "yes",
+    "quote": "it selects tools, executes them, observes the result and decides what to do next",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "vector-store-retrieval": {
+    "value": "yes",
+    "quote": "Ingestion and chunking are native, and two RAG patterns ship as components",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "local-ai-models": {
+    "value": "yes",
+    "quote": "run [Ollama] locally and connect it with no key at all",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "ai-guardrails": {
+    "value": "yes",
+    "quote": "Twelve, attached to an agent the same way tools and memory are",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "workflow-templates": {
+    "value": "yes",
+    "quote": "import [Learn ByteChef by doing] from the [template library] and run it",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "git-sync": {
+    "value": "yes",
+    "quote": "**Git-native** (EE): push from the UI, environments backed by branches",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "separate-deployment-environments": {
+    "value": "yes",
+    "quote": "Multi-environment promotion, audit log with correlation IDs",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "custom-plugins": {
+    "value": "yes",
+    "quote": "the guide walks through setup, the component definition, actions, triggers, connections and tests",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "resumes-interrupted-runs": {
+    "value": "yes",
+    "quote": "a stopped, failed or approval-paused run resumes from the task it reached",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "scales-with-workers": {
+    "value": "yes",
+    "quote": "Queue mode for horizontal scale (memory · Redis · RabbitMQ · Kafka",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "kubernetes-support": {
+    "value": "yes",
+    "quote": "Self-host (Docker / Kubernetes / Helm)",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "audit-log": {
+    "value": "yes",
+    "quote": "**One audit log:** agent decisions, tool calls, workflow runs, human approvals",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "project-organization": {
+    "value": "yes",
+    "quote": "**New Project → New Workflow**",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   },
+   "embeds-in-your-product": {
+    "value": "yes",
+    "quote": "ByteChef also ships as an embedded iPaaS (EE)",
+    "source": "https://github.com/bytechefhq/bytechef/blob/6ce9614afe3dd6e580d2810d6d59a0867d8080f7/README.md"
+   }
+  },
+  "z8run/z8run": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Self-hosted alternative to n8n and Node-RED",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "visual-workflow-editor": {
+    "value": "yes",
+    "quote": "Drag-and-drop node editor with real-time WebSocket sync",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "Docker deployment (multi-stage build, GHCR registry)",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "webhook-endpoints": {
+    "value": "yes",
+    "quote": "Webhook (HMAC-SHA256 signature validation), Webhook Trigger",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "scheduled-runs": {
+    "value": "yes",
+    "quote": "HTTP In, Timer, Webhook (HMAC-SHA256 signature validation), Webhook Trigger, Cron Trigger",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "event-source-triggers": {
+    "value": "yes",
+    "quote": "MQTT node (publish/subscribe with TLS)",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "custom-code-steps": {
+    "value": "yes",
+    "quote": "Function, JSON Transform (parse/stringify/extract), HTTP Request (outbound), Filter",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "http-request-steps": {
+    "value": "yes",
+    "quote": "JSON Transform (parse/stringify/extract), HTTP Request (outbound), Filter",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "ai-agent-steps": {
+    "value": "yes",
+    "quote": "Summarizer, AI Agent, Image Gen, STT, TTS",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "database-connectors": {
+    "value": "yes",
+    "quote": "Database (PostgreSQL, MySQL, SQLite), MQTT (publish/subscribe)",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "messaging-app-integrations": {
+    "value": "yes",
+    "quote": "Twilio (SMS/Call/Lookup), WhatsApp, CRM (HubSpot/Salesforce)",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "flow-control-logic": {
+    "value": "yes",
+    "quote": "**Control flow** | If/Else, Loop",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "encrypted-credential-storage": {
+    "value": "yes",
+    "quote": "Credential vault (AES-256-GCM encrypted connections)",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "multi-user-login": {
+    "value": "yes",
+    "quote": "Authentication & multi-user (JWT + argon2)",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "data-transformation-steps": {
+    "value": "yes",
+    "quote": "CSV, Aggregator, Batch",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "vector-store-retrieval": {
+    "value": "yes",
+    "quote": "Prompt Template, Text Splitter, Vector Store, Structured Output",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "built-in-ai-processing": {
+    "value": "yes",
+    "quote": "LLM, Embeddings, Classifier, Prompt Template, Text Splitter",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "workflows-as-files": {
+    "value": "yes",
+    "quote": "Flow import/export (JSON)",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "rest-management-api": {
+    "value": "yes",
+    "quote": "| `POST` | `/api/v1/flows` | Create a new flow |",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "z8run validate flow.json # Validate a flow file",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "custom-plugins": {
+    "value": "yes",
+    "quote": "Plugins are WebAssembly modules that become nodes in the editor",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "choice-of-database": {
+    "value": "yes",
+    "quote": "Choose the database (SQLite/PostgreSQL) and port",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "lightweight-standalone-install": {
+    "value": "yes",
+    "quote": "Single binary, embedded SQLite, zero external dependencies to get started",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "sandboxed-code-execution": {
+    "value": "yes",
+    "quote": "Plugins** run inside a WebAssembly sandbox with no network, filesystem or clock access",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "outbound-request-restrictions": {
+    "value": "yes",
+    "quote": "outbound (egress) policy for flows, database node limits and webhook limits",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md"
+   },
+   "kubernetes-support": {
+    "value": "no",
+    "quote": "[ ] Helm chart for Kubernetes",
+    "source": "https://github.com/z8run/z8run/blob/2e2cba6178d94e22906d37d6ac1af5ba23dcbbb0/README.md",
+    "second_check": true
+   }
+  },
+  "ahm0xc/ChainOS": {
+   "self-hostable": {
+    "value": "yes",
+    "quote": "ChainOS is a lightweight, self-hosted workflow automation platform",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "visual-workflow-editor": {
+    "value": "yes",
+    "quote": "Build workflows by connecting nodes on a canvas",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "prebuilt-app-connectors": {
+    "value": "yes",
+    "quote": "Discord, Dropbox, ElevenLabs, Exa, Firecrawl, GitHub, Gmail, Google Calendar",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "Ships as a Docker image and a Linux installer",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "webhook-endpoints": {
+    "value": "yes",
+    "quote": "Start a workflow by hand, from a webhook, or on a schedule",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "scheduled-runs": {
+    "value": "yes",
+    "quote": "on a schedule that uses intervals or a cron expression",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "custom-code-steps": {
+    "value": "yes",
+    "quote": "HTTP requests, sandboxed JavaScript, If and Switch branches",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "http-request-steps": {
+    "value": "yes",
+    "quote": "**Built-in nodes.** HTTP requests, sandboxed JavaScript",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "multiple-llm-providers": {
+    "value": "yes",
+    "quote": "OpenAI Compatible, OpenRouter, Outlook",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "messaging-app-integrations": {
+    "value": "yes",
+    "quote": "Plugins.** Discord, Dropbox, ElevenLabs",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "email-sending": {
+    "value": "yes",
+    "quote": "GitHub, Gmail, Google Calendar, Google Drive",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "flow-control-logic": {
+    "value": "yes",
+    "quote": "If and Switch branches, loops, waits",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "execution-history": {
+    "value": "yes",
+    "quote": "Every run records what each step received and returned",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "encrypted-credential-storage": {
+    "value": "yes",
+    "quote": "Plugin credentials are stored encrypted.",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "reusable-subworkflows": {
+    "value": "yes",
+    "quote": "key-value storage, and calls to other workflows",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "file-storage-connectors": {
+    "value": "yes",
+    "quote": "Pass files in memory, on disk, or through an S3-compatible bucket.",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "acts-as-mcp-server": {
+    "value": "yes",
+    "quote": "MCP server.** AI agents such as Claude Code and Codex can build, edit and run workflows",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "choice-of-database": {
+    "value": "yes",
+    "quote": "One process and one SQLite file, or a libSQL database server.",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "lightweight-standalone-install": {
+    "value": "yes",
+    "quote": "it fits on a small VPS or a Raspberry Pi with 512 MB of memory",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   },
+   "sandboxed-code-execution": {
+    "value": "yes",
+    "quote": "HTTP requests, sandboxed JavaScript, If and Switch branches",
+    "source": "https://github.com/ahm0xc/ChainOS/blob/ad3b4cb4c86f605d82f8006c10f4e8f72c8ce91b/README.md"
+   }
+  },
+  "cochranblock/r8r": {
+   "visual-workflow-editor": {
+    "value": "yes",
+    "quote": "`r8r serve` for a Leptos drag-drop canvas",
+    "source": "https://github.com/cochranblock/r8r/blob/e570c0219c3e7594f4864fb36051d0ae0d29c363/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "`r8r run pipeline.toml` for headless",
+    "source": "https://github.com/cochranblock/r8r/blob/e570c0219c3e7594f4864fb36051d0ae0d29c363/README.md"
+   },
+   "workflows-as-files": {
+    "value": "yes",
+    "quote": "# Headless: run a workflow file",
+    "source": "https://github.com/cochranblock/r8r/blob/e570c0219c3e7594f4864fb36051d0ae0d29c363/README.md"
+   },
+   "lightweight-standalone-install": {
+    "value": "yes",
+    "quote": "One static binary. 8MB.",
+    "source": "https://github.com/cochranblock/r8r/blob/e570c0219c3e7594f4864fb36051d0ae0d29c363/README.md"
+   },
+   "works-air-gapped": {
+    "value": "yes",
+    "quote": "**RUST** &#183; **WORKFLOW** &#183; **AIR-GAP READY**",
+    "source": "https://github.com/cochranblock/r8r/blob/e570c0219c3e7594f4864fb36051d0ae0d29c363/README.md"
+   },
+   "prebuilt-app-connectors": {
+    "value": "partial",
+    "quote": "585 nodes registered, 24 fully working.",
+    "source": "https://github.com/cochranblock/r8r/blob/e570c0219c3e7594f4864fb36051d0ae0d29c363/README.md",
+    "second_check": true
+   }
+  },
+  "estatic/r8r": {
+   "runs-n8n-workflows": {
+    "value": "yes",
+    "quote": "a workflow automation server that stays behaviourally compatible with n8n 2.x",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "# 2. Build and start r8r",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "prebuilt-app-connectors": {
+    "value": "yes",
+    "quote": "Slack, Telegram, Discord, GitHub, Notion, Airtable, Google Sheets, Gmail and Google Drive.",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "webhook-endpoints": {
+    "value": "yes",
+    "quote": "**Webhook URLs:** `/webhook`, `/webhook-test`, `/webhook-waiting` (signed resume URLs) and `/form`.",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "scheduled-runs": {
+    "value": "yes",
+    "quote": "**Triggers and core:** manual, schedule, webhook, form, error and Execute Workflow triggers",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "event-source-triggers": {
+    "value": "yes",
+    "quote": "Services:** email and IMAP, FTP/SFTP, SSH, Postgres, MySQL, MSSQL, MongoDB, Redis, Data Tables, RabbitMQ, Kafka, MQTT",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "custom-code-steps": {
+    "value": "yes",
+    "quote": "HTTP Request, Code (JavaScript and Python), Set, If, Switch",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "http-request-steps": {
+    "value": "yes",
+    "quote": "HTTP Request, Code (JavaScript and Python)",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "ai-agent-steps": {
+    "value": "yes",
+    "quote": "**Agents and chains:** AI Agent (tool calling, structured output), Basic LLM Chain",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "multiple-llm-providers": {
+    "value": "yes",
+    "quote": "**Chat models:** OpenAI, Ollama, Anthropic, OpenRouter, Groq, Mistral, Google Gemini",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "database-connectors": {
+    "value": "yes",
+    "quote": "Postgres, MySQL, MSSQL, MongoDB, Redis, Data Tables",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "messaging-app-integrations": {
+    "value": "yes",
+    "quote": "Slack, Telegram, Discord, GitHub, Notion",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "email-sending": {
+    "value": "yes",
+    "quote": "**Services:** email and IMAP, FTP/SFTP, SSH",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "flow-control-logic": {
+    "value": "yes",
+    "quote": "Set, If, Switch, Filter, Merge, Loop Over Items",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "automatic-error-handling": {
+    "value": "yes",
+    "quote": "`pairedItem`, per-node retry and `onError`, execution order v1 and v0",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "encrypted-credential-storage": {
+    "value": "yes",
+    "quote": "**Credential encryption:** n8n's AES format with the same `N8N_ENCRYPTION_KEY`",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "multi-user-login": {
+    "value": "yes",
+    "quote": "Open and register the first user, who becomes the owner.",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "reusable-subworkflows": {
+    "value": "yes",
+    "quote": "pin data, partial runs, Wait/resume, and sub-workflows.",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "data-transformation-steps": {
+    "value": "yes",
+    "quote": "data transforms (Split Out, Aggregate, Summarize, Sort, Limit, Remove Duplicates, Compare Datasets)",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "file-storage-connectors": {
+    "value": "yes",
+    "quote": "Gmail and Google Drive.",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "web-form-inputs": {
+    "value": "yes",
+    "quote": "manual, schedule, webhook, form, error and Execute Workflow triggers",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "agent-tool-calling": {
+    "value": "yes",
+    "quote": "**Tools:** any native node as a tool via `$fromAI`, plus the Code Tool, Workflow Tool and Calculator.",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "vector-store-retrieval": {
+    "value": "yes",
+    "quote": "the in-memory, PGVector, Qdrant, Pinecone and Supabase vector stores",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "local-ai-models": {
+    "value": "yes",
+    "quote": "starts r8r with a local retrieval-augmented chat setup on Ollama. No API keys needed",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "built-in-ai-processing": {
+    "value": "yes",
+    "quote": "Q&A, Summarization, Information Extractor, Text Classifier and Sentiment Analysis.",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "workflows-as-files": {
+    "value": "yes",
+    "quote": "Import or export workflows (n8n JSON)",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "rest-management-api": {
+    "value": "yes",
+    "quote": "the public `/api/v1` with scoped API keys",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Run a stored workflow once and print the result",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "resumes-interrupted-runs": {
+    "value": "yes",
+    "quote": "with leases and heartbeats so a dead worker's job is re-queued.",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "scales-with-workers": {
+    "value": "yes",
+    "quote": "**Queue mode:** `r8r worker` and `r8r webhook` processes on a Redis or PostgreSQL job queue",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "choice-of-database": {
+    "value": "yes",
+    "quote": "**Storage:** SQLite by default; PostgreSQL with `DB_TYPE=postgresdb`.",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "lightweight-standalone-install": {
+    "value": "yes",
+    "quote": "SQLite by default; PostgreSQL with `DB_TYPE=postgresdb`.",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "sandboxed-code-execution": {
+    "value": "yes",
+    "quote": "sandboxed expressions and Code (memory and time limits; Python imports allow-listed)",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "outbound-request-restrictions": {
+    "value": "yes",
+    "quote": "an SSRF guard for outgoing requests (`R8R_SSRF_ALLOWED_HOSTS`)",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "project-organization": {
+    "value": "yes",
+    "quote": "users, API keys, projects, workflows, credentials, variables and executions",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "built-in-data-tables": {
+    "value": "yes",
+    "quote": "MongoDB, Redis, Data Tables, RabbitMQ",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md"
+   },
+   "visual-workflow-editor": {
+    "value": "partial",
+    "quote": "The editor currently runs workflows on r8r's original, smaller engine (`src/nodes`, 16 node types).",
+    "source": "https://github.com/estatic/r8r/blob/0f37aa8bb307cf2e77604a20e5cdbf6be10e9f2b/README.md",
+    "second_check": true
+   }
+  },
+  "real-limitless/OpenFlow": {
+   "runs-n8n-workflows": {
+    "value": "yes",
+    "quote": "**Workflow JSON interop**: import / edit / export familiar public-format workflows (independent runtime)",
+    "source": "https://github.com/real-limitless/OpenFlow/blob/75c2021c02354405060e3e4dd777916dd9d9ba78/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "OpenFlow ships as a **self-hosted** stack you operate yourself.",
+    "source": "https://github.com/real-limitless/OpenFlow/blob/75c2021c02354405060e3e4dd777916dd9d9ba78/README.md"
+   },
+   "visual-workflow-editor": {
+    "value": "yes",
+    "quote": "**Visual editor**. React Flow canvas, node palette, properties, execution history",
+    "source": "https://github.com/real-limitless/OpenFlow/blob/75c2021c02354405060e3e4dd777916dd9d9ba78/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "**Supported for operators:** Docker, Podman, or another container engine **with Compose**",
+    "source": "https://github.com/real-limitless/OpenFlow/blob/75c2021c02354405060e3e4dd777916dd9d9ba78/README.md"
+   },
+   "execution-history": {
+    "value": "yes",
+    "quote": "React Flow canvas, node palette, properties, execution history",
+    "source": "https://github.com/real-limitless/OpenFlow/blob/75c2021c02354405060e3e4dd777916dd9d9ba78/README.md"
+   },
+   "encrypted-credential-storage": {
+    "value": "yes",
+    "quote": "**Credentials & secrets**: encrypted vault, environments, variables, secret providers",
+    "source": "https://github.com/real-limitless/OpenFlow/blob/75c2021c02354405060e3e4dd777916dd9d9ba78/README.md"
+   },
+   "ai-workflow-assistant": {
+    "value": "yes",
+    "quote": "execution history, optional AI assistant",
+    "source": "https://github.com/real-limitless/OpenFlow/blob/75c2021c02354405060e3e4dd777916dd9d9ba78/README.md"
+   },
+   "workflow-templates": {
+    "value": "yes",
+    "quote": "**Templates**: marketplace browser with compatibility-minded import paths",
+    "source": "https://github.com/real-limitless/OpenFlow/blob/75c2021c02354405060e3e4dd777916dd9d9ba78/README.md"
+   },
+   "workflows-as-files": {
+    "value": "yes",
+    "quote": "import / edit / export familiar public-format workflows",
+    "source": "https://github.com/real-limitless/OpenFlow/blob/75c2021c02354405060e3e4dd777916dd9d9ba78/README.md"
+   },
+   "separate-deployment-environments": {
+    "value": "yes",
+    "quote": "encrypted vault, environments, variables, secret providers",
+    "source": "https://github.com/real-limitless/OpenFlow/blob/75c2021c02354405060e3e4dd777916dd9d9ba78/README.md"
+   },
+   "custom-plugins": {
+    "value": "yes",
+    "quote": "**Plugin SDK**: `defineNode` authoring surface for builtins and future plugins",
+    "source": "https://github.com/real-limitless/OpenFlow/blob/75c2021c02354405060e3e4dd777916dd9d9ba78/README.md"
+   },
+   "scales-with-workers": {
+    "value": "yes",
+    "quote": "**Self-hosted stack**. Hono API, Prisma + Postgres, BullMQ + Redis workers",
+    "source": "https://github.com/real-limitless/OpenFlow/blob/75c2021c02354405060e3e4dd777916dd9d9ba78/README.md"
+   },
+   "project-organization": {
+    "value": "yes",
+    "quote": "| Projects | Credentials |",
+    "source": "https://github.com/real-limitless/OpenFlow/blob/75c2021c02354405060e3e4dd777916dd9d9ba78/README.md"
+   }
+  },
+  "louismarie/n8n-rs": {
+   "runs-n8n-workflows": {
+    "value": "yes",
+    "quote": "Run n8n workflow JSON locally with sample inputs.",
+    "source": "https://github.com/louismarie/n8n-rs/blob/801da4f51f8296ed95e52aff7467d5d610252511/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Run n8n workflow JSON locally with sample inputs.",
+    "source": "https://github.com/louismarie/n8n-rs/blob/801da4f51f8296ed95e52aff7467d5d610252511/README.md"
+   },
+   "webhook-endpoints": {
+    "value": "yes",
+    "quote": "before deploying a workflow or starting the webhook server.",
+    "source": "https://github.com/louismarie/n8n-rs/blob/801da4f51f8296ed95e52aff7467d5d610252511/README.md"
+   },
+   "flow-control-logic": {
+    "value": "yes",
+    "quote": "A manual trigger feeds a Set node and an IF branch.",
+    "source": "https://github.com/louismarie/n8n-rs/blob/801da4f51f8296ed95e52aff7467d5d610252511/README.md"
+   },
+   "workflows-as-files": {
+    "value": "yes",
+    "quote": "execute --file examples/orders.json --input examples/items.json --json",
+    "source": "https://github.com/louismarie/n8n-rs/blob/801da4f51f8296ed95e52aff7467d5d610252511/README.md"
+   },
+   "command-line-interface": {
+    "value": "yes",
+    "quote": "Elapsed time includes CLI startup, file I/O and output.",
+    "source": "https://github.com/louismarie/n8n-rs/blob/801da4f51f8296ed95e52aff7467d5d610252511/README.md"
+   },
+   "lightweight-standalone-install": {
+    "value": "yes",
+    "quote": "cargo build --locked --release --bin n8n-rs",
+    "source": "https://github.com/louismarie/n8n-rs/blob/801da4f51f8296ed95e52aff7467d5d610252511/README.md"
+   }
+  },
+  "WolfscastleDE/flowwolf": {
+   "runs-n8n-workflows": {
+    "value": "yes",
+    "quote": "It reads and writes the n8n workflow format, runs n8n expressions and Code nodes",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "self-hostable": {
+    "value": "yes",
+    "quote": "Flowwolf is one container with one volume, so any Docker host or PaaS works",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "visual-workflow-editor": {
+    "value": "yes",
+    "quote": "ships as one binary with the editor and website built in",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "prebuilt-app-connectors": {
+    "value": "yes",
+    "quote": "408 node types and 266 credential types in total",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "docker-deployment": {
+    "value": "yes",
+    "quote": "docker run -d --name flowwolf -p 5678:5678",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "webhook-endpoints": {
+    "value": "yes",
+    "quote": "Production webhooks: `/webhook/ `, test webhooks: `/webhook-test/ `",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "scheduled-runs": {
+    "value": "yes",
+    "quote": "Manual, Schedule (+ legacy Cron/Interval), Webhook, Form",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "event-source-triggers": {
+    "value": "yes",
+    "quote": "Email Trigger (IMAP/IMAPS), Workflow Trigger (on activation/update), MQTT Trigger, Redis Trigger",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "custom-code-steps": {
+    "value": "yes",
+    "quote": "Code node in both modes with `console.log` streamed to the browser",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "http-request-steps": {
+    "value": "yes",
+    "quote": "HTTP Request (all auth types, query/header/body modes, files, batching)",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "ai-agent-steps": {
+    "value": "yes",
+    "quote": "AI Agent node with tool calling",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "multiple-llm-providers": {
+    "value": "yes",
+    "quote": "OpenAI-compatible APIs incl. Ollama, or Anthropic",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "database-connectors": {
+    "value": "yes",
+    "quote": "Postgres (with TLS), Redis, Slack",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "messaging-app-integrations": {
+    "value": "yes",
+    "quote": "Slack, Telegram, Discord, OpenAI",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "email-sending": {
+    "value": "yes",
+    "quote": "Send Email (SMTP)",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "flow-control-logic": {
+    "value": "yes",
+    "quote": "If (v1/v2), Filter, Switch, Merge, Loop Over Items, Wait",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "automatic-error-handling": {
+    "value": "yes",
+    "quote": "retry on fail, `alwaysOutputData`, `executeOnce`, on-error modes (stop / continue / error output)",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "execution-history": {
+    "value": "yes",
+    "quote": "Execution pruning",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "encrypted-credential-storage": {
+    "value": "yes",
+    "quote": "generated into `encryption.key` | Credential encryption",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "multi-user-login": {
+    "value": "yes",
+    "quote": "so webhook, form and invitation links use the public address",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "role-based-access-control": {
+    "value": "yes",
+    "quote": "Owners and admins then get an **Install** button",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "reusable-subworkflows": {
+    "value": "yes",
+    "quote": "sub-workflows, error workflows, workflow static data",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "data-transformation-steps": {
+    "value": "yes",
+    "quote": "Split Out, Aggregate, Sort, Limit, Remove Duplicates, Summarize, Rename Keys",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "file-storage-connectors": {
+    "value": "yes",
+    "quote": "AWS S3 (and S3-compatible storage), MongoDB, FTP/SFTP",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "web-form-inputs": {
+    "value": "yes",
+    "quote": "test webhooks: `/webhook-test/ `, forms: `/form/ `",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "agent-tool-calling": {
+    "value": "yes",
+    "quote": "AI Agent node with tool calling",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "local-ai-models": {
+    "value": "yes",
+    "quote": "OpenAI-compatible APIs incl. Ollama",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "built-in-ai-processing": {
+    "value": "yes",
+    "quote": "OpenAI (and compatible APIs), Anthropic",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "rest-management-api": {
+    "value": "yes",
+    "quote": "Public API: `/api/v1/...` with header `X-N8N-API-KEY`",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "resumes-interrupted-runs": {
+    "value": "yes",
+    "quote": "they resume after restarts, in the same execution",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "scales-with-workers": {
+    "value": "yes",
+    "quote": "production runs go to `flowwolf worker` processes",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "remote-workers": {
+    "value": "yes",
+    "quote": "queue mode is for spreading work over several hosts",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "choice-of-database": {
+    "value": "yes",
+    "quote": "one SQLite file + encryption key in `/data`, or PostgreSQL",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "lightweight-standalone-install": {
+    "value": "yes",
+    "quote": "every release has Linux builds for x86_64 and aarch64; run `./flowwolf`",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   },
+   "sandboxed-code-execution": {
+    "value": "yes",
+    "quote": "Code nodes in an embedded JavaScript sandbox (QuickJS)",
+    "source": "https://github.com/WolfscastleDE/flowwolf/blob/477adf3a3b3e1f6c3e45e76866eedbe3c079d0a3/README.md"
+   }
+  }
+ }
+}

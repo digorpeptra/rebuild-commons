@@ -1,0 +1,786 @@
+{
+ "software": "Twitter",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "follow-people",
+   "name": "Follow people",
+   "group": "Posting and reading"
+  },
+  {
+   "id": "write-posts",
+   "name": "Write posts",
+   "group": "Posting and reading"
+  },
+  {
+   "id": "media-uploads",
+   "name": "Media uploads",
+   "group": "Posting and reading"
+  },
+  {
+   "id": "direct-messages",
+   "name": "Direct messages",
+   "group": "Posting and reading"
+  },
+  {
+   "id": "chronological-timeline",
+   "name": "Chronological timeline",
+   "group": "Posting and reading"
+  },
+  {
+   "id": "custom-feeds",
+   "name": "Custom feeds",
+   "group": "Posting and reading"
+  },
+  {
+   "id": "lists",
+   "name": "Lists",
+   "group": "Posting and reading"
+  },
+  {
+   "id": "notifications",
+   "name": "Notifications",
+   "group": "Posting and reading"
+  },
+  {
+   "id": "real-time-timeline",
+   "name": "Real-time timeline",
+   "group": "Posting and reading"
+  },
+  {
+   "id": "like-posts",
+   "name": "Like posts",
+   "group": "Posting and reading"
+  },
+  {
+   "id": "repost-posts",
+   "name": "Repost posts",
+   "group": "Posting and reading"
+  },
+  {
+   "id": "bookmarks",
+   "name": "Bookmarks",
+   "group": "Posting and reading"
+  },
+  {
+   "id": "no-ads",
+   "name": "No ads",
+   "group": "Privacy and safety"
+  },
+  {
+   "id": "no-tracking",
+   "name": "No tracking",
+   "group": "Privacy and safety"
+  },
+  {
+   "id": "private-posting",
+   "name": "Private posting",
+   "group": "Privacy and safety"
+  },
+  {
+   "id": "mute-or-block-users",
+   "name": "Mute or block users",
+   "group": "Privacy and safety"
+  },
+  {
+   "id": "phrase-filtering",
+   "name": "Phrase filtering",
+   "group": "Privacy and safety"
+  },
+  {
+   "id": "federates-across-servers",
+   "name": "Federates across servers",
+   "group": "Open networks"
+  },
+  {
+   "id": "activitypub-support",
+   "name": "ActivityPub support",
+   "group": "Open networks"
+  },
+  {
+   "id": "at-protocol-support",
+   "name": "AT Protocol support",
+   "group": "Open networks"
+  },
+  {
+   "id": "reads-twitter-content",
+   "name": "Reads Twitter content",
+   "group": "Apps and access"
+  },
+  {
+   "id": "web-app",
+   "name": "Web app",
+   "group": "Apps and access"
+  },
+  {
+   "id": "ios-app",
+   "name": "iOS app",
+   "group": "Apps and access"
+  },
+  {
+   "id": "android-app",
+   "name": "Android app",
+   "group": "Apps and access"
+  },
+  {
+   "id": "browser-extension",
+   "name": "Browser extension",
+   "group": "Apps and access"
+  },
+  {
+   "id": "installs-to-home-screen",
+   "name": "Installs to home screen",
+   "group": "Apps and access"
+  },
+  {
+   "id": "developer-api",
+   "name": "Developer API",
+   "group": "Apps and access"
+  },
+  {
+   "id": "command-line-use",
+   "name": "Command-line use",
+   "group": "Apps and access"
+  },
+  {
+   "id": "uses-your-twitter-session",
+   "name": "Uses your Twitter session",
+   "group": "Apps and access"
+  },
+  {
+   "id": "works-without-official-api",
+   "name": "Works without official API",
+   "group": "Apps and access"
+  },
+  {
+   "id": "opens-in-official-client",
+   "name": "Opens in official client",
+   "group": "Apps and access"
+  },
+  {
+   "id": "post-search",
+   "name": "Post search",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "search-usage-limits",
+   "name": "Search usage limits",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "paid-search-capacity",
+   "name": "Paid search capacity",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "hashtag-browsing",
+   "name": "Hashtag browsing",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "community-browsing",
+   "name": "Community browsing",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "follower-list-browsing",
+   "name": "Follower list browsing",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "unfollower-tracking",
+   "name": "Unfollower tracking",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "explains-recommendations",
+   "name": "Explains recommendations",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "rss-feeds",
+   "name": "RSS feeds",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "post-translation",
+   "name": "Post translation",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "media-viewing",
+   "name": "Media viewing",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "saves-media-to-files",
+   "name": "Saves media to files",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "spaces-listening",
+   "name": "Spaces listening",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "rich-link-previews",
+   "name": "Rich link previews",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "website-post-embeds",
+   "name": "Website post embeds",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "copies-posts-as-images",
+   "name": "Copies posts as images",
+   "group": "Discovery and media"
+  },
+  {
+   "id": "dark-mode",
+   "name": "Dark mode",
+   "group": "Look and usability"
+  },
+  {
+   "id": "custom-appearance",
+   "name": "Custom appearance",
+   "group": "Look and usability"
+  },
+  {
+   "id": "old-twitter-layouts",
+   "name": "Old Twitter layouts",
+   "group": "Look and usability"
+  },
+  {
+   "id": "keyboard-shortcuts",
+   "name": "Keyboard shortcuts",
+   "group": "Look and usability"
+  },
+  {
+   "id": "multiple-interface-languages",
+   "name": "Multiple interface languages",
+   "group": "Look and usability"
+  },
+  {
+   "id": "self-hosting",
+   "name": "Self-hosting",
+   "group": "Hosting and operation"
+  },
+  {
+   "id": "public-hosted-instances",
+   "name": "Public hosted instances",
+   "group": "Hosting and operation"
+  },
+  {
+   "id": "server-admin-tools",
+   "name": "Server admin tools",
+   "group": "Hosting and operation"
+  },
+  {
+   "id": "account-pool-management",
+   "name": "Account pool management",
+   "group": "Hosting and operation"
+  },
+  {
+   "id": "proxy-support",
+   "name": "Proxy support",
+   "group": "Hosting and operation"
+  },
+  {
+   "id": "browser-fingerprint-imitation",
+   "name": "Browser fingerprint imitation",
+   "group": "Hosting and operation"
+  },
+  {
+   "id": "ddos-protection",
+   "name": "DDoS protection",
+   "group": "Hosting and operation"
+  }
+ ],
+ "answers": {
+  "mastodon/mastodon": {
+   "follow-people": {
+    "value": "yes",
+    "quote": "users can follow friends and discover new ones",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   },
+   "write-posts": {
+    "value": "yes",
+    "quote": "users can publish anything they want: links, pictures, text, and video",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   },
+   "media-uploads": {
+    "value": "yes",
+    "quote": "upload and view images and videos attached to the updates",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   },
+   "chronological-timeline": {
+    "value": "yes",
+    "quote": "**Real-time, chronological timeline updates**",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   },
+   "real-time-timeline": {
+    "value": "yes",
+    "quote": "updates of people you're following appear in real-time in the UI",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   },
+   "private-posting": {
+    "value": "yes",
+    "quote": "Mastodon includes private posts, locked accounts, phrase filtering",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   },
+   "mute-or-block-users": {
+    "value": "yes",
+    "quote": "phrase filtering, muting, blocking, and many other features",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   },
+   "phrase-filtering": {
+    "value": "yes",
+    "quote": "Mastodon includes private posts, locked accounts, phrase filtering",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   },
+   "federates-across-servers": {
+    "value": "yes",
+    "quote": "All Mastodon servers are interoperable as a federated network",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   },
+   "activitypub-support": {
+    "value": "yes",
+    "quote": "free, open-source social network server** based on [ActivityPub]",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "[React.js] and [Redux] are used for the dynamic parts of the interface",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "third party apps can use the REST and Streaming APIs",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   },
+   "media-viewing": {
+    "value": "yes",
+    "quote": "upload and view images and videos attached to the updates",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "If you would like to help with translations 🌐 you can do so on [Crowdin]",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "This repository includes deployment configurations for **Docker and docker-compose**",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   },
+   "server-admin-tools": {
+    "value": "yes",
+    "quote": "along with a reporting and moderation system",
+    "source": "https://github.com/mastodon/mastodon/blob/aa681189f3ef03f319cdb8674c3bdb623f6da4f1/README.md"
+   }
+  },
+  "bluesky-social/social-app": {
+   "web-app": {
+    "value": "yes",
+    "quote": "**Web: [bsky.app] **",
+    "source": "https://github.com/bluesky-social/social-app/blob/b0fdf26f3c5946198f733a9d0a79f441b28e3046/README.md"
+   },
+   "ios-app": {
+    "value": "yes",
+    "quote": "**iOS: [App Store] **",
+    "source": "https://github.com/bluesky-social/social-app/blob/b0fdf26f3c5946198f733a9d0a79f441b28e3046/README.md"
+   },
+   "android-app": {
+    "value": "yes",
+    "quote": "**Android: [Play Store] **",
+    "source": "https://github.com/bluesky-social/social-app/blob/b0fdf26f3c5946198f733a9d0a79f441b28e3046/README.md"
+   },
+   "at-protocol-support": {
+    "value": "yes",
+    "quote": "a set of schemas and APIs built in the overall AT Protocol framework",
+    "source": "https://github.com/bluesky-social/social-app/blob/b0fdf26f3c5946198f733a9d0a79f441b28e3046/README.md"
+   },
+   "custom-feeds": {
+    "value": "yes",
+    "quote": "third-party integration can be as seamless as first-party through custom feeds",
+    "source": "https://github.com/bluesky-social/social-app/blob/b0fdf26f3c5946198f733a9d0a79f441b28e3046/README.md"
+   },
+   "federates-across-servers": {
+    "value": "yes",
+    "quote": "through custom feeds, federated services, clients, and more",
+    "source": "https://github.com/bluesky-social/social-app/blob/b0fdf26f3c5946198f733a9d0a79f441b28e3046/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "a set of schemas and APIs built in the overall AT Protocol framework",
+    "source": "https://github.com/bluesky-social/social-app/blob/b0fdf26f3c5946198f733a9d0a79f441b28e3046/README.md"
+   }
+  },
+  "misskey-dev/misskey": {
+   "federates-across-servers": {
+    "value": "yes",
+    "quote": "is an open source, federated social media platform",
+    "source": "https://github.com/misskey-dev/misskey/blob/6e06129dbe767d54c429d09b928798f316b9f04f/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "the localization platform that helps us translate Misskey into many languages",
+    "source": "https://github.com/misskey-dev/misskey/blob/6e06129dbe767d54c429d09b928798f316b9f04f/README.md"
+   }
+  },
+  "dimdenGD/OldTwitter": {
+   "browser-extension": {
+    "value": "yes",
+    "quote": "Browser extension to return old Twitter layout from 2015",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "old-twitter-layouts": {
+    "value": "yes",
+    "quote": "return old Twitter layout from 2015 (and option to use 2018 design)",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "no-tracking": {
+    "value": "yes",
+    "quote": "Removes all analytics and tracking from Twitter",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "no-ads": {
+    "value": "yes",
+    "quote": "Removes all ads",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "unfollower-tracking": {
+    "value": "yes",
+    "quote": "Track your unfollowers for free",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "follower-list-browsing": {
+    "value": "yes",
+    "quote": "Search, sort and filter your followers",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "saves-media-to-files": {
+    "value": "yes",
+    "quote": "Easy download of videos and GIFs",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "post-translation": {
+    "value": "yes",
+    "quote": "Translate tweets without having to open them",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "explains-recommendations": {
+    "value": "yes",
+    "quote": "Shows why tweets were added to algorthimical timeline",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "dark-mode": {
+    "value": "yes",
+    "quote": "Dark mode support",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "custom-appearance": {
+    "value": "yes",
+    "quote": "change font, default link color and any other color in extension",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Lot of hotkeys",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "multiple-interface-languages": {
+    "value": "yes",
+    "quote": "Help to translate this extension to your language.",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "chronological-timeline": {
+    "value": "yes",
+    "quote": "By default OldTwitter turns on reverse chronological timeline",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "write-posts": {
+    "value": "yes",
+    "quote": "`N` - open new tweet modal.",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "media-uploads": {
+    "value": "yes",
+    "quote": "`ALT+M` - upload media.",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "like-posts": {
+    "value": "yes",
+    "quote": "`L` - (un)favorite/like tweet.",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "bookmarks": {
+    "value": "yes",
+    "quote": "`B` - (un)bookmark tweet.",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "repost-posts": {
+    "value": "yes",
+    "quote": "`T` - (un)retweet tweet.",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "mute-or-block-users": {
+    "value": "yes",
+    "quote": "`K` - (un)block tweet author",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "copies-posts-as-images": {
+    "value": "yes",
+    "quote": "`C` - copy tweet image.",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "media-viewing": {
+    "value": "yes",
+    "quote": "`SPACE` - open full image / pause or resume video.",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "notifications": {
+    "value": "yes",
+    "quote": "`G+N` - Notifications",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "lists": {
+    "value": "yes",
+    "quote": "`G+I` - Lists",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "direct-messages": {
+    "value": "yes",
+    "quote": "`G+M` - Messages",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "installs-to-home-screen": {
+    "value": "yes",
+    "quote": "press on \"Add to Home screen\" button in Quetta Browser to have it as standalone app",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   },
+   "reads-twitter-content": {
+    "value": "yes",
+    "quote": "It's fully original client that replaces Twitter",
+    "source": "https://github.com/dimdenGD/OldTwitter/blob/647a0bff0e6a3234c13bc73941edc98d7f254f6b/README.md"
+   }
+  },
+  "mthli/Tweetin": {
+   "android-app": {
+    "value": "yes",
+    "quote": "Yet another Twitter unofficial client. Just design for __Lollipop__ now!!!",
+    "source": "https://github.com/mthli/Tweetin/blob/5541b41a9540e413279ab46ec826733947115ba3/README.md"
+   }
+  },
+  "amaanq/teapot": {
+   "reads-twitter-content": {
+    "value": "yes",
+    "quote": "A privacy-focused Twitter/X frontend written in Rust.",
+    "source": "https://github.com/amaanq/teapot/blob/dddd3fe9ea9cd479ed16ade1d1c2894975ac3f15/README.md"
+   },
+   "no-tracking": {
+    "value": "yes",
+    "quote": "No third-party JavaScript, tracking, ads, or remote fonts",
+    "source": "https://github.com/amaanq/teapot/blob/dddd3fe9ea9cd479ed16ade1d1c2894975ac3f15/README.md"
+   },
+   "no-ads": {
+    "value": "yes",
+    "quote": "No third-party JavaScript, tracking, ads, or remote fonts",
+    "source": "https://github.com/amaanq/teapot/blob/dddd3fe9ea9cd479ed16ade1d1c2894975ac3f15/README.md"
+   },
+   "rss-feeds": {
+    "value": "yes",
+    "quote": "**RSS feeds**: Subscribe to any user's tweets",
+    "source": "https://github.com/amaanq/teapot/blob/dddd3fe9ea9cd479ed16ade1d1c2894975ac3f15/README.md"
+   },
+   "rich-link-previews": {
+    "value": "yes",
+    "quote": "**FxEmbed-style Discord embeds**",
+    "source": "https://github.com/amaanq/teapot/blob/dddd3fe9ea9cd479ed16ade1d1c2894975ac3f15/README.md"
+   },
+   "media-viewing": {
+    "value": "yes",
+    "quote": "Multiple images displayed in carousel on mobile",
+    "source": "https://github.com/amaanq/teapot/blob/dddd3fe9ea9cd479ed16ade1d1c2894975ac3f15/README.md"
+   },
+   "uses-your-twitter-session": {
+    "value": "yes",
+    "quote": "you need session tokens from a logged-in Twitter account",
+    "source": "https://github.com/amaanq/teapot/blob/dddd3fe9ea9cd479ed16ade1d1c2894975ac3f15/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "The server will start on `http://localhost:8080` by default.",
+    "source": "https://github.com/amaanq/teapot/blob/dddd3fe9ea9cd479ed16ade1d1c2894975ac3f15/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "A privacy-focused Twitter/X frontend written in Rust.",
+    "source": "https://github.com/amaanq/teapot/blob/dddd3fe9ea9cd479ed16ade1d1c2894975ac3f15/README.md"
+   }
+  },
+  "4cuck/teapawt": {
+   "reads-twitter-content": {
+    "value": "yes",
+    "quote": "A privacy-focused Twitter/X frontend written in Rust.",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "web-app": {
+    "value": "yes",
+    "quote": "`teapot` — the web server",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "public-hosted-instances": {
+    "value": "yes",
+    "quote": "Public instances: [nitter.cf] , [nitter.gq] , [xitter.cf]",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "no-ads": {
+    "value": "yes",
+    "quote": "tracking, ads, or remote fonts",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "no-tracking": {
+    "value": "yes",
+    "quote": "No third-party JavaScript (unless optional Cloudflare Turnstile gates are configured), tracking, ads",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "rss-feeds": {
+    "value": "yes",
+    "quote": "**RSS feeds**: Subscribe to user timelines, articles",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "lists": {
+    "value": "yes",
+    "quote": "threads, lists, and search results",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "follower-list-browsing": {
+    "value": "yes",
+    "quote": "**Followers and following**: `/{username}/followers` and `/{username}/following`",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "community-browsing": {
+    "value": "yes",
+    "quote": "**Communities**: Top, Latest, Media and About, plus members",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "hashtag-browsing": {
+    "value": "yes",
+    "quote": "the posts under a hashtag (`/hashtag/{tag}`)",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "spaces-listening": {
+    "value": "yes",
+    "quote": "shows a Space's host, speakers and state, and plays a live room or its recording",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "website-post-embeds": {
+    "value": "yes",
+    "quote": "**Embeds for other sites**: a drop-in replacement for X's `widgets.js`",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "rich-link-previews": {
+    "value": "yes",
+    "quote": "**FxEmbed-style Discord embeds**",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "browser-fingerprint-imitation": {
+    "value": "yes",
+    "quote": "Each account deterministically presents a real desktop browser's TLS, HTTP/2, and HTTP/3 (QUIC) fingerprint",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "account-pool-management": {
+    "value": "yes",
+    "quote": "**Separate `search` and `view` account pools**",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "proxy-support": {
+    "value": "yes",
+    "quote": "**SOCKS5 exit pool**: Stable session-to-port pinning",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "ddos-protection": {
+    "value": "yes",
+    "quote": "**Anti-DDoS gate** (optional): a Cloudflare Turnstile check",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "server-admin-tools": {
+    "value": "yes",
+    "quote": "is tuned, switched off, or lifted from the admin panel without a restart",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "self-hosting": {
+    "value": "yes",
+    "quote": "cargo build --release",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "uses-your-twitter-session": {
+    "value": "yes",
+    "quote": "**Twitter/X session tokens** for API access (browser cookies `auth_token` + `ct0`, or OAuth tokens)",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "`import-accounts` — offline PostgreSQL account migration and import CLI",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "post-search": {
+    "value": "yes",
+    "quote": "Browser includes search, hashtags, profile search and quotes.",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "search-usage-limits": {
+    "value": "yes",
+    "quote": "Each allowance has two rolling caps: the last 60 seconds and the last 60 minutes.",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "paid-search-capacity": {
+    "value": "yes",
+    "quote": "Active customers can buy additional capacity on `/search-pass#search-limits`.",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   },
+   "developer-api": {
+    "value": "yes",
+    "quote": "The API group combines HTTP JSON (compact and raw), WebSocket, search RSS and agent search.",
+    "source": "https://github.com/4cuck/teapawt/blob/9887309ee97cf83b38dccd6cf70706bff07da6e9/README.md"
+   }
+  },
+  "fa0311/twitter_river": {
+   "works-without-official-api": {
+    "value": "yes",
+    "quote": "A client for Twitter using an unofficial API.",
+    "source": "https://github.com/fa0311/twitter_river/blob/06ddadff481dde45a7acc638a0cb35faa5e89a90/README.md"
+   },
+   "uses-your-twitter-session": {
+    "value": "yes",
+    "quote": "there is no concern that the authentication token will be suspended",
+    "source": "https://github.com/fa0311/twitter_river/blob/06ddadff481dde45a7acc638a0cb35faa5e89a90/README.md"
+   }
+  },
+  "fa0311/TwitterSpacesWiretap": {
+   "spaces-listening": {
+    "value": "yes",
+    "quote": "TwitterのSpacesに参加せずに聞くことが出来ます",
+    "source": "https://github.com/fa0311/TwitterSpacesWiretap/blob/2c8c3d7b5114da081fbe5e09f593da0bef51a68d/README.md"
+   },
+   "saves-media-to-files": {
+    "value": "yes",
+    "quote": "返されるURLをffplayやffmpegなどに投げれば聞いたり保存したりも出来ます",
+    "source": "https://github.com/fa0311/TwitterSpacesWiretap/blob/2c8c3d7b5114da081fbe5e09f593da0bef51a68d/README.md"
+   },
+   "command-line-use": {
+    "value": "yes",
+    "quote": "python TwitterSpacesWiretap.py --url",
+    "source": "https://github.com/fa0311/TwitterSpacesWiretap/blob/2c8c3d7b5114da081fbe5e09f593da0bef51a68d/README.md"
+   },
+   "browser-extension": {
+    "value": "yes",
+    "quote": "Chrome extension version of javascript: [TwitterSpacesWiretapExtension]",
+    "source": "https://github.com/fa0311/TwitterSpacesWiretap/blob/2c8c3d7b5114da081fbe5e09f593da0bef51a68d/README.md"
+   }
+  }
+ }
+}

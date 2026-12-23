@@ -1,0 +1,1350 @@
+{
+ "software": "DeepSeek Harness",
+ "checked": "2026-12-23",
+ "criteria": [
+  {
+   "id": "terminal-interface",
+   "name": "Terminal interface",
+   "group": "Interfaces"
+  },
+  {
+   "id": "edits-files",
+   "name": "Edits files",
+   "group": "Tools"
+  },
+  {
+   "id": "runs-shell-commands",
+   "name": "Runs shell commands",
+   "group": "Tools"
+  },
+  {
+   "id": "asks-before-tool-use",
+   "name": "Asks before tool use",
+   "group": "Safety"
+  },
+  {
+   "id": "permission-presets",
+   "name": "Permission presets",
+   "group": "Safety"
+  },
+  {
+   "id": "custom-api-endpoints",
+   "name": "Custom API endpoints",
+   "group": "Models"
+  },
+  {
+   "id": "deepseek-model-support",
+   "name": "DeepSeek model support",
+   "group": "Models"
+  },
+  {
+   "id": "switches-models",
+   "name": "Switches models",
+   "group": "Models"
+  },
+  {
+   "id": "resumes-past-sessions",
+   "name": "Resumes past sessions",
+   "group": "Sessions"
+  },
+  {
+   "id": "compacts-long-context",
+   "name": "Compacts long context",
+   "group": "Agent behavior"
+  },
+  {
+   "id": "custom-instructions",
+   "name": "Custom instructions",
+   "group": "Extensions"
+  },
+  {
+   "id": "connects-to-mcp-servers",
+   "name": "Connects to MCP servers",
+   "group": "Extensions"
+  },
+  {
+   "id": "loads-skills",
+   "name": "Loads skills",
+   "group": "Extensions"
+  },
+  {
+   "id": "plugin-system",
+   "name": "Plugin system",
+   "group": "Extensions"
+  },
+  {
+   "id": "searches-code",
+   "name": "Searches code",
+   "group": "Tools"
+  },
+  {
+   "id": "shows-diff-before-approval",
+   "name": "Shows diff before approval",
+   "group": "Safety"
+  },
+  {
+   "id": "confines-files-to-workspace",
+   "name": "Confines files to workspace",
+   "group": "Safety"
+  },
+  {
+   "id": "desktop-app",
+   "name": "Desktop app",
+   "group": "Interfaces"
+  },
+  {
+   "id": "native-windows-support",
+   "name": "Native Windows support",
+   "group": "Interfaces"
+  },
+  {
+   "id": "native-macos-app",
+   "name": "Native macOS app",
+   "group": "Interfaces"
+  },
+  {
+   "id": "web-interface",
+   "name": "Web interface",
+   "group": "Interfaces"
+  },
+  {
+   "id": "non-interactive-mode",
+   "name": "Non-interactive mode",
+   "group": "Interfaces"
+  },
+  {
+   "id": "plan-mode",
+   "name": "Plan mode",
+   "group": "Agent behavior"
+  },
+  {
+   "id": "runs-subagents",
+   "name": "Runs subagents",
+   "group": "Agent behavior"
+  },
+  {
+   "id": "web-search",
+   "name": "Web search",
+   "group": "Tools"
+  },
+  {
+   "id": "fetches-web-pages",
+   "name": "Fetches web pages",
+   "group": "Tools"
+  },
+  {
+   "id": "interrupts-running-tasks",
+   "name": "Interrupts running tasks",
+   "group": "Agent behavior"
+  },
+  {
+   "id": "reviews-code-changes",
+   "name": "Reviews code changes",
+   "group": "Tools"
+  },
+  {
+   "id": "attaches-files-to-prompts",
+   "name": "Attaches files to prompts",
+   "group": "Interfaces"
+  },
+  {
+   "id": "shows-usage-metrics",
+   "name": "Shows usage metrics",
+   "group": "Sessions"
+  },
+  {
+   "id": "background-jobs",
+   "name": "Background jobs",
+   "group": "Tools"
+  },
+  {
+   "id": "task-list",
+   "name": "Task list",
+   "group": "Agent behavior"
+  },
+  {
+   "id": "asks-user-questions",
+   "name": "Asks user questions",
+   "group": "Agent behavior"
+  },
+  {
+   "id": "autonomous-goal-mode",
+   "name": "Autonomous goal mode",
+   "group": "Agent behavior"
+  },
+  {
+   "id": "multi-step-agent-loop",
+   "name": "Multi-step agent loop",
+   "group": "Agent behavior"
+  },
+  {
+   "id": "searches-past-sessions",
+   "name": "Searches past sessions",
+   "group": "Sessions"
+  },
+  {
+   "id": "forks-sessions",
+   "name": "Forks sessions",
+   "group": "Sessions"
+  },
+  {
+   "id": "exports-sessions",
+   "name": "Exports sessions",
+   "group": "Sessions"
+  },
+  {
+   "id": "keeps-session-logs",
+   "name": "Keeps session logs",
+   "group": "Sessions"
+  },
+  {
+   "id": "recovers-from-failures",
+   "name": "Recovers from failures",
+   "group": "Sessions"
+  },
+  {
+   "id": "organizes-session-list",
+   "name": "Organizes session list",
+   "group": "Sessions"
+  },
+  {
+   "id": "multiple-workspaces",
+   "name": "Multiple workspaces",
+   "group": "Sessions"
+  },
+  {
+   "id": "memory-management",
+   "name": "Memory management",
+   "group": "Sessions"
+  },
+  {
+   "id": "configuration-files",
+   "name": "Configuration files",
+   "group": "Extensions"
+  },
+  {
+   "id": "manages-api-keys",
+   "name": "Manages API keys",
+   "group": "Models"
+  },
+  {
+   "id": "keyboard-shortcuts",
+   "name": "Keyboard shortcuts",
+   "group": "Interfaces"
+  },
+  {
+   "id": "rich-answer-display",
+   "name": "Rich answer display",
+   "group": "Interfaces"
+  },
+  {
+   "id": "manages-installed-plugins",
+   "name": "Manages installed plugins",
+   "group": "Extensions"
+  },
+  {
+   "id": "embeds-in-other-software",
+   "name": "Embeds in other software",
+   "group": "Extensions"
+  },
+  {
+   "id": "delegates-across-external-agents",
+   "name": "Delegates across external agents",
+   "group": "Agent behavior"
+  },
+  {
+   "id": "language-server-navigation",
+   "name": "Language server navigation",
+   "group": "Tools"
+  },
+  {
+   "id": "built-in-browser",
+   "name": "Built-in browser",
+   "group": "Tools"
+  },
+  {
+   "id": "controls-desktop-apps",
+   "name": "Controls desktop apps",
+   "group": "Tools"
+  },
+  {
+   "id": "password-protected-access",
+   "name": "Password-protected access",
+   "group": "Safety"
+  },
+  {
+   "id": "blocks-risky-commands",
+   "name": "Blocks risky commands",
+   "group": "Safety"
+  },
+  {
+   "id": "connects-workplace-apps",
+   "name": "Connects workplace apps",
+   "group": "Extensions"
+  },
+  {
+   "id": "android-app",
+   "name": "Android app",
+   "group": "Interfaces"
+  },
+  {
+   "id": "customizable-appearance",
+   "name": "Customizable appearance",
+   "group": "Interfaces"
+  },
+  {
+   "id": "voice-features",
+   "name": "Voice features",
+   "group": "Interfaces"
+  },
+  {
+   "id": "offline-mock-model",
+   "name": "Offline mock model",
+   "group": "Models"
+  }
+ ],
+ "answers": {
+  "xizheyin/deepseek-harness-rs": {
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "用 Rust 构建的 DeepSeek 终端编程 Agent",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "edits-files": {
+    "value": "yes",
+    "quote": "官方风格的完整文件 `write`、唯一/全部字面 `edit` 和 `str_replace_editor`",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "经审批的前台或进程内后台 `bash`，可显式记住完全相同模式的本进程调用",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "asks-before-tool-use": {
+    "value": "yes",
+    "quote": "默认情况下，文件修改、Shell 或插件执行前会显示完整预览和三项选择器。",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "custom-api-endpoints": {
+    "value": "yes",
+    "quote": "`DEEPSEEK_BASE_URL` | 可选的可信 API 地址；只允许 HTTPS",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "deepseek-model-support": {
+    "value": "yes",
+    "quote": "必需的 DeepSeek API Key；每次请求时读取",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "resumes-past-sessions": {
+    "value": "yes",
+    "quote": "有上限的本地 JSONL、会话列表与恢复、自动上下文摘要",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "compacts-long-context": {
+    "value": "yes",
+    "quote": "自动上下文摘要，以及空闲时手动 `/compact`",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "searches-code": {
+    "value": "yes",
+    "quote": "工作区内的 `list`、`glob`、`grep` 和 `read`，输出和扫描范围均有上限",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "shows-diff-before-approval": {
+    "value": "yes",
+    "quote": "真实 `apply_patch` 和 `str_replace_editor` 修改还会显示 `Proposed` / `not applied`",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "confines-files-to-workspace": {
+    "value": "yes",
+    "quote": "内置文件修改从 `Ask` 改为 `Allow`， 不会绕过路径、链接、冲突",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "non-interactive-mode": {
+    "value": "yes",
+    "quote": "脚本模式 | `--prompt` 或管道输入；不会停下来等待审批",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "interrupts-running-tasks": {
+    "value": "yes",
+    "quote": "| Ctrl + C | 取消当前回合，清理完成后继续当前会话 |",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "shows-usage-metrics": {
+    "value": "yes",
+    "quote": "增强界面的 Inspect 会显示当前回合的 reasoning、提交序号与时间、重试、usage",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "background-jobs": {
+    "value": "yes",
+    "quote": "后台作业通过 `job_list` / `job_output` / `job_kill` 管理",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "multi-step-agent-loop": {
+    "value": "yes",
+    "quote": "多步骤 Agent Loop | 流式接收 DeepSeek 响应",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "keeps-session-logs": {
+    "value": "yes",
+    "quote": "有上限的本地 JSONL、会话列表与恢复",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "| Ctrl + R / Ctrl + _ | 反向搜索历史 / 撤销",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "`/theme [NAME]` | 查询或选择 `adaptive`、`midnight`、`paper`、`color-blind`、`high-contrast`、`mono`",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md"
+   },
+   "permission-presets": {
+    "value": "partial",
+    "quote": "权限预设（实验性） | 空闲时用 `/permission [ask|auto-edit]` 查看或切换并随会话恢复",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "switches-models": {
+    "value": "partial",
+    "quote": "Session 模型切换（实验性） | 空闲时用 `/model [MODEL [EFFORT]]` 查看或切换下一次请求的 DeepSeek 模型",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "custom-instructions": {
+    "value": "partial",
+    "quote": "项目指令（实验性） | 有界加载用户级、根目录及已触达嵌套目录的 `AGENTS.md` / `CLAUDE.md`",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "loads-skills": {
+    "value": "partial",
+    "quote": "项目 Skills（实验性） | 有界发现工作区 `.dsh/skills` 和 `.agents/skills` 中的 Markdown Skill",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "plugin-system": {
+    "value": "partial",
+    "quote": "本地工具插件（实验性） | 显式配置受信任的子进程工具",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "plan-mode": {
+    "value": "partial",
+    "quote": "Plan Mode（实验性） | `/plan [MESSAGE]` 进入可恢复的只规划模式",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "web-search": {
+    "value": "partial",
+    "quote": "联网工具（实验性） | `web_search` 并发执行 1–4 个 DeepSeek 原生查询",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "fetches-web-pages": {
+    "value": "partial",
+    "quote": "`web_fetch` 匿名读取一个经过公网地址校验的 HTTP(S) 页面",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "attaches-files-to-prompts": {
+    "value": "partial",
+    "quote": "人也可用重复 `--image PATH` 或交互 `/image PATH` 把 PNG/JPEG/WebP/GIF 附到下一条普通提示",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "task-list": {
+    "value": "partial",
+    "quote": "模型任务列表（实验性） | 模型可用 `todo_write` 整体更新最多 64 项任务",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "asks-user-questions": {
+    "value": "partial",
+    "quote": "模型提问（实验性） | 模型可暂停回合并显示 1–3 个单选、多选或自由文本问题",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "autonomous-goal-mode": {
+    "value": "partial",
+    "quote": "Goal 自动续跑（实验性） | `/goal` 设置一个可随会话恢复的目标",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "searches-past-sessions": {
+    "value": "partial",
+    "quote": "历史会话导航（实验性） | 模型可用只读 `session_search` 找到同工作区已关闭会话",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "forks-sessions": {
+    "value": "partial",
+    "quote": "会话分支（实验性） | 空闲时用 `/fork [EVENT_SEQ]` 从一个已完成回合创建独立、可恢复的子会话",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "exports-sessions": {
+    "value": "partial",
+    "quote": "会话导出（实验性） | 空闲时用 `/export` 把当前会话的原始 JSONL 精确复制到工作区根目录",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "configuration-files": {
+    "value": "partial",
+    "quote": "没有自动发现的项目配置或 profile 系统。唯一可选的 配置文件是显式传入的本地工具插件清单",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "rich-answer-display": {
+    "value": "partial",
+    "quote": "这是有限子集，不是 完整 Markdown",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   },
+   "language-server-navigation": {
+    "value": "partial",
+    "quote": "LSP 代码导航（实验性） | 显式 `--lsp-config` 后，模型可用只读 `lsp` 精确查询定义、引用",
+    "source": "https://github.com/xizheyin/deepseek-harness-rs/blob/3c7e978b7a5e0885b8e9dfdf30e35d911cce7370/README.md",
+    "second_check": true
+   }
+  },
+  "Ar1haraNaN7mI/deepseek-harness-rust-optimize": {
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "**终端里就能对话、改代码、跑命令**，提供 CLI、终端界面",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "edits-files": {
+    "value": "yes",
+    "quote": "终端里就能对话、改代码、跑命令",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "**`!command`** 后台跑 shell",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "asks-before-tool-use": {
+    "value": "yes",
+    "quote": "操作沿用已有审批策略，`read-only` 模式禁止点击或输入",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "deepseek-model-support": {
+    "value": "yes",
+    "quote": "网页工作台和 Windows 原生桌面端，模型默认走 DeepSeek",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "resumes-past-sessions": {
+    "value": "yes",
+    "quote": "| 继续上次对话 | `dsh resume --last` |",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "custom-instructions": {
+    "value": "yes",
+    "quote": "主题、通知、个人资料、模型与自定义指令、记忆管理",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "loads-skills": {
+    "value": "yes",
+    "quote": "实际读取目录、解析技能、编译校验插件并挂载技能／工具定义",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "模型服务配置、插件和 Skills 启停",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "提供 CLI、终端界面、网页工作台和 Windows 原生桌面端",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "native-windows-support": {
+    "value": "yes",
+    "quote": "目前原生窗口支持 Windows，其他平台继续使用 `dsh web`。",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "web-interface": {
+    "value": "yes",
+    "quote": "`dsh web` 默认使用已安装的网页资源，打开 `http://127.0.0.1:8770/`",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "non-interactive-mode": {
+    "value": "yes",
+    "quote": "| 一次性任务 / CI | `dsh exec \"修复 lint 错误\"` |",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "interrupts-running-tasks": {
+    "value": "yes",
+    "quote": "**Enter** 发送 · **Alt+Enter** 换行 · **Esc** 取消当前回合",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "reviews-code-changes": {
+    "value": "yes",
+    "quote": "| 代码审查 | `dsh review --uncommitted` |",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "attaches-files-to-prompts": {
+    "value": "yes",
+    "quote": "**`@path`** 提到某个文件",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "forks-sessions": {
+    "value": "yes",
+    "quote": "它也适用于 `tui`、`resume`、`fork`、`app` 和 `web`",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "exports-sessions": {
+    "value": "yes",
+    "quote": "记忆管理、归档会话、数据导出、权限和启动偏好",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "organizes-session-list": {
+    "value": "yes",
+    "quote": "记忆管理、归档会话、数据导出",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "memory-management": {
+    "value": "yes",
+    "quote": "模型与自定义指令、记忆管理、归档会话",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "项目专属配置可以放在 `.dsh-rust/config.toml`，或通过 `--config ` 指定",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "manages-api-keys": {
+    "value": "yes",
+    "quote": "`dsh login # 保存模型凭据；只需配置一次",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "**`/keymap`** 看快捷键",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "manages-installed-plugins": {
+    "value": "yes",
+    "quote": "插件和 Skills 启停、任务执行、Git 差异审查均连接真实 DSH 运行时",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "controls-desktop-apps": {
+    "value": "yes",
+    "quote": "可以选择真实窗口、读取控件和截图，并点击按钮、填写文本、发送按键或滚动",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "password-protected-access": {
+    "value": "yes",
+    "quote": "设置后，动画的身份卡提供真实密码输入，验证通过才读取本地能力并进入工作台",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "设置 → **外观**（或**启动动画**）可选择 **莱茵生命风 UI** / **拉特兰风 UI**",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "voice-features": {
+    "value": "yes",
+    "quote": "旁白使用预先生成的固定英文录音，统一称呼 **OPERATOR**",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md"
+   },
+   "native-macos-app": {
+    "value": "no",
+    "quote": "目前原生窗口支持 Windows，其他平台继续使用 `dsh web`。",
+    "source": "https://github.com/Ar1haraNaN7mI/deepseek-harness-rust-optimize/blob/71dbb7d07d0ef20eaf708f15aca967d1b02bd8fb/README.md",
+    "second_check": true
+   }
+  },
+  "luochenw/deepseek-harness-macos": {
+   "edits-files": {
+    "value": "yes",
+    "quote": "DSH 可执行终端、读取/修改文件、使用技能及配置好的本地工具",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "本地任务从所选工作区启动，DSH 可执行终端、读取/修改文件",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "asks-before-tool-use": {
+    "value": "yes",
+    "quote": "审批和提问弹窗会标明来自哪个会话",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "permission-presets": {
+    "value": "yes",
+    "quote": "输入框内置 Host 权限菜单：只读、工作区访问与完全访问",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "custom-api-endpoints": {
+    "value": "yes",
+    "quote": "通过「自定义配置」接入任意兼容端点，填写显示名称、API 地址、协议、模型 ID 与 API Key",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "deepseek-model-support": {
+    "value": "yes",
+    "quote": "面向 [DSH] （DeepSeek Harness）——不是把 DSH Web UI 套进 WebView 的壳",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "switches-models": {
+    "value": "yes",
+    "quote": "输入框的模型标签会打开统一选择面板，同时展示真实的模型目录与当前模型可用的推理强度",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "resumes-past-sessions": {
+    "value": "yes",
+    "quote": "打开持久会话时先立即显示最近内容并恢复输入",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "connects-to-mcp-servers": {
+    "value": "yes",
+    "quote": "Agent 推理、工具、MCP、终端、文件系统与子代理仍由 DSH runtime 提供",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "loads-skills": {
+    "value": "yes",
+    "quote": "读取/修改文件、使用技能及配置好的本地工具",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "这是一个独立的、**非官方**的 SwiftUI/AppKit 原生 macOS 客户端",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "native-macos-app": {
+    "value": "yes",
+    "quote": "SwiftUI/AppKit 原生 macOS 客户端",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "runs-subagents": {
+    "value": "yes",
+    "quote": "子代理会话是叠加在对话面板上的独立、实时流式视图",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "interrupts-running-tasks": {
+    "value": "yes",
+    "quote": "任务运行中可在主窗口任意非输入区域按 `Esc` 终止当前根任务",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "attaches-files-to-prompts": {
+    "value": "yes",
+    "quote": "输入框可直接粘贴截图或复制多张图片文件，也可一次选择多张图片",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "shows-usage-metrics": {
+    "value": "yes",
+    "quote": "设置 → 用量展示当前会话的上下文占用、累计输入/输出 token、缓存读写/命中率",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "asks-user-questions": {
+    "value": "yes",
+    "quote": "覆盖审批请求、Agent 提问与本轮任务完成",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "recovers-from-failures": {
+    "value": "yes",
+    "quote": "Host 意外退出会自动重启，App 退出或崩溃时 Host 随之退出",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "organizes-session-list": {
+    "value": "yes",
+    "quote": "左侧按项目折叠会话；每个项目默认只显示最近 5 个",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "multiple-workspaces": {
+    "value": "yes",
+    "quote": "打开旧会话时显示该 Host 会话自己的固定工作目录",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "manages-api-keys": {
+    "value": "yes",
+    "quote": "API Key 通过 Host 的 write-only credential API 写入、轮换或清除",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "SwiftUI 原生三栏界面、流式输出、运行/停止状态与键盘快捷键",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "rich-answer-display": {
+    "value": "yes",
+    "quote": "代码块支持行数提示、折叠与一键复制，表格和引用也有独立视觉层次",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "delegates-across-external-agents": {
+    "value": "yes",
+    "quote": "同时派发 DSH、Claude Code、Codex 与 ZCode",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "built-in-browser": {
+    "value": "yes",
+    "quote": "原生承载内置浏览器、Markdown 阅读器、执行、Agent 与工具详情",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   },
+   "voice-features": {
+    "value": "yes",
+    "quote": "唤醒词听写会按前后台路由：App 在对话界面前台时发送到当前会话",
+    "source": "https://github.com/luochenw/deepseek-harness-macos/blob/83f0a3a1d727c0ee166caa7c5ecfe850ac97195f/README.md"
+   }
+  },
+  "itongxiaojun/dsh-rs": {
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "Interactive chat — a full TUI on a terminal, line mode when piped",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "edits-files": {
+    "value": "yes",
+    "quote": "built-ins: bash, read_file, write_file, edit_file, glob, grep, todo_write",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "tool calls (bash, file tools, ...) execute for real",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "custom-api-endpoints": {
+    "value": "yes",
+    "quote": "--openai-base https://api.openai.com/v1 --openai-key sk-...",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "deepseek-model-support": {
+    "value": "yes",
+    "quote": "`dsh run` and `dsh chat` (TUI) talk to DeepSeek out of the box",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "switches-models": {
+    "value": "yes",
+    "quote": "--provider openai --model gpt-4o-mini",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "A plugin can be **compiled independently as a cdylib** and **loaded at runtime**",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "searches-code": {
+    "value": "yes",
+    "quote": "built-ins: bash, read_file, write_file, edit_file, glob, grep, todo_write",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "non-interactive-mode": {
+    "value": "yes",
+    "quote": "dsh run --prompt \"hi\" --provider opencode",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "interrupts-running-tasks": {
+    "value": "yes",
+    "quote": "handle (followup/steer/inject/cancel/when_idle), the agent-loop driver",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "task-list": {
+    "value": "yes",
+    "quote": "edit_file, glob, grep, todo_write",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "multi-step-agent-loop": {
+    "value": "yes",
+    "quote": "tools owe another request, or next-step input arrived -> next step",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "keeps-session-logs": {
+    "value": "yes",
+    "quote": "append-only SessionEvent log, SessionStore, surface projection",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "recovers-from-failures": {
+    "value": "yes",
+    "quote": "JSONL persistence with crash-turn repair",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "`dsh` auto-discovers a default config at `$DSH_CONFIG`, `~/.dsh/config.json`, or `./dsh.json`",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "TUI: enter to send, ↑/↓ history, # pgup/pgdn scroll, ctrl-u clear",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "embeds-in-other-software": {
+    "value": "yes",
+    "quote": "Published on crates.io as a **single crate**",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   },
+   "offline-mock-model": {
+    "value": "yes",
+    "quote": "The `mock` provider needs no network: it echoes the last user message",
+    "source": "https://github.com/itongxiaojun/dsh-rs/blob/b7a1a1afef82d1222d81e5e2966180e24ce469f3/README.md"
+   }
+  },
+  "bobleer/deepseek-harness-rust": {
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "agent loop, local FS/shell tools, JSONL persistence, DeepSeek adapter",
+    "source": "https://github.com/bobleer/deepseek-harness-rust/blob/4abdbf971daef585e24646eb78cf626ca2f3d955/README.md"
+   },
+   "custom-api-endpoints": {
+    "value": "yes",
+    "quote": "Chat-completions base; `/chat/completions` is appended",
+    "source": "https://github.com/bobleer/deepseek-harness-rust/blob/4abdbf971daef585e24646eb78cf626ca2f3d955/README.md"
+   },
+   "deepseek-model-support": {
+    "value": "yes",
+    "quote": "a turn/step agent loop, capability ports, and a DeepSeek streaming adapter",
+    "source": "https://github.com/bobleer/deepseek-harness-rust/blob/4abdbf971daef585e24646eb78cf626ca2f3d955/README.md"
+   },
+   "switches-models": {
+    "value": "yes",
+    "quote": "`DSH_MODEL` | Wire model id (default `deepseek-chat`)",
+    "source": "https://github.com/bobleer/deepseek-harness-rust/blob/4abdbf971daef585e24646eb78cf626ca2f3d955/README.md"
+   },
+   "non-interactive-mode": {
+    "value": "yes",
+    "quote": "cargo run -p dsh-cli -- --profile headless \"Summarize this repository.\"",
+    "source": "https://github.com/bobleer/deepseek-harness-rust/blob/4abdbf971daef585e24646eb78cf626ca2f3d955/README.md"
+   },
+   "multi-step-agent-loop": {
+    "value": "yes",
+    "quote": "an append-only session log, a turn/step agent loop",
+    "source": "https://github.com/bobleer/deepseek-harness-rust/blob/4abdbf971daef585e24646eb78cf626ca2f3d955/README.md"
+   },
+   "keeps-session-logs": {
+    "value": "yes",
+    "quote": "an append-only session log",
+    "source": "https://github.com/bobleer/deepseek-harness-rust/blob/4abdbf971daef585e24646eb78cf626ca2f3d955/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "Environment (also loaded from `.env` in cwd and the harness home)",
+    "source": "https://github.com/bobleer/deepseek-harness-rust/blob/4abdbf971daef585e24646eb78cf626ca2f3d955/README.md"
+   },
+   "embeds-in-other-software": {
+    "value": "yes",
+    "quote": "`src/crates/interfaces/acp` | Agent Client Protocol server",
+    "source": "https://github.com/bobleer/deepseek-harness-rust/blob/4abdbf971daef585e24646eb78cf626ca2f3d955/README.md"
+   }
+  },
+  "linlannet/dsh-rust": {
+   "asks-before-tool-use": {
+    "value": "yes",
+    "quote": "工具策略（`allow/deny/approve`）命中后挂起 run，批准/拒绝/超时收口",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "custom-api-endpoints": {
+    "value": "yes",
+    "quote": "任意 OpenAI 兼容渠道（运行时配置）",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "deepseek-model-support": {
+    "value": "yes",
+    "quote": "启用 DeepSeek（启动环境只决定首个渠道",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "switches-models": {
+    "value": "yes",
+    "quote": "桌面「设置 → 模型」运行时增删改，无需重启",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "resumes-past-sessions": {
+    "value": "yes",
+    "quote": "ReAct 闭环、SQLite 持久化与续跑、事件回放",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "清单验签、权限与路径校验、宿主实例池、单插件热重载",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "confines-files-to-workspace": {
+    "value": "yes",
+    "quote": "`DSH_WORKSPACE_ROOT` | 当前目录 | `read_file` 允许根",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "interrupts-running-tasks": {
+    "value": "yes",
+    "quote": "按 `runId` 或 `agentId` 取消",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "asks-user-questions": {
+    "value": "yes",
+    "quote": "模型提问经 `question` 事件由用户回答或跳过",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "multi-step-agent-loop": {
+    "value": "yes",
+    "quote": "ReAct 最小闭环（模型 → 工具 → 结果回填 → 终止）",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "exports-sessions": {
+    "value": "yes",
+    "quote": "事件归档/清理、会话 JSONL 导出、只读审计视图",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "keeps-session-logs": {
+    "value": "yes",
+    "quote": "会话与事件默认写入 `./data/dsh-rust.db`",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "multiple-workspaces": {
+    "value": "yes",
+    "quote": "`/api/agent/workspaces`、`/{name}` | 工作区 CRUD",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "`DSH_MODELS_FILE` | 与数据库同目录的 `models.json` | 模型渠道配置",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "manages-api-keys": {
+    "value": "yes",
+    "quote": "`/api/harness/settings/api-keys` | API Key 管理",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "manages-installed-plugins": {
+    "value": "yes",
+    "quote": "`/{id}/enable｜disable｜reload｜deactivate｜uninstall` | 插件生命周期",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "embeds-in-other-software": {
+    "value": "yes",
+    "quote": "桌面把 `dsh-runtime` 作为 sidecar 拉起",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "password-protected-access": {
+    "value": "yes",
+    "quote": "多 API Key（`X-API-Key`/`Bearer`）、管理端点与免鉴权白名单",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "connects-workplace-apps": {
+    "value": "yes",
+    "quote": "飞书/企业微信/钉钉为服务端取号，Notion/Linear 为 OAuth2",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   },
+   "offline-mock-model": {
+    "value": "yes",
+    "quote": "默认以 FakeModel 启动，监听 `127.0.0.1:8090`",
+    "source": "https://github.com/linlannet/dsh-rust/blob/1b2fe8afbd8583abae65d4537830cb3f9c8786a7/README.md"
+   }
+  },
+  "codejunkie99/dsh-rs": {
+   "edits-files": {
+    "value": "yes",
+    "quote": "Read/list/write filesystem tools are scoped and enabled according to the selected setup.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "asks-before-tool-use": {
+    "value": "yes",
+    "quote": "Durable fail-closed approval policy with native GPUI Approve/Deny prompts for `ask` tools.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "custom-api-endpoints": {
+    "value": "yes",
+    "quote": "export DEEPSEEK_BASE_URL=\"https://api.deepseek.com\"",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "deepseek-model-support": {
+    "value": "yes",
+    "quote": "DeepSeek OpenAI-compatible streaming adapter with environment and private credential-file key resolution.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "switches-models": {
+    "value": "yes",
+    "quote": "export DEEPSEEK_MODEL=\"deepseek-chat\" # or deepseek-reasoner",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "resumes-past-sessions": {
+    "value": "yes",
+    "quote": "Durable session reopening and corrupt-session isolation.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "custom-instructions": {
+    "value": "yes",
+    "quote": "Durable system-prompt configuration with per-session prompt snapshots and deterministic model history projection.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "confines-files-to-workspace": {
+    "value": "yes",
+    "quote": "Read/list filesystem tools are confined to the selected space; traversal and symlink escapes are rejected.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "A native Rust + GPUI desktop milestone for the DeepSeek Harness agent model.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "native-macos-app": {
+    "value": "yes",
+    "quote": "GPU-accelerated native macOS interface built with GPUI 0.2.2.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "interrupts-running-tasks": {
+    "value": "yes",
+    "quote": "Responsive turn cancellation with a durable cancelled turn event and native Cancel control.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "reviews-code-changes": {
+    "value": "yes",
+    "quote": "Read-only Git changes scanning for the scoped workspace with branch, tracking, staged/worktree, line totals, and clickable per-file diffs.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "multi-step-agent-loop": {
+    "value": "yes",
+    "quote": "Adapter-driven turn/step agent loop.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "searches-past-sessions": {
+    "value": "yes",
+    "quote": "Case-insensitive session title/transcript search.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "forks-sessions": {
+    "value": "yes",
+    "quote": "Session forking at the current boundary and Markdown export.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "exports-sessions": {
+    "value": "yes",
+    "quote": "Session forking at the current boundary and Markdown export.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "keeps-session-logs": {
+    "value": "yes",
+    "quote": "Append-only, replayable JSONL session logs.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "recovers-from-failures": {
+    "value": "yes",
+    "quote": "Transient model-request retry handling for network errors, timeouts, HTTP 408/429, and 5xx responses.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "organizes-session-list": {
+    "value": "yes",
+    "quote": "Enter in the rename field updates the selected session title as a durable `session_title_changed` event.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "multiple-workspaces": {
+    "value": "yes",
+    "quote": "Multiple configured spaces with durable per-session space associations.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "configuration-files": {
+    "value": "yes",
+    "quote": "Spaces are defined in `~/.dsh-rs/spaces.json`.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "manages-api-keys": {
+    "value": "yes",
+    "quote": "Native masked API-key management with atomic owner-only storage and immediate model reload.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "keyboard-shortcuts": {
+    "value": "yes",
+    "quote": "Keyboard space cycling with `Cmd+Shift+Right` and `Cmd+Shift+Left`.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "blocks-risky-commands": {
+    "value": "yes",
+    "quote": "Relative paths, unlisted binaries, and unknown commands are rejected.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "offline-mock-model": {
+    "value": "yes",
+    "quote": "Built-in local null adapter for deterministic, network-free verification.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "partial",
+    "quote": "Shell execution is direct-execution and explicitly allowlisted, not a general `/bin/sh` sandbox.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md",
+    "second_check": true
+   },
+   "web-interface": {
+    "value": "no",
+    "quote": "It intentionally contains no Electron, Chromium, Node.js, web server, or browser bridge.",
+    "source": "https://github.com/codejunkie99/dsh-rs/blob/b4288241e3e85b813d617bf990c1e4188a37ac20/README.md",
+    "second_check": true
+   }
+  },
+  "tsingliuwin/whalemirror": {
+   "edits-files": {
+    "value": "yes",
+    "quote": "`fs` 工具（read/write/list/exists）+ `FsPolicy` 缝",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "`shell` 工具（`cmd /C` / `sh -c`，前台超时默认 120s + 每调用覆盖上限 600s，超时 kill）",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "custom-api-endpoints": {
+    "value": "yes",
+    "quote": "环境变量：`DEEPSEEK_API_KEY`、`DEEPSEEK_BASE_URL`、`DSH_MODEL`",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "deepseek-model-support": {
+    "value": "yes",
+    "quote": "DeepSeek HTTP adapter（reqwest + 手写 SSE；`reasoning_content` 一等 block",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "switches-models": {
+    "value": "yes",
+    "quote": "模型切换公告（user/plugin notice 进模型历史）",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "compacts-long-context": {
+    "value": "yes",
+    "quote": "上下文压缩（默认 60k tokens 阈值、检查点帧形逐字对齐）",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "searches-code": {
+    "value": "yes",
+    "quote": "`grep` / `glob` 工具（进程内 ripgrep：`ignore` walk + `regex` + `globset`",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "desktop-app": {
+    "value": "yes",
+    "quote": "把 DeepSeek Harness 的 agent 体验做成 Windows 桌面应用",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "native-windows-support": {
+    "value": "yes",
+    "quote": "把 DeepSeek Harness 的 agent 体验做成 Windows 桌面应用",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "runs-subagents": {
+    "value": "yes",
+    "quote": "subagent 子会话驱动（深度护栏 2 层 + 300s 超时）",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "web-search": {
+    "value": "yes",
+    "quote": "`web_search`（DeepSeek anthropic `/messages` + `web_search_20250305` 服务端工具）",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "fetches-web-pages": {
+    "value": "yes",
+    "quote": "`web_fetch`（GET → 文本截断）",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "attaches-files-to-prompts": {
+    "value": "yes",
+    "quote": "通用文件附件（回形针 → 内容寻址存储 → 文件卡/图片 tile）",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "shows-usage-metrics": {
+    "value": "yes",
+    "quote": "轮尾「用量 / 用时」双药丸与详情对话框",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "multi-step-agent-loop": {
+    "value": "yes",
+    "quote": "turn/step 状态机、多步工具调用",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "keeps-session-logs": {
+    "value": "yes",
+    "quote": "会话日志（zstd JSONL v3）",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "recovers-from-failures": {
+    "value": "yes",
+    "quote": "指数退避重试（`llm/retry` 事件持久化，崩溃恢复不丢）",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "rich-answer-display": {
+    "value": "yes",
+    "quote": "流式 markdown、Think/工具折叠行（运行扫光）、工具专属展开卡",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "customizable-appearance": {
+    "value": "yes",
+    "quote": "亮/暗主题 + 跟随系统",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   },
+   "offline-mock-model": {
+    "value": "yes",
+    "quote": "有 DEEPSEEK_API_KEY 走真模型，否则内置 mock 流式",
+    "source": "https://github.com/tsingliuwin/whalemirror/blob/a8a1d8dae89f783fb994fb2cd79b8a1de75f2372/README.md"
+   }
+  },
+  "GoldenScriptsYt/deepseek-harness-rust": {
+   "desktop-app": {
+    "value": "yes",
+    "quote": "An unofficial community Rust Host and Tauri desktop carrier for DeepSeek Harness.",
+    "source": "https://github.com/GoldenScriptsYt/deepseek-harness-rust/blob/9d268bf0035f5e1dcdc3ef7def40cd6da54b0d6f/README.md"
+   },
+   "native-windows-support": {
+    "value": "yes",
+    "quote": "To assemble a portable Windows folder:",
+    "source": "https://github.com/GoldenScriptsYt/deepseek-harness-rust/blob/9d268bf0035f5e1dcdc3ef7def40cd6da54b0d6f/README.md"
+   }
+  },
+  "JINROO1/deepseek-harness-rust": {
+   "terminal-interface": {
+    "value": "yes",
+    "quote": "`dsh-cli`: Binario CLI interactivo conectado a `Agent`, `PluginHost` y `SessionStore`.",
+    "source": "https://github.com/JINROO1/deepseek-harness-rust/blob/710097b40c1a7ce2308d9dd14adce66b98772ec4/README.md"
+   },
+   "edits-files": {
+    "value": "yes",
+    "quote": "`dsh-tools`: Herramientas base (`read_file`, `edit_file`, `shell`).",
+    "source": "https://github.com/JINROO1/deepseek-harness-rust/blob/710097b40c1a7ce2308d9dd14adce66b98772ec4/README.md"
+   },
+   "runs-shell-commands": {
+    "value": "yes",
+    "quote": "`dsh-tools`: Herramientas base (`read_file`, `edit_file`, `shell`).",
+    "source": "https://github.com/JINROO1/deepseek-harness-rust/blob/710097b40c1a7ce2308d9dd14adce66b98772ec4/README.md"
+   },
+   "deepseek-model-support": {
+    "value": "yes",
+    "quote": "Reescritura completa del motor de **DeepSeek Harness** en **Rust** para máximo rendimiento",
+    "source": "https://github.com/JINROO1/deepseek-harness-rust/blob/710097b40c1a7ce2308d9dd14adce66b98772ec4/README.md"
+   },
+   "compacts-long-context": {
+    "value": "yes",
+    "quote": "`dsh-context`: Compactación automática de historial (`compact_history`).",
+    "source": "https://github.com/JINROO1/deepseek-harness-rust/blob/710097b40c1a7ce2308d9dd14adce66b98772ec4/README.md"
+   },
+   "connects-to-mcp-servers": {
+    "value": "yes",
+    "quote": "`dsh-mcp` (JSON-RPC 2.0 + `McpStdioClient`)",
+    "source": "https://github.com/JINROO1/deepseek-harness-rust/blob/710097b40c1a7ce2308d9dd14adce66b98772ec4/README.md"
+   },
+   "plugin-system": {
+    "value": "yes",
+    "quote": "`dsh-plugin-host`: Descubre plugins mediante `plugin.json` (`ui_entry`, `backend_entry`, `permissions`).",
+    "source": "https://github.com/JINROO1/deepseek-harness-rust/blob/710097b40c1a7ce2308d9dd14adce66b98772ec4/README.md"
+   },
+   "runs-subagents": {
+    "value": "yes",
+    "quote": "Bucle principal del agente (`Agent`, `run_tool_call`, `SubagentRunner`).",
+    "source": "https://github.com/JINROO1/deepseek-harness-rust/blob/710097b40c1a7ce2308d9dd14adce66b98772ec4/README.md"
+   },
+   "multi-step-agent-loop": {
+    "value": "yes",
+    "quote": "`dsh-agent`: Bucle principal del agente (`Agent`, `run_tool_call`, `SubagentRunner`).",
+    "source": "https://github.com/JINROO1/deepseek-harness-rust/blob/710097b40c1a7ce2308d9dd14adce66b98772ec4/README.md"
+   },
+   "keeps-session-logs": {
+    "value": "yes",
+    "quote": "`dsh-storage`: Persistencia de sesiones en SQLite (`rusqlite` con `bundled`).",
+    "source": "https://github.com/JINROO1/deepseek-harness-rust/blob/710097b40c1a7ce2308d9dd14adce66b98772ec4/README.md"
+   },
+   "blocks-risky-commands": {
+    "value": "yes",
+    "quote": "`dsh-security`: Guardrails de comandos y prevención de *path traversal*.",
+    "source": "https://github.com/JINROO1/deepseek-harness-rust/blob/710097b40c1a7ce2308d9dd14adce66b98772ec4/README.md"
+   },
+   "android-app": {
+    "value": "partial",
+    "quote": "**Para generar el `.apk` descargable en GitHub Actions**:",
+    "source": "https://github.com/JINROO1/deepseek-harness-rust/blob/710097b40c1a7ce2308d9dd14adce66b98772ec4/README.md",
+    "second_check": true
+   }
+  }
+ }
+}
