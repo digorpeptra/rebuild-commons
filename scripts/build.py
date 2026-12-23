@@ -88,18 +88,18 @@ def load():
             continue
         repos = [p["repo"] for p in target["projects"]]
         if len(set(map(str.lower, repos))) != len(repos):
-            fail(f"{path.name}: a repository is listed twice")
+            fail(f"{stem}.json: a repository is listed twice")
         by_repo = {p["repo"]: p for p in target["projects"]}
         for p in target["projects"]:
             parent = p.get("based_on")
             if parent and (parent not in by_repo or by_repo[parent].get("based_on")):
-                fail(f"{path.name}: {p['repo']}: based_on must name an original project in this file")
+                fail(f"{stem}.json: {p['repo']}: based_on must name an original project in this file")
             if set(p["answers"]) - set(target["questions"]):
-                fail(f"{path.name}: {p['repo']}: answer to an unknown question")
+                fail(f"{stem}.json: {p['repo']}: answer to an unknown question")
             for key, raw in p["answers"].items():
                 value, text, source = verdict(raw)
                 if isinstance(raw, dict) and not (value and value in WORDS and text and source.startswith("https://")):
-                    fail(f"{path.name}: {p['repo']}: {key}: needs a known value, a text and an https source")
+                    fail(f"{stem}.json: {p['repo']}: {key}: needs a known value, a text and an https source")
             if target["name"] in p.get("placed", []):  # the link is ours, not the project's
                 p["note"] = " ".join(filter(None, [f"Does not say that it replaces {target['name']}.", p.get("note")]))
             if p["repo"] not in live["repos"]:
@@ -107,7 +107,7 @@ def load():
             p["github"] = live["repos"][p["repo"]]
         values = {k: {verdict(p["answers"].get(k))[0] for p in target["projects"]} - {None} for k in target["questions"]}
         if any("info" in found and len(found) > 1 for found in values.values()):
-            fail(f"{path.name}: a question is either descriptive (info) or answered yes, partial or no")
+            fail(f"{stem}.json: a question is either descriptive (info) or answered yes, partial or no")
         target["graded"] = {k: q for k, q in target["questions"].items() if "info" not in values[k]}
         # Alphabetical, each derived project right after the one it is based on.
         name = lambda p: p["name"].lower()
