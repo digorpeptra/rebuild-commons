@@ -33,9 +33,13 @@ What is left and the next step: [ROADMAP.md](ROADMAP.md). Known limits and what 
 - Two kinds (owner, 2026-12-22): rebuilds, and alternatives with their own design (`"alternative": true`), always told apart on
   the site. An alternative must name what it replaces and have 5 stars; tools like T3 Code were placed by hand on `codex-app`
   because they do not name it.
-- Search from well-known software (owner, 2026-12-22): `scan.py famous`, run by name, starts from about 970 products and makes the link
+- Search from well-known software (owner, 2026-12-22): `scan.py famous` starts from about 970 products and makes the link
   itself. `placed` names the software that the project does not name; its page then says "Does not say that it replaces X." A second,
   strict reading removes weak links. Some are left: gap G1.
+- Since 2026-12-23 `guess` goes the other way: it reads the known projects (300 stars) set aside because they name no software, and
+  `famous` checks its links. Both are part of the weekly run. Well-known open-source applications (VirtualBox) can be replaced too.
+- Unofficial clients (owner, 2026-12-23): an application with its own interface that people use instead of the official one is an
+  alternative, with `"client": true` and a note that it still needs the original service. Libraries, bots and web wrappers stay out.
 - A project that says it replaces several software is under each: its entry is in one file and `also` names the others. A file with
   no project of its own is a page made only of such entries. Totals count a project once.
 - `claude-code` holds alternatives with their own code, checked by hand (README only). Copies stay out: its source leaked.

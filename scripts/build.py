@@ -102,6 +102,8 @@ def load():
                     fail(f"{stem}.json: {p['repo']}: {key}: needs a known value, a text and an https source")
             if target["name"] in p.get("placed", []):  # the link is ours, not the project's
                 p["note"] = " ".join(filter(None, [f"Does not say that it replaces {target['name']}.", p.get("note")]))
+            if p.get("client"):
+                p["note"] = " ".join(filter(None, [p.get("note"), "Unofficial application: it still needs the original service."]))
             if p["repo"] not in live["repos"]:
                 fail(f"{p['repo']} has no GitHub facts: run scripts/refresh.py")
             p["github"] = live["repos"][p["repo"]]
@@ -585,6 +587,7 @@ def about_page(targets, refreshed):
 <h2 id="kinds">Rebuilds and alternatives</h2>
 <p>A rebuild is new code that does the job of one named program, the way that program does it: a rewrite, a clone or a compatible replacement. An alternative can be used instead of that program but has a design of its own. Alternatives carry that word next to their name, and each page can show one kind only. One that says it replaces several programs is on the page of each, and counts once in the totals. {sum(bool(p.get("alternative")) for p in projects):,} projects are alternatives.</p>
 <p>An alternative is listed when it names the software it replaces. Many well-known projects never say what they replace: when one does the same job as a widely used program, we make the link ourselves, and its entry says so.</p>
+<p>An unofficial application that people use instead of the official one, such as a native client for Microsoft Teams, is listed as an alternative. It still needs the original service, often with an account there, and its entry says so. The service may not allow it: read its terms.</p>
 <h2 id="entries">How entries are made</h2>
 <p>A script reads the lists credited below and searches GitHub and GitLab for words such as “clean-room”, “reimplementation of”, “drop-in replacement for” and “alternative to”. A project found only by a search needs at least {MIN_STARS} stars. An AI model sets aside what is neither a rebuild nor an alternative. Another one reads the README of each project kept, then writes its name, its one-sentence description and its stage, and names the software it replaces, with its maker and category.</p>
 <p>No person reviews these automatic entries, and mistakes happen. Today they are {sum(bool(p.get("auto")) for p in projects):,} of {count(len(projects), "project")}, and every page that shows one says so.</p>
@@ -685,7 +688,7 @@ def main():
         "# Rebuild Commons", "", "> Open-source rebuilds of existing software and alternatives to it, grouped by the software they replace.", "",
         CAVEAT, CREDIT, "In JSON, a missing answer or a null value means unknown, not no. `based_on` marks a project derived from another.",
         MEANING + " In JSON, `alternative` is true for the second kind and missing for a rebuild.",
-        "A project that replaces several software is on the page of each; `also` names the others, and `placed` those that the project does not name itself.",
+        "A project that replaces several software is on the page of each; `also` names the others, and `placed` those that the project does not name itself. `client` marks an unofficial application that needs the original service.",
         "An answer is true, false, or an object with `value` (yes, partial, no, or info for a description), `text` and `source`.",
         "`platforms` lists the systems stated in a project's documentation and takes precedence over those of its release files.",
         "`stars_7d` and `downloads_7d` are what was gained in 7 days: missing under 7 days of history, null when unknown.",
