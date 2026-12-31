@@ -17,7 +17,8 @@ join a project before starting another. Decisions and their dates: [MEMORY.md](M
 - Decide when to refresh the feature tables (`scripts/features.py`, about $0.60 a page): a project added later is shown as not read.
 - Check by hand the 12 Claude Code projects that `scan.py write` reports.
 - Finish the 113 name searches that GitHub's limit stopped; the weekly run does them. Projects for products the model does not
-  know yet (Grok Bot, OpenAI Skydive) wait.
+  know yet (Grok Bot) wait: `scan.py write` reports a product with 5 of them or more, and its page is made by hand.
+- OpenAI Skydive has a page since 2026-12-31, with projects of 100 stars or more only; the weekly run can add the smaller ones.
 
 ## Next step
 

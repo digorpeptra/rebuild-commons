@@ -33,6 +33,7 @@ POINTS_KEPT = 1500  # GitHub points an hour left to other work
 GITLAB_READS = 4  # per run: GitLab refuses after about ten an hour, and refresh.py needs some
 FAMOUS = {"software": [], "free": [], "found": {}, "guessed": {}, "pairs": {}}  # what `guess` and `famous` keep
 FAMOUS_STARS = 300  # a project that does not say what it replaces must be well known itself
+NEW_PRODUCT = 5  # projects that replace the same software unknown to the model: probably a new product, reported to a person
 WEEK = (datetime.date.today() - datetime.timedelta(days=6)).isoformat()
 
 # Repositories turned down after a closer look, with the reason. They are never read or listed again.
@@ -747,14 +748,14 @@ def place_famous(names, facts):
 def write():
     names, facts, known = cached("names.json", {}), cached("originals.json", {}), published()
     files = {json.loads(f.read_text("utf-8"))["name"]: f for f in TARGETS.glob("*.json")}
-    groups = collections.defaultdict(list)
+    groups, unknown = collections.defaultdict(list), collections.defaultdict(list)
     for key, x in cached("review.json", {}).items():
         original = wanted(x) and names.get(x["original"].strip())
         if original in BY_HAND and x["repo"].lower() not in known:
             report.append(f"to check by hand: {x['repo']} ({original})")
         elif original and facts.get(original) and facts[original]["kind"] == "Command line" and x["rebuild"] and not x.get("stars") and x["repo"].lower() not in known:
             continue  # nearly always an exercise: twenty people wrote `wc` to learn Rust
-        elif original and (facts.get(original) or {}).get("known") and x["repo"].lower() not in known:
+        elif original and (original in files or (facts.get(original) or {}).get("known")) and x["repo"].lower() not in known:  # a page made by hand counts as known
             known.add(x["repo"].lower())
             entry = {"repo": x["repo"], "name": clean(x["name"], 60), "summary": clean(x["summary"], 160),
                      "stage": clean(x["stage"], 40) or None, "based_on": x["based_on"].strip(), "answers": {}, "auto": TODAY}
@@ -764,6 +765,12 @@ def write():
                 entry["client"] = True
             if entry["name"] and entry["summary"] and slug(original):
                 groups[original].append(entry)
+        elif original and facts.get(original) and x["repo"].lower() not in known:
+            unknown[original].append(x)
+    for original, found in sorted(unknown.items()):
+        if len(found) >= NEW_PRODUCT:
+            most = max(found, key=lambda x: x.get("stars") or 0)
+            report.append(f"probably a new product, page to add by hand: {original} ({len(found)} projects, such as {most['repo']})")
     added = 0
     for original, entries in sorted(groups.items()):
         path = files.get(original, TARGETS / f"{slug(original)}.json")

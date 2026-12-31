@@ -49,6 +49,10 @@ What is left and the next step: [ROADMAP.md](ROADMAP.md). Known limits and what 
 - A fork that keeps the original's code (Valkey, KeyDB, ClassicPress, HyFetch) is not a rebuild or an alternative to it, and is not listed.
 - A rebuild of a shell command with no star is left out (2026-12-23): 105 were exercises, such as 17 copies of `wc`.
 - `claude-code` holds alternatives with their own code, checked by hand (README only). Copies stay out: its source leaked.
+- `openai-skydive` (owner's OK, 2026-12-31): made by hand because the scan's model did not know the product. 38 projects of 100 stars or
+  more, READMEs read by an AI model, so marked `auto`. Left out: a copy of another project (to add to
+  `.scan/rejected.json` on the owner's PC before the next scan), projects that only compare themselves with Skydive, plugins and lists. In `scan.py write`, a page made by hand now
+  counts as a known product, so later projects reach it.
 - Never listed: leaked or decompiled code, original artwork, no source code.
   Claude Code rebuilds are only added by hand, because its source leaked.
 - Some projects name their target only in AGENTS.md or ROADMAP.md, so the scan reads both.
